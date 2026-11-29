@@ -24,141 +24,141 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#1",
-     "title": "Jonathan Sanderson and Logan Duncomb score 15 apiece, Notre Dame beats Stonehill 70-51 - AP News",
-     "published": "2026-11-29T03:11:00+00:00",
-     "summary": "Jonathan Sanderson and Logan Duncomb score 15 apiece, Notre Dame beats Stonehill 70-51 AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "DiMichele and Berman each score 14, Duquesne beats South Carolina State 79-53 - AP News",
-     "published": "2026-11-29T03:10:00+00:00",
-     "summary": "DiMichele and Berman each score 14, Duquesne beats South Carolina State 79-53 AP News"
-    },
-    {
-     "ref": "ap_world#3",
      "title": "Hendrix Lapierre scores in OT and the Penguins rally for a 3-2 win over the Maple Leafs - AP News",
      "published": "2026-11-29T03:05:00+00:00",
      "summary": "Hendrix Lapierre scores in OT and the Penguins rally for a 3-2 win over the Maple Leafs AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#2",
      "title": "Ducks’ Cutter Gauthier scores 20th goal of November, tying NHL record for goals in a month - AP News",
      "published": "2026-11-29T02:59:00+00:00",
      "summary": "Ducks’ Cutter Gauthier scores 20th goal of November, tying NHL record for goals in a month AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#3",
      "title": "Aho’s early goal sparks Hurricanes past Senators 3-2 - AP News",
      "published": "2026-11-29T02:54:00+00:00",
      "summary": "Aho’s early goal sparks Hurricanes past Senators 3-2 AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#4",
+     "title": "Chris Creighton fired after 13 seasons as Eastern Michigan football coach - AP News",
+     "published": "2026-11-29T02:53:21+00:00",
+     "summary": "Chris Creighton fired after 13 seasons as Eastern Michigan football coach AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "Hellebuyck makes 30 saves against former team in Devils’ 2-1 win over Jets - AP News",
      "published": "2026-11-29T02:48:00+00:00",
      "summary": "Hellebuyck makes 30 saves against former team in Devils’ 2-1 win over Jets AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "Dylan Watt scores 24 and Army knocks off Rider 65-64 - AP News",
-     "published": "2026-11-29T02:45:00+00:00",
-     "summary": "Dylan Watt scores 24 and Army knocks off Rider 65-64 AP News"
-    },
-    {
-     "ref": "ap_world#8",
+     "ref": "ap_world#6",
      "title": "Dubois, Jenner score as Capitals top Blues 4-1 - AP News",
      "published": "2026-11-29T02:43:00+00:00",
      "summary": "Dubois, Jenner score as Capitals top Blues 4-1 AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#7",
      "title": "No. 22 Boise State beats Colorado State 49-28 to keep CFP hopes alive - AP News",
      "published": "2026-11-29T02:41:00+00:00",
      "summary": "No. 22 Boise State beats Colorado State 49-28 to keep CFP hopes alive AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#8",
      "title": "Predators extend their point streak to 4 games with a 3-2 win over the Red Wings - AP News",
      "published": "2026-11-29T02:39:00+00:00",
      "summary": "Predators extend their point streak to 4 games with a 3-2 win over the Red Wings AP News"
     },
     {
-     "ref": "ap_world#11",
-     "title": "Ruffolo’s 31 lead Charleston Southern past Morehead State 88-86 - AP News",
-     "published": "2026-11-29T02:37:00+00:00",
-     "summary": "Ruffolo’s 31 lead Charleston Southern past Morehead State 88-86 AP News"
-    },
-    {
-     "ref": "ap_world#12",
-     "title": "No. 7 Tennessee backup QB Faizon Brandon taken to hospital with left knee injury - AP News",
-     "published": "2026-11-29T02:16:00+00:00",
-     "summary": "No. 7 Tennessee backup QB Faizon Brandon taken to hospital with left knee injury AP News"
-    },
-    {
-     "ref": "ap_world#13",
+     "ref": "ap_world#9",
      "title": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke - AP News",
      "published": "2026-11-29T02:00:00+00:00",
      "summary": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#10",
      "title": "Julius Randle scores 28 as Nets hang on to beat Hornets 118-116 - AP News",
      "published": "2026-11-29T01:57:00+00:00",
      "summary": "Julius Randle scores 28 as Nets hang on to beat Hornets 118-116 AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#11",
      "title": "Zanoni has 27 in Penn’s 83-68 victory against Bucknell - AP News",
      "published": "2026-11-29T01:57:00+00:00",
      "summary": "Zanoni has 27 in Penn’s 83-68 victory against Bucknell AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#12",
      "title": "Cincinnati beats Nashville to sweep Supporter’s Shield winners in first-round series - AP News",
      "published": "2026-11-29T01:49:00+00:00",
      "summary": "Cincinnati beats Nashville to sweep Supporter’s Shield winners in first-round series AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#13",
+     "title": "Latest news - AP News",
+     "published": "2026-11-29T01:44:51+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#14",
      "title": "World News: Top & Breaking World News Today - AP News",
      "published": "2026-11-29T01:44:49+00:00",
      "summary": "World News: Top & Breaking World News Today AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#15",
      "title": "Lightning top Panthers 2-1, snap season-worst 3-game losing skid - AP News",
      "published": "2026-11-29T01:44:00+00:00",
      "summary": "Lightning top Panthers 2-1, snap season-worst 3-game losing skid AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#16",
      "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News",
      "published": "2026-11-29T01:41:00+00:00",
      "summary": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#17",
      "title": "Campbell lauds 'unbreakable' Penn State after big rally against Maryland in regular-season finale - AP News",
      "published": "2026-11-29T01:40:00+00:00",
      "summary": "Campbell lauds 'unbreakable' Penn State after big rally against Maryland in regular-season finale AP News"
     },
     {
-     "ref": "ap_world#21",
-     "title": "Siler scores 19, Middle Tennessee downs Toccoa Falls 91-56 - AP News",
-     "published": "2026-11-29T01:39:00+00:00",
-     "summary": "Siler scores 19, Middle Tennessee downs Toccoa Falls 91-56 AP News"
+     "ref": "ap_world#18",
+     "title": "Notre Dame, Miami, Wake Forest post lopsided wins. USC might have snuffed out Bruins' CFP hopes - AP News",
+     "published": "2026-11-29T01:20:00+00:00",
+     "summary": "Notre Dame, Miami, Wake Forest post lopsided wins. USC might have snuffed out Bruins' CFP hopes AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#19",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-11-29T01:17:15+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#20",
+     "title": "My Fan Picks - AP News",
+     "published": "2026-11-29T01:09:29+00:00",
+     "summary": "My Fan Picks AP News"
+    },
+    {
+     "ref": "ap_world#21",
      "title": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week - AP News",
      "published": "2026-11-29T01:09:00+00:00",
      "summary": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week AP News"
     },
     {
+     "ref": "ap_world#22",
+     "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
+     "published": "2026-11-29T00:58:26+00:00",
+     "summary": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll AP News"
+    },
+    {
      "ref": "ap_world#23",
-     "title": "Dickens, Dimopoulos give Northern Illinois first win of season, 31-24 over UTEP - AP News",
-     "published": "2026-11-29T00:40:00+00:00",
-     "summary": "Dickens, Dimopoulos give Northern Illinois first win of season, 31-24 over UTEP AP News"
+     "title": "Somali American Uber driver attacked near Minneapolis has died - AP News",
+     "published": "2026-11-29T00:55:00+00:00",
+     "summary": "Somali American Uber driver attacked near Minneapolis has died AP News"
     },
     {
      "ref": "ap_world#24",

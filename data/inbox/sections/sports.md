@@ -83,18 +83,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "1. FC Köln",
-     "away": "Elversberg",
-     "status": "FINISHED",
-     "score": "5-0"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T14:30:00Z",
      "home": "SC Paderborn",
      "away": "Schalke",
      "status": "FINISHED",
      "score": "8-1"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T14:30:00Z",
+     "home": "1. FC Köln",
+     "away": "Elversberg",
+     "status": "FINISHED",
+     "score": "5-0"
     },
     {
      "competition": "Bundesliga",
@@ -115,6 +115,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "QPR",
+     "away": "Sheffield Utd",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Leeds United",
+     "away": "Coventry City",
+     "status": "FINISHED",
+     "score": "3-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
      "home": "West Brom",
      "away": "Bristol City",
      "status": "FINISHED",
@@ -131,18 +147,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "QPR",
-     "away": "Sheffield Utd",
+     "home": "Millwall",
+     "away": "Burnley",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "0-1"
     },
     {
-     "competition": "Premier League",
+     "competition": "Championship",
      "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Leeds United",
-     "away": "Coventry City",
+     "home": "West Ham",
+     "away": "Stoke",
      "status": "FINISHED",
-     "score": "3-0"
+     "score": "1-0"
     },
     {
      "competition": "Championship",
@@ -169,28 +185,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-0"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Millwall",
-     "away": "Burnley",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "West Ham",
-     "away": "Stoke",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-11-28T15:15:00Z",
      "home": "Málaga",
      "away": "Athletic",
      "status": "FINISHED",
      "score": "3-4"
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-11-28T15:30:00Z",
+     "home": "Moreirense",
+     "away": "Santa Clara",
+     "status": "FINISHED",
+     "score": "0-2"
     },
     {
      "competition": "Eredivisie",
@@ -207,14 +215,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Rio Ave",
      "status": "FINISHED",
      "score": "0-0"
-    },
-    {
-     "competition": "Primeira Liga",
-     "kickoff_utc": "2026-11-28T15:30:00Z",
-     "home": "Moreirense",
-     "away": "Santa Clara",
-     "status": "FINISHED",
-     "score": "0-2"
     },
     {
      "competition": "Ligue 1",
@@ -241,18 +241,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-3"
     },
     {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T17:30:00Z",
-     "home": "Stuttgart",
-     "away": "Frankfurt",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-28T17:30:00Z",
      "home": "Ipswich Town",
      "away": "Aston Villa",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T17:30:00Z",
+     "home": "Stuttgart",
+     "away": "Frankfurt",
      "status": "FINISHED",
      "score": "2-2"
     },
@@ -273,6 +273,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-2"
     },
     {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-28T19:45:00Z",
+     "home": "Le Havre",
+     "away": "Strasbourg",
+     "status": "FINISHED",
+     "score": "1-3"
+    },
+    {
      "competition": "Serie A",
      "kickoff_utc": "2026-11-28T19:45:00Z",
      "home": "Inter",
@@ -291,10 +299,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "Le Havre",
-     "away": "Strasbourg",
+     "home": "Le Mans",
+     "away": "Lille",
      "status": "FINISHED",
-     "score": "1-3"
+     "score": "2-1"
     },
     {
      "competition": "Ligue 1",
@@ -305,12 +313,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-0"
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "Le Mans",
-     "away": "Lille",
+     "competition": "Copa Libertadores",
+     "kickoff_utc": "2026-11-28T20:00:00Z",
+     "home": "Palmeiras",
+     "away": "Estudiantes LP",
      "status": "FINISHED",
-     "score": "2-1"
+     "score": "1-0"
     },
     {
      "competition": "Eredivisie",
@@ -319,14 +327,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Sparta",
      "status": "FINISHED",
      "score": "2-2"
-    },
-    {
-     "competition": "Copa Libertadores",
-     "kickoff_utc": "2026-11-28T20:00:00Z",
-     "home": "Palmeiras",
-     "away": "Estudiantes LP",
-     "status": "FINISHED",
-     "score": "1-0"
     },
     {
      "competition": "Primera Division",
@@ -429,14 +429,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Crystal Palace",
-     "away": "Hull City",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
      "home": "Brighton Hove",
      "away": "Newcastle",
      "status": "TIMED",
@@ -445,8 +437,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Sunderland",
-     "away": "Tottenham",
+     "home": "Crystal Palace",
+     "away": "Hull City",
      "status": "TIMED",
      "score": null
     },
@@ -455,6 +447,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T14:05:00Z",
      "home": "Fulham",
      "away": "Bournemouth",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Sunderland",
+     "away": "Tottenham",
      "status": "TIMED",
      "score": null
     },
@@ -960,7 +960,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Houston Rockets",
     "away": "Philadelphia 76ers",
-    "score": "124-88",
+    "score": "131-93",
     "status": "4th Qtr"
    }
   ],
@@ -1241,15 +1241,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "Columbus Crew 1 - 0 Inter Miami CF: Final score, results, recap, box score, stats - Yahoo Sports",
-     "published": "2026-11-29T01:07:34+00:00",
-     "summary": "Columbus Crew 1 - 0 Inter Miami CF: Final score, results, recap, box score, stats Yahoo Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#2",
      "title": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head - BBC",
      "published": "2026-11-29T00:37:58+00:00",
      "summary": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head BBC"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
+     "title": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami - NBC4 WCMH-TV",
+     "published": "2026-11-29T00:09:00+00:00",
+     "summary": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami NBC4 WCMH-TV"
     },
     {
      "ref": "gnews_inter_miami#3",
@@ -1265,15 +1265,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#5",
-     "title": "Photos: Crew Washes Out Inter Miami 1-0 - Columbus Underground",
-     "published": "2026-11-28T19:55:20+00:00",
-     "summary": "Photos: Crew Washes Out Inter Miami 1-0 Columbus Underground"
+     "title": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph - cwcolumbus.com",
+     "published": "2026-11-28T20:58:23+00:00",
+     "summary": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph cwcolumbus.com"
     },
     {
      "ref": "gnews_inter_miami#6",
-     "title": "Lionel Messi and Inter Miami Eliminated by Columbus Crew 1-0 in the 92nd Minute - stupidDOPE",
-     "published": "2026-11-28T18:59:06+00:00",
-     "summary": "Lionel Messi and Inter Miami Eliminated by Columbus Crew 1-0 in the 92nd Minute stupidDOPE"
+     "title": "Photos: Crew Washes Out Inter Miami 1-0 - Columbus Underground",
+     "published": "2026-11-28T19:55:20+00:00",
+     "summary": "Photos: Crew Washes Out Inter Miami 1-0 Columbus Underground"
     },
     {
      "ref": "gnews_inter_miami#7",
@@ -1301,45 +1301,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#11",
-     "title": "Lionel Messi's Inter Miami knocked out of MLS play-offs by Columbus Crew - Modern Ghana",
-     "published": "2026-11-28T18:18:00+00:00",
-     "summary": "Lionel Messi's Inter Miami knocked out of MLS play-offs by Columbus Crew Modern Ghana"
-    },
-    {
-     "ref": "gnews_inter_miami#12",
      "title": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation - Sports Illustrated",
      "published": "2026-11-28T18:00:00+00:00",
      "summary": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "Messi's Inter Miami knocked out of MLS Cup playoffs - www.daily-sun.com",
      "published": "2026-11-28T18:00:00+00:00",
      "summary": "Messi's Inter Miami knocked out of MLS Cup playoffs www.daily-sun.com"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? - World Soccer Talk",
      "published": "2026-11-28T16:30:45+00:00",
      "summary": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit - World Soccer Talk",
      "published": "2026-11-28T15:23:20+00:00",
      "summary": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? - Sports Illustrated",
      "published": "2026-11-28T15:00:02+00:00",
      "summary": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? Sports Illustrated"
     },
     {
+     "ref": "gnews_inter_miami#16",
+     "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - Spectrum News",
+     "published": "2026-11-28T14:44:00+00:00",
+     "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez Spectrum News"
+    },
+    {
      "ref": "gnews_inter_miami#17",
-     "title": "‘Failure is a very strong word’ – Lionel Messi’s Inter Miami eliminated from MLS playoffs - News.com.au",
-     "published": "2026-11-28T14:56:48+00:00",
-     "summary": "‘Failure is a very strong word’ – Lionel Messi’s Inter Miami eliminated from MLS playoffs News.com.au"
+     "title": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup - Decatur Radio",
+     "published": "2026-11-28T14:26:04+00:00",
+     "summary": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup Decatur Radio"
     },
     {
      "ref": "gnews_inter_miami#18",
@@ -1361,27 +1361,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#21",
+     "title": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs - Diario AS",
+     "published": "2026-11-28T13:17:47+00:00",
+     "summary": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs Diario AS"
+    },
+    {
+     "ref": "gnews_inter_miami#22",
+     "title": "Columbus Crew knock Miami, petulant diva Messi out of MLS playoffs - The Columbus Dispatch",
+     "published": "2026-11-28T12:53:00+00:00",
+     "summary": "Columbus Crew knock Miami, petulant diva Messi out of MLS playoffs The Columbus Dispatch"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
      "title": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity - ESPN",
      "published": "2026-11-28T12:00:00+00:00",
      "summary": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity ESPN"
     },
     {
-     "ref": "gnews_inter_miami#22",
-     "title": "Crew Oust Lionel Messi and Defending Champion Inter Miami with 1-0 Victory Behind Schulte, Rodríguez - شبكة تواصل الإخبارية",
-     "published": "2026-11-28T11:55:42+00:00",
-     "summary": "Crew Oust Lionel Messi and Defending Champion Inter Miami with 1-0 Victory Behind Schulte, Rodríguez شبكة تواصل الإخبارية"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Messi and Inter Miami are eliminated in the first round - blue News",
      "published": "2026-11-28T11:25:09+00:00",
      "summary": "Messi and Inter Miami are eliminated in the first round blue News"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Late goal sparked by Crew's late transfers sends Messi, Inter Miami packing - Bellingham Herald",
-     "published": "2026-11-28T11:20:00+00:00",
-     "summary": "Late goal sparked by Crew's late transfers sends Messi, Inter Miami packing Bellingham Herald"
     }
    ]
   },
@@ -1421,123 +1421,123 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#5",
-     "title": "NBA Cup: Trail Blazers beat Warriors, advance to quarterfinals - Inquirer.net",
-     "published": "2026-11-28T06:51:14+00:00",
-     "summary": "NBA Cup: Trail Blazers beat Warriors, advance to quarterfinals Inquirer.net"
-    },
-    {
-     "ref": "gnews_israeli_nba#6",
-     "title": "Deni Avdija Fantasy Outlook & Stats - FantasySP",
-     "published": "2026-11-28T05:58:31+00:00",
-     "summary": "Deni Avdija Fantasy Outlook & Stats FantasySP"
-    },
-    {
-     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State - Ynetnews",
      "published": "2026-11-28T05:56:19+00:00",
      "summary": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#6",
      "title": "Trail Blazers' Deni Avdija: Leads Blazers to victory - CBS Sports",
      "published": "2026-11-28T05:27:14+00:00",
      "summary": "Trail Blazers' Deni Avdija: Leads Blazers to victory CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija News: Leads Blazers to victory - RotoWire",
      "published": "2026-11-28T05:27:14+00:00",
      "summary": "Deni Avdija News: Leads Blazers to victory RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija finishes through contact, 11/27/2026 - Yahoo Sports",
      "published": "2026-11-28T05:12:06+00:00",
      "summary": "Deni Avdija finishes through contact, 11/27/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#11",
-     "title": "Trail Blazers 116-94 Warriors (28 Nov, 2026) Final Score - ESPN",
-     "published": "2026-11-28T03:44:04+00:00",
-     "summary": "Trail Blazers 116-94 Warriors (28 Nov, 2026) Final Score ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group - Reuters",
      "published": "2026-11-27T22:43:00+00:00",
      "summary": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group Reuters"
     },
     {
-     "ref": "gnews_israeli_nba#13",
-     "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
-     "published": "2026-11-27T20:06:11+00:00",
-     "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#10",
      "title": "Trail Blazers vs. Warriors Prediction: Preview, Injury Report, Advantages, X-Factors - Fadeaway World",
      "published": "2026-11-27T17:40:14+00:00",
      "summary": "Trail Blazers vs. Warriors Prediction: Preview, Injury Report, Advantages, X-Factors Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#15",
-     "title": "Deni Avdija Leads Trail Blazers Past Suns 132-119 With 12 Assists - SportsRation",
-     "published": "2026-11-27T13:17:54+00:00",
-     "summary": "Deni Avdija Leads Trail Blazers Past Suns 132-119 With 12 Assists SportsRation"
-    },
-    {
-     "ref": "gnews_israeli_nba#16",
-     "title": "Trail Blazers Have An Interesting Dynamic Developing Between Their Stars - roundtable.io",
-     "published": "2026-11-27T13:07:51+00:00",
-     "summary": "Trail Blazers Have An Interesting Dynamic Developing Between Their Stars roundtable.io"
-    },
-    {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#11",
      "title": "5 Potential Destinations For Deni Avdija When He Inevitably Hits Free Agency In 2028 - Fadeaway World",
      "published": "2026-11-27T05:41:02+00:00",
      "summary": "5 Potential Destinations For Deni Avdija When He Inevitably Hits Free Agency In 2028 Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#12",
      "title": "Barkley Questions Wizards Decision to Trade Deni Avdija - Limapagi",
      "published": "2026-11-27T04:32:02+00:00",
      "summary": "Barkley Questions Wizards Decision to Trade Deni Avdija Limapagi"
     },
     {
-     "ref": "gnews_israeli_nba#19",
-     "title": "Watch: Shaq surprises Deni Avdija with Hebrew greetings - Israel National News",
-     "published": "2026-11-27T02:55:00+00:00",
-     "summary": "Watch: Shaq surprises Deni Avdija with Hebrew greetings Israel National News"
-    },
-    {
-     "ref": "gnews_israeli_nba#20",
-     "title": "‘An Absolute Superstar’ – NBA Insider Hypes ‘Underrated’ Western Conference Forward After 33-Point Explosion vs. Victor Wembanyama, Spurs - Yahoo Sports",
-     "published": "2026-11-26T23:28:34+00:00",
-     "summary": "‘An Absolute Superstar’ – NBA Insider Hypes ‘Underrated’ Western Conference Forward After 33-Point Explosion vs. Victor Wembanyama, Spurs Yahoo Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#21",
-     "title": "News from Israel and the Jewish world in Spanish - Aurora Israel",
-     "published": "2026-11-26T21:23:30+00:00",
-     "summary": "News from Israel and the Jewish world in Spanish Aurora Israel"
-    },
-    {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija's All-NBA play this season has Blazers fans feeling thankful - Hoops Habit",
      "published": "2026-11-26T20:00:00+00:00",
      "summary": "Deni Avdija's All-NBA play this season has Blazers fans feeling thankful Hoops Habit"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#14",
      "title": "Trail Blazers' Deni Avdija: Teases triple-double in win - CBS Sports",
      "published": "2026-11-26T17:36:22+00:00",
      "summary": "Trail Blazers' Deni Avdija: Teases triple-double in win CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija News: Teases triple-double in win - RotoWire",
      "published": "2026-11-26T17:36:22+00:00",
      "summary": "Deni Avdija News: Teases triple-double in win RotoWire"
+    },
+    {
+     "ref": "gnews_israeli_nba#16",
+     "title": "Trail Blazers’ Deni Avdija Has Priceless Reaction to Shaq’s Hebrew - Yahoo Sports",
+     "published": "2026-11-26T15:47:22+00:00",
+     "summary": "Trail Blazers’ Deni Avdija Has Priceless Reaction to Shaq’s Hebrew Yahoo Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#17",
+     "title": "Shaquille O’Neal shows off Hebrew skills in talk with Deni Avdija - The Times of Israel",
+     "published": "2026-11-26T15:01:00+00:00",
+     "summary": "Shaquille O’Neal shows off Hebrew skills in talk with Deni Avdija The Times of Israel"
+    },
+    {
+     "ref": "gnews_israeli_nba#18",
+     "title": "Highlights From Deni Avdija 33-Point Game - NBA.com",
+     "published": "2026-11-26T14:39:40+00:00",
+     "summary": "Highlights From Deni Avdija 33-Point Game NBA.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#19",
+     "title": "NBA Cup Shocker: Charles Barkley Invokes Dražen Petrović While Blasting Wizards Over Deni Avdija’s Portland Explosion - NDTV Sports",
+     "published": "2026-11-26T14:36:56+00:00",
+     "summary": "NBA Cup Shocker: Charles Barkley Invokes Dražen Petrović While Blasting Wizards Over Deni Avdija’s Portland Explosion NDTV Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#20",
+     "title": "Deni Avdija Sends Warning to NBA Rivals as Trail Blazers Hand Spurs First Road Loss of the Season - Sportskeeda",
+     "published": "2026-11-26T13:39:00+00:00",
+     "summary": "Deni Avdija Sends Warning to NBA Rivals as Trail Blazers Hand Spurs First Road Loss of the Season Sportskeeda"
+    },
+    {
+     "ref": "gnews_israeli_nba#21",
+     "title": "'Baruch Hashem': Shaq Greets Deni Avdija in Hebrew After 33-Point Night - Haaretz",
+     "published": "2026-11-26T10:47:00+00:00",
+     "summary": "'Baruch Hashem': Shaq Greets Deni Avdija in Hebrew After 33-Point Night Haaretz"
+    },
+    {
+     "ref": "gnews_israeli_nba#22",
+     "title": "\"He doesn't have a conscience\" – Charles Barkley compares Deni Avdija to Drazen Petrovic after his game-winner vs. Spurs - Basketball Network",
+     "published": "2026-11-26T10:26:31+00:00",
+     "summary": "\"He doesn't have a conscience\" – Charles Barkley compares Deni Avdija to Drazen Petrovic after his game-winner vs. Spurs Basketball Network"
+    },
+    {
+     "ref": "gnews_israeli_nba#23",
+     "title": "Charles Barkley Gushes Over Deni Avdija After Portland Trail Blazers Beat Victor Wembanyama's San Antonio Spurs - NDTV Sports",
+     "published": "2026-11-26T09:36:01+00:00",
+     "summary": "Charles Barkley Gushes Over Deni Avdija After Portland Trail Blazers Beat Victor Wembanyama's San Antonio Spurs NDTV Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ - Heavy.com",
+     "published": "2026-11-26T09:12:34+00:00",
+     "summary": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ Heavy.com"
     }
    ]
   }
