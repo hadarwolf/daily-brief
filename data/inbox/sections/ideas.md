@@ -212,12 +212,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "What we are grateful for",
      "published": "2026-11-26T12:14:54+00:00",
      "summary": "Here is The Free Press symposium. Here is an excerpt from my piece, which has a chance of turning out to be prescient by a day: Since I was born in 1962, what has been the biggest fundamental theoretical breakthrough? We put a man on the moon and built the internet, but what about on […] The post What we are grateful for appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Five Facts About Stablecoins",
-     "published": "2026-11-26T10:50:37+00:00",
-     "summary": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread "
     }
    ]
   },

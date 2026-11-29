@@ -18,84 +18,90 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+     "published": "2026-11-29T10:24:45+00:00",
+     "summary": "State prosecutors are seeking a week-long pause in Prime Minister Benjamin Netanyahu’s criminal trial, the Israeli Justice Ministry says in a statement, following judges’ comments and proposals regarding the charges at a Nov. 25 hearing."
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
      "published": "2026-11-29T09:43:48+00:00",
      "summary": "OPEC+ has an agreement in principle to keep oil production quotas unchanged during the first quarter, according to two delegates who asked not to be identified."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
      "published": "2026-11-29T09:32:01+00:00",
      "summary": "China’s People’s Liberation Army Southern Theater Command conducted naval and air readiness patrols in the waters and airspace around Scarborough Shoal on Nov. 29, according to a military statement Sunday."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
      "published": "2026-11-29T06:41:13+00:00",
      "summary": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
      "published": "2026-11-29T05:03:34+00:00",
      "summary": "Rwanda is planning a motorsport academy alongside its Formula 1 circuit, with Sports Minister Nelly Mukazayire pointing to potential jobs in engineering, technology and hospitality. She says partners and designs are in place, with funding to be assembled as the project advances. Speaking with Jennifer Zabasajja on Bloomberg’s Next Africa, Mukazayire explains how the F1 project fits into developmen"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Scheckter Urges Government Backing for South African F1 Race",
      "published": "2026-11-29T05:03:00+00:00",
      "summary": "Jody Scheckter says it is \"madness\" that South Africa is missing out on Formula 1’s return to Africa after Rwanda was chosen to host. The 1979 F1 world champion says Johannesburg and Kyalami could accommodate a Grand Prix with upgrades and argues that government backing is needed to bring the race back. Speaking with Jennifer Zabasajja on Bloomberg’s Next Africa, Scheckter discusses South Africa’s"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
      "published": "2026-11-29T04:48:39+00:00",
      "summary": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
      "published": "2026-11-29T04:10:17+00:00",
      "summary": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
      "published": "2026-11-29T01:00:00+00:00",
      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
      "published": "2026-11-29T00:00:00+00:00",
      "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Busiest Weekend For Holiday Shopping",
      "published": "2026-11-28T16:16:58+00:00",
      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence Schrad, The Metropolitan Museum of Art Director & CEO Max Hollein, Flighty Aviation & Travel Correspondent Katy Nastro, Bull"
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
      "published": "2026-11-28T14:39:36+00:00",
      "summary": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Travel Demand Holds Despite Higher Prices",
      "published": "2026-11-28T14:08:59+00:00",
      "summary": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Katie Mastro tell hosts Christina Ruffini and Lisa Mateo why consumers are still prioritizing travel de"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Higher Prices Test Holiday Shoppers",
      "published": "2026-11-28T13:04:58+00:00",
      "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts David Gura and Christina Ruffini how AI is reshaping shopping and helping consumers search for products, track prices and f"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
      "published": "2026-11-28T11:56:38+00:00",
      "summary": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings."
@@ -138,15 +144,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#5",
-     "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
-     "published": "2026-11-29T05:00:11+00:00",
-     "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments"
-    },
-    {
-     "ref": "ft_home#6",
      "title": "China’s green energy trading revolution",
      "published": "2026-11-29T01:16:40+00:00",
      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption"
+    },
+    {
+     "ref": "ft_home#6",
+     "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+     "published": "2026-11-28T21:17:06+00:00",
+     "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
     },
     {
      "ref": "ft_home#7",
@@ -164,13 +170,13 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "ref": "themarker#0",
      "title": "ראשי האוניברסיטאות לקיש: בטל את החלטות המל\"ג בנוגע לתקציב או שנעתור לבג\"ץ",
      "published": "2026-11-29T10:02:25+00:00",
-     "summary": "המל\"ג אישרה למכללות להגיש בקשות לאישור תוכנית לדוקטורט מקצועי ודנה בהעברת תקציבי מחקר מהאוניברסיטאות למכללות הציבוריות ■ לטענת ועד ראשי האוניברסיטאות, המל\"ג פעלה בהרכב חסר ובחריגה מחובת האיפוק בתקופת ממשלת מעבר"
+     "summary": "המל\"ג אישרה למכללות להגיש בקשות לאישור תוכנית לדוקטורט מקצועי ודנה בהעברת תקציבי מחקר מהאוניברסיטאות למכללות הציבוריות ■ לאחר שקיום הישיבה נחשף ב-TheMarker, טוען ועד ראשי האוניברסיטאות כי המל\"ג פעלה בהרכב חסר ותוך חריגה מחובת האיפוק בתקופת ממשלת מעבר"
     },
     {
      "ref": "themarker#1",
      "title": "בנק הפועלים: הפוטנציאל במניית וואן טכנולוגיות גבוה מאצל המתחרות",
      "published": "2026-11-29T09:34:15+00:00",
-     "summary": "הפועלים ממליץ על מניית וואן טכנולוגיות באפסייד של 49%, לעומת 30% בחילן ו-37% במטריקס ■ רכישת פיקס על ידי וואן לא משנה את ההמלצה, לפי הבנק ■ מניית וואן נפלה כשחשפה ברבעון השלישי תזרים שלילי ■ \"לתזרים ברבעון הרביעי משקל רב על התחזית ל-2027\""
+     "summary": "הפועלים ממליץ על מניית וואן טכנולוגיות באפסייד של 32%, לעומת 20% בחילן ו-26% במטריקס ■ רכישת פיקס על ידי וואן לא משנה את ההמלצה, לפי הבנק ■ מניית וואן נפלה כשחשפה ברבעון השלישי תזרים שלילי ■ \"לתזרים ברבעון הרביעי משקל רב על התחזית ל-2027\""
     },
     {
      "ref": "themarker#2",
@@ -317,111 +323,117 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+     "published": "2026-11-29T10:30:00+00:00",
+     "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+     "published": "2026-11-29T10:30:00+00:00",
+     "summary": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Americans Have More Riding on the Stock Market Than Ever",
      "published": "2026-11-28T12:02:00+00:00",
      "summary": "Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom."
     },
     {
-     "ref": "wsj_markets#1",
-     "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
-     "published": "2026-11-28T10:00:00+00:00",
-     "summary": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math."
-    },
-    {
-     "ref": "wsj_markets#2",
-     "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
-     "published": "2026-11-28T10:00:00+00:00",
-     "summary": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math."
-    },
-    {
      "ref": "wsj_markets#3",
+     "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+     "published": "2026-11-28T10:00:00+00:00",
+     "summary": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
+     "published": "2026-11-28T10:00:00+00:00",
+     "summary": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math."
+    },
+    {
+     "ref": "wsj_markets#5",
      "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
      "published": "2026-11-28T02:00:00+00:00",
      "summary": "A wave of investment in U.S. stock funds has continued even during a dizzying market downturn."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#6",
      "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
      "published": "2026-11-28T01:44:00+00:00",
      "summary": "Several London-based executives are leaving as a top risk official oversees the cleanup from the bank’s trading hub."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#7",
      "title": "JPMorgan Plans a Private Club for Well-Heeled Clients in a 1930s Branch",
      "published": "2026-11-28T00:00:00+00:00",
      "summary": "The mansion-like historic structure is being renovated for lounges and a dining room, kitchen and bar, city documents show."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#8",
      "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
      "published": "2026-11-27T21:16:00+00:00",
      "summary": "The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#9",
      "title": "Treasury Yields Gain As U.S. Equities Rally",
      "published": "2026-11-27T21:10:00+00:00",
      "summary": "U.S. Treasury yields recovered from their pre-Thanksgiving retreat and moved higher as equities posted Black Friday gains and the U.S. dollar strengthened."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#10",
      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
      "published": "2026-11-27T20:47:00+00:00",
      "summary": "Oil futures ended the session lower with the market awaiting the weekend meeting of OPEC and its allies to discuss output policy for 2027."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#11",
      "title": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
      "published": "2026-11-27T20:44:00+00:00",
      "summary": "U.S. natural gas futures settled lower with the Nymex January contract falling 4.5% to $3.491/mmBtu in its first trading day at the front of the curve."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#12",
      "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
      "published": "2026-11-27T20:20:00+00:00",
      "summary": "Precious-metal prices surged as investors returned to the artificial-intelligence trade and global stocks rebounded, boosting risk appetite and easing pressure on assets that had been sold to meet liquidity needs."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#13",
      "title": "Auto & Transport Roundup: Market Talk",
      "published": "2026-11-27T18:22:00+00:00",
      "summary": "Gain insight on Gulf airlines, Canadian autoworkers and more in the latest Market Talks covering the auto and transport sector."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#14",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-11-27T18:15:00+00:00",
      "summary": "Find insight on oil futures, Serica Energy and more in the latest Market Talks covering energy and utilities."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#15",
      "title": "Opinion | How to Narrow America’s Racial Wealth Gap",
      "published": "2026-11-27T17:38:00+00:00",
      "summary": "Putting $370 billion into investment accounts for black children would tap compounding’s benefits."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#16",
      "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
      "published": "2026-11-27T15:30:00+00:00",
      "summary": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#17",
      "title": "Stock Futures Jump as AI Trade Set for Rebound",
      "published": "2026-11-27T13:46:00+00:00",
      "summary": "Nasdaq futures were 2% higher, while contracts tied to the S&P 500 and the Dow Jones Industrial Average also rose ahead of a shortened trading session Friday."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#18",
      "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
      "published": "2026-11-27T12:48:00+00:00",
      "summary": "The multiday outage has left customers struggling to reach the insurer during one of the year’s busiest travel weeks."
-    },
-    {
-     "ref": "wsj_markets#17",
-     "title": "ECB Leadership Change Has No Material Impact on Euro",
-     "published": "2026-11-27T10:49:00+00:00",
-     "summary": "The euro was flat against the dollar and Brown Brothers Harriman said the ECB leadership change was unlikely to alter the near-term policy outlook had no material implication for the currency."
     }
    ]
   }
@@ -457,9 +469,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 58384.5898,
+   "last": 58455.3789,
    "prev_close": 59321.4219,
-   "change_pct": -1.58,
+   "change_pct": -1.46,
    "as_of": "2026-11-29"
   }
  },

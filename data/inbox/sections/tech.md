@@ -100,19 +100,19 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Attention Kmart shoppers – music played over the store PA",
      "published": "2026-11-29T02:24:23+00:00",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 295 # Comments: 76"
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 311 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "PocketBase has moved off GitHub",
      "published": "2026-11-28T22:12:15+00:00",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 317 # Comments: 143"
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 332 # Comments: 144"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "The importance of understanding what the fuck is going on",
      "published": "2026-11-28T21:41:36+00:00",
-     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 393 # Comments: 266"
+     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 411 # Comments: 281"
     },
     {
      "ref": "hn_frontpage#3",
@@ -124,7 +124,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#4",
      "title": "Gmail \"Send as\" ends January 2027",
      "published": "2026-11-28T20:07:37+00:00",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 434 # Comments: 237"
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 444 # Comments: 239"
     },
     {
      "ref": "hn_frontpage#5",
@@ -136,13 +136,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#6",
      "title": "Silently degrading the model's capabilities is sabotage",
      "published": "2026-11-28T15:55:54+00:00",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 842 # Comments: 342"
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 851 # Comments: 347"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Audible removes download option for purchased audiobooks",
      "published": "2026-11-28T11:51:27+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1335 # Comments: 497"
+     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1342 # Comments: 500"
     }
    ]
   },

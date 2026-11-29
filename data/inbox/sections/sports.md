@@ -43,10 +43,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T12:30:00Z",
-     "home": "Preston NE",
-     "away": "Norwich",
+     "home": "Lincoln City",
+     "away": "Wolverhampton",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "0-0"
     },
     {
      "competition": "Championship",
@@ -59,10 +59,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T12:30:00Z",
-     "home": "Lincoln City",
-     "away": "Wolverhampton",
+     "home": "Preston NE",
+     "away": "Norwich",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "1-1"
     },
     {
      "competition": "Primera Division",
@@ -83,18 +83,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "SC Paderborn",
-     "away": "Schalke",
+     "home": "HSV",
+     "away": "Bayern",
      "status": "FINISHED",
-     "score": "8-1"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "1. FC Köln",
-     "away": "Elversberg",
-     "status": "FINISHED",
-     "score": "5-0"
+     "score": "0-0"
     },
     {
      "competition": "Bundesliga",
@@ -107,50 +99,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "HSV",
-     "away": "Bayern",
+     "home": "SC Paderborn",
+     "away": "Schalke",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "8-1"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Leeds United",
-     "away": "Coventry City",
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T14:30:00Z",
+     "home": "1. FC Köln",
+     "away": "Elversberg",
      "status": "FINISHED",
-     "score": "3-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "West Brom",
-     "away": "Bristol City",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Derby County",
-     "away": "Watford",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "QPR",
-     "away": "Sheffield Utd",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Millwall",
-     "away": "Burnley",
-     "status": "FINISHED",
-     "score": "0-1"
+     "score": "5-0"
     },
     {
      "competition": "Championship",
@@ -183,6 +143,46 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Portsmouth",
      "status": "FINISHED",
      "score": "1-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Millwall",
+     "away": "Burnley",
+     "status": "FINISHED",
+     "score": "0-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "West Brom",
+     "away": "Bristol City",
+     "status": "FINISHED",
+     "score": "1-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Derby County",
+     "away": "Watford",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "QPR",
+     "away": "Sheffield Utd",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Leeds United",
+     "away": "Coventry City",
+     "status": "FINISHED",
+     "score": "3-0"
     },
     {
      "competition": "Primera Division",
@@ -233,14 +233,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-2"
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-11-28T17:30:00Z",
-     "home": "Elche",
-     "away": "Atleti",
-     "status": "FINISHED",
-     "score": "2-3"
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-28T17:30:00Z",
      "home": "Ipswich Town",
@@ -257,6 +249,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-2"
     },
     {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-11-28T17:30:00Z",
+     "home": "Elche",
+     "away": "Atleti",
+     "status": "FINISHED",
+     "score": "2-3"
+    },
+    {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-11-28T17:45:00Z",
      "home": "PSV",
@@ -271,6 +271,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Alverca",
      "status": "FINISHED",
      "score": "1-2"
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-28T19:45:00Z",
+     "home": "PSG",
+     "away": "Lorient",
+     "status": "FINISHED",
+     "score": "2-0"
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-28T19:45:00Z",
+     "home": "Le Mans",
+     "away": "Lille",
+     "status": "FINISHED",
+     "score": "2-1"
     },
     {
      "competition": "Ligue 1",
@@ -297,20 +313,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-1"
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "PSG",
-     "away": "Lorient",
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-11-28T20:00:00Z",
+     "home": "Real Madrid",
+     "away": "Alavés",
      "status": "FINISHED",
-     "score": "2-0"
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "Le Mans",
-     "away": "Lille",
-     "status": "FINISHED",
-     "score": "2-1"
+     "score": "1-2"
     },
     {
      "competition": "Copa Libertadores",
@@ -327,14 +335,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Sparta",
      "status": "FINISHED",
      "score": "2-2"
-    },
-    {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-11-28T20:00:00Z",
-     "home": "Real Madrid",
-     "away": "Alavés",
-     "status": "FINISHED",
-     "score": "1-2"
     },
     {
      "competition": "Primeira Liga",
@@ -371,19 +371,19 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T12:00:00Z",
-     "home": "Everton",
-     "away": "Liverpool",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Championship",
      "kickoff_utc": "2026-11-29T12:00:00Z",
      "home": "Swansea",
      "away": "Cardiff",
      "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T12:00:00Z",
+     "home": "Everton",
+     "away": "Liverpool",
+     "status": "TIMED",
      "score": null
     },
     {
@@ -397,16 +397,24 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-11-29T13:30:00Z",
-     "home": "Feyenoord",
-     "away": "Ajax",
+     "home": "Sittard",
+     "away": "Heerenveen",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-11-29T13:30:00Z",
-     "home": "Sittard",
-     "away": "Heerenveen",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-29T14:00:00Z",
+     "home": "Auxerre",
+     "away": "Marseille",
      "status": "TIMED",
      "score": null
     },
@@ -419,10 +427,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-29T14:00:00Z",
-     "home": "Auxerre",
-     "away": "Marseille",
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Sunderland",
+     "away": "Tottenham",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Fulham",
+     "away": "Bournemouth",
      "status": "TIMED",
      "score": null
     },
@@ -439,22 +455,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T14:05:00Z",
      "home": "Crystal Palace",
      "away": "Hull City",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Fulham",
-     "away": "Bournemouth",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Sunderland",
-     "away": "Tottenham",
      "status": "TIMED",
      "score": null
     },
@@ -541,6 +541,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T19:00:00Z",
+     "home": "Coritiba",
+     "away": "Flamengo",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-11-29T19:00:00Z",
      "home": "Vitória",
      "away": "Santos",
      "status": "TIMED",
@@ -555,10 +563,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-11-29T19:00:00Z",
-     "home": "Coritiba",
-     "away": "Flamengo",
+     "competition": "Serie A",
+     "kickoff_utc": "2026-11-29T19:45:00Z",
+     "home": "Como 1907",
+     "away": "Juventus",
      "status": "TIMED",
      "score": null
     },
@@ -567,14 +575,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T19:45:00Z",
      "home": "Olympique Lyon",
      "away": "Monaco",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-11-29T19:45:00Z",
-     "home": "Como 1907",
-     "away": "Juventus",
      "status": "TIMED",
      "score": null
     },
@@ -597,6 +597,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T21:30:00Z",
+     "home": "Mirassol",
+     "away": "Paranaense",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-11-29T21:30:00Z",
      "home": "Corinthians",
      "away": "Grêmio",
      "status": "TIMED",
@@ -607,14 +615,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T21:30:00Z",
      "home": "Internacional",
      "away": "Bragantino",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-11-29T21:30:00Z",
-     "home": "Mirassol",
-     "away": "Paranaense",
      "status": "TIMED",
      "score": null
     }
@@ -1205,27 +1205,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#21",
+     "title": "Sky still the limit for Wrexham - Parkin",
+     "published": "2026-11-28T18:11:38+00:00",
+     "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout."
+    },
+    {
+     "ref": "bbc_football#22",
      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
      "published": "2026-11-28T17:49:50+00:00",
      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Lampard credits high-flying Leeds after 3-0 loss",
      "published": "2026-11-28T17:45:10+00:00",
      "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Difficult to be positive after Brentford loss - Pochettino",
      "published": "2026-11-28T17:42:12+00:00",
      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Europe-chasing Leeds can 'dream big' - Farke",
-     "published": "2026-11-28T17:23:45+00:00",
-     "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003."
     }
    ]
   },
@@ -1247,141 +1247,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#2",
-     "title": "Inter Miami Give Lionel Messi Time After His Return - Football.com",
-     "published": "2026-11-29T04:05:33+00:00",
-     "summary": "Inter Miami Give Lionel Messi Time After His Return Football.com"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
      "title": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF - Forbes",
      "published": "2026-11-29T01:39:32+00:00",
      "summary": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF Forbes"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#3",
      "title": "Miami’s title defence ends in the Columbus rain - Prost International [PINT]",
      "published": "2026-11-29T00:40:05+00:00",
      "summary": "Miami’s title defence ends in the Columbus rain Prost International [PINT]"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#4",
      "title": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami - NBC4 WCMH-TV",
      "published": "2026-11-29T00:09:00+00:00",
      "summary": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami NBC4 WCMH-TV"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#5",
      "title": "Messi’s defending champion Inter Miami knocked out of MLS Cup playoffs - Soccer America",
      "published": "2026-11-28T22:52:21+00:00",
      "summary": "Messi’s defending champion Inter Miami knocked out of MLS Cup playoffs Soccer America"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#6",
      "title": "Crew Coverage pres. by Medical Mutual | Courtois: ‘Unbelievable’ win over Messi, Inter Miami - Columbus Crew",
      "published": "2026-11-28T22:41:31+00:00",
      "summary": "Crew Coverage pres. by Medical Mutual | Courtois: ‘Unbelievable’ win over Messi, Inter Miami Columbus Crew"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#7",
      "title": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph - cwcolumbus.com",
      "published": "2026-11-28T20:58:23+00:00",
      "summary": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph cwcolumbus.com"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#8",
      "title": "Photos: Crew Washes Out Inter Miami 1-0 - Columbus Underground",
      "published": "2026-11-28T19:55:20+00:00",
      "summary": "Photos: Crew Washes Out Inter Miami 1-0 Columbus Underground"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami set for roster overhaul after playoff exit, with Reguilón and Suárez futures in doubt - 懂球帝",
      "published": "2026-11-28T19:18:00+00:00",
      "summary": "Inter Miami set for roster overhaul after playoff exit, with Reguilón and Suárez futures in doubt 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami could be set for a roster refresh: who could leave - Diario AS",
      "published": "2026-11-28T18:47:51+00:00",
      "summary": "Inter Miami could be set for a roster refresh: who could leave Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#11",
      "title": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) - Massive Report",
      "published": "2026-11-28T18:37:38+00:00",
      "summary": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) Massive Report"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi - CBS Sports",
      "published": "2026-11-28T18:20:00+00:00",
      "summary": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi CBS Sports"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation - Sports Illustrated",
      "published": "2026-11-28T18:00:00+00:00",
      "summary": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Messi's Inter Miami knocked out of MLS Cup playoffs - www.daily-sun.com",
      "published": "2026-11-28T18:00:00+00:00",
      "summary": "Messi's Inter Miami knocked out of MLS Cup playoffs www.daily-sun.com"
     },
     {
+     "ref": "gnews_inter_miami#15",
+     "title": "Messi's Inter Miami eliminated in MLS playoff first round by Columbus Crew - 懂球帝",
+     "published": "2026-11-28T17:45:00+00:00",
+     "summary": "Messi's Inter Miami eliminated in MLS playoff first round by Columbus Crew 懂球帝"
+    },
+    {
      "ref": "gnews_inter_miami#16",
+     "title": "Inter Miami Playoff Elimination Proves A Superteam Built Around Messi Still Has One Fatal Flaw - Stadium Rant",
+     "published": "2026-11-28T16:35:05+00:00",
+     "summary": "Inter Miami Playoff Elimination Proves A Superteam Built Around Messi Still Has One Fatal Flaw Stadium Rant"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? - World Soccer Talk",
      "published": "2026-11-28T16:30:45+00:00",
      "summary": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit - World Soccer Talk",
      "published": "2026-11-28T15:23:20+00:00",
      "summary": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? - Sports Illustrated",
      "published": "2026-11-28T15:00:02+00:00",
      "summary": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - Spectrum News",
      "published": "2026-11-28T14:44:00+00:00",
      "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez Spectrum News"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup - Decatur Radio",
      "published": "2026-11-28T14:26:04+00:00",
      "summary": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup Decatur Radio"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" - OneFootball",
      "published": "2026-11-28T13:58:15+00:00",
      "summary": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" OneFootball"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Columbus Crew on eliminating Inter Miami CF, Messi - The Columbus Dispatch",
      "published": "2026-11-28T13:48:46+00:00",
      "summary": "Columbus Crew on eliminating Inter Miami CF, Messi The Columbus Dispatch"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination - World Soccer Talk",
      "published": "2026-11-28T13:48:08+00:00",
      "summary": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs - Diario AS",
-     "published": "2026-11-28T13:17:47+00:00",
-     "summary": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs Diario AS"
     }
    ]
   },
