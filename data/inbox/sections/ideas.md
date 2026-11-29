@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -144,78 +144,79 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
-     "title": "Disempowerment vs. net disempowerment",
-     "published": "2026-11-28T06:02:07+00:00",
-     "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the […] The post Disempowerment vs. net disempowerment appeared f",
+     "title": "Can a Language Model Write Like an Economist?",
+     "published": "2026-11-28T19:24:06+00:00",
+     "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can a",
      "full_text_file": "essays/marginal_revolution_0.txt"
     },
     {
      "ref": "marginal_revolution#1",
+     "title": "Saturday assorted links",
+     "published": "2026-11-28T15:29:06+00:00",
+     "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditio"
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "Disempowerment vs. net disempowerment",
+     "published": "2026-11-28T06:02:07+00:00",
+     "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the […] The post Disempowerment vs. net disempowerment appeared f",
+     "full_text_file": "essays/marginal_revolution_2.txt"
+    },
+    {
+     "ref": "marginal_revolution#3",
      "title": "Friday assorted links",
      "published": "2026-11-27T17:39:47+00:00",
      "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "India is on the Move",
      "published": "2026-11-27T12:17:03+00:00",
      "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REV",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "The mental illness theory of politics is modestly underrated",
      "published": "2026-11-27T09:01:02+00:00",
      "summary": "Using a large national panel dataset, we find that receiving counseling from mental health professionals decreases the likelihood of protesting in subsequent weeks by 34%–39%. Experimental results are broadly consistent with observational findings. In a field experiment, mental health outreach reduces anxiety by an average of 11% (d = 0.41), with mediation analyses showing decreased […] The post T"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "My podcast with Hasan",
      "published": "2026-11-27T05:58:24+00:00",
      "summary": "Excellent questions, mostly fresh material, and interesting throughout. Here is the basic info: Watch on Substack or YouTube Listen on Apple Podcasts or Spotify Read the full transcript on Substack Here is one excerpt: Hazn: I’ve been thinking a lot of how to categorize your thinking. And I think, I naturally think in religious frames of mind. And I’ve been trying to […] The post My podcast with H",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "HumanFish — Predicting Who Actually Wins a Human Chess Game",
      "published": "2026-11-26T19:29:17+00:00",
      "summary": "The eval bar on a chess broadcast answers the wrong question. It tells you what happens if two 3600-Elo engines play perfectly with infinite time. What you actually want to know while watching humans play is: who is going to win from here, how likely is a draw, and why? HumanFish is an open hybrid […] The post HumanFish — Predicting Who Actually Wins a Human Chess Game appeared first on Marginal R"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Thanksgiving assorted links",
      "published": "2026-11-26T16:45:28+00:00",
      "summary": "1. What is Rockabilly? (short video) 2. What is the plan to grow Chicago? 3. On Chinese clinical trials. 4. The economy is booming. 5. Seb Krier, on Pinker. 6. At least one attempt at asteroid deflection succeeded. 7. Progress in green cement production? The post Thanksgiving assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "What we are grateful for",
      "published": "2026-11-26T12:14:54+00:00",
      "summary": "Here is The Free Press symposium. Here is an excerpt from my piece, which has a chance of turning out to be prescient by a day: Since I was born in 1962, what has been the biggest fundamental theoretical breakthrough? We put a man on the moon and built the internet, but what about on […] The post What we are grateful for appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Five Facts About Stablecoins",
      "published": "2026-11-26T10:50:37+00:00",
      "summary": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread "
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "My excellent Conversation with Moxie Marlinspike of Signal",
      "published": "2026-11-26T05:56:51+00:00",
      "summary": "Here is the audio, video, and transcript. From the episode summary: Tyler and Moxie discuss whether AI could break cryptography, Marlinspike’s own private AI chat service, his case for surveilling AI models instead of the humans using them, his skepticism of airport facial recognition, the case he tentatively makes for consent-based over centralized surveillance, why […] The post My excellent Conv"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "AI in research",
-     "published": "2026-11-25T18:51:23+00:00",
-     "summary": "We found that recent frontier models are now consistently proposing research designs that human and LLM graders alike judge more compelling than what the very top expert in the field has been developing. Yet these outstanding AI research designs are still often in service of new research questions that graders found substantially less valuable than […] The post AI in research appeared first on Mar"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Wednesday assorted links",
-     "published": "2026-11-25T17:20:25+00:00",
-     "summary": "1. Macrohistory in six facts. 2. Patrick Collison on Tocqueville. 3. The minimum wage: current vs. lifetime perspectives. By Francisco Libano-Monteiro, on the economics job market from LSE. 4. Kurt Rosenwinkel, Ruby My Dear. 5. Profile of Perry Mehrling. 6. The jagged frontier. The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -238,15 +239,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#2",
-     "title": "There and back",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-    },
-    {
-     "ref": "psyche#3",
      "title": "What exile was like for the first people called ‘refugees’",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#3",
+     "title": "There and back",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
      "ref": "psyche#4",
@@ -336,6 +337,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "Every theory of the mind skips its energy bill — and that's why some of them can't be true",
   "Pretendianism Isn't a Harmless Lie — It's Organized Theft, an Indigenous Scholar Argues",
   "The Hunt for Dark Matter Goes Ultralight",
   "Can Culture Rewire the Brain Behind Mental Illness?",
@@ -364,8 +366,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "The Genetics Behind Japan's Smelly-Food Train Disputes",
   "What ER 'Regulars' Taught a Nurse About Compassion — and Why the Pandemic Undid It",
   "In Praise of the Dilettante",
-  "The Physics of Getting Fired: What Chaos Theory Teaches About Career Shocks and Fairness",
-  "Plan R: Split Who Builds Frontier AI From Who Profits From It"
+  "The Physics of Getting Fired: What Chaos Theory Teaches About Career Shocks and Fairness"
  ]
 }
 </input>

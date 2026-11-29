@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Soccer - AP News",
-     "published": "2026-11-28T11:17:28+00:00",
-     "summary": "Soccer AP News"
+     "title": "Becker helps No. 12 Indiana beat rival Purdue 41-14 - AP News",
+     "published": "2026-11-29T03:34:00+00:00",
+     "summary": "Becker helps No. 12 Indiana beat rival Purdue 41-14 AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Crime - AP News",
-     "published": "2026-11-28T11:11:00+00:00",
-     "summary": "Crime AP News"
+     "title": "Jonathan Sanderson and Logan Duncomb score 15 apiece, Notre Dame beats Stonehill 70-51 - AP News",
+     "published": "2026-11-29T03:11:00+00:00",
+     "summary": "Jonathan Sanderson and Logan Duncomb score 15 apiece, Notre Dame beats Stonehill 70-51 AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "MLB | Latest News, Stats, and Scores - AP News",
-     "published": "2026-11-28T11:08:55+00:00",
-     "summary": "MLB | Latest News, Stats, and Scores AP News"
+     "title": "DiMichele and Berman each score 14, Duquesne beats South Carolina State 79-53 - AP News",
+     "published": "2026-11-29T03:10:00+00:00",
+     "summary": "DiMichele and Berman each score 14, Duquesne beats South Carolina State 79-53 AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Asia Pacific - AP News",
-     "published": "2026-11-28T11:08:54+00:00",
-     "summary": "Asia Pacific AP News"
+     "title": "Hendrix Lapierre scores in OT and the Penguins rally for a 3-2 win over the Maple Leafs - AP News",
+     "published": "2026-11-29T03:05:00+00:00",
+     "summary": "Hendrix Lapierre scores in OT and the Penguins rally for a 3-2 win over the Maple Leafs AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "Minnesota - AP News",
-     "published": "2026-11-28T10:54:57+00:00",
-     "summary": "Minnesota AP News"
+     "title": "Ducks’ Cutter Gauthier scores 20th goal of November, tying NHL record for goals in a month - AP News",
+     "published": "2026-11-29T02:59:00+00:00",
+     "summary": "Ducks’ Cutter Gauthier scores 20th goal of November, tying NHL record for goals in a month AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Golf - AP News",
-     "published": "2026-11-28T10:52:52+00:00",
-     "summary": "Golf AP News"
+     "title": "Aho’s early goal sparks Hurricanes past Senators 3-2 - AP News",
+     "published": "2026-11-29T02:54:00+00:00",
+     "summary": "Aho’s early goal sparks Hurricanes past Senators 3-2 AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-11-28T10:48:51+00:00",
-     "summary": "College football | Latest News & Updates AP News"
+     "title": "Hellebuyck makes 30 saves against former team in Devils’ 2-1 win over Jets - AP News",
+     "published": "2026-11-29T02:48:00+00:00",
+     "summary": "Hellebuyck makes 30 saves against former team in Devils’ 2-1 win over Jets AP News"
     },
     {
      "ref": "ap_world#7",
-     "title": "War and unrest - AP News",
-     "published": "2026-11-28T10:02:56+00:00",
-     "summary": "War and unrest AP News"
+     "title": "Dylan Watt scores 24 and Army knocks off Rider 65-64 - AP News",
+     "published": "2026-11-29T02:45:00+00:00",
+     "summary": "Dylan Watt scores 24 and Army knocks off Rider 65-64 AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 - AP News",
-     "published": "2026-11-28T09:45:00+00:00",
-     "summary": "An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 AP News"
+     "title": "Dubois, Jenner score as Capitals top Blues 4-1 - AP News",
+     "published": "2026-11-29T02:43:00+00:00",
+     "summary": "Dubois, Jenner score as Capitals top Blues 4-1 AP News"
     },
     {
      "ref": "ap_world#9",
-     "title": "Thomas leads Alcorn State against Georgia Tech after 24-point performance - AP News",
-     "published": "2026-11-28T09:43:00+00:00",
-     "summary": "Thomas leads Alcorn State against Georgia Tech after 24-point performance AP News"
+     "title": "No. 22 Boise State beats Colorado State 49-28 to keep CFP hopes alive - AP News",
+     "published": "2026-11-29T02:41:00+00:00",
+     "summary": "No. 22 Boise State beats Colorado State 49-28 to keep CFP hopes alive AP News"
     },
     {
      "ref": "ap_world#10",
-     "title": "George Mason takes on Marist, looks for 4th straight home win - AP News",
-     "published": "2026-11-28T09:43:00+00:00",
-     "summary": "George Mason takes on Marist, looks for 4th straight home win AP News"
+     "title": "Predators extend their point streak to 4 games with a 3-2 win over the Red Wings - AP News",
+     "published": "2026-11-29T02:39:00+00:00",
+     "summary": "Predators extend their point streak to 4 games with a 3-2 win over the Red Wings AP News"
     },
     {
      "ref": "ap_world#11",
-     "title": "Coastal Carolina Chanticleers face the Western Illinois Leathernecks on 3-game skid - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Coastal Carolina Chanticleers face the Western Illinois Leathernecks on 3-game skid AP News"
+     "title": "Ruffolo’s 31 lead Charleston Southern past Morehead State 88-86 - AP News",
+     "published": "2026-11-29T02:37:00+00:00",
+     "summary": "Ruffolo’s 31 lead Charleston Southern past Morehead State 88-86 AP News"
     },
     {
      "ref": "ap_world#12",
-     "title": "Utah Tech visits Santa Clara after Mackay’s 27-point outing - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Utah Tech visits Santa Clara after Mackay’s 27-point outing AP News"
+     "title": "No. 7 Tennessee backup QB Faizon Brandon taken to hospital with left knee injury - AP News",
+     "published": "2026-11-29T02:16:00+00:00",
+     "summary": "No. 7 Tennessee backup QB Faizon Brandon taken to hospital with left knee injury AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "Saint Thomas Tommies take on the Princeton Tigers - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Saint Thomas Tommies take on the Princeton Tigers AP News"
+     "title": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke - AP News",
+     "published": "2026-11-29T02:00:00+00:00",
+     "summary": "Sarah Strong's 25 points and 13 rebounds carries No. 7 UConn to 65-48 victory over No. 5 Duke AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Milwaukee visits Oregon State following Jackson’s 20-point performance - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Milwaukee visits Oregon State following Jackson’s 20-point performance AP News"
+     "title": "Julius Randle scores 28 as Nets hang on to beat Hornets 118-116 - AP News",
+     "published": "2026-11-29T01:57:00+00:00",
+     "summary": "Julius Randle scores 28 as Nets hang on to beat Hornets 118-116 AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "Niagara squares off against Le Moyne - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Niagara squares off against Le Moyne AP News"
+     "title": "Zanoni has 27 in Penn’s 83-68 victory against Bucknell - AP News",
+     "published": "2026-11-29T01:57:00+00:00",
+     "summary": "Zanoni has 27 in Penn’s 83-68 victory against Bucknell AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "Drexel plays Mount St. Mary’s following Simonovic’s 20-point game - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Drexel plays Mount St. Mary’s following Simonovic’s 20-point game AP News"
+     "title": "Cincinnati beats Nashville to sweep Supporter’s Shield winners in first-round series - AP News",
+     "published": "2026-11-29T01:49:00+00:00",
+     "summary": "Cincinnati beats Nashville to sweep Supporter’s Shield winners in first-round series AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "Radford Highlanders play the Hampton Pirates - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Radford Highlanders play the Hampton Pirates AP News"
+     "title": "World News: Top & Breaking World News Today - AP News",
+     "published": "2026-11-29T01:44:49+00:00",
+     "summary": "World News: Top & Breaking World News Today AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Ndjonga and Stony Brook host Delaware - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Ndjonga and Stony Brook host Delaware AP News"
+     "title": "Lightning top Panthers 2-1, snap season-worst 3-game losing skid - AP News",
+     "published": "2026-11-29T01:44:00+00:00",
+     "summary": "Lightning top Panthers 2-1, snap season-worst 3-game losing skid AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "Holy Cross plays New Hampshire on home skid - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Holy Cross plays New Hampshire on home skid AP News"
+     "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News",
+     "published": "2026-11-29T01:41:00+00:00",
+     "summary": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "Drake Bulldogs face the North Dakota State Bison - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Drake Bulldogs face the North Dakota State Bison AP News"
+     "title": "Campbell lauds 'unbreakable' Penn State after big rally against Maryland in regular-season finale - AP News",
+     "published": "2026-11-29T01:40:00+00:00",
+     "summary": "Campbell lauds 'unbreakable' Penn State after big rally against Maryland in regular-season finale AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Eastern Kentucky hosts Mosquera and Tennessee Tech - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Eastern Kentucky hosts Mosquera and Tennessee Tech AP News"
+     "title": "Siler scores 19, Middle Tennessee downs Toccoa Falls 91-56 - AP News",
+     "published": "2026-11-29T01:39:00+00:00",
+     "summary": "Siler scores 19, Middle Tennessee downs Toccoa Falls 91-56 AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Boston leads Seattle U against UC Irvine after 21-point game - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Boston leads Seattle U against UC Irvine after 21-point game AP News"
+     "title": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week - AP News",
+     "published": "2026-11-29T01:09:00+00:00",
+     "summary": "Michigan's postgame Chick-fil-A sandwiches catch fire after Ohio State loss to cap a nightmare week AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Boise State takes on North Texas - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Boise State takes on North Texas AP News"
+     "title": "Dickens, Dimopoulos give Northern Illinois first win of season, 31-24 over UTEP - AP News",
+     "published": "2026-11-29T00:40:00+00:00",
+     "summary": "Dickens, Dimopoulos give Northern Illinois first win of season, 31-24 over UTEP AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Oday leads Troy against Chattanooga after 37-point game - AP News",
-     "published": "2026-11-28T09:42:00+00:00",
-     "summary": "Oday leads Troy against Chattanooga after 37-point game AP News"
+     "title": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama - AP News",
+     "published": "2026-11-29T00:39:00+00:00",
+     "summary": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama AP News"
     }
    ]
   },
@@ -174,141 +174,123 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "Ten students killed and over 100 injured in explosion in Afghanistan, official says",
-     "published": "2026-11-28T11:18:37+00:00",
-     "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+     "title": "Google halts 'illegal construction' of Belgian AI data centre",
+     "published": "2026-11-29T02:28:05+00:00",
+     "summary": "The legal row comes as global backlash against data centres grows over environmental concerns."
     },
     {
      "ref": "bbc_world#1",
+     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "published": "2026-11-29T02:17:31+00:00",
+     "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+    },
+    {
+     "ref": "bbc_world#2",
+     "title": "Watch: Flight aborts landing at LAX due to earthquake",
+     "published": "2026-11-29T00:15:37+00:00",
+     "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing."
+    },
+    {
+     "ref": "bbc_world#3",
+     "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+     "published": "2026-11-29T00:00:53+00:00",
+     "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel."
+    },
+    {
+     "ref": "bbc_world#4",
+     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+     "published": "2026-11-28T23:14:55+00:00",
+     "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+     "published": "2026-11-28T20:57:51+00:00",
+     "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport."
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+     "published": "2026-11-28T19:54:16+00:00",
+     "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
+    },
+    {
+     "ref": "bbc_world#7",
+     "title": "Argentina's bid to stop Falklands oil drilling rejected",
+     "published": "2026-11-28T18:01:05+00:00",
+     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+    },
+    {
+     "ref": "bbc_world#8",
+     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "published": "2026-11-28T16:53:20+00:00",
+     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+    },
+    {
+     "ref": "bbc_world#9",
+     "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+     "published": "2026-11-28T16:18:58+00:00",
+     "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+    },
+    {
+     "ref": "bbc_world#10",
+     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+     "published": "2026-11-28T14:10:01+00:00",
+     "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+    },
+    {
+     "ref": "bbc_world#11",
+     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+     "published": "2026-11-28T11:35:34+00:00",
+     "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+    },
+    {
+     "ref": "bbc_world#12",
      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
      "published": "2026-11-28T10:34:58+00:00",
      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#13",
      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
      "published": "2026-11-28T07:31:14+00:00",
      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
     },
     {
-     "ref": "bbc_world#3",
-     "title": "Eight killed in Peruvian military helicopter crash",
-     "published": "2026-11-28T04:19:16+00:00",
-     "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
-    },
-    {
-     "ref": "bbc_world#4",
-     "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-     "published": "2026-11-28T04:13:45+00:00",
-     "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
-    },
-    {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#14",
      "title": "Nigeria's acting legend who was loved across Africa and beyond",
      "published": "2026-11-28T01:20:35+00:00",
      "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting."
     },
     {
-     "ref": "bbc_world#6",
-     "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-     "published": "2026-11-28T00:56:55+00:00",
-     "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
-    },
-    {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#15",
      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
      "published": "2026-11-28T00:50:11+00:00",
      "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar."
     },
     {
-     "ref": "bbc_world#8",
-     "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-     "published": "2026-11-28T00:05:17+00:00",
-     "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
-    },
-    {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#16",
      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
      "published": "2026-11-27T23:02:35+00:00",
      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out."
     },
     {
-     "ref": "bbc_world#10",
-     "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-     "published": "2026-11-27T21:55:53+00:00",
-     "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
-    },
-    {
-     "ref": "bbc_world#11",
-     "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-     "published": "2026-11-27T20:06:31+00:00",
-     "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
-    },
-    {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#17",
      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
      "published": "2026-11-27T18:42:50+00:00",
      "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
     },
     {
-     "ref": "bbc_world#13",
-     "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-     "published": "2026-11-27T18:00:40+00:00",
-     "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
-    },
-    {
-     "ref": "bbc_world#14",
-     "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-     "published": "2026-11-27T17:19:31+00:00",
-     "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children."
-    },
-    {
-     "ref": "bbc_world#15",
-     "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-     "published": "2026-11-27T16:53:46+00:00",
-     "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights."
-    },
-    {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#18",
      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
      "published": "2026-11-27T16:46:47+00:00",
      "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday."
     },
     {
-     "ref": "bbc_world#17",
-     "title": "Rare turtles found inside baggage at Amsterdam airport",
-     "published": "2026-11-27T13:38:07+00:00",
-     "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say."
-    },
-    {
-     "ref": "bbc_world#18",
-     "title": "Millions of wives in South Asia unprotected from marital rape - study",
-     "published": "2026-11-27T08:13:43+00:00",
-     "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not."
-    },
-    {
      "ref": "bbc_world#19",
-     "title": "Italy's former police chief rejected mafia inquiry allegations before death",
-     "published": "2026-11-27T07:28:10+00:00",
-     "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home."
-    },
-    {
-     "ref": "bbc_world#20",
      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
      "published": "2026-11-27T06:09:31+00:00",
      "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia."
-    },
-    {
-     "ref": "bbc_world#21",
-     "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-     "published": "2026-11-26T22:06:20+00:00",
-     "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-     "published": "2026-11-26T19:26:16+00:00",
-     "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins."
     }
    ]
   },
@@ -396,153 +378,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
-     "published": "2026-11-28T11:05:43+00:00",
-     "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters"
+     "title": "Samsung Electronics gears up for debut of its first humanoid robot - Reuters",
+     "published": "2026-11-29T03:31:00+00:00",
+     "summary": "Samsung Electronics gears up for debut of its first humanoid robot Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Conservatives set to win government in Australia's second-most populous state - Reuters",
-     "published": "2026-11-28T10:59:30+00:00",
-     "summary": "Conservatives set to win government in Australia's second-most populous state Reuters"
+     "title": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
+     "published": "2026-11-29T01:15:00+00:00",
+     "summary": "China responds to Taiwan local elections with new call for 'reunification' Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
-     "published": "2026-11-28T10:12:52+00:00",
-     "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters"
+     "title": "Spain heads to polls with far right in sight of power - Reuters",
+     "published": "2026-11-29T00:05:00+00:00",
+     "summary": "Spain heads to polls with far right in sight of power Reuters"
     },
     {
      "ref": "reuters_world#3",
-     "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
-     "published": "2026-11-28T09:38:10+00:00",
-     "summary": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says Reuters"
+     "title": "Honduras bus crash kills at least 9 and injures 28 more - Reuters",
+     "published": "2026-11-29T00:05:00+00:00",
+     "summary": "Honduras bus crash kills at least 9 and injures 28 more Reuters"
     },
     {
      "ref": "reuters_world#4",
-     "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
-     "published": "2026-11-28T09:05:43+00:00",
-     "summary": "Weather, supply uncertainties may accelerate India inflation, report says Reuters"
+     "title": "Bondi Beach attack hero receives Australia's highest bravery award - Reuters",
+     "published": "2026-11-28T23:34:13+00:00",
+     "summary": "Bondi Beach attack hero receives Australia's highest bravery award Reuters"
     },
     {
      "ref": "reuters_world#5",
-     "title": "Israeli strike killed two staff outside Gaza clinic, MSF says - Reuters",
-     "published": "2026-11-28T08:05:43+00:00",
-     "summary": "Israeli strike killed two staff outside Gaza clinic, MSF says Reuters"
+     "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+     "published": "2026-11-28T22:43:55+00:00",
+     "summary": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites Reuters"
     },
     {
      "ref": "reuters_world#6",
-     "title": "Armed group boards cargo ship off Yemen and takes control, UKMTO says - Reuters",
-     "published": "2026-11-28T08:00:06+00:00",
-     "summary": "Armed group boards cargo ship off Yemen and takes control, UKMTO says Reuters"
+     "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+     "published": "2026-11-28T22:35:16+00:00",
+     "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters"
     },
     {
      "ref": "reuters_world#7",
-     "title": "Binance gets preliminary approval to establish Asia hub in Bhutan - Reuters",
-     "published": "2026-11-28T07:18:00+00:00",
-     "summary": "Binance gets preliminary approval to establish Asia hub in Bhutan Reuters"
+     "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
+     "published": "2026-11-28T22:33:43+00:00",
+     "summary": "Cyberattack on SAT administrator College Board exposed user data, organization says Reuters"
     },
     {
      "ref": "reuters_world#8",
-     "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-     "published": "2026-11-28T07:14:00+00:00",
-     "summary": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters"
+     "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+     "published": "2026-11-28T20:31:27+00:00",
+     "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters"
     },
     {
      "ref": "reuters_world#9",
-     "title": "US military repelled drones at UK airbase this month, FT reports - Reuters",
-     "published": "2026-11-28T05:18:00+00:00",
-     "summary": "US military repelled drones at UK airbase this month, FT reports Reuters"
+     "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+     "published": "2026-11-28T19:34:42+00:00",
+     "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite Reuters"
     },
     {
      "ref": "reuters_world#10",
-     "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria - Reuters",
-     "published": "2026-11-28T05:09:00+00:00",
-     "summary": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria Reuters"
+     "title": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+     "published": "2026-11-28T19:33:26+00:00",
+     "summary": "Iran urges Iraq to reject US interference in cross-border trade Reuters"
     },
     {
      "ref": "reuters_world#11",
-     "title": "Ruling party set to make gains in Taiwan local elections watched by China - Reuters",
-     "published": "2026-11-28T00:01:00+00:00",
-     "summary": "Ruling party set to make gains in Taiwan local elections watched by China Reuters"
+     "title": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+     "published": "2026-11-28T19:30:30+00:00",
+     "summary": "Eight countries urge Palestinian Authority to hold elections by early 2027 Reuters"
     },
     {
      "ref": "reuters_world#12",
-     "title": "UK's Princess Kate climbs mountains, fights cancer in intimate documentary - Reuters",
-     "published": "2026-11-27T23:27:00+00:00",
-     "summary": "UK's Princess Kate climbs mountains, fights cancer in intimate documentary Reuters"
+     "title": "New Zealand dig deep to beat England 26-8 in third-place playoff - Reuters",
+     "published": "2026-11-28T18:53:43+00:00",
+     "summary": "New Zealand dig deep to beat England 26-8 in third-place playoff Reuters"
     },
     {
      "ref": "reuters_world#13",
-     "title": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
-     "published": "2026-11-27T23:26:36+00:00",
-     "summary": "Son of Hamas chief survives Israeli strike, Hamas says Reuters"
+     "title": "Turnout down sharply at largely peaceful marches across France - Reuters",
+     "published": "2026-11-28T18:50:53+00:00",
+     "summary": "Turnout down sharply at largely peaceful marches across France Reuters"
     },
     {
      "ref": "reuters_world#14",
-     "title": "S&P lifts South Africa ratings on improving fiscal position - Reuters",
-     "published": "2026-11-27T22:37:56+00:00",
-     "summary": "S&P lifts South Africa ratings on improving fiscal position Reuters"
+     "title": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+     "published": "2026-11-28T18:49:20+00:00",
+     "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters"
     },
     {
      "ref": "reuters_world#15",
-     "title": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters",
-     "published": "2026-11-27T21:10:41+00:00",
-     "summary": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief Reuters"
+     "title": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
+     "published": "2026-11-28T17:16:28+00:00",
+     "summary": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters"
     },
     {
      "ref": "reuters_world#16",
-     "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-     "published": "2026-11-27T20:06:57+00:00",
-     "summary": "US disables ship trying to leave Iran, as Tehran vows to confront blockade Reuters"
+     "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+     "published": "2026-11-28T17:02:37+00:00",
+     "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters"
     },
     {
      "ref": "reuters_world#17",
-     "title": "Puig to buy Parfums de Marly owner from Advent in €1.2 billion deal - Reuters",
-     "published": "2026-11-27T20:03:50+00:00",
-     "summary": "Puig to buy Parfums de Marly owner from Advent in €1.2 billion deal Reuters"
+     "title": "Student-led protest against government turns violent in Albania - Reuters",
+     "published": "2026-11-28T16:48:01+00:00",
+     "summary": "Student-led protest against government turns violent in Albania Reuters"
     },
     {
      "ref": "reuters_world#18",
-     "title": "Thirteen soldiers killed in southwest Niger in attack claimed by Islamic State - Reuters",
-     "published": "2026-11-27T19:19:32+00:00",
-     "summary": "Thirteen soldiers killed in southwest Niger in attack claimed by Islamic State Reuters"
+     "title": "Australia's conservatives oust Labor, see off One Nation in Victoria state - Reuters",
+     "published": "2026-11-28T14:49:49+00:00",
+     "summary": "Australia's conservatives oust Labor, see off One Nation in Victoria state Reuters"
     },
     {
      "ref": "reuters_world#19",
-     "title": "Spain's Sanchez insists he will defy polls as election campaign wraps up - Reuters",
-     "published": "2026-11-27T19:12:26+00:00",
-     "summary": "Spain's Sanchez insists he will defy polls as election campaign wraps up Reuters"
+     "title": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
+     "published": "2026-11-28T14:35:47+00:00",
+     "summary": "Armed individuals exit ship off Yemen with crew safe, says UK agency Reuters"
     },
     {
      "ref": "reuters_world#20",
-     "title": "Cargo ship sinks off Cuba, leaving one dead and three missing - Reuters",
-     "published": "2026-11-27T18:51:59+00:00",
-     "summary": "Cargo ship sinks off Cuba, leaving one dead and three missing Reuters"
+     "title": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+     "published": "2026-11-28T14:25:38+00:00",
+     "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters"
     },
     {
      "ref": "reuters_world#21",
-     "title": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction - Reuters",
-     "published": "2026-11-27T18:26:56+00:00",
-     "summary": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction Reuters"
+     "title": "Live Spain election results - Reuters",
+     "published": "2026-11-28T13:50:28+00:00",
+     "summary": "Live Spain election results Reuters"
     },
     {
      "ref": "reuters_world#22",
-     "title": "Explainer: Rodrigo Duterte's ICC trial: What to know - Reuters",
-     "published": "2026-11-27T18:10:39+00:00",
-     "summary": "Explainer: Rodrigo Duterte's ICC trial: What to know Reuters"
+     "title": "Bethlehem businesses hopeful tourism will return this Christmas - Reuters",
+     "published": "2026-11-28T12:54:09+00:00",
+     "summary": "Bethlehem businesses hopeful tourism will return this Christmas Reuters"
     },
     {
      "ref": "reuters_world#23",
-     "title": "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief - Reuters",
-     "published": "2026-11-27T18:04:00+00:00",
-     "summary": "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief Reuters"
+     "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
+     "published": "2026-11-28T12:31:09+00:00",
+     "summary": "Myanmar military airstrike on village school kills at least 30 people, opposition says Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Explainer: What is Modi's automated takedown law, which has embroiled Meta in a political storm? - Reuters",
-     "published": "2026-11-27T17:53:52+00:00",
-     "summary": "Explainer: What is Modi's automated takedown law, which has embroiled Meta in a political storm? Reuters"
+     "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
+     "published": "2026-11-28T11:05:43+00:00",
+     "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters"
     }
    ]
   }

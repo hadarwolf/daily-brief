@@ -44,10 +44,6 @@ But overall, I think it's more wrong than right.
 
 5) Economic and social factors just more easily explain most democratisation pathways
 
-The reason aristocracy gave way to democracy wasn't because of rising productivity of the masses: a slave in a diamond mine can be very productive, but still remain a slave. Rather, it was because firearms lowered the cost of training a soldier, and thus made the masses valuable as potential soldiers. That gave the masses a bargaining chip which led to better economic and political standing.
-
-This is possibly somewhat true in the very big picture 500-year sense, in that reliance on expensive shock cavalry might be an intrinsically anti-democratic social forc... (read more)
-
 Curated. This is a very simple point, that I hadn't heard before. I'd heard many pieces of it, i.e. AI will change what military powers need which will change what equilibria society can have. But, I hadn't put together the specific point here.
 
 I understand cousin_it to be saying "being potentially valuable to the military is a useful bargaining chip", which is a distinct point from "whoever has all the guns can make other people do what they want." (Some of comments didn't draw a clear distinction between the two)
@@ -56,51 +52,17 @@ What I found most useful was reminding myself: Whether it's specifically downstr
 
 In the comments, people brought up a bunch of arguments and nuance about how true this consideration actually seems in human history (or, the degree to which this po... (read more)
 
-economic importance is crucial for military importance, though. if you have a very strong economy you can spend a lot of it on military strength. of course, not all economic power is equally valuable - some types of economic capacity (heavy industry, manufacturing, some r&d) are much more important for military might than other types of economic capacity (luxury goods, consumer goods), though trade can smooth this out somewhat.
-
 This is a good but slightly oversimplified argument IMO. Military superiority is indeed vital for political power, but this applies internationally as well as domestically. So it's not just that random schmucks with rifles can overthrow the royal army (they usually can't, with a few exceptions, such as when they're certain 13 rich colonies fighting against an empire an ocean away), but that states that practice a certain social system can produce a stronger military (and beat those without the same social system).
 
-Generally speaking, democracies' stronger ... (read more)
+Generally speaking, democracies' stronger military position on the international stage came from their economic and subsequently technological superiority rather than the advantage in raw numbers. Such as during WW2, when the Japanese fielded enormous numbers of troops but had little hope of fending off American offensives in the Pacific. And this is why, in the modern day, despite militaries having shrunk in proportion to the population to become a new knighthood class again (indeed, as you can see in the Iraq War and such, superiorities in technology, doctrine, and training far outclass numbers), you still have democracy in vogue around most of the world: countries that... (read more)
 
-and thus made the masses valuable as potential soldiers. That gave the masses a bargaining chip which led to better economic and political standing.
+The reason aristocracy gave way to democracy wasn't because of rising productivity of the masses: a slave in a diamond mine can be very productive, but still remain a slave. Rather, it was because firearms lowered the cost of training a soldier, and thus made the masses valuable as potential soldiers. That gave the masses a bargaining chip which led to better economic and political standing.
 
-Arguably, the exact opposite. The masses were not suddenly valuable and respected, the aristocrats were just less valuable and no longer needed. Those at the very top no longer had a use for those particular keys to power. This does not necessarily mean better living for ordinary people, it just means fewer seats in leadership.
-
-In general, when peasants can readily, easily, fungibly serve as your primary militar... (read more)
-
-A dictator generally can't rule without the support of the army, and right now armies need human infantry. If the infantryman gets replaced by automated weapons, that's a huge decrease in the number of people a dictator has to keep happy in order to stay in power:
-
-The day that robot armies become more cost-effective than human infantry is the day when People Power becomes obsolete. With robot armies, the few will be able to do whatever they want to the many. And unlike the tyrannies of Stalin and Mao, robot-enforced tyranny will be robust to shifts in popular opinion. The rabble may think whatever they please, but the Robot Lords will have the guns.
-
-We’re all worried about the day that the 1% no longer need the 99%–but what’s really scary is when they don’t fear the 99% either.
-
-I wrote this a couple of years ago and it resonates with you fully:A useful perspective on human history can be the the relationship between the ruling elite and the ruled people. The active players and the tools on board. This is not black and white distinction and is intrinsically offensive, but yet a valid one. What is an urging concern is that for the first time, population growth is no longer in the interest of the elites. Actually, the world is grossly overpopulated for the needs of the powerful players and hence the vast majority of global population is in immediate survival risk.
-
-The prehistoric groups of hunter gatherers conquered the world and had driven to an extinction a majority of all big animals. The groups remained relatively small, mainly due to administrative reasons, yet the tribe chiefs were interested in the growth of their tribe, even if it will have to split – it will remain a relatively friendly one.
-
-The agricultural revolution allowed existence of larger social organizations. The kings and emperors devised complicated systems to support an army of professional fighters. The more fertile land was under the control of the king, the more knights will the kingdom... (read more)
-
-This is a timely post. I think the gradual disempowerment thesis over-emphasised economic value as THE way citizens resist being oppressed by governments. Military relevance is definitely another aspect of citizens' bargaining power (and this one has been reasonably well studied by historians over the years — just ask any AI to summarise the research, it goes all the way back to Aristotle.). But I do feel there's a more general analysis worth doing (I've been trying to do this myself this year) into how groups attain and use leverage of various kinds — military power, economic contributions, information asymmetries, ability to coordinate among themselves, etc — depending on the time and place.
-
-Indeed, research into the democratic age (roughly 1750-now) tends to emphasise neither military nor ecomomic factors, but the ability of large enough portions of the citizenry to pose a credible threat (in the form of sabotage, strike, rebellion, etc.) as the bedrock they can use to secure further leverage the government via laws and voting.
-
-This is an extremely important topic imo but it's really only tackled piecemeal by a few economic historians, a few anthropologists, some political scient... (read more)
+This is possibly somewhat true in the very big picture 500-year sense, in that reliance on expensive shock cavalry might be an intrinsically anti-democratic social forc... (read more)
 
 Some of my friends have speculated that in a Dungeons and Dragons universe, most mages wouldn't be treated with respect, but instead forcibly conscripted. That's because a low-level mage can more or less just fire a few fireballs every day, which is not enough to protect yourself from the army -- a small group of soldiers will be sent to approach you, each one from a different side, and hiding behind a shield, -- but can be used offensively -- imagine a group of mages brought in chains before a besieged castle, told by their handlers to throw a fireball at... (read more)
 
-Food for thought: in modern industrial warfare (which arguably started some time around the American Civil War), the guy manufacturing artillery shells and the guy shipping the artillery shells to the front lines are as important to the war effort as the guy firing the artillery shells. So the distinction between economic relevance and military relevance is blurry.
-
-(Another interesting fact about the advent of modern industrial warfare is that it marked the point in history when warfare stopped being profitable for the winner.)
-
-I see two separate points that you could be making here.
-
-The first is articulated nicely by @mruwnik in this comment: 'It's about having a credible threat to do violence if you don't do what I want.' If that's the point you're making, then I agree that's a useful bargaining chip. But that doesn't seem like that's what you're saying.
-
-The second, the one I think you're actually making, is (as you put it) 'the masses [are] valuable as potential soldiers.' But that just seems like you're picking out one particular type of job and saying 'Humans have economic value from all the other jobs, and also from this job' — it's not clear why this one should be in a distinct category.
-
-Separately, as a bit of empirical evidence: consider the modern world, eg the US military of the past 50 years. The ability to project military force has been less and less bottlenecked on raw numbers of soldiers (because of fighter jets, ICBMs, drones, etc), and yet there hasn't been an accompanying decline in quality of life, because human economic value has continued to increase. To demonstrate your claim, I think you need to actually show evidence that there's a strong overall pattern here gating economic and poli... (read more)
-
-I don't think this is quite all there is to it. Yes, military relevance is important, but you're also completely sweeping under the rug how the changing nature of labour also changed what kind of work was most productive and efficient. Giving workers more education and autonomy makes them better in more sophisticated, diversified economies, as large slave workforces suffer all the ills of a centralised economy, and thus it was genuinely better for productivity that workers not be slaves any more. One could ask for an example of a modern, industrialised, free economy pitted against an obsolete, chattel-slavery agrarian one to see what happens... and lo and behold, we have one: the American Civil War. And the North kicked the South's ass in industrial productivity first and foremost (which of course also translates into economic relevance, since cannons and ammo and such need to be made in factories).
+economic importance is crucial for military importance, though. if you have a very strong economy you can spend a lot of it on military strength. of course, not all economic power is equally valuable - some types of economic capacity (heavy industry, manufacturing, some r&d) are much more important for military might than other types of economic capacity (luxury goods, consumer goods), though trade can smooth this out somewhat.
 
 No. Economic relevance is far more important now than ever. Military force as a system to take wealth is now unproductive, and so is slavery. Initially for colonialism, mining silver in the Americas or Carribean sugar and rum was very lucrative.
 
@@ -115,6 +77,52 @@ Related (overall a useful but incomplete model):
 The age of peak democracy is already over. There was a period roughly from the American Revolution till the Spanish Civil War (i.e. 1776 to 1939) when popular revolts were a serious concern because the military technology favored strength in numbers even with amateur fighters. Since the 20th century, tanks and airplanes and rockets—expensive and specialist weaponry—allow even weak states to resist popular revolts (they can still suffer coups from low morale etc). Since the end of this period, democratic power has also declined, with legislatures subordinated to bureaucracies and where a global elite culture increasingly ignores the masses to institute unpopular policies. [Related (paywalled) reading from Ben Landau-Taylor.]
 
 Europe is relatively less democratic (steamrolling the masses with unpopular policies like degrowth, mass immigration, etc. with less resistance than in America) while e.g. Latin America is more democratic, and America is in between. (In Latin America, elections are much more important because of their less complex bureaucracies, while I remember a funny German interview where a bureaucrat was asked for his thoughts... (read more)
+
+and thus made the masses valuable as potential soldiers. That gave the masses a bargaining chip which led to better economic and political standing.
+
+Arguably, the exact opposite. The masses were not suddenly valuable and respected, the aristocrats were just less valuable and no longer needed. Those at the very top no longer had a use for those particular keys to power. This does not necessarily mean better living for ordinary people, it just means fewer seats in leadership.
+
+In general, when peasants can readily, easily, fungibly serve as your primary militar... (read more)
+
+But soldiers MUST be paid and they must be paid better than base labourers! Soldiers are paid with money. Money, at least before AI, was the economic excess productivity of the workforce over what they needed to produce to support themselves. Economics rules.
+
+For human beings to remain militarily relevant, we'd have to be immune to superpersuasion, otherwise we can easily be persuaded into not using any military power we have, rendering the power useless.
+
+Immunity to superpersuasion seems alignment-complete to me, which means that military strength cannot help us resist superintelligence (it's only helpful in the case where we've already won).
+
+A dictator generally can't rule without the support of the army, and right now armies need human infantry. If the infantryman gets replaced by automated weapons, that's a huge decrease in the number of people a dictator has to keep happy in order to stay in power:
+
+The day that robot armies become more cost-effective than human infantry is the day when People Power becomes obsolete. With robot armies, the few will be able to do whatever they want to the many. And unlike the tyrannies of Stalin and Mao, robot-enforced tyranny will be robust to shifts in popular opinion. The rabble may think whatever they please, but the Robot Lords will have the guns.
+
+We’re all worried about the day that the 1% no longer need the 99%–but what’s really scary is when they don’t fear the 99% either.
+
+Food for thought: in modern industrial warfare (which arguably started some time around the American Civil War), the guy manufacturing artillery shells and the guy shipping the artillery shells to the front lines are as important to the war effort as the guy firing the artillery shells. So the distinction between economic relevance and military relevance is blurry.
+
+(Another interesting fact about the advent of modern industrial warfare is that it marked the point in history when warfare stopped being profitable for the winner.)
+
+I wrote this a couple of years ago and it resonates with you fully:A useful perspective on human history can be the the relationship between the ruling elite and the ruled people. The active players and the tools on board. This is not black and white distinction and is intrinsically offensive, but yet a valid one. What is an urging concern is that for the first time, population growth is no longer in the interest of the elites. Actually, the world is grossly overpopulated for the needs of the powerful players and hence the vast majority of global population is in immediate survival risk.
+
+The prehistoric groups of hunter gatherers conquered the world and had driven to an extinction a majority of all big animals. The groups remained relatively small, mainly due to administrative reasons, yet the tribe chiefs were interested in the growth of their tribe, even if it will have to split – it will remain a relatively friendly one.
+
+The agricultural revolution allowed existence of larger social organizations. The kings and emperors devised complicated systems to support an army of professional fighters. The more fertile land was under the control of the king, the more knights will the kingdom... (read more)
+
+This is a timely post. I think the gradual disempowerment thesis over-emphasised economic value as THE way citizens resist being oppressed by governments. Military relevance is definitely another aspect of citizens' bargaining power (and this one has been reasonably well studied by historians over the years — just ask any AI to summarise the research, it goes all the way back to Aristotle.). But I do feel there's a more general analysis worth doing (I've been trying to do this myself this year) into how groups attain and use leverage of various kinds — military power, economic contributions, information asymmetries, ability to coordinate among themselves, etc — depending on the time and place.
+
+Indeed, research into the democratic age (roughly 1750-now) tends to emphasise neither military nor ecomomic factors, but the ability of large enough portions of the citizenry to pose a credible threat (in the form of sabotage, strike, rebellion, etc.) as the bedrock they can use to secure further leverage the government via laws and voting.
+
+This is an extremely important topic imo but it's really only tackled piecemeal by a few economic historians, a few anthropologists, some political scient... (read more)
+
+This video/lecture on the possible dynamics of humans negotiating with AI seems somewhat relevant, what do you think of it? The video was made by a political science professor.
+
+I see two separate points that you could be making here.
+
+The first is articulated nicely by @mruwnik in this comment: 'It's about having a credible threat to do violence if you don't do what I want.' If that's the point you're making, then I agree that's a useful bargaining chip. But that doesn't seem like that's what you're saying.
+
+The second, the one I think you're actually making, is (as you put it) 'the masses [are] valuable as potential soldiers.' But that just seems like you're picking out one particular type of job and saying 'Humans have economic value from all the other jobs, and also from this job' — it's not clear why this one should be in a distinct category.
+
+Separately, as a bit of empirical evidence: consider the modern world, eg the US military of the past 50 years. The ability to project military force has been less and less bottlenecked on raw numbers of soldiers (because of fighter jets, ICBMs, drones, etc), and yet there hasn't been an accompanying decline in quality of life, because human economic value has continued to increase. To demonstrate your claim, I think you need to actually show evidence that there's a strong overall pattern here gating economic and poli... (read more)
+
+I don't think this is quite all there is to it. Yes, military relevance is important, but you're also completely sweeping under the rug how the changing nature of labour also changed what kind of work was most productive and efficient. Giving workers more education and autonomy makes them better in more sophisticated, diversified economies, as large slave workforces suffer all the ills of a centralised economy, and thus it was genuinely better for productivity that workers not be slaves any more. One could ask for an example of a modern, industrialised, free economy pitted against an obsolete, chattel-slavery agrarian one to see what happens... and lo and behold, we have one: the American Civil War. And the North kicked the South's ass in industrial productivity first and foremost (which of course also translates into economic relevance, since cannons and ammo and such need to be made in factories).
 
 Economic warfare is important: see the Straits of Hormuz and Bab al-Mandab. So military importance overlaps with economic importance.
 
@@ -135,8 +143,6 @@ We have to rewrite the language to not overlap with military jargon.
 I think the roles of economic and military participation (or potential for participation) aren't what they used to be as far as the collective goes. In the past it was more true that, at the level of the largest organizational units in the civilizational game, to persevere/empower/dominate/etc was to have superior military force. Good outcomes were modulated by threat of force. But that arena in which nations etc participate has largely been replaced by economics.
 
 To be an extant player is functionally to be a wealthy one relative to others. That was true historically too, but, in the frame here, mostly because wealth mediated the capacity to field an army at relevant scale. The world has grown "more stable" in this sense - kinetic warfare and the threat of it are not the (primary) grammar of geopolitics anymore. So I'd expect the capacity of the populace to instantiate that threat of kinetic force to have less purchasing power for them relative to other factors.
-
-But soldiers MUST be paid and they must be paid better than base labourers! Soldiers are paid with money. Money, at least before AI, was the economic excess productivity of the workforce over what they needed to produce to support themselves. Economics rules.
 
 The idea is suave, but I feel it lacks the correlations given therein. In my view, it gives unequal and ill-quantified attention/important to the military and looks at every decision from that lens.
 
@@ -170,12 +176,6 @@ The reason aristocracy gave way to democracy wasn't because of rising productivi
 
 Puuh, I don't know?I'm not sure yet whether I agree with your general point, but this sure seems like a bad example.At least measured in human-time, I would highly doubt slaves in mines are productive, and worse still, you don't really have an incentive to make them more productive in the long run?Like: their labor is literally free, so you don't have the incentive to try to minimize th... (read more)
 
-This video/lecture on the possible dynamics of humans negotiating with AI seems somewhat relevant, what do you think of it? The video was made by a political science professor.
-
 "but we grow all the food and do all the work, Sparta would collapse without our labor!" -some helot probably.
 
 Do you believe that the state no-slots-remain-for-humans-in-the-military will not be a stable one (i.e., persistent, locked-in once started) for some reason? (Asking since I am curious if you've examined any counter-processes).
-
-humans will be the aristocracy in that world and lead lives of leisure and fun
-
-Unless some bloodthirsty country like russia wants to prove its greatness?
