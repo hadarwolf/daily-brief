@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "prepared_at": "2026-11-29T10:02:15+00:00",
+ "prepared_at": "2026-11-29T10:31:37+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -77,9 +77,9 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 58540.8906,
+   "last": 58384.5898,
    "prev_close": 59321.4219,
-   "change_pct": -1.32,
+   "change_pct": -1.58,
    "as_of": "2026-11-29"
   }
  },

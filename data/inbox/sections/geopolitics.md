@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "College sports - AP News",
+     "published": "2026-11-29T10:17:57+00:00",
+     "summary": "College sports AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "JOE REEDY - AP News",
+     "published": "2026-11-29T10:10:48+00:00",
+     "summary": "JOE REEDY AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "ANDREW GILLIS - AP News",
+     "published": "2026-11-29T10:10:47+00:00",
+     "summary": "ANDREW GILLIS AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "My Fan Picks - AP News",
+     "published": "2026-11-29T10:04:30+00:00",
+     "summary": "My Fan Picks AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-11-29T10:04:30+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "South America - AP News",
+     "published": "2026-11-29T10:04:28+00:00",
+     "summary": "South America AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Polls open in Spain for an election dominated by housing issues and potential far-right gains - AP News",
+     "published": "2026-11-29T10:03:00+00:00",
+     "summary": "Polls open in Spain for an election dominated by housing issues and potential far-right gains AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Rugby - AP News",
      "published": "2026-11-29T10:00:34+00:00",
      "summary": "Rugby AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#8",
      "title": "Crime - AP News",
      "published": "2026-11-29T10:00:34+00:00",
      "summary": "Crime AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#9",
+     "title": "MLB | Latest News, Stats, and Scores - AP News",
+     "published": "2026-11-29T10:00:33+00:00",
+     "summary": "MLB | Latest News, Stats, and Scores AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "Minnesota - AP News",
      "published": "2026-11-29T10:00:32+00:00",
      "summary": "Minnesota AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#11",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-11-29T10:00:31+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "Europe News | Breaking European News Today - AP News",
      "published": "2026-11-29T09:58:29+00:00",
      "summary": "Europe News | Breaking European News Today AP News"
     },
     {
-     "ref": "ap_world#4",
-     "title": "College Football Full FBS Schedule - AP News",
-     "published": "2026-11-29T09:58:29+00:00",
-     "summary": "College Football Full FBS Schedule AP News"
-    },
-    {
-     "ref": "ap_world#5",
+     "ref": "ap_world#13",
      "title": "Central America - AP News",
      "published": "2026-11-29T09:58:27+00:00",
      "summary": "Central America AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#14",
      "title": "Africa News Reports | Latest News in Africa - AP News",
      "published": "2026-11-29T09:58:26+00:00",
      "summary": "Africa News Reports | Latest News in Africa AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#15",
      "title": "International News - AP News",
      "published": "2026-11-29T09:55:24+00:00",
      "summary": "International News AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#16",
      "title": "War and unrest - AP News",
      "published": "2026-11-29T09:55:23+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#17",
      "title": "Texas - AP News",
      "published": "2026-11-29T09:55:21+00:00",
      "summary": "Texas AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#18",
      "title": "TIM REYNOLDS - AP News",
      "published": "2026-11-29T09:51:04+00:00",
      "summary": "TIM REYNOLDS AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#19",
+     "title": "Cricket - AP News",
+     "published": "2026-11-29T09:41:27+00:00",
+     "summary": "Cricket AP News"
+    },
+    {
+     "ref": "ap_world#20",
      "title": "2026 World Cup venue map - AP News",
      "published": "2026-11-29T09:39:10+00:00",
      "summary": "2026 World Cup venue map AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-11-29T09:39:08+00:00",
-     "summary": "College football | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#13",
+     "ref": "ap_world#21",
      "title": "Women’s sports - AP News",
      "published": "2026-11-29T09:39:08+00:00",
      "summary": "Women’s sports AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#22",
      "title": "New York City - AP News",
      "published": "2026-11-29T09:39:07+00:00",
      "summary": "New York City AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "College sports - AP News",
-     "published": "2026-11-29T09:16:59+00:00",
-     "summary": "College sports AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "ANDREW GILLIS - AP News",
-     "published": "2026-11-29T09:10:55+00:00",
-     "summary": "ANDREW GILLIS AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "South America - AP News",
-     "published": "2026-11-29T09:04:49+00:00",
-     "summary": "South America AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Cricket - AP News",
-     "published": "2026-11-29T08:40:44+00:00",
-     "summary": "Cricket AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains - AP News",
-     "published": "2026-11-29T08:35:00+00:00",
-     "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency - AP News",
-     "published": "2026-11-29T08:00:00+00:00",
-     "summary": "France's election rules bar big spenders like Musk and can derail maverick runs for the presidency AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Nicolai von Dellingshausen holds his nerve to win Australian PGA title - AP News",
-     "published": "2026-11-29T07:25:00+00:00",
-     "summary": "Nicolai von Dellingshausen holds his nerve to win Australian PGA title AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks - AP News",
-     "published": "2026-11-29T07:22:00+00:00",
-     "summary": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks AP News"
-    },
-    {
      "ref": "ap_world#23",
-     "title": "Latest news - AP News",
-     "published": "2026-11-29T07:08:18+00:00",
-     "summary": "Latest news AP News"
+     "title": "Iran war - AP News",
+     "published": "2026-11-29T09:35:09+00:00",
+     "summary": "Iran war AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "QB Faizon Brandon rejoined Tennessee for trip home after hospital visit with injured knee - AP News",
-     "published": "2026-11-29T07:00:00+00:00",
-     "summary": "QB Faizon Brandon rejoined Tennessee for trip home after hospital visit with injured knee AP News"
+     "title": "South Asia - AP News",
+     "published": "2026-11-29T09:17:59+00:00",
+     "summary": "South Asia AP News"
     }
    ]
   },
@@ -384,15 +384,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#1",
-     "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
-     "published": "2026-11-29T08:59:43+00:00",
-     "summary": "Pakistan deploys troops in Saudi Arabia, army says Reuters"
+     "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
+     "published": "2026-11-29T09:33:35+00:00",
+     "summary": "South Korea's Lee says North Korea-China summit hard to predict, though desirable Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-     "published": "2026-11-29T08:26:13+00:00",
-     "summary": "South Korea's Lee says North Korea-China summit hard to predict, though desirable Reuters"
+     "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+     "published": "2026-11-29T08:59:43+00:00",
+     "summary": "Pakistan deploys troops in Saudi Arabia, army says Reuters"
     },
     {
      "ref": "reuters_world#3",
