@@ -43,10 +43,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T12:30:00Z",
-     "home": "Lincoln City",
-     "away": "Wolverhampton",
+     "home": "Preston NE",
+     "away": "Norwich",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "1-1"
     },
     {
      "competition": "Championship",
@@ -59,10 +59,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T12:30:00Z",
-     "home": "Preston NE",
-     "away": "Norwich",
+     "home": "Lincoln City",
+     "away": "Wolverhampton",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "0-0"
     },
     {
      "competition": "Primera Division",
@@ -83,6 +83,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-11-28T14:30:00Z",
+     "home": "SC Paderborn",
+     "away": "Schalke",
+     "status": "FINISHED",
+     "score": "8-1"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T14:30:00Z",
+     "home": "1. FC Köln",
+     "away": "Elversberg",
+     "status": "FINISHED",
+     "score": "5-0"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T14:30:00Z",
      "home": "HSV",
      "away": "Bayern",
      "status": "FINISHED",
@@ -97,20 +113,36 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-1"
     },
     {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "SC Paderborn",
-     "away": "Schalke",
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "West Brom",
+     "away": "Bristol City",
      "status": "FINISHED",
-     "score": "8-1"
+     "score": "1-0"
     },
     {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "1. FC Köln",
-     "away": "Elversberg",
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Derby County",
+     "away": "Watford",
      "status": "FINISHED",
-     "score": "5-0"
+     "score": "0-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "QPR",
+     "away": "Sheffield Utd",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Leeds United",
+     "away": "Coventry City",
+     "status": "FINISHED",
+     "score": "3-0"
     },
     {
      "competition": "Championship",
@@ -151,38 +183,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Burnley",
      "status": "FINISHED",
      "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "West Brom",
-     "away": "Bristol City",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Derby County",
-     "away": "Watford",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "QPR",
-     "away": "Sheffield Utd",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Leeds United",
-     "away": "Coventry City",
-     "status": "FINISHED",
-     "score": "3-0"
     },
     {
      "competition": "Primera Division",
@@ -233,6 +233,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-2"
     },
     {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-11-28T17:30:00Z",
+     "home": "Elche",
+     "away": "Atleti",
+     "status": "FINISHED",
+     "score": "2-3"
+    },
+    {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-28T17:30:00Z",
      "home": "Ipswich Town",
@@ -249,14 +257,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-2"
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-11-28T17:30:00Z",
-     "home": "Elche",
-     "away": "Atleti",
-     "status": "FINISHED",
-     "score": "2-3"
-    },
-    {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-11-28T17:45:00Z",
      "home": "PSV",
@@ -271,22 +271,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Alverca",
      "status": "FINISHED",
      "score": "1-2"
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "PSG",
-     "away": "Lorient",
-     "status": "FINISHED",
-     "score": "2-0"
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-28T19:45:00Z",
-     "home": "Le Mans",
-     "away": "Lille",
-     "status": "FINISHED",
-     "score": "2-1"
     },
     {
      "competition": "Ligue 1",
@@ -313,6 +297,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-1"
     },
     {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-28T19:45:00Z",
+     "home": "PSG",
+     "away": "Lorient",
+     "status": "FINISHED",
+     "score": "2-0"
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-28T19:45:00Z",
+     "home": "Le Mans",
+     "away": "Lille",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-11-28T20:00:00Z",
+     "home": "Cambuur",
+     "away": "Sparta",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-11-28T20:00:00Z",
      "home": "Real Madrid",
@@ -327,14 +335,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Estudiantes LP",
      "status": "FINISHED",
      "score": "1-0"
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-11-28T20:00:00Z",
-     "home": "Cambuur",
-     "away": "Sparta",
-     "status": "FINISHED",
-     "score": "2-2"
     },
     {
      "competition": "Primeira Liga",
@@ -359,14 +359,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T11:15:00Z",
      "home": "Den Haag",
      "away": "Utrecht",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "1-1"
     },
     {
      "competition": "Serie A",
      "kickoff_utc": "2026-11-29T11:30:00Z",
      "home": "Udinese",
      "away": "Fiorentina",
+     "status": "IN_PLAY",
+     "score": "0-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T12:00:00Z",
+     "home": "Everton",
+     "away": "Liverpool",
      "status": "TIMED",
      "score": null
     },
@@ -376,14 +384,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Swansea",
      "away": "Cardiff",
      "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T12:00:00Z",
-     "home": "Everton",
-     "away": "Liverpool",
-     "status": "TIMED",
      "score": null
     },
     {
@@ -397,24 +397,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-11-29T13:30:00Z",
-     "home": "Sittard",
-     "away": "Heerenveen",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-11-29T13:30:00Z",
      "home": "Feyenoord",
      "away": "Ajax",
      "status": "TIMED",
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-11-29T14:00:00Z",
-     "home": "Auxerre",
-     "away": "Marseille",
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-11-29T13:30:00Z",
+     "home": "Sittard",
+     "away": "Heerenveen",
      "status": "TIMED",
      "score": null
     },
@@ -427,18 +419,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Sunderland",
-     "away": "Tottenham",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Fulham",
-     "away": "Bournemouth",
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-11-29T14:00:00Z",
+     "home": "Auxerre",
+     "away": "Marseille",
      "status": "TIMED",
      "score": null
     },
@@ -455,6 +439,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T14:05:00Z",
      "home": "Crystal Palace",
      "away": "Hull City",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Sunderland",
+     "away": "Tottenham",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Fulham",
+     "away": "Bournemouth",
      "status": "TIMED",
      "score": null
     },
@@ -541,14 +541,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T19:00:00Z",
-     "home": "Coritiba",
-     "away": "Flamengo",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-11-29T19:00:00Z",
      "home": "Vitória",
      "away": "Santos",
      "status": "TIMED",
@@ -563,10 +555,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-11-29T19:45:00Z",
-     "home": "Como 1907",
-     "away": "Juventus",
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-11-29T19:00:00Z",
+     "home": "Coritiba",
+     "away": "Flamengo",
      "status": "TIMED",
      "score": null
     },
@@ -575,6 +567,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T19:45:00Z",
      "home": "Olympique Lyon",
      "away": "Monaco",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-11-29T19:45:00Z",
+     "home": "Como 1907",
+     "away": "Juventus",
      "status": "TIMED",
      "score": null
     },
@@ -597,14 +597,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T21:30:00Z",
-     "home": "Mirassol",
-     "away": "Paranaense",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-11-29T21:30:00Z",
      "home": "Corinthians",
      "away": "Grêmio",
      "status": "TIMED",
@@ -615,6 +607,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-29T21:30:00Z",
      "home": "Internacional",
      "away": "Bragantino",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-11-29T21:30:00Z",
+     "home": "Mirassol",
+     "away": "Paranaense",
      "status": "TIMED",
      "score": null
     }
@@ -1079,45 +1079,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+     "published": "2026-11-29T08:51:18+00:00",
+     "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+     "published": "2026-11-29T08:51:18+00:00",
+     "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "'Duran committed to Celtic despite Premier League interest' - gossip",
      "published": "2026-11-29T08:43:24+00:00",
      "summary": "Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#3",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-11-29T07:39:57+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#4",
      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
      "published": "2026-11-29T06:51:26+00:00",
      "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#5",
      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
      "published": "2026-11-29T06:25:57+00:00",
      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#6",
      "title": "Derby day arrives as Liverpool find belief again with Iraola",
      "published": "2026-11-29T06:08:23+00:00",
      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day."
-    },
-    {
-     "ref": "bbc_football#5",
-     "title": "How Cardiff are changing Swansea derby narrative",
-     "published": "2026-11-29T05:52:23+00:00",
-     "summary": "Cardiff City used to be the dysfunctional poor relations in south Wales derbies, but they are changing the narrative with their rivals Swansea City."
-    },
-    {
-     "ref": "bbc_football#6",
-     "title": "Will Wilkinson's story lead to a sixth World Cup?",
-     "published": "2026-11-29T04:32:31+00:00",
-     "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup."
     },
     {
      "ref": "bbc_football#7",
@@ -1127,105 +1127,105 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#8",
+     "title": "Will Wilkinson's story lead to a sixth World Cup?",
+     "published": "2026-11-29T04:32:31+00:00",
+     "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#9",
      "title": "What Farke is doing right at Leeds United",
      "published": "2026-11-29T00:02:04+00:00",
      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "How 'clever' Damsgaard picked apart Man Utd",
      "published": "2026-11-29T00:02:01+00:00",
      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "La Liga condemns racist abuse of Williams brothers",
      "published": "2026-11-28T22:30:30+00:00",
      "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Watch: Saturday's Scottish Premiership highlights",
      "published": "2026-11-28T22:28:25+00:00",
      "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
      "published": "2026-11-28T21:26:08+00:00",
      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
      "published": "2026-11-28T21:22:00+00:00",
      "summary": "Reaction to Saturday's Premiership matches following a dramatic afternoon."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Pochettino's Man Utd in crisis after Brentford battering",
      "published": "2026-11-28T20:00:15+00:00",
      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
      "published": "2026-11-28T20:00:12+00:00",
      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "Ipswich and Villa extend winless runs with draw",
      "published": "2026-11-28T20:00:03+00:00",
      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Lens striker Sima scores five goals in 38 minutes",
      "published": "2026-11-28T19:56:58+00:00",
      "summary": "Abdallah Sima becomes the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
      "published": "2026-11-28T19:39:15+00:00",
      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
      "published": "2026-11-28T19:36:59+00:00",
      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?"
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "From jeers to European dreams - how Farke transformed Leeds",
      "published": "2026-11-28T18:51:44+00:00",
      "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?"
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Sky still the limit for Wrexham - Parkin",
      "published": "2026-11-28T18:11:38+00:00",
      "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
      "published": "2026-11-28T17:49:50+00:00",
      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Lampard credits high-flying Leeds after 3-0 loss",
      "published": "2026-11-28T17:45:10+00:00",
      "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Difficult to be positive after Brentford loss - Pochettino",
-     "published": "2026-11-28T17:42:12+00:00",
-     "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club."
     }
    ]
   },
@@ -1331,57 +1331,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#16",
-     "title": "Inter Miami Playoff Elimination Proves A Superteam Built Around Messi Still Has One Fatal Flaw - Stadium Rant",
-     "published": "2026-11-28T16:35:05+00:00",
-     "summary": "Inter Miami Playoff Elimination Proves A Superteam Built Around Messi Still Has One Fatal Flaw Stadium Rant"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? - World Soccer Talk",
      "published": "2026-11-28T16:30:45+00:00",
      "summary": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit - World Soccer Talk",
      "published": "2026-11-28T15:23:20+00:00",
      "summary": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#18",
      "title": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? - Sports Illustrated",
      "published": "2026-11-28T15:00:02+00:00",
      "summary": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#19",
      "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - Spectrum News",
      "published": "2026-11-28T14:44:00+00:00",
      "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez Spectrum News"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup - Decatur Radio",
      "published": "2026-11-28T14:26:04+00:00",
      "summary": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup Decatur Radio"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" - OneFootball",
      "published": "2026-11-28T13:58:15+00:00",
      "summary": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" OneFootball"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#22",
      "title": "Columbus Crew on eliminating Inter Miami CF, Messi - The Columbus Dispatch",
      "published": "2026-11-28T13:48:46+00:00",
      "summary": "Columbus Crew on eliminating Inter Miami CF, Messi The Columbus Dispatch"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#23",
      "title": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination - World Soccer Talk",
      "published": "2026-11-28T13:48:08+00:00",
      "summary": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination World Soccer Talk"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs - Diario AS",
+     "published": "2026-11-28T13:17:47+00:00",
+     "summary": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs Diario AS"
     }
    ]
   },

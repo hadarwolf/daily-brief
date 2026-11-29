@@ -35,12 +35,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
      "published": "2026-11-27T12:05:01+00:00",
      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants."
-    },
-    {
-     "ref": "ars_technica#3",
-     "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-     "published": "2026-11-27T11:30:04+00:00",
-     "summary": "We polled the Ars staff about their favorite pickups this year; here's the list."
     }
    ]
   },
@@ -100,49 +94,55 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Attention Kmart shoppers – music played over the store PA",
      "published": "2026-11-29T02:24:23+00:00",
-     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 311 # Comments: 79"
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 323 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "PocketBase has moved off GitHub",
-     "published": "2026-11-28T22:12:15+00:00",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 332 # Comments: 144"
+     "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+     "published": "2026-11-29T01:14:32+00:00",
+     "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 159 # Comments: 56"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "The importance of understanding what the fuck is going on",
-     "published": "2026-11-28T21:41:36+00:00",
-     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 411 # Comments: 281"
+     "title": "PocketBase has moved off GitHub",
+     "published": "2026-11-28T22:12:15+00:00",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 341 # Comments: 155"
     },
     {
      "ref": "hn_frontpage#3",
+     "title": "The importance of understanding what the fuck is going on",
+     "published": "2026-11-28T21:41:36+00:00",
+     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 433 # Comments: 302"
+    },
+    {
+     "ref": "hn_frontpage#4",
      "title": "Show HN: I made a tiny live replica of SFO",
      "published": "2026-11-28T20:19:37+00:00",
      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun explor"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#5",
      "title": "Gmail \"Send as\" ends January 2027",
      "published": "2026-11-28T20:07:37+00:00",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 444 # Comments: 239"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "Computer Disease (2020)",
-     "published": "2026-11-28T17:12:25+00:00",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 240 # Comments: 96"
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 458 # Comments: 247"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Silently degrading the model's capabilities is sabotage",
-     "published": "2026-11-28T15:55:54+00:00",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 851 # Comments: 347"
+     "title": "Computer Disease (2020)",
+     "published": "2026-11-28T17:12:25+00:00",
+     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 243 # Comments: 97"
     },
     {
      "ref": "hn_frontpage#7",
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "published": "2026-11-28T15:55:54+00:00",
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 863 # Comments: 352"
+    },
+    {
+     "ref": "hn_frontpage#8",
      "title": "Audible removes download option for purchased audiobooks",
      "published": "2026-11-28T11:51:27+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1342 # Comments: 500"
+     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1355 # Comments: 509"
     }
    ]
   },

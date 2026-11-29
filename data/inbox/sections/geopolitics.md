@@ -18,152 +18,152 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "2026 World Cup venue map - AP News",
+     "published": "2026-11-29T11:37:58+00:00",
+     "summary": "2026 World Cup venue map AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "New York City - AP News",
+     "published": "2026-11-29T11:37:56+00:00",
+     "summary": "New York City AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Women’s sports - AP News",
+     "published": "2026-11-29T11:37:54+00:00",
+     "summary": "Women’s sports AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "The main issues driving Spain’s election and why they matter for Europe - AP News",
+     "published": "2026-11-29T11:29:46+00:00",
+     "summary": "The main issues driving Spain’s election and why they matter for Europe AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-11-29T11:27:28+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "College sports - AP News",
+     "published": "2026-11-29T11:17:23+00:00",
+     "summary": "College sports AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "AP News Search - AP News",
+     "published": "2026-11-29T11:12:49+00:00",
+     "summary": "AP News Search AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "ANDREW GILLIS - AP News",
+     "published": "2026-11-29T11:09:49+00:00",
+     "summary": "ANDREW GILLIS AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-11-29T11:05:39+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "My Fan Picks - AP News",
+     "published": "2026-11-29T11:03:59+00:00",
+     "summary": "My Fan Picks AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "South America - AP News",
+     "published": "2026-11-29T11:03:56+00:00",
+     "summary": "South America AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Rugby - AP News",
+     "published": "2026-11-29T11:02:37+00:00",
+     "summary": "Rugby AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "MLB | Latest News, Stats, and Scores - AP News",
+     "published": "2026-11-29T11:02:36+00:00",
+     "summary": "MLB | Latest News, Stats, and Scores AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "Crime - AP News",
+     "published": "2026-11-29T11:02:36+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#14",
+     "title": "Minnesota - AP News",
+     "published": "2026-11-29T11:02:35+00:00",
+     "summary": "Minnesota AP News"
+    },
+    {
+     "ref": "ap_world#15",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-11-29T11:02:34+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "China - AP News",
+     "published": "2026-11-29T10:58:18+00:00",
+     "summary": "China AP News"
+    },
+    {
+     "ref": "ap_world#17",
+     "title": "Central America - AP News",
+     "published": "2026-11-29T10:58:16+00:00",
+     "summary": "Central America AP News"
+    },
+    {
+     "ref": "ap_world#18",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2026-11-29T10:58:15+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#19",
      "title": "Texas - AP News",
      "published": "2026-11-29T10:54:45+00:00",
      "summary": "Texas AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#20",
      "title": "TIM REYNOLDS - AP News",
      "published": "2026-11-29T10:50:25+00:00",
      "summary": "TIM REYNOLDS AP News"
     },
     {
-     "ref": "ap_world#2",
-     "title": "2026 World Cup venue map - AP News",
-     "published": "2026-11-29T10:39:21+00:00",
-     "summary": "2026 World Cup venue map AP News"
-    },
-    {
-     "ref": "ap_world#3",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-11-29T10:39:20+00:00",
-     "summary": "College football | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#4",
-     "title": "Women’s sports - AP News",
-     "published": "2026-11-29T10:39:17+00:00",
-     "summary": "Women’s sports AP News"
-    },
-    {
-     "ref": "ap_world#5",
-     "title": "New York City - AP News",
-     "published": "2026-11-29T10:39:17+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#6",
-     "title": "AP News Search - AP News",
-     "published": "2026-11-29T10:20:42+00:00",
-     "summary": "AP News Search AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "College sports - AP News",
-     "published": "2026-11-29T10:17:57+00:00",
-     "summary": "College sports AP News"
-    },
-    {
-     "ref": "ap_world#8",
-     "title": "JOE REEDY - AP News",
-     "published": "2026-11-29T10:10:48+00:00",
-     "summary": "JOE REEDY AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "ANDREW GILLIS - AP News",
-     "published": "2026-11-29T10:10:47+00:00",
-     "summary": "ANDREW GILLIS AP News"
-    },
-    {
-     "ref": "ap_world#10",
-     "title": "My Fan Picks - AP News",
-     "published": "2026-11-29T10:04:30+00:00",
-     "summary": "My Fan Picks AP News"
-    },
-    {
-     "ref": "ap_world#11",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-11-29T10:04:30+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
-    },
-    {
-     "ref": "ap_world#12",
-     "title": "South America - AP News",
-     "published": "2026-11-29T10:04:28+00:00",
-     "summary": "South America AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "Polls open in Spain for an election dominated by housing issues and potential far-right gains - AP News",
-     "published": "2026-11-29T10:03:00+00:00",
-     "summary": "Polls open in Spain for an election dominated by housing issues and potential far-right gains AP News"
-    },
-    {
-     "ref": "ap_world#14",
-     "title": "Rugby - AP News",
-     "published": "2026-11-29T10:00:34+00:00",
-     "summary": "Rugby AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "Crime - AP News",
-     "published": "2026-11-29T10:00:34+00:00",
-     "summary": "Crime AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "MLB | Latest News, Stats, and Scores - AP News",
-     "published": "2026-11-29T10:00:33+00:00",
-     "summary": "MLB | Latest News, Stats, and Scores AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Minnesota - AP News",
-     "published": "2026-11-29T10:00:32+00:00",
-     "summary": "Minnesota AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-11-29T10:00:31+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Europe News | Breaking European News Today - AP News",
-     "published": "2026-11-29T09:58:29+00:00",
-     "summary": "Europe News | Breaking European News Today AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Central America - AP News",
-     "published": "2026-11-29T09:58:27+00:00",
-     "summary": "Central America AP News"
-    },
-    {
      "ref": "ap_world#21",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-11-29T09:58:26+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
+     "title": "Golf - AP News",
+     "published": "2026-11-29T10:50:24+00:00",
+     "summary": "Golf AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Soccer - AP News",
-     "published": "2026-11-29T09:47:40+00:00",
-     "summary": "Soccer AP News"
+     "title": "Cricket - AP News",
+     "published": "2026-11-29T10:41:01+00:00",
+     "summary": "Cricket AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Cricket - AP News",
-     "published": "2026-11-29T09:41:27+00:00",
-     "summary": "Cricket AP News"
+     "title": "Soccer - AP News",
+     "published": "2026-11-29T10:24:05+00:00",
+     "summary": "Soccer AP News"
     },
     {
      "ref": "ap_world#24",
      "title": "Latest news - AP News",
-     "published": "2026-11-29T09:24:30+00:00",
+     "published": "2026-11-29T10:21:41+00:00",
      "summary": "Latest news AP News"
     }
    ]
@@ -384,15 +384,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
-     "published": "2026-11-29T10:44:12+00:00",
-     "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters"
+     "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' - Reuters",
+     "published": "2026-11-29T11:05:42+00:00",
+     "summary": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response' Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa evacuation - Reuters",
-     "published": "2026-11-29T09:53:10+00:00",
-     "summary": "Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa evacuation Reuters"
+     "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+     "published": "2026-11-29T10:44:12+00:00",
+     "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters"
     },
     {
      "ref": "reuters_world#2",
