@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-29",
+  "questions": [
+    {
+      "id": "q1-israeli-politics-rotation",
+      "section": "israeli_politics",
+      "story_id": "netanyahu-eisenkot-rotation-offer",
+      "answer_index": 2,
+      "en": {
+        "question": "What did Netanyahu propose in his unity-government offer to Gadi Eisenkot?",
+        "options": [
+          "That new elections be held within 30 days instead of forming a government",
+          "That Eisenkot and Netanyahu co-sign a permanent power-sharing constitution",
+          "That Eisenkot serve as prime minister first, with Netanyahu as \"alternate prime minister\" at the start of the term",
+          "That Netanyahu remain prime minister while giving Eisenkot's party several ministries"
+        ],
+        "explanation": "Netanyahu offered to let Eisenkot be prime minister first in a rotation, while he himself would serve as alternate prime minister at the start of the term."
+      },
+      "he": {
+        "question": "מה נתניהו הציע בהצעת ממשלת האחדות שלו לגדי איזנקוט?",
+        "options": [
+          "שיתקיימו בחירות חדשות בתוך 30 יום במקום הקמת ממשלה",
+          "שאיזנקוט ונתניהו יחתמו במשותף על חוקה קבועה לחלוקת סמכויות",
+          "שאיזנקוט יכהן ראשון כראש ממשלה, בעוד נתניהו יכהן כראש ממשלה חליפי בתחילת הקדנציה",
+          "שנתניהו יישאר ראש הממשלה בעוד מפלגתו של איזנקוט תקבל כמה תיקי שרים"
+        ],
+        "explanation": "נתניהו הציע לאיזנקוט לכהן ראשון כראש ממשלה ברוטציה, בעוד הוא עצמו יכהן כראש ממשלה חליפי בתחילת הקדנציה."
+      }
+    },
+    {
+      "id": "q2-business-operational-risk",
+      "section": "business",
+      "story_id": "citigroup-booking-error-operational-risk",
+      "answer_index": 3,
+      "en": {
+        "question": "What kind of problem does Citigroup's $35 billion issue at its London trading hub represent?",
+        "options": [
+          "A loss from a bet that interest rates would fall",
+          "A cyberattack in which hackers stole customer deposits",
+          "A default by a major corporate borrower on a loan",
+          "An operational/bookkeeping failure, where the bank's own records didn't match reality, not a bad market bet"
+        ],
+        "explanation": "The story explains this as operational risk — a failure in the bank's own processes and record-keeping — rather than market risk from a deliberate trading bet."
+      },
+      "he": {
+        "question": "איזה סוג בעיה מייצגת התקלה של 35 מיליארד דולר בסיטיגרופ במוקד המסחר שלה בלונדון?",
+        "options": [
+          "הפסד מהימור שהריבית תרד",
+          "מתקפת סייבר שבה האקרים גנבו פיקדונות לקוחות",
+          "חדלות פירעון של לווה תאגידי גדול על הלוואה",
+          "כשל תפעולי/הנהלת חשבונות, שבו הרישומים הפנימיים של הבנק לא תאמו למציאות, ולא הימור שוק כושל"
+        ],
+        "explanation": "הכתבה מסבירה זאת כסיכון תפעולי - כשל בתהליכים וברישומים הפנימיים של הבנק - ולא כסיכון שוק מהימור מסחר מכוון."
+      }
+    },
+    {
+      "id": "q3-tech-model-files-untrusted",
+      "section": "tech",
+      "story_id": "gguf-malware-huggingface",
+      "answer_index": 0,
+      "en": {
+        "question": "What's the main lesson from the discovery of malware hidden in GGUF-format AI models on Hugging Face?",
+        "options": [
+          "Downloaded AI model files should be treated as untrusted, the same way downloaded code is treated",
+          "The GGUF format can never contain anything beyond raw numerical weights",
+          "Hugging Face has banned all public uploads of AI models as a result",
+          "Only models requiring a paid license were affected by the malware"
+        ],
+        "explanation": "The story's core point is that model files can carry metadata that gets executed, so they deserve the same scrutiny as any other untrusted downloaded code."
+      },
+      "he": {
+        "question": "מה הלקח המרכזי מגילוי קוד זדוני חבוי במודלי AI בפורמט GGUF בהאגינג פייס?",
+        "options": [
+          "קבצי מודל AI מורדים צריכים להיחשב לא בטוחים, בדיוק כמו קוד מורד",
+          "פורמט GGUF לעולם לא יכול להכיל שום דבר מעבר למשקולות מספריות גולמיות",
+          "האגינג פייס אסרה כעת על כל העלאה ציבורית של מודלי AI",
+          "רק מודלים שדרשו רישיון בתשלום הושפעו מהקוד הזדוני"
+        ],
+        "explanation": "הנקודה המרכזית בכתבה היא שקובצי מודל יכולים לשאת מטא-דאטה שמתבצעת, ולכן הם ראויים לאותה בדיקה קפדנית כמו כל קוד מורד לא מאומת אחר."
+      }
+    }
+  ]
+}

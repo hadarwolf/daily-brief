@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-11-29",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-11-29T04:07:05+00:00",
+  "stories": [
+    {
+      "id": "citigroup-booking-error-operational-risk",
+      "kind": "analysis",
+      "en": {
+        "headline": "Citigroup's $35 billion bookkeeping error is a lesson in operational risk, not market risk",
+        "scroll": "A $35 billion mis-booking at Citigroup's London trading hub is forcing out senior executives — a reminder that at a bank, how a trade is recorded can be as dangerous as the trade itself.",
+        "coffee": "Citigroup is reshuffling its senior ranks in London after what's being described as a $35 billion bookkeeping error at its trading hub there, with a top risk officer brought in to oversee the cleanup. The exact trades involved matter less than the category of problem: this looks like operational risk — the danger that a bank's own processes, systems or record-keeping fail — rather than market risk, the danger that prices move against a position the bank intentionally holds.\n\nThe distinction matters because banks are built, and regulated, around managing market risk: they hedge it, model it, and hold capital against it. Operational risk is harder to price and harder to catch, because a figure can sit wrong in a ledger for a long time without anyone noticing, until a reconciliation or an audit exposes the gap between what the bank's systems say it holds and what is actually true. A $35 billion discrepancy, even if it turns out to be a gross notional figure rather than a loss, is large enough to force a bank to ask hard questions about who was checking the numbers and why it took this long to find out.\n\nThe management shake-up that follows is as much the story as the error itself: departures at a London trading hub signal that Citigroup's leadership views this as a control failure serious enough to require accountability at senior level, not just a technical fix.",
+        "deep": "## Background\n\nBanks run on two very different kinds of risk. Market risk is the risk a bank takes on deliberately: it holds positions in bonds, currencies or derivatives, and if prices move the wrong way, it loses money. Operational risk is different — it is the risk that the bank's own machinery, from trade-booking software to the people entering numbers into it, makes a mistake that has nothing to do with whether a market view was right or wrong. Since the 2008 financial crisis and a string of trading scandals at major banks through the 2010s, regulators have pushed banks to hold capital against operational risk too, and to build layers of reconciliation — repeated checks that what a bank's books say matches reality — specifically to catch these errors before they compound.\n\n## The story\n\nCitigroup is now dealing with exactly this kind of failure: a reported $35 billion bookkeeping discrepancy traced to its London trading hub, serious enough that several London-based executives are leaving and a senior risk official has been put in charge of the cleanup. The details of what exactly was mis-recorded have not been fully disclosed, and a headline figure like $35 billion more plausibly refers to a notional or gross exposure that was recorded incorrectly rather than an actual loss of that size — but even as a notional error, it points to a serious gap in the chain of controls that is supposed to keep a bank's internal picture of its own risk accurate in real time.\n\nWhat makes an error like this dangerous isn't just the number itself. A bank manages its overall risk — how much it can lend, how much capital it needs to hold, how exposed it is to any single market move — based on what its books say its positions are. If the books are wrong, every decision built on top of them, from how much the trading desk is allowed to risk tomorrow to what the bank reports to regulators, is being made on a flawed foundation. That is why a bookkeeping snafu, unglamorous as it sounds, can be treated with the same seriousness as a bad trading bet: it corrupts the information the rest of the risk-management system depends on.\n\n## Second-order effects\n\nFor Citigroup specifically, the personnel changes signal to regulators and investors that the bank is treating this as a governance failure rather than a one-off glitch — the kind of response that can limit regulatory penalties, since supervisors generally weigh how seriously a bank responds to a control breakdown when deciding on fines or additional oversight. For the wider banking sector, incidents like this feed a recurring argument among regulators that the enormous complexity of modern trading operations — spanning multiple systems, currencies, and legal entities across time zones — creates operational risk that is just as capable of surprising a bank as a bad market call, and that stress tests focused purely on market and credit risk can miss it entirely.\n\nFor Citigroup's reputation, a London-specific failure also revives longstanding questions about the bank's internal controls: Citigroup has paid large regulatory fines in the past specifically over deficient risk-management infrastructure, so a fresh episode in the same category draws more scrutiny than it would at a bank without that history.\n\n## What to watch next\n\nWhether Citigroup discloses whether the $35 billion figure represents an actual financial loss or purely a mis-recorded notional exposure, and whether UK or US regulators open their own formal inquiry into the bank's booking controls as a result."
+      },
+      "he": {
+        "headline": "התקלה בהנהלת החשבונות של סיטיגרופ ב-35 מיליארד דולר: שיעור בסיכון תפעולי, לא בסיכון שוק",
+        "scroll": "רישום שגוי של 35 מיליארד דולר במוקד המסחר של סיטיגרופ בלונדון מוביל להדחת בכירים - תזכורת לכך שבבנק, איך שעוסקה נרשמת יכולה להיות מסוכנת בדיוק כמו העוסקה עצמה.",
+        "coffee": "סיטיגרופ מבצעת רה-ארגון בשורה הבכירה שלה בלונדון בעקבות מה שמתואר כטעות רישום של 35 מיליארד דולר במוקד המסחר שלה בעיר, עם קצין סיכונים בכיר שמונה כדי לפקח על הטיפול בפרשה. העוסקות המדויקות שהיו מעורבות חשובות פחות מסוג הבעיה: זה נראה כמו סיכון תפעולי - הסיכון שהתהליכים, המערכות או הנהלת החשבונות של הבנק עצמו ייכשלו - ולא סיכון שוק, הסיכון שהמחירים יזוזו לרעת עמדה שהבנק מחזיק בה במכוון.\n\nההבחנה הזו חשובה כי בנקים נבנים, ומפוקחים, סביב ניהול סיכון שוק: הם מגדרים אותו, ממדלים אותו ומחזיקים הון מולו. סיכון תפעולי קשה יותר לתמחר וקשה יותר לתפוס, כי נתון יכול לשכב שגוי בספרים לאורך זמן בלי שמישהו ישים לב, עד שהתאמה חשבונאית (reconciliation) או ביקורת חושפת את הפער בין מה שהמערכות של הבנק אומרות שהוא מחזיק לבין מה שבאמת נכון. פער של 35 מיליארד דולר, אפילו אם יתברר שהוא נתון נוציונלי (gross notional) ולא הפסד בפועל, גדול מספיק כדי להכריח בנק לשאול שאלות קשות על מי בדק את המספרים ולמה לקח כל כך הרבה זמן לגלות את זה.\n\nרה-הארגון ההנהלתי שמגיע בעקבות זאת הוא חלק מהסיפור בדיוק כמו הטעות עצמה: עזיבות במוקד מסחר בלונדון מסמנות שהנהלת סיטיגרופ רואה בזה כשל בקרה חמור מספיק שמחייב אחריותיות בדרג בכיר, ולא רק תיקון טכני.",
+        "deep": "## רקע\n\nבנקים פועלים על שני סוגים שונים מאוד של סיכון. סיכון שוק הוא סיכון שבנק נוטל במכוון: הוא מחזיק עמדות באג\"ח, במטבעות או בנגזרים, ואם המחירים זזים בכיוון הלא נכון, הוא מפסיד כסף. סיכון תפעולי הוא שונה - זה הסיכון שהמכונה הפנימית של הבנק עצמו, מתוכנת רישום עסקאות ועד האנשים שמזינים לתוכה מספרים, עושה טעות שאין לה שום קשר לשאלה אם תחזית שוק הייתה נכונה או שגויה. מאז המשבר הפיננסי של 2008 ושרשרת שערוריות מסחר בבנקים גדולים במהלך שנות העשרים, רגולטורים דחפו בנקים להחזיק הון גם מול סיכון תפעולי, ולבנות שכבות של התאמה חשבונאית - בדיקות חזרתיות שמה שהספרים של הבנק אומרים תואם למציאות - ספציפית כדי לתפוס את הטעויות הללו לפני שהן מצטברות.\n\n## הסיפור\n\nסיטיגרופ מתמודדת כעת עם כשל מהסוג הזה בדיוק: פער הנהלת חשבונות מדווח של 35 מיליארד דולר שמקורו במוקד המסחר שלה בלונדון, חמור מספיק שכמה בכירים הממוקמים בלונדון עוזבים וקצין סיכונים בכיר הופקד על הטיפול בפרשה. הפרטים המדויקים של מה שנרשם שגוי לא נחשפו במלואם, ומספר כותרת כמו 35 מיליארד דולר כנראה מתייחס לחשיפה נוציונלית או גולמית שנרשמה שגוי ולא להפסד בגודל הזה - אבל אפילו כטעות נוציונלית, זה מעיד על פער חמור בשרשרת הבקרות שנועדה לשמר את התמונה הפנימית של הבנק על הסיכון שלו עצמו מדויקת בזמן אמת.\n\nמה שהופך טעות כזו למסוכנת הוא לא רק המספר עצמו. בנק מנהל את הסיכון הכולל שלו - כמה הוא יכול להלוות, כמה הון הוא צריך להחזיק, כמה הוא חשוף לכל תזוזת שוק בודדת - על בסיס מה שהספרים שלו אומרים שהעמדות שלו. אם הספרים שגויים, כל החלטה שנבנית על גביהם, מכמה סיכון שולחן המסחר מורשה לקחת מחר ועד מה שהבנק מדווח לרגולטורים, מתבססת על יסוד פגום. זו הסיבה שתקלת הנהלת חשבונות, לא מבריקה כמו שהיא נשמעת, יכולה להיחשב בחומרה כמו הימור מסחר כושל: היא משחיתה את המידע שעליו תלויה שארית מערכת ניהול הסיכונים.\n\n## אפקטים מסדר שני\n\nעבור סיטיגרופ ספציפית, השינויים בכוח האדם מסמנים לרגולטורים ולמשקיעים שהבנק מתייחס לזה ככשל ממשל תאגידי ולא כתקלה חד-פעמית - סוג התגובה שיכול להגביל עונשים רגולטוריים, שכן מפקחים בדרך כלל שוקלים כמה בכובד ראש בנק מגיב לקריסת בקרה כשהם מחליטים על קנסות או פיקוח נוסף. עבור ענף הבנקאות הרחב יותר, מקרים כאלה מזינים טענה חזרתית בין רגולטורים שהמורכבות העצומה של פעולות מסחר מודרניות - הפרושות על פני מערכות מרובות, מטבעות וגופים משפטיים בין אזורי זמן - יוצרת סיכון תפעולי שיכול להפתיע בנק לא פחות מתחזית שוק שגויה, ושמבחני קיצון (stress tests) שמתמקדים רק בסיכון שוק וסיכון אשראי יכולים לפספס אותו לחלוטין.\n\nעבור המוניטין של סיטיגרופ, כשל ספציפי בלונדון גם מחייה שאלות ארוכות טווח על הבקרות הפנימיות של הבנק: סיטיגרופ שילמה בעבר קנסות רגולטוריים גדולים ספציפית על תשתית ניהול סיכונים לקויה, כך שפרשה טרייה באותה קטגוריה מושכת יותר בחינה ממה שהיא הייתה מושכת בבנק בלי ההיסטוריה הזו.\n\n## למה לשים לב בהמשך\n\nהאם סיטיגרופ תחשוף אם המספר של 35 מיליארד דולר מייצג הפסד פיננסי בפועל או רק חשיפה נוציונלית שנרשמה שגוי, והאם רגולטורים בבריטניה או בארצות הברית יפתחו בחקירה פורמלית משל עצמם לבקרות הרישום של הבנק כתוצאה מכך."
+      },
+      "tags": [
+        "citigroup",
+        "operational-risk",
+        "banking",
+        "risk-management"
+      ],
+      "sources": [
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
+          "url": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 3941.2,
+      "prev_close": 3881.27,
+      "change_pct": 1.54,
+      "as_of": "2026-11-27"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7297.4902,
+      "prev_close": 7182.7798,
+      "change_pct": 1.6,
+      "as_of": "2026-11-27"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3118,
+      "prev_close": 3.3783,
+      "change_pct": -1.97,
+      "as_of": "2026-11-27"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 95.44,
+      "prev_close": 94.61,
+      "change_pct": 0.88,
+      "as_of": "2026-11-27"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 59232.8281,
+      "prev_close": 59866.3711,
+      "change_pct": -1.06,
+      "as_of": "2026-11-29"
+    }
+  }
+}
