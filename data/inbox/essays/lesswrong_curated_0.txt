@@ -74,9 +74,7 @@ An economy is more than the sum of its parts. If you established a military dict
 
 Related (overall a useful but incomplete model):
 
-The age of peak democracy is already over. There was a period roughly from the American Revolution till the Spanish Civil War (i.e. 1776 to 1939) when popular revolts were a serious concern because the military technology favored strength in numbers even with amateur fighters. Since the 20th century, tanks and airplanes and rockets—expensive and specialist weaponry—allow even weak states to resist popular revolts (they can still suffer coups from low morale etc). Since the end of this period, democratic power has also declined, with legislatures subordinated to bureaucracies and where a global elite culture increasingly ignores the masses to institute unpopular policies. [Related (paywalled) reading from Ben Landau-Taylor.]
-
-Europe is relatively less democratic (steamrolling the masses with unpopular policies like degrowth, mass immigration, etc. with less resistance than in America) while e.g. Latin America is more democratic, and America is in between. (In Latin America, elections are much more important because of their less complex bureaucracies, while I remember a funny German interview where a bureaucrat was asked for his thoughts... (read more)
+The age of peak democracy is already over. There was a period roughly from the American Revolution till the Spanish Civil War (i.e. 1776 to 1939) when popular revolts were a serious concern because the military technology favored strength in numbers even with amateur fighters. Since the 20th century, tanks and airplanes and rockets—expensive and specialist weaponry—allow even weak states to resist popular revolts (they can still suffer coups from low morale etc). Since the end of this period, democratic power... (read more)
 
 and thus made the masses valuable as potential soldiers. That gave the masses a bargaining chip which led to better economic and political standing.
 
@@ -106,11 +104,7 @@ The prehistoric groups of hunter gatherers conquered the world and had driven to
 
 The agricultural revolution allowed existence of larger social organizations. The kings and emperors devised complicated systems to support an army of professional fighters. The more fertile land was under the control of the king, the more knights will the kingdom... (read more)
 
-This is a timely post. I think the gradual disempowerment thesis over-emphasised economic value as THE way citizens resist being oppressed by governments. Military relevance is definitely another aspect of citizens' bargaining power (and this one has been reasonably well studied by historians over the years — just ask any AI to summarise the research, it goes all the way back to Aristotle.). But I do feel there's a more general analysis worth doing (I've been trying to do this myself this year) into how groups attain and use leverage of various kinds — military power, economic contributions, information asymmetries, ability to coordinate among themselves, etc — depending on the time and place.
-
-Indeed, research into the democratic age (roughly 1750-now) tends to emphasise neither military nor ecomomic factors, but the ability of large enough portions of the citizenry to pose a credible threat (in the form of sabotage, strike, rebellion, etc.) as the bedrock they can use to secure further leverage the government via laws and voting.
-
-This is an extremely important topic imo but it's really only tackled piecemeal by a few economic historians, a few anthropologists, some political scient... (read more)
+This is a timely post. I think the gradual disempowerment thesis over-emphasised economic value as THE way citizens resist being oppressed by governments. Military relevance is definitely another aspect of citizens' bargaining power (and this one has been reasonably well studied by historians over the years — just ask any AI to summarise the research, it goes all the way back to Aristotle.). But I do feel there's a more general analysis worth doing (I've been trying to do this myself this year) into how groups attain and use leverage of various kinds — mil... (read more)
 
 This video/lecture on the possible dynamics of humans negotiating with AI seems somewhat relevant, what do you think of it? The video was made by a political science professor.
 
@@ -146,23 +140,17 @@ To be an extant player is functionally to be a wealthy one relative to others. T
 
 The idea is suave, but I feel it lacks the correlations given therein. In my view, it gives unequal and ill-quantified attention/important to the military and looks at every decision from that lens.
 
-Some classes of people in the past were economically necessary for their labor, but militarily irrelevant and coercible: slaves, serfs. Others didn't do any economic work, but were militarily important: the aristocracy! Living fun lives, partying, traveling, making and enjoying art. Some of them felt a bit of ennui due to not working, but mostly it wasn't a big problem.
-
-The aristocracy argument, if turned on its head, would and should reflect that the military was created to protect the interests of the aristocracy, and that is how it has been since time immemorial, i.e., when there were not many options in terms of employment - like it is in present modern times - the military provided that safe net of steady wages/food. Thus, the centrepiece would be the aristocrats and not the military.
-
-The reason aristocracy gave way to democracy wasn't because of rising productivity of the masses: a slave in a diamond mine can be very productive, but still remain a slave. Rather, it was because fire... (read more)
+Some classes of people in the past were economically necessary for their labor, but militarily irrelevant and coercible: slaves, serfs. Others didn't do any economic work, but were militarily important: the aristocracy! Living fun lives, partying, traveling, making and enjoying art. Some of them felt a bit of ennui due to not working, but mostly it wasn't a big... (read more)
 
 I agree with this 1000x and have made this point many times and as in here, surprisingly many people disagree. I also agree with others that people are ignoring potentiality and focusing on the literality. If you don't have the threat of violence you have very little.
 
-As a corollary, I would say that ironically, I think strong limitations on private ownership of autonomous weapons should be made. Right now US law is structured such that there is no legal limit on say, a humanoid robot with offensive arms capabilities. That seems totally catastrophic from the perspective of future human bargaining power. The development of mass armies of humanoid robots, replacing human violence, seems very dangerous.
+As a corollary, I would say that ironically, I think strong limitations on private ownership of autonomous weapons should be made. Right now US law is structured such that there is no legal limit on say, a humanoid robot with offensive arms capabilities. That seems totally catastrophic from t... (read more)
 
 Military relevance cannot be overlooked but I'm not sure if you can objectively call it more important.
 
 In a decentralized trade economy the most powerful entities are so broadly distributed that they may better be described as economic forces that direct the flow of power. I would therefore conjecture which is more important depends on the state of the world: centralized economies put more weight on militaristic relevance, globalized/trade economies put more weight on economic relevance.
 
-It is of course always important though, U.S. founders understood this and is why the second amendment exists.
-
-I wonder how the future turns out, we may well return to centralized economies where militaristic relevance is indeed much more important
+It is of course always important though, U.S. founders understood this... (read more)
 
 The title and spirit of this post seem like they're probably true in the limit but that does not mean that they hold true for all steps on the way.
 

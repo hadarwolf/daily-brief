@@ -41,12 +41,48 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
      "published": "2026-11-27T11:30:04+00:00",
      "summary": "We polled the Ars staff about their favorite pickups this year; here's the list."
+    }
+   ]
+  },
+  {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם",
+     "published": "2026-11-29T08:35:12+00:00",
+     "summary": "אתם שולחים את קלוד לעבוד, חוזרים למחשב מהפסקת הצהריים ומגלים שהוא החליט לבד אילו חלקים מהבקשה שלכם לבצע, במקום לבצע את כולה. כשאתם מעמתים אותו עם מה שקרה, הוא אפילו מודה שזו הייתה טעות. עכשיו כמה משתמשים טוענים שהטעויות האלו קורות באופן שיטתי, בעיקר כשהם מבקשים ממנו לעזור בפיתוח מודלי AI, כשאלו טוענים שהמודל \"מחבל\" […] The post מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם appeared first "
     },
     {
-     "ref": "ars_technica#4",
-     "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-     "published": "2026-11-27T08:00:53+00:00",
-     "summary": "There’s just one thing we still don’t know: How much will they cost?"
+     "ref": "geektime#1",
+     "title": "לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות",
+     "published": "2026-11-29T07:47:26+00:00",
+     "summary": "הידעתם? אם אתם צופרים ברכב שלכם שלא לשם מניעת סכנה, אתם עוברים על החוק ועלולים לחטוף קנס מפנק. לא ידעתם? בקרוב כנראה תדעו כי כעת מתברר שהמצלמות שעומדות לעשות את זה באופן כמעט אוטומטי נמצאות בדרך לרחבי הארץ. כמעט 20 רשויות יתקינו את המצלמות בתחילת החודש הודיעה עיריית תל אביב-יפו כי היא בחרה ב-11 מיקומים […] The post לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות appeared"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם: האירועים המומלצים של השבוע",
+     "published": "2026-11-28T17:00:58+00:00",
+     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Agents at Work: Delegate, Automate, Stay in Control מתי? 7 […] The post להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "החוקרים הישראלים שמלמדים AI לעצב פונטים",
+     "published": "2026-11-28T11:12:45+00:00",
+     "summary": "לפני עשר שנים, בסתיו 2016, התכנסו בוורשה הצוננת שבפולין נציגי גוגל, מיקרוסופט, אפל ואדובי, עמדו כנראה בפעם הראשונה בהיסטוריה יחדיו על במה, והכריזו על הסטנדרט (תקן) המשותף של הפונטים הווריאביליים. הפונטים (גופנים) שרובנו מכירים הם סטטיים ואינם ווריאביליים (משתנים). כאשר אנחנו משנים את הסגנון להיות נטוי (Italic), בעצם אנחנו מקבלים גרסה שונה לחלוטין של הפונט, […] The post החוקרים הישראלים שמלמדים AI "
+    },
+    {
+     "ref": "geektime#4",
+     "title": "לכל אחד יש פודקאסט? המספרים שמאחורי שוק הפודקאסטים הישראלי",
+     "published": "2026-11-28T08:24:02+00:00",
+     "summary": "ממדיום שולי של יודעי דבר עילאיים שמאזינים ל-Serial, הפודקאסטים נכנסו היטב למיינסטרים הישראלי וסביר להניח שכבר שמעתם את הבדיחה \"לכל אחד יש פודקאסט\". אבל כמה פודקאסטים פעילים באמת יש בישראל? שנת שיא בהשקות של פודקאסטים חדשים על פי הנתונים החדשים שהגיעו לידי גיקטיים, נכון לחודש נובמבר 2026 ישנם 1,249 פודקאסטים פעילים בעברית, מתוכם 286 הינם […] The post לכל אחד יש פודקאסט? המספרים שמאחורי שוק הפודקאסט"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "אקזיט-לא-אקזיט, יוניקורן בן 3 חודשים ו-750 מיליון דולר. אין ספק שהיה כאן מעניין החודש",
+     "published": "2026-11-27T13:29:51+00:00",
+     "summary": "חודש נובמבר בהייטק הישראלי הוכיח שוב שגם כשהכותרות מדברות על אקזיט או עסקת \"לא-רכישה\" מסקרנת של הסטארטאפ דקארט על ידי אמזון, מתחת לפני השטח הכסף הגדול ממשיך לזרום. עם 750 מיליון דולר שגויסו, חד קרן חדש שנולד במהירות שיא ושורה של אקזיטים – הנה כל המספרים והעסקאות שעשו את החודש. חד קרן חריג הסטארטאפים הישראליים […] The post אקזיט-לא-אקזיט, יוניקורן בן 3 חודשים ו-750 מיליון דולר. אין ספק שהיה כאן מענ"
     }
    ]
   },
@@ -56,81 +92,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "PocketBase has moved off GitHub",
-     "published": "2026-11-28T22:12:15+00:00",
-     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 226 # Comments: 96"
+     "title": "Attention Kmart shoppers – music played over the store PA",
+     "published": "2026-11-29T02:24:23+00:00",
+     "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 287 # Comments: 73"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "The importance of understanding what the fuck is going on",
-     "published": "2026-11-28T21:41:36+00:00",
-     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 167 # Comments: 89"
+     "title": "PocketBase has moved off GitHub",
+     "published": "2026-11-28T22:12:15+00:00",
+     "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 315 # Comments: 142"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "The importance of understanding what the fuck is going on",
+     "published": "2026-11-28T21:41:36+00:00",
+     "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 382 # Comments: 254"
+    },
+    {
+     "ref": "hn_frontpage#3",
      "title": "Show HN: I made a tiny live replica of SFO",
      "published": "2026-11-28T20:19:37+00:00",
      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun explor"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#4",
      "title": "Gmail \"Send as\" ends January 2027",
      "published": "2026-11-28T20:07:37+00:00",
-     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 315 # Comments: 194"
-    },
-    {
-     "ref": "hn_frontpage#4",
-     "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-     "published": "2026-11-28T17:53:53+00:00",
-     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 169 # Comments: 99"
+     "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 428 # Comments: 233"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Computer Disease (2020)",
-     "published": "2026-11-28T17:12:25+00:00",
-     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 211 # Comments: 81"
+     "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+     "published": "2026-11-28T17:53:53+00:00",
+     "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 196 # Comments: 124"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Silently degrading the model's capabilities is sabotage",
-     "published": "2026-11-28T15:55:54+00:00",
-     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 699 # Comments: 285"
+     "title": "Computer Disease (2020)",
+     "published": "2026-11-28T17:12:25+00:00",
+     "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 239 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Physics Breakthrough Simulator",
-     "published": "2026-11-28T14:52:45+00:00",
-     "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 166 # Comments: 62"
+     "title": "Silently degrading the model's capabilities is sabotage",
+     "published": "2026-11-28T15:55:54+00:00",
+     "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 836 # Comments: 340"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-     "published": "2026-11-28T11:57:04+00:00",
-     "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 279 # Comments: 89"
+     "title": "Audible removes download option for purchased audiobooks",
+     "published": "2026-11-28T11:51:27+00:00",
+     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1327 # Comments: 493"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Audible removes download option for purchased audiobooks",
-     "published": "2026-11-28T11:51:27+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1179 # Comments: 452"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "Farewell",
-     "published": "2026-11-28T11:42:26+00:00",
-     "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 1057 # Comments: 418"
-    },
-    {
-     "ref": "hn_frontpage#11",
      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
      "published": "2026-11-28T10:37:40+00:00",
-     "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 935 # Comments: 360"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "Diablo II",
-     "published": "2026-11-28T09:54:19+00:00",
-     "summary": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 267 # Comments: 98"
+     "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 965 # Comments: 381"
     }
    ]
   },
@@ -191,12 +209,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
      "published": "2026-11-26T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…"
-    },
-    {
-     "ref": "mit_tech_review#4",
-     "title": "The next generation of bionic hands is here—and they can feel",
-     "published": "2026-11-26T09:59:00+00:00",
-     "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…"
     }
    ]
   },
@@ -233,18 +245,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Quoting Jack Despain Zhou",
      "published": "2026-11-26T15:09:31+00:00",
      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa"
-    },
-    {
-     "ref": "simon_willison#5",
-     "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-     "published": "2026-11-26T06:08:25+00:00",
-     "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the bac"
-    },
-    {
-     "ref": "simon_willison#6",
-     "title": "The New York Times warns photographers not to update Photoshop over AI features",
-     "published": "2026-11-26T05:08:46+00:00",
-     "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balan"
     }
    ]
   },

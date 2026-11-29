@@ -83,18 +83,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-11-28T14:30:00Z",
-     "home": "SC Paderborn",
-     "away": "Schalke",
-     "status": "FINISHED",
-     "score": "8-1"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-11-28T14:30:00Z",
      "home": "1. FC Köln",
      "away": "Elversberg",
      "status": "FINISHED",
      "score": "5-0"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-11-28T14:30:00Z",
+     "home": "SC Paderborn",
+     "away": "Schalke",
+     "status": "FINISHED",
+     "score": "8-1"
     },
     {
      "competition": "Bundesliga",
@@ -109,6 +109,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-11-28T14:30:00Z",
      "home": "HSV",
      "away": "Bayern",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Derby County",
+     "away": "Watford",
      "status": "FINISHED",
      "score": "0-0"
     },
@@ -137,12 +145,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-0"
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-28T15:00:00Z",
+     "home": "Man United",
+     "away": "Brentford",
+     "status": "FINISHED",
+     "score": "0-4"
+    },
+    {
      "competition": "Championship",
      "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Derby County",
-     "away": "Watford",
+     "home": "Wrexham",
+     "away": "Portsmouth",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "1-0"
     },
     {
      "competition": "Championship",
@@ -167,22 +183,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Bolton",
      "status": "FINISHED",
      "score": "2-4"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Man United",
-     "away": "Brentford",
-     "status": "FINISHED",
-     "score": "0-4"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-11-28T15:00:00Z",
-     "home": "Wrexham",
-     "away": "Portsmouth",
-     "status": "FINISHED",
-     "score": "1-0"
     },
     {
      "competition": "Primera Division",
@@ -429,16 +429,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Brighton Hove",
-     "away": "Newcastle",
+     "home": "Crystal Palace",
+     "away": "Hull City",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Crystal Palace",
-     "away": "Hull City",
+     "home": "Brighton Hove",
+     "away": "Newcastle",
      "status": "TIMED",
      "score": null
     },
@@ -597,16 +597,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T21:30:00Z",
-     "home": "Corinthians",
-     "away": "Grêmio",
+     "home": "Internacional",
+     "away": "Bragantino",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-11-29T21:30:00Z",
-     "home": "Internacional",
-     "away": "Bragantino",
+     "home": "Corinthians",
+     "away": "Grêmio",
      "status": "TIMED",
      "score": null
     },
@@ -961,7 +961,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     "home": "Houston Rockets",
     "away": "Philadelphia 76ers",
     "score": "131-93",
-    "status": "4th Qtr"
+    "status": "Final"
    }
   ],
   "games_today": [
@@ -1079,153 +1079,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "'Duran committed to Celtic despite Premier League interest' - gossip",
+     "published": "2026-11-29T08:43:24+00:00",
+     "summary": "Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "Who am I? Plus today's other quizzes",
+     "published": "2026-11-29T07:39:57+00:00",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    },
+    {
+     "ref": "bbc_football#2",
+     "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+     "published": "2026-11-29T06:51:26+00:00",
+     "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants."
+    },
+    {
+     "ref": "bbc_football#3",
+     "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+     "published": "2026-11-29T06:25:57+00:00",
+     "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless."
+    },
+    {
+     "ref": "bbc_football#4",
+     "title": "Derby day arrives as Liverpool find belief again with Iraola",
+     "published": "2026-11-29T06:08:23+00:00",
+     "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day."
+    },
+    {
+     "ref": "bbc_football#5",
+     "title": "How Cardiff are changing Swansea derby narrative",
+     "published": "2026-11-29T05:52:23+00:00",
+     "summary": "Cardiff City used to be the dysfunctional poor relations in south Wales derbies, but they are changing the narrative with their rivals Swansea City."
+    },
+    {
+     "ref": "bbc_football#6",
+     "title": "Will Wilkinson's story lead to a sixth World Cup?",
+     "published": "2026-11-29T04:32:31+00:00",
+     "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#7",
+     "title": "Will Wilkinson's story lead to a sixth World Cup?",
+     "published": "2026-11-29T04:32:31+00:00",
+     "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#8",
      "title": "What Farke is doing right at Leeds United",
      "published": "2026-11-29T00:02:04+00:00",
      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#9",
      "title": "How 'clever' Damsgaard picked apart Man Utd",
      "published": "2026-11-29T00:02:01+00:00",
      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#10",
      "title": "La Liga condemns racist abuse of Williams brothers",
      "published": "2026-11-28T22:30:30+00:00",
      "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga."
     },
     {
-     "ref": "bbc_football#3",
-     "title": "Watch Saturday's Scottish Premiership highlights",
+     "ref": "bbc_football#11",
+     "title": "Watch: Saturday's Scottish Premiership highlights",
      "published": "2026-11-28T22:28:25+00:00",
      "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#12",
      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
      "published": "2026-11-28T21:26:08+00:00",
      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#13",
      "title": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
      "published": "2026-11-28T21:22:00+00:00",
      "summary": "Reaction to Saturday's Premiership matches following a dramatic afternoon."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#14",
      "title": "Pochettino's Man Utd in crisis after Brentford battering",
      "published": "2026-11-28T20:00:15+00:00",
      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#15",
      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
      "published": "2026-11-28T20:00:12+00:00",
      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#16",
      "title": "Ipswich and Villa extend winless runs with draw",
      "published": "2026-11-28T20:00:03+00:00",
      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#17",
      "title": "Lens striker Sima scores five goals in 38 minutes",
      "published": "2026-11-28T19:56:58+00:00",
-     "summary": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1."
+     "summary": "Abdallah Sima becomes the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#18",
      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
      "published": "2026-11-28T19:39:15+00:00",
      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#19",
      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
      "published": "2026-11-28T19:36:59+00:00",
      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?"
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#20",
      "title": "From jeers to European dreams - how Farke transformed Leeds",
      "published": "2026-11-28T18:51:44+00:00",
      "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?"
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#21",
      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
      "published": "2026-11-28T17:49:50+00:00",
      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#22",
      "title": "Lampard credits high-flying Leeds after 3-0 loss",
      "published": "2026-11-28T17:45:10+00:00",
      "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#23",
      "title": "Difficult to be positive after Brentford loss - Pochettino",
      "published": "2026-11-28T17:42:12+00:00",
      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#24",
      "title": "Europe-chasing Leeds can 'dream big' - Farke",
      "published": "2026-11-28T17:23:45+00:00",
      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003."
-    },
-    {
-     "ref": "bbc_football#17",
-     "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-     "published": "2026-11-28T17:04:43+00:00",
-     "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated."
-    },
-    {
-     "ref": "bbc_football#18",
-     "title": "England call up Wubben-Moy for World Cup play-off",
-     "published": "2026-11-28T13:41:04+00:00",
-     "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing."
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "Work in progress but Liverpool find belief again with Iraola",
-     "published": "2026-11-28T12:36:26+00:00",
-     "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day."
-    },
-    {
-     "ref": "bbc_football#20",
-     "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-     "published": "2026-11-28T11:53:00+00:00",
-     "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?"
-    },
-    {
-     "ref": "bbc_football#21",
-     "title": "Ranking the Premier League's ultimate free-kick specialists",
-     "published": "2026-11-28T08:14:24+00:00",
-     "summary": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10."
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "How a football team rebuilt after 19 players died in plane crash",
-     "published": "2026-11-28T06:30:34+00:00",
-     "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Glasner praises 'smart' Igor Jesus after Chelsea win",
-     "published": "2026-11-27T22:47:57+00:00",
-     "summary": "Nottingham Forest head coach Oliver Glasnerpraises the perfomance of striker Igor Thiago impressive 3-2 home win against a struggling Chelsea in the Premier League."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Chelsea must stick together in 'difficult moment' - Alonso",
-     "published": "2026-11-27T22:45:22+00:00",
-     "summary": "Chelsea manager Xabi Alonso's calls for togetherness after his side fall to a third defeat in a row against a Nottingham Forest side that has struggled for form this season in the Premier League."
     }
    ]
   },
@@ -1235,153 +1235,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head - BBC",
+     "published": "2026-11-29T09:43:42+00:00",
+     "summary": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head BBC"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
+     "title": "Columbus knock Messi's Inter Miami out of MLS playoffs · SNA - Sport News Africa",
+     "published": "2026-11-29T09:15:33+00:00",
+     "summary": "Columbus knock Messi's Inter Miami out of MLS playoffs · SNA Sport News Africa"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
+     "title": "Defying Father Time: Inside Lionel Messi’s Extraordinary 2026 Campaign - 365Scores",
+     "published": "2026-11-29T08:17:38+00:00",
+     "summary": "Defying Father Time: Inside Lionel Messi’s Extraordinary 2026 Campaign 365Scores"
+    },
+    {
+     "ref": "gnews_inter_miami#3",
+     "title": "Inter Miami Give Lionel Messi Time After His Return - Football.com",
+     "published": "2026-11-29T04:05:33+00:00",
+     "summary": "Inter Miami Give Lionel Messi Time After His Return Football.com"
+    },
+    {
+     "ref": "gnews_inter_miami#4",
+     "title": "Inter Miami CF 0 - 3 Columbus Crew: Final score, results, recap, box score, stats - Yahoo Sports",
+     "published": "2026-11-29T04:00:10+00:00",
+     "summary": "Inter Miami CF 0 - 3 Columbus Crew: Final score, results, recap, box score, stats Yahoo Sports"
+    },
+    {
+     "ref": "gnews_inter_miami#5",
+     "title": "Columbus Crew vs Inter Miami - beIN SPORTS",
+     "published": "2026-11-29T02:41:43+00:00",
+     "summary": "Columbus Crew vs Inter Miami beIN SPORTS"
+    },
+    {
+     "ref": "gnews_inter_miami#6",
      "title": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF - Forbes",
      "published": "2026-11-29T01:39:32+00:00",
      "summary": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF Forbes"
     },
     {
-     "ref": "gnews_inter_miami#1",
-     "title": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head - BBC",
-     "published": "2026-11-29T00:37:58+00:00",
-     "summary": "Columbus Crew vs Inter Miami: Major League Soccer stats & head-to-head BBC"
+     "ref": "gnews_inter_miami#7",
+     "title": "Columbus Crew 1 - 0 Inter Miami CF: Final score, results, recap, box score, stats - Yahoo Sports",
+     "published": "2026-11-29T01:07:34+00:00",
+     "summary": "Columbus Crew 1 - 0 Inter Miami CF: Final score, results, recap, box score, stats Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#2",
-     "title": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami - NBC4 WCMH-TV",
-     "published": "2026-11-29T00:09:00+00:00",
-     "summary": "What’s next for the Columbus Crew after eliminating Lionel Messi, Inter Miami NBC4 WCMH-TV"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#8",
      "title": "Messi’s defending champion Inter Miami knocked out of MLS Cup playoffs - Soccer America",
      "published": "2026-11-28T22:52:21+00:00",
      "summary": "Messi’s defending champion Inter Miami knocked out of MLS Cup playoffs Soccer America"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#9",
      "title": "Crew Coverage pres. by Medical Mutual | Courtois: ‘Unbelievable’ win over Messi, Inter Miami - Columbus Crew",
      "published": "2026-11-28T22:41:31+00:00",
      "summary": "Crew Coverage pres. by Medical Mutual | Courtois: ‘Unbelievable’ win over Messi, Inter Miami Columbus Crew"
     },
     {
-     "ref": "gnews_inter_miami#5",
-     "title": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph - cwcolumbus.com",
-     "published": "2026-11-28T20:58:23+00:00",
-     "summary": "Crew finish off Miami with stoppage-time goal, advance with 1-0 triumph cwcolumbus.com"
-    },
-    {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#10",
      "title": "Photos: Crew Washes Out Inter Miami 1-0 - Columbus Underground",
      "published": "2026-11-28T19:55:20+00:00",
      "summary": "Photos: Crew Washes Out Inter Miami 1-0 Columbus Underground"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#11",
+     "title": "Lionel Messi and Inter Miami Eliminated by Columbus Crew 1-0 in the 92nd Minute - stupidDOPE",
+     "published": "2026-11-28T18:59:06+00:00",
+     "summary": "Lionel Messi and Inter Miami Eliminated by Columbus Crew 1-0 in the 92nd Minute stupidDOPE"
+    },
+    {
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami could be set for a roster refresh: who could leave - Diario AS",
      "published": "2026-11-28T18:47:51+00:00",
      "summary": "Inter Miami could be set for a roster refresh: who could leave Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#8",
-     "title": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) - massive report",
+     "ref": "gnews_inter_miami#13",
+     "title": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) - Massive Report",
      "published": "2026-11-28T18:37:38+00:00",
-     "summary": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) massive report"
+     "summary": "GALLERY: Columbus Crew vs Inter Miami CF (2026 MLS PLAYOFFS) Massive Report"
     },
     {
-     "ref": "gnews_inter_miami#9",
-     "title": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi - thepress.net",
-     "published": "2026-11-28T18:20:49+00:00",
-     "summary": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi thepress.net"
-    },
-    {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi - CBS Sports",
      "published": "2026-11-28T18:20:00+00:00",
      "summary": "Inter Miami's surprise playoff exit exposes the challenges of building a cohesive team around Lionel Messi CBS Sports"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#15",
      "title": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation - Sports Illustrated",
      "published": "2026-11-28T18:00:00+00:00",
      "summary": "What’s Next for Inter Miami, Lionel Messi After MLS Cup Humiliation Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#12",
-     "title": "Messi's Inter Miami knocked out of MLS Cup playoffs - www.daily-sun.com",
-     "published": "2026-11-28T18:00:00+00:00",
-     "summary": "Messi's Inter Miami knocked out of MLS Cup playoffs www.daily-sun.com"
-    },
-    {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#16",
      "title": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? - World Soccer Talk",
      "published": "2026-11-28T16:30:45+00:00",
      "summary": "Lionel Messi’s 2026 ends with early playoff exit: What does the future hold at Inter Miami? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit - World Soccer Talk",
      "published": "2026-11-28T15:23:20+00:00",
      "summary": "Lionel Messi’s Inter Miami set for rebuild as coach confirms roster changes after early MLS playoff exit World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#18",
      "title": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? - Sports Illustrated",
      "published": "2026-11-28T15:00:02+00:00",
      "summary": "When Is Lionel Messi’s Next Game After Inter Miami’s Shock MLS Cup Playoffs Exit? Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#16",
-     "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - Spectrum News",
-     "published": "2026-11-28T14:44:00+00:00",
-     "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez Spectrum News"
+     "ref": "gnews_inter_miami#19",
+     "title": "‘Failure is a very strong word’ – Lionel Messi’s Inter Miami eliminated from MLS playoffs - News.com.au",
+     "published": "2026-11-28T14:56:48+00:00",
+     "summary": "‘Failure is a very strong word’ – Lionel Messi’s Inter Miami eliminated from MLS playoffs News.com.au"
     },
     {
-     "ref": "gnews_inter_miami#17",
-     "title": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup - Decatur Radio",
-     "published": "2026-11-28T14:26:04+00:00",
-     "summary": "Inter Miami lost identity. It cost the team, Lionel Messi a shot at another MLS Cup Decatur Radio"
+     "ref": "gnews_inter_miami#20",
+     "title": "Messi's Inter Miami knocked out of MLS Cup playoffs - Daily Sun",
+     "published": "2026-11-28T14:44:21+00:00",
+     "summary": "Messi's Inter Miami knocked out of MLS Cup playoffs Daily Sun"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#21",
      "title": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" - OneFootball",
      "published": "2026-11-28T13:58:15+00:00",
      "summary": "Kily González analiza la eliminación de Inter Miami: \"Superamos a Columbus, pero no pudimos marcar\" OneFootball"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#22",
+     "title": "Messi's Inter Miami knocked out of MLS play-offs by Columbus Crew - TNT Sports",
+     "published": "2026-11-28T13:52:00+00:00",
+     "summary": "Messi's Inter Miami knocked out of MLS play-offs by Columbus Crew TNT Sports"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
      "title": "Columbus Crew on eliminating Inter Miami CF, Messi - The Columbus Dispatch",
      "published": "2026-11-28T13:48:46+00:00",
      "summary": "Columbus Crew on eliminating Inter Miami CF, Messi The Columbus Dispatch"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#24",
      "title": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination - World Soccer Talk",
      "published": "2026-11-28T13:48:08+00:00",
      "summary": "Kily Gonzalez comes to Lionel Messi’s defense after shotless Game 2 in Inter Miami’s elimination World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs - Diario AS",
-     "published": "2026-11-28T13:17:47+00:00",
-     "summary": "Columbus Crew stun Messi’s Inter Miami with a last-minute winner to eliminate them from the MLS playoffs Diario AS"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "Columbus Crew knock Miami, petulant diva Messi out of MLS playoffs - The Columbus Dispatch",
-     "published": "2026-11-28T12:53:00+00:00",
-     "summary": "Columbus Crew knock Miami, petulant diva Messi out of MLS playoffs The Columbus Dispatch"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity - ESPN",
-     "published": "2026-11-28T12:00:00+00:00",
-     "summary": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity ESPN"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Messi and Inter Miami are eliminated in the first round - blue News",
-     "published": "2026-11-28T11:25:09+00:00",
-     "summary": "Messi and Inter Miami are eliminated in the first round blue News"
     }
    ]
   },
@@ -1391,153 +1391,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Blazers’ Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players - roundtable.io",
+     "published": "2026-11-29T07:09:43+00:00",
+     "summary": "Blazers’ Deni Avdija All-NBA Snub Again? Try Finding 15 Better Players roundtable.io"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "Deni Avdija records near triple-double in Friday's win over Warriors - FantasyPros",
      "published": "2026-11-28T22:26:35+00:00",
      "summary": "Deni Avdija records near triple-double in Friday's win over Warriors FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija records 26/7/7/2 line vs. Warriors - NBC Sports",
      "published": "2026-11-28T19:20:10+00:00",
      "summary": "Deni Avdija records 26/7/7/2 line vs. Warriors NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Highlights From Deni Avdija 26-Point Game - NBA.com",
      "published": "2026-11-28T13:21:05+00:00",
      "summary": "Highlights From Deni Avdija 26-Point Game NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Blazers Top Warriors As Deni Avdija Scores 26 At Moda Center - Yardbarker",
      "published": "2026-11-28T07:56:31+00:00",
      "summary": "Blazers Top Warriors As Deni Avdija Scores 26 At Moda Center Yardbarker"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals - ABC News - Breaking News, Latest News and Videos",
      "published": "2026-11-28T07:18:28+00:00",
      "summary": "Trail Blazers beat the Warriors 116-94 to advance to the NBA Cup quarterfinals ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "ref": "gnews_israeli_nba#5",
-     "title": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State - Ynetnews",
-     "published": "2026-11-28T05:56:19+00:00",
-     "summary": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State Ynetnews"
+     "ref": "gnews_israeli_nba#6",
+     "title": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group - The Daily News | Texas' Oldest Newspaper",
+     "published": "2026-11-28T05:36:08+00:00",
+     "summary": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group The Daily News | Texas' Oldest Newspaper"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Trail Blazers' Deni Avdija: Leads Blazers to victory - CBS Sports",
      "published": "2026-11-28T05:27:14+00:00",
      "summary": "Trail Blazers' Deni Avdija: Leads Blazers to victory CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija News: Leads Blazers to victory - RotoWire",
      "published": "2026-11-28T05:27:14+00:00",
      "summary": "Deni Avdija News: Leads Blazers to victory RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija finishes through contact, 11/27/2026 - Yahoo Sports",
      "published": "2026-11-28T05:12:06+00:00",
      "summary": "Deni Avdija finishes through contact, 11/27/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
-     "title": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group - Reuters",
-     "published": "2026-11-27T22:43:00+00:00",
-     "summary": "Deni Avdija, Blazers best Warriors, finish atop NBA Cup group Reuters"
+     "ref": "gnews_israeli_nba#10",
+     "title": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State - Ynetnews",
+     "published": "2026-11-27T19:56:00+00:00",
+     "summary": "Deni Avdija leads Portland into NBA Cup quarterfinals with dominant win over Golden State Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Trail Blazers vs. Warriors Prediction: Preview, Injury Report, Advantages, X-Factors - Fadeaway World",
      "published": "2026-11-27T17:40:14+00:00",
      "summary": "Trail Blazers vs. Warriors Prediction: Preview, Injury Report, Advantages, X-Factors Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
+     "title": "Deni Avdija Scores 26 Points in Trail Blazers' Win vs Warriors - knup.com",
+     "published": "2026-11-27T08:00:00+00:00",
+     "summary": "Deni Avdija Scores 26 Points in Trail Blazers' Win vs Warriors knup.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#13",
      "title": "5 Potential Destinations For Deni Avdija When He Inevitably Hits Free Agency In 2028 - Fadeaway World",
      "published": "2026-11-27T05:41:02+00:00",
      "summary": "5 Potential Destinations For Deni Avdija When He Inevitably Hits Free Agency In 2028 Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#14",
      "title": "Barkley Questions Wizards Decision to Trade Deni Avdija - Limapagi",
      "published": "2026-11-27T04:32:02+00:00",
      "summary": "Barkley Questions Wizards Decision to Trade Deni Avdija Limapagi"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija's All-NBA play this season has Blazers fans feeling thankful - Hoops Habit",
      "published": "2026-11-26T20:00:00+00:00",
      "summary": "Deni Avdija's All-NBA play this season has Blazers fans feeling thankful Hoops Habit"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#16",
      "title": "Trail Blazers' Deni Avdija: Teases triple-double in win - CBS Sports",
      "published": "2026-11-26T17:36:22+00:00",
      "summary": "Trail Blazers' Deni Avdija: Teases triple-double in win CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija News: Teases triple-double in win - RotoWire",
      "published": "2026-11-26T17:36:22+00:00",
      "summary": "Deni Avdija News: Teases triple-double in win RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#18",
+     "title": "Nets' Ben Saraf: Recalled to NBA - CBS Sports",
+     "published": "2026-11-26T15:47:30+00:00",
+     "summary": "Nets' Ben Saraf: Recalled to NBA CBS Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#19",
      "title": "Trail Blazers’ Deni Avdija Has Priceless Reaction to Shaq’s Hebrew - Yahoo Sports",
      "published": "2026-11-26T15:47:22+00:00",
      "summary": "Trail Blazers’ Deni Avdija Has Priceless Reaction to Shaq’s Hebrew Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#20",
      "title": "Shaquille O’Neal shows off Hebrew skills in talk with Deni Avdija - The Times of Israel",
      "published": "2026-11-26T15:01:00+00:00",
      "summary": "Shaquille O’Neal shows off Hebrew skills in talk with Deni Avdija The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#21",
      "title": "Highlights From Deni Avdija 33-Point Game - NBA.com",
      "published": "2026-11-26T14:39:40+00:00",
      "summary": "Highlights From Deni Avdija 33-Point Game NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#22",
      "title": "NBA Cup Shocker: Charles Barkley Invokes Dražen Petrović While Blasting Wizards Over Deni Avdija’s Portland Explosion - NDTV Sports",
      "published": "2026-11-26T14:36:56+00:00",
      "summary": "NBA Cup Shocker: Charles Barkley Invokes Dražen Petrović While Blasting Wizards Over Deni Avdija’s Portland Explosion NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija Sends Warning to NBA Rivals as Trail Blazers Hand Spurs First Road Loss of the Season - Sportskeeda",
      "published": "2026-11-26T13:39:00+00:00",
      "summary": "Deni Avdija Sends Warning to NBA Rivals as Trail Blazers Hand Spurs First Road Loss of the Season Sportskeeda"
     },
     {
-     "ref": "gnews_israeli_nba#21",
-     "title": "'Baruch Hashem': Shaq Greets Deni Avdija in Hebrew After 33-Point Night - Haaretz",
-     "published": "2026-11-26T10:47:00+00:00",
-     "summary": "'Baruch Hashem': Shaq Greets Deni Avdija in Hebrew After 33-Point Night Haaretz"
-    },
-    {
-     "ref": "gnews_israeli_nba#22",
-     "title": "\"He doesn't have a conscience\" – Charles Barkley compares Deni Avdija to Drazen Petrovic after his game-winner vs. Spurs - Basketball Network",
-     "published": "2026-11-26T10:26:31+00:00",
-     "summary": "\"He doesn't have a conscience\" – Charles Barkley compares Deni Avdija to Drazen Petrovic after his game-winner vs. Spurs Basketball Network"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
-     "title": "Charles Barkley Gushes Over Deni Avdija After Portland Trail Blazers Beat Victor Wembanyama's San Antonio Spurs - NDTV Sports",
-     "published": "2026-11-26T09:36:01+00:00",
-     "summary": "Charles Barkley Gushes Over Deni Avdija After Portland Trail Blazers Beat Victor Wembanyama's San Antonio Spurs NDTV Sports"
-    },
-    {
      "ref": "gnews_israeli_nba#24",
-     "title": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ - Heavy.com",
-     "published": "2026-11-26T09:12:34+00:00",
-     "summary": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ Heavy.com"
+     "title": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ - Yahoo Sports",
+     "published": "2026-11-26T12:12:34+00:00",
+     "summary": "Charles Barkley Deni Avdija Comparison: ‘He reminds me of Dražen Petrović’ Yahoo Sports"
     }
    ]
   }
