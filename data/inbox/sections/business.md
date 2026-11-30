@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "Targa Agrees to Buy Blackstone-Backed Pipeline Operator Kinetik",
+     "title": "Africa’s Eurobond Issuers Face Tougher 2027 Debt Market, Fitch Says",
+     "published": "2026-11-30T11:30:57+00:00",
+     "summary": "Sub-Saharan African nations planning to tap global bond markets in 2027 will face a tougher financing environment than in recent years, Fitch Ratings says, citing rising borrowing costs and the prospect of election-linked turmoil in some countries."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "How South Korea Compares With Other Stock Bubbles",
+     "published": "2026-11-30T11:28:28+00:00",
+     "summary": "South Korea has endured the wildest swings of any stock market this year."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "South Africa Bonds Rally After S&P Restores Investment Grade",
+     "published": "2026-11-30T11:27:46+00:00",
+     "summary": "South Africa’s benchmark government bond yield fell to the lowest level in two weeks after S&P Global Ratings restored the country’s local-currency debt rating to investment grade for the first time since 2017."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms",
+     "published": "2026-11-30T11:22:37+00:00",
+     "summary": "Emerging-market stocks rose for a third day as investors continued to snap up cheaper technology stocks following a selloff earlier this month, while India’s rupee outperformed."
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
      "published": "2026-11-30T11:10:23+00:00",
      "summary": "Targa Resources Corp. is acquiring Kinetik Holdings Inc., a listed pipeline company part-owned by Blackstone Inc., for $13.3 billion to expand in the Permian Basin."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#5",
+     "title": "Chile’s Friendless Peso Leads Traders to Brace for Higher Yields",
+     "published": "2026-11-30T11:00:00+00:00",
+     "summary": "Chilean bond traders are turning bearish on peso debt, betting that the currency near a record low and stubborn price pressures will push nominal yields higher in December."
+    },
+    {
+     "ref": "bloomberg_markets#6",
      "title": "Oil Heads for Its First Monthly Decline Since June",
      "published": "2026-11-30T10:54:22+00:00",
      "summary": "Oil is set for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut. Bloomberg’s Will Kennedy reports. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#7",
      "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
      "published": "2026-11-30T10:48:05+00:00",
      "summary": "Indian equities and the rupee surged Monday, extending their rally this month, driven by inflows related to changes in MSCI Inc’s indexes."
     },
     {
-     "ref": "bloomberg_markets#3",
-     "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+     "ref": "bloomberg_markets#8",
+     "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
      "published": "2026-11-30T10:46:06+00:00",
-     "summary": "The board of Tata Sons Pvt. on Monday approved the plan for listing the company, according to a person familiar with the matter, despite objections from its majority shareholder who has escalated this power struggle atop the $185-billion conglomerate into a legal wrangle."
+     "summary": "The board of Tata Sons Pvt. on Monday approved the plan for listing the company, said a person familiar with the matter, despite objections from its majority shareholder who has escalated this power struggle atop the $185-billion conglomerate into a legal wrangle."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#9",
      "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
      "published": "2026-11-30T10:45:03+00:00",
      "summary": "La derecha española logra una contundente victoria: PP y Vox suman 186 escaños, superan la mayoría absoluta y dejan a Alberto Núñez Feijóo encaminado a formar el próximo gobierno. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#10",
      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
      "published": "2026-11-30T10:15:10+00:00",
      "summary": "The United Arab Emirates agreed to help Japan replenish depleted crude stockpiles and expand its own oil storage capacity in the country, following a similar deal between the Asian nation and Saudi Arabia."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#11",
      "title": "The Tech Comeback Trade Is Roaring Again: Market Analysis",
      "published": "2026-11-30T09:59:57+00:00",
      "summary": "Guy Johnson, Tom Mackenzie and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" For up to the minute market intelligence and insight, click MLIV . (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#12",
      "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
      "published": "2026-11-30T09:46:25+00:00",
      "summary": "Investors should buy US stocks now, according to Morgan Stanley strategists, who see a rally coming because the Federal Reserve isn’t likely to raise interest interest by as much as markets expect."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#13",
      "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
      "published": "2026-11-30T09:13:22+00:00",
      "summary": "India’s 10-year bond yield climbed to a two-week high on growing expectations for the central bank to deliver a bigger-than-expected interest rate increase to tame inflation."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#14",
      "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
      "published": "2026-11-30T09:02:56+00:00",
      "summary": "WHI Holdings Inc. and its backers are downsizing the biggest initial public offering in Japan in a year, a sign of subdued demand for the human resources software developer’s shares."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#15",
      "title": "Louis-Vincent Gave on the New State of US-China Relations",
      "published": "2026-11-30T09:00:07+00:00",
      "summary": "Can policymakers revive the stock market boom?"
     },
     {
-     "ref": "bloomberg_markets#11",
-     "title": "Louis Vincent-Gave on the New State of US-China Relations",
-     "published": "2026-11-30T09:00:00+00:00",
-     "summary": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has repeatedly downplayed Huang's affair with an alleged Chinese intelligence asset. So where do things stand now? Will Nvidia have to"
-    },
-    {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#16",
      "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
      "published": "2026-11-30T08:56:58+00:00",
      "summary": "Shares of Indian gold lenders fell after the country’s central bank stepped up scrutiny of the sector as a sharp decline in bullion prices erodes the value of collateral backing their loans."
     },
     {
-     "ref": "bloomberg_markets#13",
-     "title": "China Halts Real-Time ETF Data That Tracked State Buying",
-     "published": "2026-11-30T08:13:01+00:00",
-     "summary": "China’s Shenzhen Stock Exchange stopped publishing four real-time gauges of exchange-traded fund subscriptions and redemptions, limiting investors’ visibility into intraday fund flows, according to people familiar with the matter."
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Rheinmetall Completes First German-Made F-35 Center Fuselage",
-     "published": "2026-11-30T07:53:19+00:00",
-     "summary": "Rheinmetall AG completed its first center fuselage for an F-35A Lightning II, in a partnership with the US fighter jet’s main contractors that could serve as a blueprint for further collaboration with American firms."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
-     "published": "2026-11-30T06:00:00+00:00",
-     "summary": "African Power Corporation is set to appoint Standard Chartered Plc to arrange a $600 million collateralized-loan obligation backed by infrastructure deals in emerging markets."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Latest Oil Market News and Analysis for Nov. 30",
-     "published": "2026-11-29T23:08:36+00:00",
-     "summary": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut."
-    },
-    {
      "ref": "bloomberg_markets#17",
+     "title": "Copper Heads for Worst Monthly Performance Since 2011",
+     "published": "2026-11-30T04:00:30+00:00",
+     "summary": "Copper headed for its biggest monthly decline since September 2011, posing the strongest challenge yet to a rally that had drawn in investors betting on tighter supplies and booming demand from artificial intelligence."
+    },
+    {
+     "ref": "bloomberg_markets#18",
      "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
      "published": "2026-11-29T22:03:00+00:00",
      "summary": "Stocks rose as artificial intelligence shares clawed back more of November’s losses, with a slate of US labor-market data due this week to help determine whether the rebound can hold."
     },
     {
-     "ref": "bloomberg_markets#18",
+     "ref": "bloomberg_markets#19",
      "title": "Bond Traders Eye Jobs Data for Clues on Fed’s Rate-Hike Path",
      "published": "2026-11-29T20:00:00+00:00",
      "summary": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
-     "published": "2026-11-29T13:00:00+00:00",
-     "summary": "Emerging-market bonds — usually among the biggest losers when stocks wilt — have been an unlikely rock of stability as the AI rout whipsaws global markets."
     }
    ]
   },
@@ -144,66 +144,72 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Nvidia’s Huang heads to Washington facing tough questions",
+     "published": "2026-11-30T11:00:04+00:00",
+     "summary": "Chief executive will be grilled by Congress about alleged affair with Chinese spy and China obtaining company’s advanced AI chips"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
      "published": "2026-11-30T10:58:03+00:00",
      "summary": "Outgoing premier quits as Socialist leader after populist Vox and conservative People’s Party secure parliamentary majority in election"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
      "title": "US tech stocks set to rise at end of bruising month",
      "published": "2026-11-30T10:39:29+00:00",
      "summary": "November has been marked by volatile trading as conviction in AI trade comes under strain"
     },
     {
-     "ref": "ft_home#2",
+     "ref": "ft_home#3",
      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
      "published": "2026-11-30T10:00:03+00:00",
      "summary": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#4",
      "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
      "published": "2026-11-30T09:30:31+00:00",
      "summary": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks"
     },
     {
-     "ref": "ft_home#4",
+     "ref": "ft_home#5",
      "title": "Markets threaten to force hand of policymakers and companies",
      "published": "2026-11-30T08:30:03+00:00",
      "summary": "The just ‘hold it together’ approach risks a disorderly reset in 2027"
     },
     {
-     "ref": "ft_home#5",
+     "ref": "ft_home#6",
      "title": "Saudi Arabia at war",
      "published": "2026-11-30T05:00:18+00:00",
      "summary": "Strikes by Yemen’s Houthis have shaken Mohammed bin Salman’s plans"
     },
     {
-     "ref": "ft_home#6",
+     "ref": "ft_home#7",
      "title": "Time for Warsh to be himself",
      "published": "2026-11-30T05:00:17+00:00",
      "summary": "And end the Fed’s habit of favouring Wall Street over Main Street"
     },
     {
-     "ref": "ft_home#7",
+     "ref": "ft_home#8",
      "title": "Spain’s triumphant far-right ‘man of action’",
      "published": "2026-11-30T04:23:56+00:00",
      "summary": "Santiago Abascal tapped into public anger over immigration to bring the Vox party within reach of government"
     },
     {
-     "ref": "ft_home#8",
+     "ref": "ft_home#9",
      "title": "Why spend retirement worrying about tax?",
      "published": "2026-11-30T04:00:05+00:00",
      "summary": "Relocating to minimise death duties comes with big trade-offs"
     },
     {
-     "ref": "ft_home#9",
+     "ref": "ft_home#10",
      "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
      "published": "2026-11-30T00:14:52+00:00",
      "summary": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU"
     },
     {
-     "ref": "ft_home#10",
+     "ref": "ft_home#11",
      "title": "British official’s consultancy worked with fake C4 supplier",
      "published": "2026-11-29T21:00:03+00:00",
      "summary": "FT investigation found the UK continued to buy explosives after testing detected no RDX, the key chemical ingredient in C4"
@@ -371,144 +377,150 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+     "published": "2026-11-30T11:29:00+00:00",
+     "summary": "Plus, Mr. Huang goes to Washington."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "What Happens to U.S. Economy if AI Boom Goes Bust?",
+     "published": "2026-11-30T11:28:00+00:00",
+     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
      "published": "2026-11-30T10:54:00+00:00",
      "summary": "Plus, conservatives win in Spain’s elections, and we look at the board ties complicating a potential SpaceX-Tesla merger."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#3",
      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
      "published": "2026-11-30T10:30:00+00:00",
      "summary": "Legal firms remain one of the last untapped white-collar areas for PE takeovers."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#4",
      "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
      "published": "2026-11-30T10:30:00+00:00",
      "summary": "Shares in home builders are rallying as a rush into bonds puts downward pressure on mortgage rates."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#5",
      "title": "Euro Could Stay Under Pressure After Spanish Elections",
      "published": "2026-11-30T10:18:00+00:00",
      "summary": "The euro fell to a one week low against the dollar. ING said the euro could stay weak after Spain’s elections, adding it expected to see policies shift toward tax relief, employer incentives and greater labor market flexibility."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#6",
      "title": "Stock Market Today: Tech Stocks Set to Keep Regaining Ground",
      "published": "2026-11-30T10:01:18+00:00",
      "summary": "Talk of multibillion-dollar market stabilization boosts South Korean stocks"
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#7",
      "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
      "published": "2026-11-30T10:00:00+00:00",
      "summary": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#8",
      "title": "U.S. Treasury Yield Could Trade Above 5% in 2027",
      "published": "2026-11-30T09:43:00+00:00",
      "summary": "The 10-year Treasury yield was lower. BNP Paribas expects the 10-year Treasury yield to be above 5% next year and government bond yields in developed countries to be higher than those of this year."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#9",
      "title": "Treasury, Eurozone Bond Yields Trade Mixed",
      "published": "2026-11-30T09:42:00+00:00",
      "summary": "Treasury yields trimmed earlier gains Monday, with long-end yields turning marginally lower."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#10",
      "title": "Gold Headed for Monthly Decline on Dollar, Rate Bets",
      "published": "2026-11-30T09:26:00+00:00",
      "summary": "Gold prices edged higher, but were still headed for a monthly loss of more than 5% as a stronger dollar and expectations of a Fed rate hike in December weighed on bullion."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#11",
      "title": "Spain’s Banks, Property, Data-Center Stocks to Gain From Election Results",
      "published": "2026-11-30T09:01:00+00:00",
      "summary": "Banks, REITs and developers and companies linked to data centers were the main stock-market winners from Spain’s elections."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#12",
      "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
      "published": "2026-11-30T08:41:00+00:00",
      "summary": "Oil prices rose as traders assessed OPEC+’s decision to defer key production discussions until next year, amid growing concerns over a global supply surplus."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#13",
      "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland",
      "published": "2026-11-30T07:50:00+00:00",
      "summary": "The Swiss chemical company also secured a separate deal to sell its adsorbents business to Minerals Technologies for $957 million."
     },
     {
-     "ref": "wsj_markets#12",
-     "title": "ArcelorMittal to Sell Majority Stake in South African Unit to State-Owned IDC",
-     "published": "2026-11-30T07:48:00+00:00",
-     "summary": "The steelmaker said the transaction is intended to strengthen Arcelormittal’s South Africa’s balance sheet and preserve its long-term financial and operational sustainability."
-    },
-    {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Korean Stocks Surge After Multibillion-Dollar Capital Call to Stabilize Markets",
      "published": "2026-11-30T07:38:00+00:00",
      "summary": "South Korea has asked financial institutions to provide capital they pledged to a market stabilization fund created six years ago, underscoring growing concerns over volatility in its stock market."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "Japan Exchange Group Weighing Extension of Stock Trading Hours",
      "published": "2026-11-30T06:01:00+00:00",
      "summary": "JPX Chief Executive Hiromi Yamaji said it is critical to study what issues market participants might face if hours are lengthened."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
      "published": "2026-11-30T02:42:00+00:00",
      "summary": "Asian equities started the week higher, tracking U.S. gains as the tech-stock rebound continued to gather steam."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "Oil Prices Mixed; May Be Buoyed by Supply Concerns",
      "published": "2026-11-30T01:21:00+00:00",
      "summary": "Oil prices were mixed in early Asian trade, but may be buoyed by supply concerns."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage",
      "published": "2026-11-30T00:00:00+00:00",
      "summary": "Many investors distrust earnings forecasts suggesting that stocks are cheap."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
      "published": "2026-11-29T20:27:00+00:00",
      "summary": "The Nvidia selloff could be an early warning of financial trouble ahead."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
      "published": "2026-11-29T20:23:00+00:00",
      "summary": "The securities industry accounts for roughly a quarter of New York City income tax revenue."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "Opinion | Capping Credit-Card Interest Rates Will Hurt the Poor Most",
      "published": "2026-11-29T20:18:00+00:00",
      "summary": "The political push to make borrowing cheaper could make it harder for some people to get credit."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
      "published": "2026-11-29T17:07:00+00:00",
      "summary": "World Liberty’s USD1 stablecoin also briefly traded as low as 94 cents, below its peg to the dollar, before recovering."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
      "published": "2026-11-29T10:30:00+00:00",
      "summary": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
      "published": "2026-11-29T10:30:00+00:00",
      "summary": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do."
@@ -519,9 +531,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 3996.8601,
+   "last": 3987.1499,
    "prev_close": 3941.2,
-   "change_pct": 1.41,
+   "change_pct": 1.17,
    "as_of": "2026-11-30"
   },
   "SP500": {
@@ -533,9 +545,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3032,
+   "last": 3.3097,
    "prev_close": 3.3118,
-   "change_pct": -0.26,
+   "change_pct": -0.06,
    "as_of": "2026-11-30"
   },
   "BRENT": {
@@ -547,9 +559,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 59651.4297,
+   "last": 59543.6914,
    "prev_close": 59959.4844,
-   "change_pct": -0.51,
+   "change_pct": -0.69,
    "as_of": "2026-11-30"
   }
  },

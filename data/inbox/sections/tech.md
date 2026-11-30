@@ -106,91 +106,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "Sudoku's Hidden Rule",
      "published": "2026-11-30T03:49:48+00:00",
-     "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 269 # Comments: 120"
+     "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 282 # Comments: 128"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
      "published": "2026-11-30T00:53:27+00:00",
-     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 208 # Comments: 151"
+     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 215 # Comments: 164"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
      "published": "2026-11-29T23:42:42+00:00",
-     "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 261 # Comments: 234"
+     "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 271 # Comments: 245"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Claude and I found a dwarf planet candidate",
      "published": "2026-11-29T23:39:37+00:00",
-     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 388 # Comments: 151"
+     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 392 # Comments: 152"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Self-hosted software development factory",
      "published": "2026-11-29T23:36:19+00:00",
-     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 201 # Comments: 95"
+     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 206 # Comments: 96"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Post-quantum encryption adoption",
      "published": "2026-11-29T23:31:48+00:00",
-     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 296 # Comments: 152"
+     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 307 # Comments: 159"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Banned from Google?",
      "published": "2026-11-29T23:02:27+00:00",
-     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 620 # Comments: 311"
+     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 634 # Comments: 319"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
      "published": "2026-11-29T19:54:02+00:00",
-     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 466 # Comments: 404"
+     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 476 # Comments: 407"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Why I can't sell you a €1 email inbox",
      "published": "2026-11-29T18:35:02+00:00",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 865 # Comments: 393"
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 874 # Comments: 399"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Underrated reasons to be thankful VI",
      "published": "2026-11-29T18:03:47+00:00",
-     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 195 # Comments: 66"
+     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 198 # Comments: 70"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Nearly 2B credentials exposed in a publicly accessible database",
      "published": "2026-11-29T17:26:09+00:00",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 249 # Comments: 136"
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 254 # Comments: 138"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
      "published": "2026-11-29T17:12:02+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 235 # Comments: 73"
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 236 # Comments: 74"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "If you want failover to work well, use it often",
      "published": "2026-11-29T17:02:54+00:00",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 429 # Comments: 114"
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 438 # Comments: 117"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "Borland's DOS compilers, rebuilt from their own binaries",
      "published": "2026-11-29T12:51:39+00:00",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 237 # Comments: 84"
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 240 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#15",
      "title": "\"This message has been on the screen for almost two hours now.\"",
      "published": "2026-11-28T18:57:47+00:00",
-     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 288 # Comments: 173"
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 290 # Comments: 175"
     }
    ]
   },
@@ -296,21 +296,21 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "The best Cyber Monday deals we’ve found so far",
+     "published": "2026-11-30T11:27:20+00:00",
+     "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
      "published": "2026-11-30T11:15:00+00:00",
      "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty solid sound […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "US county court is now paper-only following cybersecurity incident",
      "published": "2026-11-30T10:35:46+00:00",
      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]"
-    },
-    {
-     "ref": "the_verge#2",
-     "title": "The best Cyber Monday deals we’ve found so far",
-     "published": "2026-11-30T10:05:52+00:00",
-     "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]"
     },
     {
      "ref": "the_verge#3",

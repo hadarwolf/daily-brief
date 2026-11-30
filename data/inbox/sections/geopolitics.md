@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-11-30T11:16:22+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+     "title": "JOSH DUBOW - AP News",
+     "published": "2026-11-30T11:40:36+00:00",
+     "summary": "JOSH DUBOW AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "MLB | Latest News, Stats, and Scores - AP News",
-     "published": "2026-11-30T11:16:22+00:00",
-     "summary": "MLB | Latest News, Stats, and Scores AP News"
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-11-30T11:30:59+00:00",
+     "summary": "College football | Latest News & Updates AP News"
     },
     {
      "ref": "ap_world#2",
+     "title": "Women’s sports - AP News",
+     "published": "2026-11-30T11:24:39+00:00",
+     "summary": "Women’s sports AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Middle East News | Latest News From The Middle East Today - AP News",
+     "published": "2026-11-30T11:24:37+00:00",
+     "summary": "Middle East News | Latest News From The Middle East Today AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Spain - AP News",
+     "published": "2026-11-30T11:24:36+00:00",
+     "summary": "Spain AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "2026 World Cup venue map - AP News",
+     "published": "2026-11-30T11:22:24+00:00",
+     "summary": "2026 World Cup venue map AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "South Asia - AP News",
+     "published": "2026-11-30T11:22:24+00:00",
+     "summary": "South Asia AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "College sports - AP News",
+     "published": "2026-11-30T11:22:23+00:00",
+     "summary": "College sports AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "MLB | Latest News, Stats, and Scores - AP News",
+     "published": "2026-11-30T11:20:31+00:00",
+     "summary": "MLB | Latest News, Stats, and Scores AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Spain’s far right will play kingmaker to Alberto Núñez Feijóo. The only question is the price - AP News",
+     "published": "2026-11-30T11:20:00+00:00",
+     "summary": "Spain’s far right will play kingmaker to Alberto Núñez Feijóo. The only question is the price AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-11-30T11:12:51+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#11",
      "title": "Ava DuVernay on the battle over birthright citizenship and her new documentary, ‘The 14th’ - AP News",
      "published": "2026-11-30T11:06:00+00:00",
      "summary": "Ava DuVernay on the battle over birthright citizenship and her new documentary, ‘The 14th’ AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#12",
+     "title": "UNESCO: Hungarian potters preserve in clay a legacy passed through generations - AP News",
+     "published": "2026-11-30T11:05:00+00:00",
+     "summary": "UNESCO: Hungarian potters preserve in clay a legacy passed through generations AP News"
+    },
+    {
+     "ref": "ap_world#13",
      "title": "Rugby - AP News",
      "published": "2026-11-30T11:04:25+00:00",
      "summary": "Rugby AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#14",
      "title": "JOE REEDY - AP News",
      "published": "2026-11-30T11:04:25+00:00",
      "summary": "JOE REEDY AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "ANDREW GILLIS - AP News",
-     "published": "2026-11-30T11:04:24+00:00",
-     "summary": "ANDREW GILLIS AP News"
-    },
-    {
-     "ref": "ap_world#7",
+     "ref": "ap_world#15",
      "title": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss - AP News",
      "published": "2026-11-30T11:04:00+00:00",
      "summary": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#16",
+     "title": "AP News Search - AP News",
+     "published": "2026-11-30T11:02:22+00:00",
+     "summary": "AP News Search AP News"
+    },
+    {
+     "ref": "ap_world#17",
      "title": "AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more - AP News",
      "published": "2026-11-30T11:00:00+00:00",
      "summary": "AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#18",
      "title": "MLB is expected to lock out its players while they fight over a salary cap. Here's what to know - AP News",
      "published": "2026-11-30T11:00:00+00:00",
      "summary": "MLB is expected to lock out its players while they fight over a salary cap. Here's what to know AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#19",
      "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
      "published": "2026-11-30T10:56:40+00:00",
      "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#20",
      "title": "Latin American News | Latest Latin American News - AP News",
      "published": "2026-11-30T10:56:36+00:00",
      "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#21",
      "title": "Texas - AP News",
      "published": "2026-11-30T10:52:34+00:00",
      "summary": "Texas AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#22",
      "title": "Europe News | Breaking European News Today - AP News",
      "published": "2026-11-30T10:52:32+00:00",
      "summary": "Europe News | Breaking European News Today AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#23",
      "title": "College Football Full FBS Schedule - AP News",
      "published": "2026-11-30T10:52:31+00:00",
      "summary": "College Football Full FBS Schedule AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#24",
      "title": "War and unrest - AP News",
      "published": "2026-11-30T10:50:30+00:00",
      "summary": "War and unrest AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Soccer - AP News",
-     "published": "2026-11-30T10:50:28+00:00",
-     "summary": "Soccer AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "TIM REYNOLDS - AP News",
-     "published": "2026-11-30T10:49:36+00:00",
-     "summary": "TIM REYNOLDS AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "2026 World Cup schedule and results - AP News",
-     "published": "2026-11-30T10:49:35+00:00",
-     "summary": "2026 World Cup schedule and results AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "JOSH DUBOW - AP News",
-     "published": "2026-11-30T10:42:11+00:00",
-     "summary": "JOSH DUBOW AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries - AP News",
-     "published": "2026-11-30T10:34:00+00:00",
-     "summary": "World’s biggest producer Congo suspends export of cobalt critical for rechargeable batteries AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-11-30T10:25:59+00:00",
-     "summary": "College football | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Women’s sports - AP News",
-     "published": "2026-11-30T10:25:56+00:00",
-     "summary": "Women’s sports AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Middle East News | Latest News From The Middle East Today - AP News",
-     "published": "2026-11-30T10:25:54+00:00",
-     "summary": "Middle East News | Latest News From The Middle East Today AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Spain - AP News",
-     "published": "2026-11-30T10:24:01+00:00",
-     "summary": "Spain AP News"
     }
    ]
   },
@@ -180,7 +180,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#1",
-     "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
      "published": "2026-11-30T10:17:10+00:00",
      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
     },
@@ -402,153 +402,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "UK's FTSE 100 rises as commodities boost energy, mining stocks - Reuters",
+     "published": "2026-11-30T11:19:43+00:00",
+     "summary": "UK's FTSE 100 rises as commodities boost energy, mining stocks Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "US judge to hear Fort Hood shooter Hasan's argument for stay of execution - Reuters",
      "published": "2026-11-30T11:16:02+00:00",
      "summary": "US judge to hear Fort Hood shooter Hasan's argument for stay of execution Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
+     "title": "India's Tata approves proposal to list, Bloomberg News reports - Reuters",
+     "published": "2026-11-30T11:11:43+00:00",
+     "summary": "India's Tata approves proposal to list, Bloomberg News reports Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "VIEW India's GDP grows 7.9% in July-September - Reuters",
      "published": "2026-11-30T11:10:10+00:00",
      "summary": "VIEW India's GDP grows 7.9% in July-September Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge - Reuters",
      "published": "2026-11-30T11:08:29+00:00",
      "summary": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "India's April-October fiscal deficit at 56.3% of 2026/27 target - Reuters",
      "published": "2026-11-30T11:00:09+00:00",
      "summary": "India's April-October fiscal deficit at 56.3% of 2026/27 target Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "India's Modi pushes parliament expansion, women's quota to counter opposition - Reuters",
      "published": "2026-11-30T10:50:33+00:00",
      "summary": "India's Modi pushes parliament expansion, women's quota to counter opposition Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "India's GDP grows 7.9% in July-September, beating forecasts - Reuters",
      "published": "2026-11-30T10:47:22+00:00",
      "summary": "India's GDP grows 7.9% in July-September, beating forecasts Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#8",
      "title": "India's October industrial output grows 13.2% y/y - Reuters",
      "published": "2026-11-30T10:39:43+00:00",
      "summary": "India's October industrial output grows 13.2% y/y Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "Spain's Sanchez quits as Socialist Party's leader after electoral defeat, El Pais reports - Reuters",
      "published": "2026-11-30T10:39:24+00:00",
      "summary": "Spain's Sanchez quits as Socialist Party's leader after electoral defeat, El Pais reports Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Explainer: Is Israel's Eisenkot close to forming a government? - Reuters",
      "published": "2026-11-30T10:30:41+00:00",
      "summary": "Explainer: Is Israel's Eisenkot close to forming a government? Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "Taiwan condemns post-election Chinese coast guard patrol - Reuters",
      "published": "2026-11-30T10:23:17+00:00",
      "summary": "Taiwan condemns post-election Chinese coast guard patrol Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Senegal's president says he is open to dissolving parliament amid budget standoff - Reuters",
      "published": "2026-11-30T10:14:53+00:00",
      "summary": "Senegal's president says he is open to dissolving parliament amid budget standoff Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "Spain's conservatives win election as far-right surge reverberates across Europe - Reuters",
      "published": "2026-11-30T10:14:02+00:00",
      "summary": "Spain's conservatives win election as far-right surge reverberates across Europe Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "Kenya inflation breaches top of government's target band in November - Reuters",
      "published": "2026-11-30T10:00:09+00:00",
      "summary": "Kenya inflation breaches top of government's target band in November Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#15",
      "title": "India seeks to make 'glaring example' of Bisleri in unsafe water case - Reuters",
      "published": "2026-11-30T09:53:24+00:00",
      "summary": "India seeks to make 'glaring example' of Bisleri in unsafe water case Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#16",
+     "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training - Reuters",
+     "published": "2026-11-30T09:51:51+00:00",
+     "summary": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
      "title": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides - Reuters",
      "published": "2026-11-30T09:49:25+00:00",
      "summary": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#18",
      "title": "Why Beijing is starting to worry about sliding stocks - Reuters",
      "published": "2026-11-30T09:42:34+00:00",
      "summary": "Why Beijing is starting to worry about sliding stocks Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#19",
      "title": "Uganda's inflation scales new peak in November, driven by food and energy - Reuters",
      "published": "2026-11-30T09:42:09+00:00",
      "summary": "Uganda's inflation scales new peak in November, driven by food and energy Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#20",
      "title": "UK mortgage approvals edge up in October - Reuters",
      "published": "2026-11-30T09:39:43+00:00",
      "summary": "UK mortgage approvals edge up in October Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "Inflation dips in key German states in November, pointing to national fall - Reuters",
      "published": "2026-11-30T09:26:09+00:00",
      "summary": "Inflation dips in key German states in November, pointing to national fall Reuters"
     },
     {
-     "ref": "reuters_world#19",
-     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout - Reuters",
-     "published": "2026-11-30T09:23:09+00:00",
-     "summary": "UK pensions department deploys extra staff to cope with cyberattack fallout Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout - Reuters",
-     "published": "2026-11-30T09:23:09+00:00",
-     "summary": "UK pensions department deploys extra staff to cope with cyberattack fallout Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Kyiv hospital races to keep lights on as Russia strikes worsen - Reuters",
-     "published": "2026-11-30T08:57:06+00:00",
-     "summary": "Kyiv hospital races to keep lights on as Russia strikes worsen Reuters"
-    },
-    {
      "ref": "reuters_world#22",
-     "title": "Gulf bourses track Asian shares higher, banks boost UAE stocks - Reuters",
-     "published": "2026-11-30T08:54:05+00:00",
-     "summary": "Gulf bourses track Asian shares higher, banks boost UAE stocks Reuters"
+     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout - Reuters",
+     "published": "2026-11-30T09:23:09+00:00",
+     "summary": "UK pensions department deploys extra staff to cope with cyberattack fallout Reuters"
     },
     {
      "ref": "reuters_world#23",
-     "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training - Reuters",
-     "published": "2026-11-30T08:44:15+00:00",
-     "summary": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training Reuters"
+     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout - Reuters",
+     "published": "2026-11-30T09:23:09+00:00",
+     "summary": "UK pensions department deploys extra staff to cope with cyberattack fallout Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Australian state pauses Anthropic's big data centre application until 2027 - Reuters",
-     "published": "2026-11-30T08:16:10+00:00",
-     "summary": "Australian state pauses Anthropic's big data centre application until 2027 Reuters"
+     "title": "Kyiv hospital races to keep lights on as Russia strikes worsen - Reuters",
+     "published": "2026-11-30T08:57:06+00:00",
+     "summary": "Kyiv hospital races to keep lights on as Russia strikes worsen Reuters"
     }
    ]
   }
