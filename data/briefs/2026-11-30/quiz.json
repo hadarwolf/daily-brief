@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "quiz-rafael-ipo",
+      "section": "business",
+      "story_id": "rafael-ipo-talent-retention",
+      "answer_index": 1,
+      "en": {
+        "question": "According to Rafael's CEO, why does the state-owned defense company need to go public?",
+        "options": [
+          "To fund a planned merger with a rival defense contractor",
+          "To offer stock-based pay and compete for engineering talent against companies like Nvidia",
+          "To pay down outstanding government debt",
+          "To comply with a new Israeli securities regulation"
+        ],
+        "explanation": "A privately held, state-owned company can pay salary and bonuses but generally can't grant equity that rises with the stock price — which Rafael's CEO says is costing it engineers to firms like Nvidia."
+      },
+      "he": {
+        "question": "לפי מנכ\"ל רפאל, מדוע החברה הביטחונית בבעלות המדינה צריכה להנפיק את מניותיה בבורסה?",
+        "options": [
+          "כדי לממן מיזוג מתוכנן עם חברה ביטחונית מתחרה",
+          "כדי להעניק תגמול מבוסס מניות ולהתחרות על מהנדסים מול חברות כמו אנבידיה",
+          "כדי לפרוע חובות קיימים לממשלה",
+          "כדי לעמוד בתקנת ניירות ערך ישראלית חדשה"
+        ],
+        "explanation": "חברה פרטית בבעלות המדינה יכולה לשלם משכורת ובונוסים, אך בדרך כלל אינה יכולה להעניק מניות שערכן עולה עם מחיר המניה - וזה, לדברי מנכ\"ל רפאל, מה שמוביל מהנדסים לעבור לחברות כמו אנבידיה."
+      }
+    },
+    {
+      "id": "quiz-coalition-talks",
+      "section": "israeli_politics",
+      "story_id": "coalition-talks-eisenkot-netanyahu-unity",
+      "answer_index": 1,
+      "en": {
+        "question": "What happened after Netanyahu offered a unity government to Gadi Eisenkot?",
+        "options": [
+          "Netanyahu withdrew the offer and called new elections",
+          "The talks ended with \"significant gaps,\" and Eisenkot pressed ahead on a separate coalition track with Bennett and the Haredi parties",
+          "Eisenkot accepted immediately and a rotation government was sworn in",
+          "The High Court blocked the proposed rotation agreement"
+        ],
+        "explanation": "Netanyahu and Eisenkot's meeting at the Kirya ended without an agreement, after which Eisenkot continued talks aimed at forming a government with Bennett's Beyachad and United Torah Judaism."
+      },
+      "he": {
+        "question": "מה קרה בעקבות הצעת נתניהו להקים ממשלת אחדות עם גדי איזנקוט?",
+        "options": [
+          "נתניהו חזר בו מההצעה והכריז על בחירות חדשות",
+          "השיחות הסתיימו ב\"פערים משמעותיים\", ואיזנקוט המשיך במסלול נפרד להקמת קואליציה עם בנט והחרדים",
+          "איזנקוט הסכים מיד ומיד הושבעה ממשלת רוטציה",
+          "בית המשפט העליון חסם את הסכם הרוטציה המוצע"
+        ],
+        "explanation": "הפגישה בין נתניהו לאיזנקוט בקריה הסתיימה בלי הסכם, ולאחריה המשיך איזנקוט בשיחות להקמת קואליציה עם \"ביחד\" של בנט ועם יהדות התורה."
+      }
+    },
+    {
+      "id": "quiz-ai-jobs-risk",
+      "section": "tech",
+      "story_id": "israel-ai-jobs-risk",
+      "answer_index": 3,
+      "en": {
+        "question": "What did Israel's Ministry of Labor report say about AI's threat to the tech sector?",
+        "options": [
+          "AI will mainly affect retail and manufacturing jobs, not tech",
+          "AI poses little risk to Israeli tech jobs compared to other countries",
+          "AI has already eliminated a quarter of tech jobs in Israel this year",
+          "AI could threaten close to 60% of Israel's tech jobs, especially in software, networking and security"
+        ],
+        "explanation": "The Labor Ministry estimated that about 290,000 of Israel's roughly 476,000 tech jobs — nearly 60% — are at meaningful risk from AI, concentrated in software development, networking and information security."
+      },
+      "he": {
+        "question": "מה קבע הדו\"ח של משרד העבודה בנוגע לאיום ה-AI על ענף ההייטק?",
+        "options": [
+          "AI יפגע בעיקר במשרות קמעונאות ותעשייה, לא בהייטק",
+          "AI מהווה סיכון קטן למשרות ההייטק בישראל בהשוואה למדינות אחרות",
+          "AI כבר ביטל רבע ממשרות ההייטק בישראל השנה",
+          "AI עלול לאיים על כ-60% ממשרות ההייטק בישראל, בעיקר בפיתוח תוכנה, תקשורת ואבטחת מידע"
+        ],
+        "explanation": "משרד העבודה העריך כי כ-290 אלף מתוך כ-476 אלף משרות ההייטק בישראל - כ-60% - נמצאות בסיכון משמעותי בשל AI, בעיקר בפיתוח תוכנה, תקשורת ואבטחת מידע."
+      }
+    }
+  ]
+}

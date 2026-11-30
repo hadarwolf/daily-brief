@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-11-30",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-11-30T03:51:27+00:00",
+  "stories": [
+    {
+      "id": "tam",
+      "kind": "word",
+      "en": {
+        "headline": "Total addressable market (שוק פוטנציאלי כולל)",
+        "scroll": "The total revenue a business could earn if it captured 100% of the market for its product — the ceiling, not the forecast.",
+        "coffee": "Total addressable market, or TAM, is the maximum revenue a company could theoretically capture if it won every customer who could ever buy what it sells, with zero competition. Startups use it to show investors how big the opportunity is, but a huge TAM is only as credible as the assumptions behind it. Example: 'Before the Series A, the founders sized their TAM at $40 billion by multiplying the number of small businesses worldwide by the average subscription price.'",
+        "deep": "TAM sits at the top of a three-tier funnel: TAM (everyone who could ever want the product), SAM — serviceable addressable market (the slice you could realistically reach given geography, regulation and channels) — and SOM — serviceable obtainable market (what you can actually win given competition and resources). Investors ask for TAM first because it sets the upper bound on how big a company can become, but founders often inflate it by picking an absurdly broad market definition — a food-delivery app claiming the entire restaurant industry as its TAM, for instance. A credible TAM is built bottom-up from unit economics (price times a realistic customer count), not top-down from a vague industry report. Example sentences: 'Our TAM is $12 billion, but our SAM — European enterprises with over 500 employees — is closer to $900 million.' 'The pitch deck's TAM slide assumed every smartphone owner was a potential customer, which the investors immediately challenged.' In Hebrew: שוק פוטנציאלי כולל."
+      },
+      "he": {
+        "headline": "שוק פוטנציאלי כולל (Total addressable market / TAM)",
+        "scroll": "כל ההכנסה שעסק יכול תיאורטית להשיג אם היה כובש 100% מהשוק למוצר שלו — תקרה, לא תחזית.",
+        "coffee": "שוק פוטנציאלי כולל (Total addressable market, או TAM) הוא ההכנסה המקסימלית שחברה יכולה תיאורטית לייצר אם הייתה זוכה בכל לקוח אפשרי למוצר שלה, בלי שום תחרות. סטארטאפים משתמשים במספר הזה כדי להראות למשקיעים כמה גדולה ההזדמנות, אבל TAM גבוה אמין רק כמו ההנחות שמאחוריו. לדוגמה: 'לפני הגיוס, המייסדים חישבו TAM של 40 מיליארד דולר על ידי הכפלת מספר העסקים הקטנים בעולם במחיר המנוי הממוצע.'",
+        "deep": "TAM נמצא בקצה העליון של משפך תלת-שכבתי: TAM (כל מי שאי פעם עשוי לרצות את המוצר), SAM — שוק פוטנציאלי ניתן למימוש (serviceable addressable market, הפלח שאפשר באמת להגיע אליו בהתחשב בגיאוגרפיה, רגולציה וערוצי הפצה) — ו-SOM — שוק הישג ריאלי (serviceable obtainable market, מה שאפשר באמת לכבוש בהתחשב בתחרות ובמשאבים). משקיעים שואלים על TAM ראשון כי הוא קובע את התקרה העליונה לגודל האפשרי של החברה, אבל מייסדים נוטים לנפח אותו בבחירת הגדרת שוק רחבה מדי — אפליקציית משלוחי אוכל שטוענת שה-TAM שלה הוא כל תעשיית המסעדות, לדוגמה. TAM אמין נבנה מלמטה למעלה מתוך יחידות כלכליות (מחיר כפול מספר לקוחות ריאלי), ולא מלמעלה למטה מתוך דוח תעשייה כללי. משפטים לדוגמה: 'ה-TAM שלנו הוא 12 מיליארד דולר, אבל ה-SAM שלנו — חברות אירופיות עם מעל 500 עובדים — קרוב יותר ל-900 מיליון.' 'שקף ה-TAM במצגת למשקיעים הניח שכל בעל סמארטפון הוא לקוח פוטנציאלי, וזה נתקל בביקורת מיידית מהמשקיעים.'"
+      },
+      "tags": [
+        "vocabulary",
+        "startups",
+        "venture-capital"
+      ],
+      "sources": []
+    },
+    {
+      "id": "boil-the-ocean",
+      "kind": "word",
+      "en": {
+        "headline": "Boil the ocean (לבשל את האוקיינוס)",
+        "scroll": "To take on a problem so broad and ambitious that it becomes impossible to finish — a warning against scope that's too big to execute.",
+        "coffee": "'Boiling the ocean' describes a project or plan so sprawling in scope that it can never realistically be completed — the business equivalent of trying to heat an entire ocean instead of a kettle. It's usually said as a caution: focus on a narrow, winnable slice of the problem instead of trying to fix everything at once. Example: 'Instead of redesigning the whole platform, let's not boil the ocean — we'll ship the checkout fix first.'",
+        "deep": "The phrase is almost always used as a warning, not a description of success — nobody boils the ocean and wins. It shows up most often in strategy meetings when someone proposes a plan that tries to solve every stakeholder's problem simultaneously: a new CRM that should also replace the support ticketing system, handle billing, and generate marketing reports. The common confusion is treating it as praise for ambition; in practice, it's the opposite — a signal to narrow scope. The antidote phrases colleagues reach for are 'start with an MVP' (minimum viable product) or 'pick a wedge.' Example sentences: 'The consultants' 200-page transformation plan tried to boil the ocean instead of fixing the one broken process that was actually costing money.' 'Every time leadership says we're boiling the ocean, it means the project is about to get cut down to a single pilot team.' In Hebrew: לבשל את האוקיינוס."
+      },
+      "he": {
+        "headline": "Boil the ocean (לבשל את האוקיינוס)",
+        "scroll": "לקחת על עצמכם פרויקט רחב ושאפתני מכדי שניתן לסיים אותו בכלל — אזהרה מפני תחום פעולה גדול מדי.",
+        "coffee": "הביטוי 'לבשל את האוקיינוס' (boil the ocean) מתאר פרויקט או תוכנית עם היקף כך רחב שאי אפשר באמת לסיים אותו — המקביל העסקי לניסיון לחמם אוקיינוס שלם במקום קומקום. בדרך כלל אומרים את זה כאזהרה: להתמקד בחלק מצומצם וניתן לניצחון מהבעיה במקום לנסות לתקן הכול בבת אחת. לדוגמה: 'במקום לעצב מחדש את כל הפלטפורמה, אל נבשל את האוקיינוס — נשיק קודם את התיקון לתהליך התשלום.'",
+        "deep": "הביטוי משמש כמעט תמיד כאזהרה, לא כתיאור של הצלחה — אף אחד לא מבשל את האוקיינוס ומנצח. הוא עולה הכי הרבה בפגישות אסטרטגיה, כשמישהו מציע תוכנית שמנסה לפתור את הבעיות של כל בעלי העניין בבת אחת: CRM חדש שצריך גם להחליף את מערכת הפניות, לטפל בחיובים, וליצור דוחות שיווק. הבלבול הנפוץ הוא להתייחס לזה כמחמאה על שאפתנות; בפועל זה ההפך — סימן לצמצם את התחום. הביטויים שעובדים פונים אליהם כתרופה הם 'להתחיל ממוצר מינימלי קביל' (minimum viable product) או 'לבחור טריז (wedge) אחד'. משפטים לדוגמה: 'תוכנית השינוי של 200 העמודים של היועצים ניסתה לבשל את האוקיינוס במקום לתקן את התהליך השבור היחיד שבאמת עלה כסף.' 'כל פעם שההנהלה אומרת שאנחנו מבשלים את האוקיינוס, זה אומר שהפרויקט עומד להצטמצם לצוות פיילוט בודד.'"
+      },
+      "tags": [
+        "vocabulary",
+        "strategy",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "golden-goose",
+      "kind": "word",
+      "en": {
+        "headline": "Kill the golden goose (להרוג את אווזת הזהב)",
+        "scroll": "To destroy or exploit the one reliable source of ongoing value for a quick, short-term gain.",
+        "coffee": "The golden goose is whatever keeps laying valuable eggs for a business — a loyal customer base, a star product line, a profitable division — and 'killing' it means a short-sighted decision that squeezes out one big payoff at the cost of that steady stream forever. The phrase comes from the Aesop fable where a farmer, impatient for more gold, cuts open the goose that lays golden eggs and finds nothing inside. Example: 'Raising prices on our most loyal subscribers might boost this quarter's revenue, but it risks killing the golden goose.'",
+        "deep": "Business leaders invoke this when a cost-cutting or revenue-maximizing move threatens the asset actually generating the profit. A private equity firm that strips a profitable company of its R&D budget to hit a near-term earnings target is a textbook case: margins look better for a year or two, then the product line that funded everything else goes stale and customers leave. It's related to but distinct from 'short-termism' — killing the golden goose specifically implies destroying a known, identified source of value, not just underinvesting generally. People sometimes misuse it for any bad decision; it really only fits when there was a clearly identifiable, renewable source of value that got sacrificed. Example sentences: 'The airline cut legroom to add more seats, but frequent flyers switched carriers — a classic case of killing the golden goose.' 'Don't kill the golden goose by overworking the one engineer who keeps the whole system running.' In Hebrew: להרוג את אווזת הזהב."
+      },
+      "he": {
+        "headline": "Kill the golden goose (להרוג את אווזת הזהב)",
+        "scroll": "להשמיד או למצות את המקור האמין היחיד לרווח מתמשך, בשביל רווח מהיר וחד-פעמי.",
+        "coffee": "אווזת הזהב היא כל דבר שממשיך להטיל לעסק ביצים בעלות ערך — בסיס לקוחות נאמן, קו מוצרים מצליח, חלוקה רווחית — ו'להרוג' אותה פירושו החלטה קצרת-רואי שסוחטת רווח גדול אחד במחיר השמדת אותו זרם קביל לנצח. הביטוי מגיע מהמשל של איזופוס, שבו חוואי חסר סבלנות לעוד זהב פותח את האווזה שמטילה ביצי זהב ומוצא אותה ריקה מבפנים. לדוגמה: 'העלאת מחירים למנויים הנאמנים ביותר שלנו עשויה להגדיל את ההכנסות של הרבעון, אבל יש בה סיכון להרוג את אווזת הזהב.'",
+        "deep": "מנהלים עסקיים מזכירים את הביטוי הזה כשצעד של חיסכון בעלויות או מקסום הכנסות מאיים על הנכס שבאמת מייצר את הרווח. קרן השקעות פרטית (private equity) שמקצצת את תקציב המחקר והפיתוח של חברה רווחית כדי לעמוד ביעד הכנסות קצר-טווח היא מקרה קלאסי: השוליים נראים טוב יותר לשנה-שנתיים, ואז קו המוצרים שמימן את כל השאר מתיישן והלקוחות עוזבים. זה קרוב ל'קוצר-ראייה עסקי', אבל שונה ממנו — להרוג את אווזת הזהב מרמז ספציפית על השמדת מקור ערך מזוהה ומתחדש, ולא רק על חסר-השקעה כללי. אנשים לפעמים משתמשים בביטוי בטעות על כל החלטה גרועה; הוא מתאים באמת רק כשהיה מקור ערך מזוהה בבירור שהוקרב. משפטים לדוגמה: 'חברת התעופה קיצצה במקום לרגליים כדי להוסיף עוד מושבים, אבל נוסעים קביעים עברו למתחרות — מקרה קלאסי של הריגת אווזת הזהב.' 'אל תהרגו את אווזת הזהב על ידי העמסה מוגזמת על המהנדס היחיד שמחזיק את כל המערכת.'"
+      },
+      "tags": [
+        "vocabulary",
+        "strategy",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why some products get better the more people use them",
+        "scroll": "A product becomes more valuable to each user as more people use it — which is why the biggest platforms tend to win by a widening margin, not a shrinking one.",
+        "coffee": "Network effects occur when a product's value to any one user grows as more people join it. A phone is useless if you're the only person who owns one; it becomes essential once everyone you know has one too. This is why markets with strong network effects — social networks, marketplaces, payment systems — tend toward a single dominant winner rather than many competitors splitting the market evenly: each new user makes the product better for everyone already there, pulling in still more users in a self-reinforcing loop.",
+        "deep": "Network effects explain why some products seem to defy normal competitive dynamics: instead of returns diminishing as a company grows, they can increase. Economists distinguish two basic kinds. Direct network effects mean the product is more useful the more people use that exact same product — a messaging app like WhatsApp is worthless alone and transformative once your contacts are on it. Indirect (or cross-side) network effects connect two different groups through a platform — a ride-hailing app is more useful to riders when there are more drivers nearby, and more useful to drivers when there are more riders requesting trips; each side's growth makes the platform better for the other side.\n\nWorked example: imagine a food-delivery app launching in a new city with 10 restaurants and 100 users. A rider opens the app and often finds nothing nearby worth ordering, so usage stays low and restaurants see few orders, so they don't bother integrating their menus properly. Now suppose the same app signs 200 restaurants instead. Riders now reliably find what they want, so more riders join; more riders mean more revenue per restaurant, so more restaurants sign up, which brings in still more riders. The same marginal effort — one more restaurant, one more user — now triggers a self-reinforcing loop instead of fizzling out. This is why early-stage marketplace startups often lose money for years, intentionally subsidizing one side (free delivery, driver bonuses) just to reach the density where the network effect takes over on its own.\n\nNetwork effects are also why dominant platforms are hard to dislodge even with a better product: a superior but empty messaging app loses to an inferior but crowded one, because the value isn't really about the app's features — it's about who else is already there. This is the mechanism behind what investors call an economic moat in networked businesses, and it's also why regulators scrutinize mergers between large platforms so closely: once a network effect tips a market toward one winner, competition often can't correct it on its own.\n\nThe limit case is worth knowing too: network effects eventually saturate. Once virtually everyone who wants to use the product already does, adding one more user stops meaningfully improving it for everyone else — the loop that drove explosive early growth flattens out."
+      },
+      "he": {
+        "headline": "אפקט הרשת (Network effects): למה מוצרים מסוימים משתפרים ככל שיותר אנשים משתמשים בהם",
+        "scroll": "מוצר נהיה בעל ערך רב יותר לכל משתמש כשיותר אנשים משתמשים בו — וזו הסיבה שהפלטפורמות הגדולות ביותר מנצחות בפער שמתרחב, לא מצטמצם.",
+        "coffee": "אפקט רשת (network effect) מתרחש כשהערך של מוצר למשתמש כלשהו עולה ככל שיותר אנשים מצטרפים אליו. טלפון חסר תועלת אם אתם היחידים שמחזיקים בו; הוא נהיה הכרחי כשכולם שאתם מכירים מחזיקים בו גם כן. זו הסיבה שבשווקים עם אפקט רשת חזק — רשתות חברתיות, שוקי מסחר (marketplaces), מערכות תשלום — יש נטייה למנצח דומינטי אחד ולא לכמה מתחרים שמחלקים את השוק באופן שווה: כל משתמש חדש משפר את המוצר לכולם שכבר נמצאים בו, ומושך עוד משתמשים בלופ שמזין את עצמו.",
+        "deep": "אפקט הרשת מסביר מדוע מוצרים מסוימים נראים כמתעלים על הדינמיקה התחרותית הרגילה: במקום תשואה פוחתת ככל שחברה גדלה, התשואה יכולה לעלות. כלכלנים מבחינים בין שני סוגים בסיסיים. אפקט רשת ישיר פירושו שהמוצר שימושי יותר ככל שיותר אנשים משתמשים באותו מוצר עצמו — אפליקציית הודעות כמו WhatsApp חסרת ערך לבד והופכת למשנה מציאות כשאנשי הקשר שלכם נמצאים בה. אפקט רשת עקיף (או חוצה-צדדים) מחבר שתי קבוצות שונות דרך פלטפורמה — אפליקציית הזמנת נסיעות שימושית יותר לנוסעים כשיש יותר נהגים בקרבת מקום, ושימושית יותר לנהגים כשיש יותר נוסעים מבקשים נסיעות; הצמיחה של כל צד משפרת את הפלטפורמה לצד השני.\n\nדוגמה מספרית: נניח אפליקציית משלוחי אוכל שמשיקה בעיר חדשה עם 10 מסעדות ו-100 משתמשים. נוסע שפותח את האפליקציה בדרך כלל לא מוצא שום דבר קרוב ששווה להזמין, כך שהשימוש נשאר נמוך והמסעדות רואות מעט הזמנות, אז הן לא מטריחות את עצמן לשלב את התפריט שלהן כראוי. כעת נניח שאותה אפליקציה חותמת עם 200 מסעדות במקום זאת. נוסעים מוצאים בעקביות את מה שהם מחפשים, כך שעוד נוסעים מצטרפים; יותר נוסעים פירושם יותר הכנסה לכל מסעדה, כך שעוד מסעדות מצטרפות, מה שמביא עוד נוסעים. אותו מאמץ שולי — עוד מסעדה אחת, עוד משתמש אחד — מפעיל כעת לופ שמזין את עצמו במקום לדעוך.\n\nזו גם הסיבה שקשה להפיל פלטפורמות דומינטיות אפילו עם מוצר טוב יותר: אפליקציית הודעות טובה יותר אבל ריקה מפסידה לאפליקציה גרועה יותר אבל מלאה, כי הערך האמיתי לא נוגע לתכונות המוצר — הוא נוגע למי שכבר נמצא בה. זה המנגנון שמאחורי מה שמשקיעים מכנים חפיר כלכלי (economic moat) בעסקים מבוססי-רשת, וזו גם הסיבה שרגולטורים בוחנים במשנה זהירות מיזוגים בין פלטפורמות גדולות: כשאפקט רשת מכריע שוק לכיוון מנצח אחד, לתחרות קשה לתקן את זה בעצמה.\n\nחשוב לדעת גם את המקרה הגבולי: אפקט הרשת מתרווה (saturates) בסופו של דבר. כשכבר כל מי שרוצה להשתמש במוצר משתמש בו, הצטרפות של עוד משתמש אחד לא משפרת באופן משמעותי את המוצר לכולם — הלופ שהניע את הצמיחה המהירה המוקדמת משתטח."
+      },
+      "tags": [
+        "concept",
+        "economics",
+        "platforms"
+      ],
+      "sources": []
+    },
+    {
+      "id": "turing-machine-1936",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1936: Alan Turing publishes the first details of the Turing machine",
+        "scroll": "Alan Turing described an abstract machine capable of simulating any computer algorithm — the theoretical foundation underneath every computer built since.",
+        "coffee": "On this day in 1936, the English mathematician Alan Turing published the first details of what became known as the Turing machine: a simple abstract device — a tape, a read/write head, and a table of rules — capable of simulating the logic of any computer algorithm by manipulating symbols. It gave mathematicians, for the first time, a precise and mechanical definition of what it means to 'compute' something, which let Turing prove that some problems (like the halting problem) can never be solved by any machine, no matter how powerful.",
+        "deep": "Before 1936, mathematicians argued about whether every well-defined mathematical problem could, in principle, be solved by a mechanical procedure — but 'mechanical procedure' had no rigorous definition. Alan Turing's paper 'On Computable Numbers, with an Application to the Entscheidungsproblem' supplied one. He imagined a machine reading and writing symbols on an infinitely long tape, one cell at a time, moving left or right according to a finite table of rules and its current internal state. Despite its simplicity, Turing showed this device could carry out any calculation that any more elaborate machine could — a result formalized as the Church-Turing thesis, which holds that anything intuitively 'computable' is computable by a Turing machine.\n\nThe practical payoff came decades later, once engineers started building real computers. Every general-purpose computer or programming language, however different in hardware or syntax, is 'Turing-complete': it can do nothing more and nothing less than what a Turing machine can do. This is why a 1940s vacuum-tube computer and a modern smartphone are equivalent in computational power, differing only in speed and memory, not in the kinds of problems they can in principle solve.\n\nTuring's paper also proved a limit that still shapes computer science today: the halting problem. He showed there is no algorithm that can look at an arbitrary program and its input and always correctly determine whether it will eventually stop running or loop forever. This isn't a limitation of current technology — it's a mathematical impossibility, baked into the nature of computation itself, and it underlies why software verification, virus detection and compiler optimization all have fundamental limits.\n\nTuring went on to lead the cryptanalysis effort that broke German Enigma-machine ciphers during the Second World War, and later wrote the foundational paper proposing the Turing test for machine intelligence. But the 1936 paper, written when he was 24, is what gives every computer scientist today the vocabulary to say precisely what a computer is and isn't capable of."
+      },
+      "he": {
+        "headline": "1936: אלן טיורינג מפרסם את הפרטים הראשונים של מכונת טיורינג",
+        "scroll": "אלן טיורינג תיאר מכונה אבסטרקטית שיכולה לדמות את הלוגיקה של כל אלגוריתם מחשוב — הבסיס התאורטי שמתחת לכל מחשב שנבנה מאז.",
+        "coffee": "בתאריך הזה בשנת 1936 פרסם המתמטיקאי האנגלי אלן טיורינג את הפרטים הראשונים של מה שנודע בשם מכונת טיורינג: מכשיר אבסטרקטי פשוט — סרט, ראש קריאה/כתיבה, וטבלת חוקים — שיכול לדמות את הלוגיקה של כל אלגוריתם מחשוב על ידי מניפולציה של סימנים. זה נתן למתמטיקאים, בפעם הראשונה, הגדרה מדויקת ומכנית למה שנקרא 'לחשב' משהו, מה שאפשר לטיורינג להוכיח שיש בעיות מסוימות (כמו בעיית ההיעצרות) שלעולם לא ניתן לפתור בכל מכונה, כמה שתהיה חזקה.",
+        "deep": "לפני 1936 התווכחו מתמטיקאים על השאלה האם כל בעיה מתמטית מוגדרת היטב יכולה, באופן עקרוני, להיפתר על ידי הליך מכני — אבל ל'הליך מכני' לא הייתה הגדרה קפדנית. המאמר של אלן טיורינג, 'On Computable Numbers, with an Application to the Entscheidungsproblem', סיפק אחת. הוא דימיין מכונה שקוראת וכותבת סימנים על סרט אינסופי, תא אחד בכל פעם, זזה שמאלה או ימינה בהתאם לטבלת חוקים סופית ולמצב הפנימי הנוכחי שלה. על אף פשטותה, טיורינג הראה שהמכשיר הזה יכול לבצע כל חישוב שכל מכונה מתוחכמת יותר יכולה לבצע — תוצאה שהתגבשה כתזת צ'רץ'-טיורינג (Church-Turing thesis), שקובעת שכל דבר 'חישובי' באופן אינטואיטיבי ניתן לחישוב על ידי מכונת טיורינג.\n\nהתועלת המעשית הגיעה עשרות שנים אחר כך, כשמהנדסים התחילו לבנות מחשבים אמיתיים. כל מחשב או שפת תכנות למטרות כלליות, כמה שיהיה שונה בחומרה או בתחביר, הוא 'שלם-טיורינג' (Turing-complete): הוא יכול לעשות לא יותר ולא פחות ממה שמכונת טיורינג יכולה לעשות. זו הסיבה שמחשב שפופרת-ואקום משנות ה-40 וסמארטפון מודרני שווים בעוצמת חישוב, ונבדלים רק במהירות ובזיכרון, לא בסוגי הבעיות שהם יכולים לפתור באופן עקרוני.\n\nהמאמר של טיורינג גם הוכיח מגבלה שעדיין מעצבת את מדעי המחשב כיום: בעיית ההיעצרות (halting problem). הוא הראה שלא קיים אלגוריתם שיכול להסתכל על תוכנית שרירותית והקלט שלה ולקבוע נכון בוודאות אם היא תיעצר בסופו של דבר או תיכנס ללופ אינסופי. זו לא מגבלה של הטכנולוגיה הנוכחית — זו אי-אפשרות מתמטית, מוטבעת בטבע החישוב עצמו, והיא עומדת בבסיס הסיבה שלאימות תוכנה, לגילוי וירוסים ולאופטימיזציית מהדרים (compilers) יש מגבלות יסודיות.\n\nטיורינג המשיך להוביל את מאמץ פריצת הצפנים (cryptanalysis) ששבר את צפני מכונת אניגמה הגרמנית במלחמת העולם השנייה, ובהמשך כתב את המאמר המכונן שהציע את מבחן טיורינג לבינה מכונתית. אבל המאמר מ-1936, שנכתב כשהיה בן 24, הוא מה שנותן לכל מדען מחשב כיום את אוצר המילים לקבוע בדיוק מה מחשב יכול ומה הוא לא יכול לעשות."
+      },
+      "tags": [
+        "history",
+        "computer-science",
+        "turing"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1936: English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
+          "url": "https://en.wikipedia.org/wiki/Alan_Turing"
+        }
+      ]
+    }
+  ]
+}

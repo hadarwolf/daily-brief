@@ -1,0 +1,81 @@
+{
+  "section": "business",
+  "date": "2026-11-30",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-11-30T03:51:27+00:00",
+  "stories": [
+    {
+      "id": "rafael-ipo-talent-retention",
+      "kind": "analysis",
+      "en": {
+        "headline": "Rafael's IPO Pitch: Keep Engineers From Leaving for Nvidia",
+        "scroll": "Rafael, Israel's state-owned missile maker, says it must go public to pay engineers in stock and stop losing them to Nvidia, after a 20% sales jump.",
+        "coffee": "Rafael Advanced Defense Systems, the state-owned company behind Iron Dome, David's Sling and Spike missiles, reported a 20% jump in third-quarter sales. But its CEO used the moment to make a different argument: Rafael needs to go public, and soon, mainly to fix how it pays people. He said some engineers have already left for Nvidia, and that without an IPO, state-owned defense firms will struggle to keep developing because they cannot compete for talent on pay.\n\nThe reasoning points at a structural problem, not a cash problem. A privately-held, state-owned company can distribute profits and raise debt, but it generally cannot hand employees equity whose value rises with the stock price. In a hiring market where a chip company can offer stock grants that compound in value as the business grows, a defense contractor paying only salary and cash bonuses is negotiating with one hand tied. Going public would let Rafael create real stock-based compensation, the modern way engineering talent is retained and motivated, not just recruited.\n\nWatch for whether an IPO prospectus actually gets filed, and how Rafael proposes to keep the state in control of a company that makes missile systems while still offering tradable equity to employees. That tension, between opening the cap table and keeping sensitive technology under government control, is the real design problem an IPO would have to solve.",
+        "deep": "## Background\n\nRafael Advanced Defense Systems is one of Israel's three major state-owned defense manufacturers, known for missile and interceptor systems including Iron Dome, David's Sling and the Spike anti-tank missile family. Like other Israeli government companies, it has historically operated as a wholly state-owned corporation rather than a publicly traded one. That structure has advantages: the state can direct strategy and control sensitive technology without worrying about quarterly earnings pressure or outside shareholders. It also has a well-known cost: government-owned companies in Israel are typically bound by wage frameworks tied to public-sector norms, which cap how much employees and executives can be paid in cash and generally don't include the stock-based compensation that private tech companies use freely.\n\n## The story\n\nRafael's CEO disclosed that quarterly sales rose 20% year-on-year, a strong number for a defense contractor, and then pivoted to a warning: Rafael is losing engineers to Nvidia. His argument was that an IPO is not primarily about raising capital — Rafael is apparently generating healthy revenue growth without it — but about fixing compensation. He said the pay and incentive structure \"has to be different\" if Rafael wants to compete for the best engineers, and that without a path to going public, Israel's state-owned defense companies will struggle to grow because talent will keep leaving for better-paying private employers.\n\nThis isn't an isolated comment. Other reporting the same day noted that Israel's government-owned defense manufacturers broadly want to pursue IPOs, suggesting this is a sector-wide push rather than one executive's pet idea.\n\n## Why this matters: the economics of talent competition\n\nThe underlying mechanism here is a basic feature of modern engineering labor markets: when a fast-growing company can offer equity, it can pay less in cash upfront while still outbidding a cash-only employer, because the employee is betting on future upside instead of being paid all of it immediately. Nvidia, flush with cash and a soaring stock price amid the AI boom, is an extreme version of this: it can grant stock that has multiplied in value, something no government salary table can replicate. A defense engineer choosing between a fixed, union-negotiated-style salary at Rafael and a stock-heavy package at a chipmaker riding an AI wave is not really choosing between two paychecks — they're choosing between a guaranteed amount and a lottery ticket that, for the right company, has already paid off for others.\n\nAn IPO doesn't just raise a pile of cash on day one. It also creates a continuously priced security, which is the ingredient a state company is missing: something to grant employees that the market will reprice every day, for better or worse. That's the real asset Rafael's CEO is pursuing.\n\n## Second-order effects\n\nIf Rafael and peer companies do go public, it reframes privatization debates in Israel's defense sector away from \"should the state sell its crown jewels\" and toward \"how does the state stay in control while sharing upside with employees.\" It also puts pressure on other state-owned enterprises, in defense and elsewhere, that are watching the same talent drain to the booming tech and AI sector; if equity compensation becomes the only way to retain skilled engineers, government employers across industries face the same bind. For the defense sector specifically, a public listing would also expose the company to market scrutiny of contract wins, margins and geopolitical risk in a way a fully state-owned firm never faces.\n\n## What to watch next\n\nThe concrete things to track: whether Rafael or another Israeli state-owned defense company actually files an IPO prospectus, what stake the state proposes to keep, and how any equity plan is designed to satisfy both employees who want tradable upside and a government that doesn't want a missile-systems maker's ownership drifting away from its control. The underlying tension, between letting employees share in the company's market value and keeping an advanced-weapons producer under public ownership, is the real story behind the sales number."
+      },
+      "he": {
+        "headline": "רפאל רוצה להנפיק כדי לא לאבד מהנדסים לאנבידיה",
+        "scroll": "מנכ\"ל רפאל אומר שהחברה חייבת להנפיק כדי לשלם למהנדסים במניות ולהפסיק לאבד אותם לאנבידיה, אחרי זינוק של 20% במכירות.",
+        "coffee": "רפאל (תעשייה אווירית-ביטחונית ממשלתית, מפתחת מערכות כמו כיפת ברזל, קלע דוד וטילי ספייק) דיווחה על זינוק של 20% במכירות ברבעון השלישי. אבל מנכ\"ל החברה ניצל את הרגע כדי להעלות טיעון אחר: רפאל חייבת להנפיק, ובקרוב, בעיקר כדי לתקן את אופן תגמול העובדים. לדבריו, מהנדסים כבר עזבו לאנבידיה, ובלי הנפקה, חברות ביטחוניות ממשלתיות יתקשו להמשיך להתפתח כי הן לא יכולות להתחרות על כוח אדם מבחינת שכר.\n\nההיגיון כאן מצביע על בעיה מבנית, לא על בעיית מזומנים. חברה ממשלתית פרטית יכולה לחלק רווחים ולגייס חוב, אבל היא בדרך כלל לא יכולה להעניק לעובדים תגמול מבוסס מניות (equity compensation) שעולה בערכו עם מחיר המניה. בשוק עבודה שבו חברת שבבים יכולה להציע הקצאות מניות שמתגמלות עם צמיחת החברה, חברה ביטחונית שמשלמת רק משכורת ובונוס במזומן מתמודדת ביד קשורה. הנפקה (IPO) תאפשר לרפאל ליצור תגמול מבוסס מניות אמיתי — הדרך המודרנית לשמר ולתמרץ כוח אדם הנדסי, ולא רק לגייס אותו.\n\nיש לעקוב אחרי השאלה האם תשקיף הנפקה יוגש בפועל, ואיך רפאל מתכוונת לשמור על שליטה ממשלתית בחברה שמייצרת מערכות טילים, בעוד היא מציעה לעובדים מניות הנסחרות בשוק. המתח הזה, בין פתיחת טבלת הבעלות (cap table) לבין שמירה על טכנולוגיה רגישה בשליטה ממשלתית, הוא הבעיה האמיתית שהנפקה תצטרך לפתור.",
+        "deep": "## רקע\n\nרפאל היא אחת משלוש חברות הביטחון הממשלתיות הגדולות בישראל, מוכרת בעיקר בפיתוח מערכות טילים ויירוט כמו כיפת ברזל, קלע דוד ומשפחת טילי הנ\"ט ספייק. כמו חברות ממשלתיות אחרות בישראל, רפאל פעלה היסטורית כחברה בבעלות מלאה של המדינה ולא כחברה ציבורית נסחרת. למבנה הזה יתרונות: המדינה יכולה לכוון אסטרטגיה ולשלוט בטכנולוגיה רגישה בלי לחץ של רווחים רבעוניים או בעלי מניות חיצוניים. אבל יש לו גם חיסרון מוכר: חברות ממשלתיות בישראל כפופות בדרך כלל למסגרות שכר הקשורות לנורמות המגזר הציבורי, שמגבילות את השכר במזומן לעובדים ולמנהלים, ולא כוללות בדרך כלל תגמול מבוסס מניות שחברות טכנולוגיה פרטיות מעניקות בחופשיות.\n\n## הסיפור\n\nמנכ\"ל רפאל חשף שהמכירות הרבעוניות עלו ב-20% לעומת התקופה המקבילה — מספר חזק לחברה ביטחונית — ואז עבר לאזהרה: רפאל מאבדת מהנדסים לאנבידיה. הטיעון שלו היה שהנפקה אינה בעיקר אמצעי לגיוס הון — רפאל, לפי הנראה, מצליחה לצמוח גם בלעדיה — אלא דרך לתקן את מבנה התגמול. הוא אמר שמבנה השכר והתמרוץ \"חייב להיות אחר\" אם רפאל רוצה להתחרות על המהנדסים הטובים ביותר, ושבלי מסלול להנפקה, חברות הביטחון הממשלתיות בישראל יתקשו לצמוח כי כוח האדם ימשיך לעזוב למעסיקים פרטיים שמשלמים טוב יותר.\n\nזו לא הערה מבודדת. דיווחים נוספים מאותו היום ציינו שחברות הביטחון הממשלתיות בישראל מעוניינות באופן רחב יותר להנפיק, מה שמעיד על מגמה ברמת הענף ולא רק על רעיון של מנכ\"ל אחד.\n\n## למה זה חשוב: כלכלת התחרות על כוח אדם\n\nהמכניזם שעומד בבסיס הסיפור הוא מאפיין בסיסי של שוקי העבודה ההנדסיים המודרניים: חברה שצומחת מהר ויכולה להציע מניות, יכולה לשלם פחות מזומן מראש ועדיין להכות מעסיק שמשלם רק במזומן, כי העובד מהמר על עליית ערך עתידית במקום לקבל את כל השכר כבר עכשיו. אנבידיה, עם מזומן בשפע ומניה שמזנקת בעידן הבינה המלאכותית, היא גרסה קיצונית של זה: היא יכולה להקצות מניות שכבר הכפילו את ערכן כמה וכמה פעמים — דבר שאף טבלת שכר ממשלתית לא יכולה לשחזר. מהנדס ביטחוני שבוחר בין משכורת קבועה בסגנון הסכם קיבוצי ברפאל לבין חבילת שכר עמוסת מניות בחברת שבבים שרוכבת על גל ה-AI, לא בוחר באמת בין שתי משכורות — הוא בוחר בין סכום מובטח לבין כרטיס הגרלה שכבר הניב תשואה אמיתית לאחרים.\n\nהנפקה לא רק מגייסת גל מזומנים ביום אחד. היא גם יוצרת נכס שמתומחר באופן רציף — וזה בדיוק המרכיב שחסר לחברה ממשלתית: משהו שאפשר להעניק לעובדים והשוק יתמחר אותו מחדש כל יום, לטוב ולרע. זה הנכס האמיתי שמנכ\"ל רפאל רודף אחריו.\n\n## אפקטים מסדר שני\n\nאם רפאל וחברות מקבילות באמת יונפקו, זה ישנה את הדיון על הפרטת מגזר הביטחון בישראל מהשאלה \"האם המדינה צריכה למכור את נכסי הייחוד שלה\" לכיוון \"איך המדינה נשארת בשליטה בזמן שהיא משתפת עובדים ברווח העתידי\". זה גם מגביר את הלחץ על מפעלים ממשלתיים נוספים, בביטחון ומחוצה לו, שחווים את אותה בריחת כוח אדם לעבר מגזר הטכנולוגיה והבינה המלאכותית הפורח; אם תגמול מבוסס מניות הופך לדרך היחידה לשמר מהנדסים מוכשרים, מעסיקים ממשלתיים בכל התעשיות ניצבים בפני אותה דילמה. ובאופן ספציפי למגזר הביטחוני, הנפקה תחשוף את החברה לבדיקה ציבורית של זכיות בחוזים, שולי רווח וסיכון גיאופוליטי — חשיפה שחברה בבעלות מלאה של המדינה לא נדרשת לה.\n\n## מה לעקוב אחריו\n\nהדברים הקונקרטיים למעקב: האם רפאל, או חברת ביטחון ממשלתית אחרת בישראל, תגיש בפועל תשקיף הנפקה; איזו אחזקה המדינה מתכננת לשמור לעצמה; ואיך כל תוכנית תגמול מבוסס מניות תיבנה כך שתספק גם לעובדים שרוצים חלק בעליית הערך העתידית וגם לממשלה שלא רוצה שהשליטה בייצרנית מערכות טילים תיסחף מידיה. המתח הבסיסי הזה, בין לשתף עובדים בערך השוק של החברה לבין לשמור על ייצרנית נשק מתקדם בבעלות ציבורית, הוא הסיפור האמיתי שמסתתר מאחורי מספר המכירות."
+      },
+      "tags": [
+        "rafael",
+        "ipo",
+        "israel-defense",
+        "talent-retention"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "מנכ\"ל רפאל: \"היו עובדים שעזבו לאנבידיה. ההנפקה נחוצה כדי לשמר אותם\"",
+          "url": "https://www.themarker.com/news/security/2026-11-29/ty-article/.premium/000001a2-27b0-d445-a3ab-e7bbed650000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "בישראל צקצקו, אבל שמחו על כך שהואנג חזר לכיסאו",
+          "url": "https://www.themarker.com/news/internal-info/2026-11-29/ty-article/000001a2-2836-df92-a1ff-79fffe920000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 3941.2,
+      "prev_close": 3881.27,
+      "change_pct": 1.54,
+      "as_of": "2026-11-27"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7297.4902,
+      "prev_close": 7182.7798,
+      "change_pct": 1.6,
+      "as_of": "2026-11-27"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3038,
+      "prev_close": 3.3118,
+      "change_pct": -0.24,
+      "as_of": "2026-11-30"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 91.5,
+      "prev_close": 95.44,
+      "change_pct": -4.13,
+      "as_of": "2026-11-29"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 60255.3086,
+      "prev_close": 59321.4219,
+      "change_pct": 1.57,
+      "as_of": "2026-11-30"
+    }
+  }
+}
