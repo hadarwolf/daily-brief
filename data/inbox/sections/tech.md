@@ -38,51 +38,57 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה זה המפתח",
+     "published": "2026-11-30T10:00:09+00:00",
+     "summary": "מאת טל מוסקוביץ' ואדיר קנדל מי שחשבו שה-AI יחליש את המפתחים המנוסים, עשויים לגלות שהוא דווקא מעניק להם יתרון חדש. למעשה, לא רק שהמודלים לא מייתרים את תפקידי הפיתוח, אלא שבמקרים מסוימים הם דווקא מאפשרים למפתחים ותיקים לחזור למרכז העשייה. אנשים שהתרחקו מכתיבת קוד במשך שנים, אבל צברו ניסיון בתכנון מערכות, קבלת החלטות וריוויו, יכולים […] The post אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה "
+    },
+    {
+     "ref": "geektime#1",
+     "title": "אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס",
+     "published": "2026-11-30T09:04:40+00:00",
+     "summary": "רשימת ה\"30 מתחת ל-30\" של פורבס עדיין נחשבת להישג שהחברים בה מדגישים בפרופילי הלינקדאין שלהם, ויש שיאמרו שהתואר הזה מסליל אתכם אל עבר ההצלחה. אבל מה קורה כשיש כמה וכמה נבחרי עבר שסיימו את חייהם המקצועיים בכלא? ובכן, באופן מפתיע, בכלי התקשורת הכלכלי והוותיק לא ברחו מכך – והחליטו לפרסם רשימה חדשה שתעלה את אותם […] The post אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
+     "title": "גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה",
+     "published": "2026-11-30T08:03:12+00:00",
+     "summary": "בואו נודה בזה. בין אם אנחנו רוצים או לא, חלק נכבד מהחיים שלנו מופקד בידי גוגל. המיילים, הקבצים וכמובן התמונות שלנו – רובם מקושרים לחשבון הגוגל שלנו, ואתם יודעים מה אומרים על ביצים וכמה כדאי לשים אותן בסל אחד. עצרתם פעם לחשוב מה יקרה ביום שבו חשבון הגוגל שלכם פשוט ייחסם ואתם תאבדו את הגישה […] The post גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
      "title": "האם זה הסוף של ההודעה המעצבנת מחברת האשראי והבנקים?",
      "published": "2026-11-29T17:15:33+00:00",
      "summary": "תעצרו אותי אם זה נשמע לכם מוכר: אתם רוצים להזמין משהו באינטרנט, מסיימים למלא את העגלה, ממלאים את כל הפרטים הנדרשים, מוצאים את המיקוד שלכם, מוסיפים את כל פרטי האשראי, לוחצים על אישור וחושבים שסופסוף הגעתם לסוף ו… העסקה נכשלה. למה? אולי הקלדתם משהו לא נכון? אולי זה הקוד בגב הכרטיס? אה, לא. צריך לחכות […] The post האם זה הסוף של ההודעה המעצבנת מחברת האשראי והבנקים? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#4",
      "title": "למה טלגרם קוראת לכם לעדכן את האייפון בדחיפות?",
      "published": "2026-11-29T15:31:12+00:00",
      "summary": "אם אתם מאלה שדוחים שוב ושוב את עדכון התוכנה באייפון, ייתכן שבסוף השבוע קיבלתם תזכורת גם מטלגרם. לא, אנחנו לא על עדכונים מערוץ הטלגרם הרשמי של גיקטיים. אנחנו מדברים על הודעות שהגיעו למשתמשים שמריצים גרסאות ישנות של iOS. בהודעה, שנשלחת מהחשבון הרשמי של טלגרם באפליקציה, נכתב שגרסת המערכת שמותקנת במכשיר כוללת חולשות אבטחה שמסכנות את […] The post למה טלגרם קוראת לכם לעדכן את האייפון בדחיפות? appeared f"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#5",
      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
      "published": "2026-11-29T10:08:40+00:00",
      "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל […] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI appeared"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#6",
      "title": "מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם",
      "published": "2026-11-29T08:35:12+00:00",
      "summary": "אתם שולחים את קלוד לעבוד, חוזרים למחשב מהפסקת הצהריים ומגלים שהוא החליט לבד אילו חלקים מהבקשה שלכם לבצע, במקום לבצע את כולה. כשאתם מעמתים אותו עם מה שקרה, הוא אפילו מודה שזו הייתה טעות. עכשיו כמה משתמשים טוענים שהטעויות האלו קורות באופן שיטתי, בעיקר כשהם מבקשים ממנו לעזור בפיתוח מודלי AI, כשאלו טוענים שהמודל \"מחבל\" […] The post מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם appeared first "
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#7",
      "title": "לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות",
      "published": "2026-11-29T07:47:26+00:00",
      "summary": "הידעתם? אם אתם צופרים ברכב שלכם שלא לשם מניעת סכנה, אתם עוברים על החוק ועלולים לחטוף קנס מפנק. לא ידעתם? בקרוב כנראה תדעו כי כעת מתברר שהמצלמות שעומדות לעשות את זה באופן כמעט אוטומטי נמצאות בדרך לרחבי הארץ. כמעט 20 רשויות יתקינו את המצלמות בתחילת החודש הודיעה עיריית תל אביב-יפו כי היא בחרה ב-11 מיקומים […] The post לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות appeared"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#8",
      "title": "להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם: האירועים המומלצים של השבוע",
      "published": "2026-11-28T17:00:58+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Agents at Work: Delegate, Automate, Stay in Control מתי? 7 […] The post להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "החוקרים הישראלים שמלמדים AI לעצב פונטים",
-     "published": "2026-11-28T11:12:45+00:00",
-     "summary": "לפני עשר שנים, בסתיו 2016, התכנסו בוורשה הצוננת שבפולין נציגי גוגל, מיקרוסופט, אפל ואדובי, עמדו כנראה בפעם הראשונה בהיסטוריה יחדיו על במה, והכריזו על הסטנדרט (תקן) המשותף של הפונטים הווריאביליים. הפונטים (גופנים) שרובנו מכירים הם סטטיים ואינם ווריאביליים (משתנים). כאשר אנחנו משנים את הסגנון להיות נטוי (Italic), בעצם אנחנו מקבלים גרסה שונה לחלוטין של הפונט, […] The post החוקרים הישראלים שמלמדים AI "
-    },
-    {
-     "ref": "geektime#7",
-     "title": "לכל אחד יש פודקאסט? המספרים שמאחורי שוק הפודקאסטים הישראלי",
-     "published": "2026-11-28T08:24:02+00:00",
-     "summary": "ממדיום שולי של יודעי דבר עילאיים שמאזינים ל-Serial, הפודקאסטים נכנסו היטב למיינסטרים הישראלי וסביר להניח שכבר שמעתם את הבדיחה \"לכל אחד יש פודקאסט\". אבל כמה פודקאסטים פעילים באמת יש בישראל? שנת שיא בהשקות של פודקאסטים חדשים על פי הנתונים החדשים שהגיעו לידי גיקטיים, נכון לחודש נובמבר 2026 ישנם 1,249 פודקאסטים פעילים בעברית, מתוכם 286 הינם […] The post לכל אחד יש פודקאסט? המספרים שמאחורי שוק הפודקאסט"
     }
    ]
   },
@@ -92,81 +98,99 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Claude and I found a dwarf planet candidate",
-     "published": "2026-11-29T23:39:37+00:00",
-     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 191 # Comments: 89"
+     "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+     "published": "2026-11-30T09:28:41+00:00",
+     "summary": "I'm an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my business \"might involve dealing with or transacting with digital assets\" because I'm \"located in the Russian Federation or the Republic of Belarus\". Both points are wrong: - My app shows public exchange rates (in"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Banned from Google?",
-     "published": "2026-11-29T23:02:27+00:00",
-     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 330 # Comments: 151"
+     "title": "Sudoku's Hidden Rule",
+     "published": "2026-11-30T03:49:48+00:00",
+     "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 269 # Comments: 120"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-     "published": "2026-11-29T19:54:02+00:00",
-     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 285 # Comments: 220"
+     "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+     "published": "2026-11-30T00:53:27+00:00",
+     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 208 # Comments: 151"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Why I can't sell you a €1 email inbox",
-     "published": "2026-11-29T18:35:02+00:00",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 701 # Comments: 327"
+     "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+     "published": "2026-11-29T23:42:42+00:00",
+     "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 261 # Comments: 234"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-     "published": "2026-11-29T18:28:11+00:00",
-     "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 249 # Comments: 104"
+     "title": "Claude and I found a dwarf planet candidate",
+     "published": "2026-11-29T23:39:37+00:00",
+     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 388 # Comments: 151"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Underrated reasons to be thankful VI",
-     "published": "2026-11-29T18:03:47+00:00",
-     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 150 # Comments: 49"
+     "title": "Self-hosted software development factory",
+     "published": "2026-11-29T23:36:19+00:00",
+     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 201 # Comments: 95"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Microplastics in household dust",
-     "published": "2026-11-29T17:48:42+00:00",
-     "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 155 # Comments: 166"
+     "title": "Post-quantum encryption adoption",
+     "published": "2026-11-29T23:31:48+00:00",
+     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 296 # Comments: 152"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "published": "2026-11-29T17:26:09+00:00",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 204 # Comments: 100"
+     "title": "Banned from Google?",
+     "published": "2026-11-29T23:02:27+00:00",
+     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 620 # Comments: 311"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "published": "2026-11-29T17:12:02+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 201 # Comments: 69"
+     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+     "published": "2026-11-29T19:54:02+00:00",
+     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 466 # Comments: 404"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "If you want failover to work well, use it often",
-     "published": "2026-11-29T17:02:54+00:00",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 320 # Comments: 83"
+     "title": "Why I can't sell you a €1 email inbox",
+     "published": "2026-11-29T18:35:02+00:00",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 865 # Comments: 393"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-     "published": "2026-11-29T12:51:39+00:00",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 205 # Comments: 80"
+     "title": "Underrated reasons to be thankful VI",
+     "published": "2026-11-29T18:03:47+00:00",
+     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 195 # Comments: 66"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "\"This message has been on the screen for almost two hours now.\"",
-     "published": "2026-11-28T18:57:47+00:00",
-     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 237 # Comments: 148"
+     "title": "Nearly 2B credentials exposed in a publicly accessible database",
+     "published": "2026-11-29T17:26:09+00:00",
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 249 # Comments: 136"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "An exhaustive review of design tool hover areas",
-     "published": "2026-11-28T14:49:00+00:00",
-     "summary": "Article URL: https://tldraw.dev/blog/a-review-of-design-tool-hover-areas Comments URL: https://news.ycombinator.com/item?id=50678242 Points: 189 # Comments: 24"
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "published": "2026-11-29T17:12:02+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 235 # Comments: 73"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "If you want failover to work well, use it often",
+     "published": "2026-11-29T17:02:54+00:00",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 429 # Comments: 114"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "published": "2026-11-29T12:51:39+00:00",
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 237 # Comments: 84"
+    },
+    {
+     "ref": "hn_frontpage#15",
+     "title": "\"This message has been on the screen for almost two hours now.\"",
+     "published": "2026-11-28T18:57:47+00:00",
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 288 # Comments: 173"
     }
    ]
   },
@@ -212,21 +236,15 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
-     "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-     "published": "2026-11-27T13:00:00+00:00",
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…"
+     "title": "AI learns from us. How can we learn from AI?",
+     "published": "2026-11-30T10:00:00+00:00",
+     "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
     },
     {
      "ref": "mit_tech_review#1",
-     "title": "Our 2027 Innovators Under 35 competition is now open",
-     "published": "2026-11-27T10:48:47+00:00",
-     "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "How cutting-edge prosthetics can help probe the human mind",
-     "published": "2026-11-27T10:00:00+00:00",
-     "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…"
+     "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+     "published": "2026-11-27T13:00:00+00:00",
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…"
     }
    ]
   },
@@ -278,63 +296,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "The best Cyber Monday deals you can already shop",
-     "published": "2026-11-29T22:21:43+00:00",
-     "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]"
+     "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+     "published": "2026-11-30T11:15:00+00:00",
+     "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty solid sound […]"
     },
     {
      "ref": "the_verge#1",
+     "title": "US county court is now paper-only following cybersecurity incident",
+     "published": "2026-11-30T10:35:46+00:00",
+     "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]"
+    },
+    {
+     "ref": "the_verge#2",
+     "title": "The best Cyber Monday deals we’ve found so far",
+     "published": "2026-11-30T10:05:52+00:00",
+     "summary": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still […]"
+    },
+    {
+     "ref": "the_verge#3",
+     "title": "The best Cyber Monday deals you can already shop",
+     "published": "2026-11-29T22:21:43+00:00",
+     "summary": "Editor’s note: Cyber Monday is now happening, but we’re not celebrating on this page. We’ve moved location to a new post where we’re adding and subtracting deals live, so head over there to keep up with the latest. We’ll no longer update this page. Cyber Monday is just around the corner, giving you one last […]"
+    },
+    {
+     "ref": "the_verge#4",
      "title": "Jensen Huang scheduled to testify before Congress this week",
      "published": "2026-11-29T21:43:48+00:00",
      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#5",
      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
      "published": "2026-11-29T21:01:01+00:00",
      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#6",
      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
      "published": "2026-11-29T20:30:00+00:00",
      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#7",
      "title": "RuneScape breached, dev says change your password ASAP",
      "published": "2026-11-29T20:02:26+00:00",
      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#8",
      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
      "published": "2026-11-29T20:00:00+00:00",
      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#9",
      "title": "These are some of our favorite Cyber Monday deals under $100",
      "published": "2026-11-29T19:48:46+00:00",
      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
-     "published": "2026-11-29T17:53:06+00:00",
-     "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-     "published": "2026-11-29T17:46:36+00:00",
-     "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-     "published": "2026-11-29T17:17:00+00:00",
-     "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]"
     }
    ]
   }

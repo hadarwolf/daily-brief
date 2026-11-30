@@ -28,88 +28,88 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "aeon#0",
-     "title": "The energy of thought",
-     "published": "2026-11-27T11:00:00+00:00",
-     "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon",
-     "full_text_file": "essays/aeon_0.txt"
+     "title": "Cricket, grasshopper and beetle jumps",
+     "published": "2026-11-30T11:01:00+00:00",
+     "summary": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon"
     },
     {
      "ref": "aeon#1",
+     "title": "Striving blind and raw",
+     "published": "2026-11-30T11:00:00+00:00",
+     "summary": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon",
+     "full_text_file": "essays/aeon_1.txt"
+    },
+    {
+     "ref": "aeon#2",
+     "title": "The energy of thought",
+     "published": "2026-11-27T11:00:00+00:00",
+     "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon"
+    },
+    {
+     "ref": "aeon#3",
      "title": "Lina Ghotmeh: archaeology of the future",
      "published": "2026-11-26T11:01:00+00:00",
      "summary": "In the work of the Lebanese architect Lina Ghotmeh, the scars of the past inform resilient buildings for the future - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#2",
+     "ref": "aeon#4",
      "title": "The pretendian wars",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "To falsely claim Indigenous identity is not a frivolous mistake. It’s a grave theft, and the stakes are getting higher - by Dina Gilio-Whitaker Read on Aeon"
     },
     {
-     "ref": "aeon#3",
+     "ref": "aeon#5",
      "title": "The passing",
      "published": "2026-11-25T11:01:00+00:00",
      "summary": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#4",
+     "ref": "aeon#6",
      "title": "Is mental illness universal?",
      "published": "2026-11-24T11:00:00+00:00",
      "summary": "Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific? - by Alexander Pereira Read on Aeon"
     },
     {
-     "ref": "aeon#5",
+     "ref": "aeon#7",
      "title": "The wind and the song: the treachery of AI",
      "published": "2026-11-23T11:01:00+00:00",
      "summary": "As AI learns to look, talk and think ever more like us, this short film asks how we can stay fully human alongside it - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#6",
+     "ref": "aeon#8",
      "title": "A colossal oscillation",
      "published": "2026-11-23T11:00:00+00:00",
      "summary": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon"
     },
     {
-     "ref": "aeon#7",
+     "ref": "aeon#9",
      "title": "My grandmother was a seal",
      "published": "2026-11-20T11:00:00+00:00",
      "summary": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature - by Jordan Lee Borgman Read on Aeon"
     },
     {
-     "ref": "aeon#8",
+     "ref": "aeon#10",
      "title": "Wunderkammer",
      "published": "2026-11-19T11:01:00+00:00",
      "summary": "Nautilus shells, automata and unicorn horns – the eclectic collections that embodied early modern Europe’s expanding world - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#9",
+     "ref": "aeon#11",
      "title": "At least it remembers",
      "published": "2026-11-19T11:00:00+00:00",
      "summary": "Parents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry - by Tom Wooldridge Read on Aeon"
     },
     {
-     "ref": "aeon#10",
+     "ref": "aeon#12",
      "title": "Dreams of birds",
      "published": "2026-11-18T11:01:00+00:00",
      "summary": "When bird populations decline, certain songs may be lost forever. One physicist’s mission is to revive lost melodies - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#11",
+     "ref": "aeon#13",
      "title": "Catwalks and crackdowns",
      "published": "2026-11-17T11:00:00+00:00",
      "summary": "Women in Tehran are changing society by dressing as they choose, in numbers too large to stop. This is the ‘art of presence’ - by Parisa Khoshnami Read on Aeon"
-    },
-    {
-     "ref": "aeon#12",
-     "title": "The last klavern",
-     "published": "2026-11-16T11:01:00+00:00",
-     "summary": "Inside one of America’s last Ku Klux Klan halls, architects, historians and residents reckon with preserving Fort Worth’s past - by Aeon Video Watch on Aeon"
-    },
-    {
-     "ref": "aeon#13",
-     "title": "The horse made the state",
-     "published": "2026-11-16T11:00:00+00:00",
-     "summary": "Civilisation wasn’t made possible by grain, but by transportation – and the conquest it enabled, from the steppe to the sea - by Lhamsuren Munkh-Erdene Read on Aeon"
     }
    ]
   },
@@ -143,73 +143,72 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Words of wisdom",
+     "published": "2026-11-30T07:34:59+00:00",
+     "summary": "IMO the way this is all playing out validates the idea that the best possible world is one or two leading US labs who are at the frontier can coordinate with industry and authorities around safety rather than Chinese companies or open models leading the frontier From Adam Ozimek, referring to very recent advances in […] The post Words of wisdom appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "What I’ve been reading",
+     "published": "2026-11-30T06:07:24+00:00",
+     "summary": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif Jawhariyyeh, The Storyteller of Jerusalem: The Life and Times of Wasif Jawhariyyeh, 1904-1948. An […] The post What I’ve been reading appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "First blood drawn",
      "published": "2026-11-29T18:27:51+00:00",
      "summary": "The move 31…Qd2 was a major error by Gukesh, who had played extremely well in all of the games and indeed in pretty much all of the moves up until then. You can see the whole game here. Sindarov is now a full point up, and now there is major pressure on Gukesh to show […] The post First blood drawn appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Sunday assorted links",
      "published": "2026-11-29T16:31:16+00:00",
      "summary": "1. Is Noeri Hayekian plural intelligence? 2. Analyzing Apollo 12 UAP data. And here is a toolkit for UAP video analysis. 3. On the Stanford Encyclopedia of Philosophy. 4. Agentic spending on Black Friday is up. 5. GPT on the Zambia/USAID paper. You can read these results a number of ways, but if you are […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Mike Love, RIP",
      "published": "2026-11-29T13:08:18+00:00",
      "summary": "The post Mike Love, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Can America grow its way out of debt?",
      "published": "2026-11-29T06:05:34+00:00",
      "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […] The post Can America grow its way out of debt? appeared first o",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Can a Language Model Write Like an Economist?",
      "published": "2026-11-28T19:24:06+00:00",
      "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can a",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Saturday assorted links",
      "published": "2026-11-28T15:29:06+00:00",
      "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditio"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Disempowerment vs. net disempowerment",
      "published": "2026-11-28T06:02:07+00:00",
-     "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the […] The post Disempowerment vs. net disempowerment appeared f",
-     "full_text_file": "essays/marginal_revolution_6.txt"
+     "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the […] The post Disempowerment vs. net disempowerment appeared f"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Friday assorted links",
      "published": "2026-11-27T17:39:47+00:00",
      "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "India is on the Move",
      "published": "2026-11-27T12:17:03+00:00",
-     "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REV",
-     "full_text_file": "essays/marginal_revolution_8.txt"
-    },
-    {
-     "ref": "marginal_revolution#9",
-     "title": "The mental illness theory of politics is modestly underrated",
-     "published": "2026-11-27T09:01:02+00:00",
-     "summary": "Using a large national panel dataset, we find that receiving counseling from mental health professionals decreases the likelihood of protesting in subsequent weeks by 34%–39%. Experimental results are broadly consistent with observational findings. In a field experiment, mental health outreach reduces anxiety by an average of 11% (d = 0.41), with mediation analyses showing decreased […] The post T"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "My podcast with Hasan",
-     "published": "2026-11-27T05:58:24+00:00",
-     "summary": "Excellent questions, mostly fresh material, and interesting throughout. Here is the basic info: Watch on Substack or YouTube Listen on Apple Podcasts or Spotify Read the full transcript on Substack Here is one excerpt: Hazn: I’ve been thinking a lot of how to categorize your thinking. And I think, I naturally think in religious frames of mind. And I’ve been trying to […] The post My podcast with H"
+     "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REV"
     }
    ]
   },
@@ -219,76 +218,76 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "psyche#0",
+     "title": "Paper trail",
+     "published": "2026-11-30T11:01:00+00:00",
+     "summary": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche"
+    },
+    {
+     "ref": "psyche#1",
+     "title": "Schizophrenia was never just a brain disease",
+     "published": "2026-11-30T11:00:00+00:00",
+     "summary": "Psychiatry has long sought the roots of schizophrenia in biology. Its history shows we must also look to our social worlds - by Orna Ophir Read on Psyche",
+     "full_text_file": "essays/psyche_1.txt"
+    },
+    {
+     "ref": "psyche#2",
      "title": "Liminal",
      "published": "2026-11-27T11:01:00+00:00",
      "summary": "Far from home, injured Ukrainians soldiers learn how to be in their bodies once again, and how to inhabit the world - Directed by Brennan Vance Watch on Psyche"
     },
     {
-     "ref": "psyche#1",
+     "ref": "psyche#3",
      "title": "Fairuz in the morning and Umm Kulthum at night",
      "published": "2026-11-27T11:00:00+00:00",
-     "summary": "Back home in Palestine, my grandparents’ music drove me mad. Now I’m in the US, I’m the one singing along - by Elissa Odeh Read on Psyche",
-     "full_text_file": "essays/psyche_1.txt"
+     "summary": "Back home in Palestine, my grandparents’ music drove me mad. Now I’m in the US, I’m the one singing along - by Elissa Odeh Read on Psyche"
     },
     {
-     "ref": "psyche#2",
-     "title": "What exile was like for the first people called ‘refugees’",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
-    },
-    {
-     "ref": "psyche#3",
+     "ref": "psyche#4",
      "title": "There and back",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
-     "ref": "psyche#4",
+     "ref": "psyche#5",
+     "title": "What exile was like for the first people called ‘refugees’",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
      "title": "Alone-together in Karachi",
      "published": "2026-11-25T11:00:00+00:00",
      "summary": "Here, women pass from father to husband, like property. My friend and I rented our own apartment instead - by Sadia Khatri Read on Psyche"
     },
     {
-     "ref": "psyche#5",
+     "ref": "psyche#7",
      "title": "Feeling at home in a new country makes you a stranger in the old",
      "published": "2026-11-24T11:00:00+00:00",
      "summary": "A five-month stay in Berlin has become nearly nine years, my sense of self and home changed by a peculiar arithmetic - by Iuri Portalegre Read on Psyche"
     },
     {
-     "ref": "psyche#6",
+     "ref": "psyche#8",
      "title": "Learning to leave",
      "published": "2026-11-23T11:00:00+00:00",
      "summary": "My dog’s separation anxiety kept me housebound. To help him, I had to face my own fears of leaving - by Tracy Strauss Read on Psyche"
     },
     {
-     "ref": "psyche#7",
+     "ref": "psyche#9",
      "title": "The end of Xanadu",
      "published": "2026-11-20T11:00:00+00:00",
      "summary": "The house my father built taught me to expect disaster. Seeing it come down was a release - by Henrick Karoliszyn Read on Psyche"
     },
     {
-     "ref": "psyche#8",
+     "ref": "psyche#10",
      "title": "Traces of home",
      "published": "2026-11-18T11:00:00+00:00",
      "summary": "When war cut the link to my family in Iran, the smallest glimmer of their life became dear to me - by Elaheh Shabani Afarani Read on Psyche"
     },
     {
-     "ref": "psyche#9",
+     "ref": "psyche#11",
      "title": "The cultural rules that define us take shape in our homes",
      "published": "2026-11-17T11:00:00+00:00",
      "summary": "The physical space of the home says a lot about how people learn to live. This becomes even clearer when you travel - by Oliver Sweet Read on Psyche"
-    },
-    {
-     "ref": "psyche#10",
-     "title": "Against the tide",
-     "published": "2026-11-16T11:01:00+00:00",
-     "summary": "After a breakup, Gill contemplates a new, off-grid life on a remote Scottish island. Will the community accept her? - Directed by Giulia Candussi Watch on Psyche"
-    },
-    {
-     "ref": "psyche#11",
-     "title": "After Ma and Pa",
-     "published": "2026-11-16T11:00:00+00:00",
-     "summary": "My parents were gone, yet I held on to their apartment. Could I honour the past and learn to let go? - by Susan Hornik Read on Psyche"
     }
    ]
   },
