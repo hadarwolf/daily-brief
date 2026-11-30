@@ -24,142 +24,129 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2012,
-   "text": "In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine.",
+   "year": 2021,
+   "text": "Barbados, a Commonwealth realm for 55 years since gaining independence on this day in 1966, became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados.",
    "context": [
-    "United Nations General Assembly resolution 67/19 was a resolution accepting Palestine as a non-member observer state in the United Nations General Assembly. It was adopted by the sixty-seventh session of the United Nations General Assembly on 29 November 2012, the date of the International Day of Solidarity with the Palestinian People and the 65th anniversary of the adoption by the General Assembly of Resolution 181(II) on the future government of Palestine. The draft resolution was proposed by Palestine's representative at the United Nations. It, however, maintains the status of the Palestine Liberation Organization as the representative of the Palestinian people within the United Nations System. Though strongly contested by the United States and the government of Israel, former Israeli prime minister Ehud Olmert expressed support for the measure. The motion was seen as largely symbolic, though it could allow Palestine to start proceedings at the International Criminal Court against Israel. Its timing, following a year in which Palestine obtained membership of UNESCO and the UN Security Council was unable \"to make a unanimous recommendation\" on their application for full UN membership, and coming several days after the completion of Operation Pillar of Defense, was also noted. The new status equates Palestine with that of the Holy See within the United Nations System and implicitly recognises Palestinian sovereignty."
+    "Barbados is an island country in the Atlantic Ocean. It is part of the Lesser Antilles of the West Indies and is the southernmost and easternmost island of the Caribbean region. It lies on the boundary of the South American and Caribbean tectonic plates. Its capital and largest city is Bridgetown."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2007,
-   "text": "During their trial for the 2003 Oakwood mutiny, Philippine soldiers led by Senator Antonio Trillanes mutinied and seized a conference room at The Peninsula Manila in Makati.",
+   "year": 2018,
+   "text": "A magnitude-7.1 earthquake (aftermath pictured) hit Anchorage, Alaska, causing 117 injuries.",
    "context": [
-    "On July 27, 2003, the Oakwood mutiny was led by a group of about 300 armed defectors from the Armed Forces of the Philippines (AFP) and the Philippine National Police (PNP) led by Army Capt. Gerardo Gambala and Navy Lt. Senior Grade Antonio Trillanes IV against the Arroyo administration. The group forcibly seized and occupied Oakwood Premier Ayala Center, an apartment complex in Glorietta, Makati, for almost 20 hours. They expressed grievances against the government's supervision of the military, and demanded the resignation of Defense Secretary Angelo Reyes, PNP Chief Hermogenes Ebdane, and AFP Chief of Intelligence Service Victor Corpus; they also aired their grievances against the military establishment and anomalies on the AFP. The mutiny was covered heavily by the local press, with ABS-CBN News writer Joel Saracho dubbing the group \"Magdalo\" in reference to their insignia, mistakenly assuming it referred to the Magdalo faction of the Katipunan during the Philippine Revolution, despite the group officially calling themselves \"Bagong Katipuneros\". The mutiny ended after the government successfully negotiated with the group. Several prominent participants of the mutiny, including Trillanes and Gambala, were later charged."
+    "On November 30, 2018, at 8:29 a.m. AKST (17:29 UTC), a magnitude 7.1 earthquake hit Anchorage in Southcentral Alaska. The earthquake's epicenter was near Point Mackenzie, about 10 miles (16 km) north of Anchorage, and occurred at a depth of 29 miles (47 km). It was followed six minutes later by a magnitude 5.7 aftershock centered 2.5 miles (4.0 km) north-northwest of the municipality. The earthquake could be felt as far away as Fairbanks."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1987,
-   "text": "A time bomb planted by North Korean agents on Korean Air Flight 858 detonated over the Andaman Sea, killing all 115 people on board.",
+   "year": 1979,
+   "text": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
    "context": [
-    "A time bomb is a bomb whose detonation is triggered by a timer. The use or attempted use of time bombs has been for various purposes including insurance fraud, terrorism, assassination, sabotage and warfare. They are a frequent plot device in thriller and action films as they offer a way of imparting a dramatic sense of urgency."
+    "The Wall is the eleventh studio album by the English rock band Pink Floyd, released on 30 November 1979 by Harvest/EMI and Columbia/CBS Records. It is the last album to include all four post-Barrett–era band members. A double album rock opera, it follows the story of \"Pink\", a jaded rock star, as he builds a psychological \"wall\" of isolation around himself. The Wall topped the US charts for 15 weeks and reached number three in the UK. It initially received mixed reviews from critics, many of whom found it overblown and pretentious, but later received accolades as one of the greatest albums of all time."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1982,
-   "text": "Michael Jackson's Thriller, the best-selling album of all time, was released.",
+   "year": 1957,
+   "text": "President Sukarno of Indonesia escapes a grenade attack that kills multiple bystanders.",
    "context": [
-    "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the \"King of Pop\", he is widely regarded as one of the most significant cultural figures of the 20th century. His musical achievements broke American racial barriers and made him a dominant figure worldwide. Through his songs, music videos, concerts, and fashion, he transformed visual performance in popular music, popularizing street dance moves such as the moonwalk, the robot, and the anti-gravity lean. Jackson is often deemed the greatest entertainer of all time."
+    "Sukarno was an Indonesian politician, activist, and revolutionary who served as the first president of Indonesia from 1945 to 1967."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1979,
-   "text": "The Tellico Dam project was completed by the Tennessee Valley Authority despite being ordered to shut down from the Supreme Court of the United States' decision in Tennessee Valley Authority v. Hill.",
+   "year": 1954,
+   "text": "A meteorite crashed through a roof in Sylacauga, Alabama, and hit a sleeping woman in the first verified case of a human being injured by an extraterrestrial object.",
    "context": [
-    "Tellico Dam is a concrete gravity and earthen embankment dam on the Little Tennessee River that was built by the Tennessee Valley Authority (TVA) in Loudon County, Tennessee. Planning for a dam structure on the Little Tennessee was reported as early as 1936 but was deferred for development until 1942. Completed in 1979, the dam created the Tellico Reservoir and is the last dam to be built by the Tennessee Valley Authority."
+    "The Sylacauga meteorite fell on November 30, 1954, at 12:46 p.m. local time in Oak Grove, Alabama, near Sylacauga, in the United States. It is also commonly called the Hodges meteorite because a fragment of it struck Ann Elizabeth Fowler Hodges (1920–1972)."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1972,
-   "text": "Atari announced the release of Pong (screenshot pictured), one of the first video games to achieve widespread popularity in both the arcade and home-console markets.",
+   "year": 1947,
+   "text": "After the United Nations voted to adopt a partition plan for Palestine, a civil war broke out between the region's Jewish and Arab communities.",
    "context": [
-    "Atari, Inc. was an American video game developer and home computer company founded in 1972 by Nolan Bushnell and Ted Dabney. Atari was a key player in the formation of the video arcade and video game industry."
+    "The United Nations Partition Plan for Palestine was a proposal developed by the United Nations for the future government of Mandatory Palestine following the termination of the British Mandate. Drafted by the UN Special Committee on Palestine (UNSCOP) on 3 September 1947, the Plan was adopted by the UN General Assembly on 29 November 1947 as Resolution 181 (II). The resolution recommended the partition of Mandatory Palestine into independent but economically linked Arab and Jewish states, together with an extraterritorial \"Special International Regime\" for the city of Jerusalem and its surroundings."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1963,
-   "text": "Five minutes after taking off from Montréal–Dorval, Trans-Canada Air Lines Flight 831 crashed in bad weather, killing all 118 people on board.",
+   "year": 1942,
+   "text": "World War II: Japanese warships defeated the U.S. Navy in a nighttime naval battle off Tassafaronga, Guadalcanal.",
    "context": [
-    "Montréal–Trudeau International Airport or Montréal–Trudeau, formerly known and still commonly referred to as Montréal–Dorval International Airport, is an international airport straddling the border of Dorval and Montreal, Quebec, Canada. It is the only Transport Canada designated international airport serving Montreal and is situated 15 km (9.3 mi) west of Downtown Montreal. The airport terminals are located entirely in the suburb of Dorval, while one runway is located in the Montreal borough of Saint-Laurent. Air Canada, the country's flag carrier, also has its corporate headquarters complex on the Saint-Laurent side of the airport. It also serves Greater Montreal and adjacent regions in Quebec and eastern Ontario, as well as the states of Vermont and northern New York in the United States. The airport is named in honour of Pierre Trudeau (1919–2000), the 15th Prime Minister of Canada."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1961,
-   "text": "Aboard Mercury-Atlas 5, Enos (pictured) became the first chimpanzee to orbit Earth.",
+   "year": 1936,
+   "text": "English mathematician Alan Turing published the first details of the Turing machine, an abstract device that can simulate the logic of any computer algorithm by manipulating symbols.",
    "context": [
-    "Mercury-Atlas 5 was an American spaceflight of the Mercury program. It was launched on November 29, 1961, with Enos, a chimpanzee, aboard. The craft orbited the Earth twice and splashed down about 200 miles (320 km) south of Bermuda, and Enos became the first primate from the United States and the third great ape to orbit the Earth."
+    "Alan Mathison Turing was an English mathematician and logician widely regarded as the father of theoretical computer science. He formalised the concepts of algorithm and computation with the Turing machine, a model of a general-purpose computer, and his contributions to cryptanalysis helped the Allies of World War II decipher messages encrypted by the German Enigma machine. He also contributed the Turing test to philosophy of artificial intelligence and the Turing pattern concept to mathematical and theoretical biology."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1947,
-   "text": "The United Nations General Assembly voted to approve the Partition Plan for Palestine, a plan to resolve the Arab–Israeli conflict in Mandatory Palestine by separating the territory into Jewish and Arab states.",
+   "year": 1935,
+   "text": "A college football game between the SMU Mustangs and the TCU Horned Frogs became the first game in Texas to be broadcast nationally on radio.",
    "context": [
-    "The United Nations General Assembly is one of the six principal organs of the United Nations (UN), serving as its main deliberative, policymaking, and representative organ. Currently in its 81st session, its powers, composition, functions, and procedures are set out in Chapter IV of the United Nations Charter."
+    "The 1935 SMU vs. TCU football game was a regular season college football game between the SMU Mustangs and the TCU Horned Frogs on November 30, 1935, at Amon G. Carter Stadium in Fort Worth, Texas. The two teams were undefeated and untied heading into the game. Both Southern Methodist University and Texas Christian University were members of the Southwest Conference, and a win in this game was necessary for either team to secure the conference championship. The game also held national championship implications, as the winner was expected to receive an invitation to compete in the Rose Bowl. As a result, the game is commonly considered the \"Game of the Century\", a moniker which noted sportswriter Grantland Rice, among others, used to describe the game. The buildup attracted a great deal of national attention, and it was the first football game in Texas to be broadcast nationwide on radio."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1924,
-   "text": "The Bronx County Bird Club was formed and would go on to lead the Audubon Society's Christmas Bird Count in the eastern US for three years in a row.",
+   "year": 1934,
+   "text": "Flying Scotsman became the first steam locomotive officially to exceed 100 miles per hour (161 km/h).",
    "context": [
-    "The Bronx County Bird Club (BCBC) was a small informal club of birders based in the Bronx, New York, active between 1924 and 1956, with residual activity through 1978. The club was a major participant in the Audubon Society's Christmas census, observing more species in the eastern US than any other team for three consecutive years. Club members Roger Tory Peterson, Joseph Hickey, Allan Cruickshank, and William Vogt became well-known ornithologists and authors."
+    "No. 4472 Flying Scotsman is an LNER Class A3 4-6-2 \"Pacific\" type steam locomotive built in 1923 for the London and North Eastern Railway (LNER) at Doncaster Works to a design by Sir Nigel Gresley. It was employed on long-distance express passenger trains on the East Coast Main Line, notably on the Flying Scotsman service between London King's Cross and Edinburgh Waverley, after which it was named."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1899,
-   "text": "FC Barcelona, one of the most successful clubs in Spanish football, was founded by Swiss football pioneer Joan Gamper.",
+   "year": 1872,
+   "text": "The first international football match (pictured) took place at Hamilton Crescent, Glasgow, between Scotland and England.",
    "context": [
-    "Futbol Club Barcelona, commonly known as FC Barcelona and colloquially as Barça, is a professional football club based in Barcelona, Catalonia, Spain, that competes in La Liga, the top division of Spanish football."
+    "The 1872 association football match between the national teams of Scotland and England is officially recognised by FIFA as the first international. It took place on 30 November 1872 at Hamilton Crescent, the West of Scotland Cricket Club's ground in Partick, Glasgow. The match was watched by 4,000 spectators and finished as a 0–0 draw."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1890,
-   "text": "The National Diet of Japan, a bicameral legislature modelled after both the German Reichstag and the British Westminster system, first met in Tokyo.",
+   "year": 1853,
+   "text": "Russian warships led by Pavel Nakhimov destroyed an Ottoman fleet of frigates at the Battle of Sinop, prompting France and the United Kingdom to enter the Crimean War.",
    "context": [
-    "The National Diet  is the national legislature of Japan. It is composed of a lower house, called the House of Representatives , and an upper house, the Senate . Both houses are directly elected under a parallel voting system. In addition to passing laws, the Diet is formally responsible for nominating the prime minister. The Diet was first established as the Imperial Diet in 1890 under the Meiji Constitution, and took its current form in 1947 upon the adoption of the post-war constitution. Both houses meet in the National Diet Building  in Nagatachō, Chiyoda, Tokyo."
+    "Pavel Stepanovich Nakhimov was a Russian admiral in the Imperial Russian Navy known for his victory in the Battle of Sinop and his leadership in the Siege of Sevastopol (1854–1855) during the Crimean War."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1854,
-   "text": "An estimated crowd of more than 10,000 demonstrators swore allegiance to the Eureka Flag (pictured) as a symbol of defiance in advance of the Eureka Rebellion in Ballarat, Australia.",
+   "year": 1803,
+   "text": "An expedition led by Francisco Javier de Balmis departed A Coruña, Spain, with the aim of vaccinating millions in South America and Asia against smallpox.",
    "context": [
-    "The Eureka Flag was flown at the Battle of the Eureka Stockade, which took place on 3 December 1854 at Ballarat in Victoria, Australia on Bakers Hill. It was the culmination of the 1851 to 1854 Eureka Rebellion on the Victorian goldfields. Gold miners protested the cost of mining permits, the officious way the colonial authorities enforced the system, and other grievances. An estimated crowd of over 10,000 demonstrators swore allegiance to the flag as a symbol of defiance at Bakery Hill on 29 November 1854. It was then flown over the Eureka Stockade during the battle that resulted in at least 27 deaths. Around 120 miners were arrested, and many others were badly wounded, including five soldiers."
+    "The Royal Philanthropic Vaccine Expedition, commonly referred to as the Balmis Expedition, was a Spanish healthcare mission that lasted from 1803 to 1806, led by Dr Francisco Javier de Balmis, which vaccinated hundreds of thousands against smallpox in Spanish America, the Philippines, and China. The vaccine was transported through children: orphaned boys who sailed with the expedition and, for part of the journey, three enslaved girls from Cuba."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1810,
-   "text": "Napoleonic Wars: British troops rendezvoused at Grand Baie to launch an invasion of Isle de France, now known as Mauritius.",
+   "year": 1700,
+   "text": "Great Northern War: Swedish forces led by King Charles XII defeated the Russian army at the Battle of Narva.",
    "context": [
-    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
+    "In the Great Northern War (1700–1721), a coalition led by Russia successfully contested the supremacy of Sweden in Northern, Central and Eastern Europe. The initial leaders of the anti-Swedish alliance were Peter I of Russia, Frederick IV of Denmark–Norway and Augustus II the Strong of Saxony-Poland-Lithuania. Frederick IV and Augustus II were defeated by Sweden, under Charles XII, and forced out of the alliance in 1700 and 1706, respectively, but rejoined it in 1709 after the defeat of Charles XII at the Battle of Poltava. George I of Great Britain and the Electorate of Hanover joined the coalition in 1714 for Hanover and in 1717 for Britain, and Frederick William I of Brandenburg-Prussia joined it in 1715."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1781,
-   "text": "The crew of the British slave ship Zong, running low on water, began the killing of more than 130 enslaved African people by throwing them into the sea to claim insurance.",
+   "year": 883,
+   "text": "Abu al-'Abbas celebrated the Abbasid victory over the Zanj Rebellion with a parade in Baghdad.",
    "context": [
-    "Slave ships were large cargo ships specially built or converted from the 17th to the 19th century for transporting slaves. Such ships were also known as \"Guineamen\" because the trade involved human trafficking to and from the Guinea coast in West Africa."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1776,
-   "text": "American Revolutionary War: British reinforcements brought an end to the Patriots' attempt to capture Fort Cumberland in Nova Scotia.",
-   "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 903,
-   "text": "The Abbasid Caliphate captured the Qarmatian leadership at the Battle of Hama in Syria, opening the way for the reconquest of Tulunid Egypt.",
-   "context": [
-    "The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty. The dynasty was descended from Muhammad's uncle, Abbas ibn Abd al-Muttalib, after whom it is named. The Abbasids rose to power in 750, when the Abbasid revolution overthrew the preceding Umayyad Caliphate. They ruled as caliphs from their base in Iraq until 1258, with Baghdad as their capital for most of their history."
+    "Abū al-ʿAbbās Aḥmad ibn Ṭalḥa ibn Jaʿfar ibn Muḥammad ibn Hārūn, better known by his regnal name al-Muʿtaḍid bi-llāh, was the caliph of the Abbasid Caliphate from 892 until his death in 902."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Deferred revenue (הכנסה נדחית)",
+  "Sweetheart deal (עסקת פינוק)",
+  "Smoke and mirrors (עשן ומראות)",
   "Carried interest (קארי / דמי ניהול מבוססי תשואה)",
   "Regulatory arbitrage (ארביטראז' רגולטורי)",
   "Shell game (משחק הקונכיות)",
@@ -246,10 +233,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Asleep at the wheel (ישנו בשמירה)",
   "Greenshoe option (אופציית גרינשו)",
   "Kick the can down the road (לגלגל את הבעיה קדימה)",
-  "White knight (אביר לבן)",
-  "Dry Powder (אבק שריפה)",
-  "Boil the Ocean (להרתיח את האוקיינוס)",
-  "Kill the Goose That Lays the Golden Eggs (לשחוט את האווזה שמטילה ביצי זהב)"
+  "White knight (אביר לבן)"
  ]
 }
 </input>
