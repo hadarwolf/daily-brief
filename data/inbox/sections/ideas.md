@@ -143,69 +143,76 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Will Everything Be Cracked?",
+     "published": "2026-11-30T12:12:45+00:00",
+     "summary": "From Andrew Curran: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop – convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on ‘Responsible (Non)Disclosure.’ […] The post Will Ev",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Words of wisdom",
      "published": "2026-11-30T07:34:59+00:00",
      "summary": "IMO the way this is all playing out validates the idea that the best possible world is one or two leading US labs who are at the frontier can coordinate with industry and authorities around safety rather than Chinese companies or open models leading the frontier From Adam Ozimek, referring to very recent advances in […] The post Words of wisdom appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "What I’ve been reading",
      "published": "2026-11-30T06:07:24+00:00",
      "summary": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif Jawhariyyeh, The Storyteller of Jerusalem: The Life and Times of Wasif Jawhariyyeh, 1904-1948. An […] The post What I’ve been reading appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_2.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "First blood drawn",
      "published": "2026-11-29T18:27:51+00:00",
      "summary": "The move 31…Qd2 was a major error by Gukesh, who had played extremely well in all of the games and indeed in pretty much all of the moves up until then. You can see the whole game here. Sindarov is now a full point up, and now there is major pressure on Gukesh to show […] The post First blood drawn appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "Sunday assorted links",
      "published": "2026-11-29T16:31:16+00:00",
      "summary": "1. Is Noeri Hayekian plural intelligence? 2. Analyzing Apollo 12 UAP data. And here is a toolkit for UAP video analysis. 3. On the Stanford Encyclopedia of Philosophy. 4. Agentic spending on Black Friday is up. 5. GPT on the Zambia/USAID paper. You can read these results a number of ways, but if you are […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Mike Love, RIP",
      "published": "2026-11-29T13:08:18+00:00",
      "summary": "The post Mike Love, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "Can America grow its way out of debt?",
      "published": "2026-11-29T06:05:34+00:00",
      "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […] The post Can America grow its way out of debt? appeared first o",
-     "full_text_file": "essays/marginal_revolution_5.txt"
-    },
-    {
-     "ref": "marginal_revolution#6",
-     "title": "Can a Language Model Write Like an Economist?",
-     "published": "2026-11-28T19:24:06+00:00",
-     "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can a",
      "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
      "ref": "marginal_revolution#7",
+     "title": "Can a Language Model Write Like an Economist?",
+     "published": "2026-11-28T19:24:06+00:00",
+     "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can a",
+     "full_text_file": "essays/marginal_revolution_7.txt"
+    },
+    {
+     "ref": "marginal_revolution#8",
      "title": "Saturday assorted links",
      "published": "2026-11-28T15:29:06+00:00",
      "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living traditio"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Disempowerment vs. net disempowerment",
      "published": "2026-11-28T06:02:07+00:00",
      "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the […] The post Disempowerment vs. net disempowerment appeared f"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Friday assorted links",
      "published": "2026-11-27T17:39:47+00:00",
      "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "India is on the Move",
      "published": "2026-11-27T12:17:03+00:00",
      "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REV"
@@ -243,15 +250,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#4",
-     "title": "There and back",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-    },
-    {
-     "ref": "psyche#5",
      "title": "What exile was like for the first people called ‘refugees’",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#5",
+     "title": "There and back",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
      "ref": "psyche#6",

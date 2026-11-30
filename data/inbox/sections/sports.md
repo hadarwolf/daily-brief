@@ -109,18 +109,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-11-29T14:05:00Z",
-     "home": "Brighton Hove",
-     "away": "Newcastle",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-11-29T14:05:00Z",
      "home": "Crystal Palace",
      "away": "Hull City",
      "status": "FINISHED",
      "score": "2-3"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-11-29T14:05:00Z",
+     "home": "Brighton Hove",
+     "away": "Newcastle",
+     "status": "FINISHED",
+     "score": "0-1"
     },
     {
      "competition": "Premier League",
@@ -1038,99 +1038,99 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#9",
+     "title": "Messi's season ends as Inter Miami swept by Columbus Crew in playoff first round - 懂球帝",
+     "published": "2026-11-30T01:17:00+00:00",
+     "summary": "Messi's season ends as Inter Miami swept by Columbus Crew in playoff first round 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#10",
      "title": "Lionel Messi facing lengthy layoff after Argentina retirement and MLS exit - The Mirror US - News, Sports, Celebrities and Showbiz",
      "published": "2026-11-29T23:57:00+00:00",
      "summary": "Lionel Messi facing lengthy layoff after Argentina retirement and MLS exit The Mirror US - News, Sports, Celebrities and Showbiz"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami needs younger talent: The major change that could transform Lionel Messi's team in 2027 - Pasión Fútbol",
      "published": "2026-11-29T23:33:00+00:00",
      "summary": "Inter Miami needs younger talent: The major change that could transform Lionel Messi's team in 2027 Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Columbus oust Miami, Cincinnati eliminate Nashville & Son keeps LAFC alive - MLSsoccer.com",
      "published": "2026-11-29T23:19:28+00:00",
      "summary": "Columbus oust Miami, Cincinnati eliminate Nashville & Son keeps LAFC alive MLSsoccer.com"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "MLS Winners and Losers: Lionel Messi's Inter Miami crash out, Son Heung-Min rescues LAFC and Nashville's record-breaking season ends in heartbreak - Goal.com",
      "published": "2026-11-29T22:32:07+00:00",
      "summary": "MLS Winners and Losers: Lionel Messi's Inter Miami crash out, Son Heung-Min rescues LAFC and Nashville's record-breaking season ends in heartbreak Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Lionel Messi's 2026 season in numbers: Historic MLS records and a heartbreaking ending with Inter Miami - Pasión Fútbol",
      "published": "2026-11-29T22:21:00+00:00",
      "summary": "Lionel Messi's 2026 season in numbers: Historic MLS records and a heartbreaking ending with Inter Miami Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Nashville SC and Inter Miami Swept Out of MLS Cup Playoffs in First Round - 懂球帝",
      "published": "2026-11-29T21:33:00+00:00",
      "summary": "Nashville SC and Inter Miami Swept Out of MLS Cup Playoffs in First Round 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Son scores brace as Lewandowski’s Chicago exits MLS playoffs, fueling split talk - Chosunbiz",
      "published": "2026-11-29T21:30:00+00:00",
      "summary": "Son scores brace as Lewandowski’s Chicago exits MLS playoffs, fueling split talk Chosunbiz"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s 2026 finishes but Cristiano Ronaldo can still reach 1,000 career goals this year - Bolavip US",
      "published": "2026-11-29T20:41:41+00:00",
      "summary": "Lionel Messi’s 2026 finishes but Cristiano Ronaldo can still reach 1,000 career goals this year Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "MLS Playoff Format Means Risk for Superteams and Megastars - Front Office Sports",
      "published": "2026-11-29T20:24:15+00:00",
      "summary": "MLS Playoff Format Means Risk for Superteams and Megastars Front Office Sports"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Inter Miami's 2026 season in numbers: Messi's brilliance, defensive struggles and a shocking MLS playoff ex... - Pasión Fútbol",
      "published": "2026-11-29T20:19:00+00:00",
      "summary": "Inter Miami's 2026 season in numbers: Messi's brilliance, defensive struggles and a shocking MLS playoff ex... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
+     "title": "Inter Miami identifies its biggest weakness as Kily González looks to rebuild the defense for 2027 - Pasión Fútbol",
+     "published": "2026-11-29T20:10:00+00:00",
+     "summary": "Inter Miami identifies its biggest weakness as Kily González looks to rebuild the defense for 2027 Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
      "title": "USMNT MLS Recap (November 27-28): Columbus Crew sweep Inter Miami, three clubs force Game 3 - LiveScore",
      "published": "2026-11-29T19:45:42+00:00",
      "summary": "USMNT MLS Recap (November 27-28): Columbus Crew sweep Inter Miami, three clubs force Game 3 LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Messi, Lewandowski and Griezmann Out Early as MLS Playoffs Begin - 懂球帝",
      "published": "2026-11-29T19:18:00+00:00",
      "summary": "Messi, Lewandowski and Griezmann Out Early as MLS Playoffs Begin 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#23",
      "title": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF - JournalArta",
      "published": "2026-11-29T18:36:11+00:00",
      "summary": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF JournalArta"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#24",
      "title": "Lionel Messi’s next chapter after the playoff exit: Carlos Tevez testimonial and an Inter Miami deal through 2028 - Livemint",
      "published": "2026-11-29T17:50:25+00:00",
      "summary": "Lionel Messi’s next chapter after the playoff exit: Carlos Tevez testimonial and an Inter Miami deal through 2028 Livemint"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Columbus Crew Eliminate Inter Miami With Late Rodríguez Goal - JournalArta",
-     "published": "2026-11-29T17:36:31+00:00",
-     "summary": "Columbus Crew Eliminate Inter Miami With Late Rodríguez Goal JournalArta"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Can Lionel Messi win the 2026 MLS MVP award after Inter Miami’s elimination? Who are the finalists? - Diario AS",
-     "published": "2026-11-29T16:51:41+00:00",
-     "summary": "Can Lionel Messi win the 2026 MLS MVP award after Inter Miami’s elimination? Who are the finalists? Diario AS"
     }
    ]
   },
