@@ -828,9 +828,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
-     "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
-     "published": "2026-11-30T11:30:21+00:00",
-     "summary": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray."
+     "title": "Morocco and Senegal face off again at African football awards",
+     "published": "2026-11-30T12:40:53+00:00",
+     "summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday."
     },
     {
      "ref": "bbc_football#1",
@@ -846,33 +846,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#3",
+     "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
+     "published": "2026-11-30T11:30:21+00:00",
+     "summary": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray."
+    },
+    {
+     "ref": "bbc_football#4",
      "title": "Which Premier League players are close to yellow-card suspensions?",
      "published": "2026-11-30T10:18:41+00:00",
      "summary": "Seventeen players are on the brink of a one-match ban in the 2026-27 Premier League."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
      "published": "2026-11-30T09:57:40+00:00",
      "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Brazil legend Neymar passes 500 career goals",
      "published": "2026-11-30T08:07:46+00:00",
      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Podcast: Why McPake is impossible to ignore & is Scottish football improving?",
      "published": "2026-11-30T08:00:00+00:00",
      "summary": "A deep dive into Josh McPake's impressive form and the recent Premiership goal glut."
-    },
-    {
-     "ref": "bbc_football#7",
-     "title": "In-form McBurnie leading 'surprise package' Hull's rise",
-     "published": "2026-11-30T07:37:15+00:00",
-     "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table."
     },
     {
      "ref": "bbc_football#8",
@@ -882,21 +882,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#9",
+     "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+     "published": "2026-11-30T07:37:15+00:00",
+     "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table."
+    },
+    {
+     "ref": "bbc_football#10",
      "title": "Hassan removes Celtic mentions from social media - gossip",
      "published": "2026-11-30T07:33:05+00:00",
      "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-11-30T06:13:33+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    },
-    {
-     "ref": "bbc_football#11",
-     "title": "Underdogs Wales aim to take down 'top dogs' Norway",
-     "published": "2026-11-30T05:19:59+00:00",
-     "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday."
     },
     {
      "ref": "bbc_football#12",
@@ -906,33 +906,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#13",
+     "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+     "published": "2026-11-30T05:19:59+00:00",
+     "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday."
+    },
+    {
+     "ref": "bbc_football#14",
      "title": "Football Daily",
      "published": "2026-11-30T01:06:00+00:00",
      "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Did 'brilliant' Maddison mean to score direct from corner?",
      "published": "2026-11-30T00:21:19+00:00",
      "summary": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
      "published": "2026-11-30T00:05:05+00:00",
      "summary": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incident that was checked by VAR."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
      "published": "2026-11-30T00:05:03+00:00",
      "summary": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City."
-    },
-    {
-     "ref": "bbc_football#17",
-     "title": "Has Scotland got another three-team title race on its hands?",
-     "published": "2026-11-29T23:16:23+00:00",
-     "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?"
     },
     {
      "ref": "bbc_football#18",
@@ -942,39 +942,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#19",
+     "title": "Has Scotland got another three-team title race on its hands?",
+     "published": "2026-11-29T23:16:23+00:00",
+     "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?"
+    },
+    {
+     "ref": "bbc_football#20",
      "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
      "published": "2026-11-29T21:46:15+00:00",
      "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Who has made Troy's Premier League team of the week?",
      "published": "2026-11-29T21:32:07+00:00",
      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
      "published": "2026-11-29T21:20:47+00:00",
      "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
      "published": "2026-11-29T21:16:24+00:00",
      "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
      "published": "2026-11-29T20:44:18+00:00",
      "summary": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?"
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Arsenal not at their best - but do they have realistic title rivals?",
-     "published": "2026-11-29T20:30:23+00:00",
-     "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City."
     }
    ]
   },
@@ -984,75 +984,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Inter Miami failed to build effectively around Messi. Now their 2026 is over - The Guardian",
+     "published": "2026-11-30T13:00:00+00:00",
+     "summary": "Inter Miami failed to build effectively around Messi. Now their 2026 is over The Guardian"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
+     "title": "TAFC: Why was Gyokeres’ handball not given? Plus: Messi, Miami crash out of MLS Cup - The New York Times",
+     "published": "2026-11-30T12:12:37+00:00",
+     "summary": "TAFC: Why was Gyokeres’ handball not given? Plus: Messi, Miami crash out of MLS Cup The New York Times"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "Charlotte vs Cincinnati - beIN SPORTS",
      "published": "2026-11-30T11:35:37+00:00",
      "summary": "Charlotte vs Cincinnati beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#3",
      "title": "The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing? - The New York Times",
      "published": "2026-11-30T11:01:55+00:00",
      "summary": "The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing? The New York Times"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#4",
      "title": "Season of disastrous failure for Inter Miami and Messi - Laodong.vn",
      "published": "2026-11-30T10:05:44+00:00",
      "summary": "Season of disastrous failure for Inter Miami and Messi Laodong.vn"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#5",
      "title": "MLS disaster as Lionel Messi and Inter Miami suffer early playoff exit along with runaway regular-season leaders - The Sun",
-     "published": "2026-11-30T08:45:00+00:00",
+     "published": "2026-11-30T08:53:34+00:00",
      "summary": "MLS disaster as Lionel Messi and Inter Miami suffer early playoff exit along with runaway regular-season leaders The Sun"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#6",
      "title": "Esposito’s hat-trick against Atalanta, Inter - Forza Football",
      "published": "2026-11-30T08:32:31+00:00",
      "summary": "Esposito’s hat-trick against Atalanta, Inter Forza Football"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#7",
      "title": "From defending champions to swept in round one: What’s next for Lionel Messi and Inter Miami? - Diario AS",
      "published": "2026-11-30T08:03:20+00:00",
      "summary": "From defending champions to swept in round one: What’s next for Lionel Messi and Inter Miami? Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#8",
      "title": "Lionel Messi and Inter Miami crash out of MLS playoffs without scoring a single goal - Lente Desportiva",
      "published": "2026-11-30T05:00:00+00:00",
      "summary": "Lionel Messi and Inter Miami crash out of MLS playoffs without scoring a single goal Lente Desportiva"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#9",
      "title": "Messi named among five MLS 2026 MVP finalists despite Inter Miami's early playoff exit - 懂球帝",
      "published": "2026-11-30T04:17:00+00:00",
      "summary": "Messi named among five MLS 2026 MVP finalists despite Inter Miami's early playoff exit 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#10",
      "title": "MLS Playoffs Eastern Conference: Inter Miami and Nashville ousted - Soccer America",
      "published": "2026-11-30T02:48:20+00:00",
      "summary": "MLS Playoffs Eastern Conference: Inter Miami and Nashville ousted Soccer America"
     },
     {
-     "ref": "gnews_inter_miami#9",
-     "title": "Messi's season ends as Inter Miami swept by Columbus Crew in playoff first round - 懂球帝",
-     "published": "2026-11-30T01:17:00+00:00",
-     "summary": "Messi's season ends as Inter Miami swept by Columbus Crew in playoff first round 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi facing lengthy layoff after Argentina retirement and MLS exit - The Mirror US - News, Sports, Celebrities and Showbiz",
      "published": "2026-11-29T23:57:00+00:00",
      "summary": "Lionel Messi facing lengthy layoff after Argentina retirement and MLS exit The Mirror US - News, Sports, Celebrities and Showbiz"
-    },
-    {
-     "ref": "gnews_inter_miami#11",
-     "title": "Inter Miami needs younger talent: The major change that could transform Lionel Messi's team in 2027 - Pasión Fútbol",
-     "published": "2026-11-29T23:33:00+00:00",
-     "summary": "Inter Miami needs younger talent: The major change that could transform Lionel Messi's team in 2027 Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#12",
@@ -1068,9 +1068,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#14",
-     "title": "Lionel Messi's 2026 season in numbers: Historic MLS records and a heartbreaking ending with Inter Miami - Pasión Fútbol",
-     "published": "2026-11-29T22:21:00+00:00",
-     "summary": "Lionel Messi's 2026 season in numbers: Historic MLS records and a heartbreaking ending with Inter Miami Pasión Fútbol"
+     "title": "Americas Football Round Up: Inter Miami and Chicago Eliminated from MLS Playoffs - Extratime Talk",
+     "published": "2026-11-29T21:36:49+00:00",
+     "summary": "Americas Football Round Up: Inter Miami and Chicago Eliminated from MLS Playoffs Extratime Talk"
     },
     {
      "ref": "gnews_inter_miami#15",
@@ -1080,15 +1080,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#16",
-     "title": "Son scores brace as Lewandowski’s Chicago exits MLS playoffs, fueling split talk - Chosunbiz",
-     "published": "2026-11-29T21:30:00+00:00",
-     "summary": "Son scores brace as Lewandowski’s Chicago exits MLS playoffs, fueling split talk Chosunbiz"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi’s 2026 finishes but Cristiano Ronaldo can still reach 1,000 career goals this year - Bolavip US",
      "published": "2026-11-29T20:41:41+00:00",
      "summary": "Lionel Messi’s 2026 finishes but Cristiano Ronaldo can still reach 1,000 career goals this year Bolavip US"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
+     "title": "Match Highlights Crew - Inter Miami - YSscores",
+     "published": "2026-11-29T20:39:25+00:00",
+     "summary": "Match Highlights Crew - Inter Miami YSscores"
     },
     {
      "ref": "gnews_inter_miami#18",
@@ -1098,39 +1098,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#19",
-     "title": "Inter Miami's 2026 season in numbers: Messi's brilliance, defensive struggles and a shocking MLS playoff ex... - Pasión Fútbol",
-     "published": "2026-11-29T20:19:00+00:00",
-     "summary": "Inter Miami's 2026 season in numbers: Messi's brilliance, defensive struggles and a shocking MLS playoff ex... Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
-     "title": "Inter Miami identifies its biggest weakness as Kily González looks to rebuild the defense for 2027 - Pasión Fútbol",
-     "published": "2026-11-29T20:10:00+00:00",
-     "summary": "Inter Miami identifies its biggest weakness as Kily González looks to rebuild the defense for 2027 Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
      "title": "USMNT MLS Recap (November 27-28): Columbus Crew sweep Inter Miami, three clubs force Game 3 - LiveScore",
      "published": "2026-11-29T19:45:42+00:00",
      "summary": "USMNT MLS Recap (November 27-28): Columbus Crew sweep Inter Miami, three clubs force Game 3 LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#22",
-     "title": "Messi, Lewandowski and Griezmann Out Early as MLS Playoffs Begin - 懂球帝",
-     "published": "2026-11-29T19:18:00+00:00",
-     "summary": "Messi, Lewandowski and Griezmann Out Early as MLS Playoffs Begin 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#20",
      "title": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF - JournalArta",
      "published": "2026-11-29T18:36:11+00:00",
      "summary": "2026 MLS Season Was One Of Failure For Lionel Messi, Inter Miami CF JournalArta"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#21",
      "title": "Lionel Messi’s next chapter after the playoff exit: Carlos Tevez testimonial and an Inter Miami deal through 2028 - Livemint",
      "published": "2026-11-29T17:50:25+00:00",
      "summary": "Lionel Messi’s next chapter after the playoff exit: Carlos Tevez testimonial and an Inter Miami deal through 2028 Livemint"
+    },
+    {
+     "ref": "gnews_inter_miami#22",
+     "title": "Columbus Crew Eliminate Inter Miami With Late Rodríguez Goal - JournalArta",
+     "published": "2026-11-29T17:36:31+00:00",
+     "summary": "Columbus Crew Eliminate Inter Miami With Late Rodríguez Goal JournalArta"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Can Lionel Messi win the 2026 MLS MVP award after Inter Miami’s elimination? Who are the finalists? - Diario AS",
+     "published": "2026-11-29T16:51:41+00:00",
+     "summary": "Can Lionel Messi win the 2026 MLS MVP award after Inter Miami’s elimination? Who are the finalists? Diario AS"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "MLS Cup Playoffs: Nashville SC, Inter Miami among latest clubs eliminated - x - SBI Soccer",
+     "published": "2026-11-29T16:28:31+00:00",
+     "summary": "MLS Cup Playoffs: Nashville SC, Inter Miami among latest clubs eliminated - x SBI Soccer"
     }
    ]
   },
@@ -1230,9 +1230,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#15",
-     "title": "Deni Avdija with the first basket of the game, 11/29/2026 - Yahoo Sports",
-     "published": "2026-11-30T02:01:47+00:00",
-     "summary": "Deni Avdija with the first basket of the game, 11/29/2026 Yahoo Sports"
+     "title": "Deni Avdija with the first basket of the game - Yahoo Sports",
+     "published": "2026-11-30T02:01:00+00:00",
+     "summary": "Deni Avdija with the first basket of the game Yahoo Sports"
     },
     {
      "ref": "gnews_israeli_nba#16",

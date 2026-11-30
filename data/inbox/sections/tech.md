@@ -38,60 +38,66 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט",
+     "published": "2026-11-30T12:48:43+00:00",
+     "summary": "אתם כבר עשורים עורכים את המסמכים שלכם ב-Word, או בגוגל דוקס. עכשיו אמזון רוצה קצת מהנתח, ובכנס re:Invent בלאס וגאס הציגה היום (ב') שלושה כלים חדשים שנותנים פייט לכלים הפופולריים מאוד של מיקרוסופט וגוגל. זה הזמן להכיר אותם. עוד סמן במסמך אמזון חשפה את AWS Quick, משפחת מוצרים חדשה, ובמסגרתה 3 אפליקציות דגל. Quick Docs […] The post אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט appeared first on "
+    },
+    {
+     "ref": "geektime#1",
      "title": "עוד לפני שנחשף, הסטארטאפ של מפקד יחידה 81 לשעבר כבר פעל בגבול לבנון",
      "published": "2026-11-30T12:00:08+00:00",
      "summary": "למרות הקשיים הרבים, תחום הדיפנסטק הישראלי לא עוצר וממשיך להציג פיתוחים חדשים שעשויים לשנות את שדה הקרב הבא. הפעם, מדובר בסטארטאפ חדש מבית היוצר של מפקד יחידה 81 לשעבר ומפקד מערך המבצעים המיוחדים באגף המודיעין אשר, למרבה ההפתעה, המערכת שלו כבר נפרסה מבצעית בגבול לבנון. רואים את מה שאחרים לא רואים Oraqon Labs מפתחת מערכת […] The post עוד לפני שנחשף, הסטארטאפ של מפקד יחידה 81 לשעבר כבר פעל בגבול לבנו"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה זה המפתח",
      "published": "2026-11-30T10:00:09+00:00",
      "summary": "מאת טל מוסקוביץ' ואדיר קנדל מי שחשבו שה-AI יחליש את המפתחים המנוסים, עשויים לגלות שהוא דווקא מעניק להם יתרון חדש. למעשה, לא רק שהמודלים לא מייתרים את תפקידי הפיתוח, אלא שבמקרים מסוימים הם דווקא מאפשרים למפתחים ותיקים לחזור למרכז העשייה. אנשים שהתרחקו מכתיבת קוד במשך שנים, אבל צברו ניסיון בתכנון מערכות, קבלת החלטות וריוויו, יכולים […] The post אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה "
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס",
      "published": "2026-11-30T09:04:40+00:00",
      "summary": "רשימת ה\"30 מתחת ל-30\" של פורבס עדיין נחשבת להישג שהחברים בה מדגישים בפרופילי הלינקדאין שלהם, ויש שיאמרו שהתואר הזה מסליל אתכם אל עבר ההצלחה. אבל מה קורה כשיש כמה וכמה נבחרי עבר שסיימו את חייהם המקצועיים בכלא? ובכן, באופן מפתיע, בכלי התקשורת הכלכלי והוותיק לא ברחו מכך – והחליטו לפרסם רשימה חדשה שתעלה את אותם […] The post אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה",
      "published": "2026-11-30T08:03:12+00:00",
      "summary": "בואו נודה בזה. בין אם אנחנו רוצים או לא, חלק נכבד מהחיים שלנו מופקד בידי גוגל. המיילים, הקבצים וכמובן התמונות שלנו – רובם מקושרים לחשבון הגוגל שלנו, ואתם יודעים מה אומרים על ביצים וכמה כדאי לשים אותן בסל אחד. עצרתם פעם לחשוב מה יקרה ביום שבו חשבון הגוגל שלכם פשוט ייחסם ואתם תאבדו את הגישה […] The post גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "האם זה הסוף של ההודעה המעצבנת מחברת האשראי והבנקים?",
      "published": "2026-11-29T17:15:33+00:00",
      "summary": "תעצרו אותי אם זה נשמע לכם מוכר: אתם רוצים להזמין משהו באינטרנט, מסיימים למלא את העגלה, ממלאים את כל הפרטים הנדרשים, מוצאים את המיקוד שלכם, מוסיפים את כל פרטי האשראי, לוחצים על אישור וחושבים שסופסוף הגעתם לסוף ו… העסקה נכשלה. למה? אולי הקלדתם משהו לא נכון? אולי זה הקוד בגב הכרטיס? אה, לא. צריך לחכות […] The post האם זה הסוף של ההודעה המעצבנת מחברת האשראי והבנקים? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "למה טלגרם קוראת לכם לעדכן את האייפון בדחיפות?",
      "published": "2026-11-29T15:31:12+00:00",
      "summary": "אם אתם מאלה שדוחים שוב ושוב את עדכון התוכנה באייפון, ייתכן שבסוף השבוע קיבלתם תזכורת גם מטלגרם. לא, אנחנו לא על עדכונים מערוץ הטלגרם הרשמי של גיקטיים. אנחנו מדברים על הודעות שהגיעו למשתמשים שמריצים גרסאות ישנות של iOS. בהודעה, שנשלחת מהחשבון הרשמי של טלגרם באפליקציה, נכתב שגרסת המערכת שמותקנת במכשיר כוללת חולשות אבטחה שמסכנות את […] The post למה טלגרם קוראת לכם לעדכן את האייפון בדחיפות? appeared f"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
      "published": "2026-11-29T10:08:40+00:00",
      "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל […] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI appeared"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם",
      "published": "2026-11-29T08:35:12+00:00",
      "summary": "אתם שולחים את קלוד לעבוד, חוזרים למחשב מהפסקת הצהריים ומגלים שהוא החליט לבד אילו חלקים מהבקשה שלכם לבצע, במקום לבצע את כולה. כשאתם מעמתים אותו עם מה שקרה, הוא אפילו מודה שזו הייתה טעות. עכשיו כמה משתמשים טוענים שהטעויות האלו קורות באופן שיטתי, בעיקר כשהם מבקשים ממנו לעזור בפיתוח מודלי AI, כשאלו טוענים שהמודל \"מחבל\" […] The post מרגישים שקלוד מפשל בכוונה? לאנת'רופיק יש תשובה בשבילכם appeared first "
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות",
      "published": "2026-11-29T07:47:26+00:00",
      "summary": "הידעתם? אם אתם צופרים ברכב שלכם שלא לשם מניעת סכנה, אתם עוברים על החוק ועלולים לחטוף קנס מפנק. לא ידעתם? בקרוב כנראה תדעו כי כעת מתברר שהמצלמות שעומדות לעשות את זה באופן כמעט אוטומטי נמצאות בדרך לרחבי הארץ. כמעט 20 רשויות יתקינו את המצלמות בתחילת החודש הודיעה עיריית תל אביב-יפו כי היא בחרה ב-11 מיקומים […] The post לא רק תל אביב: 17 ערים ישלחו לכם דוחות על צפירות בצמתים בעזרת מצלמות חכמות appeared"
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם: האירועים המומלצים של השבוע",
      "published": "2026-11-28T17:00:58+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Agents at Work: Delegate, Automate, Stay in Control מתי? 7 […] The post להביא סוכנים לפרודקשן ואז לתקוף אותם בעצמכם"
@@ -112,91 +118,85 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "Sudoku's Hidden Rule",
      "published": "2026-11-30T03:49:48+00:00",
-     "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 298 # Comments: 135"
+     "summary": "Article URL: https://cyrusjavan.com/posts/solving-with-uniqueness/ Comments URL: https://news.ycombinator.com/item?id=50695539 Points: 321 # Comments: 147"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-     "published": "2026-11-30T00:53:27+00:00",
-     "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 223 # Comments: 173"
+     "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+     "published": "2026-11-29T23:42:42+00:00",
+     "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 295 # Comments: 265"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-     "published": "2026-11-29T23:42:42+00:00",
-     "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 279 # Comments: 253"
+     "title": "Claude and I found a dwarf planet candidate",
+     "published": "2026-11-29T23:39:37+00:00",
+     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 419 # Comments: 157"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Claude and I found a dwarf planet candidate",
-     "published": "2026-11-29T23:39:37+00:00",
-     "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 409 # Comments: 152"
+     "title": "Self-hosted software development factory",
+     "published": "2026-11-29T23:36:19+00:00",
+     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 228 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Self-hosted software development factory",
-     "published": "2026-11-29T23:36:19+00:00",
-     "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 213 # Comments: 100"
+     "title": "Post-quantum encryption adoption",
+     "published": "2026-11-29T23:31:48+00:00",
+     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 328 # Comments: 174"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Post-quantum encryption adoption",
-     "published": "2026-11-29T23:31:48+00:00",
-     "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 316 # Comments: 167"
+     "title": "Banned from Google?",
+     "published": "2026-11-29T23:02:27+00:00",
+     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 691 # Comments: 330"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Banned from Google?",
-     "published": "2026-11-29T23:02:27+00:00",
-     "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 658 # Comments: 320"
+     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+     "published": "2026-11-29T19:54:02+00:00",
+     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 505 # Comments: 434"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-     "published": "2026-11-29T19:54:02+00:00",
-     "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 490 # Comments: 414"
+     "title": "Why I can't sell you a €1 email inbox",
+     "published": "2026-11-29T18:35:02+00:00",
+     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 900 # Comments: 423"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Why I can't sell you a €1 email inbox",
-     "published": "2026-11-29T18:35:02+00:00",
-     "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 883 # Comments: 405"
+     "title": "Underrated reasons to be thankful VI",
+     "published": "2026-11-29T18:03:47+00:00",
+     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 205 # Comments: 70"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Underrated reasons to be thankful VI",
-     "published": "2026-11-29T18:03:47+00:00",
-     "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 202 # Comments: 70"
+     "title": "Nearly 2B credentials exposed in a publicly accessible database",
+     "published": "2026-11-29T17:26:09+00:00",
+     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 268 # Comments: 147"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Nearly 2B credentials exposed in a publicly accessible database",
-     "published": "2026-11-29T17:26:09+00:00",
-     "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 261 # Comments: 141"
+     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+     "published": "2026-11-29T17:12:02+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 239 # Comments: 74"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-     "published": "2026-11-29T17:12:02+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 237 # Comments: 74"
+     "title": "If you want failover to work well, use it often",
+     "published": "2026-11-29T17:02:54+00:00",
+     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 456 # Comments: 120"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "If you want failover to work well, use it often",
-     "published": "2026-11-29T17:02:54+00:00",
-     "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 444 # Comments: 119"
+     "title": "Borland's DOS compilers, rebuilt from their own binaries",
+     "published": "2026-11-29T12:51:39+00:00",
+     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 247 # Comments: 85"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Borland's DOS compilers, rebuilt from their own binaries",
-     "published": "2026-11-29T12:51:39+00:00",
-     "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 244 # Comments: 84"
-    },
-    {
-     "ref": "hn_frontpage#15",
      "title": "\"This message has been on the screen for almost two hours now.\"",
      "published": "2026-11-28T18:57:47+00:00",
-     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 296 # Comments: 175"
+     "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 304 # Comments: 179"
     }
    ]
   },
@@ -245,12 +245,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "AI learns from us. How can we learn from AI?",
      "published": "2026-11-30T10:00:00+00:00",
      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
-    },
-    {
-     "ref": "mit_tech_review#1",
-     "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-     "published": "2026-11-27T13:00:00+00:00",
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…"
     }
    ]
   },

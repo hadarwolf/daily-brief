@@ -210,12 +210,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Friday assorted links",
      "published": "2026-11-27T17:39:47+00:00",
      "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems. The post Friday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "India is on the Move",
-     "published": "2026-11-27T12:17:03+00:00",
-     "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China […] The post India is on the Move appeared first on Marginal REV"
     }
    ]
   },
@@ -250,15 +244,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#4",
-     "title": "What exile was like for the first people called ‘refugees’",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
-    },
-    {
-     "ref": "psyche#5",
      "title": "There and back",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
+    },
+    {
+     "ref": "psyche#5",
+     "title": "What exile was like for the first people called ‘refugees’",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
     },
     {
      "ref": "psyche#6",
