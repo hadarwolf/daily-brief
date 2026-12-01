@@ -1,0 +1,227 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-01",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-01T03:57:22+00:00",
+  "stories": [
+    {
+      "id": "coalition-talks-collapse-protest",
+      "kind": "news",
+      "en": {
+        "headline": "Unity Talks Collapse, Netanyahu Calls Supporters to Protest Tonight",
+        "scroll": "Netanyahu's unity offer to opposition leader Gadi Eisenkot collapsed over the weekend; he's now calling supporters to protest outside the Knesset tonight.",
+        "coffee": "Over the weekend, PM Netanyahu proposed a national unity government in which Gadi Eisenkot, chairman of the Yesh! party, would serve as prime minister first under a rotation agreement, with Netanyahu taking over later as what he called a \"replacement prime minister.\" The two met Sunday for about two hours at the Kirya military base in Tel Aviv, but their negotiating teams did not schedule a follow-up meeting, citing \"significant gaps.\" Eisenkot said Monday the sides had \"reached a dead end\" and that he would not accept Netanyahu's offer \"under the current terms.\"\n\nEisenkot is instead negotiating to form a government with Naftali Bennett's Beyachad party, Yair Golan's Democrats, and ultra-Orthodox parties. Bennett said Monday evening that he and Eisenkot were \"agreed on 90% of things\" and called himself optimistic, though associates on both sides described a deeper trust crisis behind the scenes. Talks with United Torah Judaism remain stuck over a conscription-law text that Haredi leaders believe can survive a Supreme Court challenge; one idea reportedly discussed would exempt men over 26 from the draft and freeze arrests of draft evaders in the meantime.\n\nAfter the unity talks broke down, Netanyahu called on supporters to rally outside the Knesset Tuesday evening, attacking a government that would depend on Arab-party support. Likud ministers and MKs said they would attend; the outgoing coalition branded the event a \"unity rally\" of its own. What to watch: whether Eisenkot locks in Haredi backing and swears in a government before Likud's mobilization gains momentum.",
+        "deep": "## Background\n\nIsrael currently has a caretaker government in place while the Knesset's \"change bloc\" — a group of parties opposed to Prime Minister Benjamin Netanyahu's Likud — tries to assemble a governing majority. The bloc is led by Gadi Eisenkot, a former IDF chief of staff who now heads the Yesh! party, and includes Naftali Bennett's Beyachad, Yair Golan's Democrats, and, pending negotiations, ultra-Orthodox parties such as United Torah Judaism (UTJ). Likud and its allies remain in the outgoing coalition.\n\n## The unity offer, and its collapse\n\nOn Saturday night, Netanyahu announced he was offering a national unity government in which Eisenkot would serve as prime minister first, under a rotation agreement, with Netanyahu taking over later in the term as what he termed a \"replacement prime minister.\" Eisenkot and Netanyahu met the next morning for roughly two hours at the Kirya military headquarters in Tel Aviv — a meeting that opened, notably, with a security briefing — while negotiating teams from Yesh! and Beyachad met in parallel. By Sunday night, according to Walla, the two sides' negotiating teams did not schedule another meeting, citing \"significant gaps.\"\n\nBy Monday, Eisenkot was blunter: \"We've reached a dead end,\" he said in a special statement, adding he would not accept Netanyahu's offer \"under the current terms.\" He argued that what Netanyahu was really proposing was for Yesh! and Beyachad to join \"another Netanyahu coalition\" — something, he said, that \"whoever sees themselves as part of the change cannot accept.\" Likud and Eisenkot's camp then traded accusations over who was responsible: Likud MK Ofir Katz said Eisenkot had taken rigid positions and refused to compromise on rotation, conscription, judicial legislation and a possible state commission of inquiry; Eisenkot's representative, Guy Gutman, called that \"lies\" and accused Likud of stalling for time, saying Likud had \"come with absurd demands and gotten an answer on every item.\"\n\n## The other track: Bennett, the Haredim, and conscription\n\nWhile the unity channel with Netanyahu died, Eisenkot kept negotiating with Bennett and the Haredi parties. Bennett and Eisenkot met Monday evening, after which Bennett told reporters the two camps were \"agreed on 90% of things\" and that he was optimistic. Behind the scenes, though, Israeli outlets reported a less settled picture: a senior figure in Eisenkot's party described a trust crisis with Bennett, saying \"Bennett isn't with us, it's unclear what he wants,\" and opposition leader Yair Lapid was reported to have raised concerns about issues Eisenkot still needs to close.\n\nThe toughest knot is conscription. UTJ wants a text exempting ultra-Orthodox men from military service that can survive a challenge at the Supreme Court (Bagatz) — and, according to a UTJ source, no such legally viable wording has yet been found, even though \"most of the party's MKs want to join a government headed by Eisenkot.\" One idea reportedly discussed for an early Eisenkot government is a temporary order exempting men over 26 from the draft and freezing arrests of draft evaders in the meantime. UTJ's Degel HaTorah faction, meanwhile, pushed back publicly against what it called \"a campaign of propaganda and vile incitement\" aimed at the party from the right. The upshot, per Walla, is a standoff: Bennett won't sign a coalition deal until he sees an agreed conscription framework, and the Haredi parties won't sign until Bennett commits first.\n\n## The protest, and what comes next\n\nAfter the unity talks fell apart, Netanyahu called on the public to rally outside the Knesset Tuesday evening, framing it as opposition to a future government \"without him\" that would depend on Arab-party support — at one point referring to Ra'am's Mansour Abbas and Hadash-Ta'al's Ahmad Tibi as the prospective government's real \"landlords.\" Likud ministers and MKs said they would attend; organizers billed it as a rally for a \"Zionist unity government.\" The outgoing coalition, for its part, called the event a \"unity rally\" of its own.\n\nEisenkot's side is racing against that mobilization. Yesh! faction chairman Roi Folkman asked change-bloc and Arab-party factions to ensure full Knesset attendance this week and avoid foreign travel through Monday, a sign the bloc may be preparing to swear in a government soon. At the same time, Eisenkot's camp is reportedly preparing a fallback plan in case talks with the Haredi parties don't produce an agreement in time.\n\n## What to watch\n\nWhether UTJ's negotiators and Eisenkot's team can land on conscription wording that satisfies both ultra-Orthodox rabbinical leaders and withstands Supreme Court scrutiny; whether Bennett's public optimism outlasts the reported trust problems with Eisenkot; and whether Tuesday night's rally becomes a recurring mobilization tool for Likud as the Knesset arithmetic is tested."
+      },
+      "he": {
+        "headline": "המו\"מ לאחדות התפוצץ, נתניהו קורא להפגין הערב",
+        "scroll": "הצעת האחדות של נתניהו לאיזנקוט קרסה בסוף השבוע, ונתניהו קורא כעת לתומכיו להפגין מול הכנסת הערב, בזמן שאיזנקוט ממשיך במו\"מ נפרד להקמת ממשלה.",
+        "coffee": "בסוף השבוע הציע רה\"מ נתניהו ממשלת אחדות לאומית שבה יו\"ר מפלגת ישר!, גדי איזנקוט, יכהן ראשון כראש ממשלה במסגרת רוטציה, ונתניהו עצמו ייכנס לתפקיד בהמשך הקדנציה כ\"ראש ממשלה חליפי\". השניים נפגשו ביום ראשון כשעתיים בבסיס הקריה בתל אביב, בפגישה שנפתחה בעדכון ביטחוני, אך צוותי המו\"מ לא קבעו פגישה נוספת בשל \"פערים משמעותיים\". ביום שני הכריז איזנקוט: \"הגענו למבוי סתום\", והבהיר שלא יקבל את הצעת נתניהו \"בתנאים הנוכחיים\".\n\nבמקביל, איזנקוט ממשיך במו\"מ להקמת ממשלה עם נפתלי בנט (ביחד), יאיר גולן (הדמוקרטים) והמפלגות החרדיות. בנט מסר שהוא ואיזנקוט \"מסוכמים על 90% מהדברים\" והביע אופטימיות, אך גורמים בשני המחנות דיווחו על משבר אמון מתחת לפני השטח. הסלע המרכזי הוא חוק הגיוס: יהדות התורה מבקשת נוסח שיעמוד במבחן בג\"ץ, וכרגע לא נמצא כזה, בעוד שבנט מתנה חתימה על הסכם בראיית מתווה גיוס מוסכם, והחרדים מתנים את הצטרפותם בחתימת בנט קודם.\n\nאחרי קריסת ערוץ האחדות, קרא נתניהו לציבור להפגין הערב מול הכנסת, במחאה על ממשלה שתישען - לדבריו - על המפלגות הערביות. שרי וחברי כנסת מהליכוד הודיעו שיגיעו; הקואליציה היוצאת הגדירה את האירוע \"עצרת אחדות\" משלה. מה לעקוב אחריו: אם איזנקוט יצליח לסגור את מתווה הגיוס עם החרדים ולהשביע ממשלה לפני שההפגנות יתפסו תאוצה.",
+        "deep": "## רקע\n\nישראל נמצאת כיום תחת ממשלת מעבר, בזמן ש\"גוש השינוי\" בכנסת - התארגנות של מפלגות המתנגדות לליכוד בראשות בנימין נתניהו - מנסה להרכיב קואליציה חדשה. בראש הגוש עומד גדי איזנקוט, רמטכ\"ל לשעבר ויו\"ר מפלגת ישר!, ולצדו נפתלי בנט (ביחד), יאיר גולן (הדמוקרטים) ובהמשך - בכפוף למו\"מ - גם המפלגות החרדיות, ובראשן יהדות התורה. הליכוד ובעלות בריתו נותרו בקואליציה היוצאת. מתחת לכותרות הפוליטיות הגדולות מתנהלים בפועל כמה ערוצי מו\"מ בעת ובעונה אחת - עם נתניהו, עם בנט ועם החרדים - וכל אחד מהם משפיע על האחרים, מה שמסביר מדוע כל פרסום של הסכמה או קריסה בערוץ אחד מרעיד גם את השאר.\n\n## הצעת האחדות וקריסתה\n\nבשבת בלילה הודיע נתניהו כי הוא מציע ממשלת אחדות לאומית שבה איזנקוט יכהן ראשון כראש ממשלה במסגרת הסכם רוטציה, ונתניהו עצמו ייכנס לתפקיד בהמשך הקדנציה כ\"ראש ממשלה חליפי\". בבוקר שלמחרת נפגשו השניים כשעתיים בבסיס הקריה בתל אביב - פגישה שנפתחה, לא במקרה, בעדכון ביטחוני - ובמקביל נפגשו גם צוותי המו\"מ של ישר וביחד. עם זאת, לפי וואלה, בעקבות \"פערים משמעותיים\" צוותי המו\"מ לא קבעו פגישה נוספת בתום הערב ההוא.\n\nביום שני כבר היה הניסוח של איזנקוט חד יותר: \"הגענו למבוי סתום\", אמר בהצהרה מיוחדת, והוסיף שלא יקבל את הצעת נתניהו \"בתנאים הנוכחיים\". לדבריו, מה שנתניהו מציע הוא בפועל הצטרפות של ישר וביחד ל\"קואליציית נתניהו נוספת\" - צעד ש\"מי שרואה את עצמו חלק מהשינוי לא יכול לקבל\". בהמשך התגלגל חילופי האשמות בין הצדדים: ח\"כ אופיר כץ מהליכוד טען שאיזנקוט הציג עמדות נוקשות וסירב להתפשר בנושאי הרוטציה, הגיוס, המהפכה המשפטית וועדת חקירה ממלכתית; נציגו של איזנקוט, גיא גוטמן, הכחיש וטען שהליכוד הוא שמשך זמן: \"הגעתם עם בקשות הזויות וקיבלתם מענה על כל סעיף\".\n\n## המסלול המקביל: בנט, החרדים וסוגיית הגיוס\n\nבמקביל לקריסת ערוץ האחדות עם נתניהו, המשיך איזנקוט במו\"מ עם בנט והמפלגות החרדיות. בנט ואיזנקוט נפגשו מוקדם יותר באותו ערב, ובסיומה אמר בנט שהם \"מסוכמים על 90% מהדברים\" והביע אופטימיות. אך מאחורי הקלעים, לפי דיווחים, התמונה הייתה פחות חלקה: בכיר במפלגתו של איזנקוט תיאר משבר אמון עם בנט ואמר \"בנט לא איתנו, לא ברור מה הוא רוצה\", ויאיר לפיד, יו\"ר האופוזיציה, הועלה כמי שהצביע על פינות שעל איזנקוט עדיין לסגור.\n\nהקשר הסבוך ביותר נותר הגיוס. יהדות התורה מבקשת נוסח לחוק פטור מגיוס שיעמוד במבחן בג\"ץ - ולפי מקור במפלגה, נוסח כזה עדיין לא נמצא, אף ש\"רוב הח\"כים מעוניינים להצטרף לממשלה בראשות איזנקוט\". אחת האפשרויות שעלו לממשלת איזנקוט המתגבשת היא הוראת שעה שתפטור מגיוס את מי שעבר את גיל 26 ותקפיא את מעצרי העריקים בשלב זה. ביטאון דגל התורה, מצידו, תקף בפומבי מה שהגדיר \"מסע תועמלני ושיסוי נבזי\" המופנה נגד המפלגה מכיוון הימין. התוצאה, לפי וואלה, היא פקק: בנט לא יחתום על הסכם קואליציוני לפני שיראה מתווה גיוס מוסכם, והחרדים לא יחתמו לפני שבנט יחתום קודם.\n\n## ההפגנה, ומה הלאה\n\nלאחר שערוץ האחדות עם נתניהו קרס, קרא רה\"מ לציבור לצאת להפגין הערב (שלישי) מול הכנסת, במסגרת מחאה על ממשלה \"בלעדיו\" שתישען - לדבריו - על תמיכת המפלגות הערביות; באחת מהתבטאויותיו הוא תיאר את ח\"כ מנסור עבאס (רע\"ם) ואת ח\"כ אחמד טיבי (חד\"ש-תע\"ל) כ\"בעלי הבית\" של הממשלה המתגבשת. שרים וחברי כנסת מהליכוד הודיעו שישתתפו; מארגני ההפגנה הציגו אותה כקריאה ל\"ממשלת אחדות ציונית\". הקואליציה היוצאת, מצידה, הגדירה את האירוע \"עצרת אחדות\" משלה.\n\nמצידו, גוש השינוי ממהר בפעולה: יו\"ר סיעת ישר, רועי פולקמן, פנה לסיעות הגוש ולמפלגות הערביות וביקש להבטיח נוכחות מלאה בכנסת השבוע ולהימנע מנסיעות לחו\"ל עד יום שני - סימן לכך שהגוש אולי מתכנן השבעת ממשלה בקרוב. במקביל, מחנהו של איזנקוט מכין, כך דווח, גם תוכנית חלופית למקרה שהמו\"מ עם החרדים לא יבשיל להסכם.\n\n## מה לעקוב אחריו\n\nהאם משא ומתן ישר-יהדות התורה יצליח להניב נוסח לחוק גיוס שיניח את דעתם של הרבנים החרדים ושל בג\"ץ בעת ובעונה אחת; האם האופטימיות הפומבית של בנט תחזיק מעמד מול משבר האמון המדווח עם איזנקוט; והאם ההפגנה הערב תהפוך לכלי גיוס קבוע בידי הליכוד ככל שהמבחן האריתמטי בכנסת מתקרב. כדאי גם לשים לב למכתבו של רועי פולקמן: דרישה להבטיח נוכחות מלאה בכנסת ולא לצאת לחו\"ל היא לרוב הסימן המוקדם ביותר לכך שמפלגה מתכננת הצבעה גורלית - כולל, אולי, השבעת ממשלה."
+      },
+      "tags": [
+        "coalition-talks",
+        "eisenkot",
+        "netanyahu",
+        "knesset"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "איזנקוט ובנט נפגשים כעת; מקורות במו\"מ: תיתכן חתימה עוד הלילה",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2e59-d445-a3ab-eefb74630000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "מקור ביהדות התורה: המגעים עם איזנקוט תקועים בהיעדר נוסח קביל משפטית",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2dfb-d4e3-a3a6-fffb49f10000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "נתניהו קרא להפגין מול הכנסת נגד ממשלה בלעדיו: \"טיבי ועבאס הם בעלי הבית\"",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2e19-d445-a3ab-eebbd04a0000"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "במקום אחדות - מחאה: נתניהו קורא לציבור לצאת להפגין",
+          "url": "https://www.walla.co.il/news/politics/383963890"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ממשלה באופק? לאחר חילופי המסרים: איזנקוט ובנט נפגשים",
+          "url": "https://www.walla.co.il/news/politics/383963862"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט נגד נתניהו: \"הגענו למבוי סתום\"",
+          "url": "https://www.walla.co.il/news/politics/383963835"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ליברמן: \"נתניהו מסרב לאחדות בגלל ועדת חקירה ממלכתית\"",
+          "url": "https://www.walla.co.il/news/politics/383963809"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הפקק במו\"מ הקואליציוני: בנט מחכה לחרדים, והחרדים מחכים לבנט",
+          "url": "https://www.walla.co.il/news/politics/383963731"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "משנים כיוון? הוראת שעה להקפאת מעצרי עריקים תובא לישיבת הממשלה הראשונה של איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383963674"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "פריצת דרך במגעים? ישר ויהדות התורה מנסחות הסכם",
+          "url": "https://www.walla.co.il/news/politics/383963668"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט מתקרב לבנט, בליכוד הודפים את הטענות על הרוטציה",
+          "url": "https://www.walla.co.il/news/politics/383963644"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו מציע אחדות? ברשת לא ממש השתכנעו",
+          "url": "https://www.walla.co.il/news/politics/383963579"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לקראת השבעת ממשלה? יו\"ר סיעת ישר לגוש השינוי: ודאו נוכחות מלאה בכנסת",
+          "url": "https://www.walla.co.il/news/politics/383963574"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בתום הפגישה: פערים משמעותיים בין נתניהו לאיזנקוט - המו\"מ הופסק",
+          "url": "https://www.walla.co.il/news/politics/383963520"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לאחר ההצעה לאחדות, בגוש השינוי דוחים את רעיון הרוטציה עם נתניהו: \"לא מאמינים לו\"",
+          "url": "https://www.walla.co.il/news/politics/383963479"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"די לשטיקים ולטריקים\": המערכת הפוליטית מגיבה להצהרת נתניהו",
+          "url": "https://www.walla.co.il/news/politics/383963480"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לאחר ההצהרות: נתניהו ואיזנקוט שוחחו וייפגשו מחר בשעה 10:00",
+          "url": "https://www.walla.co.il/news/politics/383963473"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "קרב הבלימה נטול העכבות של נתניהו מתחיל, וזה מה שצפוי לקרות",
+          "url": "https://www.ynet.co.il/news/article/hjfda8o1ql"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"יש פה משקע אישי\": משבר האמון בין בנט לאיזנקוט שמאיים על הרכבת ממשלה",
+          "url": "https://www.ynet.co.il/news/article/yokra14975758"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נתניהו קורא להפגין מול הכנסת - ולא מתחייב להגיע: \"בעזרת השם\"",
+          "url": "https://www.ynet.co.il/news/article/r1mwqiikmx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"עד היום לא החזרתם תשובה\": קרב הגרסאות של נציגי איזנקוט ונתניהו",
+          "url": "https://www.ynet.co.il/news/article/sjx1jljkxx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "התוכנית של איזנקוט למקרה של כישלון המו\"מ עם החרדים",
+          "url": "https://www.ynet.co.il/news/article/rkeo9mijqg"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המנהיג הרוחני של יהדות התורה: לא מתרשם שנגיע להסכמות עם גוש השינוי",
+          "url": "https://www.ynet.co.il/news/article/h16uvxijmg"
+        }
+      ]
+    },
+    {
+      "id": "knesset-repeals-judicial-overhaul-laws",
+      "kind": "news",
+      "en": {
+        "headline": "Knesset Repeals Two Judicial Overhaul Laws in First Reading",
+        "scroll": "The Knesset voted in first reading to repeal two 2023-era judicial overhaul laws, reversing changes to the Judicial Selection Committee and to the Attorney General's legal status.",
+        "coffee": "The Knesset plenum voted Monday night, after a filibuster, to approve in first reading a bill repealing the law that had changed the composition of the Judicial Selection Committee — the panel that selects Israel's judges, including Supreme Court justices — and how it makes decisions. The bill passed 60-43, with no abstentions.\n\nEarlier the same evening, the plenum also approved in first reading a separate bill repealing the law that had weakened the Attorney General's legal status. That bill passed 53-35. Both measures now return to a special Knesset committee for further legislative work before they can come back to the plenum for second and third readings.\n\nThe votes came as the Knesset's \"change bloc\" pushes ahead, in parallel with coalition-formation talks, to roll back legislation passed under the previous Netanyahu-led coalition as part of its 2023 judicial overhaul — an effort that triggered mass protests and a prolonged political crisis at the time. What to watch: whether the repeal bills clear second and third readings before or after a new government is sworn in.",
+        "deep": "## Background\n\nIn 2023, Netanyahu's governing coalition passed a package of laws collectively known as the \"judicial overhaul,\" which its backers said was needed to rebalance power between elected officials and the courts, and which opponents said threatened judicial independence. The package triggered months of mass protests and a prolonged political crisis. Two of its central pieces changed how judges — including Supreme Court justices — are selected, by altering the composition and voting rules of the Judicial Selection Committee, and reduced the legal standing of the Attorney General's opinions for the government.\n\n## Monday night's votes\n\nOn Monday night, the Knesset plenum took a step toward reversing both laws. After a filibuster, MKs voted 60-43, with no abstentions, to approve in first reading a bill repealing the law that had changed the Judicial Selection Committee's composition and decision-making process. Earlier the same evening, the plenum approved in first reading, by 53 to 35, a second bill repealing the law that had weakened the Attorney General's legal status. Both bills, having passed their first reading, now return to a special Knesset committee for further work before they can come back to the plenum for second and third readings — the stage at which a bill actually becomes law.\n\n## Why now\n\nThe repeal votes are moving in parallel with, not in place of, the talks over forming a new government. The bloc of parties opposing Netanyahu's Likud — which holds a majority in the current Knesset after the outgoing coalition's collapse — is using its sitting majority to begin unwinding the 2023 legislation even before a new coalition is formally sworn in. The outgoing coalition used procedural tools, including hours of debate, to slow the process down, which is why the Judicial Selection Committee bill needed a filibuster to clear its first reading.\n\n## What the laws did\n\nThe Judicial Selection Committee is the nine-member body — made up of judges, government ministers, Knesset members and representatives of the bar — that selects judges for all Israeli courts, including the Supreme Court. The 2023 law had changed who sits on it and how it votes, a change critics said would let the governing coalition control judicial appointments; supporters argued it gave elected officials more say over a process previously dominated by sitting judges and the legal establishment. The Attorney General bill, separately, had curtailed the legal weight of the Attorney General's opinions, which in Israel carry significant authority over government conduct; opponents of that law said it removed an important check on the executive, while its backers argued the Attorney General's office had accumulated too much unchecked power over elected governments.\n\n## Second-order effects\n\nReversing these laws before a new coalition takes office matters because it is easier to legislate with an existing majority than to guess what the next government's makeup — and its appetite for revisiting the issue — will look like. It also sets up a marker for the incoming government: if parties now negotiating to form a coalition, including some that supported the original 2023 package, end up governing together, the repealed laws could become a point of friction between them. The episode underscores how central the judiciary and the Attorney General's role remain to Israel's political fault lines, more than three years after the original overhaul triggered nationwide protests.\n\n## What to watch\n\nWhether the two repeal bills clear their second and third readings, and whether that happens before or after a new government is sworn in — which could determine which coalition gets credit, or blame, for the reversal. Also worth watching: whether the repeals become a bargaining chip in the ongoing coalition talks between Eisenkot's bloc and the ultra-Orthodox parties, some of whose MKs voted for the original 2023 legislation."
+      },
+      "he": {
+        "headline": "הכנסת אישרה בקריאה ראשונה ביטול שני חוקי המהפכה המשפטית",
+        "scroll": "מליאת הכנסת אישרה בקריאה ראשונה את ביטול החוק לשינוי הרכב הוועדה לבחירת שופטים ואת ביטול החוק להחלשת מעמד היועץ המשפטי לממשלה.",
+        "coffee": "מליאת הכנסת אישרה אמש בקריאה ראשונה, בתום פיליבסטר, את ביטול החוק לשינוי הרכב הוועדה לבחירת השופטים ואופן קבלת ההחלטות בה - בעד 60 ח\"כים, נגד 43, בלי נמנעים. מוקדם יותר באותו ערב אישרה המליאה בקריאה ראשונה גם הצעת חוק נפרדת לביטול החוק להחלשת מעמד היועץ המשפטי לממשלה, בעד 53 ח\"כים ונגד 35. שתי ההצעות יוחזרו לדיון בוועדה המיוחדת לקראת המשך הליך החקיקה.\n\nההצבעות מתקיימות במקביל למו\"מ הקואליציוני להקמת ממשלה חדשה. גוש השינוי, שמחזיק ברוב במליאה הנוכחית, ממשיך לפרק את חקיקת \"המהפכה המשפטית\" שקידמה ממשלת נתניהו הקודמת - עוד בטרם הושבעה ממשלה חדשה. הקואליציה היוצאת ניסתה להאריך את הדיונים באמצעים פרוצדורליים, ומכאן הפיליבסטר שנדרש כדי להעביר את חוק הוועדה לבחירת שופטים בקריאה ראשונה.\n\nמה לעקוב אחריו: אם שתי ההצעות יעברו גם בקריאה שנייה ושלישית, ואם זה יקרה לפני או אחרי שתושבע ממשלה חדשה - עניין שיכול להשפיע על מי שייזקף לזכותו המהלך.",
+        "deep": "## רקע\n\nב-2023 העבירה הקואליציה שבראשות נתניהו חבילת חוקים שמוכרת כ\"המהפכה המשפטית\", שתומכיה הציגו כצעד הנדרש לאיזון מחדש בין הרשות המבצעת לרשות השופטת, ומתנגדיה טענו שהיא פוגעת בעצמאות המערכת המשפטית. בתגובה פרצו באותה שנה מחאות המוניות וסבב ממושך של משבר פוליטי שנמשך חודשים ארוכים וליווה את ישראל גם בתקופה שלאחר מכן. שני מרכיבים מרכזיים בחבילה שינו את אופן בחירת השופטים - כולל שופטי בית המשפט העליון - על ידי שינוי הרכב הוועדה לבחירת שופטים ואופן ההצבעה בה, והחלישו את מעמד חוות הדעת המשפטיות של היועץ המשפטי לממשלה. שני המרכיבים הללו נחשבו בזמנם לשני הסעיפים השנויים ביותר במחלוקת בכל חבילת החקיקה, בדיוק בשל ההשפעה הישירה שלהם על מערכת האיזונים והבלמים בין הרשויות.\n\n## ההצבעות של הלילה\n\nהלילה (ליל שלישי) נקטה מליאת הכנסת צעד לקראת ביטול שני המרכיבים הללו. בתום פיליבסטר, הצביעו חברי הכנסת 60 בעד ו-43 נגד, בלי נמנעים, לאישור בקריאה ראשונה של הצעת חוק לביטול החוק שהרכיב מחדש את הוועדה לבחירת שופטים ואת אופן קבלת ההחלטות בה. מוקדם יותר באותו ערב אישרה המליאה בקריאה ראשונה, בעד 53 ונגד 35, הצעת חוק נפרדת לביטול החוק שהחליש את מעמד היועץ המשפטי לממשלה. שתי ההצעות, לאחר שעברו קריאה ראשונה, יוחזרו כעת לדיון בוועדה המיוחדת של הכנסת בטרם יוכלו לחזור למליאה לקריאה שנייה ושלישית - השלב שבו הצעת חוק הופכת בפועל לחוק.\n\n## למה עכשיו\n\nההצבעות על הביטול מתקיימות במקביל למו\"מ הקואליציוני להקמת הממשלה החדשה, ולא במקומו. הגוש המתנגד לליכוד - שמחזיק ברוב במליאת הכנסת הנוכחית מאז התפרקות הקואליציה היוצאת - מנצל את הרוב הזה כדי להתחיל לפרק את חקיקת 2023 עוד בטרם הושבעה פורמלית ממשלה חדשה. הקואליציה היוצאת ניסתה להאריך את ההליך באמצעים פרוצדורליים, כולל שעות של דיונים - ומכאן הצורך בפיליבסטר כדי להעביר את חוק הוועדה לבחירת שופטים בקריאה ראשונה.\n\n## מה החוקים הללו עשו בפועל\n\nהוועדה לבחירת שופטים היא הגוף התשעה-חברים - שופטים, שרי ממשלה, חברי כנסת ונציגי לשכת עורכי הדין - שבוחר שופטים לכל בתי המשפט בישראל, ובהם בית המשפט העליון. חוק 2023 שינה את הרכב הוועדה ואת אופן ההצבעה בה, שינוי שמבקריו טענו שהיה מאפשר לקואליציה השלטת לשלוט על מינוי שופטים; תומכי החוק טענו שהוא נותן לנבחרי הציבור השפעה גדולה יותר על הליך שנשלט בעבר בעיקר על ידי שופטים מכהנים והממסד המשפטי. חוק היועץ המשפטי לממשלה, בנפרד, הגביל את המשקל המשפטי של חוות דעתו - עמדה שבישראל נושאת משקל מכריע על פעולת הממשלה; מתנגדי החוק טענו שהוא הסיר בלם חשוב על הרשות המבצעת, ותומכיו טענו שלשכת היועץ המשפטי צברה עוצמה בלתי מרוסנת מול ממשלות נבחרות.\n\n## אפקטים מסדר שני\n\nביטול החוקים בטרם הושבעה ממשלה חדשה חשוב מכיוון שקל יותר לחוקק עם רוב קיים מאשר להמר על הרכב הממשלה הבאה ועל נכונותה לחזור לנושא. הצעד גם קובע רף לממשלה הנכנסת: אם המפלגות שמנהלות כעת מו\"מ להקמת קואליציה - ובהן כאלה שתמכו בשעתו בחבילת 2023 - יסתיימו בסופו של דבר בשותפות ממשלתית משותפת, ביטול החוקים עלול להפוך לנקודת חיכוך בין השותפות. הפרשה ממחישה עד כמה מערכת היחסים בין הממשלה, הרשות השופטת והיועץ המשפטי נותרה קו שבר מרכזי בפוליטיקה הישראלית, יותר משלוש שנים אחרי שהמהפכה המשפטית המקורית הציתה מחאות ברחבי הארץ. היא גם מראה שגוש השינוי לא מחכה לסיום המו\"מ הקואליציוני כדי להתחיל לפעול: כל עוד יש לו רוב במליאה, הוא מנצל אותו, מה שעלול לקבוע עובדות בשטח עוד לפני שידוע מי בדיוק ישב בממשלה הבאה.\n\n## מה לעקוב אחריו\n\nאם שתי הצעות הביטול יעברו גם קריאה שנייה ושלישית - ואם זה יקרה לפני או אחרי השבעת ממשלה חדשה, עניין שיכול להשפיע על מי שייזקף לזכותו המהלך. כדאי גם לעקוב אם ביטול החוקים יהפוך לקלף מיקוח במו\"מ הקואליציוני המתמשך בין גוש איזנקוט למפלגות החרדיות, שחלק מחברי הכנסת שלהן תמכו בחקיקת 2023 המקורית, וכן אם הקואליציה היוצאת תמשיך לנסות לעכב את הדיונים בוועדה המיוחדת באותם אמצעים פרוצדורליים שבהם השתמשה במליאה."
+      },
+      "tags": [
+        "judicial-overhaul",
+        "knesset",
+        "legislation",
+        "attorney-general"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "הכנסת אישרה בקריאה ראשונה את ביטול החוק להחלשת היועמ\"ש",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/000001a2-2dca-d4e3-a3a6-ffeb4a130000"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בקריאה ראשונה: אושרה הצעת החוק לביטול החלשת מעמד היועמ\"ש",
+          "url": "https://www.walla.co.il/news/politics/383963898"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "אחרי פיליבסטר: בוטלו בקריאה ראשונה שני חוקי המהפכה המשפטית",
+          "url": "https://www.ynet.co.il/news/article/r1gndxs1me"
+        }
+      ]
+    },
+    {
+      "id": "abbas-declares-hamas-terror-group",
+      "kind": "news",
+      "en": {
+        "headline": "Ra'am's Mansour Abbas Declares Hamas a Terror Organization",
+        "scroll": "Ra'am chairman Mansour Abbas publicly declared Hamas a terror organization for the first time, drawing a sharp attack from a senior Hamas official who accused him of betrayal.",
+        "coffee": "Mansour Abbas, chairman of the Arab party Ra'am, said in a Saturday interview with Channel 12's Dana Weiss that Hamas is a terror organization — a declaration he had avoided making explicitly until now. Abbas said his earlier reluctance stemmed partly from the political use made of the issue, and from concern that an explicit statement would be read as support for harming the Palestinian population. He said the declaration endangers his life and raises the threat level he faces.\n\nThe remarks drew a swift response from Hamas. Bassem Naim, a member of Hamas's political bureau, accused Abbas the next day of betraying the Palestinian people and Islamic values, calling him \"a Palestinian who sold himself to Satan in pursuit of the illusion of coexistence\" and describing his statement as \"a national apostasy... and a betrayal of Allah, his messenger and the believers.\"\n\nThe episode lands amid a broader debate over Arab parties' role in Israeli coalition politics: Netanyahu, calling for Tuesday's protest against a prospective government relying on Arab-party support, named Abbas alongside MK Ahmad Tibi as its real \"landlords.\" What to watch: whether Abbas's declaration shapes how Ra'am is treated in ongoing coalition calculations.",
+        "deep": "## Background\n\nRa'am, the Islamist-rooted Arab party chaired by Mansour Abbas, became the first Arab party to sit in an Israeli governing coalition when it joined the government formed in 2021 under Naftali Bennett and Yair Lapid. Since then, Abbas has built a political career on advocating pragmatic cooperation between Arab citizens and Israeli institutions, a stance that has drawn criticism both from parts of the Israeli right, who question Arab parties' legitimacy as coalition partners, and from Palestinian factions, including Hamas, who view cooperation with Israeli governments as a form of capitulation.\n\n## The declaration\n\nThat tension came into sharp focus on Saturday, when Abbas told Channel 12's Dana Weiss, in an interview, that Hamas is a terror organization — stating outright something he had avoided declaring so explicitly until now. Abbas explained that he had avoided the statement partly because of the political uses to which the issue had been put against him, and out of concern that doing so would be read as endorsing harm to Palestinian civilians in Gaza. He was direct about the cost: he said the declaration endangers his life and raises the threat level he already faces as an Arab political leader who works inside Israel's political system.\n\n## Hamas's response\n\nThe response from Hamas came within a day. Bassem Naim, a member of the group's political bureau, accused Abbas of betraying the Palestinian people and Islamic values. In a written statement, Naim described Abbas as \"a Palestinian who sold himself to Satan in pursuit of the illusion of coexistence,\" and called his remarks \"a national apostasy... and a betrayal of Allah, his messenger and the believers.\" The severity of that language signals how seriously Hamas treats any public break from an Arab political figure holding elected office inside Israel.\n\n## Why it's landing now\n\nAbbas's declaration did not arrive in a vacuum — it lands in the middle of a Knesset coalition fight in which the role of Arab parties has become a central flashpoint. As Netanyahu called supporters to Tuesday evening's protest against a prospective government formed without him, he named Abbas, alongside Hadash-Ta'al MK Ahmad Tibi, as the real \"landlords\" of any government that would depend on Arab-party support — a framing designed to make that scenario unpalatable to his base. Set against that backdrop, Abbas's unambiguous statement on Hamas reads, at minimum, as a repositioning of Ra'am's politics at a moment when the party's potential role in forming a new coalition is being scrutinized, and attacked, from multiple directions at once.\n\n## Second-order effects\n\nFor Abbas personally, the statement raises his own security risk, by his own account — the kind of language Naim used, branding him an apostate and traitor, is the kind that has historically preceded concrete threats against other public figures who broke similarly with Hamas or with Palestinian armed factions. For Ra'am as a party, the calculus cuts two ways: the declaration could make Ra'am a more palatable coalition partner to Israeli negotiators wary of Arab-party participation in a future government, while at the same time deepening friction with Hamas-aligned constituencies and other Palestinian political currents that Abbas also has to manage. It also gives Netanyahu's camp a ready-made counterpoint whenever it argues that Arab parties cannot be trusted as coalition partners, even as Abbas's own statement cuts directly against that argument.\n\n## What to watch\n\nWhether the declaration changes how Eisenkot's bloc and the Haredi parties weigh Arab-party participation in a new coalition; whether Hamas or affiliated voices escalate beyond Naim's statement; and whether Netanyahu and allied Likud figures keep invoking Abbas by name as they rally opposition to a coalition they say would depend on Arab-party backing. Also worth watching: whether Abbas follows up with further statements on Gaza or conscription that sharpen his positioning toward either of the two audiences he has to answer to."
+      },
+      "he": {
+        "headline": "מנסור עבאס, יו\"ר רע\"ם, מכריז: חמאס הוא ארגון טרור",
+        "scroll": "יו\"ר רע\"ם מנסור עבאס הכריז לראשונה באופן מפורש שחמאס הוא ארגון טרור, וספג בתגובה תקיפה חריפה מבכיר בחמאס שהאשים אותו בבגידה.",
+        "coffee": "יו\"ר מפלגת רע\"ם, ח\"כ מנסור עבאס, הכריז בריאיון לדנה ויס בחדשות 12 בשבת בערב כי חמאס הוא ארגון טרור - הכרזה מפורשת שנמנע ממנה עד כה. עבאס הסביר שההימנעות נבעה, בין היתר, מהשימוש הפוליטי שנעשה בסוגיה, ומחשש שהצהרה חד-משמעית תתפרש כתמיכה בפגיעה באוכלוסייה הפלסטינית בעזה. עבאס הבהיר שההצהרה מסכנת את חייו ומעלה את רמת האיום שהוא נתון בו.\n\nהתגובה מצד חמאס לא אחרה להגיע: באסם נעים, חבר הלשכה המדינית של חמאס, תקף למחרת את עבאס והאשימו בבגידה בעם הפלסטיני ובערכי האסלאם. בהודעה שפרסם כתב נעים שעבאס הוא \"פלסטיני שמכר את עצמו לשטן במרדף אחר אשליית הדו-קיום\", והגדיר את דבריו \"כפירה לאומית... ובגידה באללה, בשליחו ובמאמינים\".\n\nההצהרה מגיעה על רקע דיון רחב יותר על מקומן של המפלגות הערביות בפוליטיקה הקואליציונית: נתניהו, בקריאתו להפגנה הערב נגד ממשלה שתישען - לדבריו - על המפלגות הערביות, נקב בשמו של עבאס לצד ח\"כ אחמד טיבי כ\"בעלי הבית\" של אותה ממשלה. מה לעקוב אחריו: אם ההכרזה תשפיע על האופן שבו רע\"ם נתפסת בחשבונות הקואליציוניים המתגלגלים.",
+        "deep": "## רקע\n\nרע\"ם, המפלגה הערבית בעלת השורשים האסלאמיסטיים שבראשות מנסור עבאס, חרטה את שמה בהיסטוריה הפוליטית הישראלית ב-2021, כשהייתה המפלגה הערבית הראשונה שהצטרפה לקואליציה שלטת בישראל - אז בממשלה שבראשות נפתלי בנט ויאיר לפיד. מאז בנה עבאס מותג פוליטי שמבוסס על שיתוף פעולה פרגמטי עם המוסדות הישראליים בשם האזרחים הערבים - עמדה שמתקוממים נגדה משני צדדים: חלקים בימין הישראלי המפקפקים בלגיטימיות של מפלגות ערביות כשותפות קואליציוניות, וגורמים פלסטיניים, ובהם חמאס, הרואים בשיתוף פעולה עם ממשלות ישראל צורה של כפיפות. המיצוב הכפול הזה - שותף קואליציוני מצד אחד ומנהיג ציבור ערבי בישראל מצד שני - הוא שהופך כל הצהרה פומבית שלו בנושא חמאס או בנושא עזה לאירוע פוליטי בעל משקל, הן בתוך ישראל והן מול הזירה הפלסטינית.\n\n## ההכרזה\n\nהמתח הזה עלה לכותרות בשבת, כשעבאס אמר בריאיון לדנה ויס בחדשות 12 - בפשטות ובאופן ישיר - שחמאס הוא ארגון טרור, הצהרה מפורשת שנמנע ממנה עד כה. עבאס הסביר שההימנעות נבעה, בין היתר, מהשימוש הפוליטי שנעשה בסוגיה נגדו, ומהחשש שהצהרה חד-משמעית תתפרש כתמיכה בפגיעה באזרחים פלסטינים ברצועת עזה. הוא לא הסתיר את המחיר: אמר שההכרזה מסכנת את חייו ומעלה את רמת האיום עליו, כמנהיג פוליטי ערבי הפועל במערכת הפוליטית הישראלית.\n\n## התגובה של חמאס\n\nהתגובה מצד חמאס לא אחרה להגיע - הגיעה כעבור יום. באסם נעים, חבר הלשכה המדינית של חמאס, האשים את עבאס בבגידה בעם הפלסטיני ובערכי האסלאם. בהודעה שפרסם כתב נעים שעבאס הוא \"פלסטיני שמכר את עצמו לשטן במרדף אחר אשליית הדו-קיום\", והגדיר את הצהרתו \"כפירה לאומית לכל דבר... ובגידה באללה, בשליחו ובמאמינים\". חריפות הניסוח מעידה עד כמה חמאס מתייחס בכובד ראש לכל פרישה פומבית ממנו מצד דמות פוליטית ערבית המחזיקה בתפקיד נבחר בתוך ישראל.\n\n## למה זה קורה דווקא עכשיו\n\nהכרזתו של עבאס לא נולדה בחלל ריק - היא מגיעה בעיצומו של מאבק קואליציוני בכנסת שבו מקומן של המפלגות הערביות הפך לנקודת חיכוך מרכזית. בד בבד עם קריאתו של נתניהו לתומכיו לצאת להפגין הערב נגד ממשלה שתוקם בלעדיו, הוא נקב בשמו של עבאס, לצד ח\"כ אחמד טיבי מחד\"ש-תע\"ל, כ\"בעלי הבית\" של ממשלה שתישען - לטענתו - על תמיכת המפלגות הערביות: ניסוח שנועד להציג את התרחיש הזה כבלתי מתקבל על הדעת בעיני בסיס התמיכה שלו. על רקע זה, ההצהרה החד-משמעית של עבאס על חמאס ניתנת לפירוש, לכל הפחות, כמיצוב מחודש של המדיניות של רע\"ם ברגע שבו מקומה האפשרי בהרכבת קואליציה חדשה נתון לבחינה - ולהתקפה - מכמה כיוונים בעת ובעונה אחת.\n\n## השפעות מסדר שני\n\nמבחינתו האישית של עבאס, ההצהרה מעלה את הסיכון הביטחוני שלו, כפי שהוא עצמו ציין - שפת ההאשמות של נעים, שתיארה אותו ככופר ובוגד, היא מהסוג שבעבר קדם לאיומים קונקרטיים על דמויות ציבוריות אחרות שפרשו באופן דומה מחמאס או מגורמים פלסטיניים חמושים. מבחינת רע\"ם כמפלגה, החישוב יכול לפעול בשני כיוונים: ההכרזה עשויה להפוך את רע\"ם לשותפה קואליציונית מתקבלת יותר על הדעת בעיני גורמים ישראליים החוששים מהשתתפות ערבית בממשלה הבאה, ובה בעת להעמיק את החיכוך עם קהלים המזוהים עם חמאס ועם זרמים פלסטיניים נוספים שעבאס נדרש לנהל גם אותם. בכך היא גם מספקת לנתניהו ולמחנהו קרש קפיצה נגדי בכל פעם שהם טוענים שאי אפשר לסמוך על מפלגות ערביות כשותפות קואליציוניות - בדיוק באותו זמן שהצהרתו של עבאס עומדת בסתירה ישירה לאותה טענה.\n\n## מה לעקוב אחריו\n\nאם ההכרזה תשנה את האופן שבו גוש איזנקוט והמפלגות החרדיות שוקלים שיתוף פעולה עם מפלגות ערביות בקואליציה החדשה; אם חמאס או גורמים המזוהים עמו יסלימו את התגובה מעבר להצהרתו של נעים; ואם נתניהו וגורמים בליכוד ימשיכו לנקוב בשמו של עבאס תוך גיוס מחנם נגד קואליציה שלטענתם תישען על תמיכת המפלגות הערביות. שווה גם לעקוב אחרי השאלה אם עבאס עצמו ילווה את ההצהרה בצעדים נוספים - למשל התבטאויות דומות בנושא עזה או הגיוס - שיחדדו עוד יותר את מיצובו מול שני הקהלים שהוא צריך לשרת בעת ובעונה אחת."
+      },
+      "tags": [
+        "raam",
+        "hamas",
+        "mansour-abbas",
+        "coalition-talks"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בחמאס תוקפים את מנסור עבאס: \"בגד בעמו ומכר עצמו לשטן\"",
+          "url": "https://www.walla.co.il/news/politics/383963649"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מנסור עבאס הכריז: \"מגדירים את חמאס כארגון טרור\"",
+          "url": "https://www.walla.co.il/news/politics/383963489"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "נתניהו קרא להפגין מול הכנסת נגד ממשלה בלעדיו: \"טיבי ועבאס הם בעלי הבית\"",
+          "url": "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2e19-d445-a3ab-eebbd04a0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-01",
+  "questions": [
+    {
+      "id": "spain-coalition-history",
+      "section": "geopolitics",
+      "story_id": "spain-far-right-coalition",
+      "answer_index": 0,
+      "en": {
+        "question": "What makes a potential PP-Vox coalition government in Spain particularly historic?",
+        "options": [
+          "It would be the first Spanish government since the Franco dictatorship to include a far-right party",
+          "It would end the monarchy in Spain",
+          "It would make Spain the first EU country governed by a far-right party",
+          "It would be the first coalition government in Spain's history"
+        ],
+        "explanation": "A PP-Vox coalition would give Spain's far right a share of power for the first time in 51 years, since the end of the Franco dictatorship."
+      },
+      "he": {
+        "question": "מה הופך קואליציה אפשרית בין PP לווקס בספרד להיסטורית במיוחד?",
+        "options": [
+          "זו תהיה הממשלה הראשונה בספרד מאז דיקטטורת פרנקו שתכלול מפלגת ימין קיצוני",
+          "הקואליציה תביא לסיום המונרכיה בספרד",
+          "ספרד תהיה המדינה הראשונה באיחוד האירופי שתנוהל על ידי מפלגת ימין קיצוני",
+          "זו תהיה ממשלת הקואליציה הראשונה בהיסטוריה של ספרד"
+        ],
+        "explanation": "קואליציה בין PP לווקס תיתן לימין הקיצוני בספרד נתח בשלטון לראשונה מזה 51 שנה, מאז סוף תקופת פרנקו."
+      }
+    },
+    {
+      "id": "anthropic-speed-limit",
+      "section": "tech",
+      "story_id": "anthropic-pace-the-frontier",
+      "answer_index": 3,
+      "en": {
+        "question": "Why did Anthropic introduce a mandatory 14-day waiting period before training its next AI model?",
+        "options": [
+          "To comply with a new US government regulation on AI training runs",
+          "To give its engineers time to fix a security vulnerability found in the training pipeline",
+          "To match a waiting period OpenAI had already legally mandated industry-wide",
+          "To act as a \"speed limit\" on AI self-improvement, giving humans time to supervise before development accelerates further"
+        ],
+        "explanation": "Anthropic framed the pause explicitly as a way to slow AI \"self-improvement\" so human oversight doesn't fall behind the pace of development."
+      },
+      "he": {
+        "question": "למה אנתרופיק קבעה תקופת המתנה חובה של 14 יום לפני אימון הדגם הבא שלה?",
+        "options": [
+          "כדי לעמוד בתקנה חדשה של ממשלת ארה\"ב על הרצות אימון של AI",
+          "כדי לתת למהנדסים שלה זמן לתקן פרצת אבטחה שהתגלתה בצנרת האימון",
+          "כדי להתאים לתקופת המתנה ש-OpenAI כבר חייבה באופן חוקי על כל התעשייה",
+          "כדי לשמש כ'מגבלת מהירות' על שיפור עצמי של AI, ולתת לבני אדם זמן לפקח לפני שהפיתוח מאיץ עוד יותר"
+        ],
+        "explanation": "אנתרופיק הציגה את ההשהיה במפורש כ'מגבלת מהירות' על 'שיפור עצמי' של AI, כדי שפיקוח אנושי לא יישאר מאחור בקצב הפיתוח."
+      }
+    },
+    {
+      "id": "electra-pay-relabel",
+      "section": "business",
+      "story_id": "electra-ceo-pay-engineering",
+      "answer_index": 3,
+      "en": {
+        "question": "How did Electra's board try to get a big raise for CEO Itamar Deutscher past shareholders who had objected to his pay before?",
+        "options": [
+          "By linking the raise to specific performance targets the CEO had already met",
+          "By moving the vote to a smaller group of shareholders who hadn't objected previously",
+          "By offering the objecting institutional investors a seat on the board in exchange for approval",
+          "By relabeling the raise as retention and non-compete grants instead of a straightforward salary increase"
+        ],
+        "explanation": "Electra presented the increase as retention and non-compete grants rather than a plain raise, a tactic meant to make a similarly sized package look and vote differently in a shareholder vote."
+      },
+      "he": {
+        "question": "איך דירקטוריון אלקטרה ניסה להעביר העלאת שכר גדולה למנכ\"ל איתמר דויטשר מול משקיעים שהתנגדו לשכרו בעבר?",
+        "options": [
+          "על ידי קישור ההעלאה ליעדי ביצוע ספציפיים שהמנכ\"ל כבר השיג",
+          "על ידי העברת ההצבעה לקבוצה קטנה יותר של בעלי מניות שלא התנגדו בעבר",
+          "על ידי הצעת מקום בדירקטוריון למשקיעים המוסדיים המתנגדים בתמורה לאישור",
+          "על ידי הצגת ההעלאה כמענקי שימור ואי-תחרות במקום העלאת שכר ישירה"
+        ],
+        "explanation": "אלקטרה הציגה את התוספת כמענקי שימור ואי-תחרות ולא כהעלאת שכר רגילה, טקטיקה שנועדה לגרום לחבילה בהיקף דומה להיראות ולהיבחן אחרת בהצבעת בעלי המניות."
+      }
+    }
+  ]
+}

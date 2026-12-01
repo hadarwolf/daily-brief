@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-01",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-01T03:57:22+00:00",
+  "stories": [
+    {
+      "id": "electra-ceo-pay-engineering",
+      "kind": "analysis",
+      "en": {
+        "headline": "An Israeli CEO's Pay Raise Shows How Boards Out-Maneuver Shareholder Vetoes",
+        "scroll": "Electra is raising CEO Itamar Deutscher's pay to NIS 16.5 million a year by relabeling it as retention and non-compete bonuses to sidestep shareholder objections.",
+        "coffee": "Electra's board wants to raise the compensation of CEO Itamar Deutscher to NIS 16.5 million a year, up from a package that cost the company NIS 15 million in 2025. Five of Israel's largest institutional investors — Migdal, Clal, Menorah, Phoenix and Harel — have objected to Deutscher's pay before. This time, Electra is presenting the increase as retention and non-compete grants rather than a straight raise, and describes the new structure as comparable in size to what he already earns.\n\nThe maneuver is a case study in the agency problem: the people running a company are not the people who own it, and management has an incentive to extract more value for itself than owners would voluntarily hand over. Public companies in Israel must put senior executive pay to a shareholder vote, and large institutional investors — who manage the public's pension and insurance money — are the main check on it. Splitting a raise into categories like \"retention\" and \"non-compete\" is one way boards try to make an outsized package look, and vote, differently than a plain salary increase would.\n\nWatch whether shareholders approve the new structure, and whether other Israeli companies start using the same retention/non-compete framing to push large executive pay packages past investors who have previously pushed back.",
+        "deep": "## Background: who actually checks a CEO's pay\n\nIn any public company, there's a built-in conflict: the executives running the business and the shareholders who own it don't always want the same thing. Economists call this the agency problem — managers can be tempted to pay themselves more, take less risk than owners would like, or make decisions that serve their own interests before the company's. Pay is the most visible version of this fight, and it's one investors can actually vote on.\n\nIsraeli public companies are required to bring senior executive compensation to a shareholder vote, and large institutional investors — the pension funds, provident funds and insurance companies that manage ordinary people's long-term savings — are usually the ones doing the voting that matters. When five of the country's biggest institutions (Migdal, Clal, Menorah, Phoenix and Harel) object to a pay package, that's a meaningful check, not just noise.\n\n## The story: Electra's restructured raise\n\nElectra's board now wants to raise CEO Itamar Deutscher's compensation to NIS 16.5 million a year. His existing package already cost the company NIS 15 million in 2025 — and those same five institutional investors had objected to it before. Rather than simply proposing a bigger salary, Electra is presenting the increase this time as retention grants and non-compete grants, and describing the resulting package as similar in size to what Deutscher already receives.\n\nThat distinction — salary versus retention pay versus a payment for agreeing not to compete — isn't just semantics. Retention grants are typically framed as the cost of keeping a valuable executive from leaving for a competitor; non-compete payments are framed as compensation for giving up the right to work elsewhere for a period after leaving. Both can be argued to serve the company's interests in ways a flat raise doesn't, which can make them easier to defend in a shareholder vote — even when the total paycheck lands in roughly the same place.\n\n## Why the relabeling matters\n\nThis is a small, concrete example of compensation engineering: structuring pay so that its form, not just its amount, changes how it is evaluated. It matters for two reasons. First, it shows that a shareholder veto is not simply a ceiling on dollar amounts — it is a vote on a specific proposal, and boards learn to design proposals that are more likely to pass. Second, it shows the limits of \"say-on-pay\" style governance: investors can reject this particular structure, but if a board keeps resubmitting similar economics under different labels, the fight can turn into one about process rather than substance.\n\nIt's also a live test of the five institutional investors' credibility. They went on record opposing Deutscher's pay once already. If they wave through a package that costs the company roughly the same amount under a new name, other boards will read that as proof that relabeling works. If they reject it again, it signals that these investors are evaluating the economics, not the paperwork.\n\n## Second-order effects\n\nIf the vote passes, expect other Israeli companies with previously rejected executive pay proposals to try the same retention-and-non-compete framing. It's a template, and templates spread fast once they're shown to work. If the vote fails, it adds to a broader pattern of Israeli institutional investors pushing back more actively on executive pay — which has implications beyond Electra: boards drafting future compensation proposals will have to think harder about how a package is both priced and described, not just how big it is.\n\nEither way, the episode is a reminder that corporate governance fights are often fought over structure and labels, not headline numbers. A CEO's total pay is usually easy to find; the real story is in how that number got built and who had to sign off on each piece of it.\n\n## What to watch\n\nWhether Electra's shareholders approve the new structure, whether any of the five institutional investors issue public positions ahead of the vote, and whether other Israeli companies with previously blocked pay packages adopt similar retention/non-compete language in the coming months."
+      },
+      "he": {
+        "headline": "העלאת השכר של מנכ״ל אלקטרה מדגימה איך דירקטוריונים עוקפים ביקורת של בעלי מניות",
+        "scroll": "אלקטרה מעלה את שכרו של המנכ״ל איתמר דויטשר ל-16.5 מיליון שקל בשנה, בהגדרתו כמענקי שימור ואי-תחרות כדי לעקוף התנגדות בעלי מניות.",
+        "coffee": "דירקטוריון אלקטרה מבקש להעלות את שכרו של המנכ״ל איתמר דויטשר ל-16.5 מיליון שקל בשנה, לעומת חבילה שעלתה לחברה 15 מיליון שקל ב-2025. חמישה מהגופים המוסדיים הגדולים בישראל - מגדל, כלל, מנורה, הפניקס והראל - התנגדו בעבר לשכרו של דויטשר. הפעם אלקטרה מציגה את התוספת כמענקי שימור (retention) ואי-תחרות (non-compete) ולא כהעלאת שכר ישירה, ומתארת את החבילה החדשה כדומה בהיקפה לשכר הקיים.\n\nהמהלך הוא דוגמה קלאסית לבעיית הנציג (agency problem): האנשים שמנהלים חברה אינם האנשים שבבעלותם היא נמצאת, ולהנהלה יש תמריץ לחלץ לעצמה יותר משבעלי המניות היו מוכנים להעניק מרצונם. בחברות ציבוריות בישראל שכר בכירים מחייב הצבעת בעלי מניות, והמשקיעים המוסדיים - שמנהלים את כספי הפנסיה והביטוח של הציבור - הם הבולם המרכזי. חלוקת ההעלאה לקטגוריות כמו 'שימור' ו'אי-תחרות' היא דרך שבה דירקטוריונים מנסים לגרום לחבילה גדולה להיראות, ולהיבחן בהצבעה, אחרת מהעלאת שכר רגילה.\n\nכדאי לעקוב אחרי השאלה אם בעלי המניות יאשרו את המבנה החדש, ואם חברות ישראליות נוספות יאמצו את אותו ניסוח של שימור ואי-תחרות כדי להעביר חבילות שכר גדולות על פני משקיעים שהתנגדו להן בעבר.",
+        "deep": "## רקע: מי בעצם בודק את השכר של מנכ״ל\n\nבכל חברה ציבורית קיים ניגוד אינטרסים מובנה: המנהלים שמפעילים את החברה ובעלי המניות שבבעלותם היא נמצאת לא תמיד רוצים את אותו הדבר. כלכלנים קוראים לזה בעיית הנציג (agency problem) - מצב שבו הדרג המנהל עלול להעדיף להגדיל את שכרו שלו, לקחת פחות סיכונים ממה שבעלי המניות היו רוצים, או לקבל החלטות שמשרתות את האינטרס האישי שלו לפני האינטרס של החברה. שכר הוא הביטוי הגלוי ביותר למאבק הזה, וגם הנקודה שבה למשקיעים יש בפועל זכות הצבעה.\n\nבחברות ציבוריות בישראל, שכר של נושאי משרה בכירים חייב לעבור הצבעה של בעלי המניות, ובדרך כלל המשקיעים המוסדיים הגדולים - קרנות הפנסיה, קופות הגמל וחברות הביטוח שמנהלות את החיסכון לטווח ארוך של הציבור - הם מי שבפועל מכריע בהצבעות האלה. כשחמישה מהגופים המוסדיים הגדולים בישראל (מגדל, כלל, מנורה, הפניקס והראל) מתנגדים לחבילת שכר, זו לא רק רעש - זו בלימה אמיתית.\n\n## הסיפור: השכר המחודש של אלקטרה\n\nדירקטוריון אלקטרה מבקש כעת להעלות את שכרו של המנכ״ל איתמר דויטשר ל-16.5 מיליון שקל בשנה. חבילת השכר הקיימת שלו עלתה לחברה 15 מיליון שקל כבר ב-2025 - וכבר אז התנגדו לה אותם חמשת הגופים המוסדיים. הפעם, במקום להציע פשוט שכר גבוה יותר, אלקטרה מציגה את התוספת כמענקי שימור (retention grants) ומענקי אי-תחרות (non-compete grants), ומתארת את החבילה החדשה כדומה בהיקפה לשכר שדויטשר מקבל כבר היום.\n\nההבחנה הזו - בין שכר רגיל, לבין תגמול על שימור, לבין תשלום בעבור הסכמה לא להתחרות - אינה רק עניין סמנטי. מענק שימור מוצג בדרך כלל כעלות הנדרשת כדי למנוע ממנהל מוכשר לעבור למתחרה; תשלום אי-תחרות מוצג כפיצוי על הוויתור על הזכות לעבוד במקום אחר לתקופה מסוימת אחרי העזיבה. לשני הסוגים אפשר לטעון שהם משרתים את טובת החברה בדרך שהעלאת שכר שטוחה אינה משרתת - מה שעשוי להקל על הגנתם בהצבעת בעלי המניות, גם אם בסיכום הכולל מדובר בערך דומה.\n\n## למה הניסוח חשוב\n\nזו דוגמה קטנה וקונקרטית להנדסת שכר (compensation engineering): בניית התגמול כך שהצורה שלו, ולא רק הסכום, משנה את האופן שבו הוא נבחן. יש לכך שתי השלכות. ראשית, זה מראה שזכות הווטו של בעלי המניות אינה רק תקרה על סכום בשקלים - היא הצבעה על הצעה ספציפית, ודירקטוריונים לומדים לנסח הצעות שסיכויי האישור שלהן גבוהים יותר. שנית, זה חושף את המגבלות של ממשל תאגידי מהסוג של הצבעת בעלי מניות על שכר (say-on-pay): משקיעים יכולים לדחות מבנה מסוים, אבל אם דירקטוריון ממשיך להגיש את אותה כלכלה בפועל תחת תוויות שונות, המאבק עשוי להפוך לדיון על ניסוח ולא על מהות.\n\nזה גם מבחן אמינות לחמשת הגופים המוסדיים. הם התנגדו בעבר באופן פומבי לשכרו של דויטשר. אם הם יאשרו הפעם חבילה שעולה לחברה סכום דומה בשם אחר, זה יתפרש על ידי דירקטוריונים אחרים כהוכחה שניסוח מחדש עובד. אם הם ידחו אותה שוב, זה יאותת שהם בוחנים את הכלכלה שמאחורי ההצעה ולא רק את הניסוח הפורמלי שלה.\n\n## השלכות מדרגה שנייה\n\nאם ההצבעה תעבור, סביר שחברות ישראליות נוספות שחבילות השכר של המנכ״לים שלהן נדחו בעבר ינסו את אותו מתווה של שימור ואי-תחרות. זהו תבנית (template), ותבניות מתפשטות מהר כשמוכיחים שהן עובדות. אם ההצבעה תיכשל, זה יצטרף לדפוס רחב יותר של משקיעים מוסדיים בישראל שדוחפים בחזרה באגרסיביות רבה יותר נגד שכר מנהלים - מה שמשמעותו חוצה את אלקטרה: דירקטוריונים שיגבשו הצעות שכר עתידיות יצטרכו לחשוב טוב יותר לא רק על גודל החבילה אלא גם על האופן שבו היא מתומחרת ומתוארת.\n\nבכל מקרה, הפרשה מזכירה שמאבקי ממשל תאגידי מתנהלים לא פעם על מבנה ותוויות, ולא על המספר הסופי בכותרת. את השכר הכולל של מנכ״ל קל בדרך כלל למצוא; הסיפור האמיתי הוא איך המספר הזה נבנה, ומי היה צריך לאשר כל חלק בו.\n\n## מה לעקוב\n\nהאם בעלי המניות של אלקטרה יאשרו את המבנה החדש, האם מי מחמשת הגופים המוסדיים יפרסם עמדה פומבית לפני ההצבעה, והאם חברות ישראליות נוספות שחבילות השכר שלהן נחסמו בעבר יאמצו ניסוח דומה של שימור ואי-תחרות בחודשים הקרובים."
+      },
+      "tags": [
+        "executive-pay",
+        "corporate-governance",
+        "israel",
+        "agency-problem"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "16 מיליון שקל בשנה: המניפולציה להכשרת שכר העתק למנכ\"ל אלקטרה, איתמר דויטשר",
+          "url": "https://www.themarker.com/markets/2026-11-30/ty-article/.premium/000001a2-2cd7-d4e3-a3a6-ffff8f110000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 3976.6399,
+      "prev_close": 3941.2,
+      "change_pct": 0.9,
+      "as_of": "2026-11-30"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7344.73,
+      "prev_close": 7297.4902,
+      "change_pct": 0.65,
+      "as_of": "2026-11-30"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2784,
+      "prev_close": 3.3262,
+      "change_pct": -1.44,
+      "as_of": "2026-12-01"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.95,
+      "prev_close": 95.44,
+      "change_pct": -6.8,
+      "as_of": "2026-11-30"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 60426.5586,
+      "prev_close": 59959.4844,
+      "change_pct": 0.78,
+      "as_of": "2026-12-01"
+    }
+  }
+}
