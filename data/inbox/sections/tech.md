@@ -20,123 +20,123 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
-     "title": "Jensen Huang doesn't think he gave secret info to Chinese spy, he tells Congress",
+     "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+     "published": "2026-12-01T19:17:08+00:00",
+     "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
+    },
+    {
+     "ref": "ars_technica#1",
+     "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+     "published": "2026-12-01T19:00:41+00:00",
+     "summary": "New features are rolling out on Android starting today."
+    },
+    {
+     "ref": "ars_technica#2",
+     "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
      "published": "2026-12-01T18:40:54+00:00",
      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#3",
      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
      "published": "2026-12-01T18:30:04+00:00",
      "summary": "Best Buy said it would stop selling physical movie discs in 2024."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#4",
      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
      "published": "2026-12-01T18:07:21+00:00",
      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\""
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#5",
      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
      "published": "2026-12-01T17:32:56+00:00",
      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views."
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#6",
      "title": "Is accountability coming for Trump administration's war on science?",
      "published": "2026-12-01T15:14:44+00:00",
      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee."
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#7",
      "title": "Earth just spent a full week above 2° C of warming for the first time",
      "published": "2026-12-01T14:15:12+00:00",
      "summary": "A warming planet crosses a troubling new temperature milestone."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#8",
      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
      "published": "2026-11-30T23:29:26+00:00",
      "summary": "\"We made our accounting folks extremely ecstatic.\""
     },
     {
-     "ref": "ars_technica#7",
+     "ref": "ars_technica#9",
      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
      "published": "2026-11-30T22:19:21+00:00",
      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\""
     },
     {
-     "ref": "ars_technica#8",
+     "ref": "ars_technica#10",
      "title": "China’s new export rules may block US access to robotics hardware",
      "published": "2026-11-30T22:07:30+00:00",
      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain."
     },
     {
-     "ref": "ars_technica#9",
+     "ref": "ars_technica#11",
      "title": "Apple launches its first (RED) products in three years",
      "published": "2026-11-30T21:27:12+00:00",
      "summary": "(RED) Apple products return for World AIDS day."
     },
     {
-     "ref": "ars_technica#10",
+     "ref": "ars_technica#12",
      "title": "Amazon takes another shot at productivity software, this time with AI agents",
      "published": "2026-11-30T20:13:36+00:00",
      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
     },
     {
-     "ref": "ars_technica#11",
+     "ref": "ars_technica#13",
      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
      "published": "2026-11-30T19:45:37+00:00",
      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?"
     },
     {
-     "ref": "ars_technica#12",
+     "ref": "ars_technica#14",
      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
      "published": "2026-11-30T19:38:05+00:00",
      "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says."
     },
     {
-     "ref": "ars_technica#13",
+     "ref": "ars_technica#15",
      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
      "published": "2026-11-30T18:28:09+00:00",
      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain."
     },
     {
-     "ref": "ars_technica#14",
+     "ref": "ars_technica#16",
      "title": "The Star Wars: Starfighter teaser is finally here",
      "published": "2026-11-30T18:18:28+00:00",
      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\""
     },
     {
-     "ref": "ars_technica#15",
+     "ref": "ars_technica#17",
      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
      "published": "2026-11-30T17:39:34+00:00",
      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name."
     },
     {
-     "ref": "ars_technica#16",
+     "ref": "ars_technica#18",
      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
      "published": "2026-11-30T17:22:08+00:00",
      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
     },
     {
-     "ref": "ars_technica#17",
+     "ref": "ars_technica#19",
      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
      "published": "2026-11-30T16:31:39+00:00",
      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar."
-    },
-    {
-     "ref": "ars_technica#18",
-     "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-     "published": "2026-11-30T14:40:03+00:00",
-     "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
-    },
-    {
-     "ref": "ars_technica#19",
-     "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-     "published": "2026-11-30T12:00:18+00:00",
-     "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think."
     }
    ]
   },
@@ -266,87 +266,93 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Michael Caine Has Died",
+     "title": "Michael Caine has died",
      "published": "2026-12-01T17:56:29+00:00",
-     "summary": "http://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50718464 Points: 177 # Comments: 46"
+     "summary": "http://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50718464 Points: 260 # Comments: 64"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Anthropic suspended us in the most critical time of the year",
-     "published": "2026-12-01T15:41:50+00:00",
-     "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 245 # Comments: 180"
+     "title": "Claude's 5-minute timer is 23% of your coding bill",
+     "published": "2026-12-01T16:27:59+00:00",
+     "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 177 # Comments: 70"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Cryptopocalypse",
-     "published": "2026-12-01T15:37:49+00:00",
-     "summary": "Article URL: https://www.argmin.net/p/cryptopocalypse Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 237 # Comments: 118"
+     "title": "Anthropic suspended us in the most critical time of the year",
+     "published": "2026-12-01T15:41:50+00:00",
+     "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 293 # Comments: 213"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-     "published": "2026-12-01T14:13:59+00:00",
-     "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 194 # Comments: 103"
+     "title": "Cryptopocalypse",
+     "published": "2026-12-01T15:37:49+00:00",
+     "summary": "Article URL: https://www.argmin.net/p/cryptopocalypse Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 250 # Comments: 129"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Advent of Code 2026",
-     "published": "2026-12-01T13:47:57+00:00",
-     "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 664 # Comments: 293"
+     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+     "published": "2026-12-01T14:13:59+00:00",
+     "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 208 # Comments: 116"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-     "published": "2026-12-01T13:36:15+00:00",
-     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 323 # Comments: 144"
+     "title": "Advent of Code 2026",
+     "published": "2026-12-01T13:47:57+00:00",
+     "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 707 # Comments: 316"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Show HN: A GUI for polishing the text your coding agent writes",
-     "published": "2026-12-01T11:29:50+00:00",
-     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 169 # Comments: 75"
+     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+     "published": "2026-12-01T13:36:15+00:00",
+     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 351 # Comments: 152"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Goals don't work. Rely on your values",
-     "published": "2026-12-01T11:00:09+00:00",
-     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 283 # Comments: 107"
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "published": "2026-12-01T11:29:50+00:00",
+     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 171 # Comments: 76"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Bob's Company",
-     "published": "2026-12-01T08:46:34+00:00",
-     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 450 # Comments: 252"
+     "title": "Goals don't work. Rely on your values",
+     "published": "2026-12-01T11:00:09+00:00",
+     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 292 # Comments: 118"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "C++ Needs to Catch Up",
-     "published": "2026-12-01T08:18:00+00:00",
-     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 218 # Comments: 221"
+     "title": "Bob's Company",
+     "published": "2026-12-01T08:46:34+00:00",
+     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 458 # Comments: 255"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-     "published": "2026-12-01T03:08:58+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 271 # Comments: 55"
+     "title": "C++ Needs to Catch Up",
+     "published": "2026-12-01T08:18:00+00:00",
+     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 226 # Comments: 234"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-     "published": "2026-12-01T00:50:51+00:00",
-     "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 293 # Comments: 173"
+     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+     "published": "2026-12-01T03:08:58+00:00",
+     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 273 # Comments: 55"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-     "published": "2026-11-30T22:58:26+00:00",
-     "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 647 # Comments: 494"
+     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+     "published": "2026-12-01T00:50:51+00:00",
+     "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 295 # Comments: 174"
     },
     {
      "ref": "hn_frontpage#13",
+     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+     "published": "2026-11-30T22:58:26+00:00",
+     "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 658 # Comments: 510"
+    },
+    {
+     "ref": "hn_frontpage#14",
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "published": "2026-11-30T22:55:32+00:00",
-     "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 779 # Comments: 422"
+     "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 783 # Comments: 425"
     }
    ]
   },
@@ -389,12 +395,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
      "published": "2026-11-26T14:00:02+00:00",
      "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he sp"
-    },
-    {
-     "ref": "ieee_spectrum#6",
-     "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
-     "published": "2026-11-24T19:00:01+00:00",
-     "summary": "The trajectory from researcher to top executive at a leading R&D organization doesn’t happen overnight. It took Anthony Vetro nearly 30 years to climb the corporate ladder at Mitsubishi Electric Research Laboratories , in Cambridge, Mass. He joined MERL in 1996, right out of college, and he has worked there ever since. Vetro probably is best known for his research in multimedia signal processing, "
     }
    ]
   },
@@ -500,63 +500,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Wrapped 2026: the annual app recaps are back again",
+     "published": "2026-12-01T19:17:51+00:00",
+     "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
+     "published": "2026-12-01T19:00:00+00:00",
+     "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to […]"
+    },
+    {
+     "ref": "the_verge#2",
+     "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
+     "published": "2026-12-01T18:54:58+00:00",
+     "summary": "The collective bargaining agreement between Major League Baseball and the union representing the players is set to expire at 11:59PM ET tonight. In the hours leading up to the contract's end, MLB is peppering the web with ads in support of its position, at times using influencers in its messaging. MLB has proposed capping player […]"
+    },
+    {
+     "ref": "the_verge#3",
      "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
      "published": "2026-12-01T17:58:48+00:00",
      "summary": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best Cyber Monday deals we found are still hanging around, including one on the fitness-focused Beats Powerbeats Pro 2. Right […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#4",
      "title": "Muse Charm launches this week, and it’s going on sale today",
      "published": "2026-12-01T17:34:13+00:00",
      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#5",
      "title": "Xbox finds a way forward for its Blade game and Arkane",
      "published": "2026-12-01T17:00:00+00:00",
      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the French studio, including selling to Ubisoft. Bloomberg reported last month that bidders for Arkane […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#6",
      "title": "Threads will let you suggest and vote for new communities",
      "published": "2026-12-01T16:10:38+00:00",
      "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#7",
      "title": "Disney Plus finishes adding Hulu’s biggest features",
      "published": "2026-12-01T16:00:00+00:00",
      "summary": "The Disney Plus app is finally finishing its merge with Hulu. An update rolling out over the next few days will give Hulu with Live TV subscribers access to more than 100 channels through Disney Plus, along with premium streaming add-ons. This update will complete Disney's years-long effort to combine its streaming apps, which began […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#8",
      "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
      "published": "2026-12-01T15:58:17+00:00",
      "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta smart glasses and Mercedes-Benz vehicles featuring a front passenger display running the automaker's MB.OS operating syste"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#9",
      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
      "published": "2026-12-01T15:21:28+00:00",
      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "Cyber Monday is over, but some great deals haven’t ended yet",
-     "published": "2026-12-01T15:14:16+00:00",
-     "summary": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday. However, there are significantly fewer available today, and the deals remaining typically aren’t happening at the same wide range of retailers. While far from being the last call for holiday deals (Black Friday’s […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
-     "published": "2026-12-01T15:07:39+00:00",
-     "summary": "Insta360 announced its new Ace Pro 3 action camera in China today with some major upgrades over the Ace Pro 2 that launched two years ago. The Ace Pro 3 carries forward features like an 8K sensor and a 2.5-inch hinged touchscreen on the back, but adds new functionality including swappable lenses, autofocus, and a […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-     "published": "2026-12-01T14:55:32+00:00",
-     "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]"
     }
    ]
   }

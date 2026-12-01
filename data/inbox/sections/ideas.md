@@ -220,12 +220,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Can America grow its way out of debt?",
      "published": "2026-11-29T06:05:34+00:00",
      "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% […] The post Can America grow its way out of debt? appeared first o"
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Can a Language Model Write Like an Economist?",
-     "published": "2026-11-28T19:24:06+00:00",
-     "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance […] The post Can a"
     }
    ]
   },

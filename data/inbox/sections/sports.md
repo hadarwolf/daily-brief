@@ -53,18 +53,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-11-30T20:15:00Z",
-     "home": "SL Benfica",
-     "away": "Famalicão",
-     "status": "FINISHED",
-     "score": "4-0"
-    },
-    {
-     "competition": "Primeira Liga",
-     "kickoff_utc": "2026-11-30T20:15:00Z",
      "home": "Casa Pia",
      "away": "Braga",
      "status": "FINISHED",
      "score": "1-1"
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-11-30T20:15:00Z",
+     "home": "SL Benfica",
+     "away": "Famalicão",
+     "status": "FINISHED",
+     "score": "4-0"
     }
    ],
    "today": [
@@ -640,9 +640,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#16",
-     "title": "Play or play-off? Conflicting priorities in Ward household",
-     "published": "2026-12-01T08:59:01+00:00",
-     "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland."
+     "title": "'I have team-mates whose families are on the front line'",
+     "published": "2026-12-01T07:20:44+00:00",
+     "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country."
     },
     {
      "ref": "bbc_football#17",
@@ -652,27 +652,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#18",
-     "title": "'I have team-mates whose families are on the front line'",
-     "published": "2026-12-01T07:20:44+00:00",
-     "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country."
-    },
-    {
-     "ref": "bbc_football#19",
      "title": "After yet more VAR controversy - is a challenge system the answer?",
      "published": "2026-12-01T06:47:55+00:00",
      "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?"
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#19",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-01T06:15:39+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#20",
      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
      "published": "2026-11-30T22:31:20+00:00",
      "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more."
+    },
+    {
+     "ref": "bbc_football#21",
+     "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+     "published": "2026-11-30T20:06:34+00:00",
+     "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\"."
     },
     {
      "ref": "bbc_football#22",
@@ -682,15 +682,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#23",
-     "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-     "published": "2026-11-30T20:06:34+00:00",
-     "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\"."
-    },
-    {
-     "ref": "bbc_football#24",
      "title": "Millwall release Baker-Boaitey after social media posts",
      "published": "2026-11-30T19:00:59+00:00",
      "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club."
+    },
+    {
+     "ref": "bbc_football#24",
+     "title": "VAR-style manager challenges set for EFL Trophy trial",
+     "published": "2026-11-30T18:59:27+00:00",
+     "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
     }
    ]
   },
@@ -700,27 +700,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Lionel Messi earns MLS recognition despite Inter Miami’s year and could win another award soon - Bolavip US",
+     "published": "2026-12-01T18:56:40+00:00",
+     "summary": "Lionel Messi earns MLS recognition despite Inter Miami’s year and could win another award soon Bolavip US"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "Lionel Messi’s third straight MLS Best XI selection puts him alongside some of the league’s all-time greats - World Soccer Talk",
      "published": "2026-12-01T18:42:52+00:00",
      "summary": "Lionel Messi’s third straight MLS Best XI selection puts him alongside some of the league’s all-time greats World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Cristiano Ronaldo faces Al Nassr contract decision while Lionel Messi’s deal locks him up with Inter Miami - Bolavip US",
      "published": "2026-12-01T17:56:47+00:00",
      "summary": "Cristiano Ronaldo faces Al Nassr contract decision while Lionel Messi’s deal locks him up with Inter Miami Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Lionel Messi can no longer paper over Inter Miami's cracks - it's time for the Herons to rebuild or risk wasting his final years - Goal.com",
      "published": "2026-12-01T17:41:55+00:00",
      "summary": "Lionel Messi can no longer paper over Inter Miami's cracks - it's time for the Herons to rebuild or risk wasting his final years Goal.com"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
-     "title": "Inter Miami F Lionel Messi leads 2026 MLS Best XI - Reuters",
-     "published": "2026-12-01T17:35:43+00:00",
-     "summary": "Inter Miami F Lionel Messi leads 2026 MLS Best XI Reuters"
     },
     {
      "ref": "gnews_inter_miami#4",
@@ -736,117 +736,117 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#6",
+     "title": "Inter Miami F Lionel Messi leads 2026 MLS Best XI - Tacoma News Tribune",
+     "published": "2026-12-01T17:09:12+00:00",
+     "summary": "Inter Miami F Lionel Messi leads 2026 MLS Best XI Tacoma News Tribune"
+    },
+    {
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami F Lionel Messi leads 2026 MLS Best XI - The Lufkin Daily News",
      "published": "2026-12-01T16:57:07+00:00",
      "summary": "Inter Miami F Lionel Messi leads 2026 MLS Best XI The Lufkin Daily News"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Lionel Messi’s contract gives Inter Miami two chances at elusive back-to-back MLS titles - World Soccer Talk",
      "published": "2026-12-01T16:24:08+00:00",
      "summary": "Lionel Messi’s contract gives Inter Miami two chances at elusive back-to-back MLS titles World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Leo Messi Named to 2026 MLS Best XI - Inter Miami CF",
      "published": "2026-12-01T16:05:58+00:00",
      "summary": "Leo Messi Named to 2026 MLS Best XI Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami on the Hunt for a New Striker—Is Germán Berterame’s Future Up in the Air? - Soy Futbol",
      "published": "2026-12-01T15:25:31+00:00",
      "summary": "Inter Miami on the Hunt for a New Striker—Is Germán Berterame’s Future Up in the Air? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi’s Last Big Dream with Inter Miami: The Challenge He Wants to Conquer in MLS 2027 - Soy Futbol",
      "published": "2026-12-01T15:25:21+00:00",
      "summary": "Lionel Messi’s Last Big Dream with Inter Miami: The Challenge He Wants to Conquer in MLS 2027 Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Philip Zinckernagel explains why he has the bragging rights over Lionel Messi - SPORF",
      "published": "2026-12-01T13:10:02+00:00",
      "summary": "Philip Zinckernagel explains why he has the bragging rights over Lionel Messi SPORF"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "South Florida 2027 CFO Awards Honorees Announced - Hoodline",
      "published": "2026-12-01T12:39:34+00:00",
      "summary": "South Florida 2027 CFO Awards Honorees Announced Hoodline"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
+     "title": "Messi has decided to return to Inter Miami - Radar.am",
+     "published": "2026-12-01T11:26:35+00:00",
+     "summary": "Messi has decided to return to Inter Miami Radar.am"
+    },
+    {
+     "ref": "gnews_inter_miami#15",
      "title": "What’s Next for Lionel Messi After Inter Miami’s Shocking Playoff Exit? - Yahoo Sports",
      "published": "2026-12-01T11:13:38+00:00",
      "summary": "What’s Next for Lionel Messi After Inter Miami’s Shocking Playoff Exit? Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
+     "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - Oskaloosa Herald",
+     "published": "2026-12-01T08:03:46+00:00",
+     "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez Oskaloosa Herald"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
+     "title": "Suárez May Have Played Last Game With Messi as Inter Miami Exit Playoffs - 懂球帝",
+     "published": "2026-12-01T04:02:00+00:00",
+     "summary": "Suárez May Have Played Last Game With Messi as Inter Miami Exit Playoffs 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF Columbus Crew Soccer - chronicleonline.com",
-     "published": "2026-12-01T03:55:33+00:00",
+     "published": "2026-12-01T03:55:39+00:00",
      "summary": "Inter Miami CF Columbus Crew Soccer chronicleonline.com"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#19",
+     "title": "Messi and lessons from his first Golden Ball title - Laodong.vn",
+     "published": "2026-12-01T03:15:00+00:00",
+     "summary": "Messi and lessons from his first Golden Ball title Laodong.vn"
+    },
+    {
+     "ref": "gnews_inter_miami#20",
+     "title": "Are UPSETS good for the MLS Playoff? - Morning Footy Stream of Soccer - CBS Sports",
+     "published": "2026-12-01T02:49:33+00:00",
+     "summary": "Are UPSETS good for the MLS Playoff? - Morning Footy Stream of Soccer CBS Sports"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
      "title": "Luis Suárez May Have Played His Last Game Alongside Messi - beIN SPORTS",
      "published": "2026-12-01T02:00:00+00:00",
      "summary": "Luis Suárez May Have Played His Last Game Alongside Messi beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#16",
-     "title": "Leo Messi may consider retirement from MLS following embarrassing Inter Miami exit in playoffs - Audacy",
-     "published": "2026-12-01T00:08:03+00:00",
-     "summary": "Leo Messi may consider retirement from MLS following embarrassing Inter Miami exit in playoffs Audacy"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
-     "title": "Lionel Messi closes 2026 with 41 goals despite Inter Miami’s MLS heartbreak: When will he play again? - World Soccer Talk",
-     "published": "2026-11-30T23:41:19+00:00",
-     "summary": "Lionel Messi closes 2026 with 41 goals despite Inter Miami’s MLS heartbreak: When will he play again? World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
-     "title": "Inter Miami Hits the Reset Button After Playoff Exit: What’s Next for Luis Suárez? - Soy Futbol",
-     "published": "2026-11-30T22:26:13+00:00",
-     "summary": "Inter Miami Hits the Reset Button After Playoff Exit: What’s Next for Luis Suárez? Soy Futbol"
-    },
-    {
-     "ref": "gnews_inter_miami#19",
-     "title": "What dilemma does Inter Miami face in building a team around Lionel Messi? - Yahoo Sports",
-     "published": "2026-11-30T21:48:01+00:00",
-     "summary": "What dilemma does Inter Miami face in building a team around Lionel Messi? Yahoo Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
-     "title": "Messi and Miami Exit in Stunning MLS Playoff Upsets - Yahoo Sports",
-     "published": "2026-11-30T18:20:23+00:00",
-     "summary": "Messi and Miami Exit in Stunning MLS Playoff Upsets Yahoo Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "Inter Miami CF Tickets - Inter Miami CF",
-     "published": "2026-11-30T17:01:10+00:00",
-     "summary": "Inter Miami CF Tickets Inter Miami CF"
-    },
-    {
      "ref": "gnews_inter_miami#22",
-     "title": "Inter Miami CF Academy U-13s Crowned Newell’s Cup Champions in Argentina - Inter Miami CF",
-     "published": "2026-11-30T16:49:03+00:00",
-     "summary": "Inter Miami CF Academy U-13s Crowned Newell’s Cup Champions in Argentina Inter Miami CF"
+     "title": "Inter Miami Awaits Offers for Rodrigo De Paul as Club Considers Major Roster Changes for 2027 - Pasión Fútbol",
+     "published": "2026-12-01T01:40:05+00:00",
+     "summary": "Inter Miami Awaits Offers for Rodrigo De Paul as Club Considers Major Roster Changes for 2027 Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Inter Miami Hits the Reset Button After Messi’s Exit: 5 New Signings on the Horizon and Big Questions About Luis Suárez—What’s Next? - Soy Futbol",
-     "published": "2026-11-30T16:25:48+00:00",
-     "summary": "Inter Miami Hits the Reset Button After Messi’s Exit: 5 New Signings on the Horizon and Big Questions About Luis Suárez—What’s Next? Soy Futbol"
+     "title": "Lionel Messi’s MLS MVP Award Is Not at Risk Despite Inter Miami’s Playoff Elimination - Pasión Fútbol",
+     "published": "2026-12-01T01:17:18+00:00",
+     "summary": "Lionel Messi’s MLS MVP Award Is Not at Risk Despite Inter Miami’s Playoff Elimination Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "What's next for Lionel Messi? On Inter Miami star's possible retirement plans after MLS playoff elimination - Sporting News",
-     "published": "2026-11-30T15:53:09+00:00",
-     "summary": "What's next for Lionel Messi? On Inter Miami star's possible retirement plans after MLS playoff elimination Sporting News"
+     "title": "Riquelme Fillipi Could Earn a Bigger Role at Inter Miami in 2027 After Luis Suárez’s Uncertain Future - Pasión Fútbol",
+     "published": "2026-12-01T00:50:05+00:00",
+     "summary": "Riquelme Fillipi Could Earn a Bigger Role at Inter Miami in 2027 After Luis Suárez’s Uncertain Future Pasión Fútbol"
     }
    ]
   },
@@ -862,9 +862,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
-     "title": "Nets’ Ben Saraf, Drake Powell Still Have Time to Break Through - Yahoo Sports",
-     "published": "2026-12-01T18:00:41+00:00",
-     "summary": "Nets’ Ben Saraf, Drake Powell Still Have Time to Break Through Yahoo Sports"
+     "title": "Nets’ Ben Saraf, Drake Powell Still Have Time to Break Through - roundtable.io",
+     "published": "2026-12-01T18:32:49+00:00",
+     "summary": "Nets’ Ben Saraf, Drake Powell Still Have Time to Break Through roundtable.io"
     },
     {
      "ref": "gnews_israeli_nba#2",
@@ -880,129 +880,129 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#4",
-     "title": "Timberwolves vs. Blazers injury report: LaMelo Ball still out, but Deni Avdija has a chance - ClutchPoints",
-     "published": "2026-12-01T15:39:04+00:00",
-     "summary": "Timberwolves vs. Blazers injury report: LaMelo Ball still out, but Deni Avdija has a chance ClutchPoints"
-    },
-    {
-     "ref": "gnews_israeli_nba#5",
      "title": "Portland Trail Blazers Release Injury Report vs. Minnesota Timberwolves (Dec. 1) - Heavy.com",
      "published": "2026-12-01T12:25:24+00:00",
      "summary": "Portland Trail Blazers Release Injury Report vs. Minnesota Timberwolves (Dec. 1) Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#5",
      "title": "Minnesota Timberwolves @ Portland Trail Blazers Odds - FanDuel Sportsbook",
      "published": "2026-12-01T11:03:52+00:00",
      "summary": "Minnesota Timberwolves @ Portland Trail Blazers Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija injury update ahead of Timberwolves - TalkBasket.net",
      "published": "2026-12-01T09:13:11+00:00",
      "summary": "Deni Avdija injury update ahead of Timberwolves TalkBasket.net"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#7",
      "title": "Ben Saraf News: Shuffled to G League - RotoWire",
      "published": "2026-12-01T04:56:27+00:00",
      "summary": "Ben Saraf News: Shuffled to G League RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija (thigh) questionable Tuesday vs. MIN - NBC Sports",
      "published": "2026-12-01T02:48:54+00:00",
      "summary": "Deni Avdija (thigh) questionable Tuesday vs. MIN NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija: stats, news, and records - BasketNews.com",
      "published": "2026-12-01T02:36:59+00:00",
      "summary": "Deni Avdija: stats, news, and records BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#10",
      "title": "How Deni Avdija's Potential Absence Could Affect Blazers - Sports Illustrated",
      "published": "2026-12-01T02:00:00+00:00",
      "summary": "How Deni Avdija's Potential Absence Could Affect Blazers Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#11",
      "title": "Blazers say Deni Avdija (Quad Contusion) is … - NewsBreak: Local News & Alerts",
      "published": "2026-12-01T01:29:31+00:00",
      "summary": "Blazers say Deni Avdija (Quad Contusion) is … NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#12",
      "title": "Blazers say Deni Avdija (Quad Contusion) is … - Yahoo Sports",
      "published": "2026-12-01T01:15:00+00:00",
      "summary": "Blazers say Deni Avdija (Quad Contusion) is … Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija (thigh) listed questionable Tuesday - FantasyPros",
      "published": "2026-12-01T01:01:00+00:00",
      "summary": "Deni Avdija (thigh) listed questionable Tuesday FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Portland Trail Blazers Reveal Deni Avdija’s Official Injury Status After Scary Exit - Heavy.com",
      "published": "2026-12-01T00:33:00+00:00",
      "summary": "Portland Trail Blazers Reveal Deni Avdija’s Official Injury Status After Scary Exit Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija, Damian Lillard playing status for Blazers vs. Timberwolves revealed - BasketNews.com",
      "published": "2026-12-01T00:23:00+00:00",
      "summary": "Deni Avdija, Damian Lillard playing status for Blazers vs. Timberwolves revealed BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "Trail Blazers' Deni Avdija: Questionable for Tuesday - CBS Sports",
      "published": "2026-12-01T00:19:35+00:00",
      "summary": "Trail Blazers' Deni Avdija: Questionable for Tuesday CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija Injury: Questionable for Tuesday - RotoWire",
      "published": "2026-12-01T00:19:35+00:00",
      "summary": "Deni Avdija Injury: Questionable for Tuesday RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija injures right quadriceps in NBA game — Jerusalem Post - UA.NEWS",
      "published": "2026-11-30T22:24:40+00:00",
      "summary": "Deni Avdija injures right quadriceps in NBA game — Jerusalem Post UA.NEWS"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija suffers quadriceps injury in Portland Trail Blazers victory - The Jerusalem Post",
      "published": "2026-11-30T19:46:29+00:00",
      "summary": "Deni Avdija suffers quadriceps injury in Portland Trail Blazers victory The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#20",
      "title": "Trail Blazers Get Major Deni Avdija Injury Update, Possible Return Timeline - Yahoo Sports",
      "published": "2026-11-30T14:00:23+00:00",
      "summary": "Trail Blazers Get Major Deni Avdija Injury Update, Possible Return Timeline Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#21",
      "title": "Deni Avdija Injury Comes at Awkward Time for Blazers - Sports Illustrated",
      "published": "2026-11-30T14:00:00+00:00",
      "summary": "Deni Avdija Injury Comes at Awkward Time for Blazers Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija beats out Jokic and Doncic for exclusive NBA feat - The Jerusalem Post",
      "published": "2026-11-30T10:29:54+00:00",
      "summary": "Deni Avdija beats out Jokic and Doncic for exclusive NBA feat The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija goes down in pain as Portland stages stunning comeback against New Orleans - Ynetnews",
      "published": "2026-11-30T07:06:17+00:00",
      "summary": "Deni Avdija goes down in pain as Portland stages stunning comeback against New Orleans Ynetnews"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Deni Avdija (quad) will not return Sunday - NBC Sports",
+     "published": "2026-11-30T05:15:55+00:00",
+     "summary": "Deni Avdija (quad) will not return Sunday NBC Sports"
     }
    ]
   }
