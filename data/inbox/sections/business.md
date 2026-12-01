@@ -18,87 +18,87 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
+     "published": "2026-12-01T19:47:20+00:00",
+     "summary": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
      "published": "2026-12-01T19:11:41+00:00",
      "summary": "Two crypto firms with links to the Trump family outlined a complex arrangement that separates their intertwined businesses, with one paying the other to vacate power sites for an artificial intelligence build-out."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Mexico’s Weaker Peso Leads to $6 Billion Haul in Remittances",
      "published": "2026-12-01T19:08:59+00:00",
      "summary": "Cash transfers from Mexicans living abroad to recipients back home jumped to a two-year high of more than $6 billion in October, fueled by the weakening peso."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
      "published": "2026-12-01T18:58:45+00:00",
      "summary": "Investors should look to high-quality government bonds as a hedge against artificial intelligence transition risks, according to Vanguard Group’s chief economist and head of investment strategy Joseph Davis."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
      "published": "2026-12-01T18:58:08+00:00",
      "summary": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Management Inc.’s Akila Grewal."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "NJ Says $1 Billion Pact to Refit ICE Warehouse Defied US Judge",
      "published": "2026-12-01T18:52:19+00:00",
      "summary": "The state of New Jersey claims the Trump administration violated a federal court order by awarding a contract that could ultimately be worth $1 billion to convert a warehouse into an immigrant detention facility before fully weighing the environmental impact."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
      "published": "2026-12-01T18:49:10+00:00",
      "summary": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027",
      "published": "2026-12-01T18:16:04+00:00",
      "summary": "Katrina Dudley, senior investment strategist at Franklin Templeton, expects a strong year for stocks in 2027. She also speaks about Nvidia's CEO Jensen Huang appearing before lawmakers on Capitol Hill. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Soldier Claims Betting on Secrets Is Common in Military, US Says",
      "published": "2026-12-01T18:02:37+00:00",
      "summary": "A US soldier charged with making winning Polymarket bets on the ouster of Venezuelan President Nicolás Maduro plans to argue that it’s “common” for military personnel to trade based on confidential information, prosecutors said."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets",
      "published": "2026-12-01T17:57:38+00:00",
      "summary": "Beneath an imposing portrait of Venezuela’s independence hero, Simón Bolívar, a parade of American and European chief executive officers filed forward one by one to sign oil contracts. The September ceremony at the Miraflores Palace in Caracas marked a once-in-a-generation reopening of Venezuela’s oil reserves, the largest on the planet. Yet one oil chief was conspicuous by his absence: Darren Woo"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Houlihan Investigates Head of Special Situations in Middle East",
      "published": "2026-12-01T17:55:11+00:00",
      "summary": "Investment bank Houlihan Lokey Inc. is conducting an internal investigation on Arun Reddy, a managing director based in Dubai, due to a potential breach of the firm’s compliance policy, according to people familiar with the matter."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Xi Pledges Stronger Ties With North Korea During Kim Visit",
      "published": "2026-12-01T17:54:33+00:00",
      "summary": "Chinese President Xi Jinping called for stronger economic cooperation and closer ties with Pyongyang during talks with North Korean leader Kim Jong Un on his state visit to Beijing. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "BofA’s Subramanian Sets Street-Low 2027 S&P 500 Target of 7,800",
      "published": "2026-12-01T17:34:25+00:00",
      "summary": "Bank of America Corp.’s Savita Subramanian has set the lowest year-end 2027 target for the S&P 500 Index among major Wall Street strategists."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
      "published": "2026-12-01T17:18:53+00:00",
      "summary": "Blerina Uruci, chief US economist at T. Rowe Price, says a stock-market correction of roughly 20% could erase the wealth effect supporting consumer spending and raise concerns for the Fed. She warns that fading economic tailwinds could leave growth vulnerable in 2027, even as the labor market remains resilient. Uruci speaks on “Bloomberg Surveillance.” (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "Aliko Dangote Says ‘We Have Much More Coming’",
-     "published": "2026-12-01T17:16:37+00:00",
-     "summary": "Aliko Dangote, founder and president of Dangote Group and Africa's richest man, says his company has ambitious plans to expand following the launch of Dangote Petroleum Refinery and Petrochemicals — Africa's biggest IPO to date. He said the firm aims to boost refining capacity to 1.4 million barrels a day, invest $15 billion in mining and bring more African investors into capital markets. Dangote "
     },
     {
      "ref": "bloomberg_markets#14",
@@ -144,15 +144,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
-     "published": "2026-12-01T19:11:32+00:00",
-     "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing"
+     "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
+     "published": "2026-12-01T19:28:34+00:00",
+     "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023"
     },
     {
      "ref": "ft_home#1",
-     "title": "Eisenkot moves closer to forming government after coalition deals",
-     "published": "2026-12-01T17:55:49+00:00",
-     "summary": "Yashar party leader aims to ‘move quickly to present a government to Knesset for its approval’"
+     "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
+     "published": "2026-12-01T19:11:32+00:00",
+     "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing"
     },
     {
      "ref": "ft_home#2",
@@ -222,21 +222,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "עליות בוול סטריט בהובלת מניות השבבים; AMD עולה ב-8%",
+     "published": "2026-12-01T19:30:00+00:00",
+     "summary": "בורסות אירופה ננעלו בעליות; פרנקפורט הוסיפה 0.8% לערכה ■ האינפלציה בגוש היורו האטה בנובמבר ■ מחירי הבתים בבריטניה ירדו בנובמבר ■ היצוא מדרום קוריאה יותר מהוכפל בנובמבר"
+    },
+    {
+     "ref": "themarker#1",
      "title": "איילון הסתירה חוות דעת רפואית על נער ונענשה בריבית מיוחדת שהכפילה את הפיצוי",
      "published": "2026-12-01T18:56:56+00:00",
      "summary": "נער שנפצע בבית ספרו נאלץ לתבוע את איילון לאחר שלא מסרה לו את חוות הדעת הרפואית בעניינו ■ במשפט התברר כי לא הייתה מחלוקת בין מומחה מטעם הביטוח לבין המומחה הפרטי על שיעור נכותו ■ בית המשפט קבע כי איילון נהגה בחוסר תום לב וחייב אותה לשלם ריבית מיוחדת, נוסף על תגמולי הביטוח"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "\"הזכות להישכח\" והסדר מיוחד לקטינים — הצעה ליישור קו עם הסטנדרט האירופי בהגנה על פרטיות",
      "published": "2026-12-01T18:09:29+00:00",
      "summary": "משרד המשפטים פירסם תזכיר לתיקון חוק הגנת הפרטיות ובו הצעה לעגן את הזכות לדרוש מחיקת מידע אישי, לאפשר לבני נוער להסכים בעצמם לאיסוף מידע עליהם ולהחיל את החוק גם על חברות טכנולוגיה זרות ■ ארגונים יוכלו להשתמש במידע גם בלי הסכמה במקרים מסוימים, אך יידרשו להבטיח את דיוקו ולמחוק מידע עודף ■ עו\"ד רבקה גניס שפטובסקי: \"הפרת הדרישות עלולה להוביל לעיצומים של מיליוני שקלים\""
-    },
-    {
-     "ref": "themarker#2",
-     "title": "עליות בוול סטריט בהובלת מניות השבבים; AMD עולה ב-7%",
-     "published": "2026-12-01T18:05:00+00:00",
-     "summary": "בורסות אירופה ננעלו בעליות; פרנקפורט הוסיפה 0.8% לערכה ■ האינפלציה בגוש היורו האטה בנובמבר ■ מחירי הבתים בבריטניה ירדו בנובמבר ■ היצוא מדרום קוריאה יותר מהוכפל בנובמבר"
     },
     {
      "ref": "themarker#3",
@@ -538,30 +538,30 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7407.1899,
+   "last": 7407.5498,
    "prev_close": 7344.73,
-   "change_pct": 0.85,
+   "change_pct": 0.86,
    "as_of": "2026-12-01"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2493,
+   "last": 3.2494,
    "prev_close": 3.3262,
    "change_pct": -2.31,
    "as_of": "2026-12-01"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 92.08,
+   "last": 91.94,
    "prev_close": 95.66,
-   "change_pct": -3.74,
+   "change_pct": -3.89,
    "as_of": "2026-12-01"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 60710.1914,
+   "last": 60617.5898,
    "prev_close": 59535.6602,
-   "change_pct": 1.97,
+   "change_pct": 1.82,
    "as_of": "2026-12-01"
   }
  },

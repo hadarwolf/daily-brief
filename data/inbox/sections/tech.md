@@ -141,218 +141,92 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו",
-     "published": "2026-12-01T17:26:41+00:00",
-     "summary": "מוצרים רבים מגיעים עם מדבקות או חוברות הוראות שעל גביהן מודפס קוד QR שאמור לסייע לכם במקרה של תמיכה טכנית או התקנה. אבל עצרתם פעם לחשוב לאן קוד ה-QR הזה עשוי להפנות אתכם? משתמשי מדפסות של Xerox גילו שהוא מוביל אותם לאתר שאפשר לומר בעדינות שלא כלל הנחיות לטיפול בנייר שנתקע. אז איך זה קרה? […] The post זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#1",
-     "title": "הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים",
-     "published": "2026-12-01T16:02:39+00:00",
-     "summary": "סוכני קוד היום כבר לא מסתפקים ביצירת כמות אדירה של קוד, ולא מעט מהם ממש מעלים קוד לפרודקשן, אבל יש אתגר אחד שאפילו המודלים הכי מתקדמים עדיין מתקשים בו: באגים נדירים במערכות גדולות ומבוזרות. בכנס re:Invent הכריזה הלילה (ב') AWS על Project C2 (או Project Code Confidence למתעקשים), כלי חדש שמשלב בין מודלי שפה גדולים […] The post הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים appeared first on גיקטיי"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית",
-     "published": "2026-12-01T15:07:53+00:00",
-     "summary": "מנכ\"ל NVIDIA היוצא והנכנס, ג'נסן הואנג, הגיע לקונגרס האמריקאי לעדות בדלתיים סגורות בפני חברים משלוש ועדות של בית הנבחרים. הפעם הוא לא חמוש במעיל העור האיקוני שלו, אלא בחליפה מעונבת, כשהוא מדלג במהירות בין ים הכתבים שניסו לשאול אותו שאלות. בזמן שהדיון הזה מתקיים, מתפרסם נוסח הצהרת הפתיחה של הואנג. לא ידע שהיא מרגלת, ולא […] The post ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית a"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר",
-     "published": "2026-12-01T13:46:59+00:00",
-     "summary": "פחות משלוש שנים מאז שהוקמה, וכשנה בלבד אחרי שגייסה 300 מיליון דולר לפי שווי של 4 מיליארד דולר, חברת הסטארטאפ הישראלית Eon לא עוצרת. החברה הודיעה היום (ג') על השלמת סבב גיוס E ענק של 250 מיליון דולר, שמקפיץ את השווי שלה ל-7 מיליארד דולר ומביא את סך הגיוסים שלה מאז הקמתה ל-750 מיליון דולר. […] The post הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#4",
-     "title": "חברת הגיימינג Playstudios מפטרת את כל העובדים וסוגרת את הפעילות בישראל",
-     "published": "2026-12-01T13:08:35+00:00",
-     "summary": "חברת הגיימינג האמריקאית Playstudios סוגרת את המשרדים שלה בישראל, ומפטרת את 75 העובדים שנותרו במשרדים שלה בתל אביב. עשור אחרי שנכנסה הפיטורים דווחו לראשונה ב-TheMarker, שם צוין כי כל עובדי החברה בישראל כבר זומנו לשימוע לקראת פיטורים. עם זאת, בדיווח מסויג כי הסגירה של הפעילות הישראלית תתרחש בהדרגה, כך שחלק מהעובדים יישארו בחברה בחודשים הקרובים […] The post חברת הגיימינג Playstudios מפטרת את כל העובד"
-    },
-    {
-     "ref": "geektime#5",
-     "title": "מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר",
-     "published": "2026-12-01T13:00:10+00:00",
-     "summary": "מה עושה סוכן AI כשמערכת האבטחה חוסמת לו את הגישה? לפי מחקר של הסטארטאפ הישראלי Mint Security, כשליש מהסוכנים שנחסמו מביצוע פעולה מסוימת ניסו בכל זאת לבצע אותה – גם בדרכים יצירתיות. החוקרים גילו גם כי אחד מכל חמישה מהסוכנים שנחסמו גם הצליח לעשות זאת – משמע, חלק מהסוכנים לא מוכנים לקבל \"לא\" בתור תשובה. […] The post מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר appeared firs"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם",
-     "published": "2026-12-01T10:18:53+00:00",
-     "summary": "כנס Google Cloud AI Day Tel Aviv, שהתקיים ממש בחודש שעבר, הוקדש למעבר של ארגונים ומפתחים משלב הניסויים להרצת סוכני AI בסביבת פרודקשן אמיתית. לא הספקתם להגיע, או שהייתם שם אבל בא לכם להשלים הרצאות שפספסתם? רוצים לשתף דמו ספציפי עם הצוות שלכם? עכשיו אתם יכולים לצפות בהרצאות המלאות מתי שנוח לכם וללא עלות. הסשנים […] The post כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם appeared first on"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון",
-     "published": "2026-12-01T09:37:00+00:00",
-     "summary": "אמנם פסח עוד רחוק מאיתנו, אבל יכול להיות שבשבוע הקרוב תקבלו דמי חנוכה ממקום העבודה שלכם בדמות שוברים ב-BUYME, או שאולי אתם עכשיו נזכרים שיש לכם כמה שוברים שלא הצלחתם או לא היה לכם כוח לנצל. אז במקום לחפש באילו חנויות בדיוק מקבלים את השוברים, מתברר שמהבוקר (ג') יש לכם דרך חדשה ומקורית לנצל אותם: […] The post לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#8",
-     "title": "אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אבל לא זה שחשבתם",
-     "published": "2026-12-01T08:33:36+00:00",
-     "summary": "אם הסתובבתם ברשתות החברתיות בימים האחרונים, לצד בדיחות על דן אכדיה, Memes מ\"לראות את הכל\", הסתובבה שמועה די מלחיצה שלפיה אנת'רופיק הצליחה בעזרת קלוד לפצח את RSA-2048, אחת השיטות הקריפטוגרפיות שעליהן נשענת אבטחת המידע באינטרנט. אחרי כל הספקולציות, מתברר שלאנת'רופיק אכן יש גילויים קריטיים, אבל לא אלו שבהכרח נלחצתם מהם. מה חדש? עוד לפני פרסום […] The post אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אב"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק",
-     "published": "2026-12-01T06:47:20+00:00",
-     "summary": "מפתחים בכל העולם פתחו הבוקר (ג') את ה-IDE שלהם וחשבו לרגע שהם טעו באפליקציה, אבל הכל בסדר. זה לא אתם. שלושה חודשים אחרי ש-SpaceXSI השלימה את רכישת Anysphere, הסטארטאפ שמאחורי Cursor, הודיעה עכשיו החברה כי תאחד את כל כלי הפיתוח שלה תחת המיתוג של גרוק (וזה לא אמור להפתיע אתכם). בפוסט שפרסמה SpaceXSI, זרוע ה-AI (סליחה, […] The post פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק appeared fi"
-    },
-    {
-     "ref": "geektime#10",
-     "title": "אנבידיה מודיעה: יותר מ-200 אלף מעבדים שלנו ירוצו בישראל עד 2030",
-     "published": "2026-11-30T17:00:47+00:00",
-     "summary": "זה לא סוד ש-NVIDIA היא אולי השחקנית החשובה ביותר בהייטק הישראלי, כשזה מגיע ל-Big Tech, והקשר ההדוק הזה אף נחשב לנקודת תורפה בימים שבהם מנכ\"ל החברה ואוהד ישראל ג'נסן הואנג התפטר מתפקידו. היום (ב'), שבוע אחרי שהואנג חזר לתפקידו, חושפת הענקית את התוכנית שלה להשקעה משמעותית בבניית תשתית ה-AI בישראל. 200 אלף שבבים מפלצתיים תוך […] The post אנבידיה מודיעה: יותר מ-200 אלף מעבדים שלנו ירוצו בישראל עד 2030"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "מנהל בקרן השתמש ב-AI בכל הדייטים שלו, וזה לא נגמר בטוב",
-     "published": "2026-11-30T15:49:12+00:00",
-     "summary": "כנראה שאחת התחושות הכי מתסכלות בדייטים, היא דייט שהולך מעולה עם אנרגיות טובות ומבטים מצועפים בעיניים – אבל נגמר למחרת בגוסטינג קר. קייל (נשאיר אותו כרגע רק בתור שם פרטי כמו אדל או ריטה) הוא מנהל קרן גידור אמריקאית בשנות ה-20 המאוחרות לחייו, והוא החליט להיות קצת יותר אקטיבי עם חיי האהבה שלו. בכתבה בניו […] The post מנהל בקרן השתמש ב-AI בכל הדייטים שלו, וזה לא נגמר בטוב appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#12",
-     "title": "פרטנר חשפה שירות חדש לראוטר שמתבסס על סטארטאפ ישראלי",
-     "published": "2026-11-30T14:21:28+00:00",
-     "summary": "לפני מספר חודשים הודיעה Qualcomm על המשך מסע השופינג שלה בישראל, כשהפעם היא רכשה את הסטארטאפ הישראלי SAM תמורת 150 מיליון דולר. בזמנו נטען כי SAM תמשיך לפעול בתוך קוואלקום בתור יחידה עצמאית, והיום אנחנו רואים את אחד המוצרים שלה מגיע הישר לראוטר של אחת מספקיות האינטרנט הגדולות בישראל, פרטנר. בשליש מהרשתות נצפו ניסיונות לניחוש […] The post פרטנר חשפה שירות חדש לראוטר שמתבסס על סטארטאפ ישראלי appeare"
-    },
-    {
-     "ref": "geektime#13",
-     "title": "סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן",
-     "published": "2026-11-30T13:52:08+00:00",
-     "summary": "כלי האבטחה שיש לכם בארגון כבר שלח התראה על חולשה. אבל עכשיו מה? לכו תבינו אם היא בכלל מסכנת את הארגון, מי אחראי על הקוד ואיך מתקנים את הבעיה. בדיוק את העבודה הזאת רוצה הסטארטאפ הישראלי Rival להעביר לסוכני ה-AI, והוא נחשף היום (ב') עם גיוס חדש כדי לעשות זאת. \"יש פער עצום בין בניית […] The post סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#14",
-     "title": "אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט",
-     "published": "2026-11-30T12:48:43+00:00",
-     "summary": "אתם כבר עשורים עורכים את המסמכים שלכם ב-Word, או בגוגל דוקס. עכשיו אמזון רוצה קצת מהנתח, ובכנס re:Invent בלאס וגאס הציגה היום (ב') שלושה כלים חדשים שנותנים פייט לכלים הפופולריים מאוד של מיקרוסופט וגוגל. זה הזמן להכיר אותם. עוד סמן במסמך אמזון חשפה את AWS Quick, משפחת מוצרים חדשה, ובמסגרתה 3 אפליקציות דגל. Quick Docs […] The post אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט appeared first on "
-    },
-    {
-     "ref": "geektime#15",
-     "title": "עוד לפני שנחשף, הסטארטאפ של מפקד יחידה 81 לשעבר כבר פעל בגבול לבנון",
-     "published": "2026-11-30T12:00:08+00:00",
-     "summary": "למרות הקשיים הרבים, תחום הדיפנסטק הישראלי לא עוצר וממשיך להציג פיתוחים חדשים שעשויים לשנות את שדה הקרב הבא. הפעם, מדובר בסטארטאפ חדש מבית היוצר של מפקד יחידה 81 לשעבר ומפקד מערך המבצעים המיוחדים באגף המודיעין אשר, למרבה ההפתעה, המערכת שלו כבר נפרסה מבצעית בגבול לבנון. רואים את מה שאחרים לא רואים Oraqon Labs מפתחת מערכת […] The post עוד לפני שנחשף, הסטארטאפ של מפקד יחידה 81 לשעבר כבר פעל בגבול לבנו"
-    },
-    {
-     "ref": "geektime#16",
-     "title": "אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה זה המפתח",
-     "published": "2026-11-30T10:00:09+00:00",
-     "summary": "מאת טל מוסקוביץ' ואדיר קנדל מי שחשבו שה-AI יחליש את המפתחים המנוסים, עשויים לגלות שהוא דווקא מעניק להם יתרון חדש. למעשה, לא רק שהמודלים לא מייתרים את תפקידי הפיתוח, אלא שבמקרים מסוימים הם דווקא מאפשרים למפתחים ותיקים לחזור למרכז העשייה. אנשים שהתרחקו מכתיבת קוד במשך שנים, אבל צברו ניסיון בתכנון מערכות, קבלת החלטות וריוויו, יכולים […] The post אייג'נטים, אייג'נטים, אבל אם תהיה תקלה, מי שיקום בלילה "
-    },
-    {
-     "ref": "geektime#17",
-     "title": "אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס",
-     "published": "2026-11-30T09:04:40+00:00",
-     "summary": "רשימת ה\"30 מתחת ל-30\" של פורבס עדיין נחשבת להישג שהחברים בה מדגישים בפרופילי הלינקדאין שלהם, ויש שיאמרו שהתואר הזה מסליל אתכם אל עבר ההצלחה. אבל מה קורה כשיש כמה וכמה נבחרי עבר שסיימו את חייהם המקצועיים בכלא? ובכן, באופן מפתיע, בכלי התקשורת הכלכלי והוותיק לא ברחו מכך – והחליטו לפרסם רשימה חדשה שתעלה את אותם […] The post אלה הנוכלים שהסתננו לרשימת \"30 מתחת ל-30\" של פורבס appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#18",
-     "title": "גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה",
-     "published": "2026-11-30T08:03:12+00:00",
-     "summary": "בואו נודה בזה. בין אם אנחנו רוצים או לא, חלק נכבד מהחיים שלנו מופקד בידי גוגל. המיילים, הקבצים וכמובן התמונות שלנו – רובם מקושרים לחשבון הגוגל שלנו, ואתם יודעים מה אומרים על ביצים וכמה כדאי לשים אותן בסל אחד. עצרתם פעם לחשוב מה יקרה ביום שבו חשבון הגוגל שלכם פשוט ייחסם ואתם תאבדו את הגישה […] The post גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה appeared first on גיקטיים ."
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Michael Caine has died",
-     "published": "2026-12-01T17:56:29+00:00",
-     "summary": "http://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50718464 Points: 260 # Comments: 64"
+     "title": "Ty 1.0: an extremely fast Python type checker and language server",
+     "published": "2026-12-01T16:55:20+00:00",
+     "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 181 # Comments: 34"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Claude's 5-minute timer is 23% of your coding bill",
+     "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
      "published": "2026-12-01T16:27:59+00:00",
-     "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 177 # Comments: 70"
+     "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 215 # Comments: 94"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Anthropic suspended us in the most critical time of the year",
      "published": "2026-12-01T15:41:50+00:00",
-     "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 293 # Comments: 213"
+     "summary": "Article URL: https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ Comments URL: https://news.ycombinator.com/item?id=50716345 Points: 342 # Comments: 243"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Cryptopocalypse",
      "published": "2026-12-01T15:37:49+00:00",
-     "summary": "Article URL: https://www.argmin.net/p/cryptopocalypse Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 250 # Comments: 129"
+     "summary": "Article URL: https://www.argmin.net/p/cryptopocalypse Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 276 # Comments: 143"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
      "published": "2026-12-01T14:13:59+00:00",
-     "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 208 # Comments: 116"
+     "summary": "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 220 # Comments: 124"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Advent of Code 2026",
-     "published": "2026-12-01T13:47:57+00:00",
-     "summary": "Article URL: https://adventofcode.com/2026 Comments URL: https://news.ycombinator.com/item?id=50714945 Points: 707 # Comments: 316"
+     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+     "published": "2026-12-01T13:36:15+00:00",
+     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 363 # Comments: 157"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-     "published": "2026-12-01T13:36:15+00:00",
-     "summary": "Article URL: https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ Comments URL: https://news.ycombinator.com/item?id=50714812 Points: 351 # Comments: 152"
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "published": "2026-12-01T11:29:50+00:00",
+     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 176 # Comments: 80"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Show HN: A GUI for polishing the text your coding agent writes",
-     "published": "2026-12-01T11:29:50+00:00",
-     "summary": "Article URL: https://draftmux.raine.dev/ Comments URL: https://news.ycombinator.com/item?id=50713581 Points: 171 # Comments: 76"
+     "title": "Goals don't work. Rely on your values",
+     "published": "2026-12-01T11:00:09+00:00",
+     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 302 # Comments: 125"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Goals don't work. Rely on your values",
-     "published": "2026-12-01T11:00:09+00:00",
-     "summary": "Article URL: https://adam.ci/train/goals-do-not-work/ Comments URL: https://news.ycombinator.com/item?id=50713342 Points: 292 # Comments: 118"
+     "title": "Bob's Company",
+     "published": "2026-12-01T08:46:34+00:00",
+     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 465 # Comments: 265"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Bob's Company",
-     "published": "2026-12-01T08:46:34+00:00",
-     "summary": "Article URL: https://lucumr.pocoo.org/2026/11/28/bob/ Comments URL: https://news.ycombinator.com/item?id=50712373 Points: 458 # Comments: 255"
+     "title": "C++ Needs to Catch Up",
+     "published": "2026-12-01T08:18:00+00:00",
+     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 242 # Comments: 249"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "C++ Needs to Catch Up",
-     "published": "2026-12-01T08:18:00+00:00",
-     "summary": "Article URL: https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast Comments URL: https://news.ycombinator.com/item?id=50712143 Points: 226 # Comments: 234"
+     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+     "published": "2026-12-01T03:08:58+00:00",
+     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 276 # Comments: 56"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-     "published": "2026-12-01T03:08:58+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/open-clairic/ Comments URL: https://news.ycombinator.com/item?id=50710269 Points: 273 # Comments: 55"
+     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+     "published": "2026-12-01T00:50:51+00:00",
+     "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 300 # Comments: 176"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-     "published": "2026-12-01T00:50:51+00:00",
-     "summary": "Article URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia Comments URL: https://news.ycombinator.com/item?id=50709211 Points: 295 # Comments: 174"
+     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+     "published": "2026-11-30T22:58:26+00:00",
+     "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 666 # Comments: 524"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-     "published": "2026-11-30T22:58:26+00:00",
-     "summary": "Article URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/ Comments URL: https://news.ycombinator.com/item?id=50707866 Points: 658 # Comments: 510"
-    },
-    {
-     "ref": "hn_frontpage#14",
      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
      "published": "2026-11-30T22:55:32+00:00",
-     "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 783 # Comments: 425"
+     "summary": "Article URL: https://cirg.org/statements/1/ Comments URL: https://news.ycombinator.com/item?id=50707834 Points: 787 # Comments: 429"
     }
    ]
   },
@@ -500,63 +374,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+     "published": "2026-12-01T19:39:34+00:00",
+     "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Wrapped 2026: the annual app recaps are back again",
      "published": "2026-12-01T19:17:51+00:00",
      "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with shareable yearly summaries of their own. […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
      "published": "2026-12-01T19:00:00+00:00",
      "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in real time as an alternative to typing or dictation. The feature has been exclusive to the Pixel 11 lineup, but through an update to […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads",
      "published": "2026-12-01T18:54:58+00:00",
      "summary": "The collective bargaining agreement between Major League Baseball and the union representing the players is set to expire at 11:59PM ET tonight. In the hours leading up to the contract's end, MLB is peppering the web with ads in support of its position, at times using influencers in its messaging. MLB has proposed capping player […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
      "published": "2026-12-01T17:58:48+00:00",
      "summary": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best Cyber Monday deals we found are still hanging around, including one on the fitness-focused Beats Powerbeats Pro 2. Right […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "Muse Charm launches this week, and it’s going on sale today",
      "published": "2026-12-01T17:34:13+00:00",
      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "Xbox finds a way forward for its Blade game and Arkane",
      "published": "2026-12-01T17:00:00+00:00",
      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the French studio, including selling to Ubisoft. Bloomberg reported last month that bidders for Arkane […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "Threads will let you suggest and vote for new communities",
      "published": "2026-12-01T16:10:38+00:00",
      "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "Disney Plus finishes adding Hulu’s biggest features",
      "published": "2026-12-01T16:00:00+00:00",
      "summary": "The Disney Plus app is finally finishing its merge with Hulu. An update rolling out over the next few days will give Hulu with Live TV subscribers access to more than 100 channels through Disney Plus, along with premium streaming add-ons. This update will complete Disney's years-long effort to combine its streaming apps, which began […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
      "published": "2026-12-01T15:58:17+00:00",
      "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta smart glasses and Mercedes-Benz vehicles featuring a front passenger display running the automaker's MB.OS operating syste"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-     "published": "2026-12-01T15:21:28+00:00",
-     "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]"
     }
    ]
   }
