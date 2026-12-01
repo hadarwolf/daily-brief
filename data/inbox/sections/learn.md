@@ -139,7 +139,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    "year": 1828,
    "text": "Returning to Buenos Aires with troops who fought in the Cisplatine War, Juan Lavalle (pictured) deposed provincial governor Manuel Dorrego, reigniting the Argentine Civil Wars.",
    "context": [
-    "The Cisplatine War was an armed conflict fought in the 1820s between the Empire of Brazil and the United Provinces of the Río de la Plata over control of the Banda Oriental following its annexation by Brazil as the Cisplatina province. It was fought in the aftermath of the United Provinces' and Brazil's independence from Spain and Portugal, respectively, and resulted in the independence of Cisplatina as the Oriental State of Uruguay."
+    "The Cisplatine War was fought in the 1820s between the Empire of Brazil and the United Provinces of the Río de la Plata over control of the Banda Oriental following its annexation by Brazil as the Cisplatina province. It was fought in the aftermath of the United Provinces' and Brazil's independence from Spain and Portugal, respectively, and resulted in the independence of Cisplatina as the Oriental State of Uruguay."
    ]
   },
   {
