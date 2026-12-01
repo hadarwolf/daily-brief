@@ -18,63 +18,63 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
+     "published": "2026-12-01T20:09:57+00:00",
+     "summary": "A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
+     "published": "2026-12-01T20:07:04+00:00",
+     "summary": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
+     "published": "2026-12-01T20:02:27+00:00",
+     "summary": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets."
+    },
+    {
+     "ref": "bloomberg_markets#3",
      "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
      "published": "2026-12-01T19:47:20+00:00",
      "summary": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#4",
      "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
      "published": "2026-12-01T19:11:41+00:00",
      "summary": "Two crypto firms with links to the Trump family outlined a complex arrangement that separates their intertwined businesses, with one paying the other to vacate power sites for an artificial intelligence build-out."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#5",
      "title": "Mexico’s Weaker Peso Leads to $6 Billion Haul in Remittances",
      "published": "2026-12-01T19:08:59+00:00",
      "summary": "Cash transfers from Mexicans living abroad to recipients back home jumped to a two-year high of more than $6 billion in October, fueled by the weakening peso."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#6",
      "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
      "published": "2026-12-01T18:58:45+00:00",
      "summary": "Investors should look to high-quality government bonds as a hedge against artificial intelligence transition risks, according to Vanguard Group’s chief economist and head of investment strategy Joseph Davis."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#7",
      "title": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
      "published": "2026-12-01T18:58:08+00:00",
      "summary": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Management Inc.’s Akila Grewal."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#8",
      "title": "NJ Says $1 Billion Pact to Refit ICE Warehouse Defied US Judge",
      "published": "2026-12-01T18:52:19+00:00",
      "summary": "The state of New Jersey claims the Trump administration violated a federal court order by awarding a contract that could ultimately be worth $1 billion to convert a warehouse into an immigrant detention facility before fully weighing the environmental impact."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#9",
      "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
      "published": "2026-12-01T18:49:10+00:00",
      "summary": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month."
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027",
-     "published": "2026-12-01T18:16:04+00:00",
-     "summary": "Katrina Dudley, senior investment strategist at Franklin Templeton, expects a strong year for stocks in 2027. She also speaks about Nvidia's CEO Jensen Huang appearing before lawmakers on Capitol Hill. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#8",
-     "title": "Soldier Claims Betting on Secrets Is Common in Military, US Says",
-     "published": "2026-12-01T18:02:37+00:00",
-     "summary": "A US soldier charged with making winning Polymarket bets on the ouster of Venezuelan President Nicolás Maduro plans to argue that it’s “common” for military personnel to trade based on confidential information, prosecutors said."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets",
-     "published": "2026-12-01T17:57:38+00:00",
-     "summary": "Beneath an imposing portrait of Venezuela’s independence hero, Simón Bolívar, a parade of American and European chief executive officers filed forward one by one to sign oil contracts. The September ceremony at the Miraflores Palace in Caracas marked a once-in-a-generation reopening of Venezuela’s oil reserves, the largest on the planet. Yet one oil chief was conspicuous by his absence: Darren Woo"
     },
     {
      "ref": "bloomberg_markets#10",
@@ -84,54 +84,48 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#11",
-     "title": "Xi Pledges Stronger Ties With North Korea During Kim Visit",
-     "published": "2026-12-01T17:54:33+00:00",
-     "summary": "Chinese President Xi Jinping called for stronger economic cooperation and closer ties with Pyongyang during talks with North Korean leader Kim Jong Un on his state visit to Beijing. (Source: Bloomberg)"
+     "title": "Brazil Police Probe Former Economy Minister Guedes in Crypto Case",
+     "published": "2026-12-01T15:31:37+00:00",
+     "summary": "Brazilian federal police are investigating former Economy Minister Paulo Guedes as part of a probe into an alleged cryptocurrency fraud scheme, according to a person with knowledge of the matter."
     },
     {
      "ref": "bloomberg_markets#12",
-     "title": "BofA’s Subramanian Sets Street-Low 2027 S&P 500 Target of 7,800",
-     "published": "2026-12-01T17:34:25+00:00",
-     "summary": "Bank of America Corp.’s Savita Subramanian has set the lowest year-end 2027 target for the S&P 500 Index among major Wall Street strategists."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
-     "published": "2026-12-01T17:18:53+00:00",
-     "summary": "Blerina Uruci, chief US economist at T. Rowe Price, says a stock-market correction of roughly 20% could erase the wealth effect supporting consumer spending and raise concerns for the Fed. She warns that fading economic tailwinds could leave growth vulnerable in 2027, even as the labor market remains resilient. Uruci speaks on “Bloomberg Surveillance.” (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Hertz Said to Make Payment on $200 Million Bond Due Tuesday",
-     "published": "2026-12-01T15:31:21+00:00",
-     "summary": "Hertz Global Holdings Inc. made the required payment on its roughly $200 million bond that matures Tuesday, according to a person familiar with the matter."
-    },
-    {
-     "ref": "bloomberg_markets#15",
      "title": "SpaceX Data Center Project Risks Straining Bloom Energy’s Output",
      "published": "2026-12-01T15:21:11+00:00",
      "summary": "Bloom Energy Corp. faces its biggest manufacturing challenge yet from a potential deal to supply power systems for a $24 billion SpaceX data center in Texas."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#13",
      "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
      "published": "2026-12-01T15:13:22+00:00",
      "summary": "California sued Berkshire Hathaway Inc. units, including Pilot Travel Centers, alleging they manipulated gasoline prices in the state in 2023 and cost consumers hundreds of millions of dollars."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#14",
      "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
      "published": "2026-12-01T14:54:01+00:00",
      "summary": "Treasuries fell, pushing the yield on the 10-year note back above 5%, as expectations for Federal Reserve interest-rate hikes mounted following stock-market gains, higher oil prices and a strong labor-market indicator."
     },
     {
-     "ref": "bloomberg_markets#18",
+     "ref": "bloomberg_markets#15",
+     "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
+     "published": "2026-12-01T12:38:01+00:00",
+     "summary": "US stocks advanced for a third day on Tuesday, powered by Nvidia Corp. and other semiconductor stocks, as concern about higher Treasury yields failed to stifle optimism around a resurgent tech trade."
+    },
+    {
+     "ref": "bloomberg_markets#16",
      "title": "Copper Climbs After Posting Biggest Monthly Decline in 15 Years",
      "published": "2026-12-01T05:09:15+00:00",
      "summary": "Copper climbed as a rebound in artificial intelligence-related stocks helped restore risk appetite, giving the metal a more positive start to December after its biggest monthly decline in 15 years."
     },
     {
-     "ref": "bloomberg_markets#19",
+     "ref": "bloomberg_markets#17",
+     "title": "Latest Oil Market News and Analysis for Dec. 1",
+     "published": "2026-11-30T23:01:29+00:00",
+     "summary": "Oil surged as mounting tanker attacks in the Persian Gulf renewed angst over supply risks following a period of trading dominated by warnings of a glut next year."
+    },
+    {
+     "ref": "bloomberg_markets#18",
      "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
      "published": "2026-11-30T22:06:09+00:00",
      "summary": "A rebound in stocks carried into a third day, with a resurgence of the artificial-intelligence trade reducing demand for the safety of bonds."
@@ -144,72 +138,78 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
+     "published": "2026-12-01T19:50:34+00:00",
+     "summary": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
      "published": "2026-12-01T19:28:34+00:00",
      "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
      "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
      "published": "2026-12-01T19:11:32+00:00",
      "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing"
     },
     {
-     "ref": "ft_home#2",
+     "ref": "ft_home#3",
+     "title": "US borrowing costs rise to highest level in two weeks",
+     "published": "2026-12-01T18:41:37+00:00",
+     "summary": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points"
+    },
+    {
+     "ref": "ft_home#4",
      "title": "Nuclear threats are not deterring anyone anymore",
      "published": "2026-12-01T17:37:50+00:00",
      "summary": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#5",
      "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
      "published": "2026-12-01T17:35:29+00:00",
      "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress"
     },
     {
-     "ref": "ft_home#4",
+     "ref": "ft_home#6",
      "title": "Huang says he did not give sensitive information to suspected Chinese spy",
      "published": "2026-12-01T17:20:27+00:00",
      "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset"
     },
     {
-     "ref": "ft_home#5",
+     "ref": "ft_home#7",
      "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
      "published": "2026-12-01T15:39:27+00:00",
      "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy"
     },
     {
-     "ref": "ft_home#6",
+     "ref": "ft_home#8",
      "title": "Trump and Huang can’t save each other",
      "published": "2026-12-01T12:38:55+00:00",
      "summary": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America"
     },
     {
-     "ref": "ft_home#7",
-     "title": "Prada Group changes its name to 1913",
-     "published": "2026-12-01T11:07:35+00:00",
-     "summary": "Corporate renaming aims to differentiate brands from their parent company and pay homage to Italian luxury label’s origins"
-    },
-    {
-     "ref": "ft_home#8",
+     "ref": "ft_home#9",
      "title": "Trump’s big healthcare cuts begin to bite",
      "published": "2026-12-01T11:00:01+00:00",
      "summary": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout"
     },
     {
-     "ref": "ft_home#9",
+     "ref": "ft_home#10",
      "title": "US poised for sweeping overhaul of energy infrastructure development",
      "published": "2026-12-01T05:00:38+00:00",
      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections"
     },
     {
-     "ref": "ft_home#10",
+     "ref": "ft_home#11",
      "title": "Trump is making his tariff wall impossible to dismantle",
      "published": "2026-12-01T05:00:28+00:00",
      "summary": "Restrictive trade policies are notoriously tricky to lift once vested interests come to rely on them"
     },
     {
-     "ref": "ft_home#11",
+     "ref": "ft_home#12",
      "title": "OpenAI investor doubts grow over valuation and cash needs",
      "published": "2026-12-01T05:00:22+00:00",
      "summary": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target"
@@ -377,93 +377,93 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Oil Futures Rise as Middle East Tensions Persist",
+     "published": "2026-12-01T20:30:00+00:00",
+     "summary": "Oil futures posted their sharpest single-day gains in almost three months as fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz countered expectations of a global supply surplus."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+     "published": "2026-12-01T20:03:00+00:00",
+     "summary": "The 10-year Treasury yield reclaimed the 5% level as U.S. economic data supported expectations for the Federal Reserve to raise interest rates next week."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
+     "published": "2026-12-01T20:00:00+00:00",
+     "summary": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
+     "published": "2026-12-01T19:51:00+00:00",
+     "summary": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation data, along with signals about further tightening from Fed officials, lifted the dollar into more overvalued territory, MUFG Bank said."
+    },
+    {
+     "ref": "wsj_markets#4",
      "title": "Nasdaq Rises as Markets Continue to Stabilize",
      "published": "2026-12-01T19:20:00+00:00",
      "summary": "U.S. stocks climbed, with chip and crypto-linked stocks leading gains."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#5",
      "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
      "published": "2026-12-01T19:13:00+00:00",
      "summary": "Gold futures gave up early gains and settled lower as higher real interest rates, hawkish Fed repricing and dollar strength weigh."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#6",
      "title": "Canada’s Big Banks Set to Round Out Strong Year",
      "published": "2026-12-01T18:01:00+00:00",
      "summary": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks for the coming year may decide whether the run-up in share prices still has legs."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#7",
      "title": "Health Care Roundup: Market Talk",
      "published": "2026-12-01T17:29:00+00:00",
      "summary": "Find insight on Novartis, Ramsay Health Care and more in the latest Market Talks covering the health care sector."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#8",
      "title": "Oil Prices Soar Amid Persistent Middle East Attacks",
      "published": "2026-12-01T17:23:00+00:00",
      "summary": "Oil prices jumped, extending earlier gains as mounting attacks on shipping in the Persian Gulf overshadowed expectations of a surplus."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#9",
      "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
      "published": "2026-12-01T16:08:00+00:00",
      "summary": "U.S. natural gas futures were higher as near-term weather forecasts added some cold."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#10",
      "title": "The Forgotten Prehistory of Private Funds",
      "published": "2026-12-01T15:55:00+00:00",
      "summary": "Plus, is there any way of escaping the AI trade?"
     },
     {
-     "ref": "wsj_markets#7",
-     "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
-     "published": "2026-12-01T14:46:00+00:00",
-     "summary": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation data, along with signals about further tightening from Fed officials, have lifted the dollar into more overvalued territory, MUFG Bank said."
-    },
-    {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#11",
      "title": "Treasury Yields Rise; 10-Year Touches 5% Again",
      "published": "2026-12-01T14:09:00+00:00",
      "summary": "Treasury yields rose with the 10-year yield topping 5% again as investors awaited labor and other indicators to gauge how much tightening the Fed is likely to add in coming months."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#12",
      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
      "published": "2026-12-01T13:56:00+00:00",
      "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     },
     {
-     "ref": "wsj_markets#10",
-     "title": "Oil Prices Rise as Supply Concerns Persist",
-     "published": "2026-12-01T13:11:00+00:00",
-     "summary": "Oil prices rose as traders weighed fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz against expectations of a global supply surplus."
-    },
-    {
-     "ref": "wsj_markets#11",
-     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-     "published": "2026-12-01T12:56:00+00:00",
-     "summary": "Treasury yields and eurozone government bond yields rose following Monday’s U.S. equity rebound as expectations for more interest-rate hikes by central banks remained firm."
-    },
-    {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
      "published": "2026-12-01T11:34:00+00:00",
      "summary": "Plus, happy birthday AI mania"
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Investors Seek Shelter in Housing Stocks",
      "published": "2026-12-01T11:25:00+00:00",
      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
-    },
-    {
-     "ref": "wsj_markets#14",
-     "title": "Chips Now Matter More Than Oil",
-     "published": "2026-12-01T11:06:00+00:00",
-     "summary": "Plus, what awaits Jensen Huang, AI comes for historians, and drug-price distortions."
     },
     {
      "ref": "wsj_markets#15",
@@ -538,30 +538,30 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7407.5498,
+   "last": 7412.2798,
    "prev_close": 7344.73,
-   "change_pct": 0.86,
+   "change_pct": 0.92,
    "as_of": "2026-12-01"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2494,
+   "last": 3.2491,
    "prev_close": 3.3262,
-   "change_pct": -2.31,
+   "change_pct": -2.32,
    "as_of": "2026-12-01"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 91.94,
+   "last": 91.96,
    "prev_close": 95.66,
-   "change_pct": -3.89,
+   "change_pct": -3.87,
    "as_of": "2026-12-01"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 60617.5898,
+   "last": 60489.8906,
    "prev_close": 59535.6602,
-   "change_pct": 1.82,
+   "change_pct": 1.6,
    "as_of": "2026-12-01"
   }
  },
