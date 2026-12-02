@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "England and Netherlands close in on Women's World Cup qualification. Italy and Ireland also win - AP News",
-     "published": "2026-12-01T20:23:00+00:00",
-     "summary": "England and Netherlands close in on Women's World Cup qualification. Italy and Ireland also win AP News"
+     "title": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 - AP News",
+     "published": "2026-12-02T03:08:00+00:00",
+     "summary": "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96 AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected - AP News",
-     "published": "2026-12-01T19:48:00+00:00",
-     "summary": "Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected AP News"
+     "title": "Massive Southern California storm unleashes mudslides and widespread flooding - AP News",
+     "published": "2026-12-02T02:47:00+00:00",
+     "summary": "Massive Southern California storm unleashes mudslides and widespread flooding AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "Storm pounding Southern California with extreme rains and causing water rescues - AP News",
-     "published": "2026-12-01T19:46:00+00:00",
-     "summary": "Storm pounding Southern California with extreme rains and causing water rescues AP News"
+     "title": "A powerful storm hits Southern California, in photos - AP News",
+     "published": "2026-12-02T02:06:00+00:00",
+     "summary": "A powerful storm hits Southern California, in photos AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran - AP News",
-     "published": "2026-12-01T19:25:00+00:00",
-     "summary": "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran AP News"
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-02T01:59:05+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - AP News",
-     "published": "2026-12-01T19:08:00+00:00",
-     "summary": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off AP News"
+     "title": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women - AP News",
+     "published": "2026-12-02T01:36:00+00:00",
+     "summary": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Masters invitations on the line for top 50 at the end of the year - AP News",
-     "published": "2026-12-01T18:51:00+00:00",
-     "summary": "Masters invitations on the line for top 50 at the end of the year AP News"
+     "title": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports - AP News",
+     "published": "2026-12-02T01:20:00+00:00",
+     "summary": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "After key deal, Gadi Eisenkot says he’s close to forming new Israeli government - AP News",
-     "published": "2026-12-01T18:41:00+00:00",
-     "summary": "After key deal, Gadi Eisenkot says he’s close to forming new Israeli government AP News"
+     "title": "Trump and Hegseth’s comments could help the Fort Hood shooter avoid execution - AP News",
+     "published": "2026-12-02T01:14:00+00:00",
+     "summary": "Trump and Hegseth’s comments could help the Fort Hood shooter avoid execution AP News"
     },
     {
      "ref": "ap_world#7",
-     "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles - AP News",
-     "published": "2026-12-01T18:30:00+00:00",
-     "summary": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles AP News"
+     "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season - AP News",
+     "published": "2026-12-02T00:30:00+00:00",
+     "summary": "MLB says it is locking out players, advancing labor fight that risks 2027 season AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "India’s lower house passes landmark legislation to expand Parliament - AP News",
-     "published": "2026-12-01T18:18:00+00:00",
-     "summary": "India’s lower house passes landmark legislation to expand Parliament AP News"
+     "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
+     "published": "2026-12-02T00:28:00+00:00",
+     "summary": "See the world in vertical: Top photos by AP photojournalists AP News"
     },
     {
      "ref": "ap_world#9",
-     "title": "Michigan says new president will make hiring AD, assessing football program her top priorities - AP News",
-     "published": "2026-12-01T18:14:00+00:00",
-     "summary": "Michigan says new president will make hiring AD, assessing football program her top priorities AP News"
+     "title": "Warren Buffett’s philanthropy set a new bar for the ultrawealthy in life and in death - AP News",
+     "published": "2026-12-02T00:22:00+00:00",
+     "summary": "Warren Buffett’s philanthropy set a new bar for the ultrawealthy in life and in death AP News"
     },
     {
      "ref": "ap_world#10",
-     "title": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges - AP News",
-     "published": "2026-12-01T18:13:00+00:00",
-     "summary": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges AP News"
+     "title": "Truck stop company Pilot drove up California gas prices, state says - AP News",
+     "published": "2026-12-02T00:22:00+00:00",
+     "summary": "Truck stop company Pilot drove up California gas prices, state says AP News"
     },
     {
      "ref": "ap_world#11",
-     "title": "Artificial intelligence - AP News",
-     "published": "2026-12-01T18:09:32+00:00",
-     "summary": "Artificial intelligence AP News"
+     "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
+     "published": "2026-12-02T00:21:00+00:00",
+     "summary": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots AP News"
     },
     {
      "ref": "ap_world#12",
-     "title": "Trump moves to end decades-old restrictions on Azerbaijan over its long conflict with Armenia - AP News",
-     "published": "2026-12-01T18:03:00+00:00",
-     "summary": "Trump moves to end decades-old restrictions on Azerbaijan over its long conflict with Armenia AP News"
+     "title": "Leon Marchand among the swimmers who set 6 world records at short-course worlds - AP News",
+     "published": "2026-12-02T00:20:00+00:00",
+     "summary": "Leon Marchand among the swimmers who set 6 world records at short-course worlds AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "Ford to end a century of auto production in Germany citing high costs and Chinese competition - AP News",
-     "published": "2026-12-01T17:56:00+00:00",
-     "summary": "Ford to end a century of auto production in Germany citing high costs and Chinese competition AP News"
+     "title": "Alabama tumbles from College Football Playoff rankings, while Iowa nudges into the top 10 - AP News",
+     "published": "2026-12-02T00:19:00+00:00",
+     "summary": "Alabama tumbles from College Football Playoff rankings, while Iowa nudges into the top 10 AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Netflix fined by Italian court over a movie joke about Michelangelo’s David - AP News",
-     "published": "2026-12-01T17:41:00+00:00",
-     "summary": "Netflix fined by Italian court over a movie joke about Michelangelo’s David AP News"
+     "title": "Warren Buffett's children already have decades of experience running their family's foundations - AP News",
+     "published": "2026-12-02T00:17:00+00:00",
+     "summary": "Warren Buffett's children already have decades of experience running their family's foundations AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "Beirut roads blocked by Hezbollah supporters as Lebanon's cabinet votes on weapons shipment - AP News",
-     "published": "2026-12-01T17:41:00+00:00",
-     "summary": "Beirut roads blocked by Hezbollah supporters as Lebanon's cabinet votes on weapons shipment AP News"
+     "title": "House passes bill to compel the release of more Epstein records - AP News",
+     "published": "2026-12-02T00:14:00+00:00",
+     "summary": "House passes bill to compel the release of more Epstein records AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing - AP News",
-     "published": "2026-12-01T17:30:00+00:00",
-     "summary": "Boat carrying migrants capsizes off Mauritania, with at least 50 dead and dozens missing AP News"
+     "title": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets - AP News",
+     "published": "2026-12-02T00:09:00+00:00",
+     "summary": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-12-01T17:10:54+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+     "title": "Pentagon says China recently tested a space weapon - AP News",
+     "published": "2026-12-02T00:08:00+00:00",
+     "summary": "Pentagon says China recently tested a space weapon AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "War and unrest - AP News",
-     "published": "2026-12-01T16:54:10+00:00",
-     "summary": "War and unrest AP News"
+     "title": "Colorado State fires football coach Jim Mora for cause, citing 'intimidating, demeaning' behavior - AP News",
+     "published": "2026-12-02T00:06:00+00:00",
+     "summary": "Colorado State fires football coach Jim Mora for cause, citing 'intimidating, demeaning' behavior AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon - AP News",
-     "published": "2026-12-01T16:49:00+00:00",
-     "summary": "UN says it believes Israel may have committed crimes against humanity in Lebanon AP News"
+     "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing - AP News",
+     "published": "2026-12-02T00:05:00+00:00",
+     "summary": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "MLB | Latest News, Stats, and Scores - AP News",
-     "published": "2026-12-01T16:48:09+00:00",
-     "summary": "MLB | Latest News, Stats, and Scores AP News"
+     "title": "Suspicious package found at British airbase poses no threat, US military says - AP News",
+     "published": "2026-12-02T00:05:00+00:00",
+     "summary": "Suspicious package found at British airbase poses no threat, US military says AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat - AP News",
-     "published": "2026-12-01T16:23:04+00:00",
-     "summary": "Canada confirms government data stolen in cyberattack as Carney warns of AI threat AP News"
+     "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects - AP News",
+     "published": "2026-12-01T23:47:00+00:00",
+     "summary": "House passes bill to speed up permitting reviews for energy and infrastructure projects AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued - AP News",
-     "published": "2026-12-01T16:08:00+00:00",
-     "summary": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued AP News"
+     "title": "Man set to be put to death for a police officer’s killing in Florida’s 21st execution of the year - AP News",
+     "published": "2026-12-01T23:41:00+00:00",
+     "summary": "Man set to be put to death for a police officer’s killing in Florida’s 21st execution of the year AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis - AP News",
-     "published": "2026-12-01T15:59:00+00:00",
-     "summary": "Trump administration names RFK Jr. ally to lead FDA on temporary basis AP News"
+     "title": "Christa Pike's attorneys say Tennessee will move her from prison infirmary after failed execution - AP News",
+     "published": "2026-12-01T23:38:00+00:00",
+     "summary": "Christa Pike's attorneys say Tennessee will move her from prison infirmary after failed execution AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots - AP News",
-     "published": "2026-12-01T15:53:00+00:00",
-     "summary": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots AP News"
+     "title": "POV: On Rosa Parks Day, a woman took a seat on Austin’s No. 4 bus. The driver said, 'Not today' - AP News",
+     "published": "2026-12-01T23:37:00+00:00",
+     "summary": "POV: On Rosa Parks Day, a woman took a seat on Austin’s No. 4 bus. The driver said, 'Not today' AP News"
     }
    ]
   },
@@ -174,138 +174,144 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "published": "2026-12-01T22:32:29+00:00",
+     "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "published": "2026-12-01T21:10:26+00:00",
+     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
      "published": "2026-12-01T19:24:34+00:00",
      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there."
     },
     {
-     "ref": "bbc_world#1",
-     "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-     "published": "2026-12-01T19:04:12+00:00",
-     "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."
-    },
-    {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
      "published": "2026-12-01T17:47:29+00:00",
      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
      "published": "2026-12-01T17:24:49+00:00",
      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
      "published": "2026-12-01T16:44:17+00:00",
      "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
      "published": "2026-12-01T15:58:01+00:00",
      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
      "published": "2026-12-01T15:36:57+00:00",
      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
      "published": "2026-12-01T15:17:25+00:00",
      "summary": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
      "published": "2026-12-01T14:11:21+00:00",
      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Ford to end car production in Germany after more than 100 years",
      "published": "2026-12-01T13:54:09+00:00",
      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
      "published": "2026-12-01T13:46:27+00:00",
      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\"."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#12",
      "title": "Modi government's bills to expand parliament clear first hurdle",
      "published": "2026-12-01T13:35:54+00:00",
      "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#13",
      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
      "published": "2026-12-01T12:57:05+00:00",
      "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#14",
      "title": "French mother sentenced to 16 years for role as IS propagandist",
      "published": "2026-12-01T11:16:35+00:00",
      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#15",
      "title": "How Nvidia became a money-making machine worth trillions",
      "published": "2026-12-01T10:22:28+00:00",
      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#16",
      "title": "Anthropic says it has found potential flaws in encryption technology",
      "published": "2026-12-01T08:40:34+00:00",
      "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
      "published": "2026-12-01T06:12:20+00:00",
      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#18",
      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
      "published": "2026-11-30T20:30:14+00:00",
      "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#19",
      "title": "What Spain's election means for Europe",
      "published": "2026-11-30T19:23:04+00:00",
      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#20",
      "title": "Who are Spain's People's Party and what do they stand for?",
      "published": "2026-11-30T17:08:12+00:00",
      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#21",
      "title": "Spain's likely new leader looks to his right as coalition looms",
      "published": "2026-11-30T15:36:37+00:00",
      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy."
     },
     {
-     "ref": "bbc_world#21",
+     "ref": "bbc_world#22",
      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
      "published": "2026-11-30T09:12:54+00:00",
      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations."
     },
     {
-     "ref": "bbc_world#22",
+     "ref": "bbc_world#23",
      "title": "Spain's far right eyeing role in power for first time in 51 years",
      "published": "2026-11-30T06:03:19+00:00",
      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition."
@@ -402,153 +408,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank - Reuters",
+     "published": "2026-12-02T00:34:00+00:00",
+     "summary": "Inflation pressures see some call for 50 bps rate hike by Indian central bank Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Vance lays out early 2028 pitch, signaling path beyond Trump - Reuters",
+     "published": "2026-12-02T00:04:00+00:00",
+     "summary": "Vance lays out early 2028 pitch, signaling path beyond Trump Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Baghdad, Kurdistan governments reach agreement on three of four issues - Reuters",
+     "published": "2026-12-01T23:38:37+00:00",
+     "summary": "Baghdad, Kurdistan governments reach agreement on three of four issues Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "New Zealand National seeks recounts in two electorates - Reuters",
+     "published": "2026-12-01T23:32:18+00:00",
+     "summary": "New Zealand National seeks recounts in two electorates Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties, KCNA says - Reuters",
+     "published": "2026-12-01T23:25:42+00:00",
+     "summary": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties, KCNA says Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
+     "title": "Trump envoy says progress made in Ukraine talks, Democrats skeptical - Reuters",
+     "published": "2026-12-01T23:07:25+00:00",
+     "summary": "Trump envoy says progress made in Ukraine talks, Democrats skeptical Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
+     "title": "White House says Lutnick to testify about Nvidia exports before Senate committee - Reuters",
+     "published": "2026-12-01T22:45:00+00:00",
+     "summary": "White House says Lutnick to testify about Nvidia exports before Senate committee Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "UK's Channel 4 pulls Huw Edwards documentary after criticism - Reuters",
+     "published": "2026-12-01T22:25:42+00:00",
+     "summary": "UK's Channel 4 pulls Huw Edwards documentary after criticism Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
+     "title": "Zip shares jump as fintech plans US- Australia breakup, Nasdaq listing - Reuters",
+     "published": "2026-12-01T22:17:00+00:00",
+     "summary": "Zip shares jump as fintech plans US- Australia breakup, Nasdaq listing Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
+     "title": "Amazon settles California hazardous waste claims, to pay $20.6 million - Reuters",
+     "published": "2026-12-01T22:14:13+00:00",
+     "summary": "Amazon settles California hazardous waste claims, to pay $20.6 million Reuters"
+    },
+    {
+     "ref": "reuters_world#10",
+     "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
+     "published": "2026-12-01T21:52:23+00:00",
+     "summary": "Trump says Turkey agreed to get rid of Russian S-400 defenses Reuters"
+    },
+    {
+     "ref": "reuters_world#11",
+     "title": "AI stocks rebound, yields rise - Reuters",
+     "published": "2026-12-01T21:49:45+00:00",
+     "summary": "AI stocks rebound, yields rise Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
+     "title": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says - Reuters",
+     "published": "2026-12-01T21:45:09+00:00",
+     "summary": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
+     "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say - Reuters",
+     "published": "2026-12-01T20:53:09+00:00",
+     "summary": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say Reuters"
+    },
+    {
+     "ref": "reuters_world#14",
+     "title": "US senators expect vote soon on bid to block Saudi nuclear pact - Reuters",
+     "published": "2026-12-01T20:48:40+00:00",
+     "summary": "US senators expect vote soon on bid to block Saudi nuclear pact Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
+     "title": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe - Reuters",
+     "published": "2026-12-01T20:44:19+00:00",
+     "summary": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe Reuters"
+    },
+    {
+     "ref": "reuters_world#16",
+     "title": "Any country with a threat in its airspace has a right to knock it down, says Rubio - Reuters",
+     "published": "2026-12-01T20:42:55+00:00",
+     "summary": "Any country with a threat in its airspace has a right to knock it down, says Rubio Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
+     "title": "Norway's competition watchdog raids airlines SAS, Norwegian Air - Reuters",
+     "published": "2026-12-01T20:37:48+00:00",
+     "summary": "Norway's competition watchdog raids airlines SAS, Norwegian Air Reuters"
+    },
+    {
+     "ref": "reuters_world#18",
+     "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet - Reuters",
+     "published": "2026-12-01T20:32:49+00:00",
+     "summary": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
+     "title": "Vatican condemns Israeli settler attacks on West Bank churches - Reuters",
+     "published": "2026-12-01T20:26:28+00:00",
+     "summary": "Vatican condemns Israeli settler attacks on West Bank churches Reuters"
+    },
+    {
+     "ref": "reuters_world#20",
      "title": "UK responding to reports of suspicious package at RAF base used by US forces - Reuters",
      "published": "2026-12-01T20:22:32+00:00",
      "summary": "UK responding to reports of suspicious package at RAF base used by US forces Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#21",
+     "title": "Israel's Eisenkot nears government deal that could oust Netanyahu - Reuters",
+     "published": "2026-12-01T20:18:30+00:00",
+     "summary": "Israel's Eisenkot nears government deal that could oust Netanyahu Reuters"
+    },
+    {
+     "ref": "reuters_world#22",
      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
      "published": "2026-12-01T19:48:11+00:00",
      "summary": "US Senate Democrats reelect Schumer; leader vows 'economic populism' Reuters"
     },
     {
-     "ref": "reuters_world#2",
-     "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
-     "published": "2026-12-01T19:25:10+00:00",
-     "summary": "Trump says Turkey agreed to get rid of Russian S-400 defenses Reuters"
-    },
-    {
-     "ref": "reuters_world#3",
-     "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
-     "published": "2026-12-01T19:03:01+00:00",
-     "summary": "Trump and Azerbaijan leader meet at White House to deepen ties Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
-     "title": "Portugal's Rangel expects major changes to Spain's immigration policy - Reuters",
-     "published": "2026-12-01T19:02:05+00:00",
-     "summary": "Portugal's Rangel expects major changes to Spain's immigration policy Reuters"
-    },
-    {
-     "ref": "reuters_world#5",
-     "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
-     "published": "2026-12-01T18:57:41+00:00",
-     "summary": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears Reuters"
-    },
-    {
-     "ref": "reuters_world#6",
-     "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom - Reuters",
-     "published": "2026-12-01T18:57:22+00:00",
-     "summary": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom Reuters"
-    },
-    {
-     "ref": "reuters_world#7",
-     "title": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe - Reuters",
-     "published": "2026-12-01T18:48:56+00:00",
-     "summary": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe Reuters"
-    },
-    {
-     "ref": "reuters_world#8",
-     "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - Reuters",
-     "published": "2026-12-01T18:45:17+00:00",
-     "summary": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
-     "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet - Reuters",
-     "published": "2026-12-01T18:45:08+00:00",
-     "summary": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet Reuters"
-    },
-    {
-     "ref": "reuters_world#10",
-     "title": "Michael Caine, the Cockney who conquered Hollywood, dies at 93 - Reuters",
-     "published": "2026-12-01T18:43:18+00:00",
-     "summary": "Michael Caine, the Cockney who conquered Hollywood, dies at 93 Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
-     "title": "Singapore Airlines backs Air India with up to $936 million capital injection - Reuters",
-     "published": "2026-12-01T18:30:48+00:00",
-     "summary": "Singapore Airlines backs Air India with up to $936 million capital injection Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
-     "title": "FTSE 100 closes at two-week high on gains in commodities, banks - Reuters",
-     "published": "2026-12-01T18:24:49+00:00",
-     "summary": "FTSE 100 closes at two-week high on gains in commodities, banks Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
-     "title": "Israel's Eisenkot nears government deal that could oust Netanyahu - Reuters",
-     "published": "2026-12-01T18:09:04+00:00",
-     "summary": "Israel's Eisenkot nears government deal that could oust Netanyahu Reuters"
-    },
-    {
-     "ref": "reuters_world#14",
-     "title": "Brazil's incoming finance minister vows fiscal discipline to support lower rates - Reuters",
-     "published": "2026-12-01T18:04:36+00:00",
-     "summary": "Brazil's incoming finance minister vows fiscal discipline to support lower rates Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
-     "title": "Former Gambian minister jailed for life by Swiss court for crimes against humanity - Reuters",
-     "published": "2026-12-01T17:31:35+00:00",
-     "summary": "Former Gambian minister jailed for life by Swiss court for crimes against humanity Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
-     "title": "UK watchdog urges banks to prepare for AI-driven cryptography risks - Reuters",
-     "published": "2026-12-01T17:18:52+00:00",
-     "summary": "UK watchdog urges banks to prepare for AI-driven cryptography risks Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible - Reuters",
-     "published": "2026-12-01T17:17:05+00:00",
-     "summary": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "Norway's competition watchdog raids airlines SAS, Norwegian Air - Reuters",
-     "published": "2026-12-01T16:58:47+00:00",
-     "summary": "Norway's competition watchdog raids airlines SAS, Norwegian Air Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Indian parliament's lower house approves bill to expand legislatures in win for Modi - Reuters",
-     "published": "2026-12-01T16:45:22+00:00",
-     "summary": "Indian parliament's lower house approves bill to expand legislatures in win for Modi Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Vodafone gains EU-backed financing to expand African telecoms networks - Reuters",
-     "published": "2026-12-01T16:42:11+00:00",
-     "summary": "Vodafone gains EU-backed financing to expand African telecoms networks Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Lebanese government refers explosives smuggling case to judicial council, state news agency says - Reuters",
-     "published": "2026-12-01T16:36:54+00:00",
-     "summary": "Lebanese government refers explosives smuggling case to judicial council, state news agency says Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say - Reuters",
-     "published": "2026-12-01T16:31:46+00:00",
-     "summary": "EXCLUSIVE: Saipem, Subsea7 deal on track for EU approval if Norway issues can be resolved, sources say Reuters"
-    },
-    {
      "ref": "reuters_world#23",
-     "title": "Duterte made Philippine population safer, defence lawyer tells ICC trial - Reuters",
-     "published": "2026-12-01T16:29:07+00:00",
-     "summary": "Duterte made Philippine population safer, defence lawyer tells ICC trial Reuters"
+     "title": "Swedish foreign minister quits politics after new government formed - Reuters",
+     "published": "2026-12-01T19:15:07+00:00",
+     "summary": "Swedish foreign minister quits politics after new government formed Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say - Reuters",
-     "published": "2026-12-01T16:20:20+00:00",
-     "summary": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say Reuters"
+     "title": "Military aircraft crashes in eastern Libya, killing crew members - Reuters",
+     "published": "2026-12-01T19:13:40+00:00",
+     "summary": "Military aircraft crashes in eastern Libya, killing crew members Reuters"
     }
    ]
   }

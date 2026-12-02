@@ -18,117 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
-     "published": "2026-12-01T20:09:57+00:00",
-     "summary": "A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood."
+     "title": "Buffett’s Life Went Well Beyond Investing",
+     "published": "2026-12-02T03:32:30+00:00",
+     "summary": "No one won as big or for as long as Warren Buffett. The Oracle of Omaha spent his life showing that you don’t need a fancy Wall Street address to be a great investor, Bloomberg Opinion columnist Nir Kaissar explains. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#1",
-     "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
-     "published": "2026-12-01T20:07:04+00:00",
-     "summary": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter."
+     "title": "Zip Shares Slump on Payment Firm’s Plan to Spin Off US Business",
+     "published": "2026-12-02T03:17:38+00:00",
+     "summary": "Shares of Australian payments firm Zip Co. slumped after the company said it’s considering listing its US business on the Nasdaq after a demerger."
     },
     {
      "ref": "bloomberg_markets#2",
-     "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
-     "published": "2026-12-01T20:02:27+00:00",
-     "summary": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets."
+     "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
+     "published": "2026-12-02T03:01:18+00:00",
+     "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand."
     },
     {
      "ref": "bloomberg_markets#3",
-     "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
-     "published": "2026-12-01T19:47:20+00:00",
-     "summary": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)"
+     "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
+     "published": "2026-12-02T02:56:27+00:00",
+     "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy."
     },
     {
      "ref": "bloomberg_markets#4",
-     "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
-     "published": "2026-12-01T19:11:41+00:00",
-     "summary": "Two crypto firms with links to the Trump family outlined a complex arrangement that separates their intertwined businesses, with one paying the other to vacate power sites for an artificial intelligence build-out."
+     "title": "Warren Buffet's Japan Investment Legacy",
+     "published": "2026-12-02T02:54:49+00:00",
+     "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#5",
-     "title": "Mexico’s Weaker Peso Leads to $6 Billion Haul in Remittances",
-     "published": "2026-12-01T19:08:59+00:00",
-     "summary": "Cash transfers from Mexicans living abroad to recipients back home jumped to a two-year high of more than $6 billion in October, fueled by the weakening peso."
+     "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
+     "published": "2026-12-02T02:45:01+00:00",
+     "summary": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision."
     },
     {
      "ref": "bloomberg_markets#6",
-     "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
-     "published": "2026-12-01T18:58:45+00:00",
-     "summary": "Investors should look to high-quality government bonds as a hedge against artificial intelligence transition risks, according to Vanguard Group’s chief economist and head of investment strategy Joseph Davis."
+     "title": "How Hong Kong's Family Offices Are Changing",
+     "published": "2026-12-02T02:44:24+00:00",
+     "summary": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#7",
-     "title": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
-     "published": "2026-12-01T18:58:08+00:00",
-     "summary": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Management Inc.’s Akila Grewal."
+     "title": "Soybean Spread Flips to Premium on China Sales, US Crush Pickup",
+     "published": "2026-12-02T02:35:00+00:00",
+     "summary": "Soybean futures for January delivery flipped to a premium against the March contract as signs mount of strengthening near-term demand."
     },
     {
      "ref": "bloomberg_markets#8",
-     "title": "NJ Says $1 Billion Pact to Refit ICE Warehouse Defied US Judge",
-     "published": "2026-12-01T18:52:19+00:00",
-     "summary": "The state of New Jersey claims the Trump administration violated a federal court order by awarding a contract that could ultimately be worth $1 billion to convert a warehouse into an immigrant detention facility before fully weighing the environmental impact."
+     "title": "Record Foreign Buying of India Stocks Meets Unprecedented Domestic Selling",
+     "published": "2026-12-02T02:32:58+00:00",
+     "summary": "Equity mutual funds accounted for more than half the domestic selling."
     },
     {
      "ref": "bloomberg_markets#9",
-     "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
-     "published": "2026-12-01T18:49:10+00:00",
-     "summary": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month."
+     "title": "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
+     "published": "2026-12-02T02:16:49+00:00",
+     "summary": "The Malaysian ringgit fell to a one-year low against the dollar amid concerns over potentially higher US tariffs and scrutiny over chip sales, as well as from equity outflows."
     },
     {
      "ref": "bloomberg_markets#10",
-     "title": "Houlihan Investigates Head of Special Situations in Middle East",
-     "published": "2026-12-01T17:55:11+00:00",
-     "summary": "Investment bank Houlihan Lokey Inc. is conducting an internal investigation on Arun Reddy, a managing director based in Dubai, due to a potential breach of the firm’s compliance policy, according to people familiar with the matter."
+     "title": "Buffett’s Oracle Calls, Big Wins and Rare Flops Built His Legacy",
+     "published": "2026-12-02T01:32:38+00:00",
+     "summary": "Warren Buffett was famously christened the Oracle of Omaha — and on many occasions, he lived up to the label."
     },
     {
      "ref": "bloomberg_markets#11",
-     "title": "Brazil Police Probe Former Economy Minister Guedes in Crypto Case",
-     "published": "2026-12-01T15:31:37+00:00",
-     "summary": "Brazilian federal police are investigating former Economy Minister Paulo Guedes as part of a probe into an alleged cryptocurrency fraud scheme, according to a person with knowledge of the matter."
+     "title": "Hedge Fund Coatue Rises 5% In November to Defy Wider Market Drop",
+     "published": "2026-12-02T01:27:51+00:00",
+     "summary": "Philippe Laffont’s Coatue Management has defied turbulent markets for a second month in a row, with its hedge fund gaining 5.1% in November even as equity markets plunged."
     },
     {
      "ref": "bloomberg_markets#12",
-     "title": "SpaceX Data Center Project Risks Straining Bloom Energy’s Output",
-     "published": "2026-12-01T15:21:11+00:00",
-     "summary": "Bloom Energy Corp. faces its biggest manufacturing challenge yet from a potential deal to supply power systems for a $24 billion SpaceX data center in Texas."
+     "title": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff",
+     "published": "2026-12-02T01:19:19+00:00",
+     "summary": "Japanese government bonds fell broadly on Wednesday, tracking a sharp selloff in US Treasuries overnight as expectations for further Federal Reserve interest-rate hikes mounted."
     },
     {
      "ref": "bloomberg_markets#13",
-     "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
-     "published": "2026-12-01T15:13:22+00:00",
-     "summary": "California sued Berkshire Hathaway Inc. units, including Pilot Travel Centers, alleging they manipulated gasoline prices in the state in 2023 and cost consumers hundreds of millions of dollars."
+     "title": "Warren Buffett's Life Summed Up in Less Than 3 Minutes",
+     "published": "2026-12-02T01:01:24+00:00",
+     "summary": "Here's a look back at Warren Buffett's life, from living frugally as a billionaire to giving away his wealth to philanthropic causes. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#14",
-     "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-     "published": "2026-12-01T14:54:01+00:00",
-     "summary": "Treasuries fell, pushing the yield on the 10-year note back above 5%, as expectations for Federal Reserve interest-rate hikes mounted following stock-market gains, higher oil prices and a strong labor-market indicator."
+     "title": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
+     "published": "2026-12-02T00:58:57+00:00",
+     "summary": "Bank of America Corp. has named the yen its “highest conviction long for 2027,” forecasting a rally to 147 per dollar by year-end even as the Japanese currency languishes near 160."
     },
     {
      "ref": "bloomberg_markets#15",
-     "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
-     "published": "2026-12-01T12:38:01+00:00",
-     "summary": "US stocks advanced for a third day on Tuesday, powered by Nvidia Corp. and other semiconductor stocks, as concern about higher Treasury yields failed to stifle optimism around a resurgent tech trade."
+     "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
+     "published": "2026-12-02T00:06:09+00:00",
+     "summary": "Gold extended losses as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week."
     },
     {
      "ref": "bloomberg_markets#16",
-     "title": "Copper Climbs After Posting Biggest Monthly Decline in 15 Years",
-     "published": "2026-12-01T05:09:15+00:00",
-     "summary": "Copper climbed as a rebound in artificial intelligence-related stocks helped restore risk appetite, giving the metal a more positive start to December after its biggest monthly decline in 15 years."
+     "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
+     "published": "2026-12-01T23:05:54+00:00",
+     "summary": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96."
     },
     {
      "ref": "bloomberg_markets#17",
-     "title": "Latest Oil Market News and Analysis for Dec. 1",
-     "published": "2026-11-30T23:01:29+00:00",
-     "summary": "Oil surged as mounting tanker attacks in the Persian Gulf renewed angst over supply risks following a period of trading dominated by warnings of a glut next year."
+     "title": "Latest Oil Market News and Analysis for Dec. 2",
+     "published": "2026-12-01T23:03:09+00:00",
+     "summary": "Oil steadied after its biggest advance in more than two months, as mounting tanker attacks in the Persian Gulf raised geopolitical risks following a period dominated by warnings of a glut."
     },
     {
      "ref": "bloomberg_markets#18",
-     "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap",
-     "published": "2026-11-30T22:06:09+00:00",
-     "summary": "A rebound in stocks carried into a third day, with a resurgence of the artificial-intelligence trade reducing demand for the safety of bonds."
+     "title": "Stocks Pare Gains, Futures Fall on Nvidia Comments: Markets Wrap",
+     "published": "2026-12-01T22:05:15+00:00",
+     "summary": "A global stock rally fueled by renewed enthusiasm for the artificial intelligence trade began to falter after US lawmakers’ comments about Nvidia Corp. Chief Executive Officer Jensen Huang cast doubt on the sector’s recovery. Bonds held losses and gold declined."
+    },
+    {
+     "ref": "bloomberg_markets#19",
+     "title": "Yen Falls to Weakest Since July, Reviving Intervention Risk",
+     "published": "2026-12-01T16:55:23+00:00",
+     "summary": "The yen weakened past the closely watched level of 160 per dollar, putting traders on alert for potential intervention by Japanese authorities to support the currency."
     }
    ]
   },
@@ -138,81 +144,81 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
-     "published": "2026-12-01T19:50:34+00:00",
-     "summary": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal"
+     "title": "How Buffett called Japan’s rally and BYD’s rise",
+     "published": "2026-12-02T03:18:55+00:00",
+     "summary": "Early investments in Japanese trading houses and Chinese carmaker paid off handily"
     },
     {
      "ref": "ft_home#1",
-     "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
-     "published": "2026-12-01T19:28:34+00:00",
-     "summary": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023"
+     "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+     "published": "2026-12-02T02:17:14+00:00",
+     "summary": "America’s most influential business leaders reflect on the investor’s legacy"
     },
     {
      "ref": "ft_home#2",
+     "title": "Warren Buffett in his own words",
+     "published": "2026-12-02T01:58:41+00:00",
+     "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "Asian stocks pick up as AI demand resumes",
+     "published": "2026-12-02T01:18:39+00:00",
+     "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "Sometimes 8% growth is better than 10%",
+     "published": "2026-12-02T01:00:09+00:00",
+     "summary": "Vietnam is developing fast, but the quality of growth matters, not just the quantity"
+    },
+    {
+     "ref": "ft_home#5",
+     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+     "published": "2026-12-02T00:40:11+00:00",
+     "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset"
+    },
+    {
+     "ref": "ft_home#6",
+     "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+     "published": "2026-12-02T00:13:22+00:00",
+     "summary": "Singular force in the US economy and markets became a hero to followers around the world"
+    },
+    {
+     "ref": "ft_home#7",
+     "title": "Warren Buffett, America’s legendary investor, dies at 96",
+     "published": "2026-12-02T00:05:58+00:00",
+     "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway"
+    },
+    {
+     "ref": "ft_home#8",
+     "title": "US approves sweeping overhaul of energy infrastructure development",
+     "published": "2026-12-01T23:15:17+00:00",
+     "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections"
+    },
+    {
+     "ref": "ft_home#9",
+     "title": "US baseball faces shutdown as team owners push for player salary cap",
+     "published": "2026-12-01T22:48:51+00:00",
+     "summary": "Battle over the economics of Major League Baseball threatens to derail next year’s season despite commercial resurgence"
+    },
+    {
+     "ref": "ft_home#10",
+     "title": "BlackRock turns bullish on US stocks following tech sell-off",
+     "published": "2026-12-01T22:06:28+00:00",
+     "summary": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal"
+    },
+    {
+     "ref": "ft_home#11",
      "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
      "published": "2026-12-01T19:11:32+00:00",
      "summary": "New York senator wins re-election after seeing off challenge from party’s progressive wing"
     },
     {
-     "ref": "ft_home#3",
-     "title": "US borrowing costs rise to highest level in two weeks",
-     "published": "2026-12-01T18:41:37+00:00",
-     "summary": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points"
-    },
-    {
-     "ref": "ft_home#4",
-     "title": "Nuclear threats are not deterring anyone anymore",
-     "published": "2026-12-01T17:37:50+00:00",
-     "summary": "Ukraine has shown that Putin’s brandishing of his atomic arsenal will not stop conventional attacks on Russian territory"
-    },
-    {
-     "ref": "ft_home#5",
-     "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
-     "published": "2026-12-01T17:35:29+00:00",
-     "summary": "GPT-6 Astra and GPT-6.2 Astra passed the hardest security challenge to date, highlighting the speed of progress"
-    },
-    {
-     "ref": "ft_home#6",
-     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-     "published": "2026-12-01T17:20:27+00:00",
-     "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset"
-    },
-    {
-     "ref": "ft_home#7",
-     "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
-     "published": "2026-12-01T15:39:27+00:00",
-     "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy"
-    },
-    {
-     "ref": "ft_home#8",
+     "ref": "ft_home#12",
      "title": "Trump and Huang can’t save each other",
      "published": "2026-12-01T12:38:55+00:00",
      "summary": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America"
-    },
-    {
-     "ref": "ft_home#9",
-     "title": "Trump’s big healthcare cuts begin to bite",
-     "published": "2026-12-01T11:00:01+00:00",
-     "summary": "Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout"
-    },
-    {
-     "ref": "ft_home#10",
-     "title": "US poised for sweeping overhaul of energy infrastructure development",
-     "published": "2026-12-01T05:00:38+00:00",
-     "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections"
-    },
-    {
-     "ref": "ft_home#11",
-     "title": "Trump is making his tariff wall impossible to dismantle",
-     "published": "2026-12-01T05:00:28+00:00",
-     "summary": "Restrictive trade policies are notoriously tricky to lift once vested interests come to rely on them"
-    },
-    {
-     "ref": "ft_home#12",
-     "title": "OpenAI investor doubts grow over valuation and cash needs",
-     "published": "2026-12-01T05:00:22+00:00",
-     "summary": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target"
     }
    ]
   },
@@ -222,152 +228,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "עליות בוול סטריט בהובלת מניות השבבים; AMD עולה ב-8%",
-     "published": "2026-12-01T19:30:00+00:00",
-     "summary": "בורסות אירופה ננעלו בעליות; פרנקפורט הוסיפה 0.8% לערכה ■ האינפלציה בגוש היורו האטה בנובמבר ■ מחירי הבתים בבריטניה ירדו בנובמבר ■ היצוא מדרום קוריאה יותר מהוכפל בנובמבר"
+     "title": "וורן באפט, גדול המשקיעים והנדבנים בהיסטוריה, מת בגיל 96",
+     "published": "2026-12-01T23:52:57+00:00",
+     "summary": "וורן באפט זכה לכינוי \"האורקל מאומהה\" בזכות גישת ההשקעות הסולידית שבעזרתה הפך את ברקשייר האתוויי לחברת האחזקות הגדולה בעולם ■ הוא ייסד גם את Giving Pledge, ארגון ששידל מיליארדרים לתרום לפחות מחצית מהונם בחייהם, והיה הראשון שעמד בהבטחה"
     },
     {
      "ref": "themarker#1",
+     "title": "וול סטריט ננעלה בעליות בהובלת מניות השבבים; AMD עלתה ב-8%; תשואות האג\"ח עלו",
+     "published": "2026-12-01T21:04:00+00:00",
+     "summary": "מחיר הנפט זינק בכ-5% לכ-85 דולר לחבית ■ בורסות אירופה ננעלו בעליות; פרנקפורט הוסיפה 0.8% לערכה ■ האינפלציה בגוש היורו האטה בנובמבר ■ מחירי הבתים בבריטניה ירדו בנובמבר ■ היצוא מדרום קוריאה יותר מהוכפל בנובמבר"
+    },
+    {
+     "ref": "themarker#2",
      "title": "איילון הסתירה חוות דעת רפואית על נער ונענשה בריבית מיוחדת שהכפילה את הפיצוי",
      "published": "2026-12-01T18:56:56+00:00",
      "summary": "נער שנפצע בבית ספרו נאלץ לתבוע את איילון לאחר שלא מסרה לו את חוות הדעת הרפואית בעניינו ■ במשפט התברר כי לא הייתה מחלוקת בין מומחה מטעם הביטוח לבין המומחה הפרטי על שיעור נכותו ■ בית המשפט קבע כי איילון נהגה בחוסר תום לב וחייב אותה לשלם ריבית מיוחדת, נוסף על תגמולי הביטוח"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "\"הזכות להישכח\" והסדר מיוחד לקטינים — הצעה ליישור קו עם הסטנדרט האירופי בהגנה על פרטיות",
      "published": "2026-12-01T18:09:29+00:00",
-     "summary": "משרד המשפטים פירסם תזכיר לתיקון חוק הגנת הפרטיות ובו הצעה לעגן את הזכות לדרוש מחיקת מידע אישי, לאפשר לבני נוער להסכים בעצמם לאיסוף מידע עליהם ולהחיל את החוק גם על חברות טכנולוגיה זרות ■ ארגונים יוכלו להשתמש במידע גם בלי הסכמה במקרים מסוימים, אך יידרשו להבטיח את דיוקו ולמחוק מידע עודף ■ עו\"ד רבקה גניס שפטובסקי: \"הפרת הדרישות עלולה להוביל לעיצומים של מיליוני שקלים\""
+     "summary": "משרד המשפטים פירסם תזכיר לתיקון חוק הגנת הפרטיות ובו הצעה לעגן את הזכות לדרוש מחיקת מידע אישי, לאפשר לבני נוער להסכים בעצמם לאיסוף מידע עליהם ולהחיל את החוק גם על חברות טכנולוגיה זרות ■ ארגונים יוכלו להשתמש במידע גם בלי הסכמה במקרים מסוימים, אך יידרשו להבטיח את דיוקו ולמחוק מידע עודף ■ \"הפרת הדרישות עלולה להוביל לעיצומים של מיליוני שקלים\""
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#4",
      "title": "אחרי ניסיון לא מוצלח בישראכרט, בנק ירושלים חולם על כאל",
      "published": "2026-12-01T17:25:31+00:00",
      "summary": "שווייה של כאל מוערך ב–3.5–4 מיליארד שקל, כך שהבנק יצטרך לצרף שותפים לעסקה וכן לגייס הון או חוב לצורך הרכישה ■ בנק דיסקונט מחויב להשלים את הליך ההיפרדות מכאל בתוך פחות מחצי שנה, לאחר שהממונה על התחרות סיכלה את העסקה לרכישת מלוא הבעלות בכאל על ידי יוניון השקעות והראל השקעות"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "חיל טילים ותקציב מנופח: מה מחכה לתעשיות הביטחוניות אם ליברמן יחזור למשרד הביטחון?",
      "published": "2026-12-01T17:10:31+00:00",
      "summary": "סיום הסיוע האמריקאי עשוי לקדם את חזונו של אביגדור ליברמן להקמת חיל טילים ישראלי ■ צמצום ההישענות על מטוסי קרב אמריקאיים והרחבת השימוש בטילי קרקע־קרקע עשויים להיטיב עם התעשיות הביטחוניות המקומיות ■ ואולם מי שמצפים כי ליברמן ירסן את תקציב הביטחון עשויים להתאכזב"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "אמרתם \"שינוי\" — אז למה גם בתמונות שלכם יש רק גברים?",
      "published": "2026-12-01T16:32:40+00:00",
      "summary": "באיזו דירה עדיף להשקיע — שלושה או ארבעה חדרים, ההסתבכות של ישראל קנדה מלונות — והשכנים שיצאו למאבק נגד המסעדה של יוסי שטרית ■ כל מה שהיה היום בכלכלה"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "הראל השקיעה 100 מיליון שקל בטופ גאם; מוסדיים נוספים השקיעו 80 מיליון",
      "published": "2026-12-01T15:48:54+00:00",
      "summary": "יצרנית תוספי התזונה גייסה 180 מיליון שקל בהנפקת מניות חדשות למשקיעים מוסדיים, בהובלת חברת הביטוח הראל שנהפכה לבעלת עניין בחברה ■ הפניקס וכלל השקיעו בגיוס הנוכחי כ-25 מיליון שקל כל אחת"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "13 מיליארד דולר בחוזים: נחשף היקף הקשר בין החברה של אליס הואנג לאנבידיה",
      "published": "2026-12-01T15:35:37+00:00",
      "summary": "מסמכים שהגיעו לרויטרס חושפים עסקות במיליארדי דולרים בין ענקית השבבים לחברת מגה־ספיד, שבה עבדה אליס הואנג ■ בין היתר מתועדות במסמכים עסקות ענק לאספקת שבבים האסורים ליצוא לסין בין מגה־ספיד לחברה בת של עליבאבא"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "רשות ני\"ע מפרסמת אזהרה דחופה לציבור: גורמים זרים מנטרים משקיעים ברשתות החברתיות",
      "published": "2026-12-01T15:08:08+00:00",
      "summary": "גל תלונות שהתקבלו לאחרונה בקו החם של הרשות מצביע על התגברות ההונאה המתמקדת בהרצת מניות, שמתחילה ברשתות החברתיות ועוברת לקבוצות ווטסאפ ■ \"משקיעים איבדו סכומי כסף גדולים, לאחר שהתפתו להשקיע במניות זרות בעקבות המלצות ברשת\""
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#10",
      "title": "חברי ועדת הכספים: לא נאשר קיצוץ רוחבי שכולל את מינהלת תקומה ותנופה",
      "published": "2026-12-01T14:42:30+00:00",
      "summary": "במהלך הדיון תקפו ראשי רשויות ונציגי המינהלת את ראש הממשלה ושר האוצר על הפרת הבטחתם שלא לפגוע בתקציבי השיקום ■ הח\"כים דורשים חלופות מיידיות לפני סוף השנה, שאחריה חלק מהכספים שלא ינוצל יאבד"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "ירידה חדה ברווח, הורדת תחזית — ודיווידנד: מדוע נופלת מניית רפא?",
      "published": "2026-12-01T14:42:07+00:00",
      "summary": "בעלי המניות בראשות קרן פימי מכרו מניות ב–600 מיליון שקל בהנפקה ביולי — וכעת רפא מודה כי לא תעמוד ביעד הרווח ל–2026 ■ הרווח הנקי ברבעון השלישי נחתך ב–57%, אך למרות הנפילה היומית המניה עדיין גבוהה ב–16% ממחיר ההנפקה ■ החברה תחלק 49 מיליון שקל אף שבקופתה 32.3 מיליון שקל — ומבטיחה התאוששות ב–2027"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "מנכ\"ל אנבידיה: איני מאמין שסיפקתי חומר חסוי או רגיש על החברה לאליס הואנג",
      "published": "2026-12-01T14:10:40+00:00",
      "summary": "מה ידע מנכ\"ל אנבידיה, למה בדיוק קיבלה גישה אליס הואנג — והאם היא באמת מרגלת? ■ הדיון בקונגרס מתנהל בדלתיים סגורות וארבעה חברים בלבד יורשו לתשאל אותו ■ הדמוקרטים בבית הנבחרים מוטרדים מניסיון לטיוח הפרשה ■ השאלות במוקד השימוע של ג'נסן הואנג"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "איון גייסה 250 מיליון דולר לפי שווי 7 מיליארד דולר",
      "published": "2026-12-01T13:56:26+00:00",
      "summary": "חלק מהכסף שגויס בסבב הנוכחי ילך לרכישת אחזקות של היזמים והעובדים בחברה. מאז הקמתה ב-2024 גייסה איון כבר כ-750 מיליון דולר"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "חברת הבורסה: האם למנכ\"ל בן זאב יש את הג'וב הכי טוב בישראל?",
      "published": "2026-12-01T13:16:37+00:00"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "בנט שר אוצר - ויקבל את רשות החברות; טרנר לתחבורה, בן ארי בתיירות",
      "published": "2026-12-01T13:12:19+00:00",
      "summary": "מסתמן: לפיד ובנט יקבלו לא פחות מ-10 תפקידים בממשלה ובכנסת ■ ההסכמים עדיין לא נחתמו, כדי להותיר פתח להצטרפות יהדות התורה"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "בג\"ץ ביטל את החלטת הממשלה להחרים את עיתון \"הארץ\"",
      "published": "2026-12-01T13:07:19+00:00",
      "summary": "השופטים ברק־ארז, כבוב ורונן קבעו פה אחד כי הפסקת ההתקשרויות עם \"הארץ\" הפלתה את העיתון שלא כדין ■ \"כספי המדינה הם נחלת הציבור כולו, ולכן השימוש בהם צריך להיעשות על פי אמות מידה שוויוניות\""
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "התעשייה החדשה שמנהלת 5.6 מיליארד שקל תוכל להמשיך להתפתח",
      "published": "2026-12-01T13:02:06+00:00",
      "summary": "לאחר החוק שעבר לפני כחצי שנה, הרשות לניירות ערך פירסמה להערות הציבור כללים לניהול קרנות גידור בנאמנות ■ כדי לייצר זהות אינטרסים, המנהלים יצטרכו לסכן גם את כספם ותחול מגבלה לניהול של עד שש קרנות"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "בלווטניק בדרך להביא את ליגת האלופות לרשת 13",
      "published": "2026-12-01T12:53:52+00:00",
      "summary": "בחודש שעבר זכתה פלטפורמת הסטרימינג DAZN של לן בלווטניק במכרז של אופ\"א על זכויות השידור של ליגת האלופות בישראל ■ בלווטניק מחזיק יחד עם שותפים ב-26% ממניות רשת"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "ישראייר נפגעה מהמלחמה — הירידה במניה סייעה לה לעבור לרווחיות ב–2026",
      "published": "2026-12-01T12:52:26+00:00",
      "summary": "ישראייר סיימה את הרבעון השלישי של 2026 ברווח שיא של 36.6 מיליון דולר, למרות הזינוק במחירי הדלק הסילוני והחלטתה שלא לגדר אותם ■ עם זאת, בנטרול הכנסות המימון שנבעו מירידת מחיר המניה, הרווח הנקי מתחילת השנה הסתכם ב–1.6 מיליון דולר בלבד ■ המנכ\"ל אורי סירקיס צופה רווח של 50 מיליון דולר ברבעון השלישי של 2027"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "רשות ני\"ע קבעה כי מינוי דירקטור חיצוני ברותם אנרגיה לא אושר כדין — והוא התפטר",
      "published": "2026-12-01T12:33:50+00:00",
      "summary": "לעמדת הרשות, קולו של סמנכ\"ל הכספים יצחק איזי אליאס, הנתון לדבריה להשפעת בעל השליטה, הכריע את ההצבעה על מינויו של יצחק לקס, שהתפטר בעקבות קביעתה ■ הסמנכ\"ל: \"אינני מסכים עם הקביעה, אך אנו פועלים לפי עמדת הרשות\""
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "עסקת מיליארד הדולר של פרופ' ינאי עופרן: אלי לילי תפתח תרופות עם ביולוג'יק הישראלית",
      "published": "2026-12-01T12:30:15+00:00",
      "summary": "זו אחת העסקות הגדולות שעליהן חתמה חברת התרופות בעלת שווי השוק הגבוה בעולם עם חברה המתמחה בגילוי תרופות באמצעות בינה מלאכותית ■ אלי לילי תשלם לביולוג'יק סכום המוערך בעשרות מיליוני דולרים כבר בשלבים הראשונים"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "75 עובדי חברת הגיימינג פלייסטודיוס יפוטרו; סבב פיטורים רביעי בטיפלתי",
      "published": "2026-12-01T12:06:00+00:00",
      "summary": "איטורו מפטרת כ–100 עובדים, אינקרדיבילד מפטרת 18% מכוח האדם, האניבוק מפטרת 35 איש"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "חברת הגיימינג פלייסטודיוס סוגרת את הפעילות בישראל – 75 עובדים יפוטרו",
      "published": "2026-12-01T11:53:54+00:00",
      "summary": "החברה האמריקאית שמתמחה במשחקים דמויי קזינו איבדה כ–95% משווייה מאז נכנסה לנאסד\"ק בסוף 2020 ■ בתחילת נובמבר סגרה החברה ארבעה מתשעת האולפנים שלה וביטלה יותר מ–177 משרות בעולם"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "200 מ\"מ ביומיים שספק אם יעזרו לכנרת: בדרך להצפות ולזרימת ביוב לים",
      "published": "2026-12-01T11:37:12+00:00",
      "summary": "גשמים לפרקי זמן קצרים שלאחריהם הפוגות ארוכות אינם תורמים למילוי מי התהום. בדומה לגל הגשם האחרון, לא בטוח כמה מהם יירדו באזור הכנרת ויעלו את המפלס שלה. על דבר אחד אפשר לסמוך — בגלל הזנחה ממשלתית מתמשכת, ערי החוף יוצפו וביוב יוזרם לים"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "היכונו למסחר הלילי בבורסת נאסד\"ק — והתחילו לעקוב אחר החדשות שבאמת מזיזות שווקים",
-     "published": "2026-12-01T11:00:15+00:00",
-     "summary": "מיום ראשון הקרוב, 6 בדצמבר, יחל מסחר 23 שעות ביממה, חמישה ימים בשבוע בנאסד\"ק ובבורסות נוספות בארה\"ב ■ מהן שעות הפתיחה החדשות, מתי מוסדות פיננסיים צפויים להצטרף ולמה כדאי לשים לב"
     }
    ]
   },
@@ -377,153 +383,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
+     "published": "2026-12-02T03:00:00+00:00",
+     "summary": "Both exchanges are launching their own plans to offer investors digital tokens that represent traditional shares."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Gold Falls as Market Conditions Challenge its Recovery",
+     "published": "2026-12-02T02:16:00+00:00",
+     "summary": "The risks of tighter Fed policy, uncertainty ahead of upcoming U.S. labor market data, and the chance of an escalation in the Middle East conflict challenged the possibility of a sustainable recovery."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Asian Equities Climb as AI Optimism Persists",
+     "published": "2026-12-02T02:16:00+00:00",
+     "summary": "Asian equities broadly advanced early Wednesday, tracking Wall Street gains as enthusiasm for artificial intelligence continued."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "The Singular Life of Warren Buffett, Told Through the WSJ Archives",
+     "published": "2026-12-02T02:03:00+00:00",
+     "summary": "The investor from Omaha became an American business icon. Over 61 years, the Journal chronicled his story every step of the way."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
+     "published": "2026-12-02T02:01:00+00:00",
+     "summary": "The yen weakened past the closely watched 160 level to the dollar again as U.S. economic data buoyed the greenback."
+    },
+    {
+     "ref": "wsj_markets#5",
+     "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+     "published": "2026-12-02T02:00:00+00:00",
+     "summary": "The AI rich skew younger, making them more likely to be single and without the traditional markers of adulthood."
+    },
+    {
+     "ref": "wsj_markets#6",
+     "title": "Oil Rises Amid Ongoing Middle East Tensions",
+     "published": "2026-12-02T01:28:00+00:00",
+     "summary": "Oil rose in early Asian trade amid ongoing tensions in the Middle East."
+    },
+    {
+     "ref": "wsj_markets#7",
+     "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
+     "published": "2026-12-02T01:07:00+00:00",
+     "summary": "The legend’s deliberate approach seems out of sync with the times, but many investors say it remains a recipe for success."
+    },
+    {
+     "ref": "wsj_markets#8",
+     "title": "Bearish Bets Could Fuel Hang Seng, Kospi Rally",
+     "published": "2026-12-02T00:53:00+00:00",
+     "summary": "Asian stocks face substantial squeeze risk from increasingly crowded, profitable short bets—should sentiment or momentum turn decisively positive—said Citi."
+    },
+    {
+     "ref": "wsj_markets#9",
+     "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+     "published": "2026-12-02T00:15:00+00:00",
+     "summary": "Watch a retrospective on philanthropist and businessman Warren Buffett, one of the best known investors in the world."
+    },
+    {
+     "ref": "wsj_markets#10",
+     "title": "I Read All 59 of Warren Buffett’s Annual Letters. These Are the Best Parts.",
+     "published": "2026-12-01T23:59:00+00:00",
+     "summary": "The Berkshire Hathaway notes, stretching back to 1965, trace the company’s evolution with humor and personality."
+    },
+    {
+     "ref": "wsj_markets#11",
+     "title": "The Signature Warren Buffett Bets That Made Him the ‘Oracle of Omaha’",
+     "published": "2026-12-01T23:59:00+00:00",
+     "summary": "Berkshire’s longtime steward mobilized during crises, turned around flailing businesses and was a star stock picker. He had some misses too."
+    },
+    {
+     "ref": "wsj_markets#12",
+     "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+     "published": "2026-12-01T23:19:00+00:00",
+     "summary": "Over a career that spanned 70 years, the legendary investor became a beacon of moral rectitude in business and a celebrity whose approach to markets was emulated by professionals and amateurs."
+    },
+    {
+     "ref": "wsj_markets#13",
+     "title": "Opinion | Trump-Lutnick Enterprises Inc.",
+     "published": "2026-12-01T22:27:00+00:00",
+     "summary": "The government’s stakes in private companies are risky taxpayer business."
+    },
+    {
+     "ref": "wsj_markets#14",
+     "title": "WSJ Dollar Index Rises 0.26% to 99.29",
+     "published": "2026-12-01T22:21:00+00:00",
+     "summary": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days."
+    },
+    {
+     "ref": "wsj_markets#15",
+     "title": "U.S. Stocks Rise on Continued AI Strength",
+     "published": "2026-12-01T21:55:00+00:00",
+     "summary": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains."
+    },
+    {
+     "ref": "wsj_markets#16",
+     "title": "Jensen Speaks",
+     "published": "2026-12-01T21:38:00+00:00",
+     "summary": "Plus, stocks rise and bond yields jump"
+    },
+    {
+     "ref": "wsj_markets#17",
+     "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
+     "published": "2026-12-01T21:10:00+00:00",
+     "summary": "Oil posted solid gains as continuing attacks in the Middle East prompted the market to return some of the risk premium subtracted by expectations of a global supply surplus."
+    },
+    {
+     "ref": "wsj_markets#18",
+     "title": "U.S. Natural Gas Futures Gain on Colder Weather Forecasts",
+     "published": "2026-12-01T21:07:00+00:00",
+     "summary": "U.S. natural gas futures settled higher as mild near-term weather forecasts turned a little colder, raising expected heating demand."
+    },
+    {
+     "ref": "wsj_markets#19",
      "title": "Oil Futures Rise as Middle East Tensions Persist",
      "published": "2026-12-01T20:30:00+00:00",
      "summary": "Oil futures posted their sharpest single-day gains in almost three months as fresh attacks on Saudi energy infrastructure and persistent threats to shipping in the Strait of Hormuz countered expectations of a global supply surplus."
     },
     {
-     "ref": "wsj_markets#1",
-     "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
-     "published": "2026-12-01T20:03:00+00:00",
-     "summary": "The 10-year Treasury yield reclaimed the 5% level as U.S. economic data supported expectations for the Federal Reserve to raise interest rates next week."
-    },
-    {
-     "ref": "wsj_markets#2",
-     "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
-     "published": "2026-12-01T20:00:00+00:00",
-     "summary": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for."
-    },
-    {
-     "ref": "wsj_markets#3",
-     "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
-     "published": "2026-12-01T19:51:00+00:00",
-     "summary": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation data, along with signals about further tightening from Fed officials, lifted the dollar into more overvalued territory, MUFG Bank said."
-    },
-    {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#20",
      "title": "Nasdaq Rises as Markets Continue to Stabilize",
      "published": "2026-12-01T19:20:00+00:00",
      "summary": "U.S. stocks climbed, with chip and crypto-linked stocks leading gains."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#21",
      "title": "Gold Settles Lower As Yields, U.S. Dollar Rise",
      "published": "2026-12-01T19:13:00+00:00",
      "summary": "Gold futures gave up early gains and settled lower as higher real interest rates, hawkish Fed repricing and dollar strength weigh."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#22",
      "title": "Canada’s Big Banks Set to Round Out Strong Year",
      "published": "2026-12-01T18:01:00+00:00",
      "summary": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks for the coming year may decide whether the run-up in share prices still has legs."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#23",
      "title": "Health Care Roundup: Market Talk",
      "published": "2026-12-01T17:29:00+00:00",
      "summary": "Find insight on Novartis, Ramsay Health Care and more in the latest Market Talks covering the health care sector."
     },
     {
-     "ref": "wsj_markets#8",
-     "title": "Oil Prices Soar Amid Persistent Middle East Attacks",
-     "published": "2026-12-01T17:23:00+00:00",
-     "summary": "Oil prices jumped, extending earlier gains as mounting attacks on shipping in the Persian Gulf overshadowed expectations of a surplus."
-    },
-    {
-     "ref": "wsj_markets#9",
-     "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
-     "published": "2026-12-01T16:08:00+00:00",
-     "summary": "U.S. natural gas futures were higher as near-term weather forecasts added some cold."
-    },
-    {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#24",
      "title": "The Forgotten Prehistory of Private Funds",
      "published": "2026-12-01T15:55:00+00:00",
      "summary": "Plus, is there any way of escaping the AI trade?"
-    },
-    {
-     "ref": "wsj_markets#11",
-     "title": "Treasury Yields Rise; 10-Year Touches 5% Again",
-     "published": "2026-12-01T14:09:00+00:00",
-     "summary": "Treasury yields rose with the 10-year yield topping 5% again as investors awaited labor and other indicators to gauge how much tightening the Fed is likely to add in coming months."
-    },
-    {
-     "ref": "wsj_markets#12",
-     "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-     "published": "2026-12-01T13:56:00+00:00",
-     "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
-    },
-    {
-     "ref": "wsj_markets#13",
-     "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-     "published": "2026-12-01T11:34:00+00:00",
-     "summary": "Plus, happy birthday AI mania"
-    },
-    {
-     "ref": "wsj_markets#14",
-     "title": "Investors Seek Shelter in Housing Stocks",
-     "published": "2026-12-01T11:25:00+00:00",
-     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
-    },
-    {
-     "ref": "wsj_markets#15",
-     "title": "The Bond Market Is Flashing a New Warning on AI",
-     "published": "2026-12-01T10:30:00+00:00",
-     "summary": "Seemingly calm credit markets are concealing underlying troubles."
-    },
-    {
-     "ref": "wsj_markets#16",
-     "title": "European Stock Indexes Higher as Industrials, Banks Gain",
-     "published": "2026-12-01T08:53:00+00:00",
-     "summary": "European stock indexes rose at open amid broad market optimism. Banks, utilities and aerospace shares all gained."
-    },
-    {
-     "ref": "wsj_markets#17",
-     "title": "Stock Market Today: Nasdaq Climbs as Markets Continue to Stabilize",
-     "published": "2026-12-01T08:46:18+00:00",
-     "summary": "Nvidia stock rises as Jensen Huang briefs lawmakers behind closed doors"
-    },
-    {
-     "ref": "wsj_markets#18",
-     "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
-     "published": "2026-12-01T05:33:00+00:00",
-     "summary": "Optimism around the AI trade was tempered by the Anthropic chief executive’s call to limit the pace of AI model development."
-    },
-    {
-     "ref": "wsj_markets#19",
-     "title": "Opinion | Iran’s Currency Hits the Skids",
-     "published": "2026-12-01T00:25:00+00:00",
-     "summary": "How many rials does it take to buy $1? Do you have three million?"
-    },
-    {
-     "ref": "wsj_markets#20",
-     "title": "Opinion | An Affordable Housing Credit Warning",
-     "published": "2026-11-30T22:57:00+00:00",
-     "summary": "United Fidelity failed amid defaults on multifamily home loans."
-    },
-    {
-     "ref": "wsj_markets#21",
-     "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
-     "published": "2026-11-30T22:28:00+00:00",
-     "summary": "The WSJ Dollar Index rose 0.2%, up for three consecutive trading days."
-    },
-    {
-     "ref": "wsj_markets#22",
-     "title": "Basic Materials Roundup: Market Talk",
-     "published": "2026-11-30T21:57:00+00:00",
-     "summary": "Find insight on AkzoNobel, Anglo American, Antofagasta and more in the latest Market Talks covering Basic Materials."
-    },
-    {
-     "ref": "wsj_markets#23",
-     "title": "U.S. Stocks Rise as AI Rebound Continues",
-     "published": "2026-11-30T21:53:00+00:00",
-     "summary": "U.S. stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "SpaceX and Tesla Get Closer to a Merger",
-     "published": "2026-11-30T21:28:00+00:00",
-     "summary": "Plus, tech stocks rally and equities rise"
     }
    ]
   }
@@ -538,34 +544,35 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7412.2798,
+   "last": 7404.2002,
    "prev_close": 7344.73,
-   "change_pct": 0.92,
+   "change_pct": 0.81,
    "as_of": "2026-12-01"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2491,
-   "prev_close": 3.3262,
-   "change_pct": -2.32,
-   "as_of": "2026-12-01"
+   "last": 3.2515,
+   "prev_close": 3.2868,
+   "change_pct": -1.08,
+   "as_of": "2026-12-02"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 91.96,
+   "last": 92.4,
    "prev_close": 95.66,
-   "change_pct": -3.87,
+   "change_pct": -3.41,
    "as_of": "2026-12-01"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 60489.8906,
+   "last": 59617.7812,
    "prev_close": 59535.6602,
-   "change_pct": 1.6,
-   "as_of": "2026-12-01"
+   "change_pct": 0.14,
+   "as_of": "2026-12-02"
   }
  },
  "recent_weekly_concepts": [
+  "Network effects: why some products get more valuable as more people use them",
   "Network effects: why some products get better the more people use them",
   "Concept of the day: Operational risk",
   "Capital gains tax: why the sale price is never the whole story",
@@ -594,8 +601,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   "Network effects: why some products get more valuable as more people use them",
   "Network effects: why some products get better the more people use them",
   "Network effects: why some products get better as more people join",
-  "Price elasticity of demand",
-  "Network effects: why some platforms become winner-take-all"
+  "Price elasticity of demand"
  ]
 }
 </input>

@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -260,15 +260,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "There and back",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "What exile was like for the first people called ‘refugees’",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "There and back",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
      "ref": "psyche#7",
@@ -341,6 +341,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "The World as Blind Will: Schopenhauer's One Big Idea",
   "India Is Breaking the 'Big and Poor' Rule",
   "Why democracy may have been about guns, not GDP — and what that means once AI can fight wars too",
   "Every theory of the mind skips its energy bill — and that's why some of them can't be true",
@@ -369,8 +370,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "What Counts as a Delusion? A Psychologist's Own Family Complicates the Answer",
   "Why Religious 'Belief' Isn't Factual Belief — and What That Means for Separating Church and State",
   "Lamarck's Comeback: Why Biology Is Rethinking the Self-Making Organism",
-  "The Genetics Behind Japan's Smelly-Food Train Disputes",
-  "What ER 'Regulars' Taught a Nurse About Compassion — and Why the Pandemic Undid It"
+  "The Genetics Behind Japan's Smelly-Food Train Disputes"
  ]
 }
 </input>
