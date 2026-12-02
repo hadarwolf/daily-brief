@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-02",
+  "questions": [
+    {
+      "id": "netanyahu-rotation-offer",
+      "section": "israeli_politics",
+      "story_id": "coalition-formation-standoff",
+      "answer_index": 0,
+      "en": {
+        "question": "According to Netanyahu's camp, what unity-government arrangement is he offering as an alternative to Eisenkot's emerging coalition?",
+        "options": [
+          "A rotation in which Eisenkot would become prime minister first and Netanyahu would serve second",
+          "An offer to join Eisenkot's coalition as a junior minister without the premiership",
+          "A demand that new elections be called immediately",
+          "A rotation in which Netanyahu would remain prime minister first and hand over to Eisenkot later"
+        ],
+        "explanation": "Likud MK Amir Ohana said Netanyahu is willing to hand Eisenkot the premiership immediately while serving himself as the second prime minister in the rotation."
+      },
+      "he": {
+        "question": "לפי מקורביו של נתניהו, איזו הצעת ממשלת אחדות הוא מציע כחלופה לקואליציה המתגבשת של איזנקוט?",
+        "options": [
+          "רוטציה שבה איזנקוט יכהן ראש ממשלה תחילה ונתניהו יכהן שני ברוטציה",
+          "הצעה להצטרף לקואליציה של איזנקוט כשר זוטר בלי תפקיד ראש הממשלה",
+          "דרישה לפזר את הכנסת וללכת לבחירות חדשות באופן מיידי",
+          "רוטציה שבה נתניהו יישאר ראש ממשלה תחילה ויעביר את התפקיד לאיזנקוט בהמשך"
+        ],
+        "explanation": "ח\"כ אמיר אוחנה מהליכוד אמר שנתניהו מוכן למסור לאיזנקוט את התפקיד באופן מיידי, ולכהן בעצמו שני ברוטציה."
+      }
+    },
+    {
+      "id": "buffett-investing-method",
+      "section": "business",
+      "story_id": "buffett-death-value-investing-legacy",
+      "answer_index": 2,
+      "en": {
+        "question": "What made Warren Buffett's investing approach, recalled in today's brief after his death, different from typical Wall Street trading culture?",
+        "options": [
+          "He focused on rapidly trading stocks to profit from short-term price swings",
+          "He concentrated his portfolio exclusively in early-stage technology startups",
+          "He bought whole businesses or large stakes in companies with durable advantages and held them for decades",
+          "He relied on heavy borrowing to amplify his returns"
+        ],
+        "explanation": "Buffett's method was to buy businesses with durable competitive advantages and hold them for decades, reinvesting the cash they generated, rather than trading in and out."
+      },
+      "he": {
+        "question": "מה אפיין את שיטת ההשקעה של וורן באפט, שהוזכרה בתדריך היום לאחר מותו, והבדיל אותה מתרבות המסחר הרגילה בוול סטריט?",
+        "options": [
+          "הוא התמקד במסחר מהיר במניות כדי להרוויח מתנודות מחיר קצרות טווח",
+          "הוא ריכז את תיק ההשקעות שלו באופן בלעדי בחברות הזנק טכנולוגיות בשלב מוקדם",
+          "הוא קנה עסקים שלמים או נתחים גדולים בחברות עם יתרון תחרותי בר-קיימא, והחזיק בהם לעשרות שנים",
+          "הוא נשען על מינוף אשראי כבד כדי להגדיל את התשואות שלו"
+        ],
+        "explanation": "השיטה של באפט הייתה לקנות עסקים עם יתרון תחרותי בר-קיימא ולהחזיק בהם לעשרות שנים, תוך השבת הרווחים שהם מייצרים להשקעה חדשה, במקום מסחר נכנס-ויוצא."
+      }
+    },
+    {
+      "id": "anthropic-rsa-rumor-debunked",
+      "section": "tech",
+      "story_id": "anthropic-crypto-breakthrough",
+      "answer_index": 0,
+      "en": {
+        "question": "After days of rumors that an Anthropic model had broken RSA-2048 encryption, what did the actual published paper turn out to describe?",
+        "options": [
+          "A new algorithm with narrow, currently impractical implications for post-quantum cryptography",
+          "A security flaw in Anthropic's own chat models that was unrelated to encryption",
+          "A practical method for breaking the RSA-2048 encryption used across today's internet",
+          "A demonstration that existing quantum computers can already factor large numbers in seconds"
+        ],
+        "explanation": "The real paper described a genuine but narrow result relevant to cryptography meant to resist future quantum computers, not a practical break of today's RSA encryption."
+      },
+      "he": {
+        "question": "אחרי ימים של שמועות שמודל של אנתרופיק פיצח את הצפנת RSA-2048, מה בפועל תיאר המאמר שבאמת התפרסם?",
+        "options": [
+          "אלגוריתם חדש עם השלכות מצומצמות ולא-פרקטיות כרגע, הרלוונטיות לקריפטוגרפיה פוסט-קוונטית",
+          "פגם אבטחה במודלי הצ'אט של אנתרופיק עצמה, שאינו קשור להצפנה",
+          "שיטה מעשית לפיצוח הצפנת RSA-2048 שבה משתמש חלק גדול מהאינטרנט כיום",
+          "הדגמה שמחשבים קוונטיים קיימים כבר מסוגלים לפרק מספרים גדולים לגורמים בתוך שניות"
+        ],
+        "explanation": "המאמר האמיתי תיאר תוצאה אמיתית אך מצומצמת, הרלוונטית לקריפטוגרפיה שנועדה לעמוד בפני מחשבים קוונטיים עתידיים, ולא פיצוח מעשי של ההצפנה שבשימוש היום."
+      }
+    }
+  ]
+}

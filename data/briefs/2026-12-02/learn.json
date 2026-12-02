@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-02",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-02T03:55:35+00:00",
+  "stories": [
+    {
+      "id": "word-down-round",
+      "kind": "word",
+      "en": {
+        "headline": "Down round (סבב גיוס במחיר נמוך)",
+        "scroll": "A down round is a funding round priced below a startup's previous valuation — a visible marker that investors now think the business is worth less.",
+        "coffee": "A down round happens when a company raises new money at a lower price per share than its last round, meaning the business is now valued below where it stood before. It usually follows a rough stretch — slower growth, a missed target, or a colder market for that sector — and it stings existing shareholders twice: the company looks weaker, and their stake gets diluted more than it would in a flat or up round.\n\nExample: \"The delivery startup closed a down round at roughly half its 2024 valuation after growth stalled.\"",
+        "deep": "A down round is a financing round priced below the company's previous valuation — new investors pay less per share than the last ones did. It's one of the more candid signals in startup finance, because a valuation is just a negotiated number, but a lower one is hard to spin.\n\nThe mechanics matter: most venture deals include anti-dilution protection, so when a down round happens, earlier investors often get extra shares to cushion their loss, which pushes even more of the dilution onto founders and employees.\n\nDon't confuse it with a flat round (same price, no change in valuation) or a recapitalization (restructuring who owns what without necessarily raising new cash). A down round specifically means fresh money coming in at a lower price.\n\nMore examples:\n- \"After two straight quarters of missed guidance, the board reluctantly accepted a down round.\"\n- \"Founders increasingly negotiate 'ratchet' terms to limit the damage if a future round prices lower.\"\n\nIn Hebrew: סבב גיוס במחיר נמוך."
+      },
+      "he": {
+        "headline": "סבב גיוס במחיר נמוך (Down round)",
+        "scroll": "סבב גיוס במחיר נמוך הוא גיוס הון חדש בשווי נמוך מהסבב הקודם - אינדיקציה ברורה שמשקיעים מעריכים את החברה בפחות מבעבר.",
+        "coffee": "סבב גיוס במחיר נמוך (down round) קורה כשחברה מגייסת כסף חדש במחיר למניה נמוך מזה שבו גייסה בסבב הקודם, כך שהשווי הנוכחי שלה נמוך מהשווי שהיה לה לפני כן. בדרך כלל זה מגיע בעקבות תקופה פחות טובה - צמיחה שנחלשה, יעד שלא הושג, או שוק שהתקרר - והוא כופל את הכאב לבעלי המניות הקיימים: החברה נראית חלשה יותר, וההחזקה שלהם מדוללת יותר מאשר בסבב רגיל.\n\nלדוגמה: \"The delivery startup closed a down round at roughly half its 2024 valuation after growth stalled.\"",
+        "deep": "סבב גיוס במחיר נמוך (down round) הוא סבב מימון שבו המשקיעים החדשים משלמים פחות למניה מהמשקיעים הקודמים - כלומר שווי החברה כולה יורד. זה אחד האיתותים הכנים ביותר בעולם הסטארט-אפים, כי שווי חברה הוא בסופו של דבר מספר שסוכם עליו בין הצדדים, אבל קשה להציג ירידה בו באור חיובי.\n\nחשוב להבין את המכניקה: ברוב עסקאות ההון סיכון קיימת הגנה מפני דילול (anti-dilution), כך שכשמתרחש down round, משקיעים קודמים מקבלים לרוב מניות נוספות כפיצוי, מה שמעביר חלק גדול יותר מהדילול אל המייסדים והעובדים.\n\nאין לבלבל את זה עם סבב שטוח (flat round) - גיוס באותו שווי בלי שינוי - או עם רה-קפיטליזציה, שינוי במבנה הבעלות בלי בהכרח לגייס כסף חדש. down round מתייחס ספציפית לכסף חדש שנכנס במחיר נמוך יותר.\n\nדוגמאות נוספות באנגלית:\n- \"After two straight quarters of missed guidance, the board reluctantly accepted a down round.\"\n- \"Founders increasingly negotiate 'ratchet' terms to limit the damage if a future round prices lower.\"\n\nבאנגלית: Down round."
+      },
+      "tags": [
+        "startups",
+        "venture-capital",
+        "valuation"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-pari-passu",
+      "kind": "word",
+      "en": {
+        "headline": "Pari passu (שווי מעמד)",
+        "scroll": "Pari passu means two or more creditors or claims rank equally, with no one getting paid ahead of the other if things go wrong.",
+        "coffee": "Pari passu is Latin for 'on equal footing.' In finance it shows up mostly in loan agreements and bond terms, promising that a new debt will rank alongside existing debt of the same seniority — not behind it — if the borrower ever has to be paid out of limited assets, say in a bankruptcy. It's a protection lenders negotiate for precisely so no one else can quietly cut in line ahead of them later.\n\nExample: \"The new bond issue ranks pari passu with the company's existing senior notes.\"",
+        "deep": "Pari passu ('on equal footing' in Latin) describes claims that rank equally, with none getting priority over another. It's a standard clause in loan agreements, bond indentures and sometimes shareholder agreements, and its job is to stop a borrower from later issuing new debt that quietly jumps ahead of existing lenders in the repayment queue.\n\nThe common confusion is with seniority generally: pari passu doesn't mean 'senior' or 'safe' — it just means 'equal to whatever else sits at this same level.' A pari passu clause among unsecured bondholders still leaves them behind any secured lenders, who get paid first regardless.\n\nMore examples:\n- \"Shareholders in both classes of common stock rank pari passu on dividend payments.\"\n- \"The restructuring deal gave all unsecured creditors pari passu treatment, splitting recoveries proportionally.\"\n\nIn Hebrew: שווי מעמד, או התייחסות שווה בין נושים."
+      },
+      "he": {
+        "headline": "שווי מעמד (Pari passu)",
+        "scroll": "Pari passu, מלטינית 'במעמד שווה', פירושו ששני נושים או יותר מדורגים באותה דרגה - בלי שאף אחד מקבל עדיפות על השני אם משהו משתבש.",
+        "coffee": "Pari passu הוא ביטוי לטיני שמשמעותו 'במעמד שווה'. בעולם הפיננסים הוא מופיע בעיקר בהסכמי הלוואה ובתשקיפי אג\"ח, ומבטיח שחוב חדש ידורג יחד עם חוב קיים באותה דרגת נשייה - ולא אחריו - אם חלילה החברה צריכה להיפרע מנכסים מוגבלים, למשל בפשיטת רגל. זו הגנה שמלווים דורשים במפורש כדי שאף גורם אחר לא יוכל 'להתקדם בתור' על חשבונם בעתיד.\n\nלדוגמה: \"The new bond issue ranks pari passu with the company's existing senior notes.\"",
+        "deep": "Pari passu ('במעמד שווה' בלטינית) מתאר תביעות חוב המדורגות באופן שווה, בלי עדיפות של אחת על השנייה. זהו סעיף סטנדרטי בהסכמי הלוואה, בתשקיפי אג\"ח ולעיתים גם בהסכמי בעלי מניות, ותפקידו למנוע מהחברה החייבת להנפיק בעתיד חוב חדש שמקדים בשקט את המלווים הקיימים בתור לפירעון.\n\nהבלבול הנפוץ הוא עם דרגת הביטחון בכלל: pari passu לא אומר 'בכיר' או 'בטוח', אלא רק 'שווה לכל מי שנמצא באותה דרגה'. סעיף pari passu בין בעלי אג\"ח לא מובטחות עדיין משאיר אותם מתחת לכל מלווה מובטח, שנפרע ראשון בכל מקרה.\n\nדוגמאות נוספות באנגלית:\n- \"Shareholders in both classes of common stock rank pari passu on dividend payments.\"\n- \"The restructuring deal gave all unsecured creditors pari passu treatment, splitting recoveries proportionally.\"\n\nבאנגלית: Pari passu."
+      },
+      "tags": [
+        "finance",
+        "debt",
+        "contracts"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-pennies-steamroller",
+      "kind": "word",
+      "en": {
+        "headline": "Picking up pennies in front of a steamroller (לאסוף אגורות לפני מכבש)",
+        "scroll": "A warning about strategies that earn small, steady gains most of the time but carry a small risk of a catastrophic, wipe-out loss.",
+        "coffee": "This idiom describes trades or strategies that collect tiny, reliable profits for a long stretch — then occasionally get crushed. The classic example is selling options or insurance-like products: you pocket a small premium again and again, until a rare event blows through your position and erases years of gains in a day. It's less about the strategy being wrong and more about underestimating the tail risk hiding behind the steady income.\n\nExample: \"Shorting volatility before the crash was like picking up pennies in front of a steamroller — fine for years, fatal for a week.\"",
+        "deep": "The idiom pictures someone bending down to grab coins off the ground directly in the path of an oncoming steamroller: profitable almost every time, catastrophic the one time it isn't. In markets it's used for any strategy that harvests small, frequent gains while carrying a small, hidden probability of a huge loss — most often selling options, writing insurance, or shorting volatility.\n\nThe confusion to avoid: this isn't the same as simply 'risky' or 'leveraged.' Plenty of risky trades have symmetric or fat upside. This idiom specifically targets the asymmetry — steady small wins funding one devastating loss — which is why traders also call it 'picking up nickels in front of a bulldozer.'\n\nMore examples:\n- \"The hedge fund's strategy of selling tail insurance worked for a decade, until one bad quarter proved it was picking up pennies in front of a steamroller.\"\n- \"Regulators worry that some structured products are just pennies-in-front-of-a-steamroller trades repackaged for retail investors.\"\n\nIn Hebrew: לאסוף אגורות לפני מכבש."
+      },
+      "he": {
+        "headline": "לאסוף אגורות לפני מכבש (Picking up pennies in front of a steamroller)",
+        "scroll": "ביטוי אזהרה לאסטרטגיות שמניבות רווחים קטנים וקביעים לאורך זמן, אבל נושאות בתוכן סיכון נדיר להפסד הרסני שמוחק את כל הרווחים בבת אחת.",
+        "coffee": "הביטוי מתאר מישהו שמתכפף לאסוף מטבעות מהכביש בדיוק בנתיב של מכבש מתקרב - רווחי כמעט בכל פעם, אבל הרסני בפעם שבה זה משתבש. בשוקי ההון משתמשים בו לתיאור אסטרטגיות שאוספות רווחים קטנים ותדירים, בזמן שהן נושאות סיכון קטן אך מוסתר להפסד עצום - למשל מכירת אופציות, חיתום ביטוחי או פוזיציית שורט על תנודתיות.\n\nלדוגמה: \"Shorting volatility before the crash was like picking up pennies in front of a steamroller — fine for years, fatal for a week.\"",
+        "deep": "הביטוי מצייר תמונה של אדם שאוסף מטבעות מהרצפה ישר בנתיב של מכבש מתקרב: רווחי בכל פעם חוץ מהפעם שבה הוא נמעך. בשווקים משתמשים בביטוי לכל אסטרטגיה שקוצרת רווחים קטנים ותדירים, בזמן שהיא נושאת הסתברות קטנה אך קיימת להפסד אדיר - בעיקר מכירת אופציות, חיתום מוצרים ביטוחיים, או שורט על תנודתיות.\n\nהבלבול שיש להיזהר ממנו: זה לא זהה סתם ל'מסוכן' או 'ממונף'. יש הרבה עסקאות מסוכנות עם פוטנציאל סימטרי או רווח גדול. הביטוי הזה מתמקד ספציפית באי-הסימטריה - רווחים קטנים וקביעים שמממנים הפסד אחד הרסני - ולכן בעגה המקצועית קוראים לזה גם 'לאסוף אסימונים לפני דחפור'.\n\nדוגמאות נוספות באנגלית:\n- \"The hedge fund's strategy of selling tail insurance worked for a decade, until one bad quarter proved it was picking up pennies in front of a steamroller.\"\n- \"Regulators worry that some structured products are just pennies-in-front-of-a-steamroller trades repackaged for retail investors.\"\n\nבאנגלית: Picking up pennies in front of a steamroller."
+      },
+      "tags": [
+        "trading",
+        "derivatives",
+        "risk"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-margin-of-safety",
+      "kind": "concept",
+      "en": {
+        "headline": "Concept of the day: Margin of safety",
+        "scroll": "Margin of safety means only buying an asset when its price sits well below your honest estimate of what it's actually worth — so you're protected even if you're wrong.",
+        "coffee": "Margin of safety is the gap between what you believe something is truly worth (its intrinsic value) and what you actually pay for it. The idea, coined by Benjamin Graham and made famous by his student Warren Buffett — who died this week — is simple: nobody can value a business perfectly, so build in a cushion big enough to survive your own mistakes, bad luck, or bad timing.\n\nIt's the opposite of paying full price for perfection. A stock priced for flawless execution has no room for error; one priced at a real discount to its fundamentals gives you a buffer if growth slows, a competitor shows up, or the economy wobbles.\n\nThis is also why margin of safety sits at the heart of Buffett's investing style: he preferred businesses simple enough to value with real confidence, bought only at a meaningful discount to that value, and was famously willing to hold cash rather than pay up when no such discount existed.",
+        "deep": "## The idea\nMargin of safety is the core principle behind value investing: don't just ask whether an asset is good, ask whether its price leaves you room to be wrong. Benjamin Graham introduced the concept in *Security Analysis* (1934), arguing that since no one can calculate a company's true worth with precision, an investor should only buy when the price sits meaningfully below a conservative estimate of that worth. His most famous student, Warren Buffett, built a 60-year career — and Berkshire Hathaway's entire philosophy — around exactly this discipline.\n\n## Why it matters\nEvery valuation is a guess dressed up as a number: a forecast of future cash flows, a growth rate, a discount rate — all assumptions. Margin of safety accepts that some of those assumptions will be wrong, and asks for enough cushion that being wrong doesn't mean losing money. It shifts the question from 'will this grow?' to 'how much am I paying for the possibility that it might not?'\n\n## A worked example\nSuppose careful analysis suggests a company's shares are worth about $100 each, based on its cash flows, assets and growth prospects. Buying at $95 gives almost no margin of safety — if your estimate is even slightly optimistic, you could be overpaying. Buying at $65 gives a roughly 35% margin of safety: even if the true value turns out to be $80 rather than $100, you still come out ahead, and even if it's $70, you've avoided a serious loss. The lower the price relative to your estimate, the more room you have for your own analysis to be flawed.\n\n## Common confusion\nMargin of safety is not the same as buying something 'cheap' in absolute terms — a $2 stock can have zero margin of safety if the business is actually worth $1. It's always a comparison between price and a reasoned estimate of value, never price alone.\n\n## The takeaway\nMargin of safety doesn't promise you'll be right. It promises that when you're wrong — and everyone is, sometimes — the gap between price and value absorbs the damage instead of your capital."
+      },
+      "he": {
+        "headline": "קונספט היום: מרווח ביטחון (Margin of safety)",
+        "scroll": "מרווח ביטחון פירושו לקנות נכס רק כשהמחיר שלו נמוך באופן משמעותי מההערכה הכנה שלך לשוויו האמיתי - כך שיש לך הגנה גם אם טעית.",
+        "coffee": "מרווח ביטחון (margin of safety) הוא הפער בין מה שאתה מעריך שנכס שווה באמת (השווי הפנימי שלו) לבין המחיר שאתה בפועל משלם עליו. הרעיון, שנוסח על ידי בנג'מין גראהם ופורסם לתהודה על ידי תלמידו וורן באפט - שנפטר השבוע - פשוט: אף אחד לא יכול להעריך חברה בדיוק מושלם, אז צריך לבנות כרית ביטחון שתספיק כדי לשרוד טעויות, מזל רע או תזמון לא מוצלח.\n\nזה ההיפך ממחיר מלא על שלמות. מניה שמחירה משקף ביצוע מושלם לא משאירה מקום לטעות; מניה שנסחרת בהנחה אמיתית על הפרמטרים הבסיסיים שלה נותנת רווח ביטחון אם הצמיחה תיחלש, מתחרה יופיע, או הכלכלה תיתקע.\n\nזו גם הסיבה שמרווח ביטחון נמצא בלב שיטת ההשקעה של באפט: הוא העדיף עסקים פשוטים מספיק כדי להעריך אותם בביטחון אמיתי, קנה אותם רק בהנחה משמעותית על השווי הזה, והיה מוכן באופן ידוע לשבת על מזומן ולא לקנות ביוקר כשלא נמצאה הנחה כזו.",
+        "deep": "## הרעיון\nמרווח ביטחון הוא העקרון המרכזי מאחורי השקעת ערך: השאלה היא לא רק אם הנכס טוב, אלא אם המחיר שלו משאיר לך מקום לטעות. בנג'מין גראהם הציג את הרעיון בספרו *Security Analysis* (1934), בטענה שמכיוון שאף אחד לא יכול לחשב בדיוק את השווי האמיתי של חברה, משקיע צריך לקנות רק כשהמחיר נמוך באופן משמעותי מהערכה שמרנית לאותו שווי. תלמידו המפורסם ביותר, וורן באפט, בנה על עיקרון זה קריירה של שישים שנה - וכל הפילוסופיה של ברקשייר האתווי.\n\n## למה זה חשוב\nכל הערכת שווי היא בעצם ניחוש שמחופש למספר: תחזית לתזרים מזומנים עתידי, שיעור צמיחה, שיעור היוון - הכול הנחות. מרווח ביטחון מקבל את העובדה שחלק מההנחות האלה יתבררו כשגויות, ודורש כרית גדולה מספיק כך שטעות לא תתורגם להפסד כספי. הוא משנה את השאלה מ'האם זה יצמח?' ל'כמה אני משלם על האפשרות שזה לא יצמח?'\n\n## דוגמה מספרית\nנניח שניתוח יסודי מעריך את שווי מניית חברה בכ-100 דולר, בהתבסס על תזרימי המזומנים, הנכסים וסיכויי הצמיחה שלה. קנייה במחיר 95 דולר משאירה כמעט אפס מרווח ביטחון - אם ההערכה שלך אופטימית במעט, אתה עשוי לשלם יותר מהשווי האמיתי. קנייה במחיר 65 דולר נותנת מרווח ביטחון של כ-35%: גם אם השווי האמיתי יתברר כ-80 דולר ולא 100, עדיין תהיה ברווח, וגם אם הוא 70, נמנעת מהפסד משמעותי. ככל שהמחיר נמוך יותר יחסית להערכה שלך, כך יש לך יותר מקום לטעויות בניתוח שלך.\n\n## בלבול נפוץ\nמרווח ביטחון אינו זהה ל'זול' במובן המוחלט - מניה שעולה 2 דולר יכולה להיות עם מרווח ביטחון אפס אם החברה שווה בעצם דולר אחד בלבד. זו תמיד השוואה בין מחיר להערכת שווי מבוססת, ולא מחיר בפני עצמו.\n\n## המסקנה\nמרווח ביטחון לא מבטיח שתהיה בצד הנכון. הוא מבטיח שכשתטעה - וכולם טועים, פעם בפעם - הפער בין המחיר לשווי יבלע את הנזק במקום ההון שלך."
+      },
+      "tags": [
+        "investing",
+        "value-investing",
+        "risk-management"
+      ],
+      "sources": []
+    },
+    {
+      "id": "otd-chicago-pile-one",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1942: Fermi's Team Triggers the First Self-Sustaining Nuclear Chain Reaction",
+        "scroll": "On this day in 1942, scientists on the Manhattan Project started the first-ever self-sustaining nuclear chain reaction, under a squash court at the University of Chicago — the moment that opened the nuclear age.",
+        "coffee": "On December 2, 1942, a team led by physicist Enrico Fermi achieved the first controlled, self-sustaining nuclear chain reaction inside Chicago Pile-1, a makeshift reactor built from graphite blocks and uranium stacked in a squash court beneath the stands of the University of Chicago's Stagg Field. It was part of the Manhattan Project, the US-led wartime effort — run with the UK and Canada, and employing nearly 130,000 people at a cost of almost $2 billion — to build the first nuclear weapons.\n\nThe experiment itself was almost absurdly low-tech: control rods made of wood and cadmium were pulled out by hand, with a backup team standing by to pour a cadmium-salt solution over the pile if the reaction ran away. It worked.\n\nIt mattered because it proved, for the first time, that a nuclear chain reaction could be started and controlled rather than just theorized — a result that underpinned both the reactors that would later generate electricity and the weapons that would end World War II in the Pacific, making it one of the hinge moments of the 20th century.",
+        "deep": "## Background\nBy 1942, physicists understood in theory that splitting uranium atoms could release enormous energy and, if the reaction sustained itself, release even more — a chain reaction. Turning that theory into a working, controllable device was the task handed to Enrico Fermi, an Italian physicist and Nobel laureate who had fled fascist Italy for the United States. His experiment was folded into the Manhattan Project, the wartime program — led by the US in collaboration with the UK and Canada, and employing nearly 130,000 people at a cost of close to $2 billion — tasked with producing the first nuclear weapons before Germany could.\n\n## The event\nOn December 2, 1942, Fermi's team assembled Chicago Pile-1: a roughly spherical stack of graphite blocks and uranium, built by hand without a containment structure, in a squash court beneath the stands of Stagg Field at the University of Chicago — in the middle of a major city, a detail that still startles people today. Control rods were withdrawn in careful increments while instruments tracked the neutron count. When the readings showed the reaction was sustaining itself without outside input, Fermi called it: the world's first self-sustaining nuclear chain reaction. A safety team stood by with buckets of cadmium-salt solution as a last-resort way to kill the reaction if the control rods failed — a reminder of how improvised, and how risky, the experiment really was.\n\n## Why it mattered\nChicago Pile-1 was proof of concept, not a power source or a weapon. But it demonstrated that a chain reaction could be started, measured and stopped on command, which is the entire basis of both nuclear power generation and nuclear weapons design. The knowledge gained here fed directly into the reactors built to produce plutonium and enriched uranium for the bombs used in 1945.\n\n## Legacy\nThe pile was dismantled soon after and later rebuilt elsewhere; the site under Stagg Field is now marked by a sculpture by Henry Moore. December 2, 1942, is generally marked as the opening day of the nuclear age — the moment atomic energy moved from physics theory to engineered reality, for better and for worse."
+      },
+      "he": {
+        "headline": "1942: הצוות של פרמי מפעיל את תגובת השרשרת הגרעינית העצמאית הראשונה",
+        "scroll": "בתאריך זה ב-1942 הפעילו מדענים בפרויקט מנהטן את תגובת השרשרת הגרעינית העצמאית הראשונה בהיסטוריה, מתחת למגרש סקווש באוניברסיטת שיקגו - הרגע שפתח את עידן הגרעין.",
+        "coffee": "ב-2 בדצמבר 1942 הצליח צוות בראשות הפיזיקאי אנריקו פרמי להפעיל את תגובת השרשרת הגרעינית העצמאית והמבוקרת הראשונה, בתוך Chicago Pile-1 - כור גרעיני מאולתר שנבנה מבלוקים של גרפיט ואורניום שנערמו במגרש סקווש מתחת ליציעים של אצטדיון סטאג באוניברסיטת שיקגו. זה היה חלק מפרויקט מנהטן, המאמץ האמריקאי בזמן המלחמה - שפעל בשיתוף בריטניה וקנדה, הפעיל כ-130,000 עובדים ועלה כמעט 2 מיליארד דולר - לבניית הנשק הגרעיני הראשון.\n\nהניסוי עצמו היה כמעט באופן מגוחך לא-מתקדם טכנולוגית: מוטות בקרה מעץ וקדמיום הוצאו ביד, וצוות גיבוי עמד מוכן לשפוך תמיסת מלח קדמיום על הכור אם התגובה הייתה מתפרצת מכלל שליטה. זה עבד.\n\nהחשיבות הייתה בכך שזו הייתה ההוכחה הראשונה שתגובת שרשרת גרעינית אפשר להתחיל ולשלוט בה, ולא רק לתאר אותה בתיאוריה - תוצאה שעמדה בבסיס גם הכורים שיצרו מאוחר יותר חשמל וגם הנשק שסיים את מלחמת העולם השנייה בחזית האוקיינוס השקט, מה שהופך אותה לאחת מנקודות המפנה של המאה ה-20.",
+        "deep": "## רקע\nעד 1942 הבינו הפיזיקאים באופן תיאורטי שפיצול אטומי אורניום יכול לשחרר אנרגיה עצומה, ושאם התגובה תשמור על עצמה, היא תשחרר אנרגיה רבה אף יותר - תגובת שרשרת. להפוך את התיאוריה הזו למכשיר פועל ומבוקר היה המשימה שהוטלה על אנריקו פרמי, פיזיקאי איטלקי וחתן פרס נובל שנמלט מאיטליה הפשיסטית לארצות הברית. הניסוי שלו שולב בפרויקט מנהטן, התוכנית שפעלה בזמן המלחמה - בהנהגת ארצות הברית בשיתוף בריטניה וקנדה, עם כ-130,000 עובדים ועלות של כמעט 2 מיליארד דולר - שתפקידה היה לייצר את הנשק הגרעיני הראשון לפני גרמניה.\n\n## האירוע\nב-2 בדצמבר 1942 הרכיב צוות פרמי את Chicago Pile-1: מבנה כדורי בקירוב מבלוקים של גרפיט ואורניום, שנבנה ביד ובלי מבנה מיגון, במגרש סקווש מתחת ליציעי אצטדיון סטאג באוניברסיטת שיקגו - באמצע עיר גדולה, פרט שעדיין מפתיע אנשים כיום. מוטות הבקרה נשלפו בהדרגה זהירה בזמן שמכשירים עקבו אחר קצב הנייטרונים. כשהמדידות הראו שהתגובה שומרת על עצמה בלי קלט חיצוני, פרמי הכריז: תגובת השרשרת הגרעינית העצמאית הראשונה בעולם. צוות ביטחון עמד לצד הכור עם דליי תמיסת מלח קדמיום כאמצעי אחרון לעצירת התגובה אם מוטות הבקרה היו נכשלים - תזכורת לכמה מאולתר, ומסוכן, היה הניסוי בפועל.\n\n## למה זה היה חשוב\nChicago Pile-1 היה הוכחת היתכנות, לא מקור אנרגיה ולא נשק. אבל הוא הדגים שתגובת שרשרת אפשר להתחיל, למדוד ולעצור לפי פקודה, וזה הבסיס השלם גם לייצור חשמל גרעיני וגם לעיצוב נשק גרעיני. הידע שנצבר כאן הוזרם ישירות לכורים שנבנו לייצור פלוטוניום ואורניום מועשר לפצצות ששימשו ב-1945.\n\n## מורשת\nהכור פורק זמן קצר לאחר מכן ונבנה מחדש במקום אחר; האתר מתחת לאצטדיון סטאג מסומן כיום בפסל של הנרי מור. ה-2 בדצמבר 1942 מצוין בדרך כלל כיום הפתיחה של עידן הגרעין - הרגע שבו האנרגיה האטומית עברה מתיאוריה פיזיקלית למציאות מהונדסת, לטוב ולרע."
+      },
+      "tags": [
+        "science",
+        "nuclear-energy",
+        "history"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1942: Manhattan Project scientists led by Enrico Fermi initiated the first self-sustaining chain reaction in the experimental nuclear reactor Chicago Pile-1.",
+          "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+        }
+      ]
+    }
+  ]
+}

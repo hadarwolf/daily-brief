@@ -1,0 +1,156 @@
+{
+  "section": "business",
+  "date": "2026-12-02",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-02T03:55:35+00:00",
+  "stories": [
+    {
+      "id": "buffett-death-value-investing-legacy",
+      "kind": "analysis",
+      "en": {
+        "headline": "Warren Buffett Dies at 96, Ending an Era for Berkshire Hathaway and Value Investing",
+        "scroll": "Warren Buffett, who built Berkshire Hathaway into the world's largest holding company through decades of value investing, has died at 96.",
+        "coffee": "Warren Buffett, the \"Oracle of Omaha\" who turned a small textile-era company into the world's largest holding company, has died at 96. He never moved to Wall Street, running Berkshire Hathaway from Omaha, Nebraska for most of his career, and over roughly 70 years built a track record that made him the most closely watched stock-picker alive — scoring big wins, a few well-documented flops, and a reputation as a plain-spoken moral authority in business. Bloomberg, the Financial Times and the Wall Street Journal all led with his death; business leaders from Jamie Dimon to Bill Gates paid tribute.\n\nWhy it matters: Buffett's method — buying entire businesses or large stakes in ones with durable competitive advantages, holding them for decades, and reinvesting the cash they throw off — was a deliberate rejection of Wall Street's trading culture. Two of his most closely watched bets, a multibillion-dollar position in Japan's major trading houses and an early stake in Chinese carmaker BYD, both paid off handsomely and reshaped how global investors looked at those markets. He was also the driving force behind the Giving Pledge, the campaign that persuaded fellow billionaires to give away at least half their fortunes — and he was the first to actually do it.\n\nWhat to watch: who takes over capital allocation at Berkshire, and whether a conglomerate built entirely around one person's judgment can keep compounding without him.",
+        "deep": "## Background\n\nWarren Buffett died at 96, closing out a career that both the Wall Street Journal and his own admirers measured in the tens of decades — one obituary put it at roughly 70 years of investing, another noted the Journal itself had chronicled him for 61 of those years. He spent almost none of that career near a trading floor. Bloomberg's own framing of his life is blunt: \"you don't need a fancy Wall Street address to be a great investor.\" He ran everything from Omaha, Nebraska, a choice that became part of the legend and earned him the nickname \"the Oracle of Omaha.\"\n\nIn business-school terms, what he actually did was practice value investing: buying a business, or a large stake in one, for less than he judged it was worth, then holding it for years or decades rather than trading in and out. The vehicle was Berkshire Hathaway, which grew under him into the largest holding company in the world — a parent that owns controlling stakes in a basket of unrelated operating businesses (insurers, railroads, utilities, manufacturers) plus a portfolio of minority stakes in public companies, rather than running one line of business itself.\n\n## The Story\n\nThe death was reported late Monday into Tuesday, and by Wednesday morning it was the single biggest story across Bloomberg, the Financial Times, the Wall Street Journal and Israel's TheMarker all at once — itself a signal of how far his influence reached beyond pure finance. The Financial Times gathered tributes \"from Jamie Dimon to Bill Gates,\" a span that captures how Buffett was claimed as a reference point by both Wall Street's biggest bank chief and the tech-and-philanthropy world. The FT also ran a piece collecting his own aphorisms on investing, life and politics — part of why he was as quotable as he was successful, which mattered for an investor whose annual letters to shareholders, the Journal noted after reading all 59 of them, were read for humor and plain talk as much as for numbers.\n\nTwo bets get singled out as defining late-career calls. Decades into his career, Buffett built a multibillion-dollar position in Japan's major trading houses — sprawling conglomerates that import, export and invest across energy, metals and food — at a time most global investors had written Japanese equities off; Bloomberg credits the bet with helping \"ignite interest in Japanese stocks\" more broadly. Separately, an early stake in Chinese electric-vehicle maker BYD is cited by the Financial Times as another call that \"paid off handily.\" Coverage is equally insistent, though, that the record included \"rare flops\" alongside the big wins and that some of his signature moves came from stepping into distressed, \"flailing businesses\" during crises and working to turn them around — a reminder that the legend was built on a real error rate, not a perfect one.\n\nBuffett's other defining project sat outside Berkshire entirely: the Giving Pledge, the campaign he co-founded to persuade fellow billionaires to commit at least half their wealth to philanthropy during their lifetimes. Of everyone who signed it, he was the first to actually follow through.\n\n## Second-order effects\n\nThe most immediate business question is succession, which is really a question about key-person risk — how much of an organization's value depends on one irreplaceable individual's judgment. Berkshire is an unusually extreme test case: not a single operating business running on autopilot, but a sprawling collection of insurers, railroads and industrial companies held together largely by one person's capital-allocation decisions — which businesses to buy, which stock stakes to add to, when to simply hold cash rather than overpay. Whoever now makes those calls inherits not just the portfolio but the standard Buffett set, and markets will watch closely for any signal about who that is and how they think.\n\nThere is a cultural second-order effect too. Buffett's style — patience, concentrated bets on understandable businesses, skepticism of leverage, and distrust of anything he couldn't explain simply — had become a counter-establishment to momentum-driven, trading-heavy Wall Street culture. The Wall Street Journal's framing, that his \"deliberate approach seems out of sync with the times\" yet \"remains a recipe for success,\" captures a live debate: in markets increasingly driven by algorithmic trading and AI-stock enthusiasm, does a philosophy built on decades-long holds still have the same pull without its most famous practitioner making the case for it?\n\nOn the philanthropy side, the Giving Pledge now loses the member whose personal example anchored it. Buffett being first to actually deliver on the pledge was part of what gave the campaign credibility with other billionaires asked to make the same commitment; its durability going forward depends on whether other signatories keep following through without him as the visible proof of concept.\n\n## What to watch next\n\nWatch for Berkshire's own statements on leadership and capital allocation in the coming days, and for how its shares and credit trade on the news — a conglomerate priced for decades on one person's judgment is exactly the asset where a transition gets tested in real time. Watch, too, whether the wave of tributes stays focused on investing philosophy or turns into a broader reassessment of what Berkshire becomes next: a tightly run conglomerate still making concentrated bets, or a more conventional, diversified asset manager once Buffett's judgment is no longer the operating system. Finally, watch whether the \"Buffett in his own words\" retrospectives spark a fresh wave of interest in value investing, the way his Japan bet once did for an entire market."
+      },
+      "he": {
+        "headline": "וורן באפט מת בגיל 96, ועם מותו מסתיים עידן בברקשייר האת'וויי ובהשקעות הערך",
+        "scroll": "וורן באפט, שהפך את ברקשייר האת'וויי לחברת האחזקות (holding company) הגדולה בעולם בזכות עשרות שנות השקעות ערך, מת בגיל 96.",
+        "coffee": "וורן באפט, \"האורקל מאומהה\", שהפך חברה קטנה שעסקה בטקסטיל לחברת האחזקות (holding company) הגדולה בעולם, מת בגיל 96. הוא לא עבר לוול סטריט, וניהל את ברקשייר האת'וויי מאומהה שבנברסקה במשך רוב הקריירה שלו, קריירה שנמשכה כ-70 שנה והפכה אותו למשקיע הנצפה ביותר בעולם — עם הצלחות גדולות, כישלונות מתועדים ולא מעטים, ושם של סמכות מוסרית ישירת-דיבור בעולם העסקים. בלומברג, ה-Financial Times וה-Wall Street Journal הוציאו את מותו כידיעה המרכזית; מנהיגי עסקים מג'יימי דיימון ועד ביל גייטס הביעו הספד.\n\nלמה זה חשוב: השיטה של באפט — קנייה של חברות שלמות או נתח גדול בחברות עם חפיר כלכלי (economic moat), כלומר יתרון תחרותי בר-קיימא, החזקה בהן לעשרות שנים, והשבת הרווחים שהן מייצרות להשקעה חדשה — הייתה דחייה מכוונת של תרבות המסחר התזזיתית של וול סטריט. שני ההשקעות הנצפות ביותר שלו בשנים האחרונות — פוזיציה של מיליארדי דולרים בחברות הסחר היפניות הגדולות, והשקעה מוקדמת בחברת הרכב החשמלי הסינית BYD — שתיהן הצליחו מאוד ושינו את האופן שבו משקיעים גלובליים הסתכלו על השווקים הללו. הוא גם היה הכוח המניע מאחורי Giving Pledge, היוזמה ששידלה מיליארדרים אחרים לתרום לפחות מחצית מהונם, והיה הראשון שבפועל עמד בהתחייבות הזו.\n\nמה לעקוב אחריו: מי ייטול על עצמו את הקצאת ההון (capital allocation) בברקשייר, והאם קונגלומרט שנבנה כולו על שיקול הדעת של אדם אחד יכול להמשיך לצמוח בלעדיו.",
+        "deep": "## רקע\n\nוורן באפט מת בגיל 96, בסיום קריירה שה-Wall Street Journal ומעריציו מדדו בעשרות שנים — כתבה אחת ציינה קריירת השקעות של כ-70 שנה, ואחרת ציינה שהעיתון עצמו סיקר אותו 61 שנה מתוכן. הוא ניהל כמעט את כל אותה קריירה הרחק ממרכזי המסחר. בלומברג מנסחת את חייו בפשטות: \"אין צורך בכתובת מהודרת בוול סטריט כדי להיות משקיע מצוין\". הוא ניהל הכול מאומהה שבנברסקה, בחירה שהפכה לחלק מהאגדה והקנתה לו את הכינוי \"האורקל מאומהה\".\n\nמה שהוא בעצם עשה, במונחים עסקיים, הוא השקעות ערך (value investing): קנייה של חברה, או נתח גדול בה, במחיר נמוך משוויה האמיתי לפי הערכתו, והחזקה בה לשנים או עשרות שנים במקום מסחר נכנס-ויוצא. הכלי לכל זה היה ברקשייר האת'וויי, שגדלה תחת ניהולו לחברת האחזקות (holding company) הגדולה בעולם — חברת אם המחזיקה נתחי שליטה בסל חברות תפעוליות שאינן קשורות זו לזו (מבטחות, חברות רכבות, חברות תשתית, יצרניות), בתוספת תיק של נתחי מיעוט בחברות ציבוריות, במקום להפעיל בעצמה קו עסקים אחד.\n\n## הסיפור\n\nהידיעה על מותו דווחה בלילה שבין יום שני לשלישי, ועד בוקר יום רביעי היא הייתה הכתבה המרכזית בבלומברג, ב-Financial Times, ב-Wall Street Journal ובדה מרקר הישראלי בד בבד — עדות בעצמה לעומק ההשפעה שלו הרחק מעבר לעולם הפיננסי הטהור. ה-Financial Times אסף הספדים \"מג'יימי דיימון ועד ביל גייטס\", טווח שמלמד איך באפט הפך לנקודת התייחסות גם למנכ\"ל הבנק הגדול בוול סטריט וגם לעולם הטכנולוגיה והפילנתרופיה. ה-FT גם פרסם כתבה שאספה את האמרות (aphorisms) שלו על השקעות, חיים ופוליטיקה — חלק מהסיבה שהיה מצוטט כמו שהיה מצליח, דבר שחשוב למשקיע שהמכתבים השנתיים שלו לבעלי המניות, כך ציין ה-Journal לאחר קריאת כל 59 המכתבים, נקראו בגלל ההומור והדיבור הפשוט לא פחות מבגלל המספרים.\n\nשתי השקעות בולטות כהחלטות מכריעות בשלב מאוחר של הקריירה. עשרות שנים לתוך הקריירה שלו, באפט בנה פוזיציה של מיליארדי דולרים בחברות הסחר (trading houses) היפניות הגדולות — קונגלומרטים ענקיים שמייבאים, מייצאים ומשקיעים באנרגיה, מתכות ומזון — בזמן שרוב המשקיעים הגלובליים כבר התייאשו ממניות יפניות; בלומברג מזכה את ההשקעה בכך שסייעה \"להצית מחדש עניין במניות יפניות\" באופן רחב יותר. בנפרד, השקעה מוקדמת בחברת הרכב החשמלי הסינית BYD מוזכרת ב-Financial Times כעוד החלטה ש\"הצליחה מאוד\". עם זאת, הסיקור מדגיש באותה מידה שהרקורד כלל גם \"כישלונות נדירים\" לצד ההצלחות הגדולות, וכמה מהמהלכים המזוהים ביותר שלו נבעו מכניסה לחברות במצוקה (\"flailing businesses\") בזמן משברים כלכליים וניסיון להפוך אותן — תזכורת שהאגדה נבנתה על שיעור טעויות אמיתי, לא על רקורד מושלם.\n\nהפרויקט המזוהה האחר של באפט עמד מחוץ לברקשייר כליל: Giving Pledge, היוזמה שהקים כדי לשדל מיליארדרים אחרים להתחייב לתרום לפחות מחצית מהונם במהלך חייהם. מכל מי שחתם על ההתחייבות, הוא היה הראשון שבפועל עמד בה.\n\n## אפקטים מסדר שני\n\nהשאלה העסקית המיידית ביותר היא חילופי הנהלה, ובפועל זו שאלה של סיכון איש-מפתח (key-person risk) — כמה משווי הארגון תלוי בשיקול הדעת של אדם יחיד שאין לו תחליף. ברקשייר היא מקרה בוחן קיצוני במיוחד: זו לא חברה תפעולית בודדת עם קו מוצרים שרץ לבדו, אלא אוסף רחב של חברות ביטוח, רכבות וחברות תעשייתיות שמוחזקות יחד במידה רבה בזכות החלטות הקצאת הון (capital allocation) של אדם אחד — שיקולי הדעת על אילו חברות לקנות, לאילו נתחי מניות להוסיף, ומתי פשוט להחזיק מזומן ולא לשלם יותר מהשווי. מי שיקבל כעת את ההחלטות הללו יורש לא רק את תיק ההשקעות אלא גם את הרף שבאפט הציב, והשווקים יעקבו בקפידה אחר כל סימן למי זה ואיך הוא חושב.\n\nיש גם אפקט תרבותי מסדר שני. הסטייל של באפט — סבלנות, השקעות מרוכזות בעסקים מובנים, חשדנות כלפי מינוף מופרז, וחוסר אמון בכל דבר שלא הצליח להסביר בפשטות — הפך לסוג של נגד-תרבות לתרבות המסחר המהירה והמבוססת על מומנטום בוול סטריט. הניסוח של ה-Wall Street Journal, שהגישה ה\"מכוונת\" שלו \"נראית לא מתואמת עם התקופה\" אך \"נותרת מתכון להצלחה\", מבטא דיון חי: בשווקים שמונעים יותר ויותר ממסחר אלגוריתמי ומהתלהבות מהירה ממניות בינה מלאכותית, האם לפילוסופיה שמבוססת על החזקות של עשרות שנים ועל קונגלומרטים מ\"הכלכלה הישנה\" יש עדיין אותו כוח משיכה בלי המתרגל המפורסם ביותר שלה שמקדם אותה באופן פעיל?\n\nבצד הפילנתרופי, Giving Pledge מאבדת כעת את החבר שהדוגמה האישית שלו עיגנה אותה. העובדה שבאפט היה הראשון שבאמת עמד בהתחייבות היא חלק מהסיבה שהיוזמה קיבלה אמינות בעיני מיליארדרים אחרים שהתבקשו לקחת על עצמם את אותה התחייבות; ההישרדות שלה מכאן ואילך תלויה בשאלה אם חתומים אחרים ימשיכו לעמוד בהתחייבות שלהם בלעדיו כהוכחת-היתכנות גלויה.\n\n## מה לעקוב אחריו הלאה\n\nיש לעקוב אחר ההודעות של ברקשייר האת'וויי עצמה בנושא הנהגה והקצאת הון בימים הקרובים, ואחר האופן שבו המניה והאשראי של החברה ייסחרו בעקבות הידיעה — קונגלומרט שתומחר עשרות שנים על בסיס שיקול הדעת של אדם אחד הוא בדיוק הנכס שבו מבחן המעבר נעשה בזמן אמת. כדאי לעקוב גם כמה זמן גל ההספדים ממנהיגי עסקים יישאר ממוקד בפילוסופיית השקעה, לעומת הפיכתו להערכה רחבה יותר של מה ברקשייר הופכת להיות הלאה — האם היא נשארת קונגלומרט מנוהל בהדוקות שעושה השקעות מרוכזות, או נסחפת לכיוון מנהל נכסים מגוון ומסורתי יותר ברגע ששיקול הדעת האישי של באפט אינו מערכת ההפעלה שלה. ולבסוף, כדאי לעקוב אם גל הרטרוספקטיבות המחודש של \"באפט במילים שלו\" יתרגם לגל התעניינות מחודש בהשקעות ערך כסטייל השקעה, כמו שההשקעה שלו ביפן הציתה בזמנו עניין בשוק מניות שלם."
+      },
+      "tags": [
+        "warren-buffett",
+        "berkshire-hathaway",
+        "value-investing",
+        "markets"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Buffett’s Life Went Well Beyond Investing",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/opinion-buffett-s-life-went-well-beyond-investing-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Warren Buffet's Japan Investment Legacy",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Buffett’s Oracle Calls, Big Wins and Rare Flops Built His Legacy",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Warren Buffett's Life Summed Up in Less Than 3 Minutes",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-life-summed-up-in-less-than-3-minutes-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Warren Buffett, ‘Oracle’ to Legions of Investors, Dies at 96",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "How Buffett called Japan’s rally and BYD’s rise",
+          "url": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+          "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Warren Buffett in his own words",
+          "url": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+          "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Warren Buffett, America’s legendary investor, dies at 96",
+          "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Singular Life of Warren Buffett, Told Through the WSJ Archives",
+          "url": "https://www.wsj.com/articles/the-singular-life-of-warren-buffett-told-through-the-wsj-archives-a116d648?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
+          "url": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "I Read All 59 of Warren Buffett’s Annual Letters. These Are the Best Parts.",
+          "url": "https://www.wsj.com/finance/i-read-all-59-of-warren-buffetts-annual-letters-these-are-the-best-parts-068f834a?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Signature Warren Buffett Bets That Made Him the ‘Oracle of Omaha’",
+          "url": "https://www.wsj.com/finance/the-signature-warren-buffett-bets-that-made-him-the-oracle-of-omaha-6456bb46?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "וורן באפט, גדול המשקיעים והנדבנים בהיסטוריה, מת בגיל 96",
+          "url": "https://www.themarker.com/wallstreet/2026-12-02/ty-article-magazine/.premium/000001a0-b505-d656-a1b9-fd77f5890000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4069.99,
+      "prev_close": 3976.6399,
+      "change_pct": 2.35,
+      "as_of": "2026-12-01"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7404.2002,
+      "prev_close": 7344.73,
+      "change_pct": 0.81,
+      "as_of": "2026-12-01"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2515,
+      "prev_close": 3.2868,
+      "change_pct": -1.08,
+      "as_of": "2026-12-02"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 92.4,
+      "prev_close": 95.66,
+      "change_pct": -3.41,
+      "as_of": "2026-12-01"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 59617.7812,
+      "prev_close": 59535.6602,
+      "change_pct": 0.14,
+      "as_of": "2026-12-02"
+    }
+  }
+}
