@@ -37,22 +37,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-02T19:30:00Z",
-     "home": "Chelsea",
-     "away": "Crystal Palace",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-02T19:30:00Z",
-     "home": "Liverpool",
-     "away": "Sunderland",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-02T19:30:00Z",
      "home": "Man City",
      "away": "Leeds United",
      "status": "FINISHED",
@@ -68,17 +52,17 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "competition": "Premier League",
-     "kickoff_utc": "2026-12-02T20:15:00Z",
-     "home": "Brentford",
-     "away": "Arsenal",
+     "kickoff_utc": "2026-12-02T19:30:00Z",
+     "home": "Liverpool",
+     "away": "Sunderland",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "2-1"
     },
     {
      "competition": "Premier League",
-     "kickoff_utc": "2026-12-02T20:15:00Z",
-     "home": "Newcastle",
-     "away": "Man United",
+     "kickoff_utc": "2026-12-02T19:30:00Z",
+     "home": "Chelsea",
+     "away": "Crystal Palace",
      "status": "FINISHED",
      "score": "2-1"
     },
@@ -99,6 +83,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-1"
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Brentford",
+     "away": "Arsenal",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-02T20:15:00Z",
+     "home": "Newcastle",
+     "away": "Man United",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-02T20:30:00Z",
      "home": "Barça",
@@ -111,18 +111,42 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Grêmio",
-     "away": "Mirassol",
+     "home": "Bragantino",
+     "away": "Fluminense",
      "status": "IN_PLAY",
      "score": "0-0"
     },
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Bahia",
-     "away": "Mineiro",
+     "home": "Santos",
+     "away": "Botafogo",
      "status": "IN_PLAY",
-     "score": "1-0"
+     "score": "3-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Flamengo",
+     "away": "Chapecoense",
+     "status": "IN_PLAY",
+     "score": "0-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Paranaense",
+     "away": "São Paulo",
+     "status": "IN_PLAY",
+     "score": "1-1"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Palmeiras",
+     "away": "Coritiba",
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Campeonato Brasileiro Série A",
@@ -138,7 +162,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Cruzeiro",
      "away": "Internacional",
      "status": "IN_PLAY",
-     "score": "0-0"
+     "score": "0-1"
     },
     {
      "competition": "Campeonato Brasileiro Série A",
@@ -146,47 +170,23 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Vasco da Gama",
      "away": "Vitória",
      "status": "IN_PLAY",
-     "score": "1-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Paranaense",
-     "away": "São Paulo",
-     "status": "IN_PLAY",
-     "score": "1-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Palmeiras",
-     "away": "Coritiba",
-     "status": "IN_PLAY",
-     "score": "0-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Bragantino",
-     "away": "Fluminense",
-     "status": "IN_PLAY",
-     "score": "0-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Santos",
-     "away": "Botafogo",
-     "status": "IN_PLAY",
      "score": "2-0"
     },
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Flamengo",
-     "away": "Chapecoense",
+     "home": "Grêmio",
+     "away": "Mirassol",
      "status": "IN_PLAY",
      "score": "0-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Bahia",
+     "away": "Mineiro",
+     "status": "IN_PLAY",
+     "score": "1-1"
     },
     {
      "competition": "Premier League",
@@ -521,44 +521,44 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Detroit Pistons",
     "away": "Memphis Grizzlies",
-    "score": "31-39",
-    "status": "2nd Qtr"
+    "score": "67-64",
+    "status": "3rd Qtr"
    },
    {
     "home": "Philadelphia 76ers",
     "away": "Denver Nuggets",
-    "score": "65-48",
-    "status": "2nd Qtr"
+    "score": "101-75",
+    "status": "4th Qtr"
    },
    {
     "home": "Boston Celtics",
     "away": "Charlotte Hornets",
-    "score": "15-18",
-    "status": "1st Qtr"
+    "score": "51-46",
+    "status": "2nd Qtr"
    },
    {
     "home": "Dallas Mavericks",
     "away": "Orlando Magic",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "36-24",
+    "status": "2nd Qtr"
    },
    {
     "home": "Milwaukee Bucks",
     "away": "New York Knicks",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "45-48",
+    "status": "2nd Qtr"
    },
    {
     "home": "New Orleans Pelicans",
     "away": "Los Angeles Lakers",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "51-41",
+    "status": "2nd Qtr"
    },
    {
     "home": "Oklahoma City Thunder",
     "away": "Brooklyn Nets",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "38-34",
+    "status": "2nd Qtr"
    },
    {
     "home": "Phoenix Suns",
@@ -575,14 +575,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Atlanta Hawks",
     "away": "Indiana Pacers",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "48-52",
+    "status": "2nd Qtr"
    },
    {
     "home": "San Antonio Spurs",
     "away": "Toronto Raptors",
-    "score": null,
-    "status": "2026-12-03T01:00:00Z"
+    "score": "38-33",
+    "status": "2nd Qtr"
    }
   ],
   "games_today": [
@@ -809,222 +809,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    ]
   },
   {
-   "outlet": "ESPN NBA",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_nba#0",
-     "title": "Raptors' Rajakovic fined $25K for postgame rant over officiating",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\""
-    },
-    {
-     "ref": "espn_nba#1",
-     "title": "Knicks center Towns out vs. Bucks with Achilles soreness",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "New York Knicks center Karl-Anthony Towns will miss Wednesday night's game against the Milwaukee Bucks because of right Achilles soreness."
-    },
-    {
-     "ref": "espn_nba#2",
-     "title": "Sixers' Embiid, Brown, LeBron miss game against Nuggets",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "The Sixers were without Joel Embiid, Jaylen Brown and LeBron James for Wednesday night's game against the Nuggets."
-    },
-    {
-     "ref": "espn_nba#3",
-     "title": "Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "The NBA fined Grizzlies guard Cam Spencer $25,000 after he kicked a water bottle into the stands following Tuesday's 103-97 road loss to the Sixers."
-    },
-    {
-     "ref": "espn_nba#4",
-     "title": "Kings' LaVine (knee) out at least 2 more weeks",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "Kings guard Zach LaVine will miss at least two more weeks due to pain around the patellar tendon in his right knee,"
-    },
-    {
-     "ref": "espn_nba#5",
-     "title": "Pistons' Duren sprains ankle while rehabbing hamstring, out another week",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week."
-    },
-    {
-     "ref": "espn_nba#6",
-     "title": "Rozier co-defendant pleads guilty, admits to using inside info in betting case",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "Deniro Laster, a childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud Wednesday and admitted using non-public information to bet on an NBA game at the center of their federal gambling case."
-    },
-    {
-     "ref": "espn_nba#7",
-     "title": "🏆 Cup bracket: The field is set for the Knockout Rounds",
-     "published": "2026-12-03T00:23:51+00:00",
-     "summary": "null"
-    },
-    {
-     "ref": "espn_nba#8",
-     "title": "Five NBA blockbusters that shouldn't wait for February",
-     "published": "2026-12-02T15:07:20+00:00",
-     "summary": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline."
-    },
-    {
-     "ref": "espn_nba#9",
-     "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-     "published": "2026-12-02T14:56:59+00:00",
-     "summary": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update."
-    },
-    {
-     "ref": "espn_nba#10",
-     "title": "Nikola Jokic, the struggling Nuggets and the 'elephant in the room'",
-     "published": "2026-12-02T14:56:59+00:00",
-     "summary": "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason."
-    },
-    {
-     "ref": "espn_nba#11",
-     "title": "Enough of the Nikola Jokic bust talk; Is Kel'el Ware a must-add?",
-     "published": "2026-12-02T02:43:53+00:00",
-     "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
-    },
-    {
-     "ref": "espn_nba#12",
-     "title": "Fantasy basketball Category and Roto rankings: Wemby leapfrogs Jokic for No. 1",
-     "published": "2026-12-02T02:43:53+00:00",
-     "summary": "Updated fantasy basketball rankings for H2H category and roto leagues, with Victor Wembanyama edging out Nikola Jokic for the top spot."
-    },
-    {
-     "ref": "espn_nba#13",
-     "title": "Why Wemby might be the greatest defender the NBA has ever seen",
-     "published": "2026-12-01T12:00:51+00:00",
-     "summary": "There's a reasonable argument that Victor Wembanyama is playing at a higher level on defense now than anyone in NBA history. These numbers prove it."
-    }
-   ]
-  },
-  {
-   "outlet": "ESPN FC",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_soccer#0",
-     "title": "Pochettino targets signings after making worst Man United start in 105 years",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Mauricio Pochettino said he will tell the Manchester United hierarchy they must be \"clinical\" in the January transfer market after a third straight league loss."
-    },
-    {
-     "ref": "espn_soccer#1",
-     "title": "Flick eases Yamal injury fears after Barça star scores, exits in win over Atlético",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "After scoring and winning a penalty in the 2-1 win, Lamine Yamal was subbed off with muscle fatigue in what Flick called a \"precautionary change.\""
-    },
-    {
-     "ref": "espn_soccer#2",
-     "title": "Sources: Sacramento top candidate for relocation of Vancouver's MLS team",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Sacramento has emerged as the leading candidate for a proposed relocation of the Vancouver Whitecaps franchise in MLS, a source confirmed to ESPN."
-    },
-    {
-     "ref": "espn_soccer#3",
-     "title": "Simeone wonders 'what would happen' if Yamal played for Atlético",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\""
-    },
-    {
-     "ref": "espn_soccer#4",
-     "title": "Mourinho calls Madrid win 'fantastic' with Bellingham 'in prison'",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "José Mourinho praised Real Madrid's \"fantastic\" 4-0 win at Real Sociedad on Wednesday, saying the victory was achieved without \"in prison\" Jude Bellingham as the star midfielder served a one-game ban."
-    },
-    {
-     "ref": "espn_soccer#5",
-     "title": "Arteta 'pissed off' with Arsenal after late goal lead to Brentford draw",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Arsenal boss Mikel Arteta has said he is \"p----d off\" with his players after Dango Ouattara's 88th-minute equaliser earned Brentford a 1-1 draw on Wednesday."
-    },
-    {
-     "ref": "espn_soccer#6",
-     "title": "Chelsea, Alonso get needed 'release' after dramatic comeback ends slump",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Xabi Alonso spoke of a necessary \"release\" after Chelsea scored twice in stoppage time to come from behind to beat Crystal Palace 2-1 at Stamford Bridge."
-    },
-    {
-     "ref": "espn_soccer#7",
-     "title": "Tevez hopeful Ronaldo can join Messi at farewell despite Al Nassr fixture",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "Carlos Tevez remains hopeful that his former Manchester United teammate Cristiano Ronaldo will play in his farewell match later this month in Buenos Aires."
-    },
-    {
-     "ref": "espn_soccer#8",
-     "title": "⚽ Ian Darke's Premier League breakouts, from Gross to Ngumoha",
-     "published": "2026-12-03T00:30:50+00:00",
-     "summary": "We're obsessed with superstars in world soccer, but Ian Darke has picked out 10 breakout players this season."
-    },
-    {
-     "ref": "espn_soccer#9",
-     "title": "January transfer window preview: What do Europe's big clubs need?",
-     "published": "2026-12-03T00:29:26+00:00",
-     "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?"
-    },
-    {
-     "ref": "espn_soccer#10",
-     "title": "Pochettino's Manchester United nightmare is only getting worse",
-     "published": "2026-12-03T00:26:06+00:00",
-     "summary": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears."
-    },
-    {
-     "ref": "espn_soccer#11",
-     "title": "Relegation scraps are every player's nightmare -- and Man United are living it",
-     "published": "2026-12-03T00:26:05+00:00",
-     "summary": "Man United's players are finally coming to terms with the fact that they truly could be relegated from the Premier League."
-    },
-    {
-     "ref": "espn_soccer#12",
-     "title": "Liverpool win late, Man United lose again: Premier League reaction",
-     "published": "2026-12-03T00:06:37+00:00",
-     "summary": "Last-gasp goals, seismic results, and another L for Manchester United. The ESPN team breaks down all the action from a near-full slate of midweek Premier League action."
-    },
-    {
-     "ref": "espn_soccer#13",
-     "title": "Premier League recap: Man United lose to Newcastle, winless in 11 league matches",
-     "published": "2026-12-03T00:06:37+00:00",
-     "summary": "null"
-    },
-    {
-     "ref": "espn_soccer#14",
-     "title": "Arsenal-Man City was a tipping point: The Premier League's reputation is in shreds",
-     "published": "2026-12-02T18:48:58+00:00",
-     "summary": "The 2026-27 Premier League season is threatening to wreck the reputation of the biggest and most exciting league in the world because nobody can believe what they see anymore."
-    },
-    {
-     "ref": "espn_soccer#15",
-     "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
-     "published": "2026-12-02T16:12:09+00:00",
-     "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
-    },
-    {
-     "ref": "espn_soccer#16",
-     "title": "Transfer rumors, news: Bayern move for Liverpool's Ngumoha",
-     "published": "2026-12-02T09:30:18+00:00",
-     "summary": "Manchester United are among the clubs interested in signing Lazio center back Oliver Provstgaard. Transfer Talk has the latest."
-    },
-    {
-     "ref": "espn_soccer#17",
-     "title": "Squad market value: Manchester United are Europe's most underperforming team",
-     "published": "2026-12-02T09:30:18+00:00",
-     "summary": "When it comes to identifying Europe's most underperforming team according to their transfer market value in 2026-27, Man United are currently in a class of their own."
-    },
-    {
-     "ref": "espn_soccer#18",
-     "title": "Tombides' legacy lives on at U17 World Cup: 'Getting checked is a sign of strength'",
-     "published": "2026-12-02T08:13:24+00:00",
-     "summary": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death."
-    },
-    {
-     "ref": "espn_soccer#19",
-     "title": "Inside Renee Slegers' Arsenal exit: How players reacted, what happens now",
-     "published": "2026-12-01T17:01:40+00:00",
-     "summary": "Head coach Renee Slegers departed Arsenal last week, leaving behind a dressing room still searching for answers."
-    }
-   ]
-  },
-  {
    "outlet": "Google News — Inter Miami",
    "lang": "en",
    "items": [
@@ -1108,75 +892,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#13",
+     "title": "Inter Miami CF 2026 Squad - ESPN",
+     "published": "2026-12-02T05:07:34+00:00",
+     "summary": "Inter Miami CF 2026 Squad ESPN"
+    },
+    {
+     "ref": "gnews_inter_miami#14",
      "title": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez - New Castle News",
      "published": "2026-12-02T00:12:54+00:00",
      "summary": "Crew oust Lionel Messi and defending champion Inter Miami with 1-0 victory behind Schulte, Rodríguez New Castle News"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Messi earns 3rd consecutive Best XI selection after high-octane scoring season with Inter Miami - WSVN",
      "published": "2026-12-01T23:52:15+00:00",
      "summary": "Messi earns 3rd consecutive Best XI selection after high-octane scoring season with Inter Miami WSVN"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "\"A corrective revolution to help Messi\": seven players on the verge of leaving Inter Miami after a disappointing season - Goal.com",
      "published": "2026-12-01T22:33:25+00:00",
      "summary": "\"A corrective revolution to help Messi\": seven players on the verge of leaving Inter Miami after a disappointing season Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Inter Miami Lionel Messi leads 2026 MLS Best XI - ARYnews.tv",
      "published": "2026-12-01T20:49:16+00:00",
      "summary": "Inter Miami Lionel Messi leads 2026 MLS Best XI ARYnews.tv"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Lionel Messi’s Inter Miami lose their Concacaf Champions Cup bye as Round One window for 2027 is revealed - World Soccer Talk",
      "published": "2026-12-01T20:35:48+00:00",
      "summary": "Lionel Messi’s Inter Miami lose their Concacaf Champions Cup bye as Round One window for 2027 is revealed World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Lionel Messi earns MLS recognition despite Inter Miami’s year and could win another award soon - Bolavip US",
      "published": "2026-12-01T18:56:40+00:00",
      "summary": "Lionel Messi earns MLS recognition despite Inter Miami’s year and could win another award soon Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi’s third straight MLS Best XI selection puts him alongside some of the league’s all-time greats - World Soccer Talk",
      "published": "2026-12-01T18:42:52+00:00",
      "summary": "Lionel Messi’s third straight MLS Best XI selection puts him alongside some of the league’s all-time greats World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms - HotNewHipHop",
      "published": "2026-12-01T18:24:10+00:00",
      "summary": "Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms HotNewHipHop"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Cristiano Ronaldo faces Al Nassr contract decision while Lionel Messi’s deal locks him up with Inter Miami - Bolavip US",
      "published": "2026-12-01T17:56:47+00:00",
      "summary": "Cristiano Ronaldo faces Al Nassr contract decision while Lionel Messi’s deal locks him up with Inter Miami Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Lionel Messi can no longer paper over Inter Miami's cracks - it's time for the Herons to rebuild or risk wasting his final years - Goal.com",
      "published": "2026-12-01T17:41:55+00:00",
      "summary": "Lionel Messi can no longer paper over Inter Miami's cracks - it's time for the Herons to rebuild or risk wasting his final years Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Leo Messi named to the 2026 MLS Best XI - beIN SPORTS",
      "published": "2026-12-01T17:34:30+00:00",
      "summary": "Leo Messi named to the 2026 MLS Best XI beIN SPORTS"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami F Lionel Messi leads 2026 MLS Best XI - The Lufkin Daily News",
-     "published": "2026-12-01T16:57:07+00:00",
-     "summary": "Inter Miami F Lionel Messi leads 2026 MLS Best XI The Lufkin Daily News"
     }
    ]
   },
@@ -1186,153 +970,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Deni Avdija responds to Chris Finch calling him a flopper - Larry Brown Sports",
+     "published": "2026-12-03T01:28:44+00:00",
+     "summary": "Deni Avdija responds to Chris Finch calling him a flopper Larry Brown Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
+     "title": "Blazers forward Deni Avdija claps back at Chris Finch calling him a flopper - ClutchPoints",
+     "published": "2026-12-03T01:13:00+00:00",
+     "summary": "Blazers forward Deni Avdija claps back at Chris Finch calling him a flopper ClutchPoints"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija fires back after flopper accusation by Timberwolves coach - BasketNews.com",
      "published": "2026-12-02T22:55:00+00:00",
      "summary": "Deni Avdija fires back after flopper accusation by Timberwolves coach BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#3",
      "title": "\"He Even Harps at the Refs Like Luka\": Chandler Parsons Sees Striking Similarities Between Luka Doncic and Deni Avdija - Sportskeeda",
      "published": "2026-12-02T22:53:00+00:00",
      "summary": "\"He Even Harps at the Refs Like Luka\": Chandler Parsons Sees Striking Similarities Between Luka Doncic and Deni Avdija Sportskeeda"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija on his mindset, playing w/ Damian Lillard & Blazers' chase for NBA Cup title - ESPN",
      "published": "2026-12-02T21:02:27+00:00",
      "summary": "Deni Avdija on his mindset, playing w/ Damian Lillard & Blazers' chase for NBA Cup title ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#5",
      "title": "When will Deni Avdija return? Portland issues injury update - The Jerusalem Post",
      "published": "2026-12-02T19:05:00+00:00",
      "summary": "When will Deni Avdija return? Portland issues injury update The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija posts 20/15/7/1/2 line vs. Minnesota - NBC Sports",
      "published": "2026-12-02T18:12:54+00:00",
      "summary": "Deni Avdija posts 20/15/7/1/2 line vs. Minnesota NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#7",
      "title": "Timberwolves’ Chris Finch calls out Deni Avdija’s flopping - Bring Me the Sports",
      "published": "2026-12-02T17:32:30+00:00",
      "summary": "Timberwolves’ Chris Finch calls out Deni Avdija’s flopping Bring Me the Sports"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#8",
      "title": "Chris Finch Calls Out Deni Avdija: ‘He Flops a Lot’ - Sportsnaut",
      "published": "2026-12-02T14:15:55+00:00",
      "summary": "Chris Finch Calls Out Deni Avdija: ‘He Flops a Lot’ Sportsnaut"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#9",
      "title": "Chris Finch Takes Shot At Deni Avdija Over Flopping As Timberwolves Snap Blazers’ 4-Game Winning Streak - College Sports Network",
      "published": "2026-12-02T13:12:56+00:00",
      "summary": "Chris Finch Takes Shot At Deni Avdija Over Flopping As Timberwolves Snap Blazers’ 4-Game Winning Streak College Sports Network"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#10",
      "title": "Timberwolves keep showing Blazers why Deni Avdija isn't playoff-proof yet - Rip City Project",
      "published": "2026-12-02T13:00:02+00:00",
      "summary": "Timberwolves keep showing Blazers why Deni Avdija isn't playoff-proof yet Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#11",
      "title": "Timberwolves Coach Chris Finch Calls Out Deni Avdija for Flopping - Yahoo Sports",
      "published": "2026-12-02T11:21:53+00:00",
      "summary": "Timberwolves Coach Chris Finch Calls Out Deni Avdija for Flopping Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#12",
      "title": "Chris Finch on Deni Avdija: 'He’s a tough guy to play because he drives hard and he flops a lot' - Yahoo Sports",
      "published": "2026-12-02T10:45:50+00:00",
      "summary": "Chris Finch on Deni Avdija: 'He’s a tough guy to play because he drives hard and he flops a lot' Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#13",
      "title": "Chris Finch on Deni Avdija: 'He’s a tough guy to play because he drives hard and he flops a lot' - HoopsHype",
      "published": "2026-12-02T10:45:00+00:00",
      "summary": "Chris Finch on Deni Avdija: 'He’s a tough guy to play because he drives hard and he flops a lot' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#14",
      "title": "Chris Finch makes bold accusation about Deni Avdija after Timberwolves win - BasketNews.com",
      "published": "2026-12-02T08:22:00+00:00",
      "summary": "Chris Finch makes bold accusation about Deni Avdija after Timberwolves win BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija Scores 20 Points In Loss To Timberwolves - FanDuel",
      "published": "2026-12-02T07:30:32+00:00",
      "summary": "Deni Avdija Scores 20 Points In Loss To Timberwolves FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija with the great assist!, 12/01/2026 - Yahoo Sports",
      "published": "2026-12-02T06:44:30+00:00",
      "summary": "Deni Avdija with the great assist!, 12/01/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija (thigh) upgraded to available Tuesday - NBC Sports",
      "published": "2026-12-02T02:46:51+00:00",
      "summary": "Deni Avdija (thigh) upgraded to available Tuesday NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija (thigh) available Tuesday - FantasyPros",
      "published": "2026-12-02T02:43:00+00:00",
      "summary": "Deni Avdija (thigh) available Tuesday FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija Cleared to Face Minnesota - NBA News | Fantasy Basketball - RotoBaller",
      "published": "2026-12-02T02:39:24+00:00",
      "summary": "Deni Avdija Cleared to Face Minnesota - NBA News | Fantasy Basketball RotoBaller"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#20",
      "title": "Deni Avdija huge final injury status for Blazers vs Timberwolves revealed - BasketNews.com",
      "published": "2026-12-02T02:22:00+00:00",
      "summary": "Deni Avdija huge final injury status for Blazers vs Timberwolves revealed BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#21",
      "title": "Trail Blazers' Deni Avdija: Available versus Minnesota - CBS Sports",
      "published": "2026-12-02T02:19:41+00:00",
      "summary": "Trail Blazers' Deni Avdija: Available versus Minnesota CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija News: Available versus Minnesota - RotoWire",
      "published": "2026-12-02T02:19:41+00:00",
      "summary": "Deni Avdija News: Available versus Minnesota RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija’s Star Continues to Rise Nationally - Blazer's Edge",
      "published": "2026-12-01T20:50:51+00:00",
      "summary": "Deni Avdija’s Star Continues to Rise Nationally Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#24",
      "title": "Alperen Sengun, Deni Avdija and 3 more NBA MVP candidates no one saw coming - FanSided",
      "published": "2026-12-01T19:38:42+00:00",
      "summary": "Alperen Sengun, Deni Avdija and 3 more NBA MVP candidates no one saw coming FanSided"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
-     "title": "Blazers Without Damian Lillard, Possibly Deni Avdija: Who Helps Ja Morant Carry the Offense? - roundtable.io",
-     "published": "2026-12-01T18:34:50+00:00",
-     "summary": "Blazers Without Damian Lillard, Possibly Deni Avdija: Who Helps Ja Morant Carry the Offense? roundtable.io"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Blazers Without Damian Lillard, Possibly Deni Avdija: Who Helps Ja Morant Carry the Offense? - Yahoo Sports",
-     "published": "2026-12-01T18:32:49+00:00",
-     "summary": "Blazers Without Damian Lillard, Possibly Deni Avdija: Who Helps Ja Morant Carry the Offense? Yahoo Sports"
     }
    ]
   }

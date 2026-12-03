@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation - AP News",
-     "published": "2026-12-02T23:58:00+00:00",
-     "summary": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation AP News"
+     "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says - AP News",
+     "published": "2026-12-03T01:33:00+00:00",
+     "summary": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska - AP News",
-     "published": "2026-12-02T23:58:00+00:00",
-     "summary": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska AP News"
+     "title": "Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say - AP News",
+     "published": "2026-12-03T01:28:00+00:00",
+     "summary": "Russian attacks in Kyiv and Kharkiv kill 14 people, Ukrainian officials say AP News"
     },
     {
      "ref": "ap_world#2",
+     "title": "Brazil’s Women’s World Cup sells record 518,000 tickets over 24 hours - AP News",
+     "published": "2026-12-03T01:24:00+00:00",
+     "summary": "Brazil’s Women’s World Cup sells record 518,000 tickets over 24 hours AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment - AP News",
+     "published": "2026-12-03T01:22:00+00:00",
+     "summary": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Fire suppression system failed at a South Carolina lab on former nuclear weapons site, report finds - AP News",
+     "published": "2026-12-03T00:52:00+00:00",
+     "summary": "Fire suppression system failed at a South Carolina lab on former nuclear weapons site, report finds AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Rob Reiner’s son Nick plans to sue psychiatrist in death of parents he is charged with killing - AP News",
+     "published": "2026-12-03T00:41:00+00:00",
+     "summary": "Rob Reiner’s son Nick plans to sue psychiatrist in death of parents he is charged with killing AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team - AP News",
+     "published": "2026-12-03T00:17:00+00:00",
+     "summary": "Lead azide detonation in Iowa shows no toxic plume, says independent research team AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles - AP News",
      "published": "2026-12-02T23:50:00+00:00",
      "summary": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#8",
      "title": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger - AP News",
      "published": "2026-12-02T23:33:00+00:00",
      "summary": "Family and friends mourn the Somali American Uber driver who was allegedly killed by a passenger AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#9",
+     "title": "PGA Tour faces antitrust lawsuit by Darrell Survey over access and rights to equipment audits - AP News",
+     "published": "2026-12-02T23:30:00+00:00",
+     "summary": "PGA Tour faces antitrust lawsuit by Darrell Survey over access and rights to equipment audits AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-12-02T23:27:55+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#11",
      "title": "Watchdog finds ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree - AP News",
      "published": "2026-12-02T23:27:53+00:00",
      "summary": "Watchdog finds ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#12",
      "title": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader - AP News",
      "published": "2026-12-02T23:26:00+00:00",
      "summary": "Trump calls Sen. Chuck Schumer to congratulate him on his reelection as Democratic leader AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#13",
      "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny - AP News",
      "published": "2026-12-02T23:14:00+00:00",
      "summary": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#14",
      "title": "SEC postpones meeting to discuss LSU ouster to Monday, seeking ‘good faith’ resolution - AP News",
      "published": "2026-12-02T23:11:00+00:00",
      "summary": "SEC postpones meeting to discuss LSU ouster to Monday, seeking ‘good faith’ resolution AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#15",
      "title": "Tiger Woods is set to return from his longest layoff and the stakes are low - AP News",
      "published": "2026-12-02T23:08:00+00:00",
      "summary": "Tiger Woods is set to return from his longest layoff and the stakes are low AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#16",
      "title": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules - AP News",
      "published": "2026-12-02T23:01:00+00:00",
      "summary": "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#17",
+     "title": "Women’s soccer - AP News",
+     "published": "2026-12-02T22:56:54+00:00",
+     "summary": "Women’s soccer AP News"
+    },
+    {
+     "ref": "ap_world#18",
      "title": "Man United loses again in the Premier League, Arsenal drops points, City and Liverpool win - AP News",
      "published": "2026-12-02T22:56:00+00:00",
      "summary": "Man United loses again in the Premier League, Arsenal drops points, City and Liverpool win AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#19",
      "title": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat - AP News",
      "published": "2026-12-02T22:55:00+00:00",
      "summary": "Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Is it the food or how it’s processed? The debate over ultraprocessed food - AP News",
-     "published": "2026-12-02T22:55:00+00:00",
-     "summary": "Is it the food or how it’s processed? The debate over ultraprocessed food AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#20",
      "title": "A kettle explosion at a Tennessee jail’s kitchen injures 16, including inmates and staff - AP News",
      "published": "2026-12-02T22:38:00+00:00",
      "summary": "A kettle explosion at a Tennessee jail’s kitchen injures 16, including inmates and staff AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#21",
      "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s - AP News",
      "published": "2026-12-02T22:38:00+00:00",
      "summary": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s AP News"
     },
     {
-     "ref": "ap_world#16",
-     "title": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight - AP News",
-     "published": "2026-12-02T22:34:00+00:00",
-     "summary": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel - AP News",
-     "published": "2026-12-02T22:33:00+00:00",
-     "summary": "Eisenkot and Netanyahu trade accusations as clock ticks on forming a new government in Israel AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension - AP News",
-     "published": "2026-12-02T22:30:00+00:00",
-     "summary": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says - AP News",
-     "published": "2026-12-02T22:21:00+00:00",
-     "summary": "'Every effort' was made to prevent casualties from 'undetected' Iranian drone in Kuwait, Army says AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment - AP News",
-     "published": "2026-12-02T22:03:00+00:00",
-     "summary": "Supreme Court seems split on whether assault weapons bans violate the Second Amendment AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-12-02T22:00:37+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
-    },
-    {
      "ref": "ap_world#22",
-     "title": "Olympic silver medalist Ryan Cochran-Siegle set for World Cup speed races after whirlwind offseason - AP News",
-     "published": "2026-12-02T21:56:00+00:00",
-     "summary": "Olympic silver medalist Ryan Cochran-Siegle set for World Cup speed races after whirlwind offseason AP News"
+     "title": "2026 World Cup venue map - AP News",
+     "published": "2026-12-02T22:36:14+00:00",
+     "summary": "2026 World Cup venue map AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - AP News",
-     "published": "2026-12-02T21:49:00+00:00",
-     "summary": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check AP News"
+     "title": "DAVE SKRETTA - AP News",
+     "published": "2026-12-02T22:34:24+00:00",
+     "summary": "DAVE SKRETTA AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "A Smithsonian Asian Pacific American museum is achievable, commission’s report says - AP News",
-     "published": "2026-12-02T21:48:00+00:00",
-     "summary": "A Smithsonian Asian Pacific American museum is achievable, commission’s report says AP News"
+     "title": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight - AP News",
+     "published": "2026-12-02T22:34:00+00:00",
+     "summary": "New Jersey man kills his daughter, stepson and a police officer, then dies in a gunfight AP News"
     }
    ]
   },
@@ -414,15 +414,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Trump says he is giving 'full and complete' pardon to boxer Joe Louis for tax offenses - Reuters",
-     "published": "2026-12-03T00:39:00+00:00",
-     "summary": "Trump says he is giving 'full and complete' pardon to boxer Joe Louis for tax offenses Reuters"
+     "title": "South Korea approves record budget increase for next year - Reuters",
+     "published": "2026-12-03T01:12:00+00:00",
+     "summary": "South Korea approves record budget increase for next year Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows - Reuters",
-     "published": "2026-12-03T00:03:00+00:00",
-     "summary": "UK BEV sales surge to record high since ZEV Mandate launch, industry data shows Reuters"
+     "title": "Trump says he is giving 'full and complete' pardon to boxer Joe Louis for tax offenses - Reuters",
+     "published": "2026-12-03T00:39:00+00:00",
+     "summary": "Trump says he is giving 'full and complete' pardon to boxer Joe Louis for tax offenses Reuters"
     },
     {
      "ref": "reuters_world#2",
@@ -444,15 +444,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#5",
-     "title": "IMF approves $340 million program funding for Sri Lanka - Reuters",
-     "published": "2026-12-02T23:32:10+00:00",
-     "summary": "IMF approves $340 million program funding for Sri Lanka Reuters"
-    },
-    {
-     "ref": "reuters_world#6",
      "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
      "published": "2026-12-02T23:13:16+00:00",
      "summary": "Trump clears Syria to receive US military assistance in latest step towards normalising ties Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
+     "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst - Reuters",
+     "published": "2026-12-02T23:12:39+00:00",
+     "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst Reuters"
     },
     {
      "ref": "reuters_world#7",
@@ -468,9 +468,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#9",
-     "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst - Reuters",
-     "published": "2026-12-02T22:15:35+00:00",
-     "summary": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst Reuters"
+     "title": "House intelligence panel chair seeks classified hearing with Nvidia's Huang - Reuters",
+     "published": "2026-12-02T22:44:41+00:00",
+     "summary": "House intelligence panel chair seeks classified hearing with Nvidia's Huang Reuters"
     },
     {
      "ref": "reuters_world#10",
@@ -486,81 +486,81 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#12",
-     "title": "Germany embassy damaged as Russia pounds Ukraine, killing 19 - Reuters",
-     "published": "2026-12-02T21:07:13+00:00",
-     "summary": "Germany embassy damaged as Russia pounds Ukraine, killing 19 Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
      "title": "Hezbollah supporters protest in Beirut for second evening - Reuters",
      "published": "2026-12-02T21:06:03+00:00",
      "summary": "Hezbollah supporters protest in Beirut for second evening Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#13",
      "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
      "published": "2026-12-02T20:41:06+00:00",
      "summary": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#14",
      "title": "Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say - Reuters",
      "published": "2026-12-02T19:33:26+00:00",
      "summary": "Lebanon extradites former Assad adviser to France over 2013 sarin attacks, sources say Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#15",
      "title": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent - Reuters",
      "published": "2026-12-02T19:24:44+00:00",
      "summary": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#16",
      "title": "NEWSLETTER: Is the US-Saudi bond starting to crack? - Reuters",
      "published": "2026-12-02T19:15:00+00:00",
      "summary": "NEWSLETTER: Is the US-Saudi bond starting to crack? Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#17",
      "title": "FTSE 100 closes at record high after broad-based rally - Reuters",
      "published": "2026-12-02T19:04:29+00:00",
      "summary": "FTSE 100 closes at record high after broad-based rally Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#18",
      "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
      "published": "2026-12-02T19:03:44+00:00",
      "summary": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#19",
      "title": "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
      "published": "2026-12-02T18:50:50+00:00",
      "summary": "UAE pulls out of Sudan peace group as efforts to end war falter Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#20",
      "title": "US threatens to withhold funding from UN food agency over disputed appointment - Reuters",
      "published": "2026-12-02T18:35:20+00:00",
      "summary": "US threatens to withhold funding from UN food agency over disputed appointment Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#21",
      "title": "Gambian leader Barrow vows to push for term limits if re-elected - Reuters",
      "published": "2026-12-02T18:31:55+00:00",
      "summary": "Gambian leader Barrow vows to push for term limits if re-elected Reuters"
     },
     {
-     "ref": "reuters_world#23",
-     "title": "US House set to vote on Chinese car ban next week - Reuters",
-     "published": "2026-12-02T18:00:36+00:00",
-     "summary": "US House set to vote on Chinese car ban next week Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
+     "ref": "reuters_world#22",
      "title": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya - Reuters",
      "published": "2026-12-02T17:41:11+00:00",
      "summary": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya Reuters"
+    },
+    {
+     "ref": "reuters_world#23",
+     "title": "Lutnick to testify before Senate panel on December 17 - Reuters",
+     "published": "2026-12-02T17:40:00+00:00",
+     "summary": "Lutnick to testify before Senate panel on December 17 Reuters"
+    },
+    {
+     "ref": "reuters_world#24",
+     "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
+     "published": "2026-12-02T17:37:28+00:00",
+     "summary": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers Reuters"
     }
    ]
   }
