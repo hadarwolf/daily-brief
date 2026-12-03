@@ -18,111 +18,111 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
+     "published": "2026-12-03T00:45:06+00:00",
+     "summary": "Citigroup Inc.’s Scott Chronert set a 2027 year-end target of 8,300 for the S&P 500, saying semiconductor stocks have room to rally even as earnings growth slows because investors have already priced in a bleaker outlook."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Wynn, Ross Get DOJ Backing in Challenge to NY Pied-A-Terre Tax",
+     "published": "2026-12-03T00:17:58+00:00",
+     "summary": "Casino magnate Steve Wynn and former US Commerce Secretary Wilbur Ross got the backing of the US Department of Justice in their suit against New York’s controversial new tax on second homes."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
      "published": "2026-12-03T00:13:25+00:00",
      "summary": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#3",
      "title": "Bank of Canada Too Hawkish as Tariffs Hit, RBC’s Lascelles Says",
      "published": "2026-12-03T00:10:04+00:00",
      "summary": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#4",
      "title": "Canadian Banks Report Strong Earnings",
      "published": "2026-12-03T00:02:44+00:00",
      "summary": "Canadian banks continue to turn in strong earnings reports. Christine Dobby, Canada finance reporter for Bloomberg News, talks about the sector's outlook at Bay Street Edition Live in Toronto, an exclusive event for Bloomberg.com subscribers. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#5",
      "title": "China Bond Redemption Drives Fund Losses, Record ETF Outflows",
      "published": "2026-12-03T00:00:00+00:00",
      "summary": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#6",
      "title": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
      "published": "2026-12-03T00:00:00+00:00",
      "summary": "Singapore’s swap rates are poised to rise from a record low relative to their US peers as tighter domestic liquidity and solid credit growth put upward pressure on local borrowing costs, according to strategists."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#7",
      "title": "Who Will Replace Bank of Canada Governor Macklem?",
      "published": "2026-12-02T23:54:30+00:00",
      "summary": "The search to replace Bank of Canada Governor Tiff Macklem has begun. He'll step down when his term ends in June. Erik Hertzberg, our Bank of Canada and fiscal policy reporter, talks about who the leading candidates are at Bay Street Edition Live, an exclusive event for Bloomberg.com subscribers in Toronto. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#8",
      "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
      "published": "2026-12-02T23:36:18+00:00",
      "summary": "Pictet Asset Management says the yield on the 10-year Treasury could “briefly” reach 5.5% next year, surpassing its peak at the height of the October selloff in US government debt."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#9",
      "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
      "published": "2026-12-02T23:09:37+00:00",
      "summary": "Eric Lascelles, chief economist for RBC Wealth Management, says the Bank of Canada may be raising interest rates more than they need to. He speaks to Bloomberg's Christine Dobby at Bay Street Edition Live in Toronto. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#10",
      "title": "Latest Oil Market News and Analysis for Dec. 3",
      "published": "2026-12-02T23:03:31+00:00",
      "summary": "Oil rose for a third day on signs of an escalation in clashes between the US and Iran over the Strait of Hormuz."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#11",
      "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
      "published": "2026-12-02T22:49:34+00:00",
      "summary": "A weekly, midday program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market. Today's guests: NASDAQ CEO Adena Friedman, Prelude Growth Partners Co-Founder & Managing Partner Neda Daneshzadeh, Advent International Managing Partner Tricia Glynn, Bain & Company Co-Head of US Consumer & Retail Investing Vertical Emily Miller, a"
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#12",
      "title": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
      "published": "2026-12-02T22:49:22+00:00",
      "summary": "Australia’s corporate regulator fined investment advisory firm Shaw and Partners Ltd. A$2 million ($1.3 million) for repeatedly leaking information about its client deals to the media, issuing the country’s first penalty of its kind."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#13",
      "title": "Why Australia Doesn’t Have US-Style 30-Year Fixed-Rate Mortgages",
      "published": "2026-12-02T22:41:54+00:00",
      "summary": "Australian homeowners with existing mortgages feel the impact of aggressive interest-rate increases more quickly and directly than their counterparts in other wealthy countries where interest rates have also increased sharply."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#14",
      "title": "General Catalyst Chair Ken Chenault on Buffett’s Friendship, Advice and Lessons",
      "published": "2026-12-02T22:38:23+00:00",
      "summary": "Ken Chenault, General Catalyst chair and former American Express CEO, spoke with Bloomberg’s Romaine Bostick about his friendship with legendary investor Warren Buffett, Buffett’s role during the American Express-Costco deal negotiation and the path forward for Berkshire Hathaway. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#15",
      "title": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap",
      "published": "2026-12-02T22:03:46+00:00",
      "summary": "Asian stocks saw a modest gain in early trading following a divergent session on Wall Street, where a shift away from chipmakers stalled the rebound in the artificial intelligence trade. Oil climbed."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#16",
      "title": "Northern Star Shares Climb After Gold Fields Sweetens Offer",
      "published": "2026-12-02T21:58:03+00:00",
      "summary": "Shares in Australia’s biggest gold miner Northern Star Resources Ltd. rose close to 5% after the company said it was assessing a sweetened cash-and-stock takeover offer from South African rival Gold Fields Ltd."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#17",
      "title": "Buffett Gave Investors ' A Lot of Great Things,' Says Bill Smead",
      "published": "2026-12-02T21:57:30+00:00",
      "summary": "Warren Buffett gained legendary status in his six decades at the helm of the company he built into a sprawling conglomerate, bolstering a more than 6,000,000% gain for shareholders with folksy wisdom, investing insight and self-deprecating humor. His death at 96, just months after handing off control of Berkshire Hathaway Inc., sparked tributes from across the business and political worlds. The re"
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Oaktree's Howard Marks Remembers Warren Buffett",
-     "published": "2026-12-02T21:45:55+00:00",
-     "summary": "Howard Marks, co-chairman and co-founder of Oaktree Capital Management, reflects on the legacy of Warren Buffett. Speaking with Romaine Bostick on \"Bloomberg The Close,\" Marks says Buffett didn't care what happened in the short run and had a patient approach to investing. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#17",
-     "title": "Duffy Says More L3Harris Oversight Needed After FAA Outage",
-     "published": "2026-12-02T21:39:55+00:00",
-     "summary": "Transportation Secretary Sean Duffy told senators that the FAA needs to improve its oversight of contractors such as L3Harris after an equipment failure prompted a nationwide grounding of flights last month. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#18",
@@ -364,153 +364,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+     "published": "2026-12-03T01:00:00+00:00",
+     "summary": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Intervention Trigger Not Yet in Sight for Yen",
+     "published": "2026-12-03T00:52:00+00:00",
+     "summary": "The yen’s slide hasn’t yet turned rapid or disorderly, a key trigger for Japanese intervention, according to OCBC."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
+     "published": "2026-12-03T00:48:00+00:00",
+     "summary": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Nikkei Rises 0.3%, Led by AI-Related Stocks",
+     "published": "2026-12-03T00:41:00+00:00",
+     "summary": "Japanese stocks were higher as artificial intelligence-related stocks continued to recover from their recent losses despite uncertainty over energy and borrowing costs."
+    },
+    {
+     "ref": "wsj_markets#4",
      "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
      "published": "2026-12-03T00:00:00+00:00",
      "summary": "A leasing plan promised to lower costs, but when the company failed, winemakers were hit with millions of dollars in unexpected fees."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#5",
      "title": "Opinion | Warren Buffett Made an Investor of Me",
      "published": "2026-12-02T22:16:00+00:00",
      "summary": "He said he would ‘tap dance’ to work, he loved it so much."
     },
     {
-     "ref": "wsj_markets#2",
-     "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
-     "published": "2026-12-02T22:12:00+00:00",
-     "summary": "The century-old firm is trying to merge with a larger rival, but those efforts have hit roadblocks as industry convulsions continue."
-    },
-    {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#6",
      "title": "Opinion | Warren Buffett Spread the Wealth",
      "published": "2026-12-02T22:08:00+00:00",
      "summary": "One of America’s great investors helped make many others rich."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#7",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-02T21:57:00+00:00",
      "summary": "Find insight on Bitcoin, Chainlink, Bank of Montreal and more in the latest Market Talks covering financial services."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#8",
      "title": "Tech, Media & Telecom Roundup: Market Talk",
      "published": "2026-12-02T21:52:00+00:00",
      "summary": "Find insight on Salesforce, OpenAI, Marvell Technology and more in the latest Market Talks covering technology, media and telecom."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#9",
      "title": "U.S. Stocks Mixed as AI Rebound Stalls",
      "published": "2026-12-02T21:45:00+00:00",
      "summary": "U.S. stocks finished mixed as the rebound in artificial-intelligence bets stalled."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#10",
      "title": "Nvidia Testimony Continues",
      "published": "2026-12-02T21:19:00+00:00",
      "summary": "Plus, tech stocks fall and Warren Buffett’s death draws tributes"
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#11",
      "title": "Oil Futures Rally Loses Some Steam",
      "published": "2026-12-02T20:55:00+00:00",
      "summary": "Oil futures posted back-to-back gains, but settled off early highs as prospects of a global surplus continue to weigh against attacks on Middle East shipping."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#12",
      "title": "U.S. Natural Gas Futures Gain Ahead of Storage Data",
      "published": "2026-12-02T20:33:00+00:00",
      "summary": "U.S. natural gas futures rose for a second straight day with support from solid LNG feedgas flows and some cooler weather in recent model runs."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#13",
      "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
      "published": "2026-12-02T20:33:00+00:00",
      "summary": "The dollar rose to its highest level since March 2025 against a basket of currencies, driven by expectations for more rapid Federal Reserve interest-rate hikes."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#14",
      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
      "published": "2026-12-02T19:52:00+00:00",
      "summary": "The secret to Berkshire Hathaway’s investing success lay in the creative ways its two leaders managed to work together."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#15",
      "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
      "published": "2026-12-02T19:42:00+00:00",
      "summary": "Tech stocks pared losses after Nvidia CEO Jensen Huang made a surprise appearance at the chip maker’s GTC Conference in Washington this morning."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#16",
      "title": "Gold Futures Settle Higher Looking for a Floor",
      "published": "2026-12-02T19:08:00+00:00",
      "summary": "Gold futures picked up after two days of declines, settling higher despite a rise in U.S. yields and the dollar."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#17",
      "title": "U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push",
      "published": "2026-12-02T18:33:00+00:00",
      "summary": "B2C2 has secured a license to operate in New York, as it looks to take on its U.S. rivals to become a liquidity-provider of choice in the new world of round-the-clock trading."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#18",
      "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
      "published": "2026-12-02T17:38:00+00:00",
      "summary": "Watch as reporters recall meeting the legendary investor in his pajamas, and discussing movies, journalism and commas."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#19",
      "title": "Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
      "published": "2026-12-02T16:51:00+00:00",
      "summary": "Chief Executive Steve Cahillane believes the food conglomerate can still return to growth while maintaining its immense scale,."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#20",
      "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
      "published": "2026-12-02T16:46:00+00:00",
      "summary": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#21",
      "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
      "published": "2026-12-02T16:06:00+00:00",
      "summary": "Commercial crude oil stocks excluding the Strategic Petroleum Reserve rose by 3.3 million barrels to 422.2 million barrels in the week ended Nov. 27."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#22",
      "title": "Bank of Montreal Boosts Dividend After Rise in Quarterly Profit",
      "published": "2026-12-02T16:03:00+00:00",
      "summary": "Bank of Montreal bumped up its dividend for a second time in a year as the Canadian lender maintained a strong balance sheet and logged another quarter of rising earnings and a lower credit-loss provision."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#23",
      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
      "published": "2026-12-02T15:51:00+00:00",
      "summary": "Treasurys and eurozone government bonds extended their selloff as rallying equities and expectations for interest-rate hikes pushed yields higher."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#24",
      "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
      "published": "2026-12-02T15:13:00+00:00",
      "summary": "Luminaries across corporate America and Wall Street put the legendary investor’s advice to work."
-    },
-    {
-     "ref": "wsj_markets#22",
-     "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-     "published": "2026-12-02T14:08:00+00:00",
-     "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
-    },
-    {
-     "ref": "wsj_markets#23",
-     "title": "The Morning Risk Report: Google’s AI School Push Faces Backlash",
-     "published": "2026-12-02T12:34:00+00:00",
-     "summary": "Plus: Banking watchdogs defend cyber plans and Jensen Huang testifies in Washington."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
-     "published": "2026-12-02T11:49:00+00:00",
-     "summary": "Bank of Nova Scotia logged another quarter of higher earnings thanks to stronger income from its global wealth management and Canadian banking operations as with a drop in the lender’s credit-loss provision."
     }
    ]
   }
@@ -532,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2777,
+   "last": 3.2774,
    "prev_close": 3.247,
-   "change_pct": 0.95,
+   "change_pct": 0.94,
    "as_of": "2026-12-03"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 92.85,
+   "last": 92.77,
    "prev_close": 94.79,
-   "change_pct": -2.05,
+   "change_pct": -2.13,
    "as_of": "2026-12-02"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 59127.7188,
+   "last": 59202.4297,
    "prev_close": 59621.582,
-   "change_pct": -0.83,
+   "change_pct": -0.7,
    "as_of": "2026-12-03"
   }
  },

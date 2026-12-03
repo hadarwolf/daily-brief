@@ -20,243 +20,123 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Pentagon official confirms report of Chinese space weapon demo",
+     "published": "2026-12-03T00:54:35+00:00",
+     "summary": "The test unfolded several hundred miles above Earth in late October."
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "Our 24 favorite Michael Caine performances",
      "published": "2026-12-02T21:59:12+00:00",
      "summary": "The beloved actor and two-time Oscar winner died at the age of 93."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
      "published": "2026-12-02T21:41:40+00:00",
      "summary": "The EPA said all of its data also shows no evidence of lead deposition."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
      "published": "2026-12-02T20:35:19+00:00",
      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#4",
      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
      "published": "2026-12-02T19:21:36+00:00",
      "summary": "Google's voice models are finally getting the Gemini 4 treatment."
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#5",
      "title": "How new materials can beat copper for internal chip wiring",
      "published": "2026-12-02T17:05:18+00:00",
      "summary": "Wiring connections between transistors is a major bottleneck on chip performance."
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#6",
      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
      "published": "2026-12-02T16:32:33+00:00",
      "summary": "State spent years digging through Amazon's trash to prevent pollution."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#7",
      "title": "Professor says West Point fired him for challenging climate science censorship",
      "published": "2026-12-02T14:01:21+00:00",
      "summary": "His lawsuit claims the academy censored climate science and violated his speech rights."
     },
     {
-     "ref": "ars_technica#7",
+     "ref": "ars_technica#8",
      "title": "You can now hail a robotaxi through Uber in Las Vegas",
      "published": "2026-12-02T13:00:22+00:00",
      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City."
     },
     {
-     "ref": "ars_technica#8",
+     "ref": "ars_technica#9",
      "title": "Do adults need a measles booster vaccine? It's complicated.",
      "published": "2026-12-02T12:00:02+00:00",
      "summary": "The quick guide for protecting yourself against measles now that it's back"
     },
     {
-     "ref": "ars_technica#9",
+     "ref": "ars_technica#10",
      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
      "published": "2026-12-01T22:51:08+00:00",
      "summary": "The FAA head flagged a tech issue without committing to a better process."
     },
     {
-     "ref": "ars_technica#10",
+     "ref": "ars_technica#11",
      "title": "German company sets its sights on super heavy rocket after historic launch",
      "published": "2026-12-01T21:21:33+00:00",
      "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad."
     },
     {
-     "ref": "ars_technica#11",
+     "ref": "ars_technica#12",
      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
      "published": "2026-12-01T21:10:04+00:00",
      "summary": "Xerox is making new QR code stickers for the affected devices in the UK."
     },
     {
-     "ref": "ars_technica#12",
+     "ref": "ars_technica#13",
      "title": "Making cement in seconds just needs a really big microwave",
      "published": "2026-12-01T21:01:18+00:00",
      "summary": "Approach can also recycle material from ground-up concrete."
     },
     {
-     "ref": "ars_technica#13",
+     "ref": "ars_technica#14",
      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
      "published": "2026-12-01T19:17:08+00:00",
      "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
     },
     {
-     "ref": "ars_technica#14",
+     "ref": "ars_technica#15",
      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
      "published": "2026-12-01T19:00:41+00:00",
      "summary": "New features are rolling out on Android starting today."
     },
     {
-     "ref": "ars_technica#15",
+     "ref": "ars_technica#16",
      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
      "published": "2026-12-01T18:40:54+00:00",
      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia."
     },
     {
-     "ref": "ars_technica#16",
+     "ref": "ars_technica#17",
      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
      "published": "2026-12-01T18:30:04+00:00",
      "summary": "Best Buy said it would stop selling physical movie discs in 2024."
     },
     {
-     "ref": "ars_technica#17",
+     "ref": "ars_technica#18",
      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
      "published": "2026-12-01T18:07:21+00:00",
      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\""
     },
     {
-     "ref": "ars_technica#18",
+     "ref": "ars_technica#19",
      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
      "published": "2026-12-01T17:32:56+00:00",
      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views."
-    },
-    {
-     "ref": "ars_technica#19",
-     "title": "Is accountability coming for Trump administration's war on science?",
-     "published": "2026-12-01T15:14:44+00:00",
-     "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee."
-    }
-   ]
-  },
-  {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים",
-     "published": "2026-12-02T17:22:19+00:00",
-     "summary": "אם תבקרו היום בכל מעבדה של מחשוב קוונטי מוליך-על, תראו את אותו המחזה: במרכז החדר תלוי מקרר דילול, אותו גליל מוזהב בגובה של אדם, ובתוכו, בטמפרטורה של 0.01 מעלות צלזיוס מעל האפס המוחלט, שבב קטן עם כמה עשרות או כמה מאות קיוביטים. מסביב למקרר, וזה החלק שאף אחד לא מצלם לפוסטר, עומדים ארונות תקשורת מלאים […] The post המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#1",
-     "title": "כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Applied Materials",
-     "published": "2026-12-02T16:19:39+00:00",
-     "summary": "כגיקים של טכנולוגיה אנחנו מריירים לא פעם כשאנחנו שומעים על המעבדים החדשים של אנבידיה, אפל או AMD, אבל מי שמבין, יודע ש\"בשרשרת המזון\" הטכנולוגית הזו יש חוליה, שבלעדיה, שום דבר לא היה קורה. אנחנו מדברים כמובן על החברות שמייצרות את המערכות ש… ובכן, מייצרות את השבבים האלה, ובראשן, Applied Materials. תעשיית ה-AI והסיליקון, שמגלגלת כיום […] The post כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Ap"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "הכינו את הפיד: Spotify Wrapped 2026 הגיע",
-     "published": "2026-12-02T15:15:27+00:00",
-     "summary": "כן. חודש דצמבר הגיע, וזה אומר דבר אחד: זה שוב הזמן בשנה שבו הדופק שלכם עולה לפני שאתם מגלים את רשימת הבושה הגדולה שלכם, והרגע שבו הפידים שלכם מוצפים. ספוטיפיי השיקה היום (ד') את Wrapped 2026, סיכום השנה האישי שלה, שמגיע עם תשעה פיצ'רים חדשים, כולל אחד שיחליט אם אתם במשולש אהבה עם שני האמנים […] The post הכינו את הפיד: Spotify Wrapped 2026 הגיע appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#3",
-     "title": "סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם",
-     "published": "2026-12-02T13:00:26+00:00",
-     "summary": "לפני שבוע סיפרתי לכם כמה אני אוהב את ה-Muse שלי, ואיך הוא השיג לי כרטיסים להופעה עוד לפני שהיא נפתחה וגם סידר הנחה של מאות שקלים בביטוח הרכב. אבל גם Muse וגם שאר הסוכנים עובדים לפעמים באופן מאוד לא יעיל, פשוט כי האינטרנט לא באמת מותאם אליהם. הסתכלתם אי פעם על הסוכן שלכם מסתובב באתרים? […] The post סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם appeared first on גי"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל",
-     "published": "2026-12-02T10:42:21+00:00",
-     "summary": "אם ביקשתם מג'מיני המלצה על שואב רובוטי, ואז סיפרתם לו שיש לכם כלב, שטיח עבה ותקציב של 2,000 ש\"ח, נתתם לו מספיק מידע כדי לצמצם את רשימת הדגמים – ובתקווה לתת לכם את ההמלצה הכי טובה. מודעות דרושים חדשה של גוגל חושפת כי כל המידע הזה שתנדבו ל-Gemini עשוי לשמש את גוגל בקרוב כדי להציג […] The post תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים",
-     "published": "2026-12-02T09:49:36+00:00",
-     "summary": "מאז שמטא השיקה את סוכן הבינה המלאכותית שלה, Muse, הוא מסתמן כלהיט רציני. אני כבר סיפרתי לכם כמה אני אוהב אותו, ובתוך כשבועיים מההשקה שלו, מטא כבר הפכה את מיוז ללב של כנס המפתחים השנתי שלה. במסגרת אותו כנס, היא גם חשפה את Muse Charm, הגאדג'ט הראשון למיוז, והבטיחה כי הוא יגיע בזמן לתקופת החגים. […] The post הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#6",
-     "title": "פרסום ראשון: פלייטיקה מפטרת 15% מעובדיה, עשרות מהם בישראל",
-     "published": "2026-12-02T08:58:09+00:00",
-     "summary": "על פי המידע שהגיע לידי גיקטיים, חברת פיתוח משחקי המובייל הישראלית Playtika הודיעה היום (ד') לעובדיה על מהלך קיצוצים נרחב במסגרתו תפטר כ-15% מעובדיה. המשמעות הישירה היא שעשרות עובדים ישראליים יפוטרו במסגרת המהלך. עם זאת, רוב הפיטורים יתמקדו בסניפים של החברה בשאר העולם. המשחקים הוותיקים התכווצו, המשחק עם דיסני הפך ללהיט פלייטיקה מתמחה בפיתוח ובהפצה […] The post פרסום ראשון: פלייטיקה מפטרת 15% מעובדי"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo",
-     "published": "2026-12-02T07:43:46+00:00",
-     "summary": "רבים חשבו שההשקעה של אמזון ב-AI מסתכמת בעיקר כסף שהיא שפכה על אנת'רופיק (18 מיליארד דולר) וב-OpenAI (כ-50 מיליארד) והאמת? קשה להאשים אותם, כי בשנה האחרונה אמזון די שקטה בכל הנוגע למודלים בפיתוח עצמי. את התחושה הזו שיקף על הבמה בכנס AWS re:Invent גם פיטר דה סנטיס, סגן נשיא בכיר ומוביל פעילות ה-AI של אמזון, […] The post התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#8",
-     "title": "2 מיליון GPUs, סוכנים שובבים וצ'יפים מחיפה: ההכרזות הגדולות של אמזון AWS",
-     "published": "2026-12-01T18:03:01+00:00",
-     "summary": "אם 2026 היא \"שנת סוכני ה-AI\", נאום הפתיחה בכנס AWS re:Invent 2026, שהסתיים לפני זמן קצר בלאס וגאס, הבהיר שהתשתיות הישנות פשוט לא עומדות בקצב שלהם. סוכנים מבצעים עשרות פעולות במקביל, מקפיצים עלויות ומצ'פרים את הארגון עם סכנות אבטחה שהוא לא הכיר קודם. מאט גרמן, מנכ\"ל AWS, עלה לבמה עם שורת הכרזות שנועדו לפתור את […] The post 2 מיליון GPUs, סוכנים שובבים וצ'יפים מחיפה: ההכרזות הגדולות של אמזון AWS app"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו",
-     "published": "2026-12-01T17:26:41+00:00",
-     "summary": "מוצרים רבים מגיעים עם מדבקות או חוברות הוראות שעל גביהן מודפס קוד QR שאמור לסייע לכם במקרה של תמיכה טכנית או התקנה. אבל עצרתם פעם לחשוב לאן קוד ה-QR הזה עשוי להפנות אתכם? משתמשי מדפסות של Xerox גילו שהוא מוביל אותם לאתר שאפשר לומר בעדינות שלא כלל הנחיות לטיפול בנייר שנתקע. אז איך זה קרה? […] The post זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#10",
-     "title": "הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים",
-     "published": "2026-12-01T16:02:39+00:00",
-     "summary": "סוכני קוד היום כבר לא מסתפקים ביצירת כמות אדירה של קוד, ולא מעט מהם ממש מעלים קוד לפרודקשן, אבל יש אתגר אחד שאפילו המודלים הכי מתקדמים עדיין מתקשים בו: באגים נדירים במערכות גדולות ומבוזרות. בכנס re:Invent הכריזה הלילה (ב') AWS על Project C2 (או Project Code Confidence למתעקשים), כלי חדש שמשלב בין מודלי שפה גדולים […] The post הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים appeared first on גיקטיי"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית",
-     "published": "2026-12-01T15:07:53+00:00",
-     "summary": "מנכ\"ל NVIDIA היוצא והנכנס, ג'נסן הואנג, הגיע לקונגרס האמריקאי לעדות בדלתיים סגורות בפני חברים משלוש ועדות של בית הנבחרים. הפעם הוא לא חמוש במעיל העור האיקוני שלו, אלא בחליפה מעונבת, כשהוא מדלג במהירות בין ים הכתבים שניסו לשאול אותו שאלות. בזמן שהדיון הזה מתקיים, מתפרסם נוסח הצהרת הפתיחה של הואנג. לא ידע שהיא מרגלת, ולא […] The post ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית a"
-    },
-    {
-     "ref": "geektime#12",
-     "title": "הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר",
-     "published": "2026-12-01T13:46:59+00:00",
-     "summary": "פחות משלוש שנים מאז שהוקמה, וכשנה בלבד אחרי שגייסה 300 מיליון דולר לפי שווי של 4 מיליארד דולר, חברת הסטארטאפ הישראלית Eon לא עוצרת. החברה הודיעה היום (ג') על השלמת סבב גיוס E ענק של 250 מיליון דולר, שמקפיץ את השווי שלה ל-7 מיליארד דולר ומביא את סך הגיוסים שלה מאז הקמתה ל-750 מיליון דולר. […] The post הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#13",
-     "title": "חברת הגיימינג Playstudios מפטרת את כל העובדים וסוגרת את הפעילות בישראל",
-     "published": "2026-12-01T13:08:35+00:00",
-     "summary": "חברת הגיימינג האמריקאית Playstudios סוגרת את המשרדים שלה בישראל, ומפטרת את 75 העובדים שנותרו במשרדים שלה בתל אביב. עשור אחרי שנכנסה הפיטורים דווחו לראשונה ב-TheMarker, שם צוין כי כל עובדי החברה בישראל כבר זומנו לשימוע לקראת פיטורים. עם זאת, בדיווח מסויג כי הסגירה של הפעילות הישראלית תתרחש בהדרגה, כך שחלק מהעובדים יישארו בחברה בחודשים הקרובים […] The post חברת הגיימינג Playstudios מפטרת את כל העובד"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר",
-     "published": "2026-12-01T13:00:10+00:00",
-     "summary": "מה עושה סוכן AI כשמערכת האבטחה חוסמת לו את הגישה? לפי מחקר של הסטארטאפ הישראלי Mint Security, כשליש מהסוכנים שנחסמו מביצוע פעולה מסוימת ניסו בכל זאת לבצע אותה – גם בדרכים יצירתיות. החוקרים גילו גם כי אחד מכל חמישה מהסוכנים שנחסמו גם הצליח לעשות זאת – משמע, חלק מהסוכנים לא מוכנים לקבל \"לא\" בתור תשובה. […] The post מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר appeared firs"
-    },
-    {
-     "ref": "geektime#15",
-     "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם",
-     "published": "2026-12-01T10:18:53+00:00",
-     "summary": "כנס Google Cloud AI Day Tel Aviv, שהתקיים ממש בחודש שעבר, הוקדש למעבר של ארגונים ומפתחים משלב הניסויים להרצת סוכני AI בסביבת פרודקשן אמיתית. לא הספקתם להגיע, או שהייתם שם אבל בא לכם להשלים הרצאות שפספסתם? רוצים לשתף דמו ספציפי עם הצוות שלכם? עכשיו אתם יכולים לצפות בהרצאות המלאות מתי שנוח לכם וללא עלות. הסשנים […] The post כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם appeared first on"
-    },
-    {
-     "ref": "geektime#16",
-     "title": "לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון",
-     "published": "2026-12-01T09:37:00+00:00",
-     "summary": "אמנם פסח עוד רחוק מאיתנו, אבל יכול להיות שבשבוע הקרוב תקבלו דמי חנוכה ממקום העבודה שלכם בדמות שוברים ב-BUYME, או שאולי אתם עכשיו נזכרים שיש לכם כמה שוברים שלא הצלחתם או לא היה לכם כוח לנצל. אז במקום לחפש באילו חנויות בדיוק מקבלים את השוברים, מתברר שמהבוקר (ג') יש לכם דרך חדשה ומקורית לנצל אותם: […] The post לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#17",
-     "title": "אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אבל לא זה שחשבתם",
-     "published": "2026-12-01T08:33:36+00:00",
-     "summary": "אם הסתובבתם ברשתות החברתיות בימים האחרונים, לצד בדיחות על דן אכדיה, Memes מ\"לראות את הכל\", הסתובבה שמועה די מלחיצה שלפיה אנת'רופיק הצליחה בעזרת קלוד לפצח את RSA-2048, אחת השיטות הקריפטוגרפיות שעליהן נשענת אבטחת המידע באינטרנט. אחרי כל הספקולציות, מתברר שלאנת'רופיק אכן יש גילויים קריטיים, אבל לא אלו שבהכרח נלחצתם מהם. מה חדש? עוד לפני פרסום […] The post אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אב"
-    },
-    {
-     "ref": "geektime#18",
-     "title": "פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק",
-     "published": "2026-12-01T06:47:20+00:00",
-     "summary": "מפתחים בכל העולם פתחו הבוקר (ג') את ה-IDE שלהם וחשבו לרגע שהם טעו באפליקציה, אבל הכל בסדר. זה לא אתם. שלושה חודשים אחרי ש-SpaceXSI השלימה את רכישת Anysphere, הסטארטאפ שמאחורי Cursor, הודיעה עכשיו החברה כי תאחד את כל כלי הפיתוח שלה תחת המיתוג של גרוק (וזה לא אמור להפתיע אתכם). בפוסט שפרסמה SpaceXSI, זרוע ה-AI (סליחה, […] The post פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק appeared fi"
     }
    ]
   },
@@ -268,61 +148,61 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
      "published": "2026-12-02T21:26:00+00:00",
-     "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 376 # Comments: 88"
+     "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 394 # Comments: 90"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Anthropic and OpenAI should release their secret internal models",
      "published": "2026-12-02T20:28:54+00:00",
-     "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 471 # Comments: 306"
+     "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 485 # Comments: 313"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "OpenSSH Post-Quantum Cryptography",
      "published": "2026-12-02T19:42:32+00:00",
-     "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 169 # Comments: 14"
+     "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 173 # Comments: 15"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "What to Make of the NSA Advisory",
      "published": "2026-12-02T19:24:41+00:00",
-     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 480 # Comments: 146"
+     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 497 # Comments: 147"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Zig gets improved float parser/formatter",
      "published": "2026-12-02T18:42:21+00:00",
-     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 152 # Comments: 35"
+     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 156 # Comments: 35"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
      "published": "2026-12-02T18:38:35+00:00",
-     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 166 # Comments: 81"
+     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 170 # Comments: 83"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "The end of freelance web development",
      "published": "2026-12-02T18:00:41+00:00",
-     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 312 # Comments: 278"
+     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 319 # Comments: 289"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "NSA advises immediate transition to post-quantum cryptography",
      "published": "2026-12-02T15:52:27+00:00",
-     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 1529 # Comments: 849"
+     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 1542 # Comments: 851"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Nvidia partners with SpaceX to launch datacenters into space",
      "published": "2026-12-02T15:41:51+00:00",
-     "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 281 # Comments: 820"
+     "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 288 # Comments: 839"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
      "published": "2026-12-02T14:48:05+00:00",
-     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 195 # Comments: 202"
+     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 200 # Comments: 202"
     },
     {
      "ref": "hn_frontpage#10",
