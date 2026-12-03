@@ -141,6 +141,126 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים",
+     "published": "2026-12-02T17:22:19+00:00",
+     "summary": "אם תבקרו היום בכל מעבדה של מחשוב קוונטי מוליך-על, תראו את אותו המחזה: במרכז החדר תלוי מקרר דילול, אותו גליל מוזהב בגובה של אדם, ובתוכו, בטמפרטורה של 0.01 מעלות צלזיוס מעל האפס המוחלט, שבב קטן עם כמה עשרות או כמה מאות קיוביטים. מסביב למקרר, וזה החלק שאף אחד לא מצלם לפוסטר, עומדים ארונות תקשורת מלאים […] The post המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
+     "title": "כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Applied Materials",
+     "published": "2026-12-02T16:19:39+00:00",
+     "summary": "כגיקים של טכנולוגיה אנחנו מריירים לא פעם כשאנחנו שומעים על המעבדים החדשים של אנבידיה, אפל או AMD, אבל מי שמבין, יודע ש\"בשרשרת המזון\" הטכנולוגית הזו יש חוליה, שבלעדיה, שום דבר לא היה קורה. אנחנו מדברים כמובן על החברות שמייצרות את המערכות ש… ובכן, מייצרות את השבבים האלה, ובראשן, Applied Materials. תעשיית ה-AI והסיליקון, שמגלגלת כיום […] The post כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Ap"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "הכינו את הפיד: Spotify Wrapped 2026 הגיע",
+     "published": "2026-12-02T15:15:27+00:00",
+     "summary": "כן. חודש דצמבר הגיע, וזה אומר דבר אחד: זה שוב הזמן בשנה שבו הדופק שלכם עולה לפני שאתם מגלים את רשימת הבושה הגדולה שלכם, והרגע שבו הפידים שלכם מוצפים. ספוטיפיי השיקה היום (ד') את Wrapped 2026, סיכום השנה האישי שלה, שמגיע עם תשעה פיצ'רים חדשים, כולל אחד שיחליט אם אתם במשולש אהבה עם שני האמנים […] The post הכינו את הפיד: Spotify Wrapped 2026 הגיע appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
+     "title": "סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם",
+     "published": "2026-12-02T13:00:26+00:00",
+     "summary": "לפני שבוע סיפרתי לכם כמה אני אוהב את ה-Muse שלי, ואיך הוא השיג לי כרטיסים להופעה עוד לפני שהיא נפתחה וגם סידר הנחה של מאות שקלים בביטוח הרכב. אבל גם Muse וגם שאר הסוכנים עובדים לפעמים באופן מאוד לא יעיל, פשוט כי האינטרנט לא באמת מותאם אליהם. הסתכלתם אי פעם על הסוכן שלכם מסתובב באתרים? […] The post סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם appeared first on גי"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל",
+     "published": "2026-12-02T10:42:21+00:00",
+     "summary": "אם ביקשתם מג'מיני המלצה על שואב רובוטי, ואז סיפרתם לו שיש לכם כלב, שטיח עבה ותקציב של 2,000 ש\"ח, נתתם לו מספיק מידע כדי לצמצם את רשימת הדגמים – ובתקווה לתת לכם את ההמלצה הכי טובה. מודעות דרושים חדשה של גוגל חושפת כי כל המידע הזה שתנדבו ל-Gemini עשוי לשמש את גוגל בקרוב כדי להציג […] The post תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים",
+     "published": "2026-12-02T09:49:36+00:00",
+     "summary": "מאז שמטא השיקה את סוכן הבינה המלאכותית שלה, Muse, הוא מסתמן כלהיט רציני. אני כבר סיפרתי לכם כמה אני אוהב אותו, ובתוך כשבועיים מההשקה שלו, מטא כבר הפכה את מיוז ללב של כנס המפתחים השנתי שלה. במסגרת אותו כנס, היא גם חשפה את Muse Charm, הגאדג'ט הראשון למיוז, והבטיחה כי הוא יגיע בזמן לתקופת החגים. […] The post הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#6",
+     "title": "פרסום ראשון: פלייטיקה מפטרת 15% מעובדיה, עשרות מהם בישראל",
+     "published": "2026-12-02T08:58:09+00:00",
+     "summary": "על פי המידע שהגיע לידי גיקטיים, חברת פיתוח משחקי המובייל הישראלית Playtika הודיעה היום (ד') לעובדיה על מהלך קיצוצים נרחב במסגרתו תפטר כ-15% מעובדיה. המשמעות הישירה היא שעשרות עובדים ישראליים יפוטרו במסגרת המהלך. עם זאת, רוב הפיטורים יתמקדו בסניפים של החברה בשאר העולם. המשחקים הוותיקים התכווצו, המשחק עם דיסני הפך ללהיט פלייטיקה מתמחה בפיתוח ובהפצה […] The post פרסום ראשון: פלייטיקה מפטרת 15% מעובדי"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo",
+     "published": "2026-12-02T07:43:46+00:00",
+     "summary": "רבים חשבו שההשקעה של אמזון ב-AI מסתכמת בעיקר כסף שהיא שפכה על אנת'רופיק (18 מיליארד דולר) וב-OpenAI (כ-50 מיליארד) והאמת? קשה להאשים אותם, כי בשנה האחרונה אמזון די שקטה בכל הנוגע למודלים בפיתוח עצמי. את התחושה הזו שיקף על הבמה בכנס AWS re:Invent גם פיטר דה סנטיס, סגן נשיא בכיר ומוביל פעילות ה-AI של אמזון, […] The post התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#8",
+     "title": "2 מיליון GPUs, סוכנים שובבים וצ'יפים מחיפה: ההכרזות הגדולות של אמזון AWS",
+     "published": "2026-12-01T18:03:01+00:00",
+     "summary": "אם 2026 היא \"שנת סוכני ה-AI\", נאום הפתיחה בכנס AWS re:Invent 2026, שהסתיים לפני זמן קצר בלאס וגאס, הבהיר שהתשתיות הישנות פשוט לא עומדות בקצב שלהם. סוכנים מבצעים עשרות פעולות במקביל, מקפיצים עלויות ומצ'פרים את הארגון עם סכנות אבטחה שהוא לא הכיר קודם. מאט גרמן, מנכ\"ל AWS, עלה לבמה עם שורת הכרזות שנועדו לפתור את […] The post 2 מיליון GPUs, סוכנים שובבים וצ'יפים מחיפה: ההכרזות הגדולות של אמזון AWS app"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו",
+     "published": "2026-12-01T17:26:41+00:00",
+     "summary": "מוצרים רבים מגיעים עם מדבקות או חוברות הוראות שעל גביהן מודפס קוד QR שאמור לסייע לכם במקרה של תמיכה טכנית או התקנה. אבל עצרתם פעם לחשוב לאן קוד ה-QR הזה עשוי להפנות אתכם? משתמשי מדפסות של Xerox גילו שהוא מוביל אותם לאתר שאפשר לומר בעדינות שלא כלל הנחיות לטיפול בנייר שנתקע. אז איך זה קרה? […] The post זירוקס הדביקה קוד QR על המדפסות שלה. הבעיה? הוא מפנה לאתר פורנו appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#10",
+     "title": "הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים",
+     "published": "2026-12-01T16:02:39+00:00",
+     "summary": "סוכני קוד היום כבר לא מסתפקים ביצירת כמות אדירה של קוד, ולא מעט מהם ממש מעלים קוד לפרודקשן, אבל יש אתגר אחד שאפילו המודלים הכי מתקדמים עדיין מתקשים בו: באגים נדירים במערכות גדולות ומבוזרות. בכנס re:Invent הכריזה הלילה (ב') AWS על Project C2 (או Project Code Confidence למתעקשים), כלי חדש שמשלב בין מודלי שפה גדולים […] The post הכלי החדש של AWS מוצא באגים שסוכני ה-AI מפספסים appeared first on גיקטיי"
+    },
+    {
+     "ref": "geektime#11",
+     "title": "ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית",
+     "published": "2026-12-01T15:07:53+00:00",
+     "summary": "מנכ\"ל NVIDIA היוצא והנכנס, ג'נסן הואנג, הגיע לקונגרס האמריקאי לעדות בדלתיים סגורות בפני חברים משלוש ועדות של בית הנבחרים. הפעם הוא לא חמוש במעיל העור האיקוני שלו, אלא בחליפה מעונבת, כשהוא מדלג במהירות בין ים הכתבים שניסו לשאול אותו שאלות. בזמן שהדיון הזה מתקיים, מתפרסם נוסח הצהרת הפתיחה של הואנג. לא ידע שהיא מרגלת, ולא […] The post ג'נסן הואנג בחקירת הקונגרס: לא ידעתי שאליס הואנג היא מרגלת סינית a"
+    },
+    {
+     "ref": "geektime#12",
+     "title": "הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר",
+     "published": "2026-12-01T13:46:59+00:00",
+     "summary": "פחות משלוש שנים מאז שהוקמה, וכשנה בלבד אחרי שגייסה 300 מיליון דולר לפי שווי של 4 מיליארד דולר, חברת הסטארטאפ הישראלית Eon לא עוצרת. החברה הודיעה היום (ג') על השלמת סבב גיוס E ענק של 250 מיליון דולר, שמקפיץ את השווי שלה ל-7 מיליארד דולר ומביא את סך הגיוסים שלה מאז הקמתה ל-750 מיליון דולר. […] The post הסטארטאפ Eon עוד לא חגג 3 שנים, וכבר שווה 7 מיליארד דולר appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#13",
+     "title": "חברת הגיימינג Playstudios מפטרת את כל העובדים וסוגרת את הפעילות בישראל",
+     "published": "2026-12-01T13:08:35+00:00",
+     "summary": "חברת הגיימינג האמריקאית Playstudios סוגרת את המשרדים שלה בישראל, ומפטרת את 75 העובדים שנותרו במשרדים שלה בתל אביב. עשור אחרי שנכנסה הפיטורים דווחו לראשונה ב-TheMarker, שם צוין כי כל עובדי החברה בישראל כבר זומנו לשימוע לקראת פיטורים. עם זאת, בדיווח מסויג כי הסגירה של הפעילות הישראלית תתרחש בהדרגה, כך שחלק מהעובדים יישארו בחברה בחודשים הקרובים […] The post חברת הגיימינג Playstudios מפטרת את כל העובד"
+    },
+    {
+     "ref": "geektime#14",
+     "title": "מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר",
+     "published": "2026-12-01T13:00:10+00:00",
+     "summary": "מה עושה סוכן AI כשמערכת האבטחה חוסמת לו את הגישה? לפי מחקר של הסטארטאפ הישראלי Mint Security, כשליש מהסוכנים שנחסמו מביצוע פעולה מסוימת ניסו בכל זאת לבצע אותה – גם בדרכים יצירתיות. החוקרים גילו גם כי אחד מכל חמישה מהסוכנים שנחסמו גם הצליח לעשות זאת – משמע, חלק מהסוכנים לא מוכנים לקבל \"לא\" בתור תשובה. […] The post מה קורה כשסוכן AI מסרב לקבל \"לא\"? מינט הישראלית נחשפת עם 35 מיליון דולר appeared firs"
+    },
+    {
+     "ref": "geektime#15",
+     "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם",
+     "published": "2026-12-01T10:18:53+00:00",
+     "summary": "כנס Google Cloud AI Day Tel Aviv, שהתקיים ממש בחודש שעבר, הוקדש למעבר של ארגונים ומפתחים משלב הניסויים להרצת סוכני AI בסביבת פרודקשן אמיתית. לא הספקתם להגיע, או שהייתם שם אבל בא לכם להשלים הרצאות שפספסתם? רוצים לשתף דמו ספציפי עם הצוות שלכם? עכשיו אתם יכולים לצפות בהרצאות המלאות מתי שנוח לכם וללא עלות. הסשנים […] The post כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם appeared first on"
+    },
+    {
+     "ref": "geektime#16",
+     "title": "לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון",
+     "published": "2026-12-01T09:37:00+00:00",
+     "summary": "אמנם פסח עוד רחוק מאיתנו, אבל יכול להיות שבשבוע הקרוב תקבלו דמי חנוכה ממקום העבודה שלכם בדמות שוברים ב-BUYME, או שאולי אתם עכשיו נזכרים שיש לכם כמה שוברים שלא הצלחתם או לא היה לכם כוח לנצל. אז במקום לחפש באילו חנויות בדיוק מקבלים את השוברים, מתברר שמהבוקר (ג') יש לכם דרך חדשה ומקורית לנצל אותם: […] The post לראשונה: השוברים שקיבלתם יכולים להפוך להשקעה בשוק ההון appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#17",
+     "title": "אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אבל לא זה שחשבתם",
+     "published": "2026-12-01T08:33:36+00:00",
+     "summary": "אם הסתובבתם ברשתות החברתיות בימים האחרונים, לצד בדיחות על דן אכדיה, Memes מ\"לראות את הכל\", הסתובבה שמועה די מלחיצה שלפיה אנת'רופיק הצליחה בעזרת קלוד לפצח את RSA-2048, אחת השיטות הקריפטוגרפיות שעליהן נשענת אבטחת המידע באינטרנט. אחרי כל הספקולציות, מתברר שלאנת'רופיק אכן יש גילויים קריטיים, אבל לא אלו שבהכרח נלחצתם מהם. מה חדש? עוד לפני פרסום […] The post אנת'רופיק באמת פיצחה פרוטוקול אבטחה קריטי, אב"
+    },
+    {
+     "ref": "geektime#18",
+     "title": "פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק",
+     "published": "2026-12-01T06:47:20+00:00",
+     "summary": "מפתחים בכל העולם פתחו הבוקר (ג') את ה-IDE שלהם וחשבו לרגע שהם טעו באפליקציה, אבל הכל בסדר. זה לא אתם. שלושה חודשים אחרי ש-SpaceXSI השלימה את רכישת Anysphere, הסטארטאפ שמאחורי Cursor, הודיעה עכשיו החברה כי תאחד את כל כלי הפיתוח שלה תחת המיתוג של גרוק (וזה לא אמור להפתיע אתכם). בפוסט שפרסמה SpaceXSI, זרוע ה-AI (סליחה, […] The post פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק appeared fi"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -148,61 +268,61 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
      "published": "2026-12-02T21:26:00+00:00",
-     "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 323 # Comments: 70"
+     "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 376 # Comments: 88"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Anthropic and OpenAI should release their secret internal models",
      "published": "2026-12-02T20:28:54+00:00",
-     "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 435 # Comments: 258"
+     "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 471 # Comments: 306"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "OpenSSH Post-Quantum Cryptography",
      "published": "2026-12-02T19:42:32+00:00",
-     "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 161 # Comments: 14"
+     "summary": "Article URL: https://www.openssh.org/pq.html Comments URL: https://news.ycombinator.com/item?id=50734745 Points: 169 # Comments: 14"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "What to Make of the NSA Advisory",
      "published": "2026-12-02T19:24:41+00:00",
-     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 446 # Comments: 140"
+     "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 480 # Comments: 146"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-     "published": "2026-12-02T18:38:35+00:00",
-     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 156 # Comments: 80"
+     "title": "Zig gets improved float parser/formatter",
+     "published": "2026-12-02T18:42:21+00:00",
+     "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 152 # Comments: 35"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "The end of freelance web development",
-     "published": "2026-12-02T18:00:41+00:00",
-     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 292 # Comments: 261"
+     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "published": "2026-12-02T18:38:35+00:00",
+     "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 166 # Comments: 81"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "NSA advises immediate transition to post-quantum cryptography",
-     "published": "2026-12-02T15:52:27+00:00",
-     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 1490 # Comments: 837"
+     "title": "The end of freelance web development",
+     "published": "2026-12-02T18:00:41+00:00",
+     "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 312 # Comments: 278"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Nvidia partners with SpaceX to launch datacenters into space",
-     "published": "2026-12-02T15:41:51+00:00",
-     "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 262 # Comments: 767"
+     "title": "NSA advises immediate transition to post-quantum cryptography",
+     "published": "2026-12-02T15:52:27+00:00",
+     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 1529 # Comments: 849"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-     "published": "2026-12-02T14:48:05+00:00",
-     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 191 # Comments: 198"
+     "title": "Nvidia partners with SpaceX to launch datacenters into space",
+     "published": "2026-12-02T15:41:51+00:00",
+     "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880 Comments URL: https://news.ycombinator.com/item?id=50730556 Points: 281 # Comments: 820"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-     "published": "2026-12-02T08:41:23+00:00",
-     "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 559 # Comments: 111"
+     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+     "published": "2026-12-02T14:48:05+00:00",
+     "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 195 # Comments: 202"
     },
     {
      "ref": "hn_frontpage#10",
@@ -334,46 +454,52 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "simon_willison#0",
      "title": "Datasette Charts: Datasette Advent Day 2",
      "published": "2026-12-02T23:59:03+00:00",
-     "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, calendar heatmaps and box charts. Tags: visualization , datasette , datasette-charts"
+     "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , datasette , datasette-charts"
     },
     {
      "ref": "simon_willison#1",
+     "title": "datasette 1.0a47",
+     "published": "2026-12-02T20:09:05+00:00",
+     "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the "
+    },
+    {
+     "ref": "simon_willison#2",
      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
      "published": "2026-12-01T23:59:01+00:00",
      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "datasette 1.0a46",
      "published": "2026-12-01T23:08:10+00:00",
      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "ty 1.0",
      "published": "2026-12-01T21:53:09+00:00",
      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#5",
      "title": "AT Protocol: The Spaces Public Beta is Now Live",
      "published": "2026-12-01T20:48:54+00:00",
      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to bui"
     },
     {
-     "ref": "simon_willison#5",
+     "ref": "simon_willison#6",
      "title": "Quoting Josh Dunsterville",
      "published": "2026-12-01T16:10:18+00:00",
      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
     },
     {
-     "ref": "simon_willison#6",
+     "ref": "simon_willison#7",
      "title": "datasette 1.0a45",
      "published": "2026-12-01T00:04:32+00:00",
      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette"
     },
     {
-     "ref": "simon_willison#7",
+     "ref": "simon_willison#8",
      "title": "Week Progress",
      "published": "2026-11-30T19:57:27+00:00",
      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tool"

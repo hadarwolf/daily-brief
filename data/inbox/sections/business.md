@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Gold Holds Gain After Soft US Jobs Data Eases Downward Pressure",
+     "published": "2026-12-03T00:13:25+00:00",
+     "summary": "Gold held a gain as weaker-than-expected US labor data eased some worries about further Federal Reserve interest-rate hikes, ahead of another key jobs report later this week."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Bank of Canada Too Hawkish as Tariffs Hit, RBC’s Lascelles Says",
+     "published": "2026-12-03T00:10:04+00:00",
+     "summary": "The Bank of Canada is raising interest rates “a bit more than they need to” amid signs of weakness in an economy facing US tariffs, RBC Global Asset Management Chief Economist Eric Lascelles said, a week ahead of the central bank’s final rate decision of 2026."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Canadian Banks Report Strong Earnings",
+     "published": "2026-12-03T00:02:44+00:00",
+     "summary": "Canadian banks continue to turn in strong earnings reports. Christine Dobby, Canada finance reporter for Bloomberg News, talks about the sector's outlook at Bay Street Edition Live in Toronto, an exclusive event for Bloomberg.com subscribers. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "China Bond Redemption Drives Fund Losses, Record ETF Outflows",
+     "published": "2026-12-03T00:00:00+00:00",
+     "summary": "A selloff in Chinese corporate bonds has triggered record redemptions at some funds, rattling the wealth management industry."
+    },
+    {
+     "ref": "bloomberg_markets#4",
      "title": "Singapore Swap Rate Gap Will Narrow From Record, Strategists Say",
      "published": "2026-12-03T00:00:00+00:00",
      "summary": "Singapore’s swap rates are poised to rise from a record low relative to their US peers as tighter domestic liquidity and solid credit growth put upward pressure on local borrowing costs, according to strategists."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#5",
      "title": "Who Will Replace Bank of Canada Governor Macklem?",
      "published": "2026-12-02T23:54:30+00:00",
      "summary": "The search to replace Bank of Canada Governor Tiff Macklem has begun. He'll step down when his term ends in June. Erik Hertzberg, our Bank of Canada and fiscal policy reporter, talks about who the leading candidates are at Bay Street Edition Live, an exclusive event for Bloomberg.com subscribers in Toronto. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#6",
      "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
      "published": "2026-12-02T23:36:18+00:00",
      "summary": "Pictet Asset Management says the yield on the 10-year Treasury could “briefly” reach 5.5% next year, surpassing its peak at the height of the October selloff in US government debt."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#7",
      "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
      "published": "2026-12-02T23:09:37+00:00",
      "summary": "Eric Lascelles, chief economist for RBC Wealth Management, says the Bank of Canada may be raising interest rates more than they need to. He speaks to Bloomberg's Christine Dobby at Bay Street Edition Live in Toronto. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#8",
      "title": "Latest Oil Market News and Analysis for Dec. 3",
      "published": "2026-12-02T23:03:31+00:00",
      "summary": "Oil rose for a third day on signs of an escalation in clashes between the US and Iran over the Strait of Hormuz."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#9",
      "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
      "published": "2026-12-02T22:49:34+00:00",
      "summary": "A weekly, midday program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market. Today's guests: NASDAQ CEO Adena Friedman, Prelude Growth Partners Co-Founder & Managing Partner Neda Daneshzadeh, Advent International Managing Partner Tricia Glynn, Bain & Company Co-Head of US Consumer & Retail Investing Vertical Emily Miller, a"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#10",
      "title": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
      "published": "2026-12-02T22:49:22+00:00",
      "summary": "Australia’s corporate regulator fined investment advisory firm Shaw and Partners Ltd. A$2 million ($1.3 million) for repeatedly leaking information about its client deals to the media, issuing the country’s first penalty of its kind."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#11",
      "title": "Why Australia Doesn’t Have US-Style 30-Year Fixed-Rate Mortgages",
      "published": "2026-12-02T22:41:54+00:00",
      "summary": "Australian homeowners with existing mortgages feel the impact of aggressive interest-rate increases more quickly and directly than their counterparts in other wealthy countries where interest rates have also increased sharply."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#12",
      "title": "General Catalyst Chair Ken Chenault on Buffett’s Friendship, Advice and Lessons",
      "published": "2026-12-02T22:38:23+00:00",
      "summary": "Ken Chenault, General Catalyst chair and former American Express CEO, spoke with Bloomberg’s Romaine Bostick about his friendship with legendary investor Warren Buffett, Buffett’s role during the American Express-Costco deal negotiation and the path forward for Berkshire Hathaway. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
-     "title": "Asian Stocks Set for Modest Gains, Crude Oil Rises: Markets Wrap",
+     "ref": "bloomberg_markets#13",
+     "title": "Stocks in Asia Post Modest Gains, Oil Advances: Markets Wrap",
      "published": "2026-12-02T22:03:46+00:00",
-     "summary": "Asian stocks were poised for modest gains after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors. Oil extended its gains."
+     "summary": "Asian stocks saw a modest gain in early trading following a divergent session on Wall Street, where a shift away from chipmakers stalled the rebound in the artificial intelligence trade. Oil climbed."
     },
     {
-     "ref": "bloomberg_markets#10",
-     "title": "Northern Star Assessing New Takeover Bid From Gold Fields",
+     "ref": "bloomberg_markets#14",
+     "title": "Northern Star Shares Climb After Gold Fields Sweetens Offer",
      "published": "2026-12-02T21:58:03+00:00",
-     "summary": "Northern Star Resources Ltd. is assessing a sweetened takeover offer from Gold Fields Ltd., but said the bidder had not recently approached its board for discussions."
+     "summary": "Shares in Australia’s biggest gold miner Northern Star Resources Ltd. rose close to 5% after the company said it was assessing a sweetened cash-and-stock takeover offer from South African rival Gold Fields Ltd."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#15",
      "title": "Buffett Gave Investors ' A Lot of Great Things,' Says Bill Smead",
      "published": "2026-12-02T21:57:30+00:00",
      "summary": "Warren Buffett gained legendary status in his six decades at the helm of the company he built into a sprawling conglomerate, bolstering a more than 6,000,000% gain for shareholders with folksy wisdom, investing insight and self-deprecating humor. His death at 96, just months after handing off control of Berkshire Hathaway Inc., sparked tributes from across the business and political worlds. The re"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#16",
      "title": "Oaktree's Howard Marks Remembers Warren Buffett",
      "published": "2026-12-02T21:45:55+00:00",
      "summary": "Howard Marks, co-chairman and co-founder of Oaktree Capital Management, reflects on the legacy of Warren Buffett. Speaking with Romaine Bostick on \"Bloomberg The Close,\" Marks says Buffett didn't care what happened in the short run and had a patient approach to investing. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#17",
      "title": "Duffy Says More L3Harris Oversight Needed After FAA Outage",
      "published": "2026-12-02T21:39:55+00:00",
      "summary": "Transportation Secretary Sean Duffy told senators that the FAA needs to improve its oversight of contractors such as L3Harris after an equipment failure prompted a nationwide grounding of flights last month. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#14",
-     "title": "Salesforce Slides 13% on Weak Revenue Outlook as AI Disruption Fears Grow | Closing Bell",
-     "published": "2026-12-02T21:28:08+00:00",
-     "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks",
-     "published": "2026-12-02T20:31:03+00:00",
-     "summary": "Virtu Financial Inc. has opted against offloading its agency brokerage arm, Virtu Execution Services, following a sale process conducted by Morgan Stanley, according to people with knowledge of the situation."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "It Takes A Globe To Do An IPO: Grippi",
-     "published": "2026-12-02T20:25:35+00:00",
-     "summary": "Kristy Grippi, head of equity capital markets at Evercore, joins Dani Burger on “Bloomberg Deals.” They discuss the massive IPOs in 2026, the pipeline for 2027, and industrials. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "Iraq’s Khor Mor Gas Field Restart in Limbo After Drone Strike",
      "published": "2026-12-02T16:45:41+00:00",
      "summary": "The timeline for the restart of Iraq’s damaged Khor Mor natural gas field is unclear more than three weeks after drone strikes halted operations."
     },
     {
-     "ref": "bloomberg_markets#18",
+     "ref": "bloomberg_markets#19",
      "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
      "published": "2026-12-02T16:28:07+00:00",
      "summary": "The board of the California Infrastructure and Economic Development Bank voted Wednesday to issue up to roughly $616 million in municipal bonds for a nonprofit organization to buy a chain of substance use treatment facilities."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "Point72, Millennium Defy November Market Ruction With Gains",
-     "published": "2026-12-02T14:14:48+00:00",
-     "summary": "Point72 Asset Management, Millennium Management and Schonfeld Strategic Advisors posted gains last month even as turbulence continued to sweep equity markets with investors rushing to unwind crowded artificial intelligence trades."
     }
    ]
   },
@@ -150,21 +150,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#1",
-     "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-     "published": "2026-12-02T23:05:45+00:00",
-     "summary": "US oil majors prioritise paying down debt and shareholder returns"
-    },
-    {
-     "ref": "ft_home#2",
      "title": "Trump administration blames contractor L3Harris for huge air traffic outage",
      "published": "2026-12-02T22:19:50+00:00",
      "summary": "Transportation secretary excoriated by lawmakers for failing to properly manage modernisation work while seeking extra funding"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#2",
      "title": "Huang vows to ‘keep national security in mind’ after Washington grilling",
      "published": "2026-12-02T21:01:18+00:00",
      "summary": "Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "US Supreme Court appears split on striking down assault weapon bans",
+     "published": "2026-12-02T20:12:36+00:00",
+     "summary": "Justices hear challenges to laws in Connecticut and the Chicago area that ban semi-automatic rifles, including the AR-15"
     },
     {
      "ref": "ft_home#4",
@@ -370,7 +370,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "wsj_markets#1",
-     "title": "Opinion | Warren Buffet Made an Investor of Me",
+     "title": "Opinion | Warren Buffett Made an Investor of Me",
      "published": "2026-12-02T22:16:00+00:00",
      "summary": "He said he would ‘tap dance’ to work, he loved it so much."
     },
@@ -532,9 +532,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2747,
+   "last": 3.2777,
    "prev_close": 3.247,
-   "change_pct": 0.85,
+   "change_pct": 0.95,
    "as_of": "2026-12-03"
   },
   "BRENT": {
@@ -546,9 +546,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 59030.7188,
+   "last": 59127.7188,
    "prev_close": 59621.582,
-   "change_pct": -0.99,
+   "change_pct": -0.83,
    "as_of": "2026-12-03"
   }
  },
