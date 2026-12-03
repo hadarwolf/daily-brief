@@ -1,0 +1,131 @@
+{
+  "section": "business",
+  "date": "2026-12-03",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-03T03:56:40+00:00",
+  "stories": [
+    {
+      "id": "berkshire-after-buffett",
+      "kind": "analysis",
+      "en": {
+        "headline": "Berkshire Hathaway Faces Life Without Buffett",
+        "scroll": "Warren Buffett has died at 96, and successor Greg Abel now has to prove Berkshire Hathaway's $1.2 trillion investment culture can survive without its founder.",
+        "coffee": "Warren Buffett, the \"Oracle of Omaha,\" has died at 96. Over roughly six decades he built Berkshire Hathaway from a failing textile mill into a $1.2 trillion conglomerate, and vice chairman Greg Abel now has to run it while, as the FT put it, \"preserving its distinctive investment culture.\" Buffett's fortune, worth billions, goes to charity, and it's now his adult children's job to disperse it.\n\nWhy it matters: Berkshire isn't a typical public company. It's a holding company that owns dozens of businesses outright — insurance, railroads, utilities — plus a stock portfolio, run for decades largely on one man's capital-allocation judgment, often alongside Charlie Munger. That's a textbook case of key-person risk: value that's hard to separate from one individual's judgment. A TheMarker remembrance noted Buffett avoided excessive leverage and believed in buying businesses \"that even a bad manager couldn't ruin\" — a method that didn't require genius, but is much harder to pass down than money.\n\nWhat to watch: whether Abel keeps Berkshire's discipline on price and leverage, or whether the culture erodes without Buffett personally setting the tone.",
+        "deep": "## Background\n\nWarren Buffett built Berkshire Hathaway from a failing New England textile mill into a $1.2 trillion conglomerate — a single public company that owns entire businesses outright (insurance, railroads, utilities, retail, manufacturing) rather than just holding shares in them. For roughly six decades he ran it alongside Charlie Munger, and WSJ describes the two as having built one of the greatest business partnerships in corporate history, their judgment and temperament complementing each other. Buffett's method was value investing: buying good businesses for less than they're worth and holding them, rather than chasing trends or paying up for speculative growth. As the FT put it, he proved \"you don't need to be a genius to get rich\" — a contrast to Silicon Valley's promise of trillion-dollar moonshots built on speculation rather than accumulation.\n\n## The story\n\nBuffett died at 96. Berkshire Hathaway — now a $1.2 trillion conglomerate — has to work out what comes next under Greg Abel, who, per the FT, \"must chart a path forward... while preserving its distinctive investment culture.\" Buffett's fortune, worth billions, goes to charity, and it now falls to his adult children to disperse it. WSJ reporters who covered him for decades recalled a man who treated journalism, movies, and even grammar (\"discussing movies, journalism and commas\") as fair conversation alongside billion-dollar decisions, and who reportedly said he would \"tap dance\" to work because he loved it that much. A TheMarker remembrance captured his investing temperament bluntly: he refused to chase trends, avoided excessive leverage, and believed in buying a company \"that even a bad manager couldn't ruin\" — a rule that let Berkshire outperform without financial engineering.\n\n## Second-order effects\n\nBuffett's death turns an abstract risk into a live one: key-person risk, the exposure a business carries when its value depends on one irreplaceable individual's judgment rather than on replicable, institutional processes. Berkshire's structure was built to blunt this — operating subsidiaries run themselves day to day, while capital allocation (deciding where the whole company's cash goes next: buybacks, acquisitions, or new stock positions) sat with Buffett alone. Abel inherits that capital-allocation seat without Buffett's six-decade track record behind him, and markets will be watching whether Berkshire keeps commanding the premium investors paid for \"being run by Buffett\" specifically, or whether that premium erodes now that the company is run by its system rather than its founder.\n\nThere's also a philosophical contest playing out in the same week's headlines. While Buffett is being eulogized for compounding wealth patiently over decades, other stories in today's business news describe the opposite instinct: Nuveen's CIO is telling investors to diversify beyond the AI trade, even as AI-related stocks whipsaw on sentiment. Buffett's approach — buying understandable, durable businesses and staying skeptical of leverage and hype — is effectively the control case against which today's more speculative, momentum-driven market gets judged, right as his most prominent voice leaves the debate.\n\nFinally, the charitable disbursement matters beyond sentiment. Moving a large pool of wealth from one estate into philanthropic deployment, now managed by Buffett's children rather than Buffett himself, is itself a governance transition: a shift from one decision-maker's judgment to a family-led process, with everything that implies about speed, risk tolerance, and priorities.\n\n## What to watch next\n\nThe clearest signals will come from what Abel does, not what he says. Early capital-allocation calls — does he keep Berkshire's famous reluctance to overpay or over-lever, or does he loosen it — will tell investors whether the \"distinctive investment culture\" the FT referenced survives its founder. Watch too for how markets price Berkshire shares in the weeks ahead: any sustained discount relative to the value of its underlying businesses would suggest investors are pricing in exactly the key-person risk this transition was designed to avoid. And watch the pace and direction of the charitable disbursements now in the hands of Buffett's children, since where that money goes will be one of the largest philanthropic reallocations in recent memory."
+      },
+      "he": {
+        "headline": "העידן שאחרי באפט: מה צופן העתיד לברקשייר הת'אווי",
+        "scroll": "וורן באפט נפטר בגיל 96, ועכשיו גרג אייבל צריך להוכיח שתרבות ההשקעות של ברקשייר הת'אווי, תאגיד אחזקות (holding company) בשווי 1.2 טריליון דולר, יכולה לשרוד בלעדיו.",
+        "coffee": "וורן באפט, \"האורקל מאומהה\", נפטר בגיל 96. לאורך כשישה עשורים הוא בנה את ברקשייר הת'אווי מטוויית טקסטיל כושלת בניו אינגלנד לתאגיד אחזקות (holding company) בשווי 1.2 טריליון דולר. כעת צריך סגן היו\"ר גרג אייבל להמשיך להוביל את החברה \"ולשמר את תרבות ההשקעות המובחנת שלה\", כתב ה-FT. הונו של באפט, בשווי מיליארדים, ילך לצדקה - וילדיו הבוגרים הם שיצטרכו לחלק אותו.\n\nלמה זה חשוב: ברקשייר אינה חברה טיפוסית - היא תאגיד אחזקות שמחזיק בבעלות מלאה עשרות חברות (ביטוח, מסילות רכבת, חברות שירותים) בנוסף לתיק מניות, ושנוהל במשך שישה עשורים בעיקר על בסיס שיקול הדעת של אדם אחד בנושא הקצאת הון (capital allocation) - לעיתים בשיתוף עם צ'רלי מאנגר. ריכוז כזה של קבלת החלטות הוא דוגמה קלאסית לסיכון אדם מפתח (key-person risk): ערך שקשה להפריד משיקול הדעת של אדם ספציפי. לפי כתבה ב-TheMarker, באפט סלד ממינופים מוגזמים והאמין שצריך לקנות חברה שגם מנהל גרוע לא יצליח להרוס - גישה שלא דרשה גאונות, אבל קשה בהרבה להעביר בתורשה מאשר כסף.\n\nמה לעקוב אחריו: האם אייבל ישמור על המשמעת של ברקשייר מול מינוף ומחיר, או שהתרבות תישחק בלי שבאפט עצמו מכתיב את הטון.",
+        "deep": "## רקע\n\nוורן באפט בנה את ברקשייר הת'אווי מטוויית טקסטיל כושלת בניו אינגלנד לתאגיד אחזקות (holding company) בשווי 1.2 טריליון דולר - חברה ציבורית יחידה שמחזיקה בבעלות מלאה בעשרות עסקים (ביטוח, מסילות רכבת, חברות שירותים, קמעונאות, תעשייה) ולא רק מניות בהם. במשך כשישה עשורים הוא ניהל אותה בשיתוף עם צ'רלי מאנגר, ולדברי ה-WSJ השניים בנו את אחת השותפויות העסקיות הגדולות בתולדות התאגידים, כאשר שיקול הדעת והטמפרמנט של כל אחד מהם השלימו את השני. שיטת העבודה של באפט נקראת השקעת ערך (value investing): לקנות עסקים טובים במחיר נמוך משוויים האמיתי ולהחזיק בהם, במקום לרדוף אחרי טרנדים או לשלם יותר מהנדרש על צמיחה ספקולטיבית. כפי שכתב ה-FT, הוא הוכיח ש\"לא צריך להיות גאון כדי להתעשר\" - בניגוד להבטחה של סיליקון ואלי ל\"ירי לירח\" (moonshots) בשווי טריליוני דולרים, המבוססת על ספקולציה ולא על צבירה הדרגתית.\n\n## הסיפור\n\nבאפט נפטר בגיל 96. על ברקשייר הת'אווי - כיום תאגיד אחזקות בשווי 1.2 טריליון דולר - להבין מה הלאה בהנהגת גרג אייבל, שלדברי ה-FT \"צריך לסלול דרך קדימה... בזמן שהוא משמר את תרבות ההשקעות המובחנת\" של החברה. הונו של באפט, בשווי מיליארדים, ילך לצדקה, ועכשיו זה על ילדיו הבוגרים לחלק אותו. עיתונאי ה-WSJ שסיקרו אותו במשך עשורים תיארו אדם שהתייחס לעיתונות, לקולנוע ואפילו לדקדוק (\"דיונים על סרטים, עיתונות ופסיקים\") כשיחה לגיטימית לצד החלטות של מיליארדי דולרים, ושאמר לפחות לכתב אחד שהיה \"רוקד טאפ\" בדרך לעבודה, כך אהב אותה. כתבה ב-TheMarker תיארה את הטמפרמנט ההשקעתי שלו בפשטות: הוא סלד מרדיפה אחרי טרנדים, נמנע ממינופים מוגזמים, והאמין בקנייה של חברה \"שגם מנהל גרוע לא יצליח להרוס\" - כלל שאפשר לברקשייר להצטיין בלי הנדסה פיננסית.\n\n## אפקטים מסדר שני\n\nמותו של באפט הופך סיכון תאורטי לסיכון חי: סיכון אדם מפתח (key-person risk) - החשיפה שעסק נושא כאשר הערך שלו תלוי בשיקול הדעת של אדם יחיד שאי אפשר להחליף, ולא בתהליכים מוסדיים שניתן לשכפל. המבנה של ברקשייר נבנה כדי לרכך את הסיכון הזה: חברות הבת התפעוליות מתנהלות בעצמן יום-יום, בעוד שהקצאת ההון (capital allocation) - ההחלטה לאן זורם הכסף של כל החברה הלאה: רכישות עצמיות של מניות, רכישות חברות, או השקעות חדשות - הייתה בידיו של באפט בלבד. אייבל יורש את מושב הקצאת ההון הזה בלי רקורד של שישה עשורים לשעון עליו, והשווקים יבדקו אם ברקשייר תמשיך לקבל את הפרמיה שמשקיעים שילמו על \"להיות מנוהלת על ידי באפט\" באופן ספציפי, או שהפרמיה הזו תישחק עכשיו שהחברה מנוהלת על ידי המערכת שלה ולא על ידי המייסד.\n\nיש גם עימות רעיוני שמתרחש באותו שבוע בדיוק בכותרות העסקים. בזמן שבאפט מוערך לאחר מותו על צבירת עושר בסבלנות על פני עשורים, כתבות אחרות בחדשות העסקים של היום מתארות את האינסטינקט ההפוך: מנהלת ההשקעות הראשית של נוביין אומרת למשקיעים לגוון מעבר ל\"עסקת ה-AI\" (the AI trade), בדיוק כשמניות הקשורות ל-AI מתנודדות על פי סנטימנט. הגישה של באפט - לקנות עסקים מובנים וארוכי טווח ולהיות סקפטי כלפי מינוף ו\"היפ\" - היא בפועל מקרה הבוחן שמולו נשפט השוק הספקולטיבי והממונע-מומנטום של היום, ממש כשהקול הבולט ביותר שתמך בגישה הנגדית עוזב את הדיון.\n\nלבסוף, חלוקת הכספים לצדקה חשובה גם מעבר לרגש. מעבר של הון עצום מעיזבון אחד לפעילות פילנתרופית, שמנוהל עכשיו על ידי ילדיו של באפט ולא על ידו, הוא בעצמו מעבר של ממשל תאגידי (governance) - מעבר משיקול דעת של מקבל החלטות אחד לתהליך משפחתי, עם כל המשתמע מכך על קצב, נטילת סיכונים וסדרי עדיפויות.\n\n## מה לעקוב אחריו\n\nהאותות הברורים ביותר יגיעו ממה שאייבל עושה, לא ממה שהוא אומר. החלטות הקצאת הון ראשונות - האם הוא ישמור על הסירוב המפורסם של ברקשייר לשלם יותר מהנדרש או למנף יותר מהנדרש, או שהוא ירפה מהם - יגידו למשקיעים אם \"תרבות ההשקעות המובחנת\" שעליה כתב ה-FT שורדת את מייסדה. כדאי לעקוב גם איך השווקים יתמחרו את מניית ברקשייר בשבועות הקרובים: הנחה מתמשכת ביחס לשווי העסקים שבבסיסה תעיד שמשקיעים מתמחרים בדיוק את סיכון אדם המפתח שהמעבר הזה נועד למנוע. ולבסוף, לעקוב אחרי הכיוון והקצב של חלוקת כספי הצדקה שעכשיו בידי ילדיו של באפט, כיוון שלאן שהכסף הזה יגיע תהיה אחת מההעברות הפילנתרופיות הגדולות בזיכרון הקרוב."
+      },
+      "tags": [
+        "buffett",
+        "berkshire-hathaway",
+        "succession",
+        "key-person-risk"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Investors Must Diversify Beyond AI Trade, Says CIO of Investment Firm Nuveen",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/investors-must-diversify-beyond-ai-trade-nuveen-cio-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Big Take: The Future of Berkshire Hathaway and Buffett’s Billions",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/big-take-the-future-of-berkshire-hathaway-and-buffett-s-billions"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Berkshire Hathaway faces its future without Buffett",
+          "url": "https://www.ft.com/content/5880068c-16af-4db9-959f-0561d4371994?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Warren Buffett versus the world’s mightiest hedge funds",
+          "url": "https://www.ft.com/content/36a10ee0-5642-4fa2-aaf7-1e55fdbf6851"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Buffett proved you don’t need to be a genius to get rich",
+          "url": "https://www.ft.com/content/76bf6c72-af12-4266-b65a-55956c76dc9a?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "The six deals that shaped Buffett’s career",
+          "url": "https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Opinion | Warren Buffett Made an Investor of Me",
+          "url": "https://www.wsj.com/opinion/warren-buffet-made-an-investor-of-me-67d2cfde?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Opinion | Warren Buffett Spread the Wealth",
+          "url": "https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+          "url": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
+          "url": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "\"אף אחד לא לוקח את הכסף לקבר\": פרידה מוורן באפט, המיליארדר האנושי בעולם",
+          "url": "https://www.themarker.com/markets/2026-12-02/ty-article/.premium/000001a2-36d4-d4e3-a3a6-f7ffcd3b0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "פספסתי את באפט אבל למדתי שיעור בהשקעות",
+          "url": "https://www.themarker.com/news/internal-info/2026-12-02/ty-article/.premium/000001a2-3247-d4e3-a3a6-f36f39f50000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4069.99,
+      "prev_close": 3976.6399,
+      "change_pct": 2.35,
+      "as_of": "2026-12-01"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7401.2598,
+      "prev_close": 7404.2002,
+      "change_pct": -0.04,
+      "as_of": "2026-12-02"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.276,
+      "prev_close": 3.247,
+      "change_pct": 0.89,
+      "as_of": "2026-12-03"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 92.76,
+      "prev_close": 94.79,
+      "change_pct": -2.14,
+      "as_of": "2026-12-02"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 59434.2695,
+      "prev_close": 59621.582,
+      "change_pct": -0.31,
+      "as_of": "2026-12-03"
+    }
+  }
+}

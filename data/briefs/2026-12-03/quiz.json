@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "questions": [
+    {
+      "id": "quiz-berkshire-succession",
+      "section": "business",
+      "story_id": "berkshire-after-buffett",
+      "answer_index": 1,
+      "en": {
+        "question": "Warren Buffett died at 96. Who took over to run Berkshire Hathaway in his place?",
+        "options": [
+          "Charlie Munger, Buffett's longtime partner",
+          "Greg Abel, Berkshire's vice chairman",
+          "Howard Buffett, Warren Buffett's son",
+          "Bill Gates, a longtime friend of Buffett"
+        ],
+        "explanation": "Greg Abel, Berkshire's vice chairman, took over running the company and now has to preserve its distinctive investment culture without Buffett."
+      },
+      "he": {
+        "question": "וורן באפט נפטר בגיל 96. מי קיבל על עצמו להוביל את ברקשייר הת'אווי במקומו?",
+        "options": [
+          "צ'רלי מאנגר, השותף רב השנים של באפט",
+          "גרג אייבל, סגן היו\"ר של ברקשייר",
+          "הווארד באפט, בנו של וורן באפט",
+          "ביל גייטס, חבר ותיק של באפט"
+        ],
+        "explanation": "גרג אייבל, סגן היו\"ר של ברקשייר הת'אווי, קיבל על עצמו להוביל את החברה ולשמר את תרבות ההשקעות שלה בלי באפט."
+      }
+    },
+    {
+      "id": "quiz-bennett-joint-list",
+      "section": "israeli_politics",
+      "story_id": "coalition-crisis-bennett-joint-list",
+      "answer_index": 0,
+      "en": {
+        "question": "What red line did Naftali Bennett draw this week that complicated Gadi Eisenkot's attempt to form a government without Netanyahu?",
+        "options": [
+          "His party will not back a government that relies on the Arab Joint List's votes",
+          "He announced he was leaving the change bloc entirely",
+          "He demanded immediate new elections instead of a new coalition",
+          "His party will not back a government that includes any Haredi parties"
+        ],
+        "explanation": "Bennett said his party would not support a coalition that depends on Joint List votes, which increased Eisenkot's need to secure Haredi party support instead."
+      },
+      "he": {
+        "question": "איזה קו אדום הציב נפתלי בנט השבוע, שסיבך את ניסיונו של גדי איזנקוט להרכיב ממשלה בלי נתניהו?",
+        "options": [
+          "שמפלגתו לא תתמוך בממשלה שנשענת על קולות הרשימה המשותפת",
+          "שהוא עוזב את גוש השינוי לחלוטין",
+          "שהוא דורש בחירות חדשות באופן מיידי",
+          "שמפלגתו לא תתמוך בממשלה שכוללת מפלגות חרדיות"
+        ],
+        "explanation": "בנט הודיע שמפלגתו לא תגבה קואליציה שתלויה בקולות המשותפת, מה שהגביר את התלות של מחנה איזנקוט בתמיכת המפלגות החרדיות."
+      }
+    },
+    {
+      "id": "quiz-nvidia-smuggling",
+      "section": "tech",
+      "story_id": "nvidia-chip-smuggling-testimony",
+      "answer_index": 0,
+      "en": {
+        "question": "What key admission did Nvidia CEO Jensen Huang make to Congress this week, after months of denying it?",
+        "options": [
+          "That Nvidia chips had been smuggled into China despite export controls",
+          "That Nvidia sold chips directly to the Chinese military",
+          "That Nvidia would voluntarily halt all chip sales to China",
+          "That Nvidia's export-control compliance program had been shut down"
+        ],
+        "explanation": "Huang acknowledged for the first time that Nvidia chips had reached China through smuggling, reversing his earlier denials of such claims."
+      },
+      "he": {
+        "question": "באיזו הודאה מרכזית הפתיע מנכ\"ל אנבידיה ג'נסן הואנג את הקונגרס השבוע, לאחר חודשים שבהם הכחיש אותה?",
+        "options": [
+          "ששבבי אנבידיה הוברחו לסין חרף בקרות היצוא",
+          "שאנבידיה מכרה שבבים ישירות לצבא הסיני",
+          "שאנבידיה תפסיק מרצון את כל מכירות השבבים לסין",
+          "שתוכנית הציות של אנבידיה לבקרות היצוא בוטלה"
+        ],
+        "explanation": "הואנג הודה לראשונה ששבבי אנבידיה הגיעו לסין בהברחה, בניגוד להכחשות שלו בעבר."
+      }
+    }
+  ]
+}
