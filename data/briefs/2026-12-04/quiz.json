@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-04",
+  "questions": [
+    {
+      "id": "q1",
+      "section": "geopolitics",
+      "story_id": "nvidia-huang-chip-smuggling-hearing",
+      "answer_index": 2,
+      "en": {
+        "question": "What did Nvidia CEO Jensen Huang acknowledge during his Senate hearing this week?",
+        "options": [
+          "That Nvidia would voluntarily stop selling chips to any overseas customers",
+          "That Nvidia had secretly moved its manufacturing to China",
+          "That Nvidia's advanced AI chips had reached China despite US export controls",
+          "That Nvidia's chip designs had been stolen by a Chinese competitor"
+        ],
+        "explanation": "Huang's admission that chips reached China despite the controls was the hearing's most damaging moment, undercutting the credibility of the US export-control regime."
+      },
+      "he": {
+        "question": "מה הודה ג'נסן הואנג, מנכ\"ל אנבידיה, בשימוע שלו בסנאט השבוע?",
+        "options": [
+          "שאנבידיה תפסיק למכור שבבים ללקוחות מעבר לים",
+          "שאנבידיה העבירה בחשאי את הייצור שלה לסין",
+          "ששבבי הבינה המלאכותית המתקדמים של אנבידיה הגיעו לסין חרף בקרות הייצוא האמריקאיות",
+          "שעיצובי השבבים של אנבידיה נגנבו על ידי מתחרה סינית"
+        ],
+        "explanation": "ההודאה של הואנג ששבבים הגיעו לסין חרף בקרות הייצוא הייתה הרגע הפוגע ביותר בשימוע, ופגעה באמינות משטר הפיקוח על היצוא האמריקאי."
+      }
+    },
+    {
+      "id": "q2",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-coalition-crisis",
+      "answer_index": 2,
+      "en": {
+        "question": "What happened inside Naftali Bennett's Yachad party after he said it would not back a government relying on Joint List votes?",
+        "options": [
+          "The party merged with Yesh Atid",
+          "Bennett resigned from the Knesset altogether",
+          "Six of his own lawmakers announced they would keep negotiating with Eisenkot independently, with or without him",
+          "The entire faction fully backed Bennett's position"
+        ],
+        "explanation": "Six Yachad lawmakers broke from Bennett's line and kept negotiating with Eisenkot on their own, putting Bennett's standing inside the change bloc at risk."
+      },
+      "he": {
+        "question": "מה קרה בתוך מפלגת ביחד של נפתלי בנט אחרי שהודיע שלא יתמוך בממשלה שתישען על קולות הרשימה המשותפת?",
+        "options": [
+          "המפלגה התמזגה עם יש עתיד",
+          "בנט התפטר לחלוטין מהכנסת",
+          "שישה מחברי הכנסת שלו הודיעו שימשיכו לנהל משא ומתן עצמאי עם איזנקוט, עם או בלי בנט",
+          "כל סיעת המפלגה גיבתה את עמדתו של בנט באופן מלא"
+        ],
+        "explanation": "שישה מחברי הכנסת של ביחד פרשו בפועל מהקו של בנט והחליטו להמשיך במשא ומתן עם איזנקוט בעצמם, מה שסיכן את מעמדו של בנט בתוך גוש השינוי."
+      }
+    },
+    {
+      "id": "q3",
+      "section": "tech",
+      "story_id": "post-quantum-crypto-crunch",
+      "answer_index": 0,
+      "en": {
+        "question": "What did the NSA and a coalition of eight major tech companies, including Amazon, Apple, Google and Microsoft, urge organizations to do this week?",
+        "options": [
+          "Immediately begin migrating to post-quantum (quantum-resistant) encryption",
+          "Switch exclusively to blockchain-based security systems",
+          "Stop using encryption on sensitive data until new laws are passed",
+          "Delay all software updates until quantum computers are proven safe"
+        ],
+        "explanation": "Both the NSA and the eight-company coalition called for an urgent, immediate shift to post-quantum cryptography to guard against future quantum-computing attacks, even though the exact trigger stayed undisclosed."
+      },
+      "he": {
+        "question": "למה קראו ה-NSA וקואליציה של שמונה חברות טכנולוגיה גדולות, בהן אמזון, אפל, גוגל ומיקרוסופט, השבוע?",
+        "options": [
+          "למעבר מיידי להצפנה עמידה למחשוב קוונטי (פוסט-קוונטית)",
+          "לעבור באופן בלעדי למערכות אבטחה מבוססות בלוקצ'יין",
+          "להפסיק להשתמש בהצפנה על מידע רגיש עד לחקיקה חדשה",
+          "לעכב את כל עדכוני התוכנה עד שיוכח שמחשבים קוונטיים בטוחים"
+        ],
+        "explanation": "גם ה-NSA וגם הקואליציה של שמונה החברות קראו למעבר דחוף ומיידי להצפנה פוסט-קוונטית כהגנה מפני התקפות קוונטיות עתידיות, גם אם הטריגר המדויק לכך לא התפרסם."
+      }
+    }
+  ]
+}

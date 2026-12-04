@@ -1,0 +1,131 @@
+{
+  "section": "learn",
+  "date": "2026-12-04",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-04T03:57:31+00:00",
+  "stories": [
+    {
+      "id": "word-covenant",
+      "kind": "word",
+      "en": {
+        "headline": "Covenant (תנאי מגן בחוזה חוב)",
+        "scroll": "A covenant is a binding condition in a loan or bond agreement that restricts what the borrower can do until the debt is repaid.",
+        "coffee": "A covenant is a condition baked into a loan or bond contract that restricts what the borrower can do, or requires it to maintain a specific financial ratio, for as long as the debt is outstanding. Lenders add covenants to catch trouble early, before a full default: breaching one can let the lender demand immediate repayment even if every interest payment has been made on time. Example: 'The loan's covenant required the company to keep its debt-to-EBITDA ratio under 4x, so the board shelved the acquisition to stay compliant.'",
+        "deep": "Covenants show up whenever one party lends money and wants more comfort than a repayment date alone provides. They split into two broad types. Negative covenants forbid actions outright, such as taking on additional debt, paying dividends, or selling key assets without the lender's consent. Affirmative (or maintenance) covenants require the borrower to keep doing something, like maintaining insurance, submitting audited financials, or holding a minimum interest-coverage ratio.\n\nA common confusion: a covenant breach is not automatically a missed payment. A company can be current on every dollar owed and still be in technical default because a ratio drifted past the line, which gives the lender leverage to renegotiate terms or demand repayment.\n\nMore examples: 'Investors worried the startup's loan covenants were too tight for a cash-burning business.' 'Covenant-lite loans, common in the 2021 buyout boom, dropped most maintenance tests entirely.'\n\nIn Hebrew, the term is קובננט, or more descriptively תנאי מגן בהסכם חוב."
+      },
+      "he": {
+        "headline": "תנאי מגן בחוזה חוב (Covenant)",
+        "scroll": "קובננט הוא תנאי מחייב בהסכם הלוואה או אג\"ח שמגביל את הלווה או מחייב אותו לשמור על יחס פיננסי מסוים כל עוד החוב לא נפרע.",
+        "coffee": "קובננט (Covenant) הוא סעיף בהסכם הלוואה או אג\"ח שמגביל מה שהלווה יכול לעשות, או מחייב אותו לשמור על יחס פיננסי מוגדר, כל עוד החוב עדיין לא נפרע במלואו. מלווים מוסיפים קובננטים כדי לתפוס בעיות מוקדם, לפני חדלות פירעון מלאה: הפרה של קובננט מאפשרת למלווה לדרוש פירעון מיידי, גם אם כל תשלומי הריבית שולמו בזמן. לדוגמה: 'הקובננט בהלוואה חייב את החברה לשמור על יחס חוב-ל-EBITDA מתחת ל-4, כך שההנהלה דחתה את העסקה כדי להישאר בתנאים.'",
+        "deep": "קובננטים מופיעים כל אימת שגוף מלווה כסף ורוצה הגנה שמעבר לתאריך פירעון בלבד. הם מתחלקים לשני סוגים עיקריים. קובננטים שליליים (negative covenants) אוסרים פעולות לחלוטין, כמו לקיחת חוב נוסף, חילוק דיבידנד או מכירת נכסים מרכזיים בלי הסכמת המלווה. קובננטים חיוביים, או קובננטי שמירה (maintenance covenants), מחייבים את הלווה להמשיך לעמוד בדרישה מסוימת, כמו שמירה על ביטוח, הגשת דוחות כספיים מבוקרים, או שמירה על יחס כיסוי ריבית מינימלי.\n\nבלבול נפוץ: הפרת קובננט אינה בהכרח פיגור בתשלום. חברה יכולה להיות מסודרת בכל תשלום ועדיין להימצא בהפרה טכנית כי יחס פיננסי חרג מהסף שנקבע, מה שנותן למלווה כוח מיקוח לדרוש תנאים חדשים או פירעון מיידי.\n\nעוד דוגמאות: 'המשקיעים חששו שהקובננטים בהלוואת הסטארט-אפ נוקשים מדי לעסק ששורף מזומן.' 'הלוואות Covenant-lite, שהיו נפוצות בגל הרכישות הממונפות ב-2021, ביטלו את רוב קובננטי השמירה.'\n\nבאנגלית המונח הוא Covenant."
+      },
+      "tags": [
+        "business-english",
+        "finance",
+        "debt",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-asset-light",
+      "kind": "word",
+      "en": {
+        "headline": "Asset-light (מודל עסקי קל-נכסים)",
+        "scroll": "An asset-light business grows revenue without owning the expensive physical assets - factories, fleets, real estate - that the activity traditionally required.",
+        "coffee": "An asset-light model means a company captures the economics of an industry - bookings, deliveries, rides - without owning the capital-heavy equipment that industry traditionally needed. Instead it partners with, or simply coordinates, the owners of that equipment. Example: 'Airbnb runs an asset-light model: it books hotel-level revenue without owning a single room.'",
+        "deep": "Asset-light sits opposite asset-heavy, where a company owns the factories, vehicles, or real estate it operates. The appeal is capital efficiency: an asset-light company can scale revenue quickly because it isn't raising debt or equity to buy trucks, hotels, or servers every time it grows. Uber does not own cars; Airbnb does not own real estate; many software companies rent their infrastructure from cloud providers rather than building data centers.\n\nThe common confusion is treating 'asset-light' as synonymous with 'low cost' or 'low risk.' It isn't. Asset-light companies still carry real costs and risks - typically shifted onto a network of partners, drivers, or hosts, plus the technology and marketing spend needed to coordinate them. They also tend to earn lower margins per transaction than an owner would, in exchange for not tying up capital.\n\nMore examples: 'The chain switched to an asset-light franchise model, collecting royalties instead of owning every store.' 'Investors reward asset-light SaaS businesses with higher valuation multiples than capital-intensive manufacturers.'\n\nIn Hebrew, this is a מודל עסקי קל-נכסים."
+      },
+      "he": {
+        "headline": "מודל עסקי קל-נכסים (Asset-light)",
+        "scroll": "עסק קל-נכסים מגדיל הכנסות בלי לבעלות על הנכסים הפיזיים היקרים - מפעלים, צי רכבים, נדל\"ן - שהפעילות דרשה באופן מסורתי.",
+        "coffee": "מודל קל-נכסים (Asset-light) הוא מודל עסקי שבו חברה לוכדת את הכלכלה של תעשייה - הזמנות, משלוחים, נסיעות - בלי לבעלות על הציוד הכבד שהתעשייה דרשה באופן מסורתי. במקום זאת היא משתפת פעולה עם בעלי הציוד, או פשוט מתאמת ביניהם. לדוגמה: 'Airbnb מפעילה מודל קל-נכסים: היא גוזרת הכנסות בגובה של רשת מלונות בלי לבעלות על חדר אחד.'",
+        "deep": "מודל קל-נכסים עומד בניגוד למודל כבד-נכסים, שבו חברה בעלת המפעלים, הרכבים או הנדל\"ן שעליהם היא מפעילה את העסק. היתרון הוא יעילות הונית: חברה קלת-נכסים יכולה להגדיל הכנסות במהירות כי היא לא צריכה לגייס חוב או הון כדי לקנות משאיות, מלונות או שרתים בכל פעם שהיא גדלה. Uber לא בעלת מכוניות, Airbnb לא בעלת נדל\"ן, וחברות תוכנה רבות שוכרות תשתית מענקיות הענן במקום לבנות מרכזי נתונים.\n\nבלבול נפוץ הוא לחשוב ש'קל-נכסים' שווה ל'זול' או 'בסיכון נמוך'. זה לא נכון. לחברות קלות-נכסים יש עלויות וסיכונים אמיתיים - בדרך כלל מועברים לרשת של שותפים, נהגים או מארחים, בתוספת ההוצאה הטכנולוגית והשיווקית הדרושה לתאם ביניהם. הן גם נוטות להרוויח שולי רווח נמוכים יותר לעסקה בודדת מבעל הנכס עצמו, בתמורה לכך שהן לא נועלות הון.\n\nעוד דוגמאות: 'הרשת עברה למודל זכיינות קל-נכסים, וגוזרת תמלוגים במקום לבעלות על כל חנות.' 'משקיעים מתגמלים חברות SaaS קלות-נכסים במכפילי שווי גבוהים יותר מיצרניות עתירות הון.'\n\nבעברית המונח המקובל הוא מודל עסקי קל-נכסים."
+      },
+      "tags": [
+        "business-english",
+        "tech",
+        "business-models",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-too-big-to-fail",
+      "kind": "word",
+      "en": {
+        "headline": "Too big to fail (גדול מכדי להיכשל)",
+        "scroll": "A firm is 'too big to fail' when its collapse would be so damaging to the wider economy that governments feel compelled to rescue it rather than let it go bankrupt.",
+        "coffee": "The phrase describes institutions - usually large banks - so deeply tied into the financial system that their failure would trigger a cascade of losses across other firms, markets, and ordinary depositors. Because governments fear that chain reaction, they often step in with bailouts, even though doing so lets the firm's managers avoid the full consequences of their own risk-taking. Example: 'Regulators argued the bank was too big to fail, which is exactly why they pushed for tougher capital requirements afterward.'",
+        "deep": "The phrase entered everyday use during the 2008 financial crisis, when the U.S. government rescued AIG, Citigroup, and other giants rather than risk a wider collapse, while letting the smaller Lehman Brothers go bankrupt. The underlying worry is systemic risk: in a tightly connected financial system, one firm's default can force others to sell assets, freeze lending, or fail in turn.\n\nA common confusion is thinking 'too big to fail' is only about size. Interconnectedness matters just as much - a mid-sized firm that clears trades for hundreds of others, or a bank that is the main lender in a small country, can be systemically important without being the largest player around.\n\nThe phrase also carries a built-in criticism: if a firm knows it will be rescued, it has less reason to manage risk carefully, a problem economists call moral hazard. That's why post-2008 reforms (higher capital requirements, stress tests, 'living wills' for how to unwind a failing bank) target exactly this category of institution.\n\nMore examples: 'Critics say government guarantees quietly make some tech platforms too big to fail as well.' 'The report listed eight banks as too big to fail globally.'\n\nIn Hebrew: גדול מכדי להיכשל."
+      },
+      "he": {
+        "headline": "גדול מכדי להיכשל (Too big to fail)",
+        "scroll": "חברה היא 'גדולה מכדי להיכשל' כאשר קריסתה תפגע כך בכלכלה הרחבה שממשלות ירגישו מחויבות לחלץ אותה ולא לאפשר לה לפשוט רגל.",
+        "coffee": "הביטוי מתאר מוסדות - בדרך כלל בנקים גדולים - שקשורים כך עמוק למערכת הפיננסית שקריסתם תייצר אפקט שרשרת של הפסדים בחברות, בשווקים ואצל מפקידים רגילים. מכיוון שממשלות חוששות מתגובת השרשרת הזו, הן נוטות להיכנס עם חילוץ כספי, גם אם זה מאפשר למנהלי החברה להימנע מההשלכות המלאות של לקיחת הסיכונים שלהם. לדוגמה: 'הרגולטורים טענו שהבנק גדול מכדי להיכשל, וזו הסיבה המדויקת שבגינה הם דרשו לאחר מכן דרישות הון מחמירות יותר.'",
+        "deep": "הביטוי נכנס לשימוש יומיומי במשבר הפיננסי של 2008, אז ממשלת ארצות הברית חילצה את AIG, סיטיגרופ וענקיות אחרות במקום לקחת סיכון של קריסה רחבה יותר, בזמן שאפשרה לבנק הקטן יותר Lehman Brothers לפשוט רגל. החשש שמתחת לכל זה הוא סיכון מערכתי: במערכת פיננסית מקושרת היטב, חדלות פירעון של חברה אחת יכולה לאלץ אחרות למכור נכסים, להקפיא הלוואות, או לקרוס בעצמן.\n\nבלבול נפוץ הוא לחשוב ש'גדול מכדי להיכשל' נוגע רק לגודל. מידת הקישוריות חשובה בדיוק באותה מידה - חברה בגודל בינוני שמסלקת עסקאות למאות גופים אחרים, או בנק שהוא המלווה המרכזי במדינה קטנה, יכולים להיות חשובים מערכתית בלי להיות השחקנים הגדולים ביותר בסביבה.\n\nלביטוי יש גם ביקורת מובנית: אם חברה יודעת שתיחלץ, יש לה פחות סיבה לנהל סיכונים בזהירות - בעיה שכלכלנים מכנים סיכון מוסרי (moral hazard). זו הסיבה שהרפורמות שאחרי 2008 (דרישות הון גבוהות יותר, מבחני קיצון, 'צוואות חיים' לפירוק מסודר של בנק כושל) מכוונות בדיוק לקטגוריית המוסדות הזו.\n\nעוד דוגמאות: 'מבקרים אומרים שערבויות ממשלתיות שקטות הופכות גם כמה פלטפורמות טכנולוגיה לגדולות מכדי להיכשל.' 'הדוח מנה שמונה בנקים כגדולים מכדי להיכשל בעולם.'\n\nבאנגלית: Too big to fail."
+      },
+      "tags": [
+        "business-english",
+        "finance",
+        "banking",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why some products get more valuable as more people use them",
+        "scroll": "A network effect is when a product becomes more valuable to every user simply because more people are already using it, which is why dominant platforms are so hard to dislodge.",
+        "coffee": "Most products follow normal economics: the more units a company sells, the more it has to work to find the next buyer. A product with network effects breaks that rule. Each new user makes the product better for everyone already on it, not just for themselves. A phone network with one subscriber is useless; with a million subscribers, every one of those million can call every other one. The same logic drives messaging apps, marketplaces, operating systems, and social networks.\n\nNetwork effects explain why a slightly worse product can beat a better one if it gets more users first, and why challengers to WhatsApp or LinkedIn need something more than a better interface - they need a reason for an entire friend group, or industry, to switch at once.",
+        "deep": "## The idea\nA network effect exists when the value of a product to one user rises as more people use it. Economists distinguish it from economies of scale, which lower a seller's costs as output rises; network effects raise a buyer's value as the user base rises, independent of cost.\n\n## Direct vs indirect\nA direct network effect means users benefit from more users of the same type - a phone network, or a messaging app where every added contact makes the app more useful to everyone already on it. An indirect (or two-sided) network effect connects two different groups: a ride-hailing app gets better for riders as more drivers join, and better for drivers as more riders join, even though riders don't interact with each other directly.\n\n## Worked example\nSuppose a food-delivery app has 1,000 restaurants and 10,000 customers in a city. A new restaurant joining gets access to all 10,000 potential customers at once - far better than opening a lone website and finding customers one by one. A new customer, in turn, gets to choose from 1,000 restaurants instead of needing to check each one's own app. As both sides grow, the app becomes meaningfully more useful to the next restaurant and the next customer than it was to the first ones, which is why delivery apps fight hard, often at a loss, to win the most restaurants and customers in a city before a rival does: once one app has a clear lead, both sides have less reason to try a smaller competitor.\n\n## Why it matters for strategy\nNetwork effects create a form of economic moat: a challenger can't just match the product, it has to convince an entire connected group to move together, which is costly and hard to coordinate. This is also why network-effect businesses often give away access cheaply or at a loss early on - the value of the eventual network is worth more than near-term revenue.\n\n## The limit\nNetwork effects aren't unlimited. A group chat with 5 friends is easy to coordinate; a platform can also become too crowded, noisy, or spam-filled, which is a negative network effect - more users making the product worse, not better."
+      },
+      "he": {
+        "headline": "אפקט רשת: למה מוצרים מסוימים נהיים שווים יותר כשיותר אנשים משתמשים בהם",
+        "scroll": "אפקט רשת (network effect) הוא מצב שבו מוצר נהיה שווה יותר לכל משתמש רק בגלל שיותר אנשים כבר משתמשים בו, וזו הסיבה שפלטפורמות דומינטיות כך קשה להדיח.",
+        "coffee": "רוב המוצרים מתנהגים לפי כלכלה רגילה: ככל שחברה מוכרת יותר יחידות, היא צריכה לעבוד קשה יותר כדי למצוא את הקונה הבא. מוצר עם אפקט רשת שובר את הכלל הזה. כל משתמש חדש משפר את המוצר לכולם שכבר נמצאים בו, לא רק לעצמו. רשת טלפונים עם מנוי אחד חסרת תועלת; עם מיליון מנויים, כל אחד מהמיליון יכול להתקשר לכל אחד אחר. ההיגיון הזה מניע אפליקציות מסרים, מרקטפלייסים, מערכות הפעלה ורשתות חברתיות.\n\nאפקט הרשת מסביר למה מוצר קצת יותר גרוע יכול לנצח מוצר טוב יותר אם הוא משיג יותר משתמשים קודם, ולמה מתחרים ל-WhatsApp או ל-LinkedIn צריכים יותר מממשק טוב יותר - הם צריכים סיבה שתגרום לכל קבוצת חברים, או לכל תעשייה, לעבור בבת אחת.",
+        "deep": "## הרעיון\nאפקט רשת קיים כאשר השווי של מוצר למשתמש אחד עולה ככל שיותר אנשים משתמשים בו. כלכלנים מבחינים בינו לבין חסכון לגודל (economies of scale), שמוריד את עלויות המוכר ככל שהתפוקה עולה; אפקט רשת מעלה את השווי של הקונה ככל שבסיס המשתמשים גדל, בלי קשר לעלות.\n\n## ישיר לעומת עקיף\nאפקט רשת ישיר פירושו שמשתמשים מרוויחים מיותר משתמשים מהסוג שלהם עצמם - רשת טלפונים, או אפליקציית מסרים שבה כל איש קשר נוסף משפר את האפליקציה לכולם שכבר נמצאים בה. אפקט רשת עקיף (או דו-צדי) מקשר בין שתי קבוצות שונות: אפליקציית הזמנת נסיעות נהיית טובה יותר לנוסעים כשיותר נהגים מצטרפים, וטובה יותר לנהגים כשיותר נוסעים מצטרפים, אף על פי שהנוסעים לא מתקשרים ישירות אחד עם השני.\n\n## דוגמה מספרית\nנניח שלאפליקציית משלוחי אוכל יש 1,000 מסעדות ו-10,000 לקוחות בעיר. מסעדה חדשה שמצטרפת מקבלת גישה ל-10,000 הלקוחות הפוטנציאליים בבת אחת - הרבה יותר טוב מלפתוח אתר בודד ולמצוא לקוחות אחד אחד. לקוח חדש, בתורו, מקבל לבחור מבין 1,000 מסעדות במקום לבדוק את האפליקציה של כל אחת בנפרד. ככל ששני הצדדים גדלים, האפליקציה נהיית שימושית יותר עבור המסעדה והלקוח הבאים מכפי שהייתה לראשונים, וזו הסיבה שאפליקציות משלוחים נלחמות בחירוף נפש, לעיתים בהפסד, לזכות במספר הגדול ביותר של מסעדות ולקוחות בעיר לפני שמתחרה יעשה זאת: ברגע שלאפליקציה אחת יש יתרון ברור, לשני הצדדים יש פחות סיבה לנסות מתחרה קטן יותר.\n\n## למה זה חשוב לאסטרטגיה\nאפקט רשת יוצר סוג של חפיר כלכלי (economic moat): מתחרה לא יכול רק להשתוות למוצר, הוא צריך לשכנע קבוצה שלמה ומקושרת לעבור יחד, מה שעולה הרבה ומסובך לתיאום. זו גם הסיבה שעסקים מבוססי-אפקט-רשת מחלקים גישה בזול או בהפסד בשלב מוקדם - שווי הרשת העתידית גבוה יותר מהכנסה קרובה.\n\n## הגבול של התופעה\nאפקט הרשת אינו חסר גבול. קבוצת וואטסאפ עם 5 חברים קלה לתיאום; פלטפורמה יכולה גם להיהפך לצפופה, רועשת או מוצפת בספאם, וזה אפקט רשת שלילי - יותר משתמשים שהופכים את המוצר לגרוע יותר, לא טוב יותר."
+      },
+      "tags": [
+        "economics",
+        "tech",
+        "strategy",
+        "concept"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-transit-of-venus",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1639: Two amateur astronomers become the only people on Earth to see a transit of Venus",
+        "scroll": "In 1639, Jeremiah Horrocks and his friend William Crabtree made the first recorded observation of a transit of Venus, confirming a prediction Horrocks had made himself after correcting the planetary tables of his day.",
+        "coffee": "On December 4, 1639 (by the calendar used in England at the time), astronomer Jeremiah Horrocks and his friend William Crabtree watched a tiny black dot - the planet Venus - cross the face of the Sun. As far as anyone knows, they were the only two people in the world to see it, because Horrocks was effectively the only person who had predicted it would happen at all: the standard astronomical tables of the day missed the event entirely, and Horrocks only caught it by refining Johannes Kepler's calculations himself.\n\nIt mattered because it showed planetary motion could be predicted precisely enough to forecast a rare, specific event years in advance, and because transits of Venus later became the key tool astronomers used to measure the actual distance from the Earth to the Sun. Worth noting: Horrocks died the following year at about 22, having also been the first to show that the Moon's orbit is elliptical.",
+        "deep": "## The event\nOn what was December 4, 1639 in the Julian calendar then used in England, the 20-year-old astronomer Jeremiah Horrocks observed Venus cross the Sun's disk from his home near Preston, in northern England. He had arranged for his friend William Crabtree, in Manchester, to watch at the same time. The two of them are the only people known to have witnessed the event.\n\n## Why they were the only ones\nTransits of Venus are rare - they come in pairs roughly eight years apart, separated by gaps of over a century. The standard astronomical tables of the day, built on earlier calculations, predicted no transit would occur that year. Horrocks, working from Kepler's laws of planetary motion, recalculated Venus's orbit himself and concluded the official tables were wrong: a transit was coming, and he worked out roughly when. That is what let him and Crabtree be ready with simple projection devices to view the Sun's image safely.\n\n## Why it mattered\nThe observation was a striking proof that planetary motion followed mathematical laws precise enough to predict a brief, specific, rare event years ahead of time - a vindication of the still-new Keplerian model of the solar system over older systems. Later generations of astronomers, starting with Edmond Halley, realized that observing a transit of Venus from multiple points on Earth, and timing it precisely, could be used to calculate the actual distance between the Earth and the Sun - the scale of the solar system. Expeditions to observe the 1761, 1769, 1874 and 1882 transits became some of the largest international scientific collaborations of their eras.\n\n## The footnote\nHorrocks died suddenly in January 1641, probably around age 22, before his observations and calculations were published. He had also been the first person to argue correctly that the Moon travels around Earth in an elliptical, not circular, orbit, and had speculated about mutual gravitational effects between Jupiter and Saturn - ideas well ahead of their time, cut short by an extraordinarily short life."
+      },
+      "he": {
+        "headline": "1639: שני חוקרי חובב הופכים לאנשים היחידים בעולם שראו מעבר של ונוס",
+        "scroll": "ב-1639 ירמיה הורוקס וחברו וויליאם קראבטרי ביצעו את התיעוד הראשון אי פעם של מעבר ונוס מול השמש, ואישרו תחזית שהורוקס עצמו חישב מחדש בעזרת תיקון לטבלאות כוכבי הלכת של זמנו.",
+        "coffee": "ב-4 בדצמבר 1639 (לפי הלוח שהיה בשימוש אז באנגליה), האסטרונום ירמיה הורוקס וחברו וויליאם קראבטרי צפו בנקודה שחורה קטנה - כוכב הלכת ונוס - חוצה את פני השמש. ככל הידוע, הם היו שני האנשים היחידים בעולם שראו את התופעה, כי הורוקס היה למעשה האדם היחיד שחיזה שהיא תתרחש בכלל: הטבלאות האסטרונומיות הסטנדרטיות של התקופה פספסו את האירוע כליל, והורוקס תפס אותו רק בכך שחידד בעצמו את חישובי יוהנס קפלר.\n\nזה היה חשוב כי זה הראה שתנועת כוכבי הלכת אפשר לחשב בדיוק שמאפשר לחזות אירוע נדיר ומסוים שנים מראש, ומכיוון שמעברי ונוס הפכו מאוחר יותר לכלי המרכזי שבו השתמשו אסטרונומים כדי למדוד את המרחק האמיתי בין כדור הארץ לשמש. שימו לב: הורוקס מת בשנה שלאחר מכן בגיל כ-22, לאחר שהיה גם הראשון שהראה שמסלול הירח אליפטי.",
+        "deep": "## האירוע\nבתאריך שהיה 4 בדצמבר 1639 בלוח היוליאני שהיה בשימוש אז באנגליה, האסטרונום בן ה-20 ירמיה הורוקס צפה בונוס חוצה את דיסקת השמש מביתו הקרוב ל-Preston שבצפון אנגליה. הוא תיאם עם חברו וויליאם קראבטרי, שישב במנצ'סטר, לצפות באותו הזמן המדויק. שני אלה הם האנשים הידועים היחידים שראו את האירוע.\n\n## למה הם היו היחידים\nמעברי ונוס הם נדירים - הם מגיעים בזוגות במרווח של כשמונה שנים, מופרדים בפערים של יותר ממאה שנה. הטבלאות האסטרונומיות הסטנדרטיות של התקופה, שהתבססו על חישובים קודמים, חזו שלא יתרחש מעבר באותה שנה. הורוקס, שעבד על בסיס חוקי התנועה הפלנטרית של קפלר, חישב מחדש בעצמו את מסלול ונוס והגיע למסקנה שהטבלאות הרשמיות שגויות: מעבר בדרך, והוא חישב בקירוב מתי. זה מה שאפשר לו ולקראבטרי להיות מוכנים עם מכשירי הטלה פשוטים כדי לצפות בתמונת השמש בבטחה.\n\n## למה זה היה חשוב\nהתצפית הייתה הוכחה מרשימה לכך שתנועת כוכבי הלכת פועלת לפי חוקים מתמטיים מדויקים מספיק כדי לחזות אירוע קצר, מסוים ונדיר שנים מראש - אישוש למודל הקפלריאני, שהיה אז עדיין חדש, של המערכת השמשית, לעומת מודלים ישנים יותר. דורות מאוחרים יותר של אסטרונומים, בהובלת אדמונד האלי, הבינו שתצפית במעבר ונוס ממספר נקודות על כדור הארץ, ותזמון מדויק שלה, יכולה לשמש לחישוב המרחק האמיתי בין כדור הארץ לשמש - קנה המידה של המערכת השמשית. משלחות לצפייה במעברי 1761, 1769, 1874 ו-1882 הפכו לאחד משיתופי הפעולה המדעיים הבינלאומיים הגדולים בעידניהם.\n\n## הערת שוליים\nהורוקס מת באופן פתאומי בינואר 1641, כנראה בגיל כ-22, לפני שהתצפיות והחישובים שלו פורסמו. הוא היה גם האדם הראשון שטען בצדק שהירח נע סביב כדור הארץ במסלול אליפטי ולא עגול, והעלה השערות על השפעות גרביטציוניות הדדיות בין יופיטר לשבתאי - רעיונות שהיו מקדימים את זמנם בהרבה, שנקטעו על ידי חיים קצרים ביוצאים מן הכלל."
+      },
+      "tags": [
+        "science",
+        "astronomy",
+        "history",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1639: Jeremiah Horrocks and William Crabtree made the first successful observation  of a transit of Venus (example pictured) from Earth.",
+          "url": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
+        }
+      ]
+    }
+  ]
+}

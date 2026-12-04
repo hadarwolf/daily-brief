@@ -1,0 +1,121 @@
+{
+  "section": "business",
+  "date": "2026-12-04",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-04T03:57:31+00:00",
+  "stories": [
+    {
+      "id": "ai-trade-correlation-shock",
+      "kind": "analysis",
+      "en": {
+        "headline": "Nvidia's Testimony and OpenAI's Miss Expose How Correlated the AI Trade Has Become",
+        "scroll": "A report that OpenAI missed a sales target, plus Jensen Huang's rough Senate testimony, hit Korean chip stocks and TSMC alike, showing how correlated the AI trade has become.",
+        "coffee": "A report that OpenAI missed an internal sales target, combined with Nvidia CEO Jensen Huang's rough week testifying before Congress over advanced chips allegedly diverted to China, exposed just how tightly correlated the \"AI trade\" has become. Korean stocks pulled back from the brink of a bull market on the OpenAI news alone, while global investor interest in Taiwan Semiconductor Manufacturing Co., which makes Nvidia's most advanced chips, fell to its lowest level in two decades, even though nothing in TSMC's own results had changed.\n\nThat is concentration risk in a clean form: when investors treat an entire supply chain as one bet on AI demand, a shock anywhere in the chain gets repriced into every link, regardless of each company's individual fundamentals. The pattern turned more nuanced in US trading, where Nvidia's troubles pushed money toward its rivals rather than out of chips altogether, a rotation rather than a retreat. Korea added a further twist: its currency hit a two-year high as chipmakers converted export earnings back into won, even as Korean stocks fell on doubts about the same companies' AI-linked demand, showing currency flows and equity sentiment pricing the same businesses in opposite directions.\n\nWatch whether chipmakers trim capital-spending plans in the weeks ahead, how Congress's questions about contradictions in Nvidia's China-related testimony resolve, and next week's US jobs report and Federal Reserve decision, which will set the cost of capital the whole trade is priced against.",
+        "deep": "## Background\n\nThe \"AI trade\" describes a cluster of companies, Nvidia; the foundry that manufactures its most advanced chips, Taiwan Semiconductor Manufacturing Co. (TSMC); and the chipmakers, cloud providers and AI developers whose capital spending runs on the same assumption. Equity investors have come to treat this cluster as effectively one leveraged bet: that AI demand keeps growing fast enough to justify tens of billions of dollars a year in chips and data-center buildout. When that assumption holds, every link in the chain re-rates upward together. That is a textbook \"crowded trade\": capital piles into the same handful of names through the same thesis, so the names also tend to move together, in both directions.\n\n## The story\n\nTwo shocks landed within roughly 48 hours. First, a report that OpenAI, the company whose demand projections sit behind much of the industry's capital-spending assumptions, had fallen short of an internal sales target. That single data point was enough to pull South Korean stocks back from the cusp of a bull market, as traders read it as evidence the AI capital-expenditure cycle might be cooling, and it weighed on Asian equities and US futures more broadly.\n\nSecond, Nvidia Chief Executive Jensen Huang spent a second week in Washington testifying before Congress, first the House, then the Senate Banking Committee, over advanced chips allegedly diverted to China in violation of export controls. Huang repeatedly said he had been unaware of the diversions. Senators also pressed him on China's conditions, back in 2020, for approving Nvidia's acquisition of Mellanox, a reminder that Beijing has used merger approval as leverage over US chip deals before. Notably, Nvidia's own investors largely shrugged off the testimony: the stock's earnings momentum mattered more to them than the hearing-room theater.\n\n## Second-order effects\n\nThe more revealing move happened one step removed from Nvidia itself. Global investor interest in TSMC, the company that manufactures Nvidia's most advanced chips, fell to its lowest level in two decades, even though nothing in TSMC's own results had changed. US chip restrictions and the broader unwinding of the AI trade dragged the stock down regardless. That is correlation risk in its purest form: TSMC was marked down for a cocktail of Nvidia's regulatory headache and OpenAI's shortfall, not for anything in TSMC's own order book.\n\nIn US trading, the pattern complicated itself further. Nvidia's own stock held up reasonably well while traders rotated money into Nvidia's rivals, treating the testimony as a market-share opportunity for competitors rather than a reason to abandon chips altogether. That is the AI trade's second lesson: a shock to the chain's biggest name doesn't necessarily shrink the trade, it can simply redistribute it among alternative ways to make the same underlying bet.\n\nA third wrinkle showed up by comparing Korea's currency to its stock market. The won climbed to a two-year high against the dollar as the country's big chipmakers converted their overseas earnings back into won, a mechanical flow tied to export revenue already banked, even as Korean equities pulled back on AI-trade jitters about future earnings. The same companies were pushing their currency up and their stock prices down at the same time, because currency flows and equity sentiment price different things: one reflects cash already earned and being repatriated, the other reflects expectations about earnings still to come.\n\n## What to watch next\n\nThree threads are worth following. First, whether the OpenAI shortfall turns out to be a one-off miss or the first crack in the assumption that AI infrastructure demand justifies current capital-spending plans; that will show up in whether chipmakers and cloud providers trim 2027 capex guidance in the coming weeks. Second, the fallout from the contradiction Congress has flagged between Huang's testimony and that of Nvidia's own chief legal officer regarding China-related dealings; any finding of an actual export-control violation would be a regulatory risk for Nvidia and its suppliers, not just a sentiment one. Third, next week's US jobs report and Federal Reserve decision, which will set the backdrop of borrowing costs the entire trade is priced against: a softer labor market would normally ease the way for more risk-taking in a crowded trade like this one, while a hot print could squeeze it further."
+      },
+      "he": {
+        "headline": "פספוס יעד אחד ב-OpenAI ועדות הואנג בסנאט חושפים כמה צפוף נהיה סחר הבינה המלאכותית",
+        "scroll": "דיווח שלפיו OpenAI החטיאה יעד מכירות פנימי, לצד עדות קשה של מנכ\"ל אנבידיה הואנג בסנאט, הראו כמה צפוף (crowded) ותלוי-קורלציה נהיה סחר הבינה המלאכותית.",
+        "coffee": "דיווח שלפיו חברת OpenAI החטיאה יעד מכירות פנימי, בשילוב שבוע קשה שעבר מנכ\"ל אנבידיה (Nvidia) ג'נסן הואנג בוועדות הקונגרס בנוגע לשבבים מתקדמים שהוברחו לכאורה לסין, חשפו כמה הדוק הפך \"סחר הבינה המלאכותית\" (the AI trade). מניות קוריאניות נסוגו מסף שוק שורי רק בעקבות הדיווח על OpenAI, ובמקביל צנח העניין של משקיעים זרים במניית TSMC, החברה הטאיוואנית שמייצרת את השבבים המתקדמים ביותר של אנבידיה, לשפל של עשרים שנה, אף שבעסקי TSMC עצמה לא השתנה דבר.\n\nזהו סיכון קונצנטרציה (concentration risk) בצורתו הטהורה: כשמשקיעים מתייחסים לשרשרת אספקה שלמה כאל הימור אחד על הביקוש לבינה מלאכותית, זעזוע בכל נקודה בשרשרת מתומחר מחדש בכל החוליות, בלי קשר לביצועים בפועל של כל חברה. בארה\"ב התמונה הייתה מורכבת יותר: הקשיים של אנבידיה לא הבריחו כספים מענף השבבים כולו, אלא גרמו לרוטציה (rotation) לכיוון המתחרות שלה. בקוריאה נוסף טוויסט: הוון הקוריאני זינק לשפל-שיא של שנתיים בזכות המרת הכנסות יצוא של יצרני השבבים למטבע מקומי, בעוד מניות אותן חברות בדיוק נפלו על רקע חששות מהיחלשות סחר ה-AI, מופע נדיר שבו מטבע ומניה של אותן חברות נעים בכיוונים מנוגדים.\n\nמה שכדאי לעקוב אחריו: האם יצרני השבבים יקצצו בתחזיות ההשקעות ההוניות (capex) בשבועות הקרובים, איך תוכרע הסתירה שחברי הקונגרס זיהו בין עדות הואנג לעדות היועץ המשפטי הראשי של אנבידיה בנושא סין, ודוח התעסוקה האמריקאי בשבוע הבא לצד החלטת הריבית של הפד, שיקבעו את עלות המימון שמולה מתומחר כל הסחר.",
+        "deep": "## רקע\n\n\"סחר הבינה המלאכותית\" (the AI trade) הוא הכינוי למקבץ חברות: אנבידיה (Nvidia); חברת הייצור הטאיוואנית שמייצרת עבורה את השבבים המתקדמים ביותר, TSMC (Taiwan Semiconductor Manufacturing Co.); ולצדן יצרני שבבים, ספקיות עננים וחברות בינה מלאכותית שההשקעות ההוניות (capex) שלהן נשענות על אותה הנחה אחת - שהביקוש לבינה מלאכותית ימשיך לצמוח בקצב שמצדיק עשרות מיליארדי דולרים בשנה בהשקעה בשבבים ובמרכזי נתונים. כל עוד ההנחה הזו מאוששת, כל חוליה בשרשרת מתומחרת מעלה בהתאמה. זו דוגמה קלאסית ל\"מסחר צפוף\" (crowded trade): הון רב נכנס לאותן מניות בדיוק באמצעות אותה תזה, ולכן הן גם נוטות לנוע יחד, בשני הכיוונים.\n\n## הסיפור\n\nשני זעזועים הגיעו בטווח של כ-48 שעות. הראשון: דיווח שלפיו OpenAI, החברה שתחזיות הביקוש שלה עומדות בבסיס רוב הנחות ההשקעה ההונית של הענף, החטיאה יעד מכירות פנימי. הפרט הבודד הזה הספיק כדי להסיג מניות דרום קוריאניות מסף שוק שורי, כשסוחרים קראו בו אישור לכך שמחזור ההשקעות ההוניות בבינה מלאכותית אולי מתחיל להתקרר, והכביד על מניות אסיה ועל חוזים עתידיים בארה\"ב באופן רחב יותר.\n\nהזעזוע השני: מנכ\"ל אנבידיה ג'נסן הואנג העביר שבוע שני בוושינגטון בעדות בפני הקונגרס - קודם בבית הנבחרים, אחר כך בוועדת הבנקאות של הסנאט - בנוגע לשבבים מתקדמים שהוברחו לכאורה לסין בניגוד לפיקוח על יצוא (export controls). הואנג טען שוב ושוב שלא היה מודע להברחות. סנאטורים גם תקפו אותו בשאלות על התנאים שהציבה סין, עוד ב-2020, לאישור רכישת מלאנוקס על ידי אנבידיה - תזכורת לכך שבייג'ינג כבר השתמשה בעבר באישור עסקאות מיזוג כקלף מיקוח מול עסקאות שבבים אמריקאיות. באופן מעניין, משקיעי אנבידיה עצמם התעלמו ברובם מהעדות: המומנטום ברווחי החברה חשב להם יותר מהתיאטרון הפוליטי באולם הדיונים.\n\n## השפעות מסדר שני\n\nהמהלך המגלה יותר קרה חוליה אחת הרחק מאנבידיה עצמה. העניין של משקיעים זרים במניית TSMC, המייצרת את השבבים המתקדמים ביותר של אנבידיה, צנח לשפל של עשרים שנה, אף שדבר לא השתנה בתוצאותיה שלה. הגבלות היצוא האמריקאיות וההתפוגגות הרחבה יותר של סחר ה-AI משכו את המניה למטה בלי קשר לביצועיה. זהו סיכון קורלציה (correlation risk) בצורתו הטהורה ביותר: TSMC תומחרה מטה בגלל שילוב של כאב הראש הרגולטורי של אנבידיה והחטאת היעד של OpenAI, לא בגלל משהו בספר ההזמנות שלה עצמה.\n\nבמסחר האמריקאי הדפוס התחכם עוד יותר: מניית אנבידיה עצמה נשארה יציבה יחסית, בעוד סוחרים הזרימו כספים למתחרותיה, בהתייחסם לעדות כאל הזדמנות נתח-שוק למתחרות ולא כסיבה לנטוש שבבים לגמרי. זהו הלקח השני של סחר ה-AI: זעזוע לשחקנית הגדולה בשרשרת לא בהכרח מקטין את הסחר, אלא יכול רק לחלק אותו מחדש בין דרכים חלופיות לערוך את אותו הימור בסיסי.\n\nעיקול שלישי הופיע בהשוואה בין המטבע הקוריאני למדד המניות שלו. הוון זינק לשפל-שיא של שנתיים מול הדולר כשיצרניות השבבים הגדולות של קוריאה המירו את הכנסות היצוא שלהן לוון, תזרים מכני שקשור להכנסות יצוא שכבר נרשמו בספרים, בדיוק כשמניות קוריאה נסוגו על רקע חששות מסחר ה-AI לגבי רווחים עתידיים. אותן חברות בדיוק הזיזו את המטבע שלהן מעלה ואת מחיר המניה שלהן מטה, באותו הזמן, כי תזרימי מטבע וסנטימנט מניות מתמחרים דברים שונים: האחד משקף הון שכבר הורווח ומוחזר הביתה, השני משקף תחזיות לרווחים שעוד לא הגיעו.\n\n## מה לעקוב אחריו הלאה\n\nשלושה קווים שכדאי לעקוב אחריהם. ראשית, האם ההחטאה של OpenAI תתגלה כפספוס חד-פעמי או כסדק הראשון בהנחה שהביקוש לתשתיות בינה מלאכותית מצדיק את תוכניות ההשקעה ההונית הנוכחיות - זה יתבטא בשאלה אם יצרני שבבים וספקיות עננים יקצצו בתחזיות ה-capex לשנת 2027 בשבועות הקרובים. שנית, הגורל של הסתירה שחברי קונגרס זיהו בין עדות הואנג לעדות היועץ המשפטי הראשי של אנבידיה בנוגע לעסקאות הקשורות לסין - כל קביעה של הפרת פיקוח יצוא תהיה סיכון רגולטורי, לא רק סנטימנט, לאנבידיה ולספקיות שלה. שלישית, דוח התעסוקה האמריקאי והחלטת הריבית של הפדרל ריזרב בשבוע הקרוב, שיקבעו את רקע עלויות המימון שמולו מתומחר הסחר כולו - שוק עבודה רך בדרך כלל מקל על לקיחת סיכונים במסחרים צפופים כאלה, בעוד נתון חם יכול להדק אותו עוד יותר."
+      },
+      "tags": [
+        "ai-trade",
+        "semiconductors",
+        "nvidia",
+        "correlation-risk"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-won-advances-to-two-year-high-defying-dollar-strength"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Korean Stocks Fall From Cusp of Bull Market as AI Trade Wavers",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Stocks Decline on OpenAI Report, Bitcoin Falls: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Dollar Strongest in 19 Months",
+          "url": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Huang hammered by senators over AI chip smuggling and national security",
+          "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "הואנג נשאל על התנאים של סין לרכישת מלאנוקס על ידי אנבידיה — והתחמק",
+          "url": "https://www.themarker.com/wallstreet/2026-12-03/ty-article-live/.premium/000001a2-3c28-dd1f-a9a3-bd2fe91f0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "חברי קונגרס על סמנכ\"ל המשפטים של אנבידיה: עדותו סותרת את דברי הואנג",
+          "url": "https://www.themarker.com/wallstreet/2026-12-03/ty-article/.premium/000001a2-3acc-d4e3-a3a6-fbef91930000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4192.9199,
+      "prev_close": 4056.1299,
+      "change_pct": 3.37,
+      "as_of": "2026-12-03"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7405.98,
+      "prev_close": 7401.2598,
+      "change_pct": 0.06,
+      "as_of": "2026-12-03"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2615,
+      "prev_close": 3.2644,
+      "change_pct": -0.09,
+      "as_of": "2026-12-04"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 89.58,
+      "prev_close": 95.33,
+      "change_pct": -6.03,
+      "as_of": "2026-12-03"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 52455.8711,
+      "prev_close": 58867.9922,
+      "change_pct": -10.89,
+      "as_of": "2026-12-04"
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "section": "geopolitics",
+  "date": "2026-12-04",
+  "title_en": "Geopolitics",
+  "title_he": "גיאופוליטיקה",
+  "default_lang": "en",
+  "generated_at": "2026-12-04T03:57:31+00:00",
+  "stories": [
+    {
+      "id": "nvidia-huang-chip-smuggling-hearing",
+      "kind": "analysis",
+      "en": {
+        "headline": "Jensen Huang's Bruising Senate Hearing Exposes Cracks in Washington's China Chip Shield",
+        "scroll": "Nvidia CEO Jensen Huang told a bruising Senate hearing that AI chips reached China despite export controls, as senators also pressed him over an affair with an alleged Chinese spy.",
+        "coffee": "Nvidia CEO Jensen Huang faced his first public Senate hearing this week, and it did not go well. In testimony senators from both parties called combative and bruising, Huang acknowledged that Nvidia's advanced AI chips had been smuggled into China despite the US export controls meant to keep them out of Beijing's hands.\n\nThe hearing went well beyond chips. Senators also grilled Huang over his affair with Alice Huang, a woman US officials suspect of being a Chinese spy, over his own prior removal and reinstatement at the company he founded, and over conflicting testimony: a Nvidia lawyer told the panel that a former executive at Megaspeed who had sought a job at the company contradicted Huang's own account on key issues.\n\nWhy it matters: Nvidia's chips are the backbone of the global AI race, and Washington's export-control regime depends on the company's cooperation and candor. A CEO whose own side's lawyer is contradicting him, while he faces national-security questions about his personal life, weakens that regime's credibility just as Congress debates tougher China tech rules.",
+        "deep": "## Background\n\nSince 2022, Washington has restricted exports of Nvidia's most advanced AI chips to China, treating compute power as a strategic resource much like oil or uranium in earlier eras of great-power competition. Nvidia, under Jensen Huang, built a dominant share of the world's AI-training chip market, which put the company at the center of that fight: every rule Washington writes about who can buy advanced silicon runs through Nvidia's order books. Huang has spent years publicly resisting the tightest restrictions, arguing they only push China to build its own domestic chip industry faster. That tension - a company that profits from selling to China but is also Washington's enforcement partner - sets up the clash that played out this week. It also explains why a single hearing could move markets: Nvidia's chips now sit so deep in the plumbing of the global AI boom that questions about its China dealings ripple well beyond one company's stock price.\n\n## The story\n\nHuang's appearance was his first public hearing before the Senate, and by most accounts a bruising one. He told senators that Nvidia's AI chips had indeed ended up in China despite the export controls meant to stop them - a direct admission that the enforcement regime has holes. But the hearing did not stay on chips. Senators on both sides of the aisle used the session to press Huang on his affair with Alice Huang, a woman US officials suspect of being a Chinese intelligence asset, turning a trade-policy hearing into a national-security one: did personal ties create leverage or blind spots that help explain how the chips moved? Lawmakers also asked about Huang's own removal and reinstatement at the company he co-founded, without the hearing's coverage elaborating on what triggered it. The most damaging moment may have been procedural rather than dramatic: a Nvidia lawyer, testifying about a former executive at a company called Megaspeed who had sought a job at Nvidia, contradicted Huang's own account on key issues - meaning Nvidia's own legal team undercut its CEO's version of events, in public, under oath.\n\n## Second-order effects\n\nFor the export-control regime itself, the admission that chips reached China anyway is corrosive: it tells skeptical lawmakers that the current rules are porous, and it hands ammunition to those who want stricter, harder-to-evade controls - which could slow legitimate chip sales too. For Nvidia, a CEO contradicted by his own company's lawyer, while fending off questions about an alleged intelligence relationship, is a governance problem as much as a PR one; expect heightened board and investor scrutiny of Huang's position, not just his testimony. For Nvidia's rivals and allied chipmakers, a scandal that puts Washington's export-control credibility in doubt raises the odds of new compliance burdens landing on the whole industry, not just on Nvidia. For China, the hearing illustrates a dynamic The Economist has flagged: Beijing can get caught in the crossfire of American domestic politics on AI, where a scandal in Washington tightens controls regardless of what China itself does. And for the broader AI race, a hearing this chaotic complicates Washington's ability to present a united, credible policy to allies and rivals alike, at the same time Foreign Affairs has been asking whether the US can convert its AI lead into durable geopolitical power.\n\n## What to watch next\n\nWatch for follow-up hearings or subpoenas tied to the Megaspeed contradiction, since a lawyer undercutting a CEO under oath rarely ends with one hearing. Watch whether Congress moves to tighten chip-export enforcement specifically - closing whatever gap let chips reach China - rather than just debating new categories of controls. Watch Nvidia's own statements about Huang's standing, given the hearing surfaced his prior removal and reinstatement without explanation. And watch how Beijing frames the episode: a messy US domestic scandal is also a propaganda opportunity to argue that Washington's export-control architecture is unreliable and politically driven."
+      },
+      "he": {
+        "headline": "השימוע הסוער של ג'נסן הואנג בסנאט חושף סדקים במגן השבבים האמריקאי מול סין",
+        "scroll": "מנכ\"ל אנבידיה ג'נסן הואנג אמר בשימוע סוער בסנאט ששבבי AI הגיעו לסין חרף בקרות הייצוא, והסנאטורים תקפו אותו גם על פרשת אהבים עם מרגלת סינית חשודה.",
+        "coffee": "מנכ\"ל אנבידיה (Nvidia) ג'נסן הואנג הופיע השבוע בשימוע הפומבי הראשון שלו בפני הסנאט האמריקאי, והוא לא עבר בשלום. בעדות שסנאטורים משתי המפלגות הגדירו כתוקפנית וסוערת, הואנג אישר ששבבי בינה מלאכותית (AI) מתקדמים של אנבידיה הגיעו בכל זאת לסין, חרף בקרות הייצוא (export controls) שנועדו לחסום זאת.\n\nהשימוע לא נגע רק בשבבים. הסנאטורים תקפו את הואנג גם על פרשת יחסיו עם אליס הואנג, אישה שגורמים אמריקאיים חושדים שהיא סוכנת סינית, על הדחתו בעבר מהחברה שהקים ושיבתו אליה בלי הסבר, ועל עדות סותרת: עורך דין של אנבידיה סיפר לוועדה על בכיר לשעבר בחברה בשם מגהספיד (Megaspeed) שחיפש משרה באנבידיה, בעדות שסתרה את דבריו של הואנג עצמו בנקודות מרכזיות.\n\nלמה זה חשוב: שבבי אנבידיה הם עמוד השדרה של מרוץ הבינה המלאכותית העולמי, ומשטר בקרות הייצוא האמריקאי נשען על שיתוף הפעולה והגילוי הנאות של החברה. מנכ\"ל שהצוות המשפטי של חברתו שלו סותר אותו, בזמן שהוא מתמודד עם שאלות ביטחוניות על חייו האישיים, מחליש את האמינות של המשטר הזה בדיוק כשהקונגרס דן בכללים קשוחים יותר כלפי סין.",
+        "deep": "## רקע\n\nמאז 2022 מגבילה וושינגטון את ייצוא שבבי הבינה המלאכותית (AI) המתקדמים ביותר של אנבידיה (Nvidia) לסין, ומתייחסת לכוח המחשוב כמשאב אסטרטגי, בדומה לנפט או לאורניום בעידנים קודמים של תחרות בין מעצמות. אנבידיה, בהנהגת ג'נסן הואנג, בנתה נתח שוק דומיננטי בשבבי אימון בינה מלאכותית, מה שהציב את החברה במרכז העימות הזה: כל כלל שוושינגטון כותב על מי מורשה לרכוש שבבים מתקדמים עובר דרך ספרי ההזמנות של אנבידיה. הואנג עצמו התנגד בפומבי במשך שנים להגבלות הקשוחות ביותר, בטענה שהן רק מאיצות את בניית תעשיית השבבים המקומית של סין. המתח הזה - חברה שמרוויחה ממכירות לסין אבל היא גם שותפת האכיפה של וושינגטון - הוא הרקע להתנגשות שהתגלתה השבוע. זה גם מסביר למה שימוע בודד יכול להזיז שווקים: שבבי אנבידיה שקועים כיום כך עמוק בתוך התשתית של בועת הבינה המלאכותית העולמית, ששאלות על עסקאותיה בסין מתפשטות הרבה מעבר למחיר המניה של חברה אחת.\n\n## הסיפור\n\nהופעתו של הואנג הייתה שימועו הפומבי הראשון בסנאט, ולפי הדיווחים הייתה סוערת. הוא אמר לסנאטורים ששבבי הבינה המלאכותית של אנבידיה הגיעו בכל זאת לסין חרף בקרות הייצוא שנועדו למנוע זאת - הודאה ישירה בכך שבמשטר האכיפה יש פרצות. אבל השימוע לא נשאר בנושא השבבים. סנאטורים משתי המפלגות ניצלו את המושב כדי לתקוף את הואנג על פרשת יחסיו עם אליס הואנג, אישה שגורמים אמריקאיים חושדים שהיא נכס מודיעיני סיני, והפכו שימוע על מדיניות סחר לשימוע ביטחוני: האם הקשרים האישיים יצרו לחץ או נקודות עיוורון שמסייעות להסביר איך השבבים זלגו לסין? המחוקקים שאלו גם על הדחתו של הואנג בעבר מהחברה שהקים ושיבתו אליה, בלי שהוסבר מה הוביל לכך. הרגע הפוגעני ביותר אולי לא היה דרמטי כלל אלא פרוצדורלי: עורך דין של אנבידיה, שהעיד על בכיר לשעבר בחברה בשם מגהספיד (Megaspeed) שחיפש משרה באנבידיה, סתר את גרסתו של הואנג עצמו בנקודות מרכזיות - כלומר הצוות המשפטי של אנבידיה ערער בפומבי, בשבועה, על גרסת מנכ\"ל החברה.\n\n## אפקטים מסדר שני\n\nההודאה ששבבים בכל זאת הגיעו לסין פוגעת באמינות משטר בקרות הייצוא: היא מראה למחוקקים ספקנים שהכללים הנוכחיים דלוקים, ומספקת תחמושת למי שרוצה כללים קשוחים וקשים יותר לעקיפה - מה שעלול להאט גם מכירות שבבים לגיטימיות. לאנבידיה, מנכ\"ל שעורך הדין של חברתו שלו סותר אותו, בזמן שהוא מתמודד עם שאלות על קשר אפשרי למודיעין זר, הוא לא רק בעיה של יחסי ציבור אלא בעיה של ממשל תאגידי (corporate governance); סביר לצפות לבדיקה מוגברת של מועצת המנהלים ושל המשקיעים במעמדו של הואנג. ליצרני השבבים המתחרים ולבעלות הברית בתעשייה, סקנדל שמטיל ספק באמינות בקרות הייצוא האמריקאיות מגדיל את הסיכוי שנטל רגולטורי חדש יונחת על התעשייה כולה ולא רק על אנבידיה. לסין, השימוע ממחיש דינמיקה שה\"אקונומיסט\" (The Economist) התריע עליה: בייג'ינג יכולה למצוא את עצמה נתפסת בין הפטיש לסדן של הפוליטיקה הפנימית האמריקאית בנושא בינה מלאכותית, כשסקנדל בוושינגטון מחמיר את ההגבלות בלי קשר למעשי סין עצמה. ולמרוץ הבינה המלאכותית הרחב יותר, שימוע כאוטי כזה מסבך את יכולתה של וושינגטון להציג מדיניות אחידה ואמינה לבעלות ברית ויריבות כאחד, בדיוק כשב\"פוריין אפרס\" (Foreign Affairs) נשאלת השאלה אם ארה\"ב מצליחה להמיר את יתרונה בבינה מלאכותית לעוצמה גאופוליטית מתמשכת.\n\n## מה לצפות בהמשך\n\nיש לעקוב אחרי שימועים נוספים או זימונים הקשורים לסתירה בעניין מגהספיד, שכן עורך דין שמערער על מנכ\"ל בשבועה לרוב לא מסתיים בשימוע בודד. כדאי לעקוב אם הקונגרס יפעל להדק את אכיפת בקרות הייצוא עצמן - לסתום את הפרצה שאפשרה לשבבים להגיע לסין - ולא רק לדון בקטגוריות הגבלה חדשות. יש לשים לב להודעות של אנבידיה על מעמדו של הואנג, בהתחשב בכך שהשימוע חשף את הדחתו ושיבתו בעבר בלי הסבר. וכדאי לעקוב איך בייג'ינג מעצבת את הפרשה: סקנדל פנים-אמריקאי מבולגן הוא גם הזדמנות תעמולתית לטעון שמשטר בקרות הייצוא האמריקאי לא אמין ומונחה פוליטית."
+      },
+      "tags": [
+        "nvidia",
+        "china",
+        "ai",
+        "export-controls"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News — World",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "AP — World (via Google News)",
+          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkNGbHZURU50THJJWkVqM1ZNNUI3c1dGMGFTdEtsSndTSmh5NzgtNlR4LXNBVXlnZWc0Rlpwcko5QkVsaU81MVhLQ1ZNbWdjcXlubDMzdlVVdjdCQmtCU3k4NF9OWkZkTmVIeG02elFBRTZIUEdRSHdreU8zSWlONEhqdHR1d2tmOU8ycEZqTGk?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5"
+        },
+        {
+          "outlet": "The Economist — International",
+          "title": "China fears being caught in the crossfire of American politics",
+          "url": "https://www.economist.com/international/2026/12/01/china-fears-being-caught-in-the-crossfire-of-american-politics"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "The U.S.-China Endgame on AI",
+          "url": "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer"
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-strikes-peace-talks-stall",
+      "kind": "analysis",
+      "en": {
+        "headline": "Russia Escalates Strikes on Kyiv as Washington Says Moscow Isn't Serious About Peace",
+        "scroll": "Russia pounded Kyiv with drones and missiles that overwhelmed air defenses, as Washington said Moscow isn't serious about peace and Russia clashed with Britain and France over a fake call.",
+        "coffee": "Russia launched one of its heaviest barrages of the war against Kyiv this week, hitting a shopping centre as drones and missiles in numbers large enough to overwhelm the city's air defenses caused bloodshed across the capital.\n\nThe strikes landed as the Trump administration's Rubio told associates that Russia isn't serious about reaching a peace deal over Ukraine, according to sources - a blunt assessment that undercuts months of US-led diplomacy toward ending the war. Moscow, meanwhile, opened a second front of its own: it summoned the British and French ambassadors over a transcript, which London and Paris dismissed as fabricated, purporting to be a private call between UK Prime Minister Andy Burnham and French President Emmanuel Macron.\n\nTaken together, the week shows Russia escalating militarily while resisting a negotiated exit, and simultaneously working to unsettle the European alliance backing Ukraine. Watch whether Washington changes its diplomatic approach now that its own envoy has called Russia's intentions into question.",
+        "deep": "## Background\n\nRussia's full-scale invasion of Ukraine, now deep into its fourth year, has cycled between grinding front-line fighting and periodic diplomatic pushes to end it, most recently a US-led effort associated with the Trump administration to broker some kind of peace deal. Kyiv has spent each winter of the war under sustained aerial bombardment, as Russia turns long-range drones and missiles against the capital's infrastructure and civilian areas whenever ground gains stall. Europe, for its part, has spent the war trying to hold a unified line behind Ukraine while debating what a postwar security architecture for the continent should look like once, or if, a deal is reached. That is the backdrop against which both this week's bombardment and this week's diplomacy should be read: neither side has stopped fighting for position even as talk of a deal continues.\n\n## The story\n\nThis week brought one of the more intense rounds of that bombardment: Russian drones and missiles, in volumes large enough to overwhelm Kyiv's air defenses, struck the capital including a shopping centre, causing bloodshed across the city. The barrage landed just as Rubio, speaking for the Trump administration, told associates - according to people familiar with the matter - that Russia is not serious about reaching a peace deal on Ukraine. That assessment, coming from Washington's own side of the negotiating table, is a notable admission that the diplomatic track is stalling even as the military track intensifies. Separately, Moscow opened what looked like a second, more unusual front: it summoned the British and French ambassadors over a transcript purporting to be a phone call between UK Prime Minister Andy Burnham and French President Emmanuel Macron. London and Paris dismissed it as fake, but the Kremlin reacted with public anger regardless.\n\n## Second-order effects\n\nA US official calling Russia insincere about peace talks, right as Russia intensifies strikes on Kyiv, suggests Washington may harden its position or lean more heavily on pressure tools rather than talks - though nothing here says which way the administration will move next. For Ukraine, each wave of strikes that overwhelms air defenses adds urgency to Kyiv's requests for more interceptors from allies, and feeds a live debate in foreign-policy circles over what a durable postwar security guarantee for Ukraine would even look like. The fake-transcript episode is its own kind of pressure: whether or not Moscow believes its own complaint, manufacturing or amplifying a fabricated call between two Western leaders and then summoning their ambassadors over it is a way to inject friction into the UK-France relationship and test how the alliance backing Ukraine responds to information warfare, not just missiles. It also puts London and Paris in an awkward spot: respond too loudly and they amplify a fabrication, respond too quietly and they look like they are absorbing Russian pressure without pushback. Both threads point toward the same underlying contest: Russia appears to be betting that sustained military pressure plus low-cost diplomatic and information disruption will wear down Western resolve faster than negotiations would produce a deal on terms Moscow wants.\n\n## What to watch next\n\nWatch whether the Trump administration changes its public posture toward Moscow now that Rubio's own private assessment has leaked - a shift toward tougher sanctions or arms support would be one signal, a quiet return to talks would be another. Watch Kyiv's civilian toll and air-defense requests in the coming weeks, since an escalation like this usually triggers renewed appeals to allies for interceptors. And watch how the UK and France respond to the fake-call episode beyond summoning ambassadors - whether they treat it as a one-off provocation or as evidence of a wider Russian information campaign aimed at Europe's unity on Ukraine."
+      },
+      "he": {
+        "headline": "רוסיה מגבירה את המתקפות על קייב, וושינגטון אומרת שמוסקבה לא רצינית בנוגע לשלום",
+        "scroll": "רוסיה תקפה את קייב בגל רחפנים וטילים שהציף את ההגנה האווירית, בעוד מינהל טראמפ אמר שמוסקבה לא רצינית בנוגע לשלום ורוסיה התנגשה עם בריטניה וצרפת סביב שיחה מזויפת.",
+        "coffee": "רוסיה ירתה בשבוע האחרון את אחד המטחים הכבדים ביותר שלה על קייב, כשרחפנים וטילים בכמות שהציפה את מערכות ההגנה האווירית של העיר פגעו במרכז קניות וגרמו לשפך דמים ברחבי הבירה.\n\nהמתקפה הגיעה בד בבד עם דיווחים שרוביו, בשם מינהל טראמפ, אמר למקורביו שרוסיה אינה רצינית בנוגע להגעה להסכם שלום על אוקראינה - הערכה חדה שמעידה על קיפאון בציר הדיפלומטי בדיוק כשהציר הצבאי מתגבר. במקביל, מוסקבה פתחה חזית נוספת ומוזרה יותר: היא זימנה את שגרירי בריטניה וצרפת בעקבות תמליל שהוצג כשיחת טלפון בין ראש ממשלת בריטניה אנדי ברנהם לנשיא צרפת עמנואל מקרון. לונדון ופריז טענו שהתמליל מזויף, אך הקרמלין הגיב בזעם פומבי בכל זאת.\n\nבשורה התחתונה: השבוע הזה מראה את רוסיה מסלימה את הלחץ הצבאי בעוד היא נמנעת מיציאה מוסכמת מהמלחמה, ובמקביל פועלת לערער את חזית בעלות הברית האירופית שעומדת מאחורי אוקראינה. יש לעקוב אם וושינגטון תשנה את הגישה הדיפלומטית שלה כעת שהשליח שלה עצמו הטיל ספק בכוונות רוסיה.",
+        "deep": "## רקע\n\nהפלישה הרחבה של רוסיה לאוקראינה, שנכנסת כעת לשנתה הרביעית, נעה בין לחימה קשה בקו החזית לבין יוזמות דיפלומטיות מתקופתיות לסיומה, ולאחרונה מאמץ בראשות מינהל טראמפ לגבש סוג של הסכם שלום. קייב מבלה כל חורף מלחמה תחת הפגזה אווירית מתמשכת, כשרוסיה מפנה רחפנים וטילים ארוכי טווח לעבר תשתיות ואזורים אזרחיים בבירה בכל פעם שההתקדמות בשטח נתקעת. אירופה, מצידה, מנסה במשך כל המלחמה לשמור על חזית מאוחדת מאחורי אוקראינה, בזמן שמתקיים דיון על איך צריכה להיראות ארכיטקטורת ביטחון (security architecture) יבשתית לאחר המלחמה - אם וכאשר יושג הסכם. זה הרקע שלאורו צריך לקרוא גם את ההפגזה של השבוע וגם את הדיפלומטיה של השבוע: שום צד לא הפסיק להיאבק על עמדת כוח, גם כשהשיח על הסכם ממשיך.\n\n## הסיפור\n\nהשבוע הביא אחד הסבבים העזים יותר של ההפגזה הזו: רחפנים וטילים רוסיים, בכמות שהציפה את מערכות ההגנה האווירית של קייב, פגעו בבירה, כולל פגיעה במרכז קניות, וגרמו לשפך דמים ברחבי העיר. המטח הגיע בדיוק כשרוביו, המדבר בשם מינהל טראמפ, אמר למקורביו - לפי אנשים המקורבים לעניין - שרוסיה אינה רצינית בנוגע להגעה להסכם שלום על אוקראינה. הערכה כזו, שמגיעה מצד השולחן האמריקאי עצמו, היא הודאה מהותית בכך שהציר הדיפלומטי נתקע בדיוק כשהציר הצבאי מתגבר. בנפרד, מוסקבה פתחה מה שנראה כחזית שנייה ומוזרה יותר: היא זימנה את שגרירי בריטניה וצרפת בעקבות תמליל שהוצג כשיחת טלפון בין ראש ממשלת בריטניה אנדי ברנהם לנשיא צרפת עמנואל מקרון. לונדון ופריז טענו שהתמליל מזויף, אבל הקרמלין הגיב בכל זאת בזעם פומבי.\n\n## אפקטים מסדר שני\n\nגורם אמריקאי שמכנה את רוסיה לא רצינית בנושא שיחות שלום, בדיוק כשרוסיה מגבירה את המתקפות על קייב, מרמז שוושינגטון עשויה להקשיח את עמדתה או להישען יותר על כלי לחץ ולא על שיחות - אף שהמידע הקיים לא מבהיר לאיזה כיוון ינוע המינהל בהמשך. לאוקראינה, כל גל מתקפות שמציף את ההגנה האווירית מוסיף דחיפות לבקשות קייב מבעלות הברית לקבל יותר מערכות יירוט, ומזין דיון חי בחוגי מדיניות החוץ על איך בדיוק צריכה להיראות ערבות ביטחון (security guarantee) מתמשכת לאוקראינה אחרי המלחמה. פרשת התמליל המזויף היא סוג אחר של לחץ: בלי קשר לשאלה אם מוסקבה בעצמה מאמינה לתלונה שלה, יצירה או הגברה של שיחה מזויפת בין שני מנהיגים מערביים, ולאחר מכן זימון שגריריהם בגינה, היא דרך להחדיר חיכוך ליחסים בין בריטניה לצרפת ולבחון איך בעלות הברית שתומכות באוקראינה מגיבות ללוחמה תודעתית (information warfare) ולא רק לטילים. הפרשה גם מציבה את לונדון ופריז במצב לא נעים: תגובה רועשת מדי מגבירה את התהודה של זיוף, ותגובה שקטה מדי משדרת שהן בולעות את הלחץ הרוסי בלי להשיב. שני החוטים הללו מצביעים על אותו עימות בסיסי: נראה שרוסיה מהמרת שלחץ צבאי מתמשך בשילוב הפרעה דיפלומטית ותודעתית בעלות נמוכה יערער את ההחלטיות המערבית מהר יותר ממה שמשא ומתן יפיק הסכם בתנאים שמוסקבה רוצה.\n\n## מה לצפות בהמשך\n\nיש לעקוב אם מינהל טראמפ ישנה את יחסו הפומבי למוסקבה, כעת שההערכה הפרטית של רוביו עצמו דלפה - מעבר לסנקציות קשוחות יותר או תמיכה בנשק יהיה סימן אחד, חזרה שקטה לשיחות יהיה סימן אחר. יש לעקוב אחרי מספר הנפגעים האזרחיים בקייב ואחרי בקשות ההגנה האווירית בשבועות הקרובים, כיוון שהסלמה כזו בדרך כלל מעוררת פניות מחודשות לבעלות הברית לקבלת מערכות יירוט. וכדאי לעקוב איך בריטניה וצרפת מגיבות לפרשת השיחה המזויפת מעבר לזימון השגרירים - אם הן יתייחסו לכך כפרובוקציה חד-פעמית או כהוכחה למסע תודעה רוסי רחב יותר שמכוון לערער את האחדות האירופית בנושא אוקראינה."
+      },
+      "tags": [
+        "russia",
+        "ukraine",
+        "war",
+        "diplomacy"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News — World",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Rubio says Russia not serious about Ukraine peace deal, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Ukrainian ballerina vows to dance on after Russian drone attack - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPemtBLVk2MDBEaFk4dXFBdzdRN0lyOGtTRG1xVWVQNWhodnRGdExLS1VleDN6NWxCNXJSV0hEdGt5QjRSSTRISHZ5YXBtQmZPb0tNUjk5cEw1eTE0QnRtT0I0QUhwRlVod29EMjdMLVNBOEl0SkJpUHZTZEFlQ3hpU0hQNGsxTU13WHdWdW91NTk0Z0RfbGdzUXl6MVQzSWVX?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "Europe’s Path to Peace With Russia",
+          "url": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "Putin’s New Hostage Bank",
+          "url": "https://www.foreignaffairs.com/russia/putins-new-hostage-bank"
+        }
+      ]
+    }
+  ]
+}
