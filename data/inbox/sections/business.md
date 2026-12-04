@@ -18,117 +18,117 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Gulf States Press Ahead With Megaprojects",
+     "published": "2026-12-04T03:07:55+00:00",
+     "summary": "Gulf countries are pressing ahead with billions of dollars in spending on airports, theme parks and infrastructure despite the ongoing regional tensions. The investments are aimed at supporting economic growth, protecting jobs and developing alternative trade routes as the conflict disrupts the region. Bloomberg’s Zainab Fattah reports. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "India Bond Traders Divided Over the Size of RBI’s Rate Hike",
      "published": "2026-12-04T02:32:19+00:00",
      "summary": "Clues on the path of monetary policy beyond Friday will likely drive yields."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
      "published": "2026-12-04T02:18:44+00:00",
      "summary": "Congressional testimony from Nvidia Corp. Chief Executive Officer Jensen Huang this week raised questions about his leadership as he repeatedly said he was unaware that the company’s chips were being diverted to China."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
      "published": "2026-12-04T01:45:50+00:00",
      "summary": "South Korea’s won advanced to its highest level against the dollar in more than two years as the nation’s giant chipmakers converted their foreign-exchange earnings into local currency and as overseas buyers bought local stocks."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
      "published": "2026-12-04T00:49:40+00:00",
      "summary": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Beijing HyperStrong CEO on CATL Parnership",
      "published": "2026-12-04T00:41:20+00:00",
      "summary": "Chinese energy-storage firm, Beijing HyperStrong, is ramping up its global ambitions, saying it expects overseas markets to account for half its revenue by around 2029. CEO, Jianhui Zhang, told Bloomberg’s Annabelle Droulers exclusively about the company’s growth prospects in China, Europe, and the US. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#5",
-     "title": "Korean Stocks Rise 20% In Just Seven Sessions as AI Fears Ease",
+     "ref": "bloomberg_markets#6",
+     "title": "Korean Stocks Fall From Cusp of Bull Market as AI Trade Wavers",
      "published": "2026-12-04T00:41:02+00:00",
-     "summary": "South Korean stocks advanced, pushing the benchmark index’s gain from a November low to more than 20% as traders piled back into the AI trade after a steep selloff made valuations attractive."
+     "summary": "South Korean stocks pulled back from the brink of a bull market as a report that OpenAI fell short of its internal sales target hurt sentiment over the AI trade."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
      "published": "2026-12-04T00:36:44+00:00",
      "summary": "R.R. Donnelley & Sons agreed to pay the US Securities and Exchange Commission more than $17.5 million to settle a probe into a Brazilian unit’s handling of standardized testing printing contracts."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
      "published": "2026-12-04T00:21:01+00:00",
      "summary": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility that would force traders to reassess their Federal Reserve expectations for 2027."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Cantor-Backed BGC Alerts Singapore Police Over Unusual Trades",
      "published": "2026-12-04T00:08:36+00:00",
      "summary": "Cantor Fitzgerald LP-backed BGC Group Inc. contacted police and the financial regulator in Singapore over trades handled by one of its fuel brokers that included a firm which has been part-owned by her father since last year, according to people familiar with the matter."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
      "published": "2026-12-03T23:58:21+00:00",
      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Gold Holds Gains as AI-Driven Crypto Rout Revives Haven Demand",
      "published": "2026-12-03T23:49:51+00:00",
      "summary": "Gold held gains as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies, putting it on track for a second weekly advance."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
      "published": "2026-12-03T23:30:36+00:00",
      "summary": "Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Latest Oil Market News and Analysis for Dec. 4",
      "published": "2026-12-03T23:02:34+00:00",
      "summary": "Oil steadied after dropping on Thursday, as escalating clashes between the US and Iran competed with expectations for ample global supplies."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Smith & Wesson Ups Target on Higher Demand As Gun Debate Unfolds",
      "published": "2026-12-03T22:40:56+00:00",
      "summary": "Gun manufacturer Smith & Wesson Brands Inc. boosted its sales guidance on surging demand for revolvers, rifles and silencers as a US Supreme Court case revives a long-standing debate on firearm control."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
      "published": "2026-12-03T22:36:13+00:00",
      "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
      "published": "2026-12-03T22:32:00+00:00",
      "summary": "Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "Stocks Decline on OpenAI Report, Bitcoin Falls: Markets Wrap",
      "published": "2026-12-03T22:25:57+00:00",
      "summary": "Asian stocks declined with US equity-index futures after a report on OpenAI falling behind internal targets raised questions about how much further the recovery in the AI trade can run. Bitcoin dropped for a third day after plunging Thursday."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "White House Energy Dominance Director on Permitting Bill",
      "published": "2026-12-03T22:25:30+00:00",
      "summary": "President Trump signed the Bipartisan American Affordability and Jobs Act, which is designed to accelerate approvals for major infrastructure projects, including pipelines, power plants, transmission lines, roads, highways and airports. Jarrod Agen, Executive Director of the White House National Energy Dominance Council, said the law aims to lower costs by enabling construction and investment, emp"
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "Danone Deputy CEO on Made Deal, Growing Protein Demand",
-     "published": "2026-12-03T22:18:46+00:00",
-     "summary": "Danone Group Deputy CEO Juergen Esser said GLP-1 drugs are contributing to changing consumer nutrition needs, alongside broader interest in healthier, longer lives. He noted that users may lose muscle mass and experience gut-health problems, creating an opportunity for Danone to market yogurt as a source of protein and probiotics. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#19",
@@ -532,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2566,
+   "last": 3.2557,
    "prev_close": 3.2644,
-   "change_pct": -0.24,
+   "change_pct": -0.27,
    "as_of": "2026-12-04"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.76,
+   "last": 89.65,
    "prev_close": 95.33,
-   "change_pct": -5.84,
+   "change_pct": -5.96,
    "as_of": "2026-12-03"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 51931.5898,
+   "last": 52131.8281,
    "prev_close": 58867.9922,
-   "change_pct": -11.78,
+   "change_pct": -11.44,
    "as_of": "2026-12-04"
   }
  },

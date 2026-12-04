@@ -21,46 +21,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Palmeiras",
-     "away": "Coritiba",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Bragantino",
-     "away": "Fluminense",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Santos",
-     "away": "Botafogo",
-     "status": "FINISHED",
-     "score": "4-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Flamengo",
-     "away": "Chapecoense",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Paranaense",
-     "away": "São Paulo",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
      "home": "Bahia",
      "away": "Mineiro",
      "status": "FINISHED",
@@ -99,6 +59,46 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-0"
     },
     {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Palmeiras",
+     "away": "Coritiba",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Bragantino",
+     "away": "Fluminense",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Santos",
+     "away": "Botafogo",
+     "status": "FINISHED",
+     "score": "4-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Flamengo",
+     "away": "Chapecoense",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Paranaense",
+     "away": "São Paulo",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-03T20:00:00Z",
      "home": "Tottenham",
@@ -125,18 +125,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-04T19:45:00Z",
-     "home": "Bologna",
-     "away": "Roma",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-04T19:45:00Z",
      "home": "Toulouse",
      "away": "PSG",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-04T19:45:00Z",
+     "home": "Bologna",
+     "away": "Roma",
      "status": "TIMED",
      "score": null
     },
@@ -489,20 +489,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Miami Heat",
     "away": "Washington Wizards",
-    "score": "119-112",
-    "status": "4th Qtr"
+    "score": "125-121",
+    "status": "Final"
    },
    {
     "home": "Chicago Bulls",
     "away": "Cleveland Cavaliers",
-    "score": "83-88",
+    "score": "90-106",
     "status": "4th Qtr"
    },
    {
     "home": "Portland Trail Blazers",
     "away": "Utah Jazz",
-    "score": null,
-    "status": "2026-12-04T03:00:00Z"
+    "score": "6-6",
+    "status": "1st Qtr"
    }
   ],
   "games_today": [
@@ -830,51 +830,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#17",
+     "title": "Inter Miami CF corners and cards stats 2025 - 懂球帝",
+     "published": "2026-12-03T18:10:37+00:00",
+     "summary": "Inter Miami CF corners and cards stats 2025 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#18",
      "title": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open - ESPN",
      "published": "2026-12-03T17:29:00+00:00",
      "summary": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open ESPN"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Even With Lionel Messi Carrying the Load, Inter Miami’s 2026 Roster Fell Short - Yahoo Sports",
      "published": "2026-12-03T17:15:11+00:00",
      "summary": "Even With Lionel Messi Carrying the Load, Inter Miami’s 2026 Roster Fell Short Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Is Lionel Messi's influence actually derailing Inter Miami's progress? - Yahoo Sports",
      "published": "2026-12-03T17:00:00+00:00",
      "summary": "Is Lionel Messi's influence actually derailing Inter Miami's progress? Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "David Beckham told Man United takeover would be 'statement' as he sends message to club - Manchester Evening News",
      "published": "2026-12-03T16:52:00+00:00",
      "summary": "David Beckham told Man United takeover would be 'statement' as he sends message to club Manchester Evening News"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami transfer plans: The positions Lionel Messi’s team wants to strengthen for 2027 - Diario AS",
      "published": "2026-12-03T16:32:36+00:00",
      "summary": "Inter Miami transfer plans: The positions Lionel Messi’s team wants to strengthen for 2027 Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Neymar Won’t Join Messi at Inter Miami: Likely to Re-Sign with Santos Until 2027—What’s Missing? - Soy Futbol",
      "published": "2026-12-03T15:25:22+00:00",
      "summary": "Neymar Won’t Join Messi at Inter Miami: Likely to Re-Sign with Santos Until 2027—What’s Missing? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "David Beckham reveals hidden sleeper pick for 2026 FIFA World Cup, plus his favorite memory as a player - ABC News - Breaking News, Latest News and Videos",
      "published": "2026-12-03T11:35:07+00:00",
      "summary": "David Beckham reveals hidden sleeper pick for 2026 FIFA World Cup, plus his favorite memory as a player ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
-     "published": "2026-12-03T10:35:51+00:00",
-     "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     }
    ]
   },
@@ -890,147 +890,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
+     "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
+     "published": "2026-12-04T02:00:50+00:00",
+     "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija: Player Profile & Stats - bet365",
      "published": "2026-12-03T23:18:01+00:00",
      "summary": "Deni Avdija: Player Profile & Stats bet365"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Deni Avdija And Trail Blazers Take On Jazz On Dec. 3 - FanDuel",
      "published": "2026-12-03T23:10:22+00:00",
      "summary": "Deni Avdija And Trail Blazers Take On Jazz On Dec. 3 FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Trail Blazers Should Let Deni Avdija’s Game Answer Chris Finch - roundtable.io",
      "published": "2026-12-03T20:20:12+00:00",
      "summary": "Trail Blazers Should Let Deni Avdija’s Game Answer Chris Finch roundtable.io"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Waiting for his chance: Why Brooklyn still believes in Ben Saraf - The Jerusalem Post",
      "published": "2026-12-03T18:40:00+00:00",
      "summary": "Waiting for his chance: Why Brooklyn still believes in Ben Saraf The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Nets Need to Give Ben Saraf a Chance in the Rotation - Yahoo Sports",
      "published": "2026-12-03T18:00:53+00:00",
      "summary": "Nets Need to Give Ben Saraf a Chance in the Rotation Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "‘Toda raba’: ESPN host surprises Deni Avdija with Hebrew on live TV - Ynetnews",
      "published": "2026-12-03T16:30:34+00:00",
      "summary": "‘Toda raba’: ESPN host surprises Deni Avdija with Hebrew on live TV Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija denies flopping after Chris Finch criticism: 'I'm seeking contact' - 懂球帝",
      "published": "2026-12-03T15:52:00+00:00",
      "summary": "Deni Avdija denies flopping after Chris Finch criticism: 'I'm seeking contact' 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "‘I’m having fun’ – Deni Avdija addresses Timberwolves HC calling him a flopper - Yahoo",
      "published": "2026-12-03T14:40:00+00:00",
      "summary": "‘I’m having fun’ – Deni Avdija addresses Timberwolves HC calling him a flopper Yahoo"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija's Trail Blazers host Keyonte George's Jazz; Portland won last meeting 112-90 - 懂球帝",
      "published": "2026-12-03T13:23:00+00:00",
      "summary": "Deni Avdija's Trail Blazers host Keyonte George's Jazz; Portland won last meeting 112-90 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija posts 20 points, 15 rebounds as Trail Blazers lose to Timberwolves - 懂球帝",
      "published": "2026-12-03T13:23:00+00:00",
      "summary": "Deni Avdija posts 20 points, 15 rebounds as Trail Blazers lose to Timberwolves 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
+     "title": "Deni Avdija denies Chris Finch's flopper claim after 20-15-7 in Blazers loss - 懂球帝",
+     "published": "2026-12-03T12:07:00+00:00",
+     "summary": "Deni Avdija denies Chris Finch's flopper claim after 20-15-7 in Blazers loss 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#13",
      "title": "NBA Player Props Today: Trae Young and Deni Avdija Best Bets - Lineups",
      "published": "2026-12-03T10:55:21+00:00",
      "summary": "NBA Player Props Today: Trae Young and Deni Avdija Best Bets Lineups"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#14",
+     "title": "Should I Trade Deni Avdija for Tyrese Proctor? | Fantasy Basketball - FantasyPros",
+     "published": "2026-12-03T10:24:54+00:00",
+     "summary": "Should I Trade Deni Avdija for Tyrese Proctor? | Fantasy Basketball FantasyPros"
+    },
+    {
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija on Chris Finch's flopping comment: 'I won't call it flopping' - HoopsHype",
      "published": "2026-12-03T09:42:00+00:00",
      "summary": "Deni Avdija on Chris Finch's flopping comment: 'I won't call it flopping' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija Pushes Back on Chris Finch’s Flopping Criticism - BVM Sports",
      "published": "2026-12-03T07:02:26+00:00",
      "summary": "Deni Avdija Pushes Back on Chris Finch’s Flopping Criticism BVM Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#17",
      "title": "Blazers’ Deni Avdija fires back at Timberwolves coach Chris Finch: ‘I won’t call it flopping’ - Hoops Wire",
      "published": "2026-12-03T06:47:54+00:00",
      "summary": "Blazers’ Deni Avdija fires back at Timberwolves coach Chris Finch: ‘I won’t call it flopping’ Hoops Wire"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#18",
      "title": "“I won’t call it flopping” – Deni Avdija fires back at Chris Finch’s criticism of his playing style - Basketball Network",
      "published": "2026-12-03T05:16:54+00:00",
      "summary": "“I won’t call it flopping” – Deni Avdija fires back at Chris Finch’s criticism of his playing style Basketball Network"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#19",
      "title": "\"He Even Harps at the Refs Like Luka\": Chandler Parsons Sees Striking Similarities Between Luka Doncic and Deni Avdija - Sportskeeda",
      "published": "2026-12-03T05:11:00+00:00",
      "summary": "\"He Even Harps at the Refs Like Luka\": Chandler Parsons Sees Striking Similarities Between Luka Doncic and Deni Avdija Sportskeeda"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#20",
      "title": "‘This Dude Is a Luka (Dončić) 2.0,’ ‘He Even Harps at the Refs’ — Ex-Mavericks Wing Sees Shades of Lakers Superstar in Deni Avdija - Yahoo Sports",
      "published": "2026-12-03T04:10:00+00:00",
      "summary": "‘This Dude Is a Luka (Dončić) 2.0,’ ‘He Even Harps at the Refs’ — Ex-Mavericks Wing Sees Shades of Lakers Superstar in Deni Avdija Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#21",
      "title": "Memphis Grizzlies @ Portland Trail Blazers Odds - FanDuel Sportsbook",
      "published": "2026-12-03T03:42:39+00:00",
      "summary": "Memphis Grizzlies @ Portland Trail Blazers Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija Brushes Off Chris Finch's Flopping Comment - NDTV Sports",
      "published": "2026-12-03T03:33:45+00:00",
      "summary": "Deni Avdija Brushes Off Chris Finch's Flopping Comment NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#23",
      "title": "Blazers forward Deni Avdija claps back at Chris Finch calling him a flopper - Yahoo Sports",
      "published": "2026-12-03T02:13:00+00:00",
      "summary": "Blazers forward Deni Avdija claps back at Chris Finch calling him a flopper Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#24",
      "title": "Deni Avdija (thigh) upgraded to available Tuesday - NBC Sports",
      "published": "2026-12-03T02:04:42+00:00",
      "summary": "Deni Avdija (thigh) upgraded to available Tuesday NBC Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#22",
-     "title": "Deni Avdija responds to Chris Finch calling him a flopper - Larry Brown Sports",
-     "published": "2026-12-03T01:28:44+00:00",
-     "summary": "Deni Avdija responds to Chris Finch calling him a flopper Larry Brown Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
-     "title": "Deni Avdija fires back after flopper accusation by Timberwolves coach - BasketNews.com",
-     "published": "2026-12-02T22:55:00+00:00",
-     "summary": "Deni Avdija fires back after flopper accusation by Timberwolves coach BasketNews.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Deni Avdija on his mindset, playing w/ Damian Lillard & Blazers' chase for NBA Cup title - ESPN",
-     "published": "2026-12-02T21:02:27+00:00",
-     "summary": "Deni Avdija on his mindset, playing w/ Damian Lillard & Blazers' chase for NBA Cup title ESPN"
     }
    ]
   }

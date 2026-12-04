@@ -254,87 +254,87 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-     "published": "2026-12-03T21:41:18+00:00",
-     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 230 # Comments: 165"
+     "title": "I quit big tech to build with AI",
+     "published": "2026-12-04T00:55:48+00:00",
+     "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test sui"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-     "published": "2026-12-03T20:30:54+00:00",
-     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 222 # Comments: 47"
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+     "published": "2026-12-03T21:41:18+00:00",
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 231 # Comments: 169"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "NixOS 26.11",
-     "published": "2026-12-03T19:24:34+00:00",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 408 # Comments: 172"
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "published": "2026-12-03T20:30:54+00:00",
+     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 230 # Comments: 49"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Post-quantum key exchange in Tailscale v1.106",
-     "published": "2026-12-03T18:29:02+00:00",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 331 # Comments: 53"
+     "title": "NixOS 26.11",
+     "published": "2026-12-03T19:24:34+00:00",
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 408 # Comments: 173"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Prelude 9B open European model",
-     "published": "2026-12-03T17:32:51+00:00",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 826 # Comments: 206"
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "published": "2026-12-03T18:29:02+00:00",
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 339 # Comments: 54"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Rex is now available to everyone",
-     "published": "2026-12-03T17:20:53+00:00",
-     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 685 # Comments: 241"
+     "title": "Prelude 9B open European model",
+     "published": "2026-12-03T17:32:51+00:00",
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 827 # Comments: 206"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Laravel for COBOL",
-     "published": "2026-12-03T16:37:44+00:00",
-     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 390 # Comments: 122"
+     "title": "Rex is now available to everyone",
+     "published": "2026-12-03T17:20:53+00:00",
+     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 694 # Comments: 243"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "How far behind are open-weight models?",
-     "published": "2026-12-03T16:22:57+00:00",
-     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 544 # Comments: 446"
+     "title": "Laravel for COBOL",
+     "published": "2026-12-03T16:37:44+00:00",
+     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 392 # Comments: 122"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-     "published": "2026-12-03T15:52:34+00:00",
-     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 429 # Comments: 147"
+     "title": "How far behind are open-weight models?",
+     "published": "2026-12-03T16:22:57+00:00",
+     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 550 # Comments: 450"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Transferring Human Thoughts into Qwen",
-     "published": "2026-12-03T13:20:42+00:00",
-     "summary": "Article URL: https://ruxytrace.com/research/thought-transfer/ Comments URL: https://news.ycombinator.com/item?id=50745210 Points: 217 # Comments: 114"
+     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+     "published": "2026-12-03T15:52:34+00:00",
+     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 431 # Comments: 148"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "All software sucks (2007)",
      "published": "2026-12-03T13:16:56+00:00",
-     "summary": "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 187 # Comments: 219"
+     "summary": "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 189 # Comments: 220"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Cloudflare will be fully post-quantum in 2027",
      "published": "2026-12-03T12:26:38+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 770 # Comments: 410"
+     "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 772 # Comments: 411"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "Launching S3 Wormhole",
      "published": "2026-12-02T21:15:08+00:00",
-     "summary": "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 165 # Comments: 47"
+     "summary": "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 168 # Comments: 47"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
      "published": "2026-12-02T21:04:24+00:00",
-     "summary": "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 182 # Comments: 101"
+     "summary": "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 184 # Comments: 103"
     }
    ]
   },
