@@ -36,27 +36,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#3",
-     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - AP News",
-     "published": "2026-12-04T02:06:00+00:00",
-     "summary": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker AP News"
-    },
-    {
-     "ref": "ap_world#4",
      "title": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state - AP News",
      "published": "2026-12-04T01:56:00+00:00",
      "summary": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#4",
      "title": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat - AP News",
      "published": "2026-12-04T01:44:00+00:00",
      "summary": "Democrat Jake Johnson wins Minnesota US House district following recount, flipping GOP-held seat AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#5",
      "title": "Eisenkot’s coalition talks hinge on 2 ultra-Orthodox rabbis ahead of a Sunday deadline in Israel - AP News",
      "published": "2026-12-04T01:33:00+00:00",
      "summary": "Eisenkot’s coalition talks hinge on 2 ultra-Orthodox rabbis ahead of a Sunday deadline in Israel AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Carney concedes Canada will miss its climate target and shifts to investment-led plan - AP News",
+     "published": "2026-12-04T01:16:00+00:00",
+     "summary": "Carney concedes Canada will miss its climate target and shifts to investment-led plan AP News"
     },
     {
      "ref": "ap_world#7",
@@ -102,21 +102,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#14",
-     "title": "Donald Trump - AP News",
-     "published": "2026-12-04T00:13:25+00:00",
-     "summary": "Donald Trump AP News"
-    },
-    {
-     "ref": "ap_world#15",
      "title": "Federal judge suspends part of Michigan ‘money out of politics’ law - AP News",
      "published": "2026-12-04T00:11:00+00:00",
      "summary": "Federal judge suspends part of Michigan ‘money out of politics’ law AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#15",
      "title": "250 years later, dedicated reenactors from all corners are the face of the American Revolution - AP News",
      "published": "2026-12-04T00:05:00+00:00",
      "summary": "250 years later, dedicated reenactors from all corners are the face of the American Revolution AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute - AP News",
+     "published": "2026-12-04T00:04:00+00:00",
+     "summary": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute AP News"
     },
     {
      "ref": "ap_world#17",
@@ -144,27 +144,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#21",
-     "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment - AP News",
-     "published": "2026-12-03T22:52:00+00:00",
-     "summary": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment AP News"
-    },
-    {
-     "ref": "ap_world#22",
      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - AP News",
      "published": "2026-12-03T22:41:00+00:00",
      "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#22",
      "title": "Tiger Woods returns after longest layoff of his career. The immediate results are not a surprise - AP News",
      "published": "2026-12-03T22:36:00+00:00",
      "summary": "Tiger Woods returns after longest layoff of his career. The immediate results are not a surprise AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#23",
      "title": "‘Trump promenade’ may be on agenda for Dec. 31 meeting, official says - AP News",
-     "published": "2026-12-03T22:30:00+00:00",
+     "published": "2026-12-03T22:35:48+00:00",
      "summary": "‘Trump promenade’ may be on agenda for Dec. 31 meeting, official says AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Tiger Woods returns after more than 2 years with plenty of rust and his worst score in the Bahamas - AP News",
+     "published": "2026-12-03T22:29:00+00:00",
+     "summary": "Tiger Woods returns after more than 2 years with plenty of rust and his worst score in the Bahamas AP News"
     }
    ]
   },
@@ -420,153 +420,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear - Reuters",
-     "published": "2026-12-04T02:28:43+00:00",
-     "summary": "Asian shares rise on tech rally, bitcoin extends fall on encryption fear Reuters"
+     "title": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear - Reuters",
+     "published": "2026-12-04T03:11:17+00:00",
+     "summary": "Stocks reverse gain on AI jitters, bitcoin extends fall on encryption fear Reuters"
     },
     {
      "ref": "reuters_world#1",
+     "title": "Philippine Vice President Duterte set to take the stand at impeachment trial - Reuters",
+     "published": "2026-12-04T02:35:07+00:00",
+     "summary": "Philippine Vice President Duterte set to take the stand at impeachment trial Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow - Reuters",
      "published": "2026-12-04T02:22:51+00:00",
      "summary": "Dollar heads for sixth weekly gain as bets on Fed tightening grow Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
+     "title": "Indian shares set to open higher ahead of the expected RBI rate hike - Reuters",
+     "published": "2026-12-04T02:02:09+00:00",
+     "summary": "Indian shares set to open higher ahead of the expected RBI rate hike Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal - Reuters",
      "published": "2026-12-04T01:57:48+00:00",
      "summary": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "Rubio says Russia not serious about Ukraine peace deal, sources say - Reuters",
      "published": "2026-12-04T00:59:08+00:00",
      "summary": "Rubio says Russia not serious about Ukraine peace deal, sources say Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs - Reuters",
      "published": "2026-12-04T00:27:40+00:00",
      "summary": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say - Reuters",
      "published": "2026-12-03T23:28:20+00:00",
      "summary": "US is not inviting IMF, World Bank heads to G20 summit, sources say Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#8",
      "title": "Ukrainian ballerina vows to dance on after Russian drone attack - Reuters",
      "published": "2026-12-03T23:19:55+00:00",
      "summary": "Ukrainian ballerina vows to dance on after Russian drone attack Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "Mexico arrests four mayors as cartel probe extends to wealthy resort town - Reuters",
      "published": "2026-12-03T22:42:45+00:00",
      "summary": "Mexico arrests four mayors as cartel probe extends to wealthy resort town Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
      "published": "2026-12-03T22:42:25+00:00",
      "summary": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters",
      "published": "2026-12-03T22:33:16+00:00",
      "summary": "Russia summons UK and French ambassadors over alleged Burnham-Macron call Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US - Reuters",
      "published": "2026-12-03T22:25:06+00:00",
      "summary": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "North Korea's Kim says China visit advanced ties to new stage, returns home - Reuters",
      "published": "2026-12-03T22:24:49+00:00",
      "summary": "North Korea's Kim says China visit advanced ties to new stage, returns home Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters",
      "published": "2026-12-03T22:22:36+00:00",
      "summary": "Trump says he spoke with Fed Chair Warsh about strong US economy Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#15",
      "title": "China moves US scholar Min Zin to criminal detention facility, State Dept says - Reuters",
      "published": "2026-12-03T22:15:07+00:00",
      "summary": "China moves US scholar Min Zin to criminal detention facility, State Dept says Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#16",
      "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
      "published": "2026-12-03T21:23:44+00:00",
      "summary": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#17",
      "title": "Stocks rise, bitcoin tumbles on encryption worries - Reuters",
      "published": "2026-12-03T21:18:04+00:00",
      "summary": "Stocks rise, bitcoin tumbles on encryption worries Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "US-backed peacekeeping force to enter Gaza within 60 days, commander says - Reuters",
      "published": "2026-12-03T20:24:44+00:00",
      "summary": "US-backed peacekeeping force to enter Gaza within 60 days, commander says Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
      "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
      "published": "2026-12-03T20:03:28+00:00",
      "summary": "Dollar climbs on Fed rate hike expectations, safe-haven boost Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
      "title": "Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues - Reuters",
      "published": "2026-12-03T19:58:05+00:00",
      "summary": "Nvidia lawyer says former Megaspeed executive sought job, contradicts CEO on key issues Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#21",
      "title": "Britain urges firms to take action on AI encryption threat - Reuters",
      "published": "2026-12-03T19:42:47+00:00",
      "summary": "Britain urges firms to take action on AI encryption threat Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#22",
      "title": "Northern Star says no view yet on Gold Fields' revised $25.6 billion offer - Reuters",
      "published": "2026-12-03T19:30:01+00:00",
      "summary": "Northern Star says no view yet on Gold Fields' revised $25.6 billion offer Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#23",
      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
      "published": "2026-12-03T19:15:00+00:00",
      "summary": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#24",
      "title": "Banks and finance watchdogs struggle to mitigate growing cyber risks, officials and industry groups warn - Reuters",
      "published": "2026-12-03T19:12:39+00:00",
      "summary": "Banks and finance watchdogs struggle to mitigate growing cyber risks, officials and industry groups warn Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Morocco seeks to avoid 'collateral damage' from EU's Made in Europe push - Reuters",
-     "published": "2026-12-03T19:09:42+00:00",
-     "summary": "Morocco seeks to avoid 'collateral damage' from EU's Made in Europe push Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Settlers return to West Bank outposts after Israeli raid - Reuters",
-     "published": "2026-12-03T19:08:33+00:00",
-     "summary": "Settlers return to West Bank outposts after Israeli raid Reuters"
     }
    ]
   }

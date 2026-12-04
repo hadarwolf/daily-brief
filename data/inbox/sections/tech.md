@@ -141,6 +141,114 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר",
+     "published": "2026-12-04T00:17:25+00:00",
+     "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-900 מיליון דולר בעסקה שכוללת מזומן, מניות, מענקי שימור ורכיבים נוספים. אם אכן זה יהיה הסכום הסופי מדובר יהיה ברכישה הגדולה ביותר שנרשמה אי פעם בתחום אבטחת ה-AI בישראל. זניטי, שהוקמה ב-2021 על ידי בן קליגר ומיכאל ברגורי, מפתחת פלטפורמה לאבטחת סוכני ה-AI […] The post אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר appeared"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם",
+     "published": "2026-12-03T17:02:20+00:00",
+     "summary": "אנחנו נשבעים שלא יצרנו את התמונה הזאת ב-AI. ככה באמת עלה פבל דורוב לבמה אתמול (ד') בכנס בלוקצ'יין שנערך בדובאי, בכניסה שנראתה כמו יותר כמו זו של קרב ב-WWE מאשר לכנס בלוקצ'יין. אבל אם נזיז הצידה את הצורה שבה דורוב החליט להציג אתם, על הבמה הוא הכריז על כמה שדרוגים מעניינים לטלגרם. כל הערוצים בפיד […] The post גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם appeared first on גיק"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור?",
+     "published": "2026-12-03T15:55:41+00:00",
+     "summary": "כולנו מכירים מחפשי עבודה, מגייס או מגייסת ואולי אפילו חיפשתם בעצמכם עבודה לאחרונה. וגם אם לא, קראתם על זה איפשהו. תמיד שומעים את אותם הדברים, כמו: \"הגשתי מועמדות ולא חזרו אליי\", \"מועמדים עושים טעויות בריאיון\", \"עשיתם ככה? זה לא טוב\", וגם \"אם לא עשיתם ככה, זה גם לא טוב\". אז מה נכון? ואיך זה יכול […] The post 500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור? appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
+     "title": "ענקית הדיפנס-טק Anduril פותחת משרדים בישראל",
+     "published": "2026-12-03T14:57:18+00:00",
+     "summary": "זה זמן מה שישנם דיווחים על כך שחברת הדיפנס-טק האמריקאית Anduril, שהוקמה על ידי ילד הפלא פאלמר לאקי (שהקים ומכר את Oculus למטא), רוצה נוכחות ישראלית. בעבר אף דווח כי לאקי נפגש עם ראש הממשלה נתניהו בצעד שנראה כמו שלב משמעותי לקראת הקמת נוכחות באזור. היום (ה') כבר קיבלנו לכך אישור רשמי. להכות שורשים בישראל […] The post ענקית הדיפנס-טק Anduril פותחת משרדים בישראל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#4",
+     "title": "הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל",
+     "published": "2026-12-03T14:19:53+00:00",
+     "summary": "מסע השופינג של אסף רפפורט ממשיך. אחרי שרכש בעשרות מיליוני שקלים את השליטה ב\"ישראל בידור\" ורכש את השליטה בערוץ רשת 13, עכשיו רפפורט מגדיל בשקל תשעים וביחד עם קבוצת המשקיעים שלו, הופך לבעלים החדש של רשת מקדונלדס, וזאת לאחר שהעסקה נחתמה באופן סופי ביממה האחרונה. מייסדי Wiz נכנסים לתחום הצ'יפס קבוצת הרכישה של רפפורט כוללת […] The post הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל app"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "סטארטאפ ישראלי משתמש בלייזרים כדי לייצר חשמל מהאדמה",
+     "published": "2026-12-03T11:00:08+00:00",
+     "summary": "הצורך במקור חשמל נקי הוא עדיין חלק משמעותי מחיינו, והכרחי עבור כדור הארץ. סטארטאפ ישראלי חושב שבניגוד למי שמחפשים חשמל נקי מהשמש (כלומר, סולארי), הם רוצים לאפשר את השימוש במקור החשמל הנקי הגדול בעולם – שנמצא דווקא מתחת לרגליים שלנו. להוזיל עלויות פי 20 הסטארטאפ הישראלי TerraWave מפתח מערכת קידוח בלייזר שרוצה להפוך את השימוש […] The post סטארטאפ ישראלי משתמש בלייזרים כדי לייצר חשמל מהאדמה appeared "
+    },
+    {
+     "ref": "geektime#6",
+     "title": "גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי",
+     "published": "2026-12-03T08:33:49+00:00",
+     "summary": "לפני כשבועיים גוגל הכריזה על מהלך מעניין מאוד, שהולך חזק על הראש של כל הסוכנים האישיים שכבר קיימים בשוק כמו אינסטינקט, Muse של מטא, Dots של OpenAI וקלוד דואט. היום הסוכן מתחיל להגיע גם למשתמשים שלה בישראל. מחליף שם, מגיע בחינם גוגל הכריזה לפני כשבועיים כי Gemini Spark ישנה את שמו ל-Tasks – ובמקום לקבל […] The post גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#7",
+     "title": "רשמי: סלקום רוכשת את אייקון גרופ, מפעילת iDigital",
+     "published": "2026-12-03T08:05:25+00:00",
+     "summary": "אחרי השמועות והדיווחים, עכשיו זה רשמי: סלקום הודיעה כי היא רוכשת את חברת האם של רשת iDigital, אייקון גרופ, בעסקת ענק של 500 מיליון שקלים. במסגרת העסקה, אייקון גרופ תימחק מהבורסה ותחזור להיות חברה פרטית. מקרן פיטנגו ועד לסלקום אייקון גרופ נוסדה ב-2007 על ידי שותפים בקרן פיטנגו, ובאותה השנה היא רכשה את חברת \"ידע […] The post רשמי: סלקום רוכשת את אייקון גרופ, מפעילת iDigital appeared first on גיקטיים"
+    },
+    {
+     "ref": "geektime#8",
+     "title": "עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, אנת'רופיק ועוד",
+     "published": "2026-12-03T06:49:22+00:00",
+     "summary": "רק בתחילת השבוע ניסתה אנת'רופיק להרגיע את עולם הטכנולוגיה ולהבהיר כי הגילויים שלה בתחום ההצפנה לא היו מסוכנים, אלא תיאורטיים בלבד – אחרי החשש ששברה את ההצפנה שעליה נבנה האינטרנט. הלילה (ה') היא פרסמה יחד עם גוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל קריאה חריגה ביותר לשנות את האופן שבו אנחנו מצפינים מידע. הרבה טיזרים, […] The post עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, "
+    },
+    {
+     "ref": "geektime#9",
+     "title": "המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים",
+     "published": "2026-12-02T17:22:19+00:00",
+     "summary": "אם תבקרו היום בכל מעבדה של מחשוב קוונטי מוליך-על, תראו את אותו המחזה: במרכז החדר תלוי מקרר דילול, אותו גליל מוזהב בגובה של אדם, ובתוכו, בטמפרטורה של 0.01 מעלות צלזיוס מעל האפס המוחלט, שבב קטן עם כמה עשרות או כמה מאות קיוביטים. מסביב למקרר, וזה החלק שאף אחד לא מצלם לפוסטר, עומדים ארונות תקשורת מלאים […] The post המחשב הקוונטי הבא לא צריך עוד קיוביטים, הוא צריך פחות כבלים appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#10",
+     "title": "כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Applied Materials",
+     "published": "2026-12-02T16:19:39+00:00",
+     "summary": "כגיקים של טכנולוגיה אנחנו מריירים לא פעם כשאנחנו שומעים על המעבדים החדשים של אנבידיה, אפל או AMD, אבל מי שמבין, יודע ש\"בשרשרת המזון\" הטכנולוגית הזו יש חוליה, שבלעדיה, שום דבר לא היה קורה. אנחנו מדברים כמובן על החברות שמייצרות את המערכות ש… ובכן, מייצרות את השבבים האלה, ובראשן, Applied Materials. תעשיית ה-AI והסיליקון, שמגלגלת כיום […] The post כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Ap"
+    },
+    {
+     "ref": "geektime#11",
+     "title": "הכינו את הפיד: Spotify Wrapped 2026 הגיע",
+     "published": "2026-12-02T15:15:27+00:00",
+     "summary": "כן. חודש דצמבר הגיע, וזה אומר דבר אחד: זה שוב הזמן בשנה שבו הדופק שלכם עולה לפני שאתם מגלים את רשימת הבושה הגדולה שלכם, והרגע שבו הפידים שלכם מוצפים. ספוטיפיי השיקה היום (ד') את Wrapped 2026, סיכום השנה האישי שלה, שמגיע עם תשעה פיצ'רים חדשים, כולל אחד שיחליט אם אתם במשולש אהבה עם שני האמנים […] The post הכינו את הפיד: Spotify Wrapped 2026 הגיע appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#12",
+     "title": "סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם",
+     "published": "2026-12-02T13:00:26+00:00",
+     "summary": "לפני שבוע סיפרתי לכם כמה אני אוהב את ה-Muse שלי, ואיך הוא השיג לי כרטיסים להופעה עוד לפני שהיא נפתחה וגם סידר הנחה של מאות שקלים בביטוח הרכב. אבל גם Muse וגם שאר הסוכנים עובדים לפעמים באופן מאוד לא יעיל, פשוט כי האינטרנט לא באמת מותאם אליהם. הסתכלתם אי פעם על הסוכן שלכם מסתובב באתרים? […] The post סטארטאפ ישראלי שנחשף הרגע עם 75 מיליון דולר רוצה להתאים את האינטרנט לסוכנים שלכם appeared first on גי"
+    },
+    {
+     "ref": "geektime#13",
+     "title": "תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל",
+     "published": "2026-12-02T10:42:21+00:00",
+     "summary": "אם ביקשתם מג'מיני המלצה על שואב רובוטי, ואז סיפרתם לו שיש לכם כלב, שטיח עבה ותקציב של 2,000 ש\"ח, נתתם לו מספיק מידע כדי לצמצם את רשימת הדגמים – ובתקווה לתת לכם את ההמלצה הכי טובה. מודעות דרושים חדשה של גוגל חושפת כי כל המידע הזה שתנדבו ל-Gemini עשוי לשמש את גוגל בקרוב כדי להציג […] The post תיראו מופתעים: הפרסומות גם בדרך ל-Gemini של גוגל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#14",
+     "title": "הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים",
+     "published": "2026-12-02T09:49:36+00:00",
+     "summary": "מאז שמטא השיקה את סוכן הבינה המלאכותית שלה, Muse, הוא מסתמן כלהיט רציני. אני כבר סיפרתי לכם כמה אני אוהב אותו, ובתוך כשבועיים מההשקה שלו, מטא כבר הפכה את מיוז ללב של כנס המפתחים השנתי שלה. במסגרת אותו כנס, היא גם חשפה את Muse Charm, הגאדג'ט הראשון למיוז, והבטיחה כי הוא יגיע בזמן לתקופת החגים. […] The post הגאדג'ט הראשון של מיוז, Muse Charm, מגיע למשתמשים appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#15",
+     "title": "פרסום ראשון: פלייטיקה מפטרת 15% מעובדיה, עשרות מהם בישראל",
+     "published": "2026-12-02T08:58:09+00:00",
+     "summary": "על פי המידע שהגיע לידי גיקטיים, חברת פיתוח משחקי המובייל הישראלית Playtika הודיעה היום (ד') לעובדיה על מהלך קיצוצים נרחב במסגרתו תפטר כ-15% מעובדיה. המשמעות הישירה היא שעשרות עובדים ישראליים יפוטרו במסגרת המהלך. עם זאת, רוב הפיטורים יתמקדו בסניפים של החברה בשאר העולם. המשחקים הוותיקים התכווצו, המשחק עם דיסני הפך ללהיט פלייטיקה מתמחה בפיתוח ובהפצה […] The post פרסום ראשון: פלייטיקה מפטרת 15% מעובדי"
+    },
+    {
+     "ref": "geektime#16",
+     "title": "התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo",
+     "published": "2026-12-02T07:43:46+00:00",
+     "summary": "רבים חשבו שההשקעה של אמזון ב-AI מסתכמת בעיקר כסף שהיא שפכה על אנת'רופיק (18 מיליארד דולר) וב-OpenAI (כ-50 מיליארד) והאמת? קשה להאשים אותם, כי בשנה האחרונה אמזון די שקטה בכל הנוגע למודלים בפיתוח עצמי. את התחושה הזו שיקף על הבמה בכנס AWS re:Invent גם פיטר דה סנטיס, סגן נשיא בכיר ומוביל פעילות ה-AI של אמזון, […] The post התשובה האמריקאית למודלים הסינים: אמזון משיקה את Ergo appeared first on גיקטיים ."
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -148,7 +256,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Qwen4-35B-A3B",
      "published": "2026-12-04T02:12:12+00:00",
-     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 166 # Comments: 27"
+     "summary": "Article URL: https://huggingface.co/Qwen/Qwen4-35B-A3B Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 238 # Comments: 46"
     },
     {
      "ref": "hn_frontpage#1",
@@ -160,85 +268,85 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#2",
      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
      "published": "2026-12-03T21:41:18+00:00",
-     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 234 # Comments: 172"
+     "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 241 # Comments: 175"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
      "published": "2026-12-03T20:30:54+00:00",
-     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 237 # Comments: 50"
+     "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 249 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "NixOS 26.11",
      "published": "2026-12-03T19:24:34+00:00",
-     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 411 # Comments: 174"
+     "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 421 # Comments: 175"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Post-quantum key exchange in Tailscale v1.106",
      "published": "2026-12-03T18:29:02+00:00",
-     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 345 # Comments: 57"
+     "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 352 # Comments: 60"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Prelude 9B open European model",
      "published": "2026-12-03T17:32:51+00:00",
-     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 829 # Comments: 208"
+     "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 832 # Comments: 210"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Rex is now available to everyone",
      "published": "2026-12-03T17:20:53+00:00",
-     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 701 # Comments: 243"
+     "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 721 # Comments: 247"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Laravel for COBOL",
      "published": "2026-12-03T16:37:44+00:00",
-     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 395 # Comments: 122"
+     "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 401 # Comments: 124"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "How far behind are open-weight models?",
      "published": "2026-12-03T16:22:57+00:00",
-     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 555 # Comments: 452"
+     "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 566 # Comments: 457"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
      "published": "2026-12-03T15:52:34+00:00",
-     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 433 # Comments: 148"
+     "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 441 # Comments: 150"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Mistral Crash Dynamics, aka Crashtral",
      "published": "2026-12-03T14:02:25+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-crash-dynamics/ Comments URL: https://news.ycombinator.com/item?id=50745806 Points: 150 # Comments: 12"
+     "summary": "Article URL: https://mistral.ai/news/mistral-crash-dynamics/ Comments URL: https://news.ycombinator.com/item?id=50745806 Points: 152 # Comments: 12"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "All software sucks (2007)",
      "published": "2026-12-03T13:16:56+00:00",
-     "summary": "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 189 # Comments: 220"
+     "summary": "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 190 # Comments: 221"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Cloudflare will be fully post-quantum in 2027",
      "published": "2026-12-03T12:26:38+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 776 # Comments: 411"
+     "summary": "Article URL: https://blog.cloudflare.com/project-quantum-leap/ Comments URL: https://news.ycombinator.com/item?id=50744609 Points: 784 # Comments: 415"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "Launching S3 Wormhole",
      "published": "2026-12-02T21:15:08+00:00",
-     "summary": "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 171 # Comments: 48"
+     "summary": "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 176 # Comments: 48"
     },
     {
      "ref": "hn_frontpage#15",
      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
      "published": "2026-12-02T21:04:24+00:00",
-     "summary": "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 185 # Comments: 104"
+     "summary": "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 188 # Comments: 104"
     }
    ]
   },

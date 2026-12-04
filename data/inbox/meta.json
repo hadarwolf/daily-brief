@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "prepared_at": "2026-12-04T03:33:35+00:00",
+ "prepared_at": "2026-12-04T04:01:33+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -41,23 +41,23 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2615,
+   "last": 3.2616,
    "prev_close": 3.2644,
    "change_pct": -0.09,
    "as_of": "2026-12-04"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.58,
+   "last": 89.49,
    "prev_close": 95.33,
-   "change_pct": -6.03,
+   "change_pct": -6.13,
    "as_of": "2026-12-03"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 52455.8711,
+   "last": 51994.8086,
    "prev_close": 58867.9922,
-   "change_pct": -10.89,
+   "change_pct": -11.68,
    "as_of": "2026-12-04"
   }
  },
