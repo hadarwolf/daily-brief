@@ -21,10 +21,42 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Bahia",
-     "away": "Mineiro",
+     "home": "Bragantino",
+     "away": "Fluminense",
      "status": "FINISHED",
      "score": "2-1"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Santos",
+     "away": "Botafogo",
+     "status": "FINISHED",
+     "score": "4-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Flamengo",
+     "away": "Chapecoense",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Paranaense",
+     "away": "São Paulo",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Campeonato Brasileiro Série A",
+     "kickoff_utc": "2026-12-03T00:30:00Z",
+     "home": "Palmeiras",
+     "away": "Coritiba",
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "Campeonato Brasileiro Série A",
@@ -61,42 +93,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Campeonato Brasileiro Série A",
      "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Palmeiras",
-     "away": "Coritiba",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Bragantino",
-     "away": "Fluminense",
+     "home": "Bahia",
+     "away": "Mineiro",
      "status": "FINISHED",
      "score": "2-1"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Santos",
-     "away": "Botafogo",
-     "status": "FINISHED",
-     "score": "4-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Flamengo",
-     "away": "Chapecoense",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Campeonato Brasileiro Série A",
-     "kickoff_utc": "2026-12-03T00:30:00Z",
-     "home": "Paranaense",
-     "away": "São Paulo",
-     "status": "FINISHED",
-     "score": "1-1"
     },
     {
      "competition": "Premier League",
@@ -125,18 +125,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-04T19:45:00Z",
-     "home": "Toulouse",
-     "away": "PSG",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-04T19:45:00Z",
      "home": "Bologna",
      "away": "Roma",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-04T19:45:00Z",
+     "home": "Toulouse",
+     "away": "PSG",
      "status": "TIMED",
      "score": null
     },
@@ -495,13 +495,13 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Chicago Bulls",
     "away": "Cleveland Cavaliers",
-    "score": "90-106",
-    "status": "4th Qtr"
+    "score": "104-116",
+    "status": "Final"
    },
    {
     "home": "Portland Trail Blazers",
     "away": "Utah Jazz",
-    "score": "6-6",
+    "score": "10-20",
     "status": "1st Qtr"
    }
   ],
@@ -723,6 +723,252 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    ]
   },
   {
+   "outlet": "ESPN NBA",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_nba#0",
+     "title": "No. 3 in 3s: Heat's Thompson passes Allen",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "Klay Thompson passed Ray Allen for third place on the NBA's career 3-pointers list Thursday night."
+    },
+    {
+     "ref": "espn_nba#1",
+     "title": "Kings GM Perry on Christie firing: We are better than a 2-19 team",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season."
+    },
+    {
+     "ref": "espn_nba#2",
+     "title": "Sources: Suns trading Green to Pelicans for Murray",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "The Suns are trading Jalen Green to the Pelicans for Dejounte Murray, a second-round pick and a second-round swap, sources told ESPN."
+    },
+    {
+     "ref": "espn_nba#3",
+     "title": "Doncic makes NBA history with 45-point triple-double as Lakers rally to win",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "Lakers star Luka Doncic became the first player in NBA history to have more than one career game in which he had at least 45 points, 10 rebounds, 10 assists and five steals."
+    },
+    {
+     "ref": "espn_nba#4",
+     "title": "Maxey uses dustup with Nuggets' Gordon to jumpstart blowout win",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "Tyrese Maxey said a confrontation with Nuggets forward Aaron Gordon helped fuel the start of a blowout win for a 76ers team missing several key players."
+    },
+    {
+     "ref": "espn_nba#5",
+     "title": "Raptors' Rajakovic fined $25K for postgame rant over officiating",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "Raptors coach Darko Rajakovic was hit with a $25,000 fine by the NBA following his rant after Tuesday's loss in which he called the officiating \"complete B.S.\""
+    },
+    {
+     "ref": "espn_nba#6",
+     "title": "Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "The NBA fined Grizzlies guard Cam Spencer $25,000 after he kicked a water bottle into the stands following Tuesday's 103-97 road loss to the Sixers."
+    },
+    {
+     "ref": "espn_nba#7",
+     "title": "Pistons' Duren sprains ankle while rehabbing hamstring, out another week",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "The Pistons' Jalen Duren, who was rehabbing his hamstring, sprained his ankle during a workout Monday and is out at least another week."
+    },
+    {
+     "ref": "espn_nba#8",
+     "title": "🏆 Cup bracket: The field is set for the Knockout Rounds",
+     "published": "2026-12-04T03:09:05+00:00",
+     "summary": "null"
+    },
+    {
+     "ref": "espn_nba#9",
+     "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
+     "published": "2026-12-04T02:37:22+00:00",
+     "summary": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list."
+    },
+    {
+     "ref": "espn_nba#10",
+     "title": "Five NBA blockbusters that shouldn't wait for February",
+     "published": "2026-12-04T02:18:32+00:00",
+     "summary": "NBA trade season is fast approaching. Let's examine five major moves that shouldn't wait until February's deadline."
+    },
+    {
+     "ref": "espn_nba#11",
+     "title": "Grading the Murray-Green trade: Why the Pelicans get a C",
+     "published": "2026-12-04T02:18:32+00:00",
+     "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Jalen Green to New Orleans and Dejounte Murray to Phoenix."
+    },
+    {
+     "ref": "espn_nba#12",
+     "title": "Why Wemby might be the greatest defender the NBA has ever seen",
+     "published": "2026-12-03T21:39:24+00:00",
+     "summary": "There's a reasonable argument that Victor Wembanyama is playing at a higher level on defense now than anyone in NBA history. These numbers prove it."
+    },
+    {
+     "ref": "espn_nba#13",
+     "title": "New 2027 NBA mock draft: Who the Pelicans, Wizards take at the top",
+     "published": "2026-12-03T21:26:42+00:00",
+     "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?"
+    },
+    {
+     "ref": "espn_nba#14",
+     "title": "Why Dejounte Murray benefits more than Jalen Green in the Pelicans-Suns trade",
+     "published": "2026-12-03T17:40:10+00:00",
+     "summary": "Eric Moody thinks Dejounte Murray will benefit from having been traded, but the jury is out on Jalen Green."
+    },
+    {
+     "ref": "espn_nba#15",
+     "title": "Enough of the Nikola Jokic bust talk; Is Kel'el Ware a must-add?",
+     "published": "2026-12-03T17:40:10+00:00",
+     "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy."
+    },
+    {
+     "ref": "espn_nba#16",
+     "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
+     "published": "2026-12-02T14:56:59+00:00",
+     "summary": "ESPN NBA insiders examine what's plaguing all 30 teams in our latest rankings update."
+    },
+    {
+     "ref": "espn_nba#17",
+     "title": "Nikola Jokic, the struggling Nuggets and the 'elephant in the room'",
+     "published": "2026-12-02T14:56:59+00:00",
+     "summary": "The 2023 NBA champs are off to a slow start after not making any big changes in the offseason."
+    }
+   ]
+  },
+  {
+   "outlet": "ESPN FC",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_soccer#0",
+     "title": "⚽ Ian Darke's Premier League breakouts, from Gross to Ngumoha",
+     "published": "2026-12-04T00:28:06+00:00",
+     "summary": "We're obsessed with superstars in world soccer, but Ian Darke has picked out 10 breakout players this season."
+    },
+    {
+     "ref": "espn_soccer#1",
+     "title": "MLS reveals new format, five-division lineup for 2027-28 season",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar."
+    },
+    {
+     "ref": "espn_soccer#2",
+     "title": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham."
+    },
+    {
+     "ref": "espn_soccer#3",
+     "title": "Sources: Pro Ref admits VAR error over Gyökeres handball vs. Man City",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Pro Ref has accepted that Viktor Gyökeres' handball should have been sent for an on-field review by the VAR team, sources have told ESPN."
+    },
+    {
+     "ref": "espn_soccer#4",
+     "title": "419 uninterrupted passes: Brazilian relegation battle comes to bizarre end",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "The battle to avoid relegation from Brazil's top tier came to a controversial end on Wednesday as Mirassol completed 419 interrupted passes against Gremio."
+    },
+    {
+     "ref": "espn_soccer#5",
+     "title": "Sunderland: Refs' body acknowledged 'mistake' in allowing Liverpool goal",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Sunderland say Pro Ref has accepted it was a mistake to allow Liverpool's contentious opening goal in the north-east club's 2-1 loss at Anfield."
+    },
+    {
+     "ref": "espn_soccer#6",
+     "title": "Pochettino: United players getting 'microdoses' of preseason training",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Mauricio Pochettino is giving Manchester United players a crash course of \"micro-doses\" of preseason training to halt their slide towards relegation."
+    },
+    {
+     "ref": "espn_soccer#7",
+     "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Lamine Yamal will be out until January after injuring his hamstring in Barcelona's 2-1 win over Atlético Madrid on Wednesday."
+    },
+    {
+     "ref": "espn_soccer#8",
+     "title": "Sources: Endrick tells Real Madrid he wants to leave in January",
+     "published": "2026-12-04T00:28:05+00:00",
+     "summary": "Brazilian forward Endrick has informed Real Madrid of his wish to leave the club in the winter transfer window, sources told ESPN."
+    },
+    {
+     "ref": "espn_soccer#9",
+     "title": "Liverpool, Chelsea win late; Man United lose again: Premier League reaction",
+     "published": "2026-12-03T21:51:32+00:00",
+     "summary": "Last-gasp goals, seismic results, and another defeat for Manchester United. The ESPN team breaks down all the action from a near-full slate of midweek Premier League action."
+    },
+    {
+     "ref": "espn_soccer#10",
+     "title": "VAR review: Why did Liverpool's goal stand after ball appeared to go out of play?",
+     "published": "2026-12-03T21:51:32+00:00",
+     "summary": "Liverpool's Dominik Szoboszlai appeared to run the ball out of play in the buildup to Liverpool's opener."
+    },
+    {
+     "ref": "espn_soccer#11",
+     "title": "Tombides' legacy lives on at U17 World Cup",
+     "published": "2026-12-03T21:50:54+00:00",
+     "summary": "As part of this year's U17 World Cup, nearly every player has been offered the chance to learn who Dylan Tombides is and the legacy his family has forged in his honour since his death."
+    },
+    {
+     "ref": "espn_soccer#12",
+     "title": "Pochettino's Manchester United nightmare is only getting worse",
+     "published": "2026-12-03T21:49:06+00:00",
+     "summary": "Manchester United's crisis has only deepened under head coach Mauricio Pochettino, whose historically poor start has compounded the club's relegation fears."
+    },
+    {
+     "ref": "espn_soccer#13",
+     "title": "Relegation scraps are every player's nightmare -- and Man United are living it",
+     "published": "2026-12-03T21:49:06+00:00",
+     "summary": "Man United's players are finally coming to terms with the fact that they truly could be relegated."
+    },
+    {
+     "ref": "espn_soccer#14",
+     "title": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open",
+     "published": "2026-12-03T18:01:45+00:00",
+     "summary": "The two favorites of MLS Cup playoffs are already out, but there was plenty more to talk about in a dramatic Round 1."
+    },
+    {
+     "ref": "espn_soccer#15",
+     "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
+     "published": "2026-12-03T17:18:02+00:00",
+     "summary": "With the midseason point ahead, Bill Connelly assesses which Premier League team has benefited the most from summer transfers, who has suffered far more than expected and how the top players have performed."
+    },
+    {
+     "ref": "espn_soccer#16",
+     "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
+     "published": "2026-12-03T17:18:02+00:00",
+     "summary": "null"
+    },
+    {
+     "ref": "espn_soccer#17",
+     "title": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
+     "published": "2026-12-03T17:14:22+00:00",
+     "summary": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest."
+    },
+    {
+     "ref": "espn_soccer#18",
+     "title": "January transfer window preview: What do Europe's big clubs need?",
+     "published": "2026-12-03T17:14:22+00:00",
+     "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?"
+    },
+    {
+     "ref": "espn_soccer#19",
+     "title": "How Pascal Gross, 35, became the Premier League's best player this season",
+     "published": "2026-12-03T13:27:13+00:00",
+     "summary": "He's among the Premier League's oldest players, had re-joined Brighton in an under-the-radar transfer, but is now one of the league's best performers. ESPN speaks to Gross himself to find out why."
+    },
+    {
+     "ref": "espn_soccer#20",
+     "title": "How losing to Jamaica has radically shifted the USWNT's World Cup path",
+     "published": "2026-12-03T08:53:30+00:00",
+     "summary": "The United States had already qualified for the World Cup, but Tuesday's shock defeat to Jamaica will have ramifications that will ring through well into next year's tournament."
+    }
+   ]
+  },
+  {
    "outlet": "Google News — Inter Miami",
    "lang": "en",
    "items": [
@@ -734,147 +980,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "MLS Announces Major Competition Format Changes for 2027-2028 Season - Tempo.co English",
-     "published": "2026-12-04T00:48:35+00:00",
-     "summary": "MLS Announces Major Competition Format Changes for 2027-2028 Season Tempo.co English"
-    },
-    {
-     "ref": "gnews_inter_miami#2",
      "title": "New MLS scheduling format could have Lionel Messi visiting Austin - Austin American-Statesman",
      "published": "2026-12-04T00:27:17+00:00",
      "summary": "New MLS scheduling format could have Lionel Messi visiting Austin Austin American-Statesman"
     },
     {
-     "ref": "gnews_inter_miami#3",
-     "title": "Beckham says Pochettino can transform Man United - Soccer America",
-     "published": "2026-12-04T00:15:26+00:00",
-     "summary": "Beckham says Pochettino can transform Man United Soccer America"
-    },
-    {
-     "ref": "gnews_inter_miami#4",
-     "title": "MLS Playoffs Eastern Conference: New England beats Philadelphia to advance - Soccer America",
-     "published": "2026-12-04T00:03:25+00:00",
-     "summary": "MLS Playoffs Eastern Conference: New England beats Philadelphia to advance Soccer America"
-    },
-    {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#2",
      "title": "Baltimore soccer stadium plans uncertain as D.C. United looks elsewhere - Baltimore Sun",
      "published": "2026-12-03T23:05:43+00:00",
      "summary": "Baltimore soccer stadium plans uncertain as D.C. United looks elsewhere Baltimore Sun"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#3",
      "title": "ASN article: MLS Playoff thoughts: Revs, Cincy, Crew, & Caps impress. Miami, LAFC, & Nashville out - American Soccer Now",
      "published": "2026-12-03T22:57:20+00:00",
      "summary": "ASN article: MLS Playoff thoughts: Revs, Cincy, Crew, & Caps impress. Miami, LAFC, & Nashville out American Soccer Now"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#4",
      "title": "Lionel Messi's Inter Miami Sent Packing As MLS Cup Playoff Conference Semifinals Take Shape - Gooner Daily",
      "published": "2026-12-03T22:55:41+00:00",
      "summary": "Lionel Messi's Inter Miami Sent Packing As MLS Cup Playoff Conference Semifinals Take Shape Gooner Daily"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#5",
      "title": "New England Revolution To Win It All? Predicting MLS Cup Bracket Through The Final - FOX Sports",
      "published": "2026-12-03T22:45:05+00:00",
      "summary": "New England Revolution To Win It All? Predicting MLS Cup Bracket Through The Final FOX Sports"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#6",
      "title": "Inter Miami Declines Galarza Purchase Option - Wisevoter",
      "published": "2026-12-03T20:54:49+00:00",
      "summary": "Inter Miami Declines Galarza Purchase Option Wisevoter"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#7",
      "title": "New MLS format to bring changes for Lionel Messi, Inter Miami in 2027-28 season - World Soccer Talk",
      "published": "2026-12-03T20:47:56+00:00",
      "summary": "New MLS format to bring changes for Lionel Messi, Inter Miami in 2027-28 season World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#8",
      "title": "Ranking the Conference Semifinalists: Who are MLS Cup favorites? - Yahoo Sports",
      "published": "2026-12-03T20:38:06+00:00",
      "summary": "Ranking the Conference Semifinalists: Who are MLS Cup favorites? Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#9",
      "title": "Lionel Messi, Inter Miami involved in new six-team division as MLS changes format for 2027-28 - Bolavip US",
      "published": "2026-12-03T20:15:09+00:00",
      "summary": "Lionel Messi, Inter Miami involved in new six-team division as MLS changes format for 2027-28 Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#10",
      "title": "Lionel Messi’s Inter Miami reportedly begin rebuild with first departure of the offseason - World Soccer Talk",
      "published": "2026-12-03T20:12:51+00:00",
      "summary": "Lionel Messi’s Inter Miami reportedly begin rebuild with first departure of the offseason World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#11",
      "title": "Columbus Inter Miami Soccer - Columbia Missourian",
      "published": "2026-12-03T20:08:30+00:00",
      "summary": "Columbus Inter Miami Soccer Columbia Missourian"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#12",
      "title": "MLS Announces New Competition Format for the 2027-28 MLS Season - Inter Miami CF",
      "published": "2026-12-03T19:05:32+00:00",
      "summary": "MLS Announces New Competition Format for the 2027-28 MLS Season Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#13",
      "title": "The 2026 MLS champion is getting closer: Here's how the conference semifinals stand - voz.us",
      "published": "2026-12-03T18:17:08+00:00",
      "summary": "The 2026 MLS champion is getting closer: Here's how the conference semifinals stand voz.us"
     },
     {
-     "ref": "gnews_inter_miami#17",
-     "title": "Inter Miami CF corners and cards stats 2025 - 懂球帝",
-     "published": "2026-12-03T18:10:37+00:00",
-     "summary": "Inter Miami CF corners and cards stats 2025 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#14",
      "title": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open - ESPN",
      "published": "2026-12-03T17:29:00+00:00",
      "summary": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open ESPN"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#15",
      "title": "Even With Lionel Messi Carrying the Load, Inter Miami’s 2026 Roster Fell Short - Yahoo Sports",
      "published": "2026-12-03T17:15:11+00:00",
      "summary": "Even With Lionel Messi Carrying the Load, Inter Miami’s 2026 Roster Fell Short Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#16",
      "title": "Is Lionel Messi's influence actually derailing Inter Miami's progress? - Yahoo Sports",
      "published": "2026-12-03T17:00:00+00:00",
      "summary": "Is Lionel Messi's influence actually derailing Inter Miami's progress? Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#17",
      "title": "David Beckham told Man United takeover would be 'statement' as he sends message to club - Manchester Evening News",
      "published": "2026-12-03T16:52:00+00:00",
      "summary": "David Beckham told Man United takeover would be 'statement' as he sends message to club Manchester Evening News"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami transfer plans: The positions Lionel Messi’s team wants to strengthen for 2027 - Diario AS",
      "published": "2026-12-03T16:32:36+00:00",
      "summary": "Inter Miami transfer plans: The positions Lionel Messi’s team wants to strengthen for 2027 Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#19",
      "title": "Neymar Won’t Join Messi at Inter Miami: Likely to Re-Sign with Santos Until 2027—What’s Missing? - Soy Futbol",
      "published": "2026-12-03T15:25:22+00:00",
      "summary": "Neymar Won’t Join Messi at Inter Miami: Likely to Re-Sign with Santos Until 2027—What’s Missing? Soy Futbol"
     },
     {
+     "ref": "gnews_inter_miami#20",
+     "title": "Inter Miami CF Names American Airlines Official Airline Partner - https://safariindia.com/",
+     "published": "2026-12-03T09:41:28+00:00",
+     "summary": "Inter Miami CF Names American Airlines Official Airline Partner https://safariindia.com/"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
+     "title": "Inter Miami CF Official Team Store Brings Fans Exciting Black Friday Deals! - Inter Miami CF",
+     "published": "2026-12-03T09:08:53+00:00",
+     "summary": "Inter Miami CF Official Team Store Brings Fans Exciting Black Friday Deals! Inter Miami CF"
+    },
+    {
+     "ref": "gnews_inter_miami#22",
+     "title": "Highlights Toronto vs Inter Miami CF: Toronto 2-1 Inter Miami CF, goals and key moments | All Football - 懂球帝",
+     "published": "2026-12-02T22:24:13+00:00",
+     "summary": "Highlights Toronto vs Inter Miami CF: Toronto 2-1 Inter Miami CF, goals and key moments | All Football 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Inter Miami Opens Champions Cup Play Feb. 2 - Wisevoter",
+     "published": "2026-12-02T18:22:25+00:00",
+     "summary": "Inter Miami Opens Champions Cup Play Feb. 2 Wisevoter"
+    },
+    {
      "ref": "gnews_inter_miami#24",
-     "title": "David Beckham reveals hidden sleeper pick for 2026 FIFA World Cup, plus his favorite memory as a player - ABC News - Breaking News, Latest News and Videos",
-     "published": "2026-12-03T11:35:07+00:00",
-     "summary": "David Beckham reveals hidden sleeper pick for 2026 FIFA World Cup, plus his favorite memory as a player ABC News - Breaking News, Latest News and Videos"
+     "title": "Bid for Good: Inter Miami CF Foundation Signed Memorabilia Online Auction is Back - Inter Miami CF",
+     "published": "2026-12-02T17:35:28+00:00",
+     "summary": "Bid for Good: Inter Miami CF Foundation Signed Memorabilia Online Auction is Back Inter Miami CF"
     }
    ]
   },

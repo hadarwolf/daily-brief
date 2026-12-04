@@ -18,117 +18,117 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk",
+     "published": "2026-12-04T03:23:47+00:00",
+     "summary": "China’s central bank is increasing year-end liquidity support, signaling an intention to keep borrowing costs low at a time of slowing economic growth, resurgent credit risks and weakening stocks."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "China’s National Team Bought Record ETFs in November, Says BI",
+     "published": "2026-12-04T03:12:30+00:00",
+     "summary": "China’s state-backed investors bought a record amount of exchange-traded funds last month, according to Bloomberg Intelligence, as policymakers stepped up efforts to arrest a deepening stock selloff."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Gulf States Press Ahead With Megaprojects",
      "published": "2026-12-04T03:07:55+00:00",
      "summary": "Gulf countries are pressing ahead with billions of dollars in spending on airports, theme parks and infrastructure despite the ongoing regional tensions. The investments are aimed at supporting economic growth, protecting jobs and developing alternative trade routes as the conflict disrupts the region. Bloomberg’s Zainab Fattah reports. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#3",
+     "title": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
+     "published": "2026-12-04T03:02:16+00:00",
+     "summary": "The yen may face renewed selling pressure if US jobs data bolster expectations for further Federal Reserve tightening, after US-Japan talks offered little indication of a more forceful response to the currency’s weakness."
+    },
+    {
+     "ref": "bloomberg_markets#4",
      "title": "India Bond Traders Divided Over the Size of RBI’s Rate Hike",
      "published": "2026-12-04T02:32:19+00:00",
      "summary": "Clues on the path of monetary policy beyond Friday will likely drive yields."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#5",
      "title": "Nvidia Investors Ignore Huang Senate Drama With Earnings Booming",
      "published": "2026-12-04T02:18:44+00:00",
      "summary": "Congressional testimony from Nvidia Corp. Chief Executive Officer Jensen Huang this week raised questions about his leadership as he repeatedly said he was unaware that the company’s chips were being diverted to China."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#6",
      "title": "Korean Won Advances to Two-Year High, Defying Dollar Strength",
      "published": "2026-12-04T01:45:50+00:00",
      "summary": "South Korea’s won advanced to its highest level against the dollar in more than two years as the nation’s giant chipmakers converted their foreign-exchange earnings into local currency and as overseas buyers bought local stocks."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#7",
      "title": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
      "published": "2026-12-04T00:49:40+00:00",
      "summary": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#8",
      "title": "Beijing HyperStrong CEO on CATL Parnership",
      "published": "2026-12-04T00:41:20+00:00",
      "summary": "Chinese energy-storage firm, Beijing HyperStrong, is ramping up its global ambitions, saying it expects overseas markets to account for half its revenue by around 2029. CEO, Jianhui Zhang, told Bloomberg’s Annabelle Droulers exclusively about the company’s growth prospects in China, Europe, and the US. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#9",
      "title": "Korean Stocks Fall From Cusp of Bull Market as AI Trade Wavers",
      "published": "2026-12-04T00:41:02+00:00",
      "summary": "South Korean stocks pulled back from the brink of a bull market as a report that OpenAI fell short of its internal sales target hurt sentiment over the AI trade."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#10",
      "title": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
      "published": "2026-12-04T00:36:44+00:00",
      "summary": "R.R. Donnelley & Sons agreed to pay the US Securities and Exchange Commission more than $17.5 million to settle a probe into a Brazilian unit’s handling of standardized testing printing contracts."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#11",
      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
      "published": "2026-12-04T00:21:01+00:00",
      "summary": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility that would force traders to reassess their Federal Reserve expectations for 2027."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#12",
      "title": "Cantor-Backed BGC Alerts Singapore Police Over Unusual Trades",
      "published": "2026-12-04T00:08:36+00:00",
      "summary": "Cantor Fitzgerald LP-backed BGC Group Inc. contacted police and the financial regulator in Singapore over trades handled by one of its fuel brokers that included a firm which has been part-owned by her father since last year, according to people familiar with the matter."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#13",
      "title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
      "published": "2026-12-03T23:58:21+00:00",
      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#14",
      "title": "Gold Holds Gains as AI-Driven Crypto Rout Revives Haven Demand",
      "published": "2026-12-03T23:49:51+00:00",
      "summary": "Gold held gains as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies, putting it on track for a second weekly advance."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#15",
      "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
      "published": "2026-12-03T23:30:36+00:00",
      "summary": "Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#16",
      "title": "Latest Oil Market News and Analysis for Dec. 4",
      "published": "2026-12-03T23:02:34+00:00",
      "summary": "Oil steadied after dropping on Thursday, as escalating clashes between the US and Iran competed with expectations for ample global supplies."
     },
     {
-     "ref": "bloomberg_markets#14",
-     "title": "Smith & Wesson Ups Target on Higher Demand As Gun Debate Unfolds",
-     "published": "2026-12-03T22:40:56+00:00",
-     "summary": "Gun manufacturer Smith & Wesson Brands Inc. boosted its sales guidance on surging demand for revolvers, rifles and silencers as a US Supreme Court case revives a long-standing debate on firearm control."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-     "published": "2026-12-03T22:36:13+00:00",
-     "summary": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks."
-    },
-    {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
      "published": "2026-12-03T22:32:00+00:00",
      "summary": "Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "Stocks Decline on OpenAI Report, Bitcoin Falls: Markets Wrap",
      "published": "2026-12-03T22:25:57+00:00",
      "summary": "Asian stocks declined with US equity-index futures after a report on OpenAI falling behind internal targets raised questions about how much further the recovery in the AI trade can run. Bitcoin dropped for a third day after plunging Thursday."
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "White House Energy Dominance Director on Permitting Bill",
-     "published": "2026-12-03T22:25:30+00:00",
-     "summary": "President Trump signed the Bipartisan American Affordability and Jobs Act, which is designed to accelerate approvals for major infrastructure projects, including pipelines, power plants, transmission lines, roads, highways and airports. Jarrod Agen, Executive Director of the White House National Energy Dominance Council, said the law aims to lower costs by enabling construction and investment, emp"
     },
     {
      "ref": "bloomberg_markets#19",
@@ -364,153 +364,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+     "published": "2026-12-04T03:28:00+00:00",
+     "summary": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "Reversing Yen Weakness Hinges on Japan’s Own Policy Moves",
      "published": "2026-12-04T02:46:00+00:00",
      "summary": "A fundamental reversal of the yen’s depreciation will require Japan’s own efforts, such as restoring fiscal credibility and delivering steady interest-rate increases by the Bank of Japan, said Nomura."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
      "published": "2026-12-04T02:04:00+00:00",
      "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different—and far more willing to share those views when the stock underperforms"
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Oil Muted as Positive Supply Signs Vie With War Risks",
      "published": "2026-12-04T02:02:00+00:00",
      "summary": "Oil prices were subdued at the start of the Asian session after declining as the prospect of oversupply overshadowed continued concerns about hostilities in the Middle East."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Gold Drops Amid Interest-Rate Headwinds",
      "published": "2026-12-04T01:07:00+00:00",
      "summary": "Gold edged lower in Asian trade. The yellow metal could be facing headwinds from rising interest rates while also being caught up in the recent liquidity-driven sell off, said Neuberger."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Nikkei Rises 0.2%, Led by Chip Stocks",
      "published": "2026-12-04T00:33:00+00:00",
      "summary": "Japan’s Nikkei Stock Average was up 0.2% at 61720.19 as gains in chip-related shares offset losses in auto and financial stocks."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Dollar Strongest in 19 Months",
      "published": "2026-12-03T23:07:00+00:00",
      "summary": "The WSJ Dollar Index rose to its highest level since April 2025."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Health Care Roundup: Market Talk",
      "published": "2026-12-03T21:57:00+00:00",
      "summary": "Find insight on Sanofi, CSL, BeOne Medicines and more in the latest Market Talks covering Health Care."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "AI Is Threatening to Swallow the Crypto Trade",
      "published": "2026-12-03T21:55:00+00:00",
      "summary": "A new warning about cryptography threats marks latest blow for bitcoin, which had already lost luster among traders."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "Basic Materials Roundup: Market Talk",
      "published": "2026-12-03T21:55:00+00:00",
      "summary": "Find insight on BHP Group, Lundin Mining, Antofagasta and more in the latest Market Talks covering Basic Materials."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#10",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-03T21:55:00+00:00",
      "summary": "Find insight on Eni, European utilities stocks, Orsted and more in the latest Market Talks covering Energy and Utilities."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#11",
      "title": "Tech, Media & Telecom Roundup: Market Talk",
      "published": "2026-12-03T21:55:00+00:00",
      "summary": "Find insight on Salesforce, Temu, the Singapore telecommunications sector and more in the latest Market Talks covering Technology, Media and Telecom."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#12",
      "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
      "published": "2026-12-03T21:54:00+00:00",
      "summary": "U.S. stocks finished mixed in choppy trading as traders viewed Nvidia’s difficulty as its rivals’ opportunity, rotating out of the artificial-intelligence leader and into other chip makers."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-03T21:53:00+00:00",
      "summary": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Jensen Huang Faces Tough Questions",
      "published": "2026-12-03T21:28:00+00:00",
      "summary": "Plus, crypto gets slammed while cybersecurity plays rally."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "Natural Gas Gains 3% After Storage Report",
      "published": "2026-12-03T21:02:00+00:00",
      "summary": "Natural gas futures climbed amid evidence of steady supply and demand despite the milder weather forecasts for much of the Midwest and Northeast U.S."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
      "published": "2026-12-03T21:00:00+00:00",
      "summary": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes"
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "Crude Oil Settles Lower on Supply View",
      "published": "2026-12-03T20:11:00+00:00",
      "summary": "Crude oil futures settled down, following data released by the EIA showing a 3.3 million uptick in commercial crude stocks."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "Treasury Yields Stabilize at High Levels",
      "published": "2026-12-03T19:52:00+00:00",
      "summary": "U.S. Treasury yields were little changed, as investors awaited the November jobs report ahead of next week’s Federal Reserve interest-rate decision."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
      "published": "2026-12-03T19:34:00+00:00",
      "summary": "U.S. stocks were mixed amid a selloff in crypto assets after warnings about risks to the encryption technology that secures digital currencies."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
      "published": "2026-12-03T19:00:00+00:00",
      "summary": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let’s see how well you’ve kept up."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "Bitcoin Drops on NSA Encryption Warning",
      "published": "2026-12-03T18:55:00+00:00",
      "summary": "Bitcoin fell 12% to its lowest level in over two years after a government agency sounded the alarm on the underlying encryption technology behind the flagship cryptocurrency."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "Comex Gold Settles 2.52% Higher at $3743.80",
      "published": "2026-12-03T18:44:00+00:00",
      "summary": "Gold settled 2.5% higher and silver rose 3.8%, with both metals up for a second-consecutive session."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
      "published": "2026-12-03T18:10:00+00:00",
      "summary": "Toronto-Dominion Bank is lifting its dividend payout for a second time this year as the Canadian lender chases greater efficiencies and cost savings and leans into artificial intelligence."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
      "published": "2026-12-03T14:18:00+00:00",
      "summary": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-     "published": "2026-12-03T14:04:00+00:00",
-     "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     }
    ]
   }
@@ -532,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2557,
+   "last": 3.2615,
    "prev_close": 3.2644,
-   "change_pct": -0.27,
+   "change_pct": -0.09,
    "as_of": "2026-12-04"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.65,
+   "last": 89.58,
    "prev_close": 95.33,
-   "change_pct": -5.96,
+   "change_pct": -6.03,
    "as_of": "2026-12-03"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 52131.8281,
+   "last": 52455.8711,
    "prev_close": 58867.9922,
-   "change_pct": -11.44,
+   "change_pct": -10.89,
    "as_of": "2026-12-04"
   }
  },
