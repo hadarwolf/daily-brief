@@ -24,158 +24,177 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2024,
-   "text": "South Korean President Yoon Suk Yeol (pictured) declares martial law.",
+   "year": 2017,
+   "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
    "context": [
-    "Yoon Suk Yeol is a South Korean politician who served as the 13th President of South Korea from 2022 until his removal from office in 2025. A member of the People Power Party during his presidency, he had the shortest presidency as an elected leader in the country's democratic history. Yoon previously served as prosecutor general from 2019 to 2021. Yoon is currently serving a life sentence in prison after being convicted of heading an insurrection and other crimes."
+    "\"Il Canto degli italiani\" is a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, currently used as the national anthem of Italy. It is known among Italians as the \"Inno di Mameli\"—after the author of the lyrics—or as \"Fratelli d'Italia\"—from the song's opening line. The piece, in 44 time signature and B-flat major key, has six strophes, and a refrain sung after each. The sixth group of verses, almost never performed, recalls the text of the first strophe."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2009,
-   "text": "A suicide bombing in Mogadishu, Somalia, killed 25 people, including three ministers of the Transitional Federal Government.",
+   "year": 2006,
+   "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
    "context": [
-    "The 2009 Hotel Shamo bombing occurred at the Hotel Shamo in Mogadishu, Somalia, on 3 December 2009. The suicide bombing killed 25 people, including three ministers of the Transitional Federal Government, and injured 60 more, making it the deadliest attack in Somalia since the Beledweyne bombing on 18 June 2009 that claimed more than 30 lives."
+    "The Jena Six were six black teenagers in Jena, Louisiana, United States, convicted in the 2006 beating of Justin Barker, a white student at the local Jena High School, which they also attended. Barker was injured on December 4, 2006, by the members of the Jena Six, and received treatment at an emergency room. While the case was pending, it was often cited by some media commentators as an example of racial injustice in the United States. Some commentators believed that the defendants had been charged initially with too-serious offenses and had been treated unfairly."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1999,
-   "text": "NASA lost contact with the Mars Polar Lander moments before it reached the atmosphere of Mars and disappeared.",
+   "year": 1992,
+   "text": "U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War.",
    "context": [
-    "The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle, the International Space Station (ISS), and the ongoing multinational Artemis program."
+    "George Herbert Walker Bush was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989. A pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations, Bush was the father of the 43rd president of the United States, George W. Bush."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1994,
-   "text": "Sony released the PlayStation, the first computer entertainment platform to ship 100 million units.",
+   "year": 1992,
+   "text": "U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War.",
    "context": [
-    "Sony Interactive Entertainment LLC (SIE) is an American video game and digital entertainment company of Japanese conglomerate Sony Group Corporation. It primarily operates the PlayStation brand of video game consoles and products. It is also the world's largest company in the video game industry based on its equity investments and revenue."
+    "George Herbert Walker Bush was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989. A pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations, Bush was the father of the 43rd president of the United States, George W. Bush."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1990,
-   "text": "Mary Robinson took office as the first female president of Ireland.",
+   "year": 1986,
+   "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
    "context": [
-    "Mary Therese Winifred Robinson is an Irish politician who served as the president of Ireland from December 1990 to September 1997. She was the country's first female president. Robinson had previously served as a senator in Seanad Éireann from 1969 to 1989, and as a councillor on Dublin Corporation from 1979 to 1983. Although she had been briefly affiliated with the Labour Party during her time as a senator, she became the first independent candidate to win the presidency and the first not to have had the support of Fianna Fáil. Following her time as president, Robinson became the United Nations High Commissioner for Human Rights from 1997 to 2002."
+    "The Port of Savannah is a major U.S. seaport located at Savannah, Georgia. Its facilities for oceangoing vessels line both sides of the Savannah River and are approximately 18 miles (29 km) from the Atlantic Ocean. Operated by the Georgia Ports Authority (GPA), the Port of Savannah competes primarily with the Port of Charleston in Charleston, South Carolina to the northeast, and the Port of Jacksonville in Jacksonville, Florida to the south. The GPA operates one other Atlantic seaport in Georgia, the Port of Brunswick. The state also manages three interior ports linked to the Gulf of Mexico: Port Bainbridge, Port Columbus, and a facility at Cordele, Georgia linked by rail to the Port of Savannah. In the 1950s, the Port of Savannah was the only facility to see an increase in trade while the country experienced a decline in trade of 5%. It was chaired and led by engineer Dr. Blake Van Leer."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1979,
-   "text": "Following the result of a two-day referendum, the current Constitution of Iran was adopted.",
+   "year": 1980,
+   "text": "The English rock group Led Zeppelin officially disbanded.",
    "context": [
-    "A constitutional referendum was held in Iran on 2 and 3 December 1979, in which the new Islamic constitution was approved by 99.5% of voters."
+    "Led Zeppelin were an English rock band formed in London in 1968. The band comprised vocalist Robert Plant, guitarist Jimmy Page, bass-guitarist and keyboardist John Paul Jones and drummer John Bonham. Their combination of a heavy electric-guitar sound with elements of blues and folk music popularised album-oriented rock and stadium rock and established them as the progenitor of hard rock and heavy metal. They are amongst the best-selling music artists of all time, with an estimated 200 to 300 million records sold worldwide."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1979,
-   "text": "Eleven people were crushed in a human stampede at a concert by British rock band the Who in Cincinnati, Ohio, U.S.",
+   "year": 1978,
+   "text": "Following the murder of Mayor George Moscone, Dianne Feinstein became San Francisco's first female mayor.",
    "context": [
-    "The Who concert disaster was a crowd disaster that occurred on December 3, 1979, when the English rock band the Who performed at Riverfront Coliseum in Cincinnati, Ohio, United States. Amidst confusion about the concert's start time, not all entry doors to the coliseum opened; a rush of concert-goers into the few open doors resulted in the deaths of 11 people."
+    "On November 27, 1978, George Moscone, the 37th mayor of San Francisco, and Harvey Milk, a member of the San Francisco Board of Supervisors, were both shot and killed inside San Francisco City Hall by former supervisor Dan White. On the morning of that day, Moscone intended to announce that the Supervisor position from which White had previously resigned would be given to someone else. White, angered, entered City Hall before the scheduled announcement and first shot Moscone in the Mayor's office, then Milk in White's former office space, before escaping the building. Board of Supervisors president Dianne Feinstein first announced Moscone and Milk's deaths to the media, and because of Moscone's death, succeeded him as acting mayor."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1976,
-   "text": "Jamaican reggae musician Bob Marley survived an assassination attempt by seven gunmen in Kingston.",
+   "year": 1971,
+   "text": "Indo-Pakistani War: The Indian Navy launched a successful attack against the Pakistan Navy at Karachi, sinking three ships with no Indian casualties.",
    "context": [
-    "Reggae is a music genre that originated in Jamaica in the late 1960s. The term also refers to the modern popular music of Jamaica and its diaspora. The 1968 single by Toots and the Maytals titled \"Do the Reggay\" was the first popular song to use the word reggae, effectively naming the genre and introducing it to a global audience."
+    "The India–Pakistan war of 1971, also known as the third Indo-Pakistani war, was a military confrontation between India and Pakistan that occurred during the Bangladesh Liberation War in East Pakistan from 3 December 1971 until the Pakistani capitulation in Dhaka on 16 December 1971. The war began with Pakistan's Operation Chengiz Khan, consisting of preemptive aerial strikes on eight Indian air stations. The strikes led to India declaring war on Pakistan, marking their entry into the war for East Pakistan's independence, on the side of Bengali nationalist forces. India's entry expanded the existing conflict with Indian and Pakistani forces engaging on both the eastern and western fronts."
    ]
   },
   {
    "ref": "wikipedia#8",
    "year": 1971,
-   "text": "With the Pakistani Air Force launching the unsuccessful pre-emptive airstrikes on several forward Indian Air Force airbases and radar installations, the 1971 India-Pakistan War begins and India also joins the Bangladesh Liberation War, siding with Bangladesh.",
+   "text": "The Troubles: The Ulster Volunteer Force, an Ulster-loyalist paramilitary group, detonated a bomb at a Catholic-owned pub in Belfast, Northern Ireland, killing 15 people.",
    "context": [
-    "The Pakistan Air Force (PAF) is the aerial warfare branch of the Pakistan Armed Forces, tasked primarily with the aerial defence of Pakistan, with a secondary role of providing air support to the Pakistan Army and Pakistan Navy when required, and a tertiary role of providing strategic airlift capability to Pakistan."
+    "The Troubles were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1968,
-   "text": "American singer Elvis Presley's first television special and first live performance in seven years, Singer Presents ... Elvis, was broadcast by NBC.",
+   "year": 1969,
+   "text": "Fred Hampton, the leader of the Illinois chapter of the Black Panther Party, and Mark Clark were killed in a raid by Chicago police officers in what many scholars consider an illegal assassination.",
    "context": [
-    "Elvis Aaron Presley was an American singer and actor. Referred to as the \"King of Rock and Roll\", Presley's energetic and sexually provocative performance style, combined with a mixture of influences across color lines during a transformative era in race relations, brought both great success and initial controversy."
+    "Fredrick Allen Hampton Sr. was an African American revolutionary and political activist who served as deputy chairman of the Black Panther Party, a Marxist–Leninist and black power political and militant organization from 1966 until his assassination in 1969. He was also chair of the Illinois chapter and founded the anti-racist, anti-classist Rainbow Coalition, a prominent multicultural political organization that combined Black Panthers, Young Patriots, and the Young Lords, which were all leftist political organizations that included African Americans, White Southerners, and Puerto Ricans. Hampton also formed an alliance among major Chicago street gangs to help them end infighting and work for social change. Hampton began his activism in the National Association for the Advancement of Colored People (NAACP), serving as the Youth Council President of the West Suburban branch in the Chicago area."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1967,
-   "text": "Cardiac surgeon Christiaan Barnard (pictured) performed the first successful human heart transplant on Louis Washkansky at Groote Schuur Hospital in Cape Town, South Africa.",
+   "year": 1928,
+   "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
    "context": [
-    "Cardiothoracic (CT) surgery is the field of medicine involved in surgical treatment of organs inside the thoracic cavity — generally treatment of conditions of the heart, lungs, and other pleural or mediastinal structures."
+    "William Cosmo Gordon Lang, 1st Baron Lang of Lambeth, was a Scottish Anglican clergyman who served as Archbishop of York (1908–1928) and Archbishop of Canterbury (1928–1942). His elevation to Archbishop of York, within 18 years of his ordination, was the most rapid in modern Church of England history. As Archbishop of Canterbury during the abdication crisis of 1936, he took a strong moral stance, his comments in a subsequent broadcast being widely condemned as uncharitable towards the departed king."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1959,
-   "text": "The current flag and coat of arms of Singapore  were adopted, six months after the island became self-governing within the British Empire.",
+   "year": 1915,
+   "text": "World War I: Senior British and French figures, including prime ministers H. H. Asquith and Aristide Briand, met at Calais to discuss the future of the Salonika Front.",
    "context": [
-    "The flag of Singapore was adopted in 1959, the year Singapore became self-governing within the British Empire. Designed by a government committee led by deputy prime minister Toh Chin Chye, it remained as the national flag upon the country's independence from Malaysia on 9 August 1965. The design is a horizontal bicolour of red above white, overlaid in the canton by a white crescent moon facing a pentagon of five small white five-pointed stars. The elements of the flag denote a young nation on the ascendant, universal brotherhood and equality, and national ideals."
+    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1937,
-   "text": "Rupert Bruce-Mitford, the spiritus rector of research on the Sutton Hoo ship burial, joined the British Museum.",
+   "year": 1909,
+   "text": "The Montreal Canadiens, the oldest professional ice hockey club in the world, were founded as a charter member of the National Hockey Association.",
    "context": [
-    "Rupert Leo Scott Bruce-Mitford was a British archaeologist and scholar. He spent the majority of his career at the British Museum, primarily as the keeper of the Department of British and Medieval Antiquities, and was particularly known for his work on the Sutton Hoo ship-burial. Described as the guiding spirit of such research, he oversaw the production of the monumental three-volume work The Sutton Hoo Ship-Burial, termed by the president of the Society of Antiquaries as \"one of the great books of the century\"."
+    "The Montreal Canadiens, officially Club de hockey Canadien and colloquially known as the Habs, are a professional ice hockey team based in Montreal. The Canadiens compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference. Since 1996, the team has played its home games at the Bell Centre, originally known as the Molson Centre. The Canadiens previously played at the Montreal Forum, which housed the team for seven decades and all but their first two Stanley Cup championships."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1927,
-   "text": "Putting Pants on Philip (video featured), the first official film featuring the British-American comedy duo Laurel and Hardy, was released.",
+   "year": 1909,
+   "text": "The first Grey Cup, the championship game of the Canadian Football League, was held in Toronto.",
    "context": [
-    "Putting Pants On Philip is a silent short film starring comedy duo Laurel and Hardy. Made in 1927, the short is identified by Wes D. Gehring as the actors' first \"official\" film together as a team."
+    "The 1st Grey Cup was an inter-league championship game played on December 4, 1909, between the Intercollegiate Rugby Football Union champion Toronto Varsity and the Ontario Rugby Football Union champion Toronto Parkdale Canoe Club. The University of Toronto won the game, 26–6."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1910,
-   "text": "Freda Du Faur became the first woman to climb Aoraki / Mount Cook, the highest peak in New Zealand.",
+   "year": 1905,
+   "text": "The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire.",
    "context": [
-    "Emmeline Freda Du Faur was an Australian mountaineer, credited as the first woman to climb New Zealand's tallest mountain, Aoraki / Mount Cook. Du Faur was a leading amateur climber of her day. She was the first female high mountaineer known to be active in New Zealand, although she never lived there."
+    "The Great Seimas of Vilnius, also known as the Great Assembly of Vilnius or the Great Diet of Vilnius, was a major assembly held on December 4 and 5, 1905, in Vilnius, Lithuania—then part of the Russian Empire. Largely inspired by the Russian Revolution of 1905, it was the first modern national congress in Lithuania and dealt primarily not with the social issues that sparked the revolution, but with national concerns. Over 2,000 participants took part in the Seimas. The assembly made the decision to demand wide political autonomy within the Russian Empire and achieve this by peaceful means. It is considered an important step towards the Act of Independence of Lithuania, adopted on February 16, 1918, by the Council of Lithuania, as the Seimas laid the groundwork for the establishment of an independent Lithuanian state."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1904,
-   "text": "Himalia, Jupiter's largest irregular moon, was discovered by Charles Dillon Perrine at the Lick Observatory in California.",
+   "year": 1893,
+   "text": "First Matabele War: A patrol of 34 British South Africa Company soldiers was ambushed and annihilated by more than 3,000 Matabele warriors.",
    "context": [
-    "Himalia, also known as Jupiter VI, is the largest irregular satellite of Jupiter. With a diameter of around 140 km (90 mi), it is the sixth largest Jovian satellite, after the four Galilean moons and Amalthea. It was discovered by Charles Dillon Perrine at the Lick Observatory on 3 December 1904 and is named after the nymph Himalia, who bore three sons of Zeus. It is the largest member of the Himalia group, a group of moons that orbit in the prograde direction around Jupiter, likely a collisional family originating from a captured asteroid."
+    "The First Matabele War was fought between 1893 and 1894 in modern-day Zimbabwe. It pitted the British South Africa Company against the Ndebele kingdom of Mthwakazi. Lobengula, king of Mthwakazi, had tried to avoid outright war with the company's pioneers because he and his advisors were mindful of the destructive power of European-produced weapons on traditional Matabele impis attacking in massed ranks. Lobengula reportedly could muster 80,000 spearmen and 20,000 riflemen, armed with Martini-Henry rifles, which were modern arms at that time. However, poor training may have resulted in the weapons not being used effectively."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1800,
-   "text": "War of the Second Coalition: French forces defeated Austrian and Bavarian troops at the Battle of Hohenlinden, eventually resulting in the Austrians signing the Treaty of Lunéville.",
+   "year": 1872,
+   "text": "The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.",
    "context": [
-    "The War of the Second Coalition (1798–1802) was the second war between revolutionary France and a coalition of European monarchies, led by Britain, Austria and Russia, and including the Ottoman Empire, Portugal, Naples and various German monarchies. Prussia did not join the coalition, while Spain supported France."
+    "A brigantine is a two-masted sailing vessel with a fully square-rigged foremast and at least two sails on the main mast: a square topsail and a gaff mainsail. The main mast is the second and taller of the two masts."
    ]
   },
   {
    "ref": "wikipedia#17",
-   "year": 1775,
-   "text": "American Revolution: USS Alfred became the first vessel to fly the Continental Union Flag (precursor to the \"Stars and Stripes\"); the flag was hoisted by John Paul Jones.",
+   "year": 1829,
+   "text": "Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck  in parts of British India after years of campaigning by Ram Mohan Roy.",
    "context": [
-    "The American Revolution (1765–1789) was a political movement in the Thirteen Colonies of Great Britain. It began as a colonial rebellion and evolved into a revolution, the result of which was the creation of the United States following the colonies' victory in the American Revolutionary War (1775–1783) and British recognition of their sovereign independence in the Treaty of Paris. The Second Continental Congress, as the provisional government, established the Continental Army and appointed George Washington as its commander-in-chief in 1775. In May 1776, Congress voted to suppress all forms of Crown authority, to be replaced by locally created authority, and each state created a constitution. The Congress passed the Lee Resolution for independence on July 2 and unanimously adopted the Declaration of Independence on July 4 arguing for the separation based on \"inalienable rights\". The individual member states together created a shared sovereignty under the Articles of Confederation to facilitate international affairs and the promulgation of the war. Throughout most of the conflict the outcome appeared uncertain, but a decisive 1781 victory by combined French and Continental Army forces commanded by Washington in the Siege of Yorktown led King George III and the Fox–North coalition in government to negotiate the cessation of British colonial rule, and the acknowledgment of American sovereignty. A more centralized federal republic was created with the passage of the Constitution of the United States that took effect in 1789, and the Bill of Rights codifying some of the rights that motivated the Revolution was ratified in 1791."
+    "Sati or suttee is a chiefly historical Hindu practice in which a widow burns alive on her deceased husband's funeral pyre, either voluntarily, by coercion, or by a perception of the lack of satisfactory options for continuing to live. Although it is debated whether it received scriptural mention in early Hinduism, it has been linked to related Hindu practices in the Indo-Aryan-speaking regions of India, which have diminished the rights of women, especially those to the inheritance of property. A cold form of sati, or the neglect and casting out of Hindu widows, has been prevalent from ancient times."
    ]
   },
   {
    "ref": "wikipedia#18",
-   "year": 1283,
-   "text": "During the First Mongol invasion of Burma, the fort at Ngasaunggyan was overrun after a two-month siege.",
+   "year": 1674,
+   "text": "Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.",
    "context": [
-    "The first Mongol invasion of Burma was a series of military conflicts between Kublai Khan's Yuan dynasty, a division of the Mongol Empire, and the Pagan Empire that took place between 1277 and 1287. The invasions toppled the 250-year-old Pagan Empire, and the Mongol army seized Pagan territories in present-day Dehong, Yunnan and northern Burma to Tagaung. The invasions ushered in 250 years of political fragmentation in Burma and the rise of ethnic Tai-Shan states throughout mainland Southeast Asia."
+    "The Society of Jesus, also known as the Jesuit Order or the Jesuits, is a religious order of clerics regular of pontifical right for men in the Catholic Church. Headquartered in Rome, it was founded in 1540 by Ignatius of Loyola and six companions, with the approval of Pope Paul III. The Society of Jesus is the largest Catholic religious male order and it has played a significant role in education, charity, humanitarian acts and global policies. Jesuits are engaged in evangelization and apostolic ministry in 112 countries, including education, research, and cultural pursuits. They also conduct retreats, minister in hospitals and parishes, sponsor direct social and humanitarian works, and promote ecumenical dialogue."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1639,
+   "text": "Jeremiah Horrocks and William Crabtree made the first successful observation  of a transit of Venus (example pictured) from Earth.",
+   "context": [
+    "Jeremiah Horrocks, sometimes given as Jeremiah Horrox, was an English astronomer. He was the first person to demonstrate that the Moon moved around the Earth in an elliptical orbit; and he was the only person to predict the transit of Venus of 1639, an event which he and his friend William Crabtree were the only two people to observe and record. Most remarkably, Horrocks correctly asserted that Jupiter was accelerating in its orbit while Saturn was slowing and interpreted this as due to mutual gravitational interaction, thereby demonstrating that gravity's actions were not limited to the Earth, Sun, and Moon."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 1370,
+   "text": "Hundred Years' War: In two separate engagements in the Battle of Pontvallain (depicted), French forces wiped out an English army which had split up because of a dispute between the commanders.",
+   "context": [
+    "The Hundred Years' War was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Dry powder (אבקה יבשה)",
+  "Flight to quality (בריחה לאיכות)",
+  "Kick the tires (לבדוק את הצמיגים)",
   "Down round (סבב גיוס במחיר נמוך)",
   "Pari passu (שווי מעמד)",
   "Picking up pennies in front of a steamroller (לאסוף אגורות לפני מכבש)",
@@ -262,10 +281,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Skin in the game (עור במשחק)",
   "Take rate (שיעור נטילה)",
   "Move fast and break things (לנוע מהר ולשבור דברים)",
-  "The tail wagging the dog (הזנב מכשכש בכלב)",
-  "Flywheel effect (אפקט הגלגל התנופה)",
-  "Table stakes (דמי כניסה למשחק)",
-  "Move the needle (לחולל שינוי משמעותי)"
+  "The tail wagging the dog (הזנב מכשכש בכלב)"
  ]
 }
 </input>

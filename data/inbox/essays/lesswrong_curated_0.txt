@@ -78,95 +78,9 @@ More precisely, drops the induction schema and adds the single axiom that every 
 
 Whether also proves uniqueness of outputs (condition 4) for specific and depends on details of the arithmetization. But this doesn't help: any sample satisfying still satisfies , along with every other true halting fact, such as the output of a predictor's simulation of . Such a sample is not a world in which returns instead of , and nothing downstream of 's output changes. ↩︎
 
-I agree that FDT is pretty underspecified in this way, and that specifying that is hard. I'm not at all confident that asking about logical counterfactuals in general, or even in particular asking about agent-action-counterfactuals as a general category, is a great approach.
-
-I broadly interpret the whole vein of research as a somewhat "outside-in" approach, which is to say "counting-down"--pointing out flaws in previous decision theories and then correcting them. This "correcting" is mainly shuffling around the cat-belling parts into a somewhat better shape. To put it another way, EDT or CDT are so bad that they already seem to strongly assume something that's wrong / leads to poor decisions, even on their assumptions (e.g. granting CDT a reasonable physical-causal model, or granting EDT reasonable beliefs).
-
-TDT (and then UDT / FDT) mainly accomplish something by "unassuming" things. Very roughly speaking, TDT unassumes that your decisions can't affect things not physically downstream of you; UDT/FDT unassumes that your decisions can't affect things in your past / your past decisions. ("Your decisions affect" is a clumsy way of saying things, but IDK if anyone has a better way.)
-
-IDK how to approach decision theory and theory of rational agency (and am not working on it), but some threads:
-
-I broadly interpret the whole vein of research as a somewhat “outside-in” approach, which is to say “counting-down”—pointing out flaws in previous decision theories and then correcting them.
-
-I broadly interpret much of this vein of research as making positive proposals. From Ingredients of Timeless Decision Theory to the TDT paper to the FDT paper, on the mainline MIRI line, with other things like UDT along the way. Critiquing positive proposals is fair game. Sure, there is also CDT/EDT criticism like the "Death and Damascus" paper, but you are talking as if it's just critical CDT/EDT studies, when there are positive proposals that have problems worth considering.
-
-To put it another way, EDT or CDT are so bad that they already seem to strongly assume something that’s wrong / leads to poor decisions, even on their assumptions (e.g. granting CDT a reasonable physical-causal model, or granting EDT reasonable beliefs).
-
-There's a difference between (a) claiming to have a working design (or "high-level overview of how to have a working design") for a perpetual motion machine, but failing the cat-belling problem for perpetual motion machines, (b) claiming to have a heat engine, which is not a perpetual motion machine, and does not violate the second law of thermodynamics; despite the fact that even assuming (b) works, there are remaining cat-belling problems to solving the world's energy needs.
-
-Similarly, there is a difference between having a proposed physical theory which is specific and wrong, versus having a "proposed" "physical" "theory" which is ill-defined, somewhat improvised by the creators, and has few or no "obvious" problems as people cannot define it well enough to pin down what it predicts in various situations. (Hence the term "not even wrong".)
-
-Very roughly speaking, TDT unassumes that your decisions can’t affect things not physically downstream of you; UDT/FDT unassumes that your decisions can’t affect things in your past / your past decisions.
-
-EDT does not assume that "your decisions can't affect things not physically downstream of you" in the weak sense of "decision-relevant subjective probability correlation". The delta between "decision-relevant subjective probability correlation including logical uncertainty / logical conditioning", and "your decisions can affect things not physically downstream of you", is at issue; if such a delta exists, it seems to be located near the hard part of computational logical counterfactuals, and so might fail to be specifiable.
-
-It’s often recognized that general counterfactuals are harder / maybe less real / less well-specified than agent-action counterfactuals. What’s up with that exactly?
-
-My proposal: It is easy to imagine an agent who is uncertain about its own decision. LIEDT makes this happen explicitly with epsilon exploration. In such a case, the agent can have meaningful logical conditionals on its own decision. Whereas, it cannot have meaningful logical conditions on "2+2=5". As I discussed in the post, sometimes people substitute "logical conditionals" for "logical counterfactuals". So they develop an intuition that logical counterfactuals on actions exist, and logical counterfactuals on 2+2=5 don't exist, by uncareful translation from the logical conditional case.
-
-If time is determination, how to understand determination? Is it globally ordered? (These are probably wrong questions, but they might make one bump into righter questions.)
-
-Start with special relativity theory and notice a physical DAG structure, no total order. Extension to logic is contentious as usual. Platonism is wrong IMO. Aristotelianism and nominalism are closer.
-
-A lot of why one would want to know about decision theory is to understand reflective stability. From that, can we back out useful criteria to understand counterfactuals as relevant to decision theory?
-
-I agree this is a good question. It relates to ex ante optimality discussed in my post on imperfect recall games. Note, my post is trying to handle relatively "easy" cases first like imperfect recall & very basic Newcomblikes, rather than "solving decision theory".
-
-Investigate human counterfactual thinking. What’s it grounded in? Obviously a lot of the obvious stuff is grounded in manually intervening in things.
-
-I think some of the Bayesian brain cogsci stuff is about this like "intuitive physics" and thinking about how people do causal inference.
-
-I broadly interpret much of this vein of research as making positive proposals. From Ingredients of Timeless Decision Theory to the TDT paper to the FDT paper, on the mainline MIRI line, with other things like UDT along the way. Critiquing positive proposals is fair game. Sure, there is also CDT/EDT criticism like the "Death and Damascus" paper, but you are talking as if it's just critical CDT/EDT studies, when there are positive proposals that have problems worth considering.
-
-Not really following--Obviously critiquing is fair game? I'm saying something like "IMO the useful content of the work so far is critiques of the previous things, and pointing out how to avoid those problems; the rest of the work so far is mostly shuffling around the cat-belling parts". Maybe we disagree about the extent to which FDT (or TDT or similar) make a positive proposal about the logical counterfactuals? Did I miss a more specific proposal for what those counterfactuals are meant to be?
-
-Similarly, there is a difference between having a proposed physical theory which is specific and wrong, versus having a "proposed" "physical" "theory" which is ill-defined, somewhat improvised by the creators, and has few or no "obvious" problems as people cannot define it well enough to pin down what it predicts in various situations. (Hence the term "not even wrong".)
-
-Is your point something like "How is FDT even progress vs. CDT or EDT, if the counterfactuals aren't well-defined--there's not a coherent thing that does better on various DT problems, because there's not a coherent thing?"? If so I basically agree, except that I would say "The theory around FDT successfully points out problems with EDT and CDT, and somewhat successfully points out enough pre-theoretic ideas that it feels kinda like there maybe is something here.". I would then say that all the formal stuff, as far as I recall, doesn't add much to those pretheoretic ideas. (In particular, if there's some claim analogous to "a proposed physical theory", maybe I would agree it's overstated or something.)
-
-EDT does not assume that "your decisions can't affect things not physically downstream of you"
-
-My proposal: It is easy to imagine an agent who is uncertain about its own decision. LIEDT makes this happen explicitly with epsilon exploration. In such a case, the agent can have meaningful logical conditionals on its own decision. Whereas, it cannot have meaningful logical conditions on "2+2=5". As I discussed in the post, sometimes people substitute "logical conditionals" for "logical counterfactuals". So they develop an intuition that logical counterfactuals on actions exist, and logical counterfactuals on 2+2=5 don't exist, by uncareful translation from the logical conditional case.
-
-Seems true... I wish one could go further somehow. For example, there feels like at least two differences between general vs. action counterfactuals:
-
-I think some of the Bayesian brain cogsci stuff is about this like "intuitive physics" and thinking about how people do causal inference.
-
-Things get pretty weird pretty fast though, I think, if you try to look more in the guts of someone doing a long process of thinking, e.g. designing something. E.g. "well what if I tweak my mental picture of this aspect of the design..." is a weird loopy counterfactual, at least on some naive readings. Like, if we're trying to ask about counterfactuals and planning, asking about stuff like this feels like we've "moved the page too close to our eyes, and are now cross-eyed", if you see what I mean by the metaphor. This feels a bit more interesting to me than cogsci stuff I've seen, though harder to make progress investigating maybe.
-
-I'm saying something like "IMO the useful content of the work so far is critiques of the previous things, and pointing out how to avoid those problems; the rest of the work so far is mostly shuffling around the cat-belling parts".
-
-Ok I thought you were saying mainly it was "un-assuming" stuff which seems like more a "negative proposal" than a "positive proposal". The thing is that FDT doesn't just "un assume" stuff CDT assumes, it adds new problematic assumptions, like logical counterfactuals, which CDT doesn't rely on.
-
-Is your point something like "How is FDT even progress vs. CDT or EDT, if the counterfactuals aren't well-defined--there's not a coherent thing that does better on various DT problems, because there's not a coherent thing?"? If so I basically agree, except that I would say "The theory around FDT successfully points out problems with EDT and CDT, and somewhat successfully points out enough pre-theoretic ideas that it feels kinda like there maybe is something here.".
-
-Roughly yes; I'd agree with the other thing you say too. I'm trying to point out how "CDT and EDT have specific flaws" may in some ways be an unfair comparison when comparing with a non-specific proposal, for which, if it were specified somehow, more specific flaws would be apparent.
-
-In particular, if there's some claim analogous to "a proposed physical theory", maybe I would agree it's overstated or something.
-
-I'm thinking of things like "FDT does X in Z decision problem, while CDT does Y in Z decision problem". How do we know what FDT does in Z decision problem? It seems implied there, that there is a fact of the matter. Which is implying that FDT is "specified enough" for these inferences.
-
-and the action counterfactuals have the agent there, and therefore may essentially (that is, necessarily and permanently) involve agency / mind; what about counterfactuals makes sense there but not about arbitrary stuff, beyond just it being easy to imagine being uncertain?
-
-Ok yeah I think I see what you mean. It's like free will intuitions. Maybe those are "load bearing" or "partially evolved" or "strong cultural priors" or something.
-
-Like, if we're trying to ask about counterfactuals and planning, asking about stuff like this feels like we've "moved the page too close to our eyes, and are now cross-eyed", if you see what I mean by the metaphor.
-
-I agree it's interesting but it seems hard to investigate. I think some of this might be easy to explain as "I could have failed to have this thought" (that happens frequently, people can model their thoughts as partially stochastic) or "I could have had this thought but not followed up" (again, could be stochastic, like getting distracted, forgetting).
-
-I'm trying to point out how "CDT and EDT have specific flaws" may in some ways be an unfair comparison when comparing with a non-specific proposal, for which, if it were specified somehow, more specific flaws would be apparent.
-
-I'm thinking of things like "FDT does X in Z decision problem, while CDT does Y in Z decision problem". How do we know what FDT does in Z decision problem? It seems implied there, that there is a fact of the matter. Which is implying that FDT is "specified enough" for these inferences.
-
-Yeah ok I think you're right that people talk this way sometimes (including I assume in papers). It would be less inaccurate to say some sort of circumlocution about the pre-theoretic ideas. (Though IDK how one would phrase that... like: "Aspirationally, there could be a decision theory based on some sort of "logical action-counterfactuals" which hasn't been specified; intuitively it seems like there might be a way to define those somewhat coherently so that they have such and such implications, because there's some sort of rhyming across those decisions of the form "you just, like, think about the effects of changing this logical fact about what decision this agent makes here", but this hasn't been specified coherently.".)
-
-Ok yeah I think I see what you mean. It's like free will intuitions. Maybe those are "load bearing" or "partially evolved" or "strong cultural priors" or something.
-
-I'd speculate that there's pretty interesting & central & mostly-non-contingent aspects of this (like how Bayesian probability theory is, even if lots of how we reason has important detail that's evolved or cultural). In particular, Vingean problems are universal. Though also some of this is confusingly partly "value-laden". For example, your answer to "which communities do you want to participate in?" could partly determine your "decision theory", including at the level where you evaluate your own decision theory (e.g. in order reflect on your decision theory and maybe change it).
-
 Logically-before a decision, there shouldn't be a fact of the matter about which decision gets made, because this fact is determined by the decision. If there was such a fact of the matter, a decision could still be made contrary to it (shattering this "fact"), so in some sense it should be wrong to say that there is such a fact of the matter then, from a perspective that the agent should be holding while making the decision. Logically-after a decision, there is such a fact, and of course classical math and PA in particular always take this perspective (making it hard to shake off). So I think logical time is a better starting target for formalization than logical counterfactuals, it's packaging the same cat-belling issue in a less misleading way. Parametric Bounded Löb (where proof length plays the role of logical time) is a concrete example.
 
-(My guess is that a more conceptually useful step forward needs to restrict itself to only enabling much simpler reasoning, not some familiar well-developed logic. Instead, it should walk through how the constructions relevant to some toy decision making situation vary with logical time in more detail, anchored to some kind of preference data rather than arbitrary things like proof length. Maybe something like sheaves-as-variable-constructions, with something like Scott domains as the base spaces, and specialization order in the topology of the base spaces as logical time, but in a significantly stripped-down form that only keeps what turns out to be necessary.)
+(My guess is that a more conceptually useful step forward needs to restrict itself to only enabling much simpler reasoning, not some familiar well-developed logic. Instead, it should walk through how the constructions relevant to some toy decision making situation vary with logical time in more detail, anchored to some kind of preference data ... (read more)
 
 Logically-after a decision, there is such a fact, and of course classical math and PA in particular always take this perspective (making it hard to shake off).
 
@@ -174,166 +88,64 @@ I do think the 'hard to shake off' part points at why I think this is hard. Doin
 
 Formalizing logical time seems "hard" in a similar sense to formalizing computational logical counterfactuals. My intuition is that it is the same cat-bell issue here, but for any proposed "solution to logical time" I would want to require seeing whether it transports to making computational logical counterfactuals / FDT work.
 
-I don't think parametric bounded Lob attacks this cat-bell. Proof length here is a bound on the epistemic state: we imagine an agent who knows what is provable in steps, and otherwise uncertain. It is interesting that in some cases, two agents of this form can have knowledge about each other. The ordering here seems to be the order in which it is feasible for these proof-bounded agents to know things; it could be compared with studying whether logical inductor agents converge to knowing about each other (in a finitistic-yet-asymptotic way). Again, this looks like conditionals, not counterfactuals; subjective epistemic states of bounded agents, not logical time. I don't think it transports to make FDT work.
+I don't think parametric bounded Lob attacks this cat-bell. Proof length here is a bound on the epistemic state: we imagine an agent who knows what is provable in steps, and otherwise uncertain. It is interesting that in some cases, two agents of this form can have knowledge about each other. The ordering here seems to be the order in which ... (read more)
 
-Maybe something like sheaves-as-variable-constructions
+I agree that FDT is pretty underspecified in this way, and that specifying that is hard. I'm not at all confident that asking about logical counterfactuals in general, or even in particular asking about agent-action-counterfactuals as a general category, is a great approach.
 
-ETCS is stronger than PA right? It should be possible to transport the PA stuff to ETCS?
+I broadly interpret the whole vein of research as a somewhat "outside-in" approach, which is to say "counting-down"--pointing out flaws in previous decision theories and then correcting them. This "correcting" is mainly shuffling around the cat-belling parts into a somewhat better shape. To put it another way, EDT or CDT are so bad that they already seem to strongly assume something that's wrong / leads to poor decisions, even on their assumptions (e.g. granting CDT a reasonable physical-causal model, or granting EDT reasonable beliefs).
 
-What I was trying to say before about Scott domains is that they fail to attack the cat-bell here, as discussed in this post on "physical counterfactuals". Though, I'm not sure I understand the idea. I understand that there are topological semantics for intuitionistic logic and S4. And that intuitionistic logic can model things like 'adding information over time' without asserting that such information is only about pre-existing truth values. And that domain theory has some of this too, in that lazy evaluation can have bot < False and bot < True, and we could imagine input values "increasing" over time. And that Scott information systems model Scott domains and look like intuitionistic logic.
+TDT (and then UDT / FDT) mainly accomplish something by "unassuming" things. Very roughly speaking, TDT unassumes that your decisions can't affect things not physically downstream of you; UDT/FDT unassumes that your decisions can't affect things in your past / your past decisions. ("Your decisions affect" is a clumsy way of saying things, but IDK if anyone has a better way.)
 
-We could imagine something like 'physical counterfactuals on how specialized the input to your lazy function is'. So in real life, your input gets specialized well, but in the counterfactual, your input is not very specialized (e.g. you asked for a list and got ).
+Curated. I like that this post pushes on a difficult problem for FDT. It is a well known problem, one that the people who worked on the theory already pointed out, but this post gives some inside view as well as outside view reasons for thinking the problem might not be solvable. Pointing out that logical counterfactuals have some of the character of a cat-belling problem shifted some of my credences.
 
-There could be some attempt to add more axioms of PA, Q, or a similar situation (perhaps an intuitionistic arithmetic theory) over time. Maybe there is a domain theory model of this. Where the axioms are dripped out "over time" lazily. Q itself has a finite set of axioms. But the first-order set of combined axioms & inference rules is countably infinite. So maybe if you fix an order of first-order axioms/inferences, you can imagine them lazily coming online for reasoning over time.
+My reading is that the post is mostly pointing at the following: We know at least one principled way to get logical conditionals but we do not know of any principled way of getting the graph structure that FDT needs for many of its interesting results. Without a principled way of getting that graph structure, FDT becomes a very large family of decision theories which you can get to advise just about anything depending on your choice of graph.
 
-...I still don't see how this could work. Again, I am probably not really understanding your proposal.
+My sense is that Jessica (and/or sympathizers) should try to make impossibility theorems for functions from decision problems to graphs on the variables relevant to said problems, or at least, sharper polylemmas. The post stops short of arguing that a good theory of logical counterfactuals is impossible, but why not go for it? Jessica reads to me l... (read more)
 
-this looks like conditionals, not counterfactuals; subjective epistemic states of bounded agents, not logical time
+So it's been at least 16 years, and no one has written down a definition of computational logical counterfactuals, despite the Yudkowskian decision theory tradition claiming that they are a critical ingredient for decision theory. On the outside view, that sure indicates difficulty.
 
-I think in principle it's the same thing, if the epistemic states are sufficiently principled rather than mostly arbitrary snapshots of work-in-progress. Ontology is idealized and reified normative epistemology. Classically, the idealized epistemology that turns into ontology is a view from the end of time (omniscience), but decision making requires a view from some earlier logical time. This makes intuitionistic math a better fit, even though by itself it doesn't help. So this is also what I don't find useful about Bounded Löb, its logical time is too ad-hoc to count as properly idealized or normative, so it doesn't clarify how to more formally think about the informal concept, doesn't give a credible suggestion at an ontology.
+I agree this indicates difficulty (how could it not?) but I think the number of people who are working on FDT has been quite low over the last ~6 years, and so this is relatively weak evidence. Like, if Eliezer were still pursuing this and had nothing to show for it, that would be a worse sign than Eliezer and company deciding not to pursue this, which is the world I think we're in.
 
-Formalizing logical time seems "hard" in a similar sense to formalizing computational logical counterfactuals. My intuition is that it is the same cat-bell issue here
+I had the same insight when I was working with Demski in 2023. But it seemed like this was already tacit knowledge for everyone involved, so instead of writing a nice post explaining it like yours, I just wrote some other more complicated posts, reasoning about the consequences of this under-specification.
 
-I agree, and I explicitly acknowledged this above (in the same words, search "the same cat-belling issue"), I just think the "logical time" framing is more useful because it's less directly in conflict with the classical math view from nowhere (and could be more straightforwardly constructed within it). Logical counterfactuals only become counterfactual at the after-decision time, but the problem is more about how to think at the before-decision time, so reasoning-at-a-stage overall is closer to what needs to be formalized than just the conceptual conflict with view-from-nowhere at the after-decision stage (this stage is not even useful to the agent).
+I'd be interested to hear more about what you mean by "counterfactual" as opposed to conditional. What properties would they have, why are they better, and why do you think they exist?
 
-ETCS is stronger than PA right? It should be possible to transport the PA stuff to ETCS?
+My own position is that ontic counterfactuals... (read more)
 
-The link to the references section of ETCS page on nlab is something that might be helpful in explaining what I mean by constructions that vary with (locations in) the base space. I don't think ETCS itself is very relevant, but the discussion of "variable sets" in ETCS is using the same informal concept that I'm gesturing at (about "variable constructions" as a way of giving models for stage-dependent reasoning), and an illustration of how it packs a lot of expressive power.
+Logical conditionals. People may mentally substitute "logical conditional" (i.e. subjective probability conditional on some logical statement, under some mechanism for logical uncertainty) for "logical counterfactual", and then point to something like Logical Induction (Garrabrant et al. 2016) for logical conditionals. Logical Induction does show it is possible to reason theoretically about what computationally bounded agents might believe about logical statements. Yet these are conditionals, not counterfactuals. They may work for specifying the evidential... (read more)
 
-Linking Kripke-Joyal semantics is probably less helpful, but it's the same cluster of ideas. The "restrict to only much simpler reasoning" qualifier was about how going "full topos" is likely overkill and might be directly counterproductive for technical reasons, but working with some maps-to-Scott-domains could be useful, if they are thought of as variable spaces in the same way that sheaves can be thought of as variable spaces. Kripke frames are the more usual thing to put into the base space for formalizing reasoning-at-a-stage.
+Others have argued that logical counterfactuals are undefined and seem very hard to define. See, for example: Schwarz (2018, point 2 of the referee report), MacAskill (2019, Section IV), Bentham's Bulldog (2026, Sections 3.1 and 3.2). But I think the present post is my favorite.
 
-I think in principle it’s the same thing, if the epistemic states are sufficiently principled rather than mostly arbitrary snapshots of work-in-progress.
+I do inside-view agree that it's implausible that one can give a reasonable definition of inside-view counterfactuals, though like you I'm also not very confident in this. I'm not sure I fully understand this section, though. In particular, I'm no... (read more)
 
-Perhaps. Here's why I intuit that logical conditionals are insufficient for the relevant FDT problem:
+What do you think of a theory that uses acausal physical counterfactuals? I.e., you identify all the physical instances you take your decision procedure to control and you find a world in which little miracles have caused them all to have the same output. (Cf. Horgan 1981, sorry it’s paywalled.)
 
-The FDT paper, and the TDT paper before that, would have been written very differently if it were trying to use "logical conditional" as the relevant primitive rather than "logical counterfactual". In particular, "logical conditionals" would imply more continuity with EDT. Whereas, TDT and FDT seem to be going for a third alternative to CDT and EDT, rather than a variation on EDT like "logical EDT".
+(Maybe that’s not a kind of FDT, but would be interested in your takes regardless.)
 
-Logical induction is already a thing, LIEDT has been written down, yet people still talk about FDT and logical counterfactuals. Why haven't people concluded either "logical induction makes FDT work" or "LIEDT > FDT" yet?
+If I can't know whether I'm the copy used to determine what the real me gets, or the real me, I want to act as though I might be the one being tested.
 
-I agree with you that "proof length is ad-hoc" is another reason why current things are not sufficient. (This carries over to logical induction.)
+See a previous post where I discuss how computational functionalism relates to Newcomb's problem. As you point out, this logic is stronger for LLMs.
 
-I agree, and I explicitly acknowledged this above
+Therefore, if there is a working FDT algorithm at all, it is reasonable to say that FDT(P,G,x) = a can be written as returns(M,s,a), where M is a Turing machine and s is a finite string encoding the inputs (P,G,x). I claim this "can be written as" step is obvious as long as the FDT algorithm is specified.
 
-Ok yeah, I was trying to express qualified agreement re: logical time, perhaps unclearly phrased. I agree logical time is in less conflict with view-from-nowhere classical math than logical counterfactuals.
+I feel a bit out of my depth here, but it seems to me there's an important ambiguity in this step about what "the FDT algorithm" means. As I understand it, FDT purports to tell you how you should select your action given your values, but a Turing machine that outputs a would need to include those values, not just your decision theory.
 
-I looked at "* William Lawvere, Variable Quantities and Variable Structures in Topoi , pp.101-131 in Heller, Tierney (eds.), Algebra, Topology and Category Theory: a Collection of Papers in Honor of Samuel Eilenberg , Academic Press New York 1976.".
+My immediate idea is to suppose that the agent's values are given by an oracle whose source code is not known to the agent (seems true for humans). If I imagine the agent has a probability distribution over possible Turing machines M, then they can imagine hypothetical worlds conditioned on the output of M that achieve internal consistency by ruling out some part of the probability distribution, instead of by falsifying some axiom of T. Does this seem like it has any merit?
 
-Maybe something like sheaves-as-variable-constructions, with something like Scott domains as the base spaces, and specialization order in the topology of the base spaces as logical time, but in a significantly stripped-down form that only keeps what turns out to be necessary.
+(I can't quite tell if your response to logical conditionals is relevant here.)
 
-The idea is that C is some Set-like category, P is some Scott domain (therefore dcpo), and we are looking at something like Sh(P, C), or some sub-category of . The "variable sets" here are sets which depend on the P-element.
+Forgive me if this comment is incredibly naive, as I’m only just starting to think about things like FDT, but is any of this really the right framing?
 
-As a primitive example, let P be , a 3-element dcpo. Let be some presheaf. is a variable set, since it provides a set for each element of P.
+Instead, I think we might be better served by something like this: suppose we had some Turing Machine of the universe which takes in some “initial conditions” string . is fully specified at all bits, except for some subset of bits which represent our personal “action” or “free will” or whatever. The do() operator then is replaced by whatever we get when we execute the Turing machine with the free will bits... (read more)
 
-As part of , we have maps , similarly . The idea here is that can contain more information than , and erases this information.
+I say a computational logical counterfactual is one of the following:
 
-So a variable set here is something that contains more information as the domain input is "more specified" (higher in dcpo order).
+Is there a reason why this list doesn't include ?
 
-So now your idea is to have the dcpo order correspond to logical time. More specified in Scott domain -> later in logical time. (DAG but need not be linear). Ok.
+To me the core is that what logical counterfactuals (ways to augment a physical causal graph with "logical" nodes) are good to use seems to depend on what decision you're making. They're not just a function of what mathematical facts are flipped, they're bespoke objects that suit the current circumstance and can soon be discarded.
 
-I understand you can do this with Kripke frames too (not just Scott domains), as they are also posets.
+You may already be familiar with David Lewis's work, but I don't see him cited in either of your posts on this.David Lewis is perhaps the most influential philosopher of the 20th century in analytic philosophy. Counterfactuals are central to his work and he's discussed these problems across multiple papers and books. He is a determinist, but he argues that counterfactuals about the past are true without appealing to impossible worlds. If you haven't read Counterfactual Dependence and Time's Arrow, I highly recommend it.
 
-So it seems like this encodes the abstract concept that there can be more information as the Scott domain element becomes better-specified. This proposal remains pretty unspecified; I take it you want C to be "less powerful" than Set, not a true topos.
+Just FYI, the email version of this (which I just received) has the formatting mutilated to the point of incomprehensibility. Something went badly wrong with the handling of formulas.
 
-Right, though I'd put the emphasis a bit differently. I continue finding it hard to say something relevant about the specific details you are often listing, so here's yet another reframing rant...
-
-The value of sheaves as a prototype for a way of specifying possible epistemic states is that they naturaly track reasoning at a stage, across stages, in a compatible way. And combining them basically works out of the box by default about as easily as with individual classical sets, as long as you aren't doing anything too strange. So you get to attach complicated epistemic state data to reasoning stages without reinventing the wheel, and a lot of this machinery keeps working (in some fragments) even when you break some of the conditions that make a topos. All else equal, this seems to fit the problem better.
-
-The value of Scott domains (or something like that, maybe Hochster spectral spaces) is that the behavior of a known computation (which I think should be a central object of study for agent foundations, not just a legible toy example) can be represented in these structures (together with all the alternative possible or counterfactual behaviors), as it develops through its stages at its natural granularity at which it's actually defined (rather than at some artificial interface of a "final decision" or sufficiently salient epistemic claims, as Kripke frame examples usually prefer).
-
-At the base of sheaves-as-variable-constructions, behavior of a computation represents its will, and the constructions vary with this will. This is a way of formalizing compatibilist free will, that any thing of interest (that becomes the epistemic data in the sheaves for reasoning-at-stages) fundamentally depends on agent's own behavior (that dependence will often be a constant function, but unless that's known at some stage, there remains a potential that it's not). And of course the other computations (such as the other agents), when they get considered as part of the epistemic state data, could also be formulated using such representations. In their own reasoning, these other agents would be putting themselves into the base space, seeing the world through the lens of how it depends on their behavior, so modeling them requires reasoning about constructions of this shape. (Or maybe they should start putting shared coordinating computations into the base space, that they are all jointly listening to to some extent, instead of directly themselves.)
-
-The value of sheaves as a prototype for a way of specifying possible epistemic states is that they naturaly track reasoning at a stage, across stages, in a compatible way
-
-I'm not really sure sheaves add over some kind of poset homomorphism. Like, we can say 'higher in poset' -> 'more information / more specified', we can translate information to information, we can put requirements on poset maps such as the obvious 'preserves ' and then add things like 'lattice homomorphism' as desired. Scott-continuity would be an example.
-
-You're saying we don't want full topos, so what do we do instead? I mentioned the category C might not be a topos. Are you thinking finite-limit category, regular category, coherent category, pretopos...
-
-behavior of a computation represents its will, and the constructions vary with this will. This is a way of formalizing compatibilist free will, that any thing of interest (that becomes the epistemic data in the sheaves for reasoning-at-stages) fundamentally depends on agent’s own behavior (that dependence will often be a constant function, but unless that’s known at some stage, there remains a potential that it’s not).
-
-Again I don't think this bells the cat, I think it is much like the physical counterfactuals I discussed in the post. If we have a Scott-continuous map, of course we can imagine different inputs to it, which are "less specified" than the actual input we put in, or "alternately specified". This is a bit like if we ran a Haskell program on a computer, and then there was a cosmic ray that changed the input to some function, so it is some different lazy list instead of the "actual" one. Again, doesn't seem very compatibilist or FDT-adjacent, seems more CDT-adjacent.
-
-Regarding multiple agents this seems like a case where domain theory can model "advanced lazy evaluation" where there is mutual recursion as things get specified more. Domain theory is indeed more flexible than Haskell in this manner, but same idea.
-
-Again, doesn't seem very compatibilist or FDT-adjacent, seems more CDT-adjacent.
-
-Consider literal ETCS on some base space of partial agent-behaviors. Instead of thinking about the world with constant sets, the agent can instead think about the world with variable sets (sheaves) that vary with that agent's will. This expresses compatibilist free will in the sense that the agent can both consider the consequences of its possible behaviors for literally everything it might think about (if it only thinks in that topos), and there is never a fact of the matter (within this system of reasoning) that some of these possibilities break the deterministic picture of how the consequences follow from those behaviors. And whatever behavior the agent chooses thereby becomes actual.
-
-not really sure sheaves add over some kind of poset homomorphism
-
-In a bundle, the base set is the codomain, so the thing that varies with location in the base set is the fibers (preimages), a space/set-like thing rather than something like an element of a poset. The first step towards a (localic) topos is to translate this in terms of locales, so that you instead map abstract opens and not points (in the opposite direction). You can sometimes go the other way, and reconstruct a bundle out of a sheaf, and get weird things like étale spaces.
-
-Sheaves are the thing that works like sets in a set theory, that's the motivation for their relevance here, for how an agent can replace an absolute point of view-from-nowhere using constant sets with a view that varies with logical time using sheaves on a space of its own possible behaviors.
-
-domain theory can model "advanced lazy evaluation" where there is mutual recursion as things get specified more
-
-Representing exponentials, solutions to domain equations, and universal domains is indeed the reason to talk about Scott domains, since the space of agent's partial behaviors can be complicated. In particular, exponentials can represent agent's behaviors that depend on external observations, and talk about partial such behaviors/policies and not only fully specified GLUT policies.
-
-I want to try to understand this idea, but I also want to present what I think of as a more workable adjacent idea, according to my current understanding. First one, then the second.
-
-Consider literal ETCS on some base space of partial agent-behaviors. Instead of thinking about the world with constant sets, the agent can instead think about the world with variable sets (sheaves) that vary with that agent’s will. This expresses compatibilist free will in the sense that the agent can both consider the consequences of its possible behaviors for literally everything it might think about (if it only thinks in that topos), and there is never a fact of the matter (within this system of reasoning) that some of these possibilities break the deterministic picture of how the consequences follow from those behaviors.
-
-There is no compatibilist philosophical trouble with "the agent can consider the consequences of its possible behaviors" on its own. Libertarian free will is compatible with that. Where the trouble comes in is when adding "the agent's behaviors are deterministic". In the simple case, the agent's behaviors are outputs of a deterministic Turing machine of fairly short length. That's where the compatibilism-related problems bite. There's no trouble with the agent's behaviors having deterministic consequences. There's trouble with the agent's behaviors also simultaneously being deterministic consequences.
-
-I suggest Shminux's post for an exposition of the hard determinist perspective. It seems like you can agree with hard determinists that agent foundations should be focusing on deterministic settings where the agent's behaviors are determined by some program. The compatibilist challenge is to "reply to Shminux" here: why does determinism not imply lack of free will? And the added FDT-ish challenge is to make this "determinism & free will" possibility constructive, rather than existential.
-
-In a bundle, the base set is the codomain, so the thing that varies with location in the base set is the fibers (preimages), a space/set-like thing rather than something like an element of a poset.
-
-To see if I understand this correctly. We have some poset (e.g. Scott domain) B, which we can interpret as a category. We can consider or some sub-category as a sheaf topos. In D, we can consider the functor which maps an element of B to... B itself? (But that would be a constant set, not a variable set). Or maybe you are imagining that the poset B is a poset of sets, and we are considering the identity functor, which maps an element of B to that very element (interpreted as an object in Set)?
-
-When you talk about behaviors being codomain, I think the idea is that the "world state" contains enough information to determine how the agent behaved. So we can consider set-morphisms (i.e. functions, which "promote" to sheaf-topos-morphisms) from "world state" to "agent behavior" which find agent behavior in world state.
-
-When you're talking about locales, is the idea to first consider something like instead of Set, and then consider some reversal that will look like (where ; actually more precisely, we should look at some sub-category of Loc)? This changes something but only once we step beyond compact Hausdorff spaces. Within KHaus we have a nice duality (Isbell duality; KRFrm = compact regular frame); if you want to bring in locale theory, that might be better to focus on first.
-
-Clearly, I am having some trouble understanding what you mean, and the main reason for this is that you are introducing a lot of advanced math, but presenting it informally. Some of this advanced math, e.g. topos theory and locale theory, is actually stuff I have understanding of (I assume I am top 0.2% on LessWrong for understanding topos theory and locale theory), however, this is still insufficient, since I am not like, an expert expert in topos or locale theory, and your presentation is informal-ish. This might reflect some kind of conversational anti-pattern, where there is some ambiguity between (a) you are introducing a lot of advanced math but it is mostly serving to obscure the critical ideas/cruxes (b) the advanced math is really needed and we need to keep pushing on interpretive labor (and moving towards at least somewhat more formality) in order for me to re-construct the idea.
-
-There is a well-known correspondence between coherent categories and first-order logic. Classic text: Makkai-Reyes. So we get first-order logic before toposes.
-
-Separately, we get Peano arithmetic before set theory. ZFC is more powerful than PA. If PA is "too strong" for logical counterfactuals, ZFC is way too strong. Actually, we need to think weaker than PA.
-
-Ok, so how do we combine "coherent category" with "weaker than PA"? Behold, Categorical structure in coherent theory of arithmetic, by Lingyuan Ye. The idea is that we have a "parameterized natural number object" (PNO) which is weaker than a NNO in the usual categorical sense. This models something close to primitive recursive arithmetic (PRA) in the internal logic of the coherent category. PRA is between Robinson arithmetic and PA in strength.
-
-Still, PRA is complete. So it looks like PNO is still strong! It might make some sense to look for the next relaxation after PNO, which might or might not involve preserving "coherent category".
-
-Compatibilist free will with logical time neither changes the world nor learns about it, it determines the world. The same as an embedded agent in the usual framing determines the physical world it's embedded it, an FDT agent determines the mathematical world of all facts and structures that in particular describes the agent. It doesn't change the mathematical world (it was never otherwise), and it doesn't merely learn about it. Agent's will is free to determine the mathematical world as it chooses, within the scope of what it does, and nothing else can oppose this determination. Only agent's will determines agent's behavior, and all the properties of agent's behaviors, and all the conclusions of legitimate reasoning about agent's behavior.
-
-Where the trouble comes in is when adding "the agent's behaviors are deterministic". In the simple case, the agent's behaviors are outputs of a deterministic Turing machine of fairly short length.
-
-That's how proof lengths in Bounded Löb do something useful. The sheaves only reframe agent's reasoning in an internal language of some category, so that all of mathematics becomes stage-dependent and there aren't necessarily issues with counterfactuals. But it doesn't say anything about how to build particular sheaves across the space of partial agent-behaviors, that express how mathematical constructions/facts vary with agent's will (that is, how to build all the "logical counterfactuals", even if it might be wrong to call them such in this framing). So, this is not a solution, it's merely a language that seems potentially useful to me for thinking about this topic, that looks like it has the right shape on philosophical grounds.
-
-A quick correction to my previous comment, in case it was load-bearing for anything:
-
-In a bundle, the base set is the codomain, so the thing that varies with location in the base set is the fibers (preimages)
-
-This should be "space", not "set", typically some Hausdorff space (which nontrivial Scott domains are not), or something with more structure than just a topology.
-
-When you talk about behaviors being codomain,
-
-I mean in a bundle, formulated as a map from a total space to the base space, the base space is the codomain. This is all happening within some category of spaces, and both a total space and the base space are objects of that category. I meant this as a more relatable imagery for the data of a sheaf when it's thought of as a variable space, in the concrete case where the sheaf is a bundle, without the implication that its base space is a Scott domain. The fibers are then preimages of points of the base space, and are themselves spaces, and these spaces (preimages of points) vary as we move across the points in the base space (the codomain of the map from the total space to the base space). This is meant to illustrate the character of the data that a sheaf might attach to the base space (to contrast with your poset homomorphism framing).
-
-A bundle becomes a formal sheaf when we collect sets of local sections for each open of the base space, at which point it's harder to see it as a variable space when only looking at the definition of an individual sheaf (rather than at what the maps between sheaves are representing, through imagery transfered by analogy from the case of bundles). Since sheaves talk in terms of opens, maps between topological spaces (in the bundles) can be replaced with maps between locales of opens (and as maps between frames/posets they point in the opposite direction from the maps of spaces). In particular, a bundle, as a map from a total space to the base space, becomes a map (of frames) from the base locale to a total locale (which I mentioned as a guess at what might be related to your "poset homomorphisms"). The locale maps continue being relevant for non-Hausdorff spaces like Scott domains, points get more weird, and they are more straightforwardly about partial behaviors rather than only fully specified possible behaviors.
-
-you are introducing a lot of advanced math, but presenting it informally
-
-So I'm merely talking about very simple things, with no substantive technical content, meant to illustrate the informal point of view that (to my mind) makes sheaves-as-variable-constructions (internal language of a category, so more generally not necessarily a topos in particular) a natural way of packaging logical time (and reframing logical counterfactuals). With no implication that this succeeds in solving some technical problem, that it bells any cats. I'm saying, let's try belling the cats in this language.
-
-This models something close to primitive recursive arithmetic (PRA) in the internal logic of the coherent category.
-
-I'm skeptical of (essentially, in decision theory applications we are talking about) trying to construct logical counterfactuals bottom up like that (working around the issue that agent's decision is too easy to predict even within hypothetical systems of reasoning that don't want to be able to do that). That's why I started this thread by talking about toy examples of preference-related data that varies with logical time (with agent's behavior/will) in a decision making setting. A clearer sense of the kinds of data that decision-making reasoning needs to attach to the base space, in order to make/define a decision.
-
-Broad situation: You are using a lot of formal math terms but saying it is informal and the idea you are trying to convey is simple. I assume given this, I don't understand the simple idea you are trying to convey. A difficulty with engaging here is as follows: I can do "math discourse" (which moves towards formality reasonably quickly) and "philosophy/literary discourse" (more wordcel, less formal), but the combination which looks a bit like "wordcel based on text produced in certain higher math discourse" is harder to engage with, there is ambiguity over how literally (& potentially formalizably) ideas are to be taken.
-
-This points at a central discursive difficulty, nevertheless, I can try anyway. My approach to "try anyway" is to construct a formal guess as to some structure that you are talking about here with sheaves, even though, as you say, any specific formal proposal here is not intended to be a proposed solution for logical time. I assume this "try anyway" at least makes progress on knowing if I am interpreting your vocabulary correctly, which is a pre-requisite to making philosophy-wordcel inferences on the basis of your statements making use of this vocabulary.
-
-Let be some topological space. We interpret the opens as a posetal category whose objects are opens of and whose poset relation is the subset relation. We can consider a special case where is a Scott domain. Moreover, we can generalize to cases where is a frame / locale.
-
-The standard sheaf topos is a sub-category of the presheaf topos . Note the contravariance.
-
-We can conceptually think about "lower" elements of as being more "resolved", more "determined", having more "information".
-
-The base space is a functor . It is meant to conceptually be the agent's behavior. It is as if the agent's "set of available behaviors" depends on the element of . As we get "more resolved" (lower in poset order) in , the behaviors get "more informative", more "fine-grained".
-
-The total space is similar. "Total space" here means something along the lines of "set of possible worlds with distinguished behavior". So now we are looking at functors . What these do is pick out the "distinguished behavior" from an element of the total space. Note, both and denote -dependent sets.
-
-Another way of thinking of this is that we can express as something like a dependent sum of fibers over . Now we interpret the functor as taking the first element of this dependent sum.
-
-How does relate to ? We used to define our topos, so we could arguably call it the "base space". Meanwhile, is the codomain of the functor , and is also called the "base space". So what is ? Is the idea that it is an identity functor, for , i.e. it maps an open of to itself?
+Can someone please tell me, succinctly, why the AI wouldn't render us all into compute resources just to determine its input P before it even got around to invoking the function?
