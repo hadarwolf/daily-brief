@@ -226,103 +226,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Google Play Integrity locks out alternative operating systems",
      "published": "2026-12-05T06:44:19+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 248 # Comments: 75"
+     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 281 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "published": "2026-12-05T01:56:13+00:00",
-     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 203 # Comments: 125"
+     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 205 # Comments: 130"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "My OpenAI Dot made a discovery without me asking",
      "published": "2026-12-05T00:32:42+00:00",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 617 # Comments: 294"
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 636 # Comments: 305"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "published": "2026-12-04T22:28:51+00:00",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 272 # Comments: 108"
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 275 # Comments: 108"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
      "published": "2026-12-04T22:01:24+00:00",
-     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 195 # Comments: 33"
+     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 197 # Comments: 37"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "I just heard from a reliable source that ECC P-256 was broken",
-     "published": "2026-12-04T21:25:29+00:00",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 445 # Comments: 192"
+     "title": "Our next chapter: Thunderbird Technologies Corporation",
+     "published": "2026-12-04T18:12:51+00:00",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 225 # Comments: 149"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Our next chapter: Thunderbird Technologies Corporation",
-     "published": "2026-12-04T18:12:51+00:00",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 225 # Comments: 147"
+     "title": "Claude still falls for old jailbreak exploits",
+     "published": "2026-12-04T18:03:19+00:00",
+     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 370 # Comments: 218"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Claude still falls for old jailbreak exploits",
-     "published": "2026-12-04T18:03:19+00:00",
-     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 370 # Comments: 217"
+     "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+     "published": "2026-12-04T17:56:12+00:00",
+     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 253 # Comments: 73"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Open Source Volumetric Capture",
-     "published": "2026-12-04T18:01:59+00:00",
-     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 160 # Comments: 2"
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "published": "2026-12-04T17:48:54+00:00",
+     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 503 # Comments: 358"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-     "published": "2026-12-04T17:56:12+00:00",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 253 # Comments: 72"
+     "title": "The spectrum between coding and vibe coding",
+     "published": "2026-12-04T16:33:53+00:00",
+     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 207 # Comments: 116"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Into which trinitarian heresy hath ye fallen?",
-     "published": "2026-12-04T17:48:54+00:00",
-     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 499 # Comments: 356"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "The spectrum between coding and vibe coding",
-     "published": "2026-12-04T16:33:53+00:00",
-     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 205 # Comments: 115"
-    },
-    {
-     "ref": "hn_frontpage#12",
      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
      "published": "2026-12-04T16:03:19+00:00",
      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 s"
     },
     {
-     "ref": "hn_frontpage#13",
+     "ref": "hn_frontpage#11",
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
      "published": "2026-12-04T16:00:11+00:00",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 906 # Comments: 620"
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 910 # Comments: 624"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+     "published": "2026-12-04T15:44:29+00:00",
+     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 536 # Comments: 180"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "An OS with no threads: The Actor Model",
+     "published": "2026-12-04T09:34:13+00:00",
+     "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 336 # Comments: 150"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-     "published": "2026-12-04T15:44:29+00:00",
-     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 531 # Comments: 178"
-    },
-    {
-     "ref": "hn_frontpage#15",
-     "title": "An OS with no threads: The Actor Model",
-     "published": "2026-12-04T09:34:13+00:00",
-     "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 335 # Comments: 149"
-    },
-    {
-     "ref": "hn_frontpage#16",
      "title": "Intellectual Debt After Generative AI",
      "published": "2026-12-04T07:24:44+00:00",
-     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 588 # Comments: 398"
+     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 594 # Comments: 403"
     }
    ]
   },

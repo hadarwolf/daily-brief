@@ -50,14 +50,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-0"
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-04T19:45:00Z",
-     "home": "Bologna",
-     "away": "Roma",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-04T19:45:00Z",
      "home": "Toulouse",
@@ -66,12 +58,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-2"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-04T20:00:00Z",
-     "home": "Sheffield Utd",
-     "away": "West Ham",
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-04T19:45:00Z",
+     "home": "Bologna",
+     "away": "Roma",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "1-0"
     },
     {
      "competition": "Primera Division",
@@ -80,6 +72,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Espanyol",
      "status": "FINISHED",
      "score": "2-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-04T20:00:00Z",
+     "home": "Sheffield Utd",
+     "away": "West Ham",
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "Primeira Liga",
@@ -91,6 +91,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     }
    ],
    "today": [
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-05T12:30:00Z",
+     "home": "Watford",
+     "away": "Millwall",
+     "status": "SCHEDULED",
+     "score": null
+    },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T12:30:00Z",
@@ -124,14 +132,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-05T12:30:00Z",
-     "home": "Watford",
-     "away": "Millwall",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T13:00:00Z",
      "home": "Santander",
@@ -144,6 +144,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-05T14:00:00Z",
      "home": "Monza",
      "away": "Como 1907",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-05T14:30:00Z",
+     "home": "Leverkusen",
+     "away": "M'gladbach",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-05T14:30:00Z",
+     "home": "RB Leipzig",
+     "away": "Mainz",
      "status": "TIMED",
      "score": null
     },
@@ -168,54 +184,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "Union Berlin",
      "away": "HSV",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-05T14:30:00Z",
-     "home": "Leverkusen",
-     "away": "M'gladbach",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-05T14:30:00Z",
-     "home": "RB Leipzig",
-     "away": "Mainz",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-05T15:00:00Z",
-     "home": "Portsmouth",
-     "away": "West Brom",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-05T15:00:00Z",
-     "home": "Charlton",
-     "away": "Birmingham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-05T15:00:00Z",
-     "home": "Bournemouth",
-     "away": "Hull City",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-05T15:00:00Z",
-     "home": "Man United",
-     "away": "Coventry City",
      "status": "TIMED",
      "score": null
     },
@@ -268,6 +236,38 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-05T15:00:00Z",
+     "home": "Man United",
+     "away": "Coventry City",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-05T15:00:00Z",
+     "home": "Portsmouth",
+     "away": "West Brom",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-05T15:00:00Z",
+     "home": "Charlton",
+     "away": "Birmingham",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-05T15:00:00Z",
+     "home": "Bournemouth",
+     "away": "Hull City",
+     "status": "TIMED",
+     "score": null
+    },
+    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T15:15:00Z",
      "home": "Rayo Vallecano",
@@ -276,18 +276,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-05T15:30:00Z",
-     "home": "Willem II",
-     "away": "Feyenoord",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-05T15:30:00Z",
      "home": "CD Nacional",
      "away": "SL Benfica",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-05T15:30:00Z",
+     "home": "Willem II",
+     "away": "Feyenoord",
      "status": "TIMED",
      "score": null
     },
@@ -358,6 +358,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T19:45:00Z",
+     "home": "Paris FC",
+     "away": "Le Mans",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-05T19:45:00Z",
+     "home": "RC Lens",
+     "away": "Le Havre",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "Strasbourg",
      "away": "Lorient",
      "status": "TIMED",
@@ -380,30 +396,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-05T19:45:00Z",
-     "home": "Paris FC",
-     "away": "Le Mans",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-05T19:45:00Z",
-     "home": "RC Lens",
-     "away": "Le Havre",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-05T20:00:00Z",
-     "home": "Sittard",
-     "away": "Zwolle",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T20:00:00Z",
      "home": "Brentford",
@@ -416,6 +408,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-05T20:00:00Z",
      "home": "Barça",
      "away": "Celta",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-05T20:00:00Z",
+     "home": "Sittard",
+     "away": "Zwolle",
      "status": "TIMED",
      "score": null
     },
@@ -1003,135 +1003,135 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#3",
-     "title": "Mascherano in talks to coach Tigre in Argentina, per Fabián Godoy - 懂球帝",
-     "published": "2026-12-05T03:03:00+00:00",
-     "summary": "Mascherano in talks to coach Tigre in Argentina, per Fabián Godoy 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#4",
      "title": "Neymar Reportedly Set to Renew With Santos, Ending Hopes of Reuniting With Lionel Messi at Inter Miami - Pasión Fútbol",
      "published": "2026-12-05T01:00:55+00:00",
      "summary": "Neymar Reportedly Set to Renew With Santos, Ending Hopes of Reuniting With Lionel Messi at Inter Miami Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#4",
      "title": "Watch MLS Cup Final Live: Streaming, TV Channel & Start Time - FOX One",
      "published": "2026-12-04T22:49:32+00:00",
      "summary": "Watch MLS Cup Final Live: Streaming, TV Channel & Start Time FOX One"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#5",
      "title": "Five Things Inter Miami Must Do to Salvage Lionel Messi’s Final Years - Hooligan Soccer",
      "published": "2026-12-04T22:45:00+00:00",
      "summary": "Five Things Inter Miami Must Do to Salvage Lionel Messi’s Final Years Hooligan Soccer"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#6",
      "title": "Nashville SC joins Southeast Division in MLS’ new 2027-28 format - WZTV",
      "published": "2026-12-04T20:56:29+00:00",
      "summary": "Nashville SC joins Southeast Division in MLS’ new 2027-28 format WZTV"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#7",
      "title": "Cristiano Ronaldo hits 988 goals and 1,000 mark is closer with Lionel Messi way behind - Bolavip US",
      "published": "2026-12-04T20:24:06+00:00",
      "summary": "Cristiano Ronaldo hits 988 goals and 1,000 mark is closer with Lionel Messi way behind Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#8",
      "title": "Lionel Messi’s Inter Miami reportedly reopen talks over Matias Galarza’s situation in surprising twist - World Soccer Talk",
      "published": "2026-12-04T19:37:12+00:00",
      "summary": "Lionel Messi’s Inter Miami reportedly reopen talks over Matias Galarza’s situation in surprising twist World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#9",
      "title": "Report: NWSL eyes Atlanta's NFL stadium for '27 title game - Reuters",
      "published": "2026-12-04T19:31:43+00:00",
      "summary": "Report: NWSL eyes Atlanta's NFL stadium for '27 title game Reuters"
     },
     {
-     "ref": "gnews_inter_miami#11",
-     "title": "Aperçu Inter Miami vs DC United, MLS Journée 4 - BeSoccer Livescore",
-     "published": "2026-12-04T19:30:50+00:00",
-     "summary": "Aperçu Inter Miami vs DC United, MLS Journée 4 BeSoccer Livescore"
-    },
-    {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#10",
      "title": "LAFC hires former Columbus Crew coach Wilfried Nancy after early playoff exit - Los Angeles Times",
      "published": "2026-12-04T17:52:11+00:00",
      "summary": "LAFC hires former Columbus Crew coach Wilfried Nancy after early playoff exit Los Angeles Times"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi could be playing in Texas thanks to a change in the MLS format - https://latination.com/",
      "published": "2026-12-04T16:13:51+00:00",
      "summary": "Lionel Messi could be playing in Texas thanks to a change in the MLS format https://latination.com/"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami, Messi hope 2026 was just a blip. Will circumstances around the club allow for that? - The New York Times",
      "published": "2026-12-04T16:12:27+00:00",
      "summary": "Inter Miami, Messi hope 2026 was just a blip. Will circumstances around the club allow for that? The New York Times"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#13",
      "title": "Messi tops MLS 2026 salary list at $28.33m, ahead of Lewandowski and Griezmann - 懂球帝",
      "published": "2026-12-04T16:06:00+00:00",
      "summary": "Messi tops MLS 2026 salary list at $28.33m, ahead of Lewandowski and Griezmann 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#14",
      "title": "Crew face Revolution after eliminating Messi and Inter Miami - CBS Sports",
      "published": "2026-12-04T15:47:00+00:00",
      "summary": "Crew face Revolution after eliminating Messi and Inter Miami CBS Sports"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#15",
      "title": "Antonela Roccuzzo posts video of Thiago Messi, now 14, in Inter Miami academy - 懂球帝",
      "published": "2026-12-04T15:37:00+00:00",
      "summary": "Antonela Roccuzzo posts video of Thiago Messi, now 14, in Inter Miami academy 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#16",
      "title": "Antonela Roccuzzo shares Thiago Messi growth video as 14-year-old trains at Inter Miami - 懂球帝",
      "published": "2026-12-04T15:37:00+00:00",
      "summary": "Antonela Roccuzzo shares Thiago Messi growth video as 14-year-old trains at Inter Miami 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#17",
      "title": "Messi's Inter Miami need rebuild after Columbus Crew playoff exit, contract runs to 2028 - 懂球帝",
      "published": "2026-12-04T14:37:00+00:00",
      "summary": "Messi's Inter Miami need rebuild after Columbus Crew playoff exit, contract runs to 2028 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#18",
      "title": "2027 CONCACAF Champions Cup draw set for December 21 in Miami - 懂球帝",
      "published": "2026-12-04T14:23:00+00:00",
      "summary": "2027 CONCACAF Champions Cup draw set for December 21 in Miami 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#19",
      "title": "Messi named to 2026 MLS Best XI for third straight year after 26-goal Golden Boot - 懂球帝",
      "published": "2026-12-04T13:06:00+00:00",
      "summary": "Messi named to 2026 MLS Best XI for third straight year after 26-goal Golden Boot 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi earns twice more than Son Heung-min at MLS - VnExpress International",
      "published": "2026-12-04T13:02:11+00:00",
      "summary": "Lionel Messi earns twice more than Son Heung-min at MLS VnExpress International"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#21",
      "title": "The Numbers Game: Columbus out to maintain giant-killing playoff run against New England - beIN SPORTS",
      "published": "2026-12-04T12:27:30+00:00",
      "summary": "The Numbers Game: Columbus out to maintain giant-killing playoff run against New England beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#22",
      "title": "Thiago Messi stars in Inter Miami Academy mate video as Boca Juniors badge on thermos draws attention - 懂球帝",
      "published": "2026-12-04T12:07:00+00:00",
      "summary": "Thiago Messi stars in Inter Miami Academy mate video as Boca Juniors badge on thermos draws attention 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Beyond Messi, what is Inter Miami’s plan? Plus: INEOS’ ‘catastrophic’ Swiss club - The New York Times",
+     "published": "2026-12-04T11:35:19+00:00",
+     "summary": "Beyond Messi, what is Inter Miami’s plan? Plus: INEOS’ ‘catastrophic’ Swiss club The New York Times"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Baltimore soccer stadium plans uncertain as D.C. United looks elsewhere - Baltimore Sun",
+     "published": "2026-12-04T11:32:45+00:00",
+     "summary": "Baltimore soccer stadium plans uncertain as D.C. United looks elsewhere Baltimore Sun"
     }
    ]
   },

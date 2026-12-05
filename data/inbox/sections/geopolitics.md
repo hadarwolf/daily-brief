@@ -19,38 +19,38 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "ap_world#0",
      "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
-     "published": "2026-12-05T10:17:00+00:00",
+     "published": "2026-12-05T11:12:00+00:00",
      "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
+     "published": "2026-12-05T09:11:00+00:00",
+     "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News"
+    },
+    {
+     "ref": "ap_world#2",
      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
      "published": "2026-12-05T08:56:00+00:00",
      "summary": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
      "published": "2026-12-05T08:51:00+00:00",
      "summary": "Even without a livestream, military execution of Hasan for killing 13 people is a media event AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
      "title": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title - AP News",
      "published": "2026-12-05T07:19:00+00:00",
      "summary": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#5",
      "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged - AP News",
      "published": "2026-12-05T06:42:00+00:00",
      "summary": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged AP News"
-    },
-    {
-     "ref": "ap_world#5",
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
-     "published": "2026-12-05T06:35:00+00:00",
-     "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News"
     },
     {
      "ref": "ap_world#6",
@@ -66,105 +66,105 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#8",
+     "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
+     "published": "2026-12-05T06:03:00+00:00",
+     "summary": "ICE officer shoots a man near a San Antonio strip mall AP News"
+    },
+    {
+     "ref": "ap_world#9",
      "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
      "published": "2026-12-05T05:56:00+00:00",
      "summary": "Warren Buffett was buried in a small ceremony, his son tells the AP AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#10",
      "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
      "published": "2026-12-05T05:00:00+00:00",
      "summary": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#11",
      "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term - AP News",
      "published": "2026-12-05T04:37:16+00:00",
      "summary": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#12",
      "title": "Trump renames California national forest after John Wayne days after airport removal - AP News",
      "published": "2026-12-05T04:29:00+00:00",
      "summary": "Trump renames California national forest after John Wayne days after airport removal AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#13",
      "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
      "published": "2026-12-05T04:02:00+00:00",
      "summary": "As winter arrives, flooding in Gaza increases health risks for families living in tents AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#14",
      "title": "Foreign executives’ concerns grow over China as US warns of risks - AP News",
      "published": "2026-12-05T04:00:00+00:00",
      "summary": "Foreign executives’ concerns grow over China as US warns of risks AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
      "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - AP News",
      "published": "2026-12-05T03:45:00+00:00",
      "summary": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#16",
      "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race - AP News",
      "published": "2026-12-05T03:33:00+00:00",
      "summary": "Election board in Ohio county with missing votes certifies updated results in state legislative race AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines - AP News",
      "published": "2026-12-05T03:18:00+00:00",
      "summary": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood - AP News",
      "published": "2026-12-05T03:05:00+00:00",
      "summary": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "AP coverage of executions balances graphic subject matter with the public’s right to know - AP News",
      "published": "2026-12-05T03:04:00+00:00",
      "summary": "AP coverage of executions balances graphic subject matter with the public’s right to know AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico - AP News",
      "published": "2026-12-05T02:55:00+00:00",
      "summary": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth - AP News",
      "published": "2026-12-05T02:38:00+00:00",
      "summary": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs - AP News",
      "published": "2026-12-05T02:34:00+00:00",
      "summary": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction - AP News",
      "published": "2026-12-05T02:33:00+00:00",
      "summary": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
      "published": "2026-12-05T02:24:00+00:00",
      "summary": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Fired football coach Jim Mora files a lawsuit against Colorado State and chancellor Tony Frank - AP News",
-     "published": "2026-12-05T01:37:34+00:00",
-     "summary": "Fired football coach Jim Mora files a lawsuit against Colorado State and chancellor Tony Frank AP News"
     }
    ]
   },
@@ -174,21 +174,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "published": "2026-12-05T11:20:56+00:00",
+     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
      "published": "2026-12-05T10:59:40+00:00",
      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
      "published": "2026-12-05T08:54:40+00:00",
      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
-    },
-    {
-     "ref": "bbc_world#2",
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "published": "2026-12-05T08:40:39+00:00",
-     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
      "ref": "bbc_world#3",
@@ -421,98 +421,98 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "reuters_world#0",
      "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says - Reuters",
-     "published": "2026-12-05T10:03:25+00:00",
+     "published": "2026-12-05T10:33:58+00:00",
      "summary": "Four killed by Russian attacks on Ukraine, Zelenskiy says Reuters"
     },
     {
      "ref": "reuters_world#1",
+     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
+     "published": "2026-12-05T10:19:21+00:00",
+     "summary": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
      "published": "2026-12-05T09:36:53+00:00",
      "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
      "published": "2026-12-05T09:34:39+00:00",
      "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
      "published": "2026-12-05T08:52:09+00:00",
      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "How does the vote for Saxony-Anhalt state premier work? - Reuters",
      "published": "2026-12-05T08:15:43+00:00",
      "summary": "How does the vote for Saxony-Anhalt state premier work? Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt - Reuters",
      "published": "2026-12-05T08:09:43+00:00",
      "summary": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
      "published": "2026-12-05T07:52:43+00:00",
      "summary": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
      "published": "2026-12-05T07:49:54+00:00",
      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
      "published": "2026-12-05T07:01:13+00:00",
      "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
      "published": "2026-12-05T06:35:13+00:00",
      "summary": "TSMC says it has not increased investment in Arizona factory Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
      "published": "2026-12-05T06:07:22+00:00",
      "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says - Reuters",
      "published": "2026-12-05T05:40:51+00:00",
      "summary": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
      "published": "2026-12-05T05:20:48+00:00",
      "summary": "Trump appoints Michael Waltz as White House press secretary Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Recount confirms Labour as winner in tightly contested NZ electorate - Reuters",
      "published": "2026-12-05T04:38:42+00:00",
      "summary": "Recount confirms Labour as winner in tightly contested NZ electorate Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "ICE agent shoots man in Texas, leaving him hospitalized - Reuters",
      "published": "2026-12-05T04:07:12+00:00",
      "summary": "ICE agent shoots man in Texas, leaving him hospitalized Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
-     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
-     "published": "2026-12-05T03:28:23+00:00",
-     "summary": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement Reuters"
     },
     {
      "ref": "reuters_world#16",

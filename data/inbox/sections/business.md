@@ -18,105 +18,105 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+     "published": "2026-12-05T10:59:54+00:00",
+     "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+     "published": "2026-12-05T10:35:45+00:00",
+     "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
      "published": "2026-12-05T09:45:02+00:00",
      "summary": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#3",
      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
      "published": "2026-12-05T09:00:00+00:00",
      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and plowed much of the cash into the booming AI trade in the US."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#4",
      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
      "published": "2026-12-05T08:22:43+00:00",
      "summary": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#5",
      "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
      "published": "2026-12-05T06:00:00+00:00",
      "summary": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#6",
      "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
      "published": "2026-12-05T05:05:02+00:00",
      "summary": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#7",
      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
      "published": "2026-12-05T03:15:20+00:00",
      "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#8",
      "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
      "published": "2026-12-05T02:07:25+00:00",
      "summary": "At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#9",
      "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
      "published": "2026-12-05T00:13:10+00:00",
      "summary": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a freight railroad shows why patient capital plays a different game. Plus, what happens to affordable hou"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#10",
      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
      "published": "2026-12-05T00:03:34+00:00",
      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, and why his core principles still apply in a world of AI and rapid technological change. Irv Blumkin"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#11",
      "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
      "published": "2026-12-04T22:18:13+00:00",
      "summary": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's push into banking and financial services. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#12",
      "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
      "published": "2026-12-04T22:15:57+00:00",
      "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#13",
      "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
      "published": "2026-12-04T21:57:34+00:00",
      "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PensionBee CEO Romi Savova and Mastercard Economics Institute Chief Economist Michelle Meyer. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#14",
      "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
      "published": "2026-12-04T21:56:22+00:00",
      "summary": "El auge de los pequeños inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociación a 23 horas diarias. Sin embargo, los críticos advierten que la falta de liquidez podría aumentar la volatilidad."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#15",
      "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
      "published": "2026-12-04T21:54:49+00:00",
      "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#16",
      "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
      "published": "2026-12-04T21:53:34+00:00",
      "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
-     "published": "2026-12-04T21:42:09+00:00",
-     "summary": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
-     "published": "2026-12-04T21:36:32+00:00",
-     "summary": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns."
     },
     {
      "ref": "bloomberg_markets#17",
@@ -557,9 +557,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 43658.5508,
+   "last": 44034.9883,
    "prev_close": 45358.2891,
-   "change_pct": -3.75,
+   "change_pct": -2.92,
    "as_of": "2026-12-05"
   }
  },
