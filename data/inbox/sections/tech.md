@@ -146,93 +146,81 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ?",
+     "published": "2026-12-05T09:15:53+00:00",
+     "summary": "פיצ'ר ההודעות המתוזמנות של וואטסאפ החל להגיע בשבוע האחרון למשתמשים, בשעה טובה. אבל מי מכם שמשתמש בטלגרם יודע שלאורך השנים WhatsApp \"שאלה\" הרבה יותר מפיצ'ר אחד בדרך, ולעיתים זה לקח לה לא מעט זמן. אז איגדנו בשבילכם כמה מהפיצ'רים השווים של טלגרם שהגיעו לוואטסאפ – וכמה זמן עבר עד שזה קרה. כמו הפער בין סמסונג […] The post עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ? appeared first on"
+    },
+    {
+     "ref": "geektime#1",
      "title": "ישראל רוצה להגיע לחלל, אבל הרגולציה תשאיר אותה על הקרקע",
      "published": "2026-12-04T15:06:32+00:00",
      "summary": "ישראל, מעצמת טכנולוגיה עולמית, היא אחת המדינות המפותחות היחידות שאין בהן חוק ייעודי לפעילות בחלל. תזכיר חוק החלל החיצון, התשפ\"ז-2027, שפרסם בשבוע שעבר משרד החדשנות, המדע והטכנולוגיה, אמור לשנות זאת. הכיוון המסתמן נכון, אבל כמה מההוראות בנוסח המוצע עלולות להשיג את התוצאה ההפוכה ולהכביד דווקא על התעשייה שהחוק נועד לשרת. העיקרון פשוט: כל \"פעילות חלל\" […] The post ישראל רוצה להגיע לחלל, אבל הרגולציה ת"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר",
      "published": "2026-12-04T14:30:35+00:00",
      "summary": "סטארטאפ הדיפנס-טק הישראלי Covenant נחשף רק בחודש ספטמבר האחרון עם גיוסים של רבע מיליארד דולר. עכשיו, הוא מודיע על השלמת סבב גיוס עצום בהיקף של 500 מיליון דולר. מערכות נשק במחיר נמוך המוצר המרכזי של החברה הוא Anthem, מערכת נשק לטווח ארוך שמסוגלת לשאת חימוש כבד. הרעיון של Covenant הוא לייצר את המערכת באלפי יחידות […] The post דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר app"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל",
      "published": "2026-12-04T13:22:35+00:00",
      "summary": "אחרי שהתפטר והוחזר לתפקידו בעקבות התערבות הנשיא דונלד טראמפ, מנכ\"ל אנבידיה ג'נסן הואנג התייצב בפני ועדת הבנקאות של הסנאט בנושא הברחת שבבי AI לסין. הואנג הודה לראשונה כי מחשבים עם שבבים של החברה כנראה מוברחים לסין איפשהו בשרשרת האספקה אצל לקוחות של לקוחות של לקוחות, והוסיף כי \"קשה לנו לעקוב\" אחרי השבבים לאחר ההתקנה. עם […] The post השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל appeared fir"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול",
      "published": "2026-12-04T12:47:39+00:00",
      "summary": "הרמקולים של המקבוק של קודי קולייר מושתקים. ובכל זאת, בסרטון שהעלה ל-X שומעים את המחשב מדבר, מנגן מנגינה ואפילו עושה ראפ. אז איך הוא עושה את זה? כשקליק הופך לקול כשאתם לוחצים על משטח המגע במקבוק שלכם, חיישני לחץ מזהים את הלחיצה ומנוע קטן מרעיד לרגע את הזכוכית עם מה שמכונה פידבק הפטי. זה מה […] The post אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "\"אל תהיו 'פרוקסי אנושי' שרק לוחץ אישור לסוכן\"",
      "published": "2026-12-04T09:14:42+00:00",
      "summary": "אם אתם מפתחים ומסתובבים מדי פעם ביוטיוב או בטוויץ', יש סיכוי לא רע שנתקלתם בדארקו מסארוש. היום הוא אמנם אחד האנשים שהכי מזוהים עם קהילת המפתחים של AWS, אבל המסלול שעשה הוא רחוק מלהיות שגרתי: הוא התחיל בכלל כמנהל רשתות במזרח אירופה, הצטרף ל-AWS לפני כעשור בתמיכה הטכנית בדבלין (\"להרים את הטלפון כשמפתחים תקועים\" כמו […] The post \"אל תהיו 'פרוקסי אנושי' שרק לוחץ אישור לסוכן\" appeared first on גיקטיים "
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop",
      "published": "2026-12-04T07:46:50+00:00",
      "summary": "עבור מפתחי אינדי, Steam Next Fest הוא הזדמנות לשים דמו חינמי מול שחקנים, לקבל פידבק ולהיכנס ל-Wishlist שלהם עוד לפני ההשקה. אבל מי מהם שתכננו להיכנס לאירוע שתוכנן להתקיים בעוד כחודשיים יצטרכו לחכות, כי כל \"מפתח AI\" שהחליט ליצור משחק עם קלוד חנק את Steam. לא עומדים בעומס Valve, חברת האם של Steam, הודיעה שהיא […] The post חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop appeared first"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר",
      "published": "2026-12-04T00:17:25+00:00",
      "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-700 מיליון דולר לפני התאמות שוטפות וסגירת חובות ומזומנים. בעברית מדוברת, זה אומר שבנוסף לתג המחיר הזה, F5 תוסיף מענקי מניות כדי להשאיר את היזמים וחלק מהעובדים של Zenity אצלה. בנוסף, על פי ההערכות, כ-100 מיליון דולר שנשארו בקופה של זניטי מהגיוס הקודם, […] The post אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר appeared "
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם",
      "published": "2026-12-03T17:02:20+00:00",
      "summary": "אנחנו נשבעים שלא יצרנו את התמונה הזאת ב-AI. ככה באמת עלה פבל דורוב לבמה אתמול (ד') בכנס בלוקצ'יין שנערך בדובאי, בכניסה שנראתה כמו יותר כמו זו של קרב ב-WWE מאשר לכנס בלוקצ'יין. אבל אם נזיז הצידה את הצורה שבה דורוב החליט להציג אתם, על הבמה הוא הכריז על כמה שדרוגים מעניינים לטלגרם. כל הערוצים בפיד […] The post גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם appeared first on גיק"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור?",
      "published": "2026-12-03T15:55:41+00:00",
      "summary": "כולנו מכירים מחפשי עבודה, מגייס או מגייסת ואולי אפילו חיפשתם בעצמכם עבודה לאחרונה. וגם אם לא, קראתם על זה איפשהו. תמיד שומעים את אותם הדברים, כמו: \"הגשתי מועמדות ולא חזרו אליי\", \"מועמדים עושים טעויות בריאיון\", \"עשיתם ככה? זה לא טוב\", וגם \"אם לא עשיתם ככה, זה גם לא טוב\". אז מה נכון? ואיך זה יכול […] The post 500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "ענקית הדיפנס-טק Anduril פותחת משרדים בישראל",
      "published": "2026-12-03T14:57:18+00:00",
      "summary": "זה זמן מה שישנם דיווחים על כך שחברת הדיפנס-טק האמריקאית Anduril, שהוקמה על ידי ילד הפלא פאלמר לאקי (שהקים ומכר את Oculus למטא), רוצה נוכחות ישראלית. בעבר אף דווח כי לאקי נפגש עם ראש הממשלה נתניהו בצעד שנראה כמו שלב משמעותי לקראת הקמת נוכחות באזור. היום (ה') כבר קיבלנו לכך אישור רשמי. להכות שורשים בישראל […] The post ענקית הדיפנס-טק Anduril פותחת משרדים בישראל appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#11",
      "title": "הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל",
      "published": "2026-12-03T14:19:53+00:00",
      "summary": "מסע השופינג של אסף רפפורט ממשיך. אחרי שרכש בעשרות מיליוני שקלים את השליטה ב\"ישראל בידור\" ורכש את השליטה בערוץ רשת 13, עכשיו רפפורט מגדיל בשקל תשעים וביחד עם קבוצת המשקיעים שלו, הופך לבעלים החדש של רשת מקדונלדס, וזאת לאחר שהעסקה נחתמה באופן סופי ביממה האחרונה. מייסדי Wiz נכנסים לתחום הצ'יפס קבוצת הרכישה של רפפורט כוללת […] The post הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל app"
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#12",
      "title": "סטארטאפ ישראלי משתמש בלייזרים כדי לייצר חשמל מהאדמה",
      "published": "2026-12-03T11:00:08+00:00",
      "summary": "הצורך במקור חשמל נקי הוא עדיין חלק משמעותי מחיינו, והכרחי עבור כדור הארץ. סטארטאפ ישראלי חושב שבניגוד למי שמחפשים חשמל נקי מהשמש (כלומר, סולארי), הם רוצים לאפשר את השימוש במקור החשמל הנקי הגדול בעולם – שנמצא דווקא מתחת לרגליים שלנו. להוזיל עלויות פי 20 הסטארטאפ הישראלי TerraWave מפתח מערכת קידוח בלייזר שרוצה להפוך את השימוש […] The post סטארטאפ ישראלי משתמש בלייזרים כדי לייצר חשמל מהאדמה appeared "
-    },
-    {
-     "ref": "geektime#12",
-     "title": "גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי",
-     "published": "2026-12-03T08:33:49+00:00",
-     "summary": "לפני כשבועיים גוגל הכריזה על מהלך מעניין מאוד, שהולך חזק על הראש של כל הסוכנים האישיים שכבר קיימים בשוק כמו אינסטינקט, Muse של מטא, Dots של OpenAI וקלוד דואט. היום הסוכן מתחיל להגיע גם למשתמשים שלה בישראל. מחליף שם, מגיע בחינם גוגל הכריזה לפני כשבועיים כי Gemini Spark ישנה את שמו ל-Tasks – ובמקום לקבל […] The post גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#13",
-     "title": "רשמי: סלקום רוכשת את אייקון גרופ, מפעילת iDigital",
-     "published": "2026-12-03T08:05:25+00:00",
-     "summary": "אחרי השמועות והדיווחים, עכשיו זה רשמי: סלקום הודיעה כי היא רוכשת את חברת האם של רשת iDigital, אייקון גרופ, בעסקת ענק של 500 מיליון שקלים. במסגרת העסקה, אייקון גרופ תימחק מהבורסה ותחזור להיות חברה פרטית. מקרן פיטנגו ועד לסלקום אייקון גרופ נוסדה ב-2007 על ידי שותפים בקרן פיטנגו, ובאותה השנה היא רכשה את חברת \"ידע […] The post רשמי: סלקום רוכשת את אייקון גרופ, מפעילת iDigital appeared first on גיקטיים"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, אנת'רופיק ועוד",
-     "published": "2026-12-03T06:49:22+00:00",
-     "summary": "רק בתחילת השבוע ניסתה אנת'רופיק להרגיע את עולם הטכנולוגיה ולהבהיר כי הגילויים שלה בתחום ההצפנה לא היו מסוכנים, אלא תיאורטיים בלבד – אחרי החשש ששברה את ההצפנה שעליה נבנה האינטרנט. הלילה (ה') היא פרסמה יחד עם גוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל קריאה חריגה ביותר לשנות את האופן שבו אנחנו מצפינים מידע. הרבה טיזרים, […] The post עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, "
     }
    ]
   },
@@ -242,111 +230,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "My OpenAI Dot made a discovery without me asking",
-     "published": "2026-12-05T00:32:42+00:00",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 256 # Comments: 106"
+     "title": "Google Play Integrity locks out alternative operating systems",
+     "published": "2026-12-05T06:44:19+00:00",
+     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 185 # Comments: 47"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-     "published": "2026-12-04T22:28:51+00:00",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 151 # Comments: 55"
+     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "published": "2026-12-05T01:56:13+00:00",
+     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 197 # Comments: 117"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "I just heard from a reliable source that ECC P-256 was broken",
-     "published": "2026-12-04T21:25:29+00:00",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 318 # Comments: 145"
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "published": "2026-12-05T00:32:42+00:00",
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 592 # Comments: 277"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Measuring model capabilities for pacing the frontier",
-     "published": "2026-12-04T19:32:35+00:00",
-     "summary": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 150 # Comments: 71"
+     "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+     "published": "2026-12-04T22:28:51+00:00",
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 261 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Our next chapter: Thunderbird Technologies Corporation",
-     "published": "2026-12-04T18:12:51+00:00",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 189 # Comments: 112"
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "published": "2026-12-04T22:01:24+00:00",
+     "summary": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 190 # Comments: 32"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Claude still falls for old jailbreak exploits",
-     "published": "2026-12-04T18:03:19+00:00",
-     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 321 # Comments: 181"
+     "title": "I just heard from a reliable source that ECC P-256 was broken",
+     "published": "2026-12-04T21:25:29+00:00",
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 432 # Comments: 189"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-     "published": "2026-12-04T17:56:12+00:00",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 219 # Comments: 67"
+     "title": "Our next chapter: Thunderbird Technologies Corporation",
+     "published": "2026-12-04T18:12:51+00:00",
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 222 # Comments: 144"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Into which trinitarian heresy hath ye fallen?",
-     "published": "2026-12-04T17:48:54+00:00",
-     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 391 # Comments: 299"
+     "title": "Claude still falls for old jailbreak exploits",
+     "published": "2026-12-04T18:03:19+00:00",
+     "summary": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 366 # Comments: 213"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "The spectrum between coding and vibe coding",
-     "published": "2026-12-04T16:33:53+00:00",
-     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 156 # Comments: 100"
+     "title": "Open Source Volumetric Capture",
+     "published": "2026-12-04T18:01:59+00:00",
+     "summary": "Article URL: https://ritmps.github.io/chumps/ Comments URL: https://news.ycombinator.com/item?id=50764457 Points: 160 # Comments: 2"
     },
     {
      "ref": "hn_frontpage#9",
+     "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+     "published": "2026-12-04T17:56:12+00:00",
+     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 251 # Comments: 73"
+    },
+    {
+     "ref": "hn_frontpage#10",
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "published": "2026-12-04T17:48:54+00:00",
+     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 485 # Comments: 355"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "The spectrum between coding and vibe coding",
+     "published": "2026-12-04T16:33:53+00:00",
+     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 201 # Comments: 114"
+    },
+    {
+     "ref": "hn_frontpage#12",
      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
      "published": "2026-12-04T16:03:19+00:00",
      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 s"
     },
     {
-     "ref": "hn_frontpage#10",
+     "ref": "hn_frontpage#13",
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
      "published": "2026-12-04T16:00:11+00:00",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 802 # Comments: 565"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-     "published": "2026-12-04T15:44:29+00:00",
-     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 435 # Comments: 158"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "Wax: A User-Friendly Syntax for WebAssembly",
-     "published": "2026-12-04T15:12:21+00:00",
-     "summary": "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 186 # Comments: 44"
-    },
-    {
-     "ref": "hn_frontpage#13",
-     "title": "Got PQC?",
-     "published": "2026-12-04T11:50:20+00:00",
-     "summary": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 313 # Comments: 158"
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 895 # Comments: 614"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "An OS with no threads: The Actor Model",
-     "published": "2026-12-04T09:34:13+00:00",
-     "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 306 # Comments: 141"
+     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+     "published": "2026-12-04T15:44:29+00:00",
+     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 518 # Comments: 177"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "How I almost found the eMudhra d=4 Private Key",
-     "published": "2026-12-04T09:15:31+00:00",
-     "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 353 # Comments: 75"
+     "title": "An OS with no threads: The Actor Model",
+     "published": "2026-12-04T09:34:13+00:00",
+     "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 335 # Comments: 149"
     },
     {
      "ref": "hn_frontpage#16",
-     "title": "Avoiding embarrassment is getting expensive",
-     "published": "2026-12-04T07:29:18+00:00",
-     "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 457 # Comments: 258"
-    },
-    {
-     "ref": "hn_frontpage#17",
      "title": "Intellectual Debt After Generative AI",
      "published": "2026-12-04T07:24:44+00:00",
-     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 502 # Comments: 354"
+     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 584 # Comments: 396"
     }
    ]
   },
@@ -449,12 +431,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
      "published": "2026-12-02T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…"
-    },
-    {
-     "ref": "mit_tech_review#8",
-     "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-     "published": "2026-12-02T10:00:00+00:00",
-     "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…"
     }
    ]
   },
@@ -464,48 +440,54 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "Quoting Lawrence Lessig",
+     "published": "2026-12-05T06:14:18+00:00",
+     "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t o"
+    },
+    {
+     "ref": "simon_willison#1",
      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
      "published": "2026-12-04T23:54:46+00:00",
      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#2",
      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
      "published": "2026-12-04T23:34:10+00:00",
      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the "
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "November sponsors-only newsletter",
      "published": "2026-12-04T18:48:52+00:00",
      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
      "published": "2026-12-03T23:59:21+00:00",
      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows whi"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#5",
      "title": "datasette-graphql 3.1a0",
      "published": "2026-12-03T19:04:57+00:00",
      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct en"
     },
     {
-     "ref": "simon_willison#5",
+     "ref": "simon_willison#6",
      "title": "Quoting Matthew Prince",
      "published": "2026-12-03T05:06:41+00:00",
      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on t"
     },
     {
-     "ref": "simon_willison#6",
+     "ref": "simon_willison#7",
      "title": "Datasette Charts: Datasette Advent Day 2",
      "published": "2026-12-02T23:59:03+00:00",
      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts"
     },
     {
-     "ref": "simon_willison#7",
+     "ref": "simon_willison#8",
      "title": "datasette 1.0a47",
      "published": "2026-12-02T20:09:05+00:00",
      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the "

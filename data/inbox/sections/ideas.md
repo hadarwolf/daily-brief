@@ -43,8 +43,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "aeon#2",
      "title": "Should women be kings?",
      "published": "2026-12-03T11:00:00+00:00",
-     "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon",
-     "full_text_file": "essays/aeon_2.txt"
+     "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon"
     },
     {
      "ref": "aeon#3",
@@ -144,89 +143,90 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Charter city for St. Nevis?",
+     "published": "2026-12-05T08:06:57+00:00",
+     "summary": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island of Nevis has published a bill that would allow a court in “Destiny”, the project from Olivier Janssens’s company, South Nevis Ltd, […] The post Charter city for St. Nevis? appeared f"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Microinsurance sales from Kalshi?",
+     "published": "2026-12-05T05:25:27+00:00",
+     "summary": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market’s director of business development, calls the offering “almost a form of microinsurance”. He says about 500 businesses have used Kalshi to protect themselves against risks such as commodity price swings, extreme weather and outages. […] The post Microinsurance sales from K",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Friday assorted links",
      "published": "2026-12-04T18:14:48+00:00",
      "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "High-skilled immigration and wages",
      "published": "2026-12-04T16:57:24+00:00",
      "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at […] The post High-skilled immigration and wages appeared first on Marginal R",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "What if the past internet became decryptable?",
      "published": "2026-12-04T08:14:26+00:00",
      "summary": "I understand this and the NSA announcement to mean “migrate off of P256/RSA-2048 ASAP” But even if we do so perfectly and immediately, essentially everything transmitted over the internet over the last 25 years is about to become decryptable! Nobody can even imagine what that world will look like. That is from Samir Menon. I […] The post What if the past internet became decryptable? appeared first"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Giorcelligate and reinstatement",
      "published": "2026-12-04T05:31:18+00:00",
      "summary": "My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community. I do not recall anyone ever saying that they should be allowed to resume regular research at all, at least assuming the initial charges can be proven beyond a […] The post Giorcelligate and reinstatement appeared first o",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Thursday assorted links",
      "published": "2026-12-03T17:04:10+00:00",
      "summary": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind of lump sum taxation for the wealthy? (FT). Here is a non-gated overview of the practice. 6. […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "The cryptography rumors?",
      "published": "2026-12-03T13:00:20+00:00",
      "summary": "Here is one version, here is another version. And another view. Proceed with caution, and do note that many accounts of what is going on may be exaggerated. But you should be monitoring this issue closely. You will note that Bitcoin was down about 12 percent not too long ago. The post The cryptography rumors? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Podcast with Shruti Rajagopalan",
      "published": "2026-12-03T10:11:33+00:00",
      "summary": "With the excellent Ashlee Vance, find it here. I’m quite convinced that Shruti Rajagopalan has changed the course of India. In recent years, she’s been dishing out no-strings-attached grants to youngsters across the country. Many of them have gone on to start some of India’s most interesting companies. If you go visit,… pic.twitter.com/7hTyFCYook — Ashlee […] The post Podcast with Shruti Rajagopal"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Solve for the (Haitian) equilibrium?",
      "published": "2026-12-03T08:09:09+00:00",
      "summary": "The force of some 2,500 Salvadorans, as many as the GSF, is presenting a challenge to the volatile mix of Haitian police and soldiers, international troops, private security contractors and vigilantes trying to beat back the gangs that are destabilizing this Caribbean nation… “Haiti now has five forces operating side by side, under five different […] The post Solve for the (Haitian) equilibrium? a"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Emergent Ventures, 61st cohort",
      "published": "2026-12-03T06:28:46+00:00",
      "summary": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia. Zubin Jain, Singapore, new magazine about Singapore. Aarav Chouhan, 17, North Carolina, general career support. Victoria Ren, DC, Abundance and Progress. Viktoriia Portnaia, Kyiv, adv"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "AI will help fix some of the problems with the internet",
      "published": "2026-12-02T19:06:07+00:00",
      "summary": "We could say the utility of accessing information on an interface like Twitter outweighed the costs. However, the costs are going through the attention trenches and seeing productive debate warped or mutated by different incentive structures that are inherent to the attention economy. On net, it is still worth it, but the distraction and distortion […] The post AI will help fix some of the problem"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Wednesday assorted links",
      "published": "2026-12-02T17:15:15+00:00",
      "summary": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask the AI what changes to make?” 3. Tribute to Roger Noll. […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "The Great Levelling",
      "published": "2026-12-02T12:18:13+00:00",
      "summary": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great Levelling, hidden by standard top income shares. The average top 1% share of national income was 18% […] The post The Great Levelling appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Henry Oliver on AI and writing styles",
-     "published": "2026-12-02T08:12:49+00:00",
-     "summary": "I have a more “jagged” view of this situation. Rather than “AI is clearly able to beat a human being in a blinded test of writing ability” I would say that a particular sub-set of modern writing is being taken over by AI submissions, or, perhaps, a sub-set of the literati who do the judging. […] The post Henry Oliver on AI and writing styles appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Testing Greg Clark’s views on genetics and social status",
-     "published": "2026-12-02T05:30:11+00:00",
-     "summary": "From a new NBER working paper by Zachary Ward: A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in […] The post Testing Greg Cla"
     }
    ]
   },
@@ -245,8 +245,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "psyche#1",
      "title": "Anatomy of a fall",
      "published": "2026-12-03T11:00:00+00:00",
-     "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche",
-     "full_text_file": "essays/psyche_1.txt"
+     "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche"
     },
     {
      "ref": "psyche#2",
@@ -292,15 +291,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#9",
-     "title": "There and back",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-    },
-    {
-     "ref": "psyche#10",
      "title": "What exile was like for the first people called ‘refugees’",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#10",
+     "title": "There and back",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
      "ref": "psyche#11",

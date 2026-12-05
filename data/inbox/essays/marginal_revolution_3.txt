@@ -1,17 +1,11 @@
-My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community.
+George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall.
 
-I do not recall anyone ever saying that they should be allowed to resume regular research at all, at least assuming the initial charges can be proven beyond a reasonable doubt. Yet these same people do not in general favor life sentences for all violent criminals, much less shoplifters. Those individuals at some point (not Charles Manson) can be allowed to re-enter polite society. Sometimes we are even encouraged to hire them.
+We have written before that skilled workers at the top of America’s income distribution should have to compete — whether they are native-born or immigrants — and that this competition is good for U.S. workers overall. So why do we object to a study that purports to show the effects of that competition?
 
-Why the difference? I can see a few hypotheses:
+We object because the study is filled with flaws. Its problems range from the conceptual to the econometric to basic data issues. We identify seven model issues that are either outright errors or are vulnerable to robustness tests. Across 128 possible combinations of model specifications, inclusive of Borjas’s original design, the results of his 60-cell model are significant and negative only three times; they are positive and significant once; and they are insignificant 124 times. Utilizing Borjas’s proposed p-value correction, the results of the 60-cell model are never negative and significant and the results of the 30-cell model are negative and significant only three times out of 128.
 
-1. Jail is so terrible we cannot keep many people there forever, so we construct a myth of rehabilitation, even if it does not make entire sense.
+Among the issues are that Borjas includes in his regressions native-born workers who are currently enrolled in school. He also fails to account for the steeper age profile of earnings for advanced-degree holders and drops from his analysis top earners — workers who happen to be disproportionately in the groups more exposed to his measure of skilled-immigrant competition.
 
-2. Protecting the integrity of the scholarly community is more important than protecting the integrity and safety of society, so harsher and longer punishments are needed.
+Perhaps the most misleading conclusion is the claim that real wages for skilled natives competing with temporary foreign labor actually fell from 2012 to 2024. This result is created by the same data errors that mar his regression models.
 
-2b. Most academics live in reasonably safe neighborhoods, so they do not so much mind releasing violent criminals.
-
-3. There is so much scholarly fraud going on, and it is so hard to catch, that we need very tough penalties, a’la Gary Becker. Maybe violent criminals are easier to apprehend.
-
-4. With violent crime, there is a whole category of “impulsive young toughs,” who eventually grow out of it with a bit of age. Perhaps there is no comparable group for scholarly fraud, which occurs at relatively mature ages and would just continue throughout the perpetrator’s career, if allowed to do so.
-
-5. We should at least pretend to academic frauds that they are banned forever, but in fact much later allow some of them to return to active research and discourse, with the optimal policy being time inconsistent.
+In this analysis we will review these problems, and explain how we should actually think about the effect of high-skilled immigrants on native wages.

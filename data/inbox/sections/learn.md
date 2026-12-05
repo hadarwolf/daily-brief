@@ -104,18 +104,18 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   },
   {
    "ref": "wikipedia#10",
-   "year": 1914,
-   "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
-   "context": [
-    "The Imperial Trans-Antarctic Expedition of 1914–1917 is considered to be the last major expedition of the Heroic Age of Antarctic Exploration. Conceived by Sir Ernest Shackleton, the expedition was an attempt to make the first land crossing of the Antarctic continent. After Roald Amundsen's South Pole expedition in 1911, this crossing remained, in Shackleton's words, the \"one great main object of Antarctic journeyings\". Shackleton's expedition failed to accomplish this objective but became recognised instead as an epic feat of endurance."
-   ]
-  },
-  {
-   "ref": "wikipedia#11",
    "year": 1807,
    "text": "Napoleonic Wars: British ships began a raid on Griessie after the Dutch captain refused a British demand for surrender.",
    "context": [
     "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
+   ]
+  },
+  {
+   "ref": "wikipedia#11",
+   "year": 1775,
+   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
+   "context": [
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
@@ -128,14 +128,6 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   },
   {
    "ref": "wikipedia#13",
-   "year": 1775,
-   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
-   "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
    "year": 1757,
    "text": "Seven Years' War: Prussian troops under Frederick the Great defeated Austrian forces at the Battle of Leuthen (pictured).",
    "context": [
@@ -143,7 +135,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    ]
   },
   {
-   "ref": "wikipedia#15",
+   "ref": "wikipedia#14",
    "year": 1484,
    "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
    "context": [
@@ -151,7 +143,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    ]
   },
   {
-   "ref": "wikipedia#16",
+   "ref": "wikipedia#15",
    "year": 1456,
    "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
    "context": [
@@ -159,7 +151,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    ]
   },
   {
-   "ref": "wikipedia#17",
+   "ref": "wikipedia#16",
    "year": 1456,
    "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
    "context": [
