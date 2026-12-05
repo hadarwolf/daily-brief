@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-05",
+  "questions": [
+    {
+      "id": "quiz-business-nvidia-material-weakness",
+      "section": "business",
+      "story_id": "nvidia-internal-controls-material-weakness",
+      "answer_index": 1,
+      "en": {
+        "question": "What specific failure did Nvidia disclose that forced it to delay its quarterly SEC filing?",
+        "options": [
+          "A cybersecurity breach of its cloud infrastructure",
+          "A material weakness in internal controls over financial reporting, tied to how it discloses executives' personal relationships",
+          "A restatement of its chip shipment volumes to China",
+          "A missed revenue estimate for the fourth quarter"
+        ],
+        "explanation": "Nvidia said it found \"material weaknesses\" in the controls governing how it discloses executives' personal relationships, after CEO Jensen Huang's relationship with the founder of a company now suspected of spying for China."
+      },
+      "he": {
+        "question": "איזה כשל ספציפי גילתה אנבידיה, שבגינו עיכבה את הדו\"ח הרבעוני שלה ל-SEC?",
+        "options": [
+          "פריצת סייבר למערכות המחשוב בענן שלה",
+          "ליקוי מהותי בבקרות הפנימיות על הדיווח הכספי, הקשור לאופן שבו היא מדווחת על קשרים אישיים של בכיריה",
+          "הצגה מחדש של נתוני משלוחי שבבים לסין",
+          "החמצת תחזית הכנסות לרבעון הרביעי"
+        ],
+        "explanation": "אנבידיה הודיעה שגילתה \"ליקויים מהותיים\" בבקרות על דיווח יחסים אישיים של בכירים, בעקבות הרומן של מנכ\"ל אנבידיה ג'נסן הואנג עם מייסדת חברה החשודה בריגול למען סין."
+      }
+    },
+    {
+      "id": "quiz-tech-post-quantum-crypto",
+      "section": "tech",
+      "story_id": "post-quantum-crypto-alarm",
+      "answer_index": 1,
+      "en": {
+        "question": "Why did eight major tech companies issue a joint statement urging an urgent migration to post-quantum cryptography?",
+        "options": [
+          "Governments made the migration a legal requirement starting in March",
+          "An AI-linked discovery raised fears a widely used encryption curve, P-256, could already be broken today, not just by future quantum computers",
+          "A new quantum computer successfully broke RSA encryption in a lab demonstration",
+          "A ransomware attack on a major certificate authority exposed millions of HTTPS certificates"
+        ],
+        "explanation": "The urgency came from fear that AI tools had found or rediscovered a real weakness in the classical P-256 curve right now, not from an actual quantum-computer breakthrough."
+      },
+      "he": {
+        "question": "מה הניע שמונה חברות טכנולוגיה גדולות לפרסם הצהרה משותפת הקוראת למעבר דחוף להצפנה פוסט-קוונטית?",
+        "options": [
+          "ממשלות הפכו את המעבר לחובה חוקית שתחל במרץ",
+          "חשש שנולד מ-AI לפיו עקומת הצפנה נפוצה, P-256, עלולה להיות פרוצה כבר היום, לא רק בעזרת מחשבים קוונטיים עתידיים",
+          "מחשב קוונטי חדש שבר בהצלחה הצפנת RSA בניסוי מעבדה",
+          "מתקפת כופר על רשות הנפקת אישורים גדולה שחשפה מיליוני אישורי HTTPS"
+        ],
+        "explanation": "הדחיפות נבעה מחשש שכלי AI גילו או גילו מחדש חולשה אמיתית בעקומה הקלאסית P-256 כבר כיום, ולא מפריצה בפועל של מחשב קוונטי."
+      }
+    },
+    {
+      "id": "quiz-sports-avdija-mvp-ladder",
+      "section": "sports",
+      "story_id": "avdija-mvp-ladder-blazers-preview",
+      "answer_index": 3,
+      "en": {
+        "question": "What performance put Deni Avdija into the NBA's MVP ladder top 10 for the first time?",
+        "options": [
+          "A 40-point outburst in a blowout win over the Lakers",
+          "A game-winning buzzer-beater against the Memphis Grizzlies",
+          "Being named the NBA's Player of the Month",
+          "A near triple-double — 27 points, 8 rebounds, 10 assists — in a comeback win over the Utah Jazz"
+        ],
+        "explanation": "Avdija finished with 27 points, 8 rebounds and 10 assists in Portland's comeback win over Utah, and that performance pushed him into the MVP ladder's top 10 for the first time."
+      },
+      "he": {
+        "question": "איזה ביצוע הכניס את דני אבדיה לעשירייה הראשונה בסולם ה-MVP של ה-NBA בפעם הראשונה?",
+        "options": [
+          "פרץ של 40 נקודות בניצחון מוחץ על הלייקרס",
+          "סל ניצחון בשניות האחרונות מול ממפיס גריזליס",
+          "זכייה בתואר שחקן החודש של ה-NBA",
+          "קרוב לטריפל-דאבל — 27 נקודות, 8 ריבאונדים ו-10 אסיסטים — בניצחון מהפך על יוטה ג'אז"
+        ],
+        "explanation": "אבדיה סיים עם 27 נקודות, 8 ריבאונדים ו-10 אסיסטים בניצחון המהפך של פורטלנד על יוטה, וההופעה הזו הכניסה אותו לעשירייה הראשונה בסולם ה-MVP בפעם הראשונה."
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "section": "learn",
+  "date": "2026-12-05",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-05T03:55:27+00:00",
+  "stories": [
+    {
+      "id": "word-runway",
+      "kind": "word",
+      "en": {
+        "headline": "Runway (זמן עד שנגמר הכסף)",
+        "scroll": "Runway is how many months a company can keep operating before it runs out of cash, given its current spending rate.",
+        "coffee": "Runway measures survival time: take the cash a company has in the bank and divide it by its monthly burn rate (how much more it spends than it earns), and you get the number of months before the money runs out. It's the single number every startup board meeting returns to, because it sets the clock on the next fundraise.\n\nExample: \"With $3 million left and a $250,000 monthly burn, the company has about twelve months of runway before it needs to raise again.\"",
+        "deep": "Runway only means something alongside burn rate — the monthly cash outflow that eats into it. A company can extend its runway two ways: raise more cash, or cut burn (layoffs, pausing marketing, renegotiating leases). Founders often quote \"runway\" optimistically using current burn, while investors stress-test it against a higher, post-growth-spending burn rate — so the same bank balance can mean eighteen months to one side and nine to the other.\n\nA common confusion: runway is not the same as profitability. A profitable company has infinite runway by definition, since it isn't burning cash at all; runway only matters for cash-negative businesses.\n\nMore examples: \"The CFO's first move after the down round was to recalculate runway under three different burn scenarios.\" \"Extending runway bought the team six more months to find product-market fit.\"\n\nIn Hebrew, runway is usually kept as is, or explained as זמן תזרימי (zman tizrumi) — the time left on the clock before cash runs out."
+      },
+      "he": {
+        "headline": "Runway (זמן עד שנגמר הכסף)",
+        "scroll": "ראנוויי (runway) הוא מספר החודשים שחברה יכולה להמשיך לפעול עד שהכסף בקופה נגמר, בהינתן קצב ההוצאות הנוכחי שלה.",
+        "coffee": "ראנוויי (runway) מודד זמן שרידות: לוקחים את כמות המזומן שיש לחברה בבנק ומחלקים בקצב השריפה החודשי שלה (burn rate) — כמה היא מוציאה מעבר למה שהיא מרוויחה — ומקבלים את מספר החודשים שנותרו עד שהכסף נגמר. זה המספר שכל דיון דירקטוריון של סטארטאפ חוזר אליו, כי הוא קובע את השעון לגיוס הבא.\n\nלדוגמה: \"עם 3 מיליון דולר בקופה ושריפה חודשית של 250 אלף דולר, לחברה יש בערך שנה של ראנוויי לפני שהיא תצטרך לגייס שוב.\"",
+        "deep": "ראנוויי (runway) הוא מספר שמשמעותי רק לצד קצב השריפה (burn rate) שמכרסם בו. חברה יכולה להאריך את הראנוויי בשתי דרכים: לגייס עוד כסף, או לקצץ בהוצאות (פיטורים, הקפאת שיווק, משא ומתן מחדש על שכירות). מייסדים נוטים לצטט ראנוויי באופטימיות לפי קצב השריפה הנוכחי, בעוד משקיעים בוחנים אותו מול קצב שריפה גבוה יותר שמניח צמיחה — כך שאותו יתרת בנק יכולה להיות שמונה-עשר חודשים מצד אחד ותשעה מהצד השני.\n\nבלבול נפוץ: ראנוויי אינו זהה לרווחיות. חברה רווחית נהנית מראנוויי אינסופי בהגדרה, כי היא לא שורפת מזומן כלל; ראנוויי רלוונטי רק לעסקים שתזרים המזומנים שלהם שלילי.\n\nדוגמאות נוספות: \"סמנכ\"לית הכספים חישבה מחדש את הראנוויי לפי שלושה תרחישי שריפה.\" \"הארכת הראנוויי קנתה לצוות עוד חצי שנה למצוא התאמה בין המוצר לשוק.\""
+      },
+      "tags": [
+        "startups",
+        "finance",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-greenwashing",
+      "kind": "word",
+      "en": {
+        "headline": "Greenwashing (הלבנה ירוקה)",
+        "scroll": "Greenwashing is when a company markets itself as environmentally friendly while its actual practices don't back that up.",
+        "coffee": "Greenwashing describes the gap between a company's green marketing and its real environmental impact — glossy sustainability reports, nature imagery, and claims like \"carbon neutral\" that aren't backed by meaningful change to how the business actually operates. Regulators in the EU and elsewhere have started fining companies over it, which is pushing firms toward more specific, auditable claims instead of vague ones.\n\nExample: \"Critics called the airline's 'sustainable flying' campaign greenwashing, since its actual emissions hadn't fallen.\"",
+        "deep": "The term borrows its structure from \"whitewashing\" — papering over a problem rather than fixing it. Greenwashing ranges from mild (overstating a genuinely good initiative) to severe (fabricating claims entirely), and the line between savvy marketing and deception is often where lawsuits and regulatory fines land.\n\nA common confusion: greenwashing isn't the same as a company simply being imperfectly green. Almost no large company is fully sustainable; greenwashing specifically means the public-facing claims are disproportionate to, or disconnected from, the underlying practice.\n\nMore examples: \"The report flagged seven of the fund's 'ESG' holdings as greenwashing, since their actual portfolios barely differed from the standard index.\" \"After the scandal, the brand dropped its leaf logo rather than face more greenwashing accusations.\"\n\nIn Hebrew: הלבנה ירוקה (halbana yeruka) — literally \"green whitewashing,\" built the same way as הלבנת כספים (money laundering)."
+      },
+      "he": {
+        "headline": "Greenwashing (הלבנה ירוקה)",
+        "scroll": "הלבנה ירוקה (greenwashing) היא מצב שבו חברה משווקת את עצמה כידידותית לסביבה בלי שההתנהלות בפועל שלה מגבה את זה.",
+        "coffee": "הלבנה ירוקה (greenwashing) מתארת את הפער בין השיווק הירוק של חברה לבין ההשפעה הסביבתית האמיתית שלה — דוחות קיימות מצוחצחים, תמונות של טבע, וטענות כמו \"נטול פחמן\" שלא מגובות בשינוי משמעותי בפעילות העסקית. רגולטורים באיחוד האירופי ובמקומות נוספים התחילו להטיל קנסות על זה, מה שדוחף חברות לטענות ממוקדות וניתנות לבדיקה במקום טענות מעורפלות.\n\nלדוגמה: \"מבקרים טענו שקמפיין 'הטיסה הקיימה' של חברת התעופה הוא הלבנה ירוקה, כיוון שפליטות הפחמן שלה בפועל לא קטנו.\"",
+        "deep": "המונח בנוי על המבנה של \"הלבנה\" (whitewashing) — טיוח בעיה במקום פתרונה. הלבנה ירוקה נעה בין מתן תוקף מופרז למהלך שבאמת חיובי, ועד להמצאת טענות מהיסוד, והקו בין שיווק חכם להונאה הוא בדיוק המקום שבו נוחתות תביעות וקנסות רגולטוריים.\n\nבלבול נפוץ: הלבנה ירוקה אינה זהה לחברה שפשוט לא מושלמת סביבתית. אין כמעט חברה גדולה שהיא קיימה לחלוטין; הלבנה ירוקה פירושה שהטענות הפומביות לא פרופורציונליות, או מנותקות, מהפעילות שבאמת מתקיימת.\n\nדוגמאות נוספות: \"הדוח סימן שבעה מהאחזקות ה'ESG' של הקרן כהלבנה ירוקה, כי התיקים שלהן בפועל כמעט לא נבדלו מהמדד הסטנדרטי.\" \"אחרי השערורייה, המותג הסיר את לוגו העלה כדי לא להמשיך להיתפס בהלבנה ירוקה.\"\n\nבעברית המונח נכנס כמו שהוא: הלבנה ירוקה, בדומה במבנה למונח הלבנת כספים."
+      },
+      "tags": [
+        "sustainability",
+        "marketing",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-move-the-needle",
+      "kind": "word",
+      "en": {
+        "headline": "Move the needle (להזיז את המחוג)",
+        "scroll": "To \"move the needle\" is to make a difference big enough to actually show up in the results, not just a token gesture.",
+        "coffee": "The image is a gauge or dial — a speedometer, a stock chart, a quarterly KPI — where small efforts leave the needle exactly where it was. Something only counts as \"moving the needle\" if it's large enough relative to the whole to visibly shift the number people are watching, whether that's revenue, user growth, or public opinion.\n\nExample: \"One more enterprise client won't move the needle on a $2 billion revenue base, but acquiring a competitor might.\"",
+        "deep": "People reach for this idiom to separate real impact from busywork or vanity projects. It's especially common in product and growth discussions, where teams have to decide whether a feature is worth building given limited engineering time: a feature used by 50,000 of 50 million users almost never moves the needle, even if it delights the users who find it.\n\nA common confusion: \"moving the needle\" is about scale relative to the whole, not about effort or intention. A huge amount of work can still fail to move the needle if the underlying base is large enough, which is exactly why executives use the phrase to push back on initiatives.\n\nMore examples: \"The marketing team ran a dozen small campaigns, but none of them moved the needle on sign-ups.\" \"At this company's size, only a new product line will move the needle.\"\n\nIn Hebrew: להזיז את המחוג (lehaziz et ha-machug) — the needle on a gauge, same image as in English."
+      },
+      "he": {
+        "headline": "Move the needle (להזיז את המחוג)",
+        "scroll": "\"להזיז את המחוג\" (move the needle) פירושו לייצר שינוי גדול מספיק כדי שבאמת יראו אותו בתוצאות, ולא רק מחווה סמלית.",
+        "coffee": "התמונה היא של מד או שעון — מד מהירות, גרף מניה, יעד רבעוני — שבו מאמצים קטנים משאירים את המחוג בדיוק במקום שהיה. דבר נחשב כ\"מזיז את המחוג\" רק אם הוא גדול מספיק ביחס לכלל כדי לשנות בפועל את המספר שאנשים עוקבים אחריו, בין אם זו הכנסה, צמיחת משתמשים, או דעת קהל.\n\nלדוגמה: \"לקוח ארגוני נוסף לא יזיז את המחוג על בסיס הכנסות של 2 מיליארד דולר, אבל רכישה של מתחרה אולי כן.\"",
+        "deep": "אנשים משתמשים בביטוי הזה כדי להבדיל בין השפעה אמיתית לבין עבודה שלא משנה שום דבר בפועל. הוא נפוץ במיוחד בדיוני מוצר וצמיחה, שבהם צוותים צריכים להחליט אם פיצ'ר שווה את זמן הפיתוח המוגבל: פיצ'ר שבו משתמשים 50,000 מתוך 50 מיליון משתמשים כמעט ולא יזיז את המחוג, גם אם הוא מענג את מי שמוצא אותו.\n\nבלבול נפוץ: \"להזיז את המחוג\" נוגע לגודל יחסי לכלל, לא למאמץ או לכוונה. כמות עבודה עצומה עדיין יכולה שלא להזיז את המחוג אם הבסיס גדול מספיק, וזו בדיוק הסיבה שמנהלים משתמשים בביטוי כדי לדחוף בחזרה על יזמות מסוימות.\n\nדוגמאות נוספות: \"צוות השיווק הריץ תריסר קמפיינים קטנים, אבל אף אחד מהם לא הזיז את המחוג בהרשמות.\" \"בגודל הזה של החברה, רק קו מוצרים חדש יזיז את המחוג.\""
+      },
+      "tags": [
+        "vocabulary",
+        "business-idiom",
+        "growth"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why some products get more valuable the more people use them",
+        "scroll": "A network effect is when a product gets more valuable to each user as more people join — why early social-network and marketplace leaders are so hard to dislodge.",
+        "coffee": "Most products get less valuable as more people buy them — more competition for the same seats, more crowding. Network effects flip that: with a phone network, a marketplace, or a messaging app, every new user makes the product better for everyone already on it, because there are now more people to call, trade with, or chat with. That's why the first mover with the most users often wins the whole category, even against a technically better rival that launched later with fewer users.\n\nThe effect comes in two flavors. Direct network effects mean users benefit directly from more users of the same kind (more friends on WhatsApp makes WhatsApp better). Indirect network effects run through two different groups benefiting each other — more drivers on a ride-hailing app means shorter wait times for riders, which attracts more riders, which attracts more drivers.\n\nThe catch is the cold start: before a network has enough users, it's not valuable to anyone, so getting the first hundred users is the hardest part of the whole business — much harder than getting the millionth.",
+        "deep": "## The basic idea\n\nA network effect exists when the value of a product to one user increases as more people use it. It's the opposite of ordinary scarcity-driven value: a parking spot gets *less* valuable to you the more people compete for it, but a phone network gets *more* valuable to you the more people are reachable on it. Metcalfe's Law captures the extreme version mathematically: the value of a network roughly scales with the square of the number of users, because the number of possible connections between n people grows like n².\n\n## Direct vs. indirect\n\nDirect network effects run within one group: every additional user of a messaging app or social network makes it more useful to every existing user, because there are more people to reach. Indirect (or \"two-sided\") network effects run between two different groups: a ride-hailing app has riders and drivers, a credit card has cardholders and merchants, an operating system has users and app developers. More of one side makes the product better for the other side, which pulls in more of that side too, in a loop that can compound quickly once it starts turning.\n\n## The cold-start problem\n\nThe hard part is the beginning. A network with ten users is nearly worthless to the eleventh person considering joining — nobody is there yet. This is why early marketplace and social companies often subsidize one side heavily (free rides, free listings, cash incentives) to reach the density where the loop becomes self-sustaining, and why so many two-sided startups die in this \"chicken-and-egg\" phase before the flywheel spins.\n\n## A worked example\n\nTake a ride-hailing app launching with 1,000 drivers and 1,000 riders, and an eight-minute average wait — tolerable, not great. The company spends on driver incentives to reach 5,000 drivers, riders unchanged. Wait times fall to two minutes, since there are five times as many cars per square mile. Faster pickups pull rider count up to 8,000 by word of mouth alone. More riders means more trips per driver, which makes driving more lucrative, pulling in still more drivers. Neither side did anything differently — the product improved for both purely because of the other side's growth.\n\n## Why it matters for competition\n\nOnce a network effect takes hold, a rival with an objectively better product can still lose, because switching means giving up access to everyone already on the incumbent network — sometimes called \"network lock-in.\" This is why categories built on network effects (search, social, marketplaces, operating systems, payment networks) tend toward one or two dominant winners, and why antitrust regulators watch these markets closely."
+      },
+      "he": {
+        "headline": "אפקט רשת: למה מוצרים מסוימים נהיים יותר שימושיים ככל שיותר אנשים משתמשים בהם",
+        "scroll": "אפקט רשת (network effect) הוא מצב שבו מוצר נהיה יותר בעל ערך לכל משתמש ככל שיותר אנשים מצטרפים אליו — וזו הסיבה שקשה כך להפיל מובילות ברשתות חברתיות ומרקטפלייסים.",
+        "coffee": "רוב המוצרים נהיים פחות בעלי ערך ככל שיותר אנשים קונים אותם — יותר תחרות על אותם מקומות, יותר צפיפות. אפקט רשת (network effect) הופך את זה: ברשת טלפונים, במרקטפלייס או באפליקציית הודעות, כל משתמש חדש משפר את המוצר לכל מי שכבר נמצא בו, כי יש כעת יותר אנשים להתקשר אליהם, לסחור איתם או לשוחח איתם. זו הסיבה שהשחקן הראשון עם הכי הרבה משתמשים מנצח לעיתים קרובות את כל הקטגוריה, אפילו מול מתחרה טוב יותר טכנית שהשתלט מאוחר יותר עם פחות משתמשים.\n\nלאפקט יש שני סוגים. אפקט רשת ישיר פירושו שמשתמשים מרוויחים ישירות מיותר משתמשים מהסוג שלהם (יותר חברים בוואטסאפ משפר את וואטסאפ). אפקט רשת עקיף עובר בין שתי קבוצות שונות שמרוויחות אחת מהשנייה — יותר נהגים באפליקציית הזמנת נסיעות מקצר את זמני ההמתנה לנוסעים, מה שמביא יותר נוסעים, מה שמביא יותר נהגים.\n\nהקושי הוא בהתחלה הקרה (cold start): לפני שלרשת יש מספיק משתמשים, היא לא בעלת ערך לאף אחד, כך שגיוס מאה המשתמשים הראשונים הוא החלק הקשה ביותר בעסק כולו — הרבה יותר קשה מגיוס המשתמש המיליון.",
+        "deep": "## הרעיון הבסיסי\n\nאפקט רשת (network effect) קיים כשהערך של מוצר למשתמש אחד עולה ככל שיותר אנשים משתמשים בו. זה ההפך ממנגנון המחסור הרגיל: מקום חניה נהיה שווה *פחות* לך ככל שיותר אנשים מתחרים עליו, אבל רשת טלפונים נהיית שווה *יותר* לך ככל שיותר אנשים נגישים בה. חוק מטקאלף (Metcalfe's Law) תופס את הגרסה הקיצונית של זה במספרים: הערך של רשת גדל בערך לפי ריבוע מספר המשתמשים, כי מספר החיבורים האפשריים בין n אנשים גדל בערך כמו n².\n\n## ישיר מול עקיף\n\nאפקט רשת ישיר פועל בתוך קבוצה אחת: כל משתמש נוסף באפליקציית הודעות או ברשת חברתית משפר אותה לכל משתמש קיים, כי יש יותר אנשים להגיע אליהם. אפקט רשת עקיף (או \"דו-צדדי\") פועל בין שתי קבוצות שונות: לאפליקציית הזמנת נסיעות יש נוסעים ונהגים, לכרטיס אשראי יש בעלי כרטיסים וסוחרים, למערכת הפעלה יש משתמשים ומפתחי אפליקציות. יותר מצד אחד משפר את המוצר לצד השני, מה שמביא יותר מהצד הזה גם, בלופ שיכול להצטבר מהר מאוד כשהוא מתחיל להסתובב.\n\n## בעיית ההתחלה הקרה\n\nהחלק הקשה הוא ההתחלה. רשת עם עשרה משתמשים שווה כמעט כלום למשתמש האחד-עשר ששוקל להצטרף — אף אחד עדיין לא שם. זו הסיבה שחברות מרקטפלייס ורשתות חברתיות בשלב מוקדם מסבסדות לעיתים קרובות צד אחד בצורה כבדה (נסיעות חינם, פרסום חינם, תמריצים כספיים) רק כדי להגיע לצפיפות שבה הלופ נהיה עצמאי, וזו הסיבה שכל כך הרבה סטארטאפים דו-צדדיים מתים בשלב \"ביצה ותרנגולת\" הזה לפני שהגלגל אי פעם מתחיל להסתובב.\n\n## דוגמה מספרית\n\nניקח אפליקציית הזמנת נסיעות שמשיקה בעיר חדשה עם 1,000 נהגים ו-1,000 נוסעים. זמן ההמתנה הממוצע הוא שמונה דקות — נסבל אבל לא נהדר. החברה משקיעה בתמריצים לנהגים כדי לצמוח ל-5,000 נהגים באותה עיר, בעוד מספר הנוסעים לא משתנה. זמן ההמתנה יורד לשתי דקות, כי יש חמש פעמים יותר מכוניות לקילומטר רבוע. איסוף מהיר יותר מושך יותר נוסעים, אז מילה-בעל-פה מעלה את מספר הנוסעים ל-8,000. יותר נוסעים פירושו יותר נסיעות לכל נהג, מה שמשתלם יותר לנהוג באפליקציה, מה שמביא עוד יותר נהגים. אף צד לא עשה שום דבר אחרת — המוצר השתפר לשני הצדדים רק בגלל הצמיחה של הצד השני.\n\n## למה זה משנה לתחרות\n\nכשאפקט רשת נתפס, מתחרה עם מוצר טוב יותר באופן אובייקטיבי עדיין יכול להפסיד, כי מעבר לשירות אחר פירושו לוותר על הגישה לכל מי שכבר ברשת הקיימת — זה נקרא לפעמים \"נעילת רשת\" (network lock-in). זו סיבה מרכזית לכך שקטגוריות שבנויות על אפקט רשת (חיפוש, רשתות חברתיות, מרקטפלייסים, מערכות הפעלה, רשתות תשלומים) נוטות להיות דומיננטיות לזוכה אחד או שניים ולא הרבה חברות מתחרות בגודל דומה, ולמה רגולטורי תחרות מייחסים חשיבות מיוחדת לשווקים האלה."
+      },
+      "tags": [
+        "economics",
+        "network-effects",
+        "business",
+        "tech"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-great-smog-london",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1952: The Great Smog of London kills thousands and triggers Britain's first clean-air law",
+        "scroll": "In December 1952, a five-day smog caused by coal smoke trapped over a windless London killed an estimated 12,000 people and led directly to Britain's Clean Air Act 1956.",
+        "coffee": "On 5 December 1952, an unusual weather pattern — bitter cold, high pressure, and no wind — settled over London just as residents burned extra coal to stay warm. The smoke had nowhere to go, and it combined with existing pollution and fog into a thick, toxic smog that blanketed the city for five days, turning daylight dark and making it hard to see more than a few meters ahead.\n\nThe Great Smog is estimated to have killed around 12,000 people, mostly from respiratory failure among the elderly, infants and those with existing lung and heart conditions, though the toll wasn't fully understood until later statistical analysis. At the time, many of the deaths were initially attributed to a flu outbreak.\n\nThe public and scientific reaction to the scale of the disaster built pressure that culminated in the Clean Air Act 1956, which restricted coal burning in British cities and is often cited as one of the first major pieces of environmental legislation anywhere — a direct regulatory response to a measurable public-health catastrophe.",
+        "deep": "## Background\n\nIn the early 1950s, London still relied heavily on burning coal for home heating and industry, a practice that had produced periodic fogs and smogs for centuries — the city's air was already known for its \"pea-soupers.\" What made December 1952 different was the weather: an anticyclone (a large area of high pressure) settled over the region, bringing very cold temperatures and, critically, almost no wind. Cold weather meant Londoners burned more coal than usual; the windless high-pressure system meant none of the resulting smoke could disperse.\n\n## The event\n\nStarting on Friday, 5 December 1952, pollutants — mostly sulphur dioxide and particulate matter from coal smoke — accumulated in the stagnant air and combined with natural fog to form a thick, acrid smog. It lasted five days, until Tuesday the 9th, when the weather pattern finally broke and the smog dispersed as quickly as it had arrived. Visibility in parts of the city dropped to near zero; some accounts describe people being unable to see their own hands, public transport grinding to a halt, and indoor events being cancelled because smog crept inside buildings.\n\n## Second-order effects\n\nThe immediate death toll was initially underestimated, in part because many deaths were attributed to a contemporaneous flu outbreak rather than the smog itself. Later analysis put the death toll at roughly 12,000, with many more left with lasting respiratory damage. The scale of the disaster, once it became clear, created sustained public and political pressure in a way that routine air pollution never had.\n\nThat pressure led to the Clean Air Act 1956, which empowered local authorities to designate smoke-control areas, restricted the burning of untreated coal in homes and the dirtiest industrial fuels, and pushed Britain toward smokeless fuels and, eventually, electricity and gas for heating. It's widely regarded as one of the first modern environmental protection laws passed anywhere in the world, predating the broader environmental movement of the 1960s and 70s by over a decade.\n\n## What to remember\n\nThe Great Smog is a clean illustration of how an acute, visible disaster — rather than gradual, diffuse harm — is often what turns a known, tolerated risk into actual regulation. The underlying danger of coal smoke in London had been known for generations; it took a five-day event with a concrete, countable death toll to produce a law."
+      },
+      "he": {
+        "headline": "1952: הערפל הגדול של לונדון הורג אלפים ומוביל לחוק האוויר הנקי הראשון בבריטניה",
+        "scroll": "בדצמבר 1952, ערפל שנמשך חמישה ימים ונגרם מעשן פחם שנלכד מעל לונדון חסרת הרוח הרג כ-12,000 בני אדם, והוביל במישרין לחוק האוויר הנקי הבריטי מ-1956.",
+        "coffee": "ב-5 בדצמבר 1952 נוצרה מעל לונדון תבנית מזג אוויר חריגה — קור עז, לחץ גבוה, וללא רוח כלל — בדיוק כשתושבים שרפו יותר פחם כדי להתחמם. לעשן לא היה לאן להתפזר, והוא התמזג עם זיהום וערפל קיימים לערפל סמיך ורעיל שעטף את העיר במשך חמישה ימים, הפך את אור היום לכהה ועשה את הנראות לכמה מטרים בלבד.\n\nמוערך שהערפל הגדול הרג כ-12,000 בני אדם, רובם מכשל נשימתי בקרב קשישים, תינוקות ובעלי מחלות ריאה ולב קיימות, אם כי ההיקף המלא התברר רק בניתוח סטטיסטי מאוחר יותר. בזמנו, רבים מהמקרים יוחסו בטעות להתפרצות שפעת.\n\nהתגובה הציבורית והמדעית לגודל האסון בנתה לחץ שהוביל לחוק האוויר הנקי מ-1956, שהגביל שריפת פחם בערים בריטיות ונחשב לאחד מחוקי הסביבה המשמעותיים הראשונים בעולם — תגובה רגולטורית ישירה לאסון בריאות הציבור שניתן היה למדוד.",
+        "deep": "## רקע\n\nבתחילת שנות החמישים, לונדון עדיין הסתמכה במידה רבה על שריפת פחם לחימום בתים ולתעשייה, הרגל שיצר ערפלים ועננות תקופתיים במשך מאות שנים — האוויר של העיר כבר היה מוכר ב\"מרק האפונה\" שלו. מה שהפך את דצמבר 1952 לשונה היה מזג האוויר: אנטיציקלון (אזור גדול של לחץ גבוה) התמקם מעל האזור, והביא טמפרטורות קרות מאוד, וקריטי מכך, כמעט ללא רוח. הקור גרם לתושבי לונדון לשרוף יותר פחם מהרגיל; מערכת הלחץ הגבוה חסרת הרוח גרמה לכך שהעשן שנוצר לא יכול היה להתפזר.\n\n## האירוע\n\nמיום שישי, 5 בדצמבר 1952, מזהמים — בעיקר דו-תחמוצת גופרית וחלקיקים מעשן פחם — הצטברו באוויר הדומם והתמזגו עם ערפל טבעי ליצירת ערפל סמיך וחריף. הוא נמשך חמישה ימים, עד יום שלישי ה-9, אז תבנית מזג האוויר התפרקה לבסוף והערפל התפזר באותה מהירות שבה הגיע. הנראות באזורים בעיר צנחה לכמעט אפס; תיאורים מסוימים מתארים אנשים שלא יכלו לראות את ידיהם שלהם, תחבורה ציבורית שנעצרה, ואירועים בתוך מבנים שבוטלו כי הערפל חדר גם לפנים.\n\n## השפעות מסדר שני\n\nמספר ההרוגים המיידי הוערך בתחילה בחסר, בין היתר כי מקרי מוות רבים יוחסו להתפרצות שפעת שהתרחשה באותו זמן ולא לערפל עצמו. ניתוח מאוחר יותר העריך את מספר ההרוגים בכ-12,000, עם עוד רבים שנותרו עם נזק נשימתי מתמשך. היקף האסון, כשהתברר, יצר לחץ ציבורי ופוליטי מתמשך באופן שזיהום אוויר שגרתי מעולם לא יצר.\n\nהלחץ הזה הוביל לחוק האוויר הנקי מ-1956, שהעניק לרשויות מקומיות סמכות להכריז על אזורי פיקוח עשן, הגביל שריפת פחם לא מטופל בבתים ואת הדלקים התעשייתיים המזהמים ביותר, ודחף את בריטניה לכיוון דלקים נטולי עשן ובהמשך לחשמל וגז לחימום. הוא נחשב באופן נרחב לאחד מחוקי הגנת הסביבה המודרניים הראשונים שנחקקו בעולם, כעשור לפני התנועה הסביבתית הרחבה יותר של שנות השישים והשבעים.\n\n## מה חשוב לזכור\n\nהערפל הגדול הוא דוגמה נקייה לכך שאסון חריף וגלוי — ולא נזק הדרגתי ומפוזר — הוא בדרך כלל מה שמסב סיכון ידוע וסבול לרגולציה בפועל. הסכנה הבסיסית של עשן פחם בלונדון הייתה ידועה במשך דורות; נדרש אירוע של חמישה ימים עם מספר הרוגים מוחשי וניתן לספירה כדי להוביל לחוק."
+      },
+      "tags": [
+        "history",
+        "on-this-day",
+        "environment",
+        "policy"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1952: The \"Great Smog of London\" (pictured) began and lasted for five days, causing 12,000 deaths and leading to the Clean Air Act 1956.",
+          "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+        }
+      ]
+    }
+  ]
+}

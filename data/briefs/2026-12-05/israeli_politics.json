@@ -1,0 +1,232 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-05",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-05T03:55:27+00:00",
+  "stories": [
+    {
+      "id": "coalition-formation-race",
+      "kind": "news",
+      "en": {
+        "headline": "As Eisenkot's Mandate Nears Expiry, Netanyahu Offers Inquiry Commission, Eisenkot Warns of New Elections",
+        "scroll": "With his mandate expiring Sunday, Netanyahu offered a state inquiry commission and reform freeze, while Eisenkot warned he'd call new elections if coalition talks collapse.",
+        "coffee": "Gadi Eisenkot, leader of the Yesh party and head of the self-described \"change bloc,\" has spent weeks trying to assemble a coalition after President Isaac Herzog gave him the mandate to form Israel's next government. That mandate is due to expire Sunday; Eisenkot met Herzog for an update on Friday, with his bloc still hoping to tell the president over the weekend that he has succeeded.\n\nOn Friday, Prime Minister Benjamin Netanyahu said publicly, for the first time, that he would accept a state commission of inquiry headed by an agreed-upon judge, as part of a push to form a unity government with Eisenkot. Netanyahu also said he was willing to freeze the judicial overhaul and reach an agreed conscription law, together with the Haredi parties, that could withstand Supreme Court scrutiny. Eisenkot's camp said Netanyahu's associates were putting \"hysterical, unrestrained pressure\" on Yesh lawmakers and their families, and that Netanyahu's unity rhetoric amounted to \"manipulation\" that did not match what was being said behind closed doors. Separately, Yisrael Beiteinu's Avigdor Liberman called for Netanyahu to be removed in favor of a unity government, a call Defense Minister Yisrael Katz rejected on Likud's behalf.\n\nEisenkot has said that if he cannot form a broad government, he will set up a national emergency government based on the change bloc alone and try to expand it afterward - and that if that expansion fails, he will not hesitate to return to voters and call new elections.",
+        "deep": "## Background\n\nGadi Eisenkot, a former IDF chief of staff who entered politics as leader of the Yesh party, leads what is described in Israeli coverage as the \"change bloc\" - a grouping that includes Avigdor Liberman's Yisrael Beiteinu, Yair Golan's Democrats, Yair Lapid's Yesh Atid and Naftali Bennett's Yachad. President Isaac Herzog gave Eisenkot the mandate to try to form the next government, a mandate due to expire this coming Sunday.\n\n## The Final Push\n\nOn Friday, with the clock running out, Eisenkot held an update meeting with President Herzog. Earlier in the week he had also made a low-profile visit to the Kirya defense headquarters - his second in three days - where he was briefed by security chiefs, in the defense minister's presence, on the Iranian threat.\n\nThe mood inside Eisenkot's own bloc is tense, and even the basic facts of the negotiation are disputed. Netanyahu's office said Eisenkot had agreed in talks to resume negotiations between the two camps' teams, while Eisenkot said Netanyahu had refused to discuss the core issues - the two sides gave conflicting accounts of the same meeting. The meeting between the two men, which preceded a separate sit-down with change-bloc leaders, took place at the Kirya on Wednesday night; by Thursday, Netanyahu was publicly calling for unity while Eisenkot countered that \"Netanyahu does not want unity.\"\n\n## Netanyahu's Offer\n\nFacing the prospect of being left out of the next government, Netanyahu made a series of public concessions on Friday - his most conciliatory statements yet in this round of talks. For the first time, he said he would accept a state commission of inquiry into the events of October 7, headed by a judge agreed between the sides. He also said he was willing to freeze the government's judicial overhaul and to work with the Haredi parties toward a conscription law able to survive a challenge at the Supreme Court.\n\nEisenkot's party rejected the overture as insincere. Yesh said Netanyahu loyalists were applying \"hysterical, unrestrained pressure\" on the party's Knesset members and on their parents and other relatives. Eisenkot himself said Netanyahu's public calls for unity did not reflect what was being said in private, calling it \"manipulation.\"\n\nElsewhere in the outgoing coalition, Yisrael Beiteinu chairman Avigdor Liberman called for Netanyahu to be removed and for a unity government to be formed instead, citing the turmoil inside Bennett's Yachad party. Defense Minister Yisrael Katz, speaking for Likud, rejected the call, saying \"the entire Likud party stands behind Benjamin Netanyahu,\" and criticized Liberman sharply.\n\n## What Eisenkot Has Said He'll Do\n\nEisenkot has laid out a fallback plan. If he cannot assemble a broad coalition before the mandate lapses, he says he will instead form a national emergency government built only from the parties of the \"change and correction\" bloc, and then try to expand it after it is sworn in. If that expansion effort also fails within an unspecified period, he has said, \"I will not hesitate to go back to the voters and ask for their trust\" - in effect, a threat of new elections.\n\n## The Message to Every Side\n\nOn Thursday, Eisenkot sent a lengthy message addressed to the 47 Knesset members remaining in his own bloc, as well as to Netanyahu, to Yahadut HaTorah's Knesset faction chairman Yaakov Asher, and to Ra'am chairman Mansour Abbas, saying the moment of truth was approaching - with or without the rabbis' agreement. He added that despite the tension inside his own faction, he was confident he would bring \"21 votes\" to a Knesset floor vote.\n\nThe uncertainty has also rattled Israel's diplomatic community. Foreign ambassadors in Israel have been repeatedly seeking updates from political figures and journalists on whether Eisenkot will succeed in forming a government, with some reportedly asking to meet directly with the Haredi rabbis involved in the talks.\n\n## What to Watch\n\nThe most immediate trigger point is Sunday, when Eisenkot's mandate is due to lapse; he will then have to decide whether to ask Herzog for an extension, report that he has formed a government, or let the mandate expire. A second, related storyline is the fate of the Haredi conscription framework being negotiated in parallel, since Haredi party support is central to any broad coalition Eisenkot might build. A third is how the rebellion inside Bennett's Yachad party resolves, since six of its Knesset members are now negotiating with Eisenkot independently of their own leader - a split that could change the arithmetic for either a broad government or an emergency one."
+      },
+      "he": {
+        "headline": "המנדט של איזנקוט פוקע ביום ראשון: נתניהו מציע ועדת חקירה, איזנקוט מזהיר מבחירות",
+        "scroll": "ערב פקיעת המנדט של גדי איזנקוט ביום ראשון, נתניהו הביע לראשונה נכונות לוועדת חקירה ממלכתית ולהקפאת הרפורמה המשפטית, בעוד איזנקוט מתריע שאם לא יצליח להרחיב ממשלת חירום הוא יפנה לבחירות.",
+        "coffee": "גדי איזנקוט, יו\"ר מפלגת ישר וראש גוש השינוי, מנסה כבר שבועות להרכיב קואליציה אחרי שקיבל מנשיא המדינה יצחק הרצוג מנדט להקים את הממשלה הבאה. המנדט צפוי לפקוע ביום ראשון, וביום שישי נפגש איזנקוט עם הרצוג לפגישת עדכון, בעוד בגוש השינוי עדיין מקווים להודיע לנשיא עוד בסוף השבוע שעלה בידם להרכיב ממשלה.\n\nביום שישי אמר ראש הממשלה בנימין נתניהו בפומבי, לראשונה, שהוא מוכן לוועדת חקירה ממלכתית בראשות שופט מוסכם, כחלק מהניסיון להקים ממשלת אחדות עם איזנקוט. נתניהו הוסיף שהוא מוכן גם להקפיא את הרפורמה המשפטית ולהגיע, בשיתוף המפלגות החרדיות, לחוק גיוס מוסכם שיעמוד במבחן בג\"ץ. בסיעת ישר השיבו שאנשי נתניהו \"מפעילים לחץ היסטרי וחסר מעצורים\" על חברי הכנסת של המפלגה ועל בני משפחותיהם, ושקריאת נתניהו לאחדות אינה הולמת את מה שנאמר בחדרים סגורים - \"זו מניפולציה\", לדברי איזנקוט. במקביל קרא יו\"ר ישראל ביתנו אביגדור ליברמן להדיח את נתניהו ולהקים ממשלת אחדות, קריאה שדחה שר הביטחון ישראל כ\"ץ בשם הליכוד.\n\nאיזנקוט מצדו הבהיר שאם לא יצליח להקים ממשלה רחבה, הוא יקים ממשלת חירום לאומית על בסיס גוש השינוי בלבד, וינסה להרחיבה בהמשך. לדבריו, אם לא יעלה בידו להרחיב את הממשלה בתוך פרק זמן מוגדר, \"לא אהסס לחזור לבוחר ולבקש את אמונו\" - כלומר לצאת לבחירות חדשות.",
+        "deep": "## רקע\n\nגדי איזנקוט, ראש המטה הכללי לשעבר שנכנס לפוליטיקה כיו\"ר מפלגת ישר, מוביל את מה שמכונה בתקשורת \"גוש השינוי\" - קבוצה שכוללת, לפי הדיווחים, גם את אביגדור ליברמן (ישראל ביתנו), יאיר גולן (הדמוקרטים), יאיר לפיד (יש עתיד) ונפתלי בנט (ביחד). נשיא המדינה יצחק הרצוג העניק לאיזנקוט מנדט להרכיב את הממשלה הבאה, מנדט שצפוי לפקוע ביום ראשון הקרוב.\n\n## המירוץ הסופי\n\nביום שישי, עם התקרבות מועד פקיעת המנדט, נפגש איזנקוט עם הרצוג לפגישת עדכון. קודם לכן, במהלך השבוע, ביקר איזנקוט פעם נוספת - בפעם השנייה בתוך שלושה ימים - במתקן הקריה, שם קיבל מבכירי מערכת הביטחון, בנוכחות שר הביטחון, סקירת עומק על האיום האיראני.\n\nהאווירה בתוך הגוש של איזנקוט עצמו מתוחה, וגם העובדות הבסיסיות של המשא ומתן שנויות במחלוקת. מלשכת נתניהו נמסר כי איזנקוט הסכים בשיחות לחדש את המשא ומתן בין הצוותים, בעוד איזנקוט טען שנתניהו סירב לדון בסוגיות הליבה - שני הצדדים הציגו גרסאות סותרות לאותה פגישה.\n\nהפגישה בין נתניהו לאיזנקוט, שקדמה למפגש עם ראשי גוש השינוי, התקיימה בקריה בליל רביעי. למחרת חשפו השניים פרטים מהפגישה והציגו גרסאות סותרות: נתניהו קרא לאחדות, ואיזנקוט השיב כי \"נתניהו לא רוצה אחדות\".\n\n## ההצעה של נתניהו\n\nלנוכח הסיכוי שיישאר מחוץ לממשלה הבאה, הציג נתניהו ביום שישי שורת מחוות פומביות - ההצהרות הפייסניות ביותר שלו בסבב המשא ומתן הנוכחי. לראשונה הוא הביע הסכמה לוועדת חקירה ממלכתית ל-7 באוקטובר, בראשות שופט שיוסכם בין הצדדים. הוא גם הביע נכונות להקפיא את הרפורמה המשפטית ולפעול, בשיתוף המפלגות החרדיות, להגעה לחוק גיוס שיעמוד במבחן בג\"ץ.\n\nבישר דחו את המחוות כלא אמינות. לדברי המפלגה, אנשי נתניהו \"מפעילים לחץ היסטרי וחסר מעצורים\" על חברי הכנסת של המפלגה ועל הוריהם ובני משפחותיהם. איזנקוט עצמו אמר שקריאותיו הפומביות של נתניהו לאחדות אינן תואמות את מה שנאמר בחדרים סגורים, וכינה זאת \"מניפולציה\".\n\nבמקביל, בתוך הקואליציה היוצאת, קרא יו\"ר ישראל ביתנו אביגדור ליברמן להדיח את נתניהו ולהקים ממשלת אחדות, על רקע המשבר במפלגתו של בנט. שר הביטחון ישראל כ\"ץ, בשם הליכוד, השיב שהמפלגה כולה \"ניצבת לימין בנימין נתניהו\", ותקף את ליברמן בחריפות.\n\n## התרחיש שאיזנקוט מתווה\n\nאיזנקוט הציג גם תוכנית חלופית. אם לא יצליח להרכיב ממשלה רחבה עד לפקיעת המנדט, הוא יקים במקומה ממשלת חירום לאומית המבוססת רק על מפלגות גוש \"השינוי והתיקון\", וינסה להרחיבה לאחר השבעתה. אם גם מאמץ ההרחבה הזה יכשל בתוך פרק זמן שלא צוין, הוא הבהיר: \"לא אהסס לחזור לבוחר ולבקש את אמונו\" - כלומר, לצאת לבחירות חדשות.\n\n## המסר לכל הצדדים\n\nביום חמישי שלח איזנקוט הודעה ארוכה אל 47 חברי הכנסת שנותרו בגוש שלו, וכן לנתניהו, ליו\"ר סיעת יהדות התורה בכנסת יעקב אשר וליו\"ר רע\"ם מנסור עבאס, ובה אמר כי רגע האמת מתקרב - עם הסכמת הרבנים או בלעדיה. הוא הוסיף כי הוא בטוח שלמרות המתיחות בתוך סיעתו, הוא יביא \"21 אצבעות\" להצבעה במליאת הכנסת.\n\nחוסר הבהירות הטריד גם את הקהילה הדיפלומטית בישראל. שגרירים זרים פנו שוב ושוב לגורמים פוליטיים ולעיתונאים בניסיון להבין אם איזנקוט יצליח להקים ממשלה, וחלקם אף ביקשו להיפגש ישירות עם הרבנים החרדים המעורבים במשא ומתן.\n\n## מה הלאה\n\nהרגע הקריטי הקרוב הוא יום ראשון, אז צפוי המנדט של איזנקוט לפקוע; הוא יצטרך להחליט אם לבקש מהרצוג ארכה, להודיע שהצליח להרכיב ממשלה, או לאפשר למנדט לפקוע. קו עלילה נוסף, הכרוך בראשון, הוא עתידו של מתווה הגיוס לחרדים הנמצא במשא ומתן מקביל, מכיוון שתמיכת המפלגות החרדיות קריטית לכל ממשלה רחבה שאיזנקוט עשוי להקים. קו שלישי הוא האופן בו יתפתח המרד במפלגת \"ביחד\" של בנט, שכן שישה מחברי הכנסת שלה מנהלים כעת משא ומתן עצמאי עם איזנקוט - פילוג שעלול לשנות את מאזן הכוחות גם לגבי ממשלה רחבה וגם לגבי ממשלת חירום. נכון לכתיבת שורות אלה, בשבת, תשובת רבני יהדות התורה למתווה הגיוס עדיין לא פורסמה, וייתכן שהיא עצמה תכריע את כיוון המגעים עוד לפני שהמנדט יפקע ביום ראשון. כך או כך, שעות הספורות שנותרו צפויות להיות הקריטיות ביותר במשא ומתן הקואליציוני כולו."
+      },
+      "tags": [
+        "coalition",
+        "eisenkot",
+        "netanyahu",
+        "elections"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "איזנקוט: אם לא אצליח להקים ממשלה רחבה, אקים ממשלת חירום ולא אהסס לצאת לבחירות",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-04/ty-article/000001a2-415f-deb1-adee-ff5f97800000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "איזנקוט נפגש עם הרצוג; נתניהו קורא שוב לאחדות: מוכן לוועדת חקירה ממלכתית עם שופט מוסכם",
+          "url": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/000001a2-4097-dbe4-a3bb-61b796c00000"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט: אנשי נתניהו מטרידים את הח\"כים ובני משפחותיהם",
+          "url": "https://www.walla.co.il/news/politics/383964570"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לראשונה: נתניהו מסכים לוועדת חקירה ממלכתית | אלה התנאים",
+          "url": "https://www.walla.co.il/news/politics/383964568"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "רגע לפני פקיעת המנדט: איזנקוט נפגש עם הרצוג",
+          "url": "https://www.walla.co.il/news/politics/383964557"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ליברמן קרא להדיח את נתניהו - בליכוד השיבו אש",
+          "url": "https://www.walla.co.il/news/politics/383964406"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו קרא לאחדות, איזנקוט השיב: \"נתניהו לא רוצה אחדות\"",
+          "url": "https://www.walla.co.il/news/politics/383964298"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "איזנקוט כבר לא מותיר מקום לספק: המסר לנתניהו - והאיתות ליהדות התורה ולרע\"מ",
+          "url": "https://www.ynet.co.il/news/article/rju3tdgxqe"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
+          "url": "https://www.ynet.co.il/news/article/skve00yggql"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "השגרירים הזרים במתח שיא, רוצים עדכונים באמצע הלילה: האם נתניהו יוחלף?",
+          "url": "https://www.ynet.co.il/news/article/hjcyg7lgmg"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "איזנקוט לא שולל הקמת ממשלה זמנית: \"לא אהסס לחזור לבוחר\"",
+          "url": "https://www.ynet.co.il/news/article/hjgocnglxx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
+          "url": "https://www.ynet.co.il/news/article/hkuagnxeqe"
+        }
+      ]
+    },
+    {
+      "id": "haredi-draft-framework",
+      "kind": "news",
+      "en": {
+        "headline": "Haredi Draft Exemption Framework Awaits Rabbinic Ruling Amid Revolt in Eisenkot's Own Bloc",
+        "scroll": "A framework exempting tens of thousands of Haredi yeshiva students from the draft via a Basic Law awaits a rabbinic ruling, as some of Eisenkot's own lawmakers call it capitulation.",
+        "coffee": "The draft framework being negotiated between Gadi Eisenkot's bloc and the Haredi party Yahadut HaTorah would have a committee define who counts as a \"Torah learner,\" and a team headed by the Attorney General decide who gets arrested for draft evasion. Under the proposal, a new Basic Law would formally distinguish the obligations of different population groups, and sanctions against draft evaders would continue until the law takes effect. Yahadut HaTorah's rabbinic leadership was expected to rule as early as Saturday on whether to accept the framework.\n\nThe plan has run into resistance inside Eisenkot's own Yesh faction. At a tense meeting, several lawmakers objected to both the draft framework and to the idea of a minority government backed by the Joint List, calling the framework \"total capitulation to the Haredim\" and arguing it breaks promises made to voters before the election, when the bloc had campaigned against writing Haredi draft exemptions into law. Eisenkot has acknowledged the framework is \"not perfect\" and said resolving conscription fully \"can't be done in a week.\"\n\nYahadut HaTorah, for its part, has urged caution, saying reports of agreements already reached should be \"taken with a grain of salt\" pending guidance from its rabbinic authorities, and some reports said the Rebbe of Gur had rejected Eisenkot's proposals, though there was no official response. Contacts between Haredi representatives, including attorney Boaz Ben Tzur, and the change bloc were said to be continuing regardless.",
+        "deep": "## What the Framework Would Do\n\nThe conscription arrangement being negotiated between Gadi Eisenkot's bloc and the Haredi party Yahadut HaTorah centers on two new mechanisms. First, a committee would be set up to define who qualifies as a \"Torah learner\" (לומד תורה) - the category eligible for an exemption. Second, a separate team, headed by the Attorney General, would decide who actually gets arrested for draft evasion. The core of the arrangement would be written into a new Basic Law that formally distinguishes the military-service obligations of different population groups, rather than leaving the issue to ordinary legislation, which has repeatedly been struck down by the Supreme Court in the past. Existing sanctions against draft evaders would stay in place until the new law takes effect. Yahadut HaTorah's rabbinic leadership was expected to decide as soon as Saturday whether to accept the deal.\n\n## A Reversal for the Change Bloc\n\nThe framework marks a striking shift in position for Eisenkot's bloc. Before the election, its parties campaigned hard against enshrining Haredi draft exemptions in law, and a bloc principles document promised \"conscription for all, regardless of religion\" and a \"government of servants.\" Now, on the verge of forming a government, the bloc is negotiating a Basic Law that would grant an exemption to tens of thousands of yeshiva students - a gap between campaign rhetoric and the emerging deal that has become one of the more pointed criticisms leveled at Eisenkot from inside his own camp.\n\n## Revolt Inside Yesh\n\nAt a tense faction meeting, several Yesh lawmakers pushed back hard, objecting to the Haredi draft framework and, separately, to the idea of relying on the Joint List's votes to form a minority government. Some called the draft arrangement \"total capitulation to the Haredim,\" arguing they were not elected to the Knesset to agree to something that breaks commitments made to voters. Eisenkot responded publicly for the first time to this internal criticism, conceding the framework is \"not perfect\" while insisting there is \"a historic opportunity to strengthen the IDF while also preserving the Torah world\" - and that the broader conscription issue \"can't be solved in a week,\" which is why negotiators are working toward agreements and principles rather than a finished law.\n\n## Parallel Coalition Talks\n\nThe negotiations over the draft framework have been running alongside the wider coalition talks. On Thursday evening, change-bloc leaders - Eisenkot, Liberman, Golan, Lapid and Ginzburg - met without Bennett and said afterward that they had agreed on \"the principles and the next steps needed to establish a new government, good for Israel, as soon as possible.\" Earlier the same day, Haredi and change-bloc negotiators held a long consultation meeting at which a possible version of the conscription framework was presented.\n\n## Why a Basic Law\n\nThe push to anchor the arrangement in a Basic Law, rather than ordinary legislation, reflects the legal history of this issue. Israel's Basic Laws carry a quasi-constitutional status, and the Supreme Court has repeatedly struck down earlier Haredi draft-exemption arrangements passed as ordinary law, ruling that they violated the principle of equality before the law. Supporters of the new approach hope that framing it as a Basic Law will make it more resistant to such challenges; critics argue that using a Basic Law to carve out exemptions for one population group sets a precedent that could weaken the quasi-constitutional system itself.\n\n## The Haredi Side\n\nYahadut HaTorah has been notably guarded in public, saying reports of agreements and guarantees already reached in the talks should be \"taken with a grain of salt,\" and that the party will continue to act \"according to the instructions of the generation's Torah sages\" rather than according to leaks. Separately, reports suggested the Rebbe of Gur - a central authority for part of the Haredi public - had rejected Eisenkot's proposals, which some read as a sign that a partnership with the Haredi parties is slipping away; there has been no official confirmation of that account. Even so, contacts between Haredi representatives, including attorney Boaz Ben Tzur, and change-bloc negotiators were reported to be continuing.\n\n## What to Watch\n\nThe most immediate marker is the rabbinic ruling itself: if Yahadut HaTorah's rabbis reject the framework, Eisenkot's path to a broad coalition that includes the Haredi parties narrows sharply, pushing him toward the emergency-government or new-election scenarios he has outlined. If they accept it, the fight likely shifts to the Knesset and potentially back to the Supreme Court, given that a Basic Law distinguishing service obligations between population groups is likely to face a constitutional challenge, a concern already raised in Israeli commentary. Either way, the dispute inside Eisenkot's own Yesh faction over the framework is unlikely to disappear once a decision is reached, since it reflects a deeper disagreement about what the bloc promised voters versus what is needed to form a government at all."
+      },
+      "he": {
+        "headline": "מתווה הגיוס לחרדים ממתין להכרעת הרבנים, בצל מרד בגוש של איזנקוט עצמו",
+        "scroll": "מתווה שיעניק פטור מגיוס לרבבות לומדי תורה בחוק יסוד חדש ממתין להכרעת רבני יהדות התורה, בעוד חברי כנסת בגוש של איזנקוט עצמו מגדירים אותו \"כניעה מוחלטת לחרדים\".",
+        "coffee": "מתווה הגיוס הנבחן בין גוש איזנקוט למפלגת יהדות התורה קובע כי ועדה תגדיר מי נחשב \"לומד תורה\", וצוות בראשות היועצת המשפטית לממשלה יכריע מי ייעצר בגין עריקות. לפי ההצעה, חוק יסוד חדש יבדיל רשמית בין חובותיהן של קבוצות אוכלוסייה שונות, והסנקציות נגד עריקים יימשכו עד שהחוק ייכנס לתוקף. רבני יהדות התורה צפויים להכריע כבר בשבת אם לקבל את המתווה.\n\nהתוכנית נתקלת בהתנגדות בתוך סיעת ישר עצמה. בישיבת סיעה סוערת הביעו כמה מחברי הכנסת התנגדות גם למתווה הגיוס וגם לרעיון של ממשלת מיעוט שתסתמך על קולות הרשימה המשותפת, והגדירו את המתווה \"כניעה מוחלטת לחרדים\", בטענה שהוא מפר הבטחות שניתנו לבוחרים לפני הבחירות - אז תקף הגוש בחריפות ניסיונות לעגן בחוק פטורים מגיוס לחרדים. איזנקוט עצמו הודה שהמתווה \"לא מושלם\", ואמר שאי אפשר לפתור את סוגיית הגיוס כולה \"בשבוע\".\n\nביהדות התורה, מצדם, קראו לזהירות ואמרו כי יש לקחת את הפרסומים על הסכמות שהושגו כבר \"בעירבון מוגבל\" עד לקבלת הנחיית גדולי הדור. בדיווחים נטען כי האדמו\"ר מגור דחה את הצעות איזנקוט, אך לא התקבלה תשובה רשמית. בכל מקרה, המגעים בין נציגי החרדים - בהם עו\"ד בעז בן צור - לבין גוש השינוי נמשכים, כך נמסר.",
+        "deep": "## מה המתווה כולל\n\nההסדר הנבחן בין גוש איזנקוט למפלגת יהדות התורה מתבסס על שני מנגנונים מרכזיים. הראשון - ועדה שתוקם כדי להגדיר מי נחשב \"לומד תורה\", הקטגוריה שתהיה זכאית לפטור. השני - צוות נפרד, בראשות היועצת המשפטית לממשלה, שיכריע מי ייעצר בפועל בגין עריקות משירות. לב ההסדר אמור להיכתב בחוק יסוד חדש שיבדיל באופן רשמי בין חובות השירות הצבאי של קבוצות אוכלוסייה שונות - במקום להשאיר את הנושא לחקיקה רגילה, שבעבר נפסלה שוב ושוב בבג\"ץ. הסנקציות הקיימות נגד עריקים יימשכו עד שהחוק החדש ייכנס לתוקף. רבני יהדות התורה צפויים להכריע כבר בשבת אם לקבל את ההסדר.\n\n## תפנית בגוש השינוי\n\nהמתווה מסמן תפנית בולטת בעמדת גוש איזנקוט. לפני הבחירות תקפו מפלגות הגוש בחריפות ניסיונות לעגן בחוק פטורים מגיוס לחרדים, ומסמך העקרונות של הגוש הבטיח \"גיוס לכל ללא הבדלי דת\" ו\"ממשלת משרתים\". כעת, רגע לפני הקמת ממשלה, מנהל הגוש משא ומתן על חוק יסוד שיעניק פטור לרבבות בני ישיבות - והפער בין רטוריקת הבחירות להסכם המתגבש הפך לאחת הביקורות הבולטות המושמעות על איזנקוט מתוך מחנהו שלו.\n\n## מרד בתוך ישר\n\nבישיבת סיעה סוערת, כמה מחברי הכנסת של ישר התנגדו בחריפות, גם למתווה הגיוס לחרדים וגם, בנפרד, לרעיון של הישענות על קולות הרשימה המשותפת להקמת ממשלת מיעוט. חלקם הגדירו את המתווה \"כניעה מוחלטת לחרדים\", בטענה שלא נבחרו לכנסת כדי להסכים למשהו שמפר התחייבויות שניתנו לבוחרים. איזנקוט הגיב לראשונה בפומבי לביקורת הפנימית הזו, והודה שהמתווה \"לא מושלם\", אך עמד על כך שקיימת \"הזדמנות היסטורית לחזק את צה\"ל ובמקביל לשמור על עולם התורה\" - ושאי אפשר \"לפתור בשבוע\" את סוגיית הגיוס כולה, ולכן עובדים בשלב זה על הסכמות ועקרונות ולא על חוק סגור.\n\n## משא ומתן קואליציוני במקביל\n\nהדיונים על מתווה הגיוס מתקיימים במקביל למשא ומתן הקואליציוני הרחב יותר. ביום חמישי בערב נפגשו ראשי גוש השינוי - איזנקוט, ליברמן, גולן, לפיד וגינזבורג - בלי בנט, ומסרו בסיומה כי \"סוכמו העקרונות והמשך הפעולות הנדרשות להקמתה של ממשלה חדשה וטובה לישראל בהקדם האפשרי\". מוקדם יותר באותו יום קיימו נציגי הגוש והחרדים פגישת התייעצות ארוכה, שבמסגרתה הוצג מתווה גיוס אפשרי.\n\n## למה חוק יסוד\n\nההחלטה לנסות ולעגן את ההסדר בחוק יסוד, ולא בחקיקה רגילה, נובעת מההיסטוריה המשפטית של הסוגיה. לחוקי היסוד בישראל מעמד חוקתי למחצה, ובג\"ץ פסל בעבר, יותר מפעם אחת, הסדרי פטור לחרדים שעוגנו בחקיקה רגילה, בקביעה שהם מפרים את עקרון השוויון בפני החוק. תומכי הגישה החדשה מקווים שעיגון ההסדר בחוק יסוד יחסן אותו מפני פסילה דומה; מתנגדים טוענים שהשימוש בחוק יסוד כדי להעניק פטור לקבוצת אוכלוסייה אחת יוצר תקדים שעלול לפגוע במעמד החוקתי-למחצה של המערכת כולה. המחלוקת הזו, על אופי ההסדר ולא רק על תוכנו, היא אחד הגורמים שמסבירים מדוע ההכרעה הרבנית הצפויה בשבת נתפסת כך בחשיבות כה רבה בתוך גוש השינוי עצמו.\n\n## הצד החרדי\n\nיהדות התורה נשמרה בפומבי. במפלגה אמרו כי יש לקחת את הפרסומים על הסכמות וערבויות שהושגו כבר \"בעירבון מוגבל\", ושהמפלגה תמשיך לפעול \"לאור הוראותיהם של גדולי הדור\" ולא לפי דיווחים. בנפרד, דיווחים העלו כי האדמו\"ר מגור - מרכז סמכות עבור חלק מהציבור החרדי - דחה את הצעות איזנקוט, מה שחלקם פירשו כסימן לכך שהשותפות עם המפלגות החרדיות מתרחקת; לא התקבל אישור רשמי לכך. עם זאת, המגעים בין נציגי החרדים - בהם עו\"ד בעז בן צור - לבין נציגי גוש השינוי נמשכים, כך נמסר.\n\n## מה הלאה\n\nהסימן הקרוב ביותר הוא הכרעת הרבנים עצמה: אם רבני יהדות התורה ידחו את המתווה, הנתיב של איזנקוט לממשלה רחבה הכוללת את המפלגות החרדיות יצטמצם במהירות, מה שיקרב אותו לתרחישים של ממשלת חירום או בחירות חדשות עליהם הצהיר. אם יאשרו אותו, המחלוקת צפויה לעבור לכנסת, ובהמשך אולי גם לבג\"ץ, מכיוון שחוק יסוד שמבדיל בין חובות שירות של קבוצות אוכלוסייה שונות עלול להיות מאותגר על בסיס חוקתי - חשש שכבר הועלה בפרסומים ישראליים. בכל מקרה, המחלוקת בתוך סיעת ישר עצמה סביב המתווה לא צפויה להיעלם עם ההכרעה, שכן היא משקפת מתח עמוק יותר בין מה שהגוש הבטיח לבוחרים לבין מה שדרוש כדי להקים ממשלה בכלל."
+      },
+      "tags": [
+        "haredi-draft",
+        "coalition",
+        "legislation",
+        "yesh"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "מתווה הגיוס: ועדה תגדיר \"לומד תורה\", צוות בראשות היועמ\"שית יקבע מי ייעצר",
+          "url": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/.premium/000001a2-4213-deb1-adee-fe5fd5b00000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "התנגדות עזה למתווה הגיוס במפלגתו של איזנקוט: \"זו כניעה מוחלטת לחרדים\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZkpHaWFhYXU4M0FveGRYRGhINW93TzFDb2ZET0tNSzVneFREVWsyM2lSV1NTWGNjLWxVOGJPekZNX0xKSWx4TFNIZ0poSmJ1VGNpbnFrdHV0LWswaE54eFlaTGIwOTg?oc=5"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ישיבה מתוחה: העימות החריף בישיבת הסיעה של איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383964541"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "יהדות התורה: \"הפרסומים על סיכומים והסכמות במשא ומתן – לקחת בעירבון מוגבל\"",
+          "url": "https://www.walla.co.il/news/politics/383964475"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ראשי גוש השינוי נפגשו - ללא בנט",
+          "url": "https://www.walla.co.il/news/politics/383964470"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט במסר לחרדים: \"אי אפשר לפתור את סוגיית חוק הגיוס בשבוע\"",
+          "url": "https://www.walla.co.il/news/politics/383964267"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בדרך לפיצוץ? \"האדמו\"ר לא מוכן. כל השאר זה בלבולי מוח\"",
+          "url": "https://www.walla.co.il/news/politics/383964197"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "לא כולל שירות: הפעם איזנקוט מחכה לרבנים | הפער בין הבטחות הגוש למציאות",
+          "url": "https://www.ynet.co.il/news/article/h1dot00lx7e"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "איזנקוט לא שולל הקמת ממשלה זמנית: \"לא אהסס לחזור לבוחר\"",
+          "url": "https://www.ynet.co.il/news/article/hjgocnglxx"
+        }
+      ]
+    },
+    {
+      "id": "bennett-yachad-split",
+      "kind": "news",
+      "en": {
+        "headline": "Six Lawmakers Break From Bennett's Yachad to Negotiate Independently With Eisenkot",
+        "scroll": "Six MKs from Naftali Bennett's Yachad party broke away to negotiate independently with Eisenkot after Bennett ruled out a government backed by the Joint List; Bennett says he is staying.",
+        "coffee": "Naftali Bennett, chairman of the Yachad party, said on Wednesday night that his party would not support a government led by Gadi Eisenkot that depends on votes from the Joint Arab List. Within a day, six of Yachad's own Knesset members announced they would negotiate independently with Eisenkot's Yesh party toward forming what they called a \"good correction government,\" splitting from their own leader.\n\nThe move set off speculation that Bennett might leave political life altogether; by Thursday morning he had said publicly, \"I'm staying.\" The six breakaway lawmakers elected Eitan Ginzburg, the Knesset's deputy speaker, as their temporary faction chair. According to a person familiar with the party's workings, the driving force behind the move was Nir Novak, the businessman who serves as Bennett's chief of staff and had managed the party's recruitment, finances and overall operation - described as having \"betrayed\" Bennett by making \"a move on the throne.\"\n\nThe episode drew sharp reaction. Deputy Prime Minister and former Justice Minister Haim Ramon called Bennett \"the Bernie Madoff of Israeli politics,\" arguing his stance was hurting Eisenkot's chances of forming a government and strengthening the Haredi parties' leverage in the talks. A social-media analysis by the firm Scooper found that 74.4% of posts about Bennett's declaration in the first hour were critical, versus 8.7% supportive.",
+        "deep": "## The Declaration That Triggered It\n\nOn Wednesday evening, Naftali Bennett, chairman of the Yachad party and a former prime minister, announced that his party would not support a government, led by Gadi Eisenkot, that depends on the votes of the Joint Arab List (Hadash-Ta'al and Ra'am, together known in Israeli politics as \"the Joint List\"). In his statement, Bennett addressed the broader disputes inside the \"change bloc\" he belongs to, said he would not compromise on the question of Haredi conscription, and rejected accusations that he was the one torpedoing efforts to form a government.\n\n## The Revolt\n\nLess than a day later, six of Yachad's own Knesset members announced they would continue negotiating independently with Eisenkot's Yesh party toward forming what they called a \"good correction government\" - splitting publicly from their party chairman over his red line on the Joint List. The breakaway group elected Eitan Ginzburg, the Knesset's deputy speaker, as its temporary faction chair, and said it was \"working to establish a good correction government.\"\n\nReporting pointed to Nir Novak, a businessman who serves as Bennett's chief of staff, as the person who organized the move. Novak had been given what one person close to the party's workings described as \"the keys to the party\" by Bennett himself, and had been responsible for recruiting candidates, testing them, managing the party's finances and running its day-to-day operations. \"Novak betrayed him,\" the person said. \"He made a move on the throne.\"\n\n## Bennett's Response\n\nThe split immediately raised questions about Bennett's political future. Political observers assessed that he might withdraw from political life altogether. A Bennett confidant, retired Lieutenant Colonel Giora Levi, told Walla that Bennett had told him \"it's not easy, but [I'm taking] a deep breath and moving forward... every crisis is also a big herald. I'll make something out of this too.\" By Thursday morning, Bennett made it official in a public statement: \"I'm staying.\"\n\n## Why the Joint List Is Contentious\n\nThe Joint List is made up mainly of Hadash-Ta'al and the Islamist party Ra'am, both largely representing Israel's Arab citizens. Israeli governments have traditionally avoided depending on the Joint List's votes for a parliamentary majority, even when informally backed by it from outside the coalition; Bennett's objection reflects that long-standing norm rather than a new position, which is part of why his break with the rest of the change bloc on this point carried unusual weight.\n\n## Excluded From the Room\n\nThe episode also played out institutionally within the bloc. On Thursday evening, change-bloc leaders - Eisenkot, Liberman, Golan, Lapid and Ginzburg - held a coordination meeting on forming a new government, with Bennett notably absent. Yesh said afterward that the meeting had settled \"the principles and the next steps needed to establish a new government, good for Israel, as soon as possible.\" The same evening, the bloc's negotiators also continued their separate, intensive talks with Yahadut HaTorah over the Haredi conscription framework.\n\n## Reaction and Fallout\n\nThe episode drew pointed criticism from several directions. Deputy Prime Minister and former Justice Minister Haim Ramon, in a radio interview, called Bennett \"the Bernie Madoff of Israeli politics,\" arguing that his refusal to back a government reliant on the Joint List was damaging Eisenkot's prospects of forming a government at all and, in the process, strengthening the negotiating position of the Haredi parties. Criticism of Bennett also came from within the change-bloc camp he is nominally part of, not only from his political rivals.\n\nA real-time social media analysis by the monitoring firm Scooper, conducted in the hour after Bennett's Wednesday statement, found that 74.4% of posts discussing it expressed opposition to Bennett and his declaration, against just 8.7% expressing support - an unusually lopsided reaction even by the standards of Israeli political social media.\n\n## What to Watch\n\nThe practical question is what the six breakaway Yachad MKs can deliver: whether their independent talks with Eisenkot produce committed seats he can count toward either a broad coalition or his fallback emergency government, and whether Bennett - now leading a rump faction after losing six of his MKs - tries to rebuild his position or remains sidelined in the coalition math. The dispute also feeds directly into the other live storylines in these talks: Bennett's objection to Joint List support was one of the triggers for the crisis, and the Haredi parties, whose draft-law demands are being negotiated in parallel, are widely seen as having gained leverage from the chaos inside the change bloc."
+      },
+      "he": {
+        "headline": "שישה מחברי סיעת \"ביחד\" מתפצלים מבנט ומנהלים מו\"מ עצמאי עם איזנקוט",
+        "scroll": "שישה מחברי סיעת \"ביחד\" של נפתלי בנט הודיעו שינהלו מו\"מ עצמאי עם איזנקוט, אחרי שבנט פסל ממשלה הנסמכת על הרשימה המשותפת; בנט עצמו הודיע שהוא נשאר בפוליטיקה.",
+        "coffee": "נפתלי בנט, יו\"ר מפלגת ביחד, הודיע ביום רביעי בערב כי מפלגתו לא תתמוך בממשלה בראשות גדי איזנקוט שתישען על קולות הרשימה המשותפת. בתוך יום, שישה מחברי הכנסת של ביחד עצמה הודיעו שינהלו משא ומתן עצמאי עם מפלגת ישר להקמת מה שהגדירו \"ממשלת תיקון טובה\" - בפילוג ממנהיג מפלגתם.\n\nהמהלך עורר הערכות שבנט שוקל לפרוש מהחיים הפוליטיים; עד בוקר יום חמישי הוא הודיע בפומבי \"אני נשאר\". ששת המורדים בחרו בחבר הכנסת איתן גינזבורג, סגן יו\"ר הכנסת, ליו\"ר הסיעה הזמני. לפי גורם המקורב להתנהלות המפלגה, האיש שהוביל את המהלך הוא ניר נובק, איש העסקים המכהן כראש המטה של בנט וניהל בפועל את גיוס האנשים, הכספים וכל פעילות המפלגה - ולדברי הגורם, \"נובק בגד בו... עשה עליו מהלך על הכתר\".\n\nהפרשה עוררה תגובות נוקבות. המשנה לראש הממשלה ושר המשפטים לשעבר חיים רמון קרא לבנט \"הברני מיידוף של הפוליטיקה הישראלית\", וטען שהתנהלותו פוגעת בסיכוייו של איזנקוט להרכיב ממשלה ומחזקת את כוחן של המפלגות החרדיות במשא ומתן. ניתוח שיח רשת של חברת \"סקופר\" מצא כי 74.4% מהפוסטים על הצהרת בנט בשעה הראשונה היו שליליים כלפיו, לעומת 8.7% בלבד שהביעו תמיכה.",
+        "deep": "## ההצהרה שהציתה את המשבר\n\nביום רביעי בערב הודיע נפתלי בנט, יו\"ר מפלגת ביחד וראש ממשלה לשעבר, כי מפלגתו לא תתמוך בממשלה בראשות גדי איזנקוט שתישען על קולות הרשימה המשותפת (חד\"ש-תע\"ל ורע\"ם). בהצהרתו התייחס בנט למחלוקות הרחבות בתוך גוש השינוי שהוא חלק ממנו, הדגיש שלא יתפשר בסוגיית גיוס החרדים, ודחה את ההאשמות שהוא זה שמטרפד את הקמת הממשלה.\n\n## המרד\n\nפחות מיממה לאחר מכן הודיעו שישה מחברי הכנסת של ביחד עצמה כי ינהלו משא ומתן עצמאי עם מפלגת ישר להקמת מה שהגדירו \"ממשלת תיקון טובה\" - פילוג פומבי מיו\"ר מפלגתם בעקבות הקו האדום שלו בנוגע למשותפת. חברי הכנסת שהתפצלו בחרו בסגן יו\"ר הכנסת איתן גינזבורג ליו\"ר הסיעה הזמני, ומסרו כי הם \"פועלים להקים ממשלת תיקון טובה\".\n\nדיווחים הצביעו על ניר נובק, איש העסקים המכהן כראש המטה של בנט, כמי שעמד מאחורי המהלך. לדברי גורם המקורב להתנהלות המפלגה, נובק קיבל בעבר מבנט \"את המפתחות למפלגה\" עצמה, וניהל בפועל את גיוס האנשים, המבחנים שהם עברו, הכספים ופעילות המפלגה השוטפת. \"נובק בגד בו\", אמר הגורם. \"עשה עליו מהלך על הכתר\".\n\n## התגובה של בנט\n\nהפילוג העלה מיידית שאלות על עתידו הפוליטי של בנט. במערכת הפוליטית הוערך שהוא שוקל לפרוש מהחיים הפוליטיים. מקורבו, סא\"ל (מיל') גיורא לוי, מסר לוואלה כי בנט אמר לו \"נשימה עמוקה, אני נשאר, עושה חישוב מסלול מחדש, וכל משבר הוא מבשר גדול. גם מזה אני אעשה משהו\". עד בוקר יום חמישי הדברים הפכו רשמיים: בנט הודיע בפומבי \"אני נשאר\".\n\n## למה הרשימה המשותפת רגישה כל כך\n\nהרשימה המשותפת מורכבת בעיקרה מחד\"ש-תע\"ל ומרע\"ם, מפלגה אסלאמית, שמייצגות ברובן את האזרחים הערבים של ישראל. ממשלות בישראל נהגו באופן מסורתי להימנע מהישענות על קולות המשותפת להשגת רוב בכנסת, גם כאשר נתמכו על ידה מבחוץ בלבד; התנגדותו של בנט משקפת את הנורמה המסורתית הזו ולא עמדה חדשה, וזה חלק מהסיבה שהפילוג שלו משאר גוש השינוי בנקודה הזו נתפס כמשמעותי כל כך.\n\n## בלי בנט בחדר\n\nהפרשה קיבלה גם ביטוי מוסדי בתוך הגוש עצמו. ביום חמישי בערב התקיימה פגישת תיאום של ראשי גוש השינוי - גדי איזנקוט, אביגדור ליברמן, יאיר גולן, יאיר לפיד ואיתן גינזבורג - ובלי בנט. ממפלגת ישר נמסר בסיומה כי \"בפגישה סוכמו העקרונות והמשך הפעולות הנדרשות להקמתה של ממשלה חדשה וטובה לישראל בהקדם האפשרי\". באותו ערב נמשך גם המשא ומתן הנפרד והאינטנסיבי בין נציגי הגוש ליהדות התורה בסוגיית מתווה הגיוס.\n\n## תגובות והשלכות\n\nהפרשה עוררה ביקורת חדה מכמה כיוונים. המשנה לראש הממשלה ושר המשפטים לשעבר חיים רמון תקף, בריאיון ברדיו, את בנט וקרא לו \"הברני מיידוף של הפוליטיקה הישראלית\", בטענה שסירובו לתמוך בממשלה הנסמכת על המשותפת פוגע בסיכוייו של איזנקוט להרכיב ממשלה בכלל, ומחזק בד בבד את כוחן המיקוח של המפלגות החרדיות. הביקורת על בנט הגיעה גם מתוך מחנה השינוי שהוא עצמו חלק ממנו, לא רק מיריביו הפוליטיים.\n\nניתוח שיח רשת בזמן אמת שביצעה חברת הניטור \"סקופר\" בשעה שלאחר הצהרתו של בנט מצא כי 74.4% מהפוסטים שעסקו בה הביעו התנגדות לבנט ולהצהרתו, לעומת 8.7% בלבד שהביעו תמיכה - תגובה חד-צדדית במיוחד, אפילו לפי אמות המידה של השיח הפוליטי הישראלי ברשתות.\n\n## מה הלאה\n\nהשאלה המעשית היא מה שישה המורדים מביחד יצליחו להשיג: האם המשא ומתן העצמאי שלהם עם איזנקוט יניב כוח קולות שהוא יוכל לצרף לממשלה רחבה או לממשלת החירום החלופית שהתווה, והאם בנט - שמוביל כעת סיעה מצומצמת לאחר שאיבד שישה מחבריה - ינסה לבנות מחדש את מעמדו או יישאר בצד במשוואה הקואליציונית. המחלוקת גם מתכתבת ישירות עם עלילות נוספות באותו משא ומתן: התנגדותו המוצהרת של בנט לתמיכת המשותפת הייתה אחד הגורמים למשבר, והמפלגות החרדיות, שדרישותיהן לחוק גיוס נדונות באותו זמן, נתפסות כמי שהרוויחו כוח מיקוח מהכאוס בתוך גוש השינוי. ככל שהמגעים יתמשכו, כל יום נוסף של אי-בהירות מגדיל את הסיכוי שהמנדט של איזנקוט יפקע ביום ראשון בלי תשובה סופית - מה שיחייב אותו להכריע בין בקשת ארכה מהנשיא, הקמת ממשלת חירום, או פנייה לבחירות חדשות."
+      },
+      "tags": [
+        "bennett",
+        "coalition",
+        "yachad",
+        "eisenkot"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "האיש שבנט נתן לו את המפתחות למפלגה - והוביל את המהלך נגדו",
+          "url": "https://www.walla.co.il/news/politics/383964489"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ראשי גוש השינוי נפגשו - ללא בנט",
+          "url": "https://www.walla.co.il/news/politics/383964470"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מקורבו של בנט לוואלה: \"דיברתי איתו, הוא אומר שזה לא קל, אבל נשימה עמוקה וממשיכים קדימה\"",
+          "url": "https://www.walla.co.il/news/politics/383964386"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בנט שקל לפרוש מהחיים הפוליטיים בעקבות המרד במפלגתו - והודיע: \"אני נשאר\"",
+          "url": "https://www.walla.co.il/news/politics/383964373"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מרד במפלגתו של בנט: ששת חברי סיעת ביחד ינהלו מו\"מ עצמאי עם איזנקוט להקמת ממשלה",
+          "url": "https://www.walla.co.il/news/politics/383964366"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "חיים רמון במתקפה על בנט: \"הברני מיידוף של הפוליטיקה הישראלית\"",
+          "url": "https://www.walla.co.il/news/politics/383964356"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הביקורת מגיעה מהבית: בנט סופג אש דווקא ממחנה השינוי",
+          "url": "https://www.walla.co.il/news/politics/383964333"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בנט: \"לא נתמוך בממשלה שנשענת על המשותפת\"; איזנקוט: המגעים להקמת הממשלה נמשכים",
+          "url": "https://www.walla.co.il/news/politics/383964304"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
+          "url": "https://www.ynet.co.il/news/article/skfi118ggme"
+        }
+      ]
+    }
+  ]
+}

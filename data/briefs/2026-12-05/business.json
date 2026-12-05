@@ -1,0 +1,146 @@
+{
+  "section": "business",
+  "date": "2026-12-05",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-05T03:55:27+00:00",
+  "stories": [
+    {
+      "id": "nvidia-internal-controls-material-weakness",
+      "kind": "analysis",
+      "en": {
+        "headline": "Nvidia's Internal-Controls Failure Turns a CEO Scandal Into a Governance Crisis",
+        "scroll": "Nvidia delayed its quarterly SEC filing after finding \"material weaknesses\" in controls over how it discloses executives' relationships, deepening the governance crisis around CEO Jensen Huang.",
+        "coffee": "Nvidia delayed its quarterly report to the SEC this week, saying it had found \"material weaknesses\" in its internal controls over financial reporting and that past audit reports \"can't be relied upon.\" The specific failure: how the company discloses executives' personal relationships. That matters because CEO Jensen Huang had a romantic relationship with the founder of a Singapore-based company now suspected of spying for China — and Huang admitted, for the first time, that doubts about that company had already surfaced inside Nvidia.\n\nThe filing delay followed a grueling three-day hearing in Washington, including bipartisan questioning before the Senate Banking Committee, where lawmakers told Huang his credibility was \"seriously in question.\" President Trump first called for a \"tough and thorough\" investigation, then said he \"saw nothing criminal\" in Huang's testimony and defended him. Nvidia's board is widening its own probe.\n\nThis is a different kind of crisis than a bad quarter: when a company says its controls failed, investors can no longer trust the numbers it already reported, not just the ones coming next. Nvidia shares fell 8% on Friday, helping drag the S&P 500 down 1.47% as the AI-trade selloff compounded with a separate report that OpenAI is badly lagging its own revenue targets. Watch whether the board's probe reaches Huang himself.",
+        "deep": "## When \"The Numbers Are Fine\" Stops Being True\n\nEvery public company has to maintain what accountants call internal controls over financial reporting — the processes meant to catch errors or omissions before they reach investors. Since the Sarbanes-Oxley reforms that followed the Enron and WorldCom accounting scandals, a company's CEO and CFO must personally certify that these controls work, and its auditor has to sign off on that certification. When a company instead discloses a \"material weakness\" — the most serious grade on that scale — it is saying, formally, that there is a reasonable possibility a material error in its financial statements would not be caught. That is categorically worse than missing an earnings estimate: it means the company itself cannot vouch for numbers it has already published.\n\nThis week, Nvidia crossed that line. The company delayed its quarterly filing to the SEC, saying it had identified material weaknesses in its controls and that, as a result, \"past audit reports can't be relied upon.\"\n\n## A Personal Relationship Becomes a Disclosure Failure\n\nThe specific control failure Nvidia flagged involves how it reports on executives' personal relationships — information that matters to investors when such relationships create conflicts of interest or compliance risk. In this case, CEO Jensen Huang had a romantic relationship with the founder of a Singapore-based company that is now suspected of espionage on behalf of China. Huang told lawmakers, for the first time, that doubts about that company had already been raised internally at Nvidia before the matter became public.\n\nThe filing delay capped a brutal stretch for Huang: a three-day hearing in Washington that included an appearance before the Senate Banking Committee, where he faced bipartisan criticism and was told his credibility was \"seriously in question.\" President Trump initially called for a \"tough and thorough\" investigation into Nvidia and its executives, then later said he \"saw nothing criminal\" in Huang's testimony and defended him publicly. Nvidia's board, meanwhile, is widening its own internal probe into the CEO.\n\n## Why This Is Not Just a Bad Day for the Stock\n\nA disappointing quarter is a one-time data point. A material weakness is a statement about the reliability of every number a company has already reported — the board's credibility going forward, the auditor's prior sign-offs, and investors' ability to rely on historical comparisons all come into question at once. That is why this is a governance story, not a markets story: the mechanism that is supposed to protect investors from exactly this kind of surprise is the one that just failed.\n\nIt also lands at a moment when Nvidia's sheer weight in the market has become its own source of risk. Nvidia shares fell 8% on Friday, and the stock's slide helped drag the S&P 500 down 1.47% on the day, as a broader AI-trade selloff was compounded by a separate report that OpenAI's revenue growth has stalled well short of its fourth-quarter target. One Wall Street Journal opinion piece argued pointedly that Nvidia \"should not be too big to fail\" — that treating a single chipmaker as a national champion, central to both AI infrastructure and major stock indexes, makes the broader market more fragile whenever something goes wrong at that one company. Economists call this concentration risk: when enough of a system's value sits with one node, that node's problems become everyone's problem.\n\nThere is a sharper, more personal version of the same idea: key-person risk, the danger that a company's fortunes are too tied to one individual. Huang is not just Nvidia's CEO; he is widely seen as personally responsible for the company's AI-era strategy. A scandal that threatens his credibility threatens the company's in a way an ordinary executive departure would not.\n\n## What to Watch Next\n\nThree things will determine how serious this gets. First, whether Nvidia can refile its quarterly report on a revised timeline, and whether its auditor is willing to re-certify prior periods once the weaknesses are \"remediated\" — accounting-speak for fixed. Second, whether the board's widening probe into Huang produces findings serious enough to force a leadership change; so far, the public response out of Washington has been contradictory rather than conclusive. Third, whether regulators — the SEC in particular — treat the disclosure failure as a compliance lapse or open a formal enforcement inquiry of their own. Any of the three would move this from a governance headache to something investors in every AI-adjacent stock would have to price in."
+      },
+      "he": {
+        "headline": "כשל בבקרות הפנימיות הופך את שערוריית המנכ\"ל של אנבידיה למשבר ממשל תאגידי",
+        "scroll": "אנבידיה עיכבה את הדו\"ח הכספי הרבעוני שלה בעקבות \"ליקויים מהותיים\" בבקרות על דיווח יחסי בכירים, ומעמיקה כך את משבר הממשל התאגידי מסביב למנכ\"ל ג'נסן הואנג.",
+        "coffee": "אנבידיה הודיעה השבוע כי היא מעכבת את הדו\"ח הכספי הרבעוני שהייתה אמורה להגיש לרשות ניירות הערך האמריקאית (SEC), בטענה שגילתה \"ליקויים מהותיים\" (material weaknesses) בבקרות הפנימיות על הדיווח הכספי שלה (internal controls over financial reporting) - וכי אי אפשר לסמוך יותר על דו\"חות הביקורת מהעבר. הכשל הספציפי: האופן שבו החברה מדווחת על קשרים אישיים של בכיריה. ג'נסן הואנג, מנכ\"ל אנבידיה, ניהל רומן עם מייסדת חברה סינגפורית החשודה כיום בריגול למען סין, והואנג הודה בפעם הראשונה כי ספקות לגביה כבר התעוררו בתוך אנבידיה.\n\nהעיכוב בדיווח הגיע בתום שלושה ימי עדות קשים בוושינגטון, כולל הופעה בפני ועדת הבנקאות של הסנאט, שם ספג הואנג מתקפה דו־מפלגתית וחברי קונגרס אמרו לו שאמינותו \"מוטלת בספק כבד\". נשיא ארה\"ב דונלד טראמפ, שבתחילה קרא לחקירה \"קשוחה וממצה\", אמר בהמשך כי \"לא ראה שום דבר פלילי\" בעדותו של הואנג והגן עליו. דירקטוריון אנבידיה, מצידו, מרחיב את החקירה הפנימית שלו.\n\nזהו משבר מסוג אחר מדוח רבעוני חלש: כשחברה מודיעה שהבקרות שלה נכשלו, המשקיעים כבר לא יכולים לסמוך גם על המספרים שפורסמו בעבר. מניית אנבידיה נפלה ב-8% ביום שישי, וגררה את מדד ה-S&P 500 למטה ב-1.47%, בד בבד עם ירידות שנגרמו גם מהדיווח על כך ש-OpenAI מפגרת משמעותית מאחורי יעדי ההכנסות שלה.",
+        "deep": "## כשהמספרים שפורסמו כבר לא בטוחים\n\nכל חברה ציבורית מחויבת לקיים מה שרואי חשבון מכנים בקרות פנימיות על דיווח כספי (internal controls over financial reporting) - התהליכים שאמורים לתפוס טעויות או מחדלים לפני שהם מגיעים למשקיעים. מאז רפורמת סרבנס-אוקסלי (Sarbanes-Oxley) שנחקקה בעקבות שערוריות החשבונאות של אנרון ו-וורלדקום, המנכ\"ל והסמנכ\"ל הכספים של חברה ציבורית נדרשים לאשר באופן אישי שהבקרות הללו תקינות, ורואה החשבון המבקר חייב לאשר את ההצהרה הזו. כשחברה מדווחת על \"ליקוי מהותי\" (material weakness) - הדירוג החמור ביותר בסולם הזה - היא אומרת, באופן רשמי, שקיימת אפשרות סבירה שטעות מהותית בדוחות הכספיים שלה לא תתגלה. זה גרוע הרבה יותר מהחמצת תחזית רבעונית: זה אומר שהחברה עצמה לא יכולה לערוב למספרים שהיא כבר פרסמה.\n\nהשבוע, אנבידיה חצתה את הקו הזה. החברה עיכבה את הדיווח הרבעוני שלה ל-SEC, בהודעה שזיהתה ליקויים מהותיים בבקרות שלה, ושכתוצאה מכך \"אי אפשר לסמוך על דוחות הביקורת מהעבר\".\n\n## קשר רומנטי שהפך לכשל דיווח\n\nהכשל הספציפי שעליו הצהירה אנבידיה נוגע לאופן שבו היא מדווחת על קשרים אישיים של בכיריה - מידע שחשוב למשקיעים כאשר קשרים כאלה יוצרים ניגוד עניינים או סיכון רגולטורי. במקרה הזה, מנכ\"ל אנבידיה ג'נסן הואנג ניהל רומן עם מייסדת חברה סינגפורית, החשודה כיום בריגול למען סין. הואנג אמר לחברי קונגרס, בפעם הראשונה, כי ספקות לגבי החברה הזו כבר התעוררו בתוך אנבידיה לפני שהעניין הפך לציבורי.\n\nהעיכוב בדיווח חתם תקופה קשה עבור הואנג: שלושה ימי עדות מתישים בוושינגטון, כולל הופעה בפני ועדת הבנקאות של הסנאט, שם ספג מתקפה דו-מפלגתית ונאמר לו שאמינותו \"מוטלת בספק כבד\". נשיא ארה\"ב דונלד טראמפ קרא בתחילה לחקירה \"קשוחה וממצה\" באנבידיה ובבכיריה, ואז אמר בהמשך כי \"לא ראה שום דבר פלילי\" בעדותו של הואנג והגן עליו בפומבי. בינתיים, דירקטוריון אנבידיה מרחיב את החקירה הפנימית שלו במנכ\"ל.\n\n## למה זה לא רק יום רע למניה\n\nדוח רבעוני מאכזב הוא נקודת מידע חד-פעמית. ליקוי מהותי הוא הצהרה על המהימנות של כל מספר שהחברה דיווחה עליו בעבר - האמינות של הדירקטוריון מכאן ואילך, האישורים הקודמים של רואה החשבון המבקר, והיכולת של משקיעים להסתמך על השוואות היסטוריות - כל אלה מוטלים בספק בבת אחת. זו הסיבה שזהו סיפור של ממשל תאגידי (corporate governance), לא סיפור שוק: המנגנון שאמור להגן על משקיעים מסוג ההפתעה הזה בדיוק הוא זה שנכשל.\n\nזה גם קורה ברגע שבו המשקל של אנבידיה בשוק הפך לגורם סיכון בפני עצמו. מניית אנבידיה נפלה ב-8% ביום שישי, והירידה שלה סחבה את מדד ה-S&P 500 למטה ב-1.47% באותו יום, כשגל מכירות רחב יותר במניות ה-AI הועצם בעקבות דיווח נפרד לפיו קצב הצמיחה בהכנסות של OpenAI נמוך בהרבה מהיעד לרבעון הרביעי. טור דעה בוול סטריט ג'ורנל טען בצורה חדה שאנבידיה \"לא צריכה להיות גדולה מכדי להיכשל\" (too big to fail) - כלומר, שהתייחסות לחברת שבבים אחת כאל \"אלוף לאומי\" שנמצאת במרכז תשתית ה-AI וגם במרכז מדדי המניות המרכזיים, מגדילה את השבריריות של השוק כולו בכל פעם שמשהו משתבש באותה חברה בודדת. זה מה שכלכלנים מכנים סיכון ריכוזיות (concentration risk): כשחלק גדול מהערך של המערכת מרוכז בצומת אחד, הבעיות של אותו צומת הופכות לבעיה של כולם.\n\nיש גם גרסה חדה וספציפית יותר של אותו רעיון: סיכון איש מפתח (key-person risk) - הסכנה שהגורל של חברה קשור יתר על המידה לאדם אחד. הואנג אינו רק מנכ\"ל אנבידיה; הוא נתפס באופן נרחב כאחראי האישי לאסטרטגיית ה-AI של החברה. שערורייה שמאיימת על אמינותו מאיימת על אמינות החברה באופן שעזיבה רגילה של מנהל לא הייתה מאיימת.\n\n## מה לבדוק בהמשך\n\nשלושה דברים יקבעו עד כמה המשבר הזה חמור. ראשית, האם אנבידיה תוכל להגיש מחדש את הדוח הרבעוני שלה בלוח זמנים מתוקן, והאם רואה החשבון המבקר שלה יהיה מוכן לאשר מחדש תקופות קודמות ברגע שהליקויים \"יתוקנו\" - כך מתארים רואי חשבון תהליך תיקון בקרות. שנית, האם החקירה המתרחבת של הדירקטוריון בהואנג תוביל לממצאים חמורים מספיק כדי להוביל להחלפת הנהגה; עד כה, התגובה הפומבית מוושינגטון הייתה סותרת יותר משהייתה חד-משמעית. שלישית, האם רגולטורים - ובראשם ה-SEC - יתייחסו לכשל הדיווח כאל חריגה רגולטורית או יפתחו בחקירת אכיפה פורמלית משלהם. כל אחת מהאפשרויות הללו תהפוך את הסיפור ממטרד של ממשל תאגידי לגורם שמשקיעים בכל מניה הקשורה ל-AI יצטרכו לתמחר."
+      },
+      "tags": [
+        "nvidia",
+        "corporate-governance",
+        "internal-controls",
+        "ai-sector"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Nvidia filing delay raises new questions for chip group",
+          "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+          "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "The humbling of Jensen Huang",
+          "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Should Not Be Too Big to Fail",
+          "url": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+          "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Wall Street’s AI Revival Is Running on Fumes",
+          "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "וול סטריט נסגרה בירידות, בהובלת מניות השבבים",
+          "url": "https://www.themarker.com/wallstreet/2026-12-04/ty-article-live/000001a2-2625-d0a2-afb7-763f3e7e0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "\"האמינות שלך מוטלת בספק כבד\": הואנג ספג מתקפה דו־מפלגתית בעדותו בסנאט",
+          "url": "https://www.themarker.com/wallstreet/2026-12-04/ty-article/.premium/000001a2-3d88-dbe4-a3bb-7dbb86070000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "דיווח: קצב ההכנסות של OpenAI לא צמח מאז ספטמבר, ונמוך מהיעד לרבעון הרביעי",
+          "url": "https://www.themarker.com/wallstreet/2026-12-04/ty-article/000001a2-3f84-dd1f-a9a3-bfa70fa10000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4190.9502,
+      "prev_close": 4192.9199,
+      "change_pct": -0.05,
+      "as_of": "2026-12-04"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7297.0698,
+      "prev_close": 7405.98,
+      "change_pct": -1.47,
+      "as_of": "2026-12-04"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2574,
+      "prev_close": 3.2644,
+      "change_pct": -0.21,
+      "as_of": "2026-12-04"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 91.44,
+      "prev_close": 92.94,
+      "change_pct": -1.61,
+      "as_of": "2026-12-04"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 44212.1484,
+      "prev_close": 52760.8906,
+      "change_pct": -16.2,
+      "as_of": "2026-12-05"
+    }
+  }
+}
