@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "prepared_at": "2026-12-04T04:01:33+00:00",
+ "date": "2026-12-05",
+ "prepared_at": "2026-12-05T03:38:47+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -12,54 +12,69 @@
  ],
  "skipped_sections": [],
  "order": [
+  "sports",
   "geopolitics",
   "israeli_politics",
   "business",
   "tech",
-  "sports",
   "ideas",
   "learn"
  ],
  "match_day": {
-  "is_match_day": false,
-  "events": []
+  "is_match_day": true,
+  "events": [
+   {
+    "sport": "soccer",
+    "competition": "Primera Division",
+    "home": "Barça",
+    "away": "Celta",
+    "kickoff_utc": "2026-12-05T20:00:00Z"
+   },
+   {
+    "sport": "nba",
+    "competition": "NBA",
+    "home": "Portland Trail Blazers",
+    "away": "Memphis Grizzlies",
+    "kickoff_utc": "2026-12-06T03:00:00.000Z"
+   }
+  ]
  },
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4192.9199,
-   "prev_close": 4056.1299,
-   "change_pct": 3.37,
-   "as_of": "2026-12-03"
+   "last": 4190.9502,
+   "prev_close": 4192.9199,
+   "change_pct": -0.05,
+   "as_of": "2026-12-04"
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7405.98,
-   "prev_close": 7401.2598,
-   "change_pct": 0.06,
-   "as_of": "2026-12-03"
+   "last": 7297.0698,
+   "prev_close": 7405.98,
+   "change_pct": -1.47,
+   "as_of": "2026-12-04"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2616,
+   "last": 3.2574,
    "prev_close": 3.2644,
-   "change_pct": -0.09,
+   "change_pct": -0.21,
    "as_of": "2026-12-04"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.49,
-   "prev_close": 95.33,
-   "change_pct": -6.13,
-   "as_of": "2026-12-03"
+   "last": 91.44,
+   "prev_close": 92.94,
+   "change_pct": -1.61,
+   "as_of": "2026-12-04"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 51994.8086,
-   "prev_close": 58867.9922,
-   "change_pct": -11.68,
-   "as_of": "2026-12-04"
+   "last": 44212.1484,
+   "prev_close": 52760.8906,
+   "change_pct": -16.2,
+   "as_of": "2026-12-05"
   }
  },
- "essays_fetched": 4
+ "essays_fetched": 7
 }

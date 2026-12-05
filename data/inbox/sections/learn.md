@@ -24,174 +24,153 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2017,
-   "text": "\"Il Canto degli Italiani\", a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy.",
+   "year": 2013,
+   "text": "Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.",
    "context": [
-    "\"Il Canto degli italiani\" is a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, currently used as the national anthem of Italy. It is known among Italians as the \"Inno di Mameli\"—after the author of the lyrics—or as \"Fratelli d'Italia\"—from the song's opening line. The piece, in 44 time signature and B-flat major key, has six strophes, and a refrain sung after each. The sixth group of verses, almost never performed, recalls the text of the first strophe."
+    "On 5 December 2013, a coordinated terrorist attack occurred targeting the Ministry of Defense complex in Sanaa, Yemen. Heavily armed militants utilized a car bomb to breach the gates of the complex before storming it and occupying a hospital within it. The attack, which killed 52 people and injured 167, was claimed by Ansar al-Sharia, an affiliate of al-Qaeda in the Arabian Peninsula (AQAP). AQAP later issued an apology for the attack after footage from within the hospital was broadcast showing the gunmen murdering medical personnel."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2006,
-   "text": "Six black teenagers assaulted a white student in Jena, Louisiana; the subsequent court cases became a cause célèbre for perceived racial injustice in the United States.",
+   "year": 2007,
+   "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
    "context": [
-    "The Jena Six were six black teenagers in Jena, Louisiana, United States, convicted in the 2006 beating of Justin Barker, a white student at the local Jena High School, which they also attended. Barker was injured on December 4, 2006, by the members of the Jena Six, and received treatment at an emergency room. While the case was pending, it was often cited by some media commentators as an example of racial injustice in the United States. Some commentators believed that the defendants had been charged initially with too-serious offenses and had been treated unfairly."
+    "On December 5, 2007, 19-year-old Robert Arthur Hawkins fatally shot eight people and injured four others in a Von Maur department store at Westroads Mall in Omaha, Nebraska, United States, before dying by suicide. It was the deadliest shooting rampage in Nebraska since the rampage of Charles Starkweather in 1958."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1992,
-   "text": "U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War.",
+   "year": 1972,
+   "text": "Gough Whitlam took office as the 21st Prime Minister of Australia and formed a duumvirate with his deputy Lance Barnard, ending 23 years of Liberal–Country Party government.",
    "context": [
-    "George Herbert Walker Bush was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989. A pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations, Bush was the father of the 43rd president of the United States, George W. Bush."
+    "Edward Gough Whitlam was the 21st prime minister of Australia, serving from December 1972 to November 1975. To date the longest-serving federal leader of the Australian Labor Party (ALP), he was notable for being the head of a reformist and socially progressive government that ended with his controversial dismissal by the then governor-general of Australia, Sir John Kerr, at the climax of the 1975 constitutional crisis. Whitlam remains the only Australian prime minister to have been removed from office by a governor-general."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1992,
-   "text": "U.S. president George H. W. Bush ordered American troops into Somalia to help provide humanitarian aid and restore order during the ongoing Somali Civil War.",
+   "year": 1965,
+   "text": "The \"glasnost meeting\" took place in Moscow, becoming the first demonstration in the Soviet Union after World War II and marking the beginning of the civil rights movement in the country.",
    "context": [
-    "George Herbert Walker Bush was the 41st president of the United States from 1989 to 1993. A member of the Republican Party, he also served as the 43rd vice president under President Ronald Reagan from 1981 to 1989. A pragmatist with myriad political experience, having previously held the offices of Director of Central Intelligence, Chair of the Republican National Committee, and U.S. Ambassador to China and the United Nations, Bush was the father of the 43rd president of the United States, George W. Bush."
+    "The glasnost meeting, also known as the glasnost rally, was the first spontaneous public political demonstration in the Soviet Union after the Second World War. It took place in Moscow on 5 December 1965 as a response to the trial of writers Andrei Sinyavsky and Yuli Daniel. The demonstration is considered to mark the beginning of a movement for civil rights in the Soviet Union."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1986,
-   "text": "The MV Amazon Venture oil tanker starts leaking while at the port of Savannah, resulting in an oil spill of approximately 500,000 US gallons (1,900,000 L).",
+   "year": 1958,
+   "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
    "context": [
-    "The Port of Savannah is a major U.S. seaport located at Savannah, Georgia. Its facilities for oceangoing vessels line both sides of the Savannah River and are approximately 18 miles (29 km) from the Atlantic Ocean. Operated by the Georgia Ports Authority (GPA), the Port of Savannah competes primarily with the Port of Charleston in Charleston, South Carolina to the northeast, and the Port of Jacksonville in Jacksonville, Florida to the south. The GPA operates one other Atlantic seaport in Georgia, the Port of Brunswick. The state also manages three interior ports linked to the Gulf of Mexico: Port Bainbridge, Port Columbus, and a facility at Cordele, Georgia linked by rail to the Port of Savannah. In the 1950s, the Port of Savannah was the only facility to see an increase in trade while the country experienced a decline in trade of 5%. It was chaired and led by engineer Dr. Blake Van Leer."
+    "A controlled-access highway is a type of highway that has been designed for high-speed vehicular traffic, with all traffic flow—ingress and egress—regulated. Common English terms are freeway, motorway, and expressway. Other similar terms include throughway or thruway and parkway. Some of these may be limited-access highways, although this term can also refer to a class of highways with somewhat less isolation from other traffic."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1980,
-   "text": "The English rock group Led Zeppelin officially disbanded.",
+   "year": 1952,
+   "text": "The \"Great Smog of London\" (pictured) began and lasted for five days, causing 12,000 deaths and leading to the Clean Air Act 1956.",
    "context": [
-    "Led Zeppelin were an English rock band formed in London in 1968. The band comprised vocalist Robert Plant, guitarist Jimmy Page, bass-guitarist and keyboardist John Paul Jones and drummer John Bonham. Their combination of a heavy electric-guitar sound with elements of blues and folk music popularised album-oriented rock and stadium rock and established them as the progenitor of hard rock and heavy metal. They are amongst the best-selling music artists of all time, with an estimated 200 to 300 million records sold worldwide."
+    "The Great Smog was a severe air pollution event that affected London, England, in December 1952. A period of unusually cold weather, combined with an anticyclone and windless conditions, collected airborne pollutants—mostly arising from the use of coal—to form a thick layer of smog over the city. It lasted from Friday, 5 December, to Tuesday, 9 December 1952, then dispersed quickly when the weather changed."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1978,
-   "text": "Following the murder of Mayor George Moscone, Dianne Feinstein became San Francisco's first female mayor.",
+   "year": 1936,
+   "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
    "context": [
-    "On November 27, 1978, George Moscone, the 37th mayor of San Francisco, and Harvey Milk, a member of the San Francisco Board of Supervisors, were both shot and killed inside San Francisco City Hall by former supervisor Dan White. On the morning of that day, Moscone intended to announce that the Supervisor position from which White had previously resigned would be given to someone else. White, angered, entered City Hall before the scheduled announcement and first shot Moscone in the Mayor's office, then Milk in White's former office space, before escaping the building. Board of Supervisors president Dianne Feinstein first announced Moscone and Milk's deaths to the media, and because of Moscone's death, succeeded him as acting mayor."
+    "The 1936 Constitution of the Soviet Union, also known as the Stalin Constitution, was the basic law of the USSR adopted on 5 December 1936."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1971,
-   "text": "Indo-Pakistani War: The Indian Navy launched a successful attack against the Pakistan Navy at Karachi, sinking three ships with no Indian casualties.",
+   "year": 1936,
+   "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
    "context": [
-    "The India–Pakistan war of 1971, also known as the third Indo-Pakistani war, was a military confrontation between India and Pakistan that occurred during the Bangladesh Liberation War in East Pakistan from 3 December 1971 until the Pakistani capitulation in Dhaka on 16 December 1971. The war began with Pakistan's Operation Chengiz Khan, consisting of preemptive aerial strikes on eight Indian air stations. The strikes led to India declaring war on Pakistan, marking their entry into the war for East Pakistan's independence, on the side of Bengali nationalist forces. India's entry expanded the existing conflict with Indian and Pakistani forces engaging on both the eastern and western fronts."
+    "The 1936 Constitution of the Soviet Union, also known as the Stalin Constitution, was the basic law of the USSR adopted on 5 December 1936."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1971,
-   "text": "The Troubles: The Ulster Volunteer Force, an Ulster-loyalist paramilitary group, detonated a bomb at a Catholic-owned pub in Belfast, Northern Ireland, killing 15 people.",
+   "year": 1918,
+   "text": "National Guards and Sokol volunteers protested in Zagreb, leading to an armed clash with regiments of the Home Guard and former Common Army.",
    "context": [
-    "The Troubles were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war."
+    "The Sokol movement is an all-age gymnastics organization founded in Prague in the Czech lands of Austria-Hungary in 1862 by Miroslav Tyrš and Jindřich Fügner. It was based upon the principle of \"a strong mind in a sound body\". Sokol, through lectures, discussions, and group outings, provided what Tyrš viewed as physical, moral, and intellectual training for the nation. This training extended to men of all ages and classes, and eventually to women."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1969,
-   "text": "Fred Hampton, the leader of the Illinois chapter of the Black Panther Party, and Mark Clark were killed in a raid by Chicago police officers in what many scholars consider an illegal assassination.",
+   "year": 1914,
+   "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
    "context": [
-    "Fredrick Allen Hampton Sr. was an African American revolutionary and political activist who served as deputy chairman of the Black Panther Party, a Marxist–Leninist and black power political and militant organization from 1966 until his assassination in 1969. He was also chair of the Illinois chapter and founded the anti-racist, anti-classist Rainbow Coalition, a prominent multicultural political organization that combined Black Panthers, Young Patriots, and the Young Lords, which were all leftist political organizations that included African Americans, White Southerners, and Puerto Ricans. Hampton also formed an alliance among major Chicago street gangs to help them end infighting and work for social change. Hampton began his activism in the National Association for the Advancement of Colored People (NAACP), serving as the Youth Council President of the West Suburban branch in the Chicago area."
+    "The Imperial Trans-Antarctic Expedition of 1914–1917 is considered to be the last major expedition of the Heroic Age of Antarctic Exploration. Conceived by Sir Ernest Shackleton, the expedition was an attempt to make the first land crossing of the Antarctic continent. After Roald Amundsen's South Pole expedition in 1911, this crossing remained, in Shackleton's words, the \"one great main object of Antarctic journeyings\". Shackleton's expedition failed to accomplish this objective but became recognised instead as an epic feat of endurance."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1928,
-   "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
+   "year": 1914,
+   "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
    "context": [
-    "William Cosmo Gordon Lang, 1st Baron Lang of Lambeth, was a Scottish Anglican clergyman who served as Archbishop of York (1908–1928) and Archbishop of Canterbury (1928–1942). His elevation to Archbishop of York, within 18 years of his ordination, was the most rapid in modern Church of England history. As Archbishop of Canterbury during the abdication crisis of 1936, he took a strong moral stance, his comments in a subsequent broadcast being widely condemned as uncharitable towards the departed king."
+    "The Imperial Trans-Antarctic Expedition of 1914–1917 is considered to be the last major expedition of the Heroic Age of Antarctic Exploration. Conceived by Sir Ernest Shackleton, the expedition was an attempt to make the first land crossing of the Antarctic continent. After Roald Amundsen's South Pole expedition in 1911, this crossing remained, in Shackleton's words, the \"one great main object of Antarctic journeyings\". Shackleton's expedition failed to accomplish this objective but became recognised instead as an epic feat of endurance."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1915,
-   "text": "World War I: Senior British and French figures, including prime ministers H. H. Asquith and Aristide Briand, met at Calais to discuss the future of the Salonika Front.",
+   "year": 1807,
+   "text": "Napoleonic Wars: British ships began a raid on Griessie after the Dutch captain refused a British demand for surrender.",
    "context": [
-    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1909,
-   "text": "The Montreal Canadiens, the oldest professional ice hockey club in the world, were founded as a charter member of the National Hockey Association.",
+   "year": 1775,
+   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
    "context": [
-    "The Montreal Canadiens, officially Club de hockey Canadien and colloquially known as the Habs, are a professional ice hockey team based in Montreal. The Canadiens compete in the National Hockey League (NHL) as a member of the Atlantic Division in the Eastern Conference. Since 1996, the team has played its home games at the Bell Centre, originally known as the Molson Centre. The Canadiens previously played at the Montreal Forum, which housed the team for seven decades and all but their first two Stanley Cup championships."
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1909,
-   "text": "The first Grey Cup, the championship game of the Canadian Football League, was held in Toronto.",
+   "year": 1775,
+   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
    "context": [
-    "The 1st Grey Cup was an inter-league championship game played on December 4, 1909, between the Intercollegiate Rugby Football Union champion Toronto Varsity and the Ontario Rugby Football Union champion Toronto Parkdale Canoe Club. The University of Toronto won the game, 26–6."
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1905,
-   "text": "The Great Seimas of Vilnius met to discuss national concerns within Lithuania: they decided to demand wide political autonomy within the Russian Empire.",
+   "year": 1757,
+   "text": "Seven Years' War: Prussian troops under Frederick the Great defeated Austrian forces at the Battle of Leuthen (pictured).",
    "context": [
-    "The Great Seimas of Vilnius, also known as the Great Assembly of Vilnius or the Great Diet of Vilnius, was a major assembly held on December 4 and 5, 1905, in Vilnius, Lithuania—then part of the Russian Empire. Largely inspired by the Russian Revolution of 1905, it was the first modern national congress in Lithuania and dealt primarily not with the social issues that sparked the revolution, but with national concerns. Over 2,000 participants took part in the Seimas. The assembly made the decision to demand wide political autonomy within the Russian Empire and achieve this by peaceful means. It is considered an important step towards the Act of Independence of Lithuania, adopted on February 16, 1918, by the Council of Lithuania, as the Seimas laid the groundwork for the establishment of an independent Lithuanian state."
+    "The Seven Years' War, 1756 to 1763, was a global conflict fought by numerous great powers, primarily in Europe, with significant subsidiary campaigns in North America and the Indian subcontinent. The primary warring states were Great Britain and Prussia fighting against France and Austria, with other countries joining these coalitions: Portugal, Spain, Sweden, and Russia, plus Saxony and many other minor states of the Holy Roman Empire. Related conflicts include the Third Silesian War, French and Indian War, Third Carnatic War, Anglo-Spanish War (1762–1763), and Spanish–Portuguese War."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1893,
-   "text": "First Matabele War: A patrol of 34 British South Africa Company soldiers was ambushed and annihilated by more than 3,000 Matabele warriors.",
+   "year": 1484,
+   "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
    "context": [
-    "The First Matabele War was fought between 1893 and 1894 in modern-day Zimbabwe. It pitted the British South Africa Company against the Ndebele kingdom of Mthwakazi. Lobengula, king of Mthwakazi, had tried to avoid outright war with the company's pioneers because he and his advisors were mindful of the destructive power of European-produced weapons on traditional Matabele impis attacking in massed ranks. Lobengula reportedly could muster 80,000 spearmen and 20,000 riflemen, armed with Martini-Henry rifles, which were modern arms at that time. However, poor training may have resulted in the weapons not being used effectively."
+    "Pope Innocent VIII, born Giovanni Battista Cybo, was head of the Catholic Church and leader of the Papal States from 29 August 1484 to his death, in July 1492. Son of the viceroy of Naples, Cybo spent his early years at the Neapolitan court. He became a priest in the retinue of Cardinal Calandrini, half-brother to Pope Nicholas V (1447–55); Bishop of Savona under Pope Paul II; and with the support of Cardinal Giuliano Della Rovere he was made a cardinal by Pope Sixtus IV. After intense politicking by Della Rovere, Cybo was elected pope in 1484. King Ferdinand I of Naples had supported Cybo's competitor, Rodrigo Borgia. The following year, Pope Innocent supported the barons in their failed revolt."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1872,
-   "text": "The American brigantine Mary Celeste (depicted) was found apparently abandoned under circumstances that remain unknown.",
+   "year": 1456,
+   "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
    "context": [
-    "A brigantine is a two-masted sailing vessel with a fully square-rigged foremast and at least two sails on the main mast: a square topsail and a gaff mainsail. The main mast is the second and taller of the two masts."
+    "On December 5, 1456, the largest earthquake to occur on the Italian Peninsula in historical times struck the Kingdom of Naples. The earthquake had an estimated moment magnitude of Mw 7.19–7.4, and was centred near the town of Pontelandolfo in the present-day Province of Benevento, southern Italy. Earning a level of XI (Extreme) on the Modified Mercalli intensity scale, the earthquake caused widespread destruction in central and southern Italy. Estimates of the death toll range greatly with up to 70,000 deaths reported. It was followed by two strong Mw 7.0 and 6.0 earthquakes to the north on December 30. The earthquake sequence is considered the largest in Italian history, and one of the most studied."
    ]
   },
   {
    "ref": "wikipedia#17",
-   "year": 1829,
-   "text": "Sati, the Hindu funeral custom of a widow's self-immolation on her husband's pyre, was prohibited by Lord William Bentinck  in parts of British India after years of campaigning by Ram Mohan Roy.",
+   "year": 1456,
+   "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
    "context": [
-    "Sati or suttee is a chiefly historical Hindu practice in which a widow burns alive on her deceased husband's funeral pyre, either voluntarily, by coercion, or by a perception of the lack of satisfactory options for continuing to live. Although it is debated whether it received scriptural mention in early Hinduism, it has been linked to related Hindu practices in the Indo-Aryan-speaking regions of India, which have diminished the rights of women, especially those to the inheritance of property. A cold form of sati, or the neglect and casting out of Hindu widows, has been prevalent from ancient times."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1674,
-   "text": "Jesuit missionary Jacques Marquette founded a mission on the shores of Lake Michigan to minister to the Illiniwek; the mission later grew into Chicago, Illinois.",
-   "context": [
-    "The Society of Jesus, also known as the Jesuit Order or the Jesuits, is a religious order of clerics regular of pontifical right for men in the Catholic Church. Headquartered in Rome, it was founded in 1540 by Ignatius of Loyola and six companions, with the approval of Pope Paul III. The Society of Jesus is the largest Catholic religious male order and it has played a significant role in education, charity, humanitarian acts and global policies. Jesuits are engaged in evangelization and apostolic ministry in 112 countries, including education, research, and cultural pursuits. They also conduct retreats, minister in hospitals and parishes, sponsor direct social and humanitarian works, and promote ecumenical dialogue."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1639,
-   "text": "Jeremiah Horrocks and William Crabtree made the first successful observation  of a transit of Venus (example pictured) from Earth.",
-   "context": [
-    "Jeremiah Horrocks, sometimes given as Jeremiah Horrox, was an English astronomer. He was the first person to demonstrate that the Moon moved around the Earth in an elliptical orbit; and he was the only person to predict the transit of Venus of 1639, an event which he and his friend William Crabtree were the only two people to observe and record. Most remarkably, Horrocks correctly asserted that Jupiter was accelerating in its orbit while Saturn was slowing and interpreted this as due to mutual gravitational interaction, thereby demonstrating that gravity's actions were not limited to the Earth, Sun, and Moon."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 1370,
-   "text": "Hundred Years' War: In two separate engagements in the Battle of Pontvallain (depicted), French forces wiped out an English army which had split up because of a dispute between the commanders.",
-   "context": [
-    "The Hundred Years' War was a series of conflicts between the kingdoms of England and France, and a civil war in France during the late Middle Ages. It emerged from feudal disputes over the Duchy of Aquitaine and was triggered by a claim to the French throne made by Edward III of England. The war grew into a broader military, economic, and political struggle involving various factions from across Western Europe, fueled by emerging nationalism on both sides. The periodization of the war typically charts it as taking place over 116 years. However, it was an intermittent conflict which was frequently interrupted by external factors, such as the Black Death, and several years of truces."
+    "On December 5, 1456, the largest earthquake to occur on the Italian Peninsula in historical times struck the Kingdom of Naples. The earthquake had an estimated moment magnitude of Mw 7.19–7.4, and was centred near the town of Pontelandolfo in the present-day Province of Benevento, southern Italy. Earning a level of XI (Extreme) on the Modified Mercalli intensity scale, the earthquake caused widespread destruction in central and southern Italy. Estimates of the death toll range greatly with up to 70,000 deaths reported. It was followed by two strong Mw 7.0 and 6.0 earthquakes to the north on December 30. The earthquake sequence is considered the largest in Italian history, and one of the most studied."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Covenant (תנאי מגן בחוזה חוב)",
+  "Asset-light (מודל עסקי קל-נכסים)",
+  "Too big to fail (גדול מכדי להיכשל)",
   "Dry powder (אבקה יבשה)",
   "Flight to quality (בריחה לאיכות)",
   "Kick the tires (לבדוק את הצמיגים)",
@@ -278,10 +257,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Throwing the baby out with the bathwater (לשפוך את התינוק עם המים)",
   "Net interest margin (מרווח ריבית נקי)",
   "Race to the bottom (מירוץ לתחתית)",
-  "Skin in the game (עור במשחק)",
-  "Take rate (שיעור נטילה)",
-  "Move fast and break things (לנוע מהר ולשבור דברים)",
-  "The tail wagging the dog (הזנב מכשכש בכלב)"
+  "Skin in the game (עור במשחק)"
  ]
 }
 </input>
