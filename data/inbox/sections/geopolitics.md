@@ -18,45 +18,45 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-05T09:45:36+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#1",
      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
      "published": "2026-12-05T08:56:00+00:00",
      "summary": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#1",
      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
      "published": "2026-12-05T08:51:00+00:00",
      "summary": "Even without a livestream, military execution of Hasan for killing 13 people is a media event AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#2",
      "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
      "published": "2026-12-05T08:05:00+00:00",
      "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#3",
      "title": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title - AP News",
      "published": "2026-12-05T07:19:00+00:00",
      "summary": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#4",
      "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged - AP News",
      "published": "2026-12-05T06:42:00+00:00",
      "summary": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#5",
      "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
      "published": "2026-12-05T06:35:00+00:00",
      "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Monet died 100 years ago. His ‘Water Lilies’ still challenge the eye - AP News",
+     "published": "2026-12-05T06:04:27+00:00",
+     "summary": "Monet died 100 years ago. His ‘Water Lilies’ still challenge the eye AP News"
     },
     {
      "ref": "ap_world#7",
@@ -66,39 +66,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#8",
+     "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
+     "published": "2026-12-05T06:03:00+00:00",
+     "summary": "ICE officer shoots a man near a San Antonio strip mall AP News"
+    },
+    {
+     "ref": "ap_world#9",
      "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
      "published": "2026-12-05T05:00:00+00:00",
      "summary": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#10",
      "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term - AP News",
      "published": "2026-12-05T04:37:16+00:00",
      "summary": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#11",
      "title": "Trump renames California national forest after John Wayne days after airport removal - AP News",
      "published": "2026-12-05T04:29:00+00:00",
      "summary": "Trump renames California national forest after John Wayne days after airport removal AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#12",
      "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
      "published": "2026-12-05T04:02:00+00:00",
      "summary": "As winter arrives, flooding in Gaza increases health risks for families living in tents AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#13",
      "title": "Foreign executives’ concerns grow over China as US warns of risks - AP News",
      "published": "2026-12-05T04:00:00+00:00",
      "summary": "Foreign executives’ concerns grow over China as US warns of risks AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "Tiger Woods hits it where he was looking except with the putter and shoots 75 in the Bahamas - AP News",
-     "published": "2026-12-05T03:52:22+00:00",
-     "summary": "Tiger Woods hits it where he was looking except with the putter and shoots 75 in the Bahamas AP News"
     },
     {
      "ref": "ap_world#14",
