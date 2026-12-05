@@ -141,6 +141,84 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ?",
+     "published": "2026-12-05T09:15:53+00:00",
+     "summary": "פיצ'ר ההודעות המתוזמנות של וואטסאפ החל להגיע בשבוע האחרון למשתמשים, בשעה טובה. אבל מי מכם שמשתמש בטלגרם יודע שלאורך השנים WhatsApp \"שאלה\" הרבה יותר מפיצ'ר אחד בדרך, ולעיתים זה לקח לה לא מעט זמן. אז איגדנו בשבילכם כמה מהפיצ'רים השווים של טלגרם שהגיעו לוואטסאפ – וכמה זמן עבר עד שזה קרה. כמו הפער בין סמסונג […] The post עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ? appeared first on"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "ישראל רוצה להגיע לחלל, אבל הרגולציה תשאיר אותה על הקרקע",
+     "published": "2026-12-04T15:06:32+00:00",
+     "summary": "ישראל, מעצמת טכנולוגיה עולמית, היא אחת המדינות המפותחות היחידות שאין בהן חוק ייעודי לפעילות בחלל. תזכיר חוק החלל החיצון, התשפ\"ז-2027, שפרסם בשבוע שעבר משרד החדשנות, המדע והטכנולוגיה, אמור לשנות זאת. הכיוון המסתמן נכון, אבל כמה מההוראות בנוסח המוצע עלולות להשיג את התוצאה ההפוכה ולהכביד דווקא על התעשייה שהחוק נועד לשרת. העיקרון פשוט: כל \"פעילות חלל\" […] The post ישראל רוצה להגיע לחלל, אבל הרגולציה ת"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר",
+     "published": "2026-12-04T14:30:35+00:00",
+     "summary": "סטארטאפ הדיפנס-טק הישראלי Covenant נחשף רק בחודש ספטמבר האחרון עם גיוסים של רבע מיליארד דולר. עכשיו, הוא מודיע על השלמת סבב גיוס עצום בהיקף של 500 מיליון דולר. מערכות נשק במחיר נמוך המוצר המרכזי של החברה הוא Anthem, מערכת נשק לטווח ארוך שמסוגלת לשאת חימוש כבד. הרעיון של Covenant הוא לייצר את המערכת באלפי יחידות […] The post דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר app"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל",
+     "published": "2026-12-04T13:22:35+00:00",
+     "summary": "אחרי שהתפטר והוחזר לתפקידו בעקבות התערבות הנשיא דונלד טראמפ, מנכ\"ל אנבידיה ג'נסן הואנג התייצב בפני ועדת הבנקאות של הסנאט בנושא הברחת שבבי AI לסין. הואנג הודה לראשונה כי מחשבים עם שבבים של החברה כנראה מוברחים לסין איפשהו בשרשרת האספקה אצל לקוחות של לקוחות של לקוחות, והוסיף כי \"קשה לנו לעקוב\" אחרי השבבים לאחר ההתקנה. עם […] The post השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל appeared fir"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול",
+     "published": "2026-12-04T12:47:39+00:00",
+     "summary": "הרמקולים של המקבוק של קודי קולייר מושתקים. ובכל זאת, בסרטון שהעלה ל-X שומעים את המחשב מדבר, מנגן מנגינה ואפילו עושה ראפ. אז איך הוא עושה את זה? כשקליק הופך לקול כשאתם לוחצים על משטח המגע במקבוק שלכם, חיישני לחץ מזהים את הלחיצה ומנוע קטן מרעיד לרגע את הזכוכית עם מה שמכונה פידבק הפטי. זה מה […] The post אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "\"אל תהיו 'פרוקסי אנושי' שרק לוחץ אישור לסוכן\"",
+     "published": "2026-12-04T09:14:42+00:00",
+     "summary": "אם אתם מפתחים ומסתובבים מדי פעם ביוטיוב או בטוויץ', יש סיכוי לא רע שנתקלתם בדארקו מסארוש. היום הוא אמנם אחד האנשים שהכי מזוהים עם קהילת המפתחים של AWS, אבל המסלול שעשה הוא רחוק מלהיות שגרתי: הוא התחיל בכלל כמנהל רשתות במזרח אירופה, הצטרף ל-AWS לפני כעשור בתמיכה הטכנית בדבלין (\"להרים את הטלפון כשמפתחים תקועים\" כמו […] The post \"אל תהיו 'פרוקסי אנושי' שרק לוחץ אישור לסוכן\" appeared first on גיקטיים "
+    },
+    {
+     "ref": "geektime#6",
+     "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop",
+     "published": "2026-12-04T07:46:50+00:00",
+     "summary": "עבור מפתחי אינדי, Steam Next Fest הוא הזדמנות לשים דמו חינמי מול שחקנים, לקבל פידבק ולהיכנס ל-Wishlist שלהם עוד לפני ההשקה. אבל מי מהם שתכננו להיכנס לאירוע שתוכנן להתקיים בעוד כחודשיים יצטרכו לחכות, כי כל \"מפתח AI\" שהחליט ליצור משחק עם קלוד חנק את Steam. לא עומדים בעומס Valve, חברת האם של Steam, הודיעה שהיא […] The post חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop appeared first"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר",
+     "published": "2026-12-04T00:17:25+00:00",
+     "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-700 מיליון דולר לפני התאמות שוטפות וסגירת חובות ומזומנים. בעברית מדוברת, זה אומר שבנוסף לתג המחיר הזה, F5 תוסיף מענקי מניות כדי להשאיר את היזמים וחלק מהעובדים של Zenity אצלה. בנוסף, על פי ההערכות, כ-100 מיליון דולר שנשארו בקופה של זניטי מהגיוס הקודם, […] The post אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר appeared "
+    },
+    {
+     "ref": "geektime#8",
+     "title": "גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם",
+     "published": "2026-12-03T17:02:20+00:00",
+     "summary": "אנחנו נשבעים שלא יצרנו את התמונה הזאת ב-AI. ככה באמת עלה פבל דורוב לבמה אתמול (ד') בכנס בלוקצ'יין שנערך בדובאי, בכניסה שנראתה כמו יותר כמו זו של קרב ב-WWE מאשר לכנס בלוקצ'יין. אבל אם נזיז הצידה את הצורה שבה דורוב החליט להציג אתם, על הבמה הוא הכריז על כמה שדרוגים מעניינים לטלגרם. כל הערוצים בפיד […] The post גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם appeared first on גיק"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור?",
+     "published": "2026-12-03T15:55:41+00:00",
+     "summary": "כולנו מכירים מחפשי עבודה, מגייס או מגייסת ואולי אפילו חיפשתם בעצמכם עבודה לאחרונה. וגם אם לא, קראתם על זה איפשהו. תמיד שומעים את אותם הדברים, כמו: \"הגשתי מועמדות ולא חזרו אליי\", \"מועמדים עושים טעויות בריאיון\", \"עשיתם ככה? זה לא טוב\", וגם \"אם לא עשיתם ככה, זה גם לא טוב\". אז מה נכון? ואיך זה יכול […] The post 500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור? appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#10",
+     "title": "ענקית הדיפנס-טק Anduril פותחת משרדים בישראל",
+     "published": "2026-12-03T14:57:18+00:00",
+     "summary": "זה זמן מה שישנם דיווחים על כך שחברת הדיפנס-טק האמריקאית Anduril, שהוקמה על ידי ילד הפלא פאלמר לאקי (שהקים ומכר את Oculus למטא), רוצה נוכחות ישראלית. בעבר אף דווח כי לאקי נפגש עם ראש הממשלה נתניהו בצעד שנראה כמו שלב משמעותי לקראת הקמת נוכחות באזור. היום (ה') כבר קיבלנו לכך אישור רשמי. להכות שורשים בישראל […] The post ענקית הדיפנס-טק Anduril פותחת משרדים בישראל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#11",
+     "title": "הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל",
+     "published": "2026-12-03T14:19:53+00:00",
+     "summary": "מסע השופינג של אסף רפפורט ממשיך. אחרי שרכש בעשרות מיליוני שקלים את השליטה ב\"ישראל בידור\" ורכש את השליטה בערוץ רשת 13, עכשיו רפפורט מגדיל בשקל תשעים וביחד עם קבוצת המשקיעים שלו, הופך לבעלים החדש של רשת מקדונלדס, וזאת לאחר שהעסקה נחתמה באופן סופי ביממה האחרונה. מייסדי Wiz נכנסים לתחום הצ'יפס קבוצת הרכישה של רפפורט כוללת […] The post הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל app"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -148,25 +226,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Google Play Integrity locks out alternative operating systems",
      "published": "2026-12-05T06:44:19+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 227 # Comments: 65"
+     "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 248 # Comments: 75"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "published": "2026-12-05T01:56:13+00:00",
-     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 201 # Comments: 124"
+     "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 203 # Comments: 125"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "My OpenAI Dot made a discovery without me asking",
      "published": "2026-12-05T00:32:42+00:00",
-     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 609 # Comments: 285"
+     "summary": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 617 # Comments: 294"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
      "published": "2026-12-04T22:28:51+00:00",
-     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 270 # Comments: 105"
+     "summary": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys Comments URL: https://news.ycombinator.com/item?id=50767789 Points: 272 # Comments: 108"
     },
     {
      "ref": "hn_frontpage#4",
@@ -178,13 +256,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#5",
      "title": "I just heard from a reliable source that ECC P-256 was broken",
      "published": "2026-12-04T21:25:29+00:00",
-     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 442 # Comments: 192"
+     "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html Comments URL: https://news.ycombinator.com/item?id=50767100 Points: 445 # Comments: 192"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Our next chapter: Thunderbird Technologies Corporation",
      "published": "2026-12-04T18:12:51+00:00",
-     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 224 # Comments: 146"
+     "summary": "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 225 # Comments: 147"
     },
     {
      "ref": "hn_frontpage#7",
@@ -202,19 +280,19 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#9",
      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
      "published": "2026-12-04T17:56:12+00:00",
-     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 252 # Comments: 73"
+     "summary": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 253 # Comments: 72"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Into which trinitarian heresy hath ye fallen?",
      "published": "2026-12-04T17:48:54+00:00",
-     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 495 # Comments: 356"
+     "summary": "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 499 # Comments: 356"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "The spectrum between coding and vibe coding",
      "published": "2026-12-04T16:33:53+00:00",
-     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 203 # Comments: 115"
+     "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50763084 Points: 205 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#12",
@@ -226,13 +304,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#13",
      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
      "published": "2026-12-04T16:00:11+00:00",
-     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 901 # Comments: 619"
+     "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 906 # Comments: 620"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
      "published": "2026-12-04T15:44:29+00:00",
-     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 528 # Comments: 178"
+     "summary": "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 531 # Comments: 178"
     },
     {
      "ref": "hn_frontpage#15",
@@ -244,7 +322,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#16",
      "title": "Intellectual Debt After Generative AI",
      "published": "2026-12-04T07:24:44+00:00",
-     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 587 # Comments: 396"
+     "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 588 # Comments: 398"
     }
    ]
   },

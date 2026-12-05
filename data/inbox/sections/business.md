@@ -557,9 +557,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44020.0,
+   "last": 43658.5508,
    "prev_close": 45358.2891,
-   "change_pct": -2.95,
+   "change_pct": -3.75,
    "as_of": "2026-12-05"
   }
  },

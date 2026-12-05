@@ -18,21 +18,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
+     "published": "2026-12-05T10:17:00+00:00",
+     "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
      "published": "2026-12-05T08:56:00+00:00",
      "summary": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#2",
      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
      "published": "2026-12-05T08:51:00+00:00",
      "summary": "Even without a livestream, military execution of Hasan for killing 13 people is a media event AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
-     "published": "2026-12-05T08:05:00+00:00",
-     "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News"
     },
     {
      "ref": "ap_world#3",
@@ -66,9 +66,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#8",
-     "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
-     "published": "2026-12-05T06:03:00+00:00",
-     "summary": "ICE officer shoots a man near a San Antonio strip mall AP News"
+     "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
+     "published": "2026-12-05T05:56:00+00:00",
+     "summary": "Warren Buffett was buried in a small ceremony, his son tells the AP AP News"
     },
     {
      "ref": "ap_world#9",
@@ -174,27 +174,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "published": "2026-12-05T10:59:40+00:00",
+     "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
      "published": "2026-12-05T08:54:40+00:00",
      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "published": "2026-12-05T08:40:39+00:00",
      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
      "published": "2026-12-05T08:10:36+00:00",
      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
-    },
-    {
-     "ref": "bbc_world#3",
-     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "published": "2026-12-05T06:57:02+00:00",
-     "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
     },
     {
      "ref": "bbc_world#4",
@@ -444,129 +444,129 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#4",
+     "title": "How does the vote for Saxony-Anhalt state premier work? - Reuters",
+     "published": "2026-12-05T08:15:43+00:00",
+     "summary": "How does the vote for Saxony-Anhalt state premier work? Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt - Reuters",
      "published": "2026-12-05T08:09:43+00:00",
      "summary": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
      "published": "2026-12-05T07:52:43+00:00",
      "summary": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
      "published": "2026-12-05T07:49:54+00:00",
      "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
      "published": "2026-12-05T07:01:13+00:00",
      "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
      "published": "2026-12-05T06:35:13+00:00",
      "summary": "TSMC says it has not increased investment in Arizona factory Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
      "published": "2026-12-05T06:07:22+00:00",
      "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says - Reuters",
      "published": "2026-12-05T05:40:51+00:00",
      "summary": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
      "published": "2026-12-05T05:20:48+00:00",
      "summary": "Trump appoints Michael Waltz as White House press secretary Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Recount confirms Labour as winner in tightly contested NZ electorate - Reuters",
      "published": "2026-12-05T04:38:42+00:00",
      "summary": "Recount confirms Labour as winner in tightly contested NZ electorate Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "ICE agent shoots man in Texas, leaving him hospitalized - Reuters",
      "published": "2026-12-05T04:07:12+00:00",
      "summary": "ICE agent shoots man in Texas, leaving him hospitalized Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
      "published": "2026-12-05T03:28:23+00:00",
      "summary": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
      "published": "2026-12-05T02:38:00+00:00",
      "summary": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Trump touts US industrial revival at defense forum - Reuters",
      "published": "2026-12-05T02:19:43+00:00",
      "summary": "Trump touts US industrial revival at defense forum Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Takeaways from Nvidia CEO Huang's US House testimony - Reuters",
      "published": "2026-12-05T02:16:24+00:00",
      "summary": "Takeaways from Nvidia CEO Huang's US House testimony Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters",
      "published": "2026-12-05T01:26:33+00:00",
      "summary": "Trump signs orders renaming California forest, peak after John Wayne airport dispute Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
      "published": "2026-12-05T01:16:12+00:00",
      "summary": "US Supreme Court clears way for Fort Hood shooter's execution Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt - Reuters",
      "published": "2026-12-05T01:12:34+00:00",
      "summary": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered - Reuters",
      "published": "2026-12-05T00:42:41+00:00",
      "summary": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
      "published": "2026-12-05T00:09:20+00:00",
      "summary": "Iranian president says Iran is ready for dialogue with US Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
      "published": "2026-12-04T23:30:01+00:00",
      "summary": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
-     "published": "2026-12-04T23:14:26+00:00",
-     "summary": "US suffers surprise job losses in November, but labor market not unraveling Reuters"
     }
    ]
   }

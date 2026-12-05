@@ -17,8 +17,8 @@
   },
   "bbc_football#0": {
    "outlet": "BBC Sport — Football",
-   "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss"
+   "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#1": {
    "outlet": "BBC Sport — Football",
@@ -27,303 +27,118 @@
   },
   "bbc_football#2": {
    "outlet": "BBC Sport — Football",
-   "title": "Kilmarnock consider Bruce as next boss - gossip",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo?at_medium=RSS&at_campaign=rss"
+   "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#3": {
    "outlet": "BBC Sport — Football",
-   "title": "Toone's England comeback a show of character",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss"
+   "title": "Wales eyeing history again in World Cup bid",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#4": {
    "outlet": "BBC Sport — Football",
-   "title": "Toone's England comeback a show of character",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss"
+   "title": "Wales eyeing history again in World Cup bid",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#5": {
    "outlet": "BBC Sport — Football",
-   "title": "Who am I? Guess WSL star No 14",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss"
+   "title": "Kilmarnock consider Bruce as next boss - gossip",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#6": {
+   "outlet": "BBC Sport — Football",
+   "title": "Toone's England comeback a show of character",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss"
+  },
+  "bbc_football#7": {
+   "outlet": "BBC Sport — Football",
+   "title": "Toone's England comeback a show of character",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss"
+  },
+  "bbc_football#8": {
    "outlet": "BBC Sport — Football",
    "title": "Who am I? Guess WSL star No 14",
    "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#7": {
+  "bbc_football#9": {
+   "outlet": "BBC Sport — Football",
+   "title": "Who am I? Guess WSL star No 14",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss"
+  },
+  "bbc_football#10": {
    "outlet": "BBC Sport — Football",
    "title": "Man-management is harder without full control of your club - Pulis",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#8": {
+  "bbc_football#11": {
    "outlet": "BBC Sport — Football",
    "title": "Who am I? Plus today's other quizzes",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#9": {
+  "bbc_football#12": {
    "outlet": "BBC Sport — Football",
    "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#10": {
+  "bbc_football#13": {
    "outlet": "BBC Sport — Football",
    "title": "'I drove 4,000 miles to every club that signed me in football game'",
    "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#11": {
+  "bbc_football#14": {
    "outlet": "BBC Sport — Football",
    "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
    "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#12": {
+  "bbc_football#15": {
    "outlet": "BBC Sport — Football",
    "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
    "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#13": {
+  "bbc_football#16": {
    "outlet": "BBC Sport — Football",
    "title": "European giants eye Donnarumma - Saturday's gossip",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#14": {
+  "bbc_football#17": {
    "outlet": "BBC Sport — Football",
    "title": "Saudi official Alalshikh to revive interest in Derby takeover",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#15": {
+  "bbc_football#18": {
    "outlet": "BBC Sport — Football",
    "title": "Livingston come from behind to beat Raith Rovers",
    "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#16": {
+  "bbc_football#19": {
    "outlet": "BBC Sport — Football",
    "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
    "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#17": {
+  "bbc_football#20": {
    "outlet": "BBC Sport — Football",
    "title": "Bristol Rovers appoint Evatt as boss",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#18": {
+  "bbc_football#21": {
    "outlet": "BBC Sport — Football",
    "title": "Fans will start to trust me when Man Utd win games - Pochettino",
    "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_football#19": {
-   "outlet": "BBC Sport — Football",
-   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss"
-  },
-  "bbc_football#20": {
-   "outlet": "BBC Sport — Football",
-   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss"
-  },
-  "bbc_football#21": {
-   "outlet": "BBC Sport — Football",
-   "title": "No Italian scorer in Serie A - a quirk or a warning?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss"
-  },
   "bbc_football#22": {
    "outlet": "BBC Sport — Football",
-   "title": "Wales ready to deliver in World Cup play-off",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss"
+   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#23": {
    "outlet": "BBC Sport — Football",
-   "title": "Wales ready to deliver in World Cup play-off",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss"
+   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss"
   },
   "bbc_football#24": {
    "outlet": "BBC Sport — Football",
-   "title": "'No plans' to loan out teenager Dowman - Arteta",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss"
-  },
-  "espn_nba#0": {
-   "outlet": "ESPN NBA",
-   "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
-   "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win"
-  },
-  "espn_nba#1": {
-   "outlet": "ESPN NBA",
-   "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-   "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals"
-  },
-  "espn_nba#2": {
-   "outlet": "ESPN NBA",
-   "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
-   "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie"
-  },
-  "espn_nba#3": {
-   "outlet": "ESPN NBA",
-   "title": "Curry back at Warriors practice; nears return from oblique injury",
-   "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
-  },
-  "espn_nba#4": {
-   "outlet": "ESPN NBA",
-   "title": "Dort injures shoulder in Hawks' NBA Cup quarterfinal win",
-   "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion"
-  },
-  "espn_nba#5": {
-   "outlet": "ESPN NBA",
-   "title": "Pistons' Cunningham out for NBA Cup game vs. Celtics",
-   "url": "https://www.espn.com/nba/story/_/id/50687378/pistons-cade-cunningham-nba-cup-game-vs-celtics"
-  },
-  "espn_nba#6": {
-   "outlet": "ESPN NBA",
-   "title": "76ers' Embiid: Injury-plagued seasons tested his love for basketball",
-   "url": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball"
-  },
-  "espn_nba#7": {
-   "outlet": "ESPN NBA",
-   "title": "Pacers G Jackson out 10-12 weeks with foot fracture",
-   "url": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture"
-  },
-  "espn_nba#8": {
-   "outlet": "ESPN NBA",
-   "title": "🏀 New 2027 mock draft: Predicting all 60 picks",
-   "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-  },
-  "espn_nba#9": {
-   "outlet": "ESPN NBA",
-   "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
-   "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen"
-  },
-  "espn_nba#10": {
-   "outlet": "ESPN NBA",
-   "title": "'This is his team': Why a team of champions and MVPs defers to Tyrese Maxey",
-   "url": "https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey"
-  },
-  "espn_nba#11": {
-   "outlet": "ESPN NBA",
-   "title": "Inside the Sacramento Kings' mess of their own creation",
-   "url": "https://www.espn.com/nba/story/_/id/50679190/inside-kings-doug-christie-fired-vivek"
-  },
-  "espn_nba#12": {
-   "outlet": "ESPN NBA",
-   "title": "NBA coaching carousel: What's next for the Kings and Wizards?",
-   "url": "https://www.espn.com/nba/story/_/id/50677209/coaching-firings-hirings-next-steps"
-  },
-  "espn_nba#13": {
-   "outlet": "ESPN NBA",
-   "title": "NBA pays tribute to Hinkle Fieldhouse with 2026 Cup final court design",
-   "url": "https://www.espn.com/nba/story/_/id/50678928/nba-cup-final-2026-court"
-  },
-  "espn_nba#14": {
-   "outlet": "ESPN NBA",
-   "title": "How Jingle Ball could impact the NBA Cup semifinal schedule",
-   "url": "https://www.espn.com/nba/story/_/id/50679407/detroit-pistons-jingle-ball-nba-cup"
-  },
-  "espn_nba#15": {
-   "outlet": "ESPN NBA",
-   "title": "McDaniels, Dosunmu have been two of fantasy's best, but how long will it last?",
-   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50679084/fantasy-basketball-timberwolves-mcdaniels-dosunmu-trade"
-  },
-  "espn_nba#16": {
-   "outlet": "ESPN NBA",
-   "title": "Why Dejounte Murray benefits in the Pelicans-Suns trade",
-   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676068/fantasy-basketball-trade-jalen-green-dejounte-murray"
-  },
-  "espn_nba#17": {
-   "outlet": "ESPN NBA",
-   "title": "Five NBA blockbusters that shouldn't wait for February",
-   "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid"
-  },
-  "espn_nba#18": {
-   "outlet": "ESPN NBA",
-   "title": "Grading the Murray-Green trade: Why the Pelicans get a C",
-   "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams"
-  },
-  "espn_soccer#0": {
-   "outlet": "ESPN FC",
-   "title": "Emma Hayes says developing USWNT ready to rebound after Jamaica shock",
-   "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock"
-  },
-  "espn_soccer#1": {
-   "outlet": "ESPN FC",
-   "title": "USL team Oakland Roots ceases operations, won't compete in 2027 season",
-   "url": "https://www.espn.com/soccer/story/_/id/50686680/usl-oakland-roots-cease-operations"
-  },
-  "espn_soccer#2": {
-   "outlet": "ESPN FC",
-   "title": "Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark",
-   "url": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals"
-  },
-  "espn_soccer#3": {
-   "outlet": "ESPN FC",
-   "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-   "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around"
-  },
-  "espn_soccer#4": {
-   "outlet": "ESPN FC",
-   "title": "Third-choice keeper Ulreich's heroics send depleted Bayern top of Bundesliga",
-   "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga"
-  },
-  "espn_soccer#5": {
-   "outlet": "ESPN FC",
-   "title": "LAFC names Wilfried Nancy manager after MLS playoffs exit",
-   "url": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager"
-  },
-  "espn_soccer#6": {
-   "outlet": "ESPN FC",
-   "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
-   "url": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos"
-  },
-  "espn_soccer#7": {
-   "outlet": "ESPN FC",
-   "title": "Senegal formally protest Morocco's wins at awards ceremony",
-   "url": "https://www.espn.com/soccer/story/_/id/50685604/senegal-formally-protest-morocco-wins-awards-ceremony"
-  },
-  "espn_soccer#8": {
-   "outlet": "ESPN FC",
-   "title": "🤔Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby",
-   "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby"
-  },
-  "espn_soccer#9": {
-   "outlet": "ESPN FC",
-   "title": "Man United's January transfer targets assessed: Who could help avoid relegation?",
-   "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january"
-  },
-  "espn_soccer#10": {
-   "outlet": "ESPN FC",
-   "title": "Pochettino's Manchester United nightmare is only getting worse",
-   "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league"
-  },
-  "espn_soccer#11": {
-   "outlet": "ESPN FC",
-   "title": "MLS conference semifinals predictions: Who will make the playoffs' final four?",
-   "url": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions"
-  },
-  "espn_soccer#12": {
-   "outlet": "ESPN FC",
-   "title": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open",
-   "url": "https://www.espn.com/soccer/story/_/id/50676187/mls-round-1-nashville-inter-miami"
-  },
-  "espn_soccer#13": {
-   "outlet": "ESPN FC",
-   "title": "Transfer rumors: Premier League trio line up for Paz",
-   "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz"
-  },
-  "espn_soccer#14": {
-   "outlet": "ESPN FC",
-   "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-   "url": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis"
-  },
-  "espn_soccer#15": {
-   "outlet": "ESPN FC",
-   "title": "From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford?",
-   "url": "https://www.espn.com/soccer/story/_/id/50675444/wimborne-town-fa-cup-bradford-man-united"
-  },
-  "espn_soccer#16": {
-   "outlet": "ESPN FC",
-   "title": "Were Liverpool right to pick Iraola over Alonso? A win over Chelsea would confirm it",
-   "url": "https://www.espn.com/soccer/story/_/id/50664323/liverpool-manager-chelsea-andoni-iraola-xabi-alonso"
-  },
-  "espn_soccer#17": {
-   "outlet": "ESPN FC",
-   "title": "Every Premier League team ranked by how much they run: Does it predict the best teams?",
-   "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked"
+   "title": "No Italian scorer in Serie A - a quirk or a warning?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss"
   },
   "gnews_inter_miami#0": {
    "outlet": "Google News — Inter Miami",
@@ -342,113 +157,113 @@
   },
   "gnews_inter_miami#3": {
    "outlet": "Google News — Inter Miami",
+   "title": "Mascherano in talks to coach Tigre in Argentina, per Fabián Godoy - 懂球帝",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92UHRaVmlVU3FIdWFseGlNNmtJdGNWOVdLeURsbkNtUTllZG1YaFZDdEo3U2k2QTF1czJ6NVhHZDZVbnp5cy1lZ0lGS2FscXc?oc=5"
+  },
+  "gnews_inter_miami#4": {
+   "outlet": "Google News — Inter Miami",
    "title": "Neymar Reportedly Set to Renew With Santos, Ending Hopes of Reuniting With Lionel Messi at Inter Miami - Pasión Fútbol",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUjBpVVdEeEc2RVVMTDl0Q2NhS0Via09rVGpTLUNCdi1UblJIV25GQlh5QzRmdVo4N3MxeE5teTJNY2hSUHNPWE96aWViVC1UTnhsWnNIZHJ4ZW50SGN1SGYxVFE1SlQ4dHRDMXBIbkdCc3dSdXFMR21tbk84VXNWVVdPWTZiT1pfRTQ1c1pLZDcySDZaMEJWUy0yeE92SDU2azVKM19xT1dNY0JPRmlfSHhUcWpHS2JaV1ZrSVlYcVRCRjBidmd4NjdBXzFoYUxBRXJKemJ2TFBVdjhQczhvR1dTT3p5VHh2Z2dISVZR0gHuAUFVX3lxTFBSMGlVV0R4RzZFVUxMOXRDY2FLRWJrT2tUalMtQ0J2LVRuUkhXbkZCWHlDNGZ1Wjg3czF4Tm15Mk1jaFJQc09YT3ppZWJULVROeGxac0hkcnhlbnRIY3VIZjFUUTVKVDh0dEMxcEhuR0Jzd1J1cUxHbW1uTzhVc1ZVV09ZNmJPWl9FNDVzWktkNzJINlowQlZTLTJ4T3ZINTZrNUozX3FPV01jQk9GaV9IeFRxakdLYlpXVmtJWVhxVEJGMGJ2Z3g2N0FfMWhhTEFFckp6YnZMUFV2OFBzOG9HV1NPenlUeHZnZ0hJVlE?oc=5"
   },
-  "gnews_inter_miami#4": {
+  "gnews_inter_miami#5": {
    "outlet": "Google News — Inter Miami",
    "title": "Watch MLS Cup Final Live: Streaming, TV Channel & Start Time - FOX One",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81ZzFFdVJKVk44QXIxODdudWhMY2xjcXp3a1otOVl1Ty1Dei1jWDdYb0U0czR2aVozOXAzZzROUzY0WDlmdWRxcEotUWtXdEFudlFObWR1MGxRb2RFNkZwd3lwY29vMnh3aTl4RDhuMkZJbUNJSE1hQQ?oc=5"
   },
-  "gnews_inter_miami#5": {
+  "gnews_inter_miami#6": {
    "outlet": "Google News — Inter Miami",
    "title": "Five Things Inter Miami Must Do to Salvage Lionel Messi’s Final Years - Hooligan Soccer",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1NGb0lBQTI1SHkzQjlzVTZSODNNb0tzQWhWbzBOdEVlTENfQUNHOF8zQmx2M1JXRVVaek02SzdGclhQM29Lb2VDaE1ldHJsaDBzdEZwS1p6Qy1JZHk5MFZza204ZElZZHV2TVZJZ0JKR20tejdzdlJsSnZ4b3dVRTIxazdCVVUwOGdYSUtGaXJNZktZaHFkLWlxVTluUQ?oc=5"
   },
-  "gnews_inter_miami#6": {
+  "gnews_inter_miami#7": {
    "outlet": "Google News — Inter Miami",
    "title": "Nashville SC joins Southeast Division in MLS’ new 2027-28 format - WZTV",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajBpNGwwT3RhWXQ3aFp6QzlqSTJiZFRid1VJLTdJbDBkZTlfTjE2cVYyUzNaQ0Ixdl9NYV9yWVpGTUhtUVpyb3NkVGwwVUQtVTVONVZmOHVPMTd1ZTkzYmlMSmE4d1dOWmk3X3o4V2lzSmNwSEZXbDl3MjBfOFZRR0hIN1ctSGNxQ1AyNmI0NVVDTHdWNkd0aVM4RC1ydHI5d0JJTUN2SQ?oc=5"
   },
-  "gnews_inter_miami#7": {
+  "gnews_inter_miami#8": {
    "outlet": "Google News — Inter Miami",
    "title": "Cristiano Ronaldo hits 988 goals and 1,000 mark is closer with Lionel Messi way behind - Bolavip US",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2hMTFdWclFRSnBqd2NWRXg0WXpYUVRTQmF1Yk02TWQySzNtSU0wVnZVSGs4dFlFQ19lcWg4QTFUY2ZPMGRJYjljS1lGVmZQVVpaRmNYekNZZlJDdlB3YnViRmJ2UElMNFc2UFB2RVNLazR6WFhaLUx0ejhxLTVFUWxueUZIdjcyQWZoTEJtb0czUUpQa1Jmek56MVJHaTA3M21WbmZySDlXODVvRmx2UDhoY1dTQkZSejZJ0gG7AUFVX3lxTE9XaExMV1ZyUVFKcGp3Y1ZFeDRZelhRVFNCYXViTTZNZDJLM21JTTBWdlVIazh0WUVDX2VxaDhBMVRjZk8wZEliOWNLWUZWZlBVWlpGY1h6Q1lmUkN2UHdidWJGYnZQSUw0VzZQUHZFU0trNHpYWFotTHR6OHEtNUVRbG55Rkh2NzJBZmhMQm1vRzNRSlBrUmZ6TnoxUkdpMDczbVZuZnJIOVc4NW9GbHZQOGhjV1NCRlJ6Nkk?oc=5"
   },
-  "gnews_inter_miami#8": {
+  "gnews_inter_miami#9": {
    "outlet": "Google News — Inter Miami",
    "title": "Lionel Messi’s Inter Miami reportedly reopen talks over Matias Galarza’s situation in surprising twist - World Soccer Talk",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT0JuTENOSlNuQmw1dFhpMzZvMHZlUWFZb2NaZ0xBbE5TWjltVzQ0NVcwME9aaUwwMFFJS0Z0MTRxTUZQUTRncWdiODJ5ME15N09FUEktZXEzYUtNYVlYcW9ZbDRzUkFMMzQ0aTJLWUtRQ2N4M2JKa1JwcFk5THZMTHJmcGpaWnRMQXV3clJsdmlkalQ2UndrZzlrN2E5NUhjM21pekYzS2xOLVItY2NCLW8xOUllSEpoQ3NSSjh1ZWlXcl9zbXdkLS1XaEdSWW_SAdMBQVVfeXFMT2RpT20xYTM2WjdfZE15NWxhQlU5NWtrUUM5N04xNnZkTlF0NFR0X0tyVUJRUUhnOTFubm0weHU4RW1qUENLMEFnYnVueHRDWW85X1Q2TGdfQW1CRHJyMTJDSGs0YmVLTks1QlVrUU5HWUdWMEt4LXFZbEtwZnNNYk9ONEZMTmNVSDlMRHhKaHV0Q3lYRFVqZ3Zacm5JbjlTMnp4YmZkZndSZjE3ZzQ3Q1podGpiaVZNaVJnT0hlaXRwSHhFSkIyUElMUXBuM0U2RlJ0MA?oc=5"
   },
-  "gnews_inter_miami#9": {
+  "gnews_inter_miami#10": {
    "outlet": "Google News — Inter Miami",
    "title": "Report: NWSL eyes Atlanta's NFL stadium for '27 title game - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdVZmSkZTbmpKNFZ4U2hfV3lOdWMtZVZSSGFVdXFqZDZWaDEtTWxxanFRc3BVM2JSM01LYjJQVW5ud3VheDdFUnNDR0lOZEtrc2pLaWR3a3N0VDZhRE9kRVd1VVBub2hNNE9CTUhhc3lkUVB2NDRrRGFJbjAxRTdJYlJOdFVLQUFleGctaEt1WEh4bFlwOXlPSGxzSUpPLWJUczJYX0h6MG80Zw?oc=5"
   },
-  "gnews_inter_miami#10": {
+  "gnews_inter_miami#11": {
+   "outlet": "Google News — Inter Miami",
+   "title": "Aperçu Inter Miami vs DC United, MLS Journée 4 - BeSoccer Livescore",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmMF9Bb1ZMNHRaOHY4ckIzOUF5dzdvcE0ybHRwc0xROFBQR0wzNC1DNkJDSG1lR3V0M2o3T3JSVmwwbEtOZ0daQXpIbllGc2M2bHFwZ3JrX1M1aU1hWlYwOXlkNDQxUjhoajZ3akFBLXREY1U?oc=5"
+  },
+  "gnews_inter_miami#12": {
    "outlet": "Google News — Inter Miami",
    "title": "LAFC hires former Columbus Crew coach Wilfried Nancy after early playoff exit - Los Angeles Times",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVdIWTlucDZhWHpjWEtUdG5iRUJDTjdJeDktR0pkRUM2NXIwb1daVTJiN1FXeUp0ZEZvcFN1QjdrMG1GR1diLWFUNlBZRHRmOFliQWFfckpEQjhCdEV6TDEybW1xTzVuT2x3MG9oU2NFM2FqaWQ4aW0xRzJYZmh0SlBwX3p3bGlWSEtmR3lSVGM2S1ozQ2M5NEFqRFdFd1k3cUE?oc=5"
   },
-  "gnews_inter_miami#11": {
+  "gnews_inter_miami#13": {
    "outlet": "Google News — Inter Miami",
    "title": "Lionel Messi could be playing in Texas thanks to a change in the MLS format - https://latination.com/",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2wwekwtUjJfMTBhVU5ZcGE3NmlFeVhSYk9IaHMtUllNVEdQdlVoUFVEMllNWUx0MkhlVGlkZTNqRHJTMTJOUWJiMDVlck1WcHY1ejdtQ2ZHbk95SWlRdmowZlpoWTRKRl82V0lSd29BaE9FUGZ3SmpVRmY4Ql9WNHlkZFlTSUU?oc=5"
   },
-  "gnews_inter_miami#12": {
+  "gnews_inter_miami#14": {
    "outlet": "Google News — Inter Miami",
    "title": "Inter Miami, Messi hope 2026 was just a blip. Will circumstances around the club allow for that? - The New York Times",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHNqM1owbHVKWFNjN0JLQkhUNWxHSDRwX1hnOTJ3VVZzZ0hxRUFqUVhwQ0tMdmV0R2NLMkJ4U3dRUFhfTmtiWDMzMFhBX1RMaGZrTzNCQzdXYXRIT2oxbldRcUlnU0F5dXFRXzM3ZVg4Z2xtR1RXdndjd2tZWVhvX200RmdRTzhISU5CS1g2NWdLXzk0?oc=5"
   },
-  "gnews_inter_miami#13": {
+  "gnews_inter_miami#15": {
    "outlet": "Google News — Inter Miami",
    "title": "Messi tops MLS 2026 salary list at $28.33m, ahead of Lewandowski and Griezmann - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hTmhlZ3BBcHFLS3JURFZMS1BZeGtKRXlvZUhKX1d5TTlWaWV4ajlwNkYxcHdiUGk4di1lQkpwWFVwbGNMMGs3ZUNtR3Jiamc?oc=5"
   },
-  "gnews_inter_miami#14": {
+  "gnews_inter_miami#16": {
    "outlet": "Google News — Inter Miami",
    "title": "Crew face Revolution after eliminating Messi and Inter Miami - CBS Sports",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlNzMDE0OW41clZlN2pWSGg3d1FWT0JaZkZYNW0waV9HN1FnRUZ0NlpQQVBUQ0ttZVo4YzdQUHhsZEQzU3lOQTdLT0g3a055M3JZcl9jajA5X0w2YTMwaS0tNXBTYXVFMFZPUU1Na1lldWFWcXp0cTF3b0ZQWmR5eXEtaFZqQjcwazBuYlg3X04ta0lyYjFzOEx1bXctdjVM?oc=5"
   },
-  "gnews_inter_miami#15": {
+  "gnews_inter_miami#17": {
    "outlet": "Google News — Inter Miami",
    "title": "Antonela Roccuzzo posts video of Thiago Messi, now 14, in Inter Miami academy - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41VDB5d3ZILW5YX0JTZTRvNGVWSWJhZ1ZGOUVtZWtQQmYtWmdDTGp3SG95eGZfU3lrRE44ek5ESUZ6b0VIM2NsY3RzNUtyMDg?oc=5"
   },
-  "gnews_inter_miami#16": {
+  "gnews_inter_miami#18": {
    "outlet": "Google News — Inter Miami",
    "title": "Antonela Roccuzzo shares Thiago Messi growth video as 14-year-old trains at Inter Miami - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XX3VHaXBkMXFJM3dMQ200TWFNckk0SjU5TFJYUVNkUEhpenpucW90NDB2aGdON3BiNHloVk9LSmd4Y19MOHo2X3doUHVOeTA?oc=5"
   },
-  "gnews_inter_miami#17": {
+  "gnews_inter_miami#19": {
    "outlet": "Google News — Inter Miami",
    "title": "Messi's Inter Miami need rebuild after Columbus Crew playoff exit, contract runs to 2028 - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUVhmbXQyNWwwMnQ1YjJkTW1BZW5yUFNGbFNsaml4OHhaa0F5UVBLeTFGWFQzYlE3UWFTeGUwU3VXS01VQWFvVDh2ZDJ5Uk0?oc=5"
   },
-  "gnews_inter_miami#18": {
+  "gnews_inter_miami#20": {
    "outlet": "Google News — Inter Miami",
    "title": "2027 CONCACAF Champions Cup draw set for December 21 in Miami - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DU1VRRXR2d3NubDllVkJvWUkwSjNMRGNvV3Bub2VxbFBPdzBLREtoZGRNTm1oUFZmel80RVBBSmNiSHpiaTdJRW5kTEV3SGM?oc=5"
   },
-  "gnews_inter_miami#19": {
+  "gnews_inter_miami#21": {
    "outlet": "Google News — Inter Miami",
    "title": "Messi named to 2026 MLS Best XI for third straight year after 26-goal Golden Boot - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VY3N0SUZ6QWpEdmJEcFVKSW1HNEUxbjJqOWhCS1hTZDBTdXJTd050U0dPQnJyZEtSUzBnZlVaZGxvZW96Z3VFaDlEWTV1eVE?oc=5"
   },
-  "gnews_inter_miami#20": {
+  "gnews_inter_miami#22": {
    "outlet": "Google News — Inter Miami",
    "title": "Lionel Messi earns twice more than Son Heung-min at MLS - VnExpress International",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlNnank3VkZpS1U4WkZLTE9IZjAtY3dLdno0T1NrU0hmN290cTA5djVzaTZYcHc5bGVteUEtWW5pZE42Zlp2Z3JGem90U2FmSHpIWEZsSzlXWjdHYlRUeWJ1NnpWQ1Zmc2haZ0VzbHVaSnJKWk51RzVVZVFJNXVScE1TLThXSlRfcHpIcjB3UWRRNXZURGRJNE80ZkUwdFpMdlBTWVZQZDhvZ1V1RGFsVVd5RQ?oc=5"
   },
-  "gnews_inter_miami#21": {
+  "gnews_inter_miami#23": {
    "outlet": "Google News — Inter Miami",
    "title": "The Numbers Game: Columbus out to maintain giant-killing playoff run against New England - beIN SPORTS",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdkxYYXZXRmIybXF3dnFwY3VjbDF0eVRvNHR0YTNGekx0TlRMOEtvdXJvLWRpUkxtOFVCNldOVXBtbDJ0VzNUX2h5VGJPSTBfT0VoeGtBM1dQamM2ZmpyWHRQTnFiM21wb0l0Z1kwdkdZQ1N2VW9SeVlBemhkazd5NXFYVzkxVnduWjVqMHJGVmkxazFyWEd5eXpFQkxFdGZ2Y1Z2aTRCUmVSQ05UdVRXYVRTUVFxaDdPQ1Z4Z19IcC1YalVEQS1XVWk5STN0a2xOYkhTdHF0bnlQNWk2amt6anRWdlNZaWpU?oc=5"
   },
-  "gnews_inter_miami#22": {
+  "gnews_inter_miami#24": {
    "outlet": "Google News — Inter Miami",
    "title": "Thiago Messi stars in Inter Miami Academy mate video as Boca Juniors badge on thermos draws attention - 懂球帝",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZnVMUGtTVno1OUJyVmZZRDB4M3o4bWg5dUJ1VmlUdGdHT1Q2TFhSSFBiZ0NITmh5THlFcmltUk94Y3pyNGwyRDhxa0dnbFU?oc=5"
-  },
-  "gnews_inter_miami#23": {
-   "outlet": "Google News — Inter Miami",
-   "title": "Beyond Messi, what is Inter Miami’s plan? Plus: INEOS’ ‘catastrophic’ Swiss club - The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU19DNUJYaDRRY3BhckRoSUVaVWgxYUFTRlJETkJObThfSVpHWGJxSnZRNE5FdWtFMVZUSUxYMHhENWFDQXgySkdlZXJSWHI0cUYzMlBxWXdUTmFHZXJUYTdyOVU2aDQ4djBXdEV1RUR4a3VqMUxscmNQY3AtTzg4aVdn?oc=5"
-  },
-  "gnews_inter_miami#24": {
-   "outlet": "Google News — Inter Miami",
-   "title": "Baltimore soccer stadium plans uncertain as D.C. United looks elsewhere - Baltimore Sun",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNElac0FfRDE5RFNHZ2ZDOW5PZ0xmSGplbWNRenNBN0lZUWF5N2ZqYkhiaF9hNEJlaEYyOGRDWXV0c2k1S1A3SkY0N01YcGRnbzNjek5BdUhpYXQxeE5CQ0Iwa282aHZNWHBHREktaFpabDluWW5OZHlDZ25TTW5ZU3FDeUVlZXZWbGxkZ25acHJvSVliejZZVXY5Yw?oc=5"
   },
   "gnews_israeli_nba#0": {
    "outlet": "Google News — Deni Avdija / Ben Saraf",
@@ -579,18 +394,18 @@
  "geopolitics": {
   "ap_world#0": {
    "outlet": "AP — World (via Google News)",
-   "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5"
+   "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
   },
   "ap_world#1": {
    "outlet": "AP — World (via Google News)",
-   "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5"
+   "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5"
   },
   "ap_world#2": {
    "outlet": "AP — World (via Google News)",
-   "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5"
+   "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5"
   },
   "ap_world#3": {
    "outlet": "AP — World (via Google News)",
@@ -619,8 +434,8 @@
   },
   "ap_world#8": {
    "outlet": "AP — World (via Google News)",
-   "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWxmNkJkTkpHRlY3Y0pIUXp4ZHVsYzJFdnprSE16WHlfQjlxVnNCQi1hVEJMWF92UEUzbWJhZEtSaXRKMGhGN1hRVV9oejBsYmlxbGs0czlPaEIwRF8tclZPbHAyMGRKYVdFQ0dHUGg0aG9Da1NxcFZobTlpbkdsN2ktTktsd0VaakhfSQ?oc=5"
+   "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5"
   },
   "ap_world#9": {
    "outlet": "AP — World (via Google News)",
@@ -704,23 +519,23 @@
   },
   "bbc_world#0": {
    "outlet": "BBC News — World",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+  },
+  "bbc_world#1": {
+   "outlet": "BBC News — World",
    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
    "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_world#1": {
+  "bbc_world#2": {
    "outlet": "BBC News — World",
    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
   },
-  "bbc_world#2": {
+  "bbc_world#3": {
    "outlet": "BBC News — World",
    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-  },
-  "bbc_world#3": {
-   "outlet": "BBC News — World",
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
   },
   "bbc_world#4": {
    "outlet": "BBC News — World",
@@ -914,235 +729,235 @@
   },
   "reuters_world#4": {
    "outlet": "Reuters — World (via Google News)",
+   "title": "How does the vote for Saxony-Anhalt state premier work? - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWdyeWoxdGZTb2dQbEJ3TEtWU1dhTEVwOFluS3lMNURzVjFsTDl4cEkyZGJ3OHNxVE5EbkNDeGZtd3paOFBtdjZabFEzWWllajd1NXJBZ2RqVFd2aklNZlVKc1JYejEyYnIzZUwwYllaQ2N0TG1FRS1YaG9kSTRmUmpkRjB3blcweC1hd0MtLWhpZw?oc=5"
+  },
+  "reuters_world#5": {
+   "outlet": "Reuters — World (via Google News)",
    "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGFlMi1NZGg3Z182NTJISnloRTRSdHd2Rl84RzdJaUlEdGhpaXN3VWRPRHJFaDEzeVlCWHJOODJUMlBKWVN0aDVsSm1USjNfeTgwNEk0N2plRUFOTWdXbVJkRzVKNVNDU0NIUGZSRUpnekxrQUxTOU05UHJDaDQ4M2Q3ZEM5SlBGVGhPd3VkX1NhX3YtUVE5QkNZTWJlVkJCLWVkQklqZFFqODRyNHJNNDVLcw?oc=5"
   },
-  "reuters_world#5": {
+  "reuters_world#6": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5"
   },
-  "reuters_world#6": {
+  "reuters_world#7": {
    "outlet": "Reuters — World (via Google News)",
    "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
   },
-  "reuters_world#7": {
+  "reuters_world#8": {
    "outlet": "Reuters — World (via Google News)",
    "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5"
   },
-  "reuters_world#8": {
+  "reuters_world#9": {
    "outlet": "Reuters — World (via Google News)",
    "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5"
   },
-  "reuters_world#9": {
+  "reuters_world#10": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5"
   },
-  "reuters_world#10": {
+  "reuters_world#11": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenB2MDVzUm9XTC1sanlwRzBhekRVcU9oSWRtdEVnRndBc21yUkppZmtBREZUWWdZemp6aGhaNjF6a3pZbW02ZUsxQ2I2UHRnQl9iblRNdm44c1d6a3phRFZncWltczlwdFRXNUVZU3NLZkNWTGVvUEs2YV83RDY4bVdCcjZDZ2x1a3d2TDZaQ1JaUFA3TlNZZHl5STRVSG1uV1NQcERMV1ZGbG5CeU1UWXUtNENVQQ?oc=5"
   },
-  "reuters_world#11": {
+  "reuters_world#12": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5"
   },
-  "reuters_world#12": {
+  "reuters_world#13": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Recount confirms Labour as winner in tightly contested NZ electorate - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMncwN1NSay1xOVNQeDNTVnZMQldHazBCRU9LMmFXVGtWckJRS1VaTkVxMWNwSHJSLTZGVFg0LXI5VElqVG5kY243b0ttanZUUEpSWkpIcUpfWjRZcjVrQXd4dExBUXdhTGpmU2w4NG9LQU9vRlhLemxDWG9PR2tnNzNuNlhGOXVBVWxtOEs1OFBaSFdKVE1ydUxvbmdaeFRVWTROclhiX0Y1MF9HUGN3bmJIc2NQSXdV?oc=5"
   },
-  "reuters_world#13": {
+  "reuters_world#14": {
    "outlet": "Reuters — World (via Google News)",
    "title": "ICE agent shoots man in Texas, leaving him hospitalized - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmw1aG43NmNlSmsza0NWa1ZlMFBzcjhoTGx2ci1VQ25SNG1HY1lUTU5CY2xFYTN0aXBVdVgyeWx2S2tlN3QwRTRab3J3OHpzaDBaZ3duWDhRTjBqWDZfUjhBMDZEUmR2RUtlektJakxVQmd5YW5wU24xYjlUbGlnd19HU2ZQQjRmeF80UVhYT1J5YWhKV01aMldvMjY?oc=5"
   },
-  "reuters_world#14": {
+  "reuters_world#15": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5"
   },
-  "reuters_world#15": {
+  "reuters_world#16": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5"
   },
-  "reuters_world#16": {
+  "reuters_world#17": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Trump touts US industrial revival at defense forum - Reuters",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5"
   },
-  "reuters_world#17": {
+  "reuters_world#18": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Takeaways from Nvidia CEO Huang's US House testimony - Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlY4cDloNEtnc2Y2WElGbnhndDhCSHlOZV9Gb3dSRU50SjFUcG1LdGdRdWJFSVVKemNzMThyRU1qcmcwZGJqM3dfOVJLRjJmWWZreGNuaUpJa3F0LXhkc0lwOHhldjNfUmtyY2Z6Ynk1TUh3YlRfbFBpTjJHOGNqRmZHSFpZMEtEMkh4MkpNNEJEYnFocTJGWkdB?oc=5"
   },
-  "reuters_world#18": {
+  "reuters_world#19": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5"
   },
-  "reuters_world#19": {
+  "reuters_world#20": {
    "outlet": "Reuters — World (via Google News)",
    "title": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
   },
-  "reuters_world#20": {
+  "reuters_world#21": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2I3cl9ERWNDMG00MGR5SDZZa3JpLU8wXzk4Z29DcGNyNUVSQXRnQS1CcWl1WGhmQlh5Y0RORlNyMkU2WVFDM0VnZ3A2Z3MwMzByVUx0Yk1MVVF3c2syYzY3YTYzc25tbmNFdnJXSGkzT1JtVGJ5a3hJV1Q4eDhYeEtFQy05N2s5SnNaZWp5M3JUZ2xCUEpWaGJEN1BLTWFCdkZqVEEtNDMxdw?oc=5"
   },
-  "reuters_world#21": {
+  "reuters_world#22": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered - Reuters",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmRpYk1UMG9tLTBzZDU1M29jTGR5SGdrVTJWQmN4SkhEVTZ6Vm43RlJESERPQS1xZTdjYlhFX2lxOWRBR3YwdUtWRUVId1pMazFYRE5JNXpBYWZ1Y2pDX0pfOHdOM1p5cmwwUmRwSzJ3ODI0ZEVIZlViZFFNUGhKNGNHVjdKZzlENkJHNXdnN0h2cUlOUUhRXzlwdzEwZDQ?oc=5"
   },
-  "reuters_world#22": {
+  "reuters_world#23": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5"
   },
-  "reuters_world#23": {
+  "reuters_world#24": {
    "outlet": "Reuters — World (via Google News)",
    "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5"
-  },
-  "reuters_world#24": {
-   "outlet": "Reuters — World (via Google News)",
-   "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
   }
  },
  "israeli_politics": {
   "haaretz_he#0": {
    "outlet": "הארץ",
+   "title": "מאוריסיו פוצ'טינו: \"אנחנו חייבים להתחיל לנצח. עלינו להתעלות\"",
+   "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-05/ty-article/000001a2-45d3-dbe4-a3bb-65f3de270000"
+  },
+  "haaretz_he#1": {
+   "outlet": "הארץ",
    "title": "העליון בארה\"ב דחה את בקשתו ומבצע הטבח בפורט הוד יוצא היום להורג על ידי כיתת יורים",
    "url": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-4525-d919-afbb-d5af7ecc0000"
   },
-  "haaretz_he#1": {
+  "haaretz_he#2": {
    "outlet": "הארץ",
    "title": "מעיין אדם עדיין מאמינה לבנט. חיים אתגר כבר יודע לזהות נוכלים",
    "url": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-05/ty-article/.highlight/000001a2-453e-dc28-abbe-77bf8d860000"
   },
-  "haaretz_he#2": {
+  "haaretz_he#3": {
    "outlet": "הארץ",
    "title": "לברון קלע 28 נקודות, אבל פילדלפיה הפסידה לאטלנטה ברבע גמר גביע ה-NBA",
    "url": "https://www.haaretz.co.il/sport/nba/2026-12-05/ty-article/000001a2-451e-deb1-adee-ff5fd93a0000"
   },
-  "haaretz_he#3": {
+  "haaretz_he#4": {
    "outlet": "הארץ",
    "title": "עם 40 נקודות של וומבניאמה, סן אנטוניו עלתה לחצי גמר גביע ה-NBA",
    "url": "https://www.haaretz.co.il/sport/nba/2026-12-05/ty-article/000001a2-4504-d919-afbb-d5afb5e90000"
   },
-  "haaretz_he#4": {
+  "haaretz_he#5": {
    "outlet": "הארץ",
    "title": "80 שנה אחרי שהורשעה בעבירת סמים, טראמפ העניק חנינה לזמרת בילי הולידיי",
    "url": "https://www.haaretz.co.il/gallery/music/2026-12-05/ty-article/000001a2-44df-d180-a5a6-6dffe44c0000"
   },
-  "haaretz_he#5": {
+  "haaretz_he#6": {
    "outlet": "הארץ",
    "title": "טראמפ מינה את שגריר ארה\"ב באו\"ם מייק וולץ לדובר הבית הלבן",
    "url": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-44a2-deb1-adee-feff43a50000"
   },
-  "haaretz_he#6": {
+  "haaretz_he#7": {
    "outlet": "הארץ",
    "title": "דיווח באיראן: מערכות ההגנה הפילו מטוס קרב אמריקאי; צבא ארה\"ב: הטייס חולץ",
    "url": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000"
   },
-  "haaretz_he#7": {
+  "haaretz_he#8": {
    "outlet": "הארץ",
    "title": "חדשות היום, 5 בדצמבר",
    "url": "https://www.haaretz.co.il/news/dailynews/2026-12-05/ty-article-live/000001a2-4315-df29-afbb-7fddce860000"
   },
-  "haaretz_he#8": {
+  "haaretz_he#9": {
    "outlet": "הארץ",
    "title": "למרות הרכב חסר, באיירן מינכן גברה על פאדרבורן 0:1 ועלתה לפסגה בגרמניה",
    "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article/000001a2-42ff-dd1f-a9a3-cfff42420000"
   },
-  "haaretz_he#9": {
+  "haaretz_he#10": {
    "outlet": "הארץ",
    "title": "כריסטיאנו רונאלדו כבש את שערו ה-988 בקריירה והוביל את אל-נאסר לניצחון",
    "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article/000001a2-42f7-dd1f-a9a3-cff7de8c0000"
   },
-  "haaretz_he#10": {
+  "haaretz_he#11": {
    "outlet": "הארץ",
    "title": "היועץ לשעבר של טראמפ לביטחון לאומי, ג'ון בולטון, נידון לחצי שנת מאסר על שיתוף מידע מסווג",
    "url": "https://www.haaretz.co.il/news/world/america/2026-12-04/ty-article/.premium/000001a2-42d1-df29-afbb-7fdd49140000"
   },
-  "haaretz_he#11": {
+  "haaretz_he#12": {
    "outlet": "הארץ",
    "title": "בן שרף נפצע בקרסול בניצחון של לונג איילנד נטס, לא ברור לכמה זמן ייעדר",
    "url": "https://www.haaretz.co.il/sport/nba/2026-12-04/ty-article/000001a2-42ed-df29-afbb-7fed78790000"
   },
-  "haaretz_he#12": {
+  "haaretz_he#13": {
    "outlet": "הארץ",
    "title": "מתווה הגיוס: ועדה תגדיר \"לומד תורה\", צוות בראשות היועמ\"שית יקבע מי ייעצר",
    "url": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/.premium/000001a2-4213-deb1-adee-fe5fd5b00000"
   },
-  "haaretz_he#13": {
+  "haaretz_he#14": {
    "outlet": "הארץ",
    "title": "דני אבדיה נכנס לראשונה לעשירייה הפותחת במרוץ ה-MVP של העונה",
    "url": "https://www.haaretz.co.il/sport/nba/2026-12-04/ty-article/000001a2-41fc-d919-afbb-d1ff5d330000"
   },
-  "haaretz_he#14": {
+  "haaretz_he#15": {
    "outlet": "הארץ",
    "title": "צה\"ל: מאות מתנחלים תקפו כוחות שפינו מאחזים. לא נעצרו חשודים",
    "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/.premium/000001a2-41a5-dd1f-a9a3-cda736be0000"
   },
-  "haaretz_he#15": {
+  "haaretz_he#16": {
    "outlet": "הארץ",
    "title": "מאוריסיו פוצ'טינו: \"כל משחק של מנצ'סטר יונייטד הוא משחק שחייבים לנצח\"",
    "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article/000001a2-41b9-d919-afbb-d1bb1e340000"
   },
-  "haaretz_he#16": {
+  "haaretz_he#17": {
    "outlet": "הארץ",
    "title": "פדריקו ואלוורדה האריך את חוזהו בריאל מדריד עד 2031",
    "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article/000001a2-418b-df29-afbb-7fcff1a60000"
   },
-  "haaretz_he#17": {
+  "haaretz_he#18": {
    "outlet": "הארץ",
    "title": "אנסטסיה גורבנקו זכתה במדליית הארד באליפות העולם בבריכות קצרות",
    "url": "https://www.haaretz.co.il/sport/other/2026-12-04/ty-article/000001a2-4181-df29-afbb-7fcde1b80000"
   },
-  "haaretz_he#18": {
+  "haaretz_he#19": {
    "outlet": "הארץ",
    "title": "מדיאר: אורבן ניצל את שירותי הביון בהונגריה כדי לעקוב אחר יריבים ואזרחים, נצטרך להקימם מחדש",
    "url": "https://www.haaretz.co.il/news/world/europe/2026-12-04/ty-article/.premium/000001a2-413b-deb1-adee-ff7f77c50000"
   },
-  "haaretz_he#19": {
+  "haaretz_he#20": {
    "outlet": "הארץ",
    "title": "איזנקוט: אם לא אצליח להקים ממשלה רחבה, אקים ממשלת חירום ולא אהסס לצאת לבחירות",
    "url": "https://www.haaretz.co.il/news/politi/2026-12-04/ty-article/000001a2-415f-deb1-adee-ff5f97800000"
   },
-  "haaretz_he#20": {
+  "haaretz_he#21": {
    "outlet": "הארץ",
    "title": "זה היה משחק שגורם לעיניים לסבול, אבל אלמוג כהן ראה רק מספרים",
    "url": "https://www.haaretz.co.il/sport/israel-soccer/2026-12-04/ty-article-magazine/.premium/000001a2-40d7-dbe4-a3bb-61f7ee010000"
   },
-  "haaretz_he#21": {
+  "haaretz_he#22": {
    "outlet": "הארץ",
    "title": "שישה חמושים נהרגו מאש הצבא בדרום סוריה; צה\"ל: תכננו לחצות את הגבול ולבצע פיגוע",
    "url": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-410c-dd1f-a9a3-cd2f74480000"
   },
-  "haaretz_he#22": {
+  "haaretz_he#23": {
    "outlet": "הארץ",
    "title": "השוער האיראני שגדל כרועה צאן, גויס לצבא בגיל 34 והפך לשחקן השנה באסיה",
    "url": "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article-magazine/.premium/000001a2-09f6-d9e4-ada3-9df6e8020000"
   },
-  "haaretz_he#23": {
+  "haaretz_he#24": {
    "outlet": "הארץ",
    "title": "איזנקוט נפגש עם הרצוג; נתניהו קורא שוב לאחדות: מוכן לוועדת חקירה ממלכתית עם שופט מוסכם",
    "url": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/000001a2-4097-dbe4-a3bb-61b796c00000"
-  },
-  "haaretz_he#24": {
-   "outlet": "הארץ",
-   "title": "גם הפגרה לא עזרה להפועל ומכבי ת\"א לצאת מהמשבר ביורוליג",
-   "url": "https://www.haaretz.co.il/sport/basketball/2026-12-04/ty-article-magazine/.premium/000001a2-40f4-df29-afbb-7ffd6e910000"
   },
   "kan_news#0": {
    "outlet": "כאן חדשות (via Google News)",
@@ -1166,108 +981,108 @@
   },
   "kan_news#4": {
    "outlet": "כאן חדשות (via Google News)",
-   "title": "- כאן 11",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtNTRROExEcFZVOGVGeDJzTHVoNDB0cGprajIxS25uWnR5UXBidmJBeUltbEpWRjRRdER3UDV1a0ZjNzhyaTdId0xfS0xxNlpMaThPaFlpZmdDeU5zMHBBeHJTTkk2MzU0eEpsQg?oc=5"
-  },
-  "kan_news#5": {
-   "outlet": "כאן חדשות (via Google News)",
    "title": "גבר ואישה כבני 70 אותרו ללא רוח חיים באשקלון - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ySGxvbEloVGJ6ek1tdUxFT0d3bjBzd3d3UFV0THc2aGdOZUJJSGNMWjgwdDFUMDI5dkFHd3EzcHEtZlNlSlNvaFJUZlhhSWtRSWpJVnlUT3F2ZlctYWFCV3JJM3A?oc=5"
   },
-  "kan_news#6": {
+  "kan_news#5": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "טראמפ מינה לתפקיד דובר הבית הלבן את שגריר ארצות הברית באו\"ם מייקל וולץ - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EVHZFYnRTSWtLZ3NfUVdmN041NTZKeGhOWUFYZlBlYmhjWll4TUVPbTBlZFNQLV95SlhVaVR0WkNfbndscExiaWVKQlZnZE02WjhXdUFRNTk0MmpIcmRjaTZWRGk1UQ?oc=5"
   },
-  "kan_news#7": {
+  "kan_news#6": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "4.12.2026-Ночная смена משמרת לילה - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kUmZiQkY2SDR4OTNOdUN3UDBNd1dPc0ZwQkNRREZYSGlyVjluaHJ2V1h0cy1qVEN2eUNVX2g2NDRMa3ptc2RVS3VPUmpLVXdPdjNQUFE3UjJqbFRycUJRZmhkeGg2T2NjUTZ3STZ2TDE5TFRNM0ZSeg?oc=5"
   },
+  "kan_news#7": {
+   "outlet": "כאן חדשות (via Google News)",
+   "title": "- כאן 11",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sclRUN2VNdU5hUXlZUENKMVNkeHl4cm9fN0QxdElybk1hRWJ1Y1NwaGlLb1ppOUxwWS1waUFaZ3FMNjBiajJkc0daT2JBbE5BUDY1YmJ3TERYV2QxeFhiR0FEci1fYTd4dmUtYQ?oc=5"
+  },
   "kan_news#8": {
+   "outlet": "כאן חדשות (via Google News)",
+   "title": "- כאן 11",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYdWwxMlpNUFZNVWFxV0lOTlVNdG5mYm1NUDA4V1dkNXlmUlRabGFwd3JDclZETWFVTG02T1pwSDYtS0owOTREVnZ4ZTdTTU1SRnJ6UnR1QUZaRlJzbHk1NWVZODY5cS16d1Jvag?oc=5"
+  },
+  "kan_news#9": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "4.12.2026-קונצרט לערב שבת - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4T0ZtZEZmQXEzeFhpTjVOZU00VWZnZGhCNWdTcTkwWmpKS0NheTIzU29ST0NxMGJlVE9kZXhNWGg3akNsV2JUVElvdWFaZWlvNGtQQ3lySzhiVG5MSGxRcmRLUjR6bFY4TWVNZXZwQzhTSHhiQy1RSW5B?oc=5"
   },
-  "kan_news#9": {
+  "kan_news#10": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "4.12.2026-מסביב לחצות: שעה של ג'אז ועוד - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ob0gzeTl5QTNsa0JRRzJ1OHVnVi1MUVZCYjU3OHI4VTIwLTRjVW1WbTdLZkJpd1NqSHJXdVZSd1VCeUdPTlJNbExUcUNnOUdwSThLdVdzMzJkSUctdUpxNW5mZFhjQVk1ZENFUTROZm96SzdFQWN2aA?oc=5"
   },
-  "kan_news#10": {
+  "kan_news#11": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "טראמפ על התרסקות המטוס: הטייס בסדר, לא יודעים מה גרם לנפילת המטוס - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ19mbnRHR1d1WWZfbXVxbUYtd25fOFhMbFVqQl85OGlJVEFWMDdaMHRlMFhGLVRnMGdtUURZSmt4aHA3aGd0S1hJdGNUUXFHa2FZYml1YzdMdXo3d1lpdmhtajFteGk4TThoSDRza204X3JkSkZjUW1nX3FrTG1IcHlR?oc=5"
   },
-  "kan_news#11": {
+  "kan_news#12": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "4.12.2026-השיר האומנותי - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aQWRWRHlMT3ZTcHlOS1VyZm0xVHVlVlhqaHAtVTBQZl8tMU84QmFLU2ZBYzBaYmpyQ0JNY0loc3hUeVNRR0l6UXlfRnJOdEljNFBsa01mTGtPSGJ4N3VTbnNNUVlBWnJLNDJOMEdjblNvYXJTRkFzMw?oc=5"
   },
-  "kan_news#12": {
+  "kan_news#13": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "דיווח: מטוס קרב אמריקני התרסק סמוך למצר הורמוז - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM29nVmRIeUZTdTNNTmxQRlRxbXZpZExTbUxWTEo2YVUzRWtxTW1KaEpkNzYxX3R3R3JESFpLVFJETTFjdkRESExCci1xNThJYTJfSWtuQ29CNk1LdGtudWxrY2ZGczNWMmx5XzdtZWxkNDhYT2pqOHZVTGMtLVNRcXJn?oc=5"
   },
-  "kan_news#13": {
+  "kan_news#14": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "טראמפ: המלחמה באיראן תסתיים לפני סוף הכהונה שלי - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeTNaVFA3X3lRdXZkMGVLcF9aSF9PLWFjWEpscUZ5ZXFtemN0LWV1ZEFacVROSUJ0OHFoQ2hRY2NyYU5TVThSTlBSTnVXQjZpTk9jRDJnNE1YRS1yc3M4QUZSMmZieU84N0RfR0Y5dUc4a1pqSVRDTldvN1FvaXBQa3ZB?oc=5"
   },
-  "kan_news#14": {
+  "kan_news#15": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "טראמפ: המלחמה באיראן תסתיים לפני סוף הכהונה שלי - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nemtJdzcxd0FjY1VyMkxJSXlzV1BUMnhnTkV5ZkFsVjZ0VW91SlM5UGQ4YW5VNU9DN2hTekQ0R094YUpKd211WkwxYTR6bmpKNVlKdFEwWnRncUcweGRnTGtYVjlNYmJZRzVBTFBR?oc=5"
   },
-  "kan_news#15": {
-   "outlet": "כאן חדשות (via Google News)",
-   "title": "דיווח בסוריה: צה\"ל תקף באמצעות ארטילריה בדרום המדינה - כאן 11",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanQwRkNoTHZMQmlpSFh1dm5SWTU5cXRfTzJhSnNQZTNlWnctME5mRUprUDc2ZDN0MTJIOXNiMTdSMVNjMFdiYWR1LTZjNWdMUjlPZTUydmgyY2xqMzR6WUVPT0xfNDVNN0RxMDgyUG92XzRKSVpQbkwwOWhNWUdTS3JR?oc=5"
-  },
   "kan_news#16": {
+   "outlet": "כאן חדשות (via Google News)",
+   "title": "- כאן 11",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14RHpGZjYzc1NQLUlzUDhQMkJ1SGppMEtQT0EyR2NYX3k5eVlRSl80THVmZGcyUDRjZ29iUGJRYk5HcDdHN2N6c25mREJLc1F6clBpNHNxN2xid3RGT002ZmNwSVVLWWVycVlKdw?oc=5"
+  },
+  "kan_news#17": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "קטר הודיעה כי 76 מדינות חתמו על \"הצהרת דוחה להגנה על תיווך בסכסוכים חמושים\", ובה התחייבות לא לתקוף מדינות מתווכות או את נציגיהן - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEttS1I0VEVuY2ZEVExIYWhvdDMwQ0xJeGU1aUtUQUNRZThBbUVLN2ZreDJsTzJOZk85UEFjS3VYZTZWYU9pR1lkSEpCS0h0VjZaSUgzOHFxSGpuOWFhU2MtczEzUWpkQ0xQd3RFVFo5MXhLb3M1c2I1RlowZllqbWlB?oc=5"
   },
-  "kan_news#17": {
+  "kan_news#18": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "חדשות שישי | 04.12.26 - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRdlk4X1NCWFdoUndpNmZUZGdYaWVlRFBkUDN4d0FBN1RJTE5xbWpSc2IwemFta05WY3VDUldqcEVBZUNsbXBRT1hGcnoyODlMTEt1dUFKY1RNNm04dUF0VmtpQ05pOUhGQW51V0dfbw?oc=5"
   },
-  "kan_news#18": {
+  "kan_news#19": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "חוה אלברשטיין חוגגת 80: מסע הקסם שהתחיל במעברה בחיפה והסתיים בלבבות של מיליוני מעריצים - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lc21tUWhxc00tZ1Vyd0M4aXN3eGJ2em5VajdCaUNPakdOS21XUE5BYUdFQmQtcFpNeTUxSWcyRDk3R2tMN2xPamJ4UWxkdUpNMGRCWnRpNVFiSWlDYmxiUEg3MG5zR0xfY3ByUjQyd0ItUlFpRHc?oc=5"
   },
-  "kan_news#19": {
+  "kan_news#20": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "איראן דוחה את ההצעה הפקיסטנית להמשך המו\"מ: \"נחליט לפי האינטרסים שלנו\" - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdmQ2ei1OUzJueUtySE03bjV2bFBlXzNYUXNrVVllaF9HVDM4dzZ4NVpEZ3JBVU96bU1PQS05czRxT0dSUVQ1Sk0xVkNxVzFUNXdLN2lXOFNrTURrZldpZEJHdFpDOTd1MUhsUFN6cEd1UEhSNHo1VlJnaGdTaTluWWdR?oc=5"
   },
-  "kan_news#20": {
+  "kan_news#21": {
+   "outlet": "כאן חדשות (via Google News)",
+   "title": "דיווח: סגן הנשיא ואנס נפגש עם בכירים קטרים במטרה לתאם ערוצי תקשורת מול איראן - כאן 11",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnRZbjJVdHBhd0lVOURtTkYxSlo0bVB4Q1FScWc3d3FsUk1TX3dBX3NTeF9ITzU0Q2RTdkRLVFlxaHcwalBvZk9JMVBHalA0N2VRQ2NublI5VjBteHp2UjYxUUNYTHowSzFfN1B1UlM0QWJ1d25Ra01YVW92MkRUR3BR?oc=5"
+  },
+  "kan_news#22": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "NBA: דני אבדיה נכנס לעשירייה הראשונה במרוץ ל-MVP - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OOHFYS3ExM0dXTDZwNG1JN3g2cW1lQkxkZnN6RFFJZ2RRZTdzNWItLVF0eHk3QUdpUlVmUmZBNks2OW9uRVBVajlFQ213VUxSNFNPTDhoWmFIdHNIY0llaWx4N0I?oc=5"
   },
-  "kan_news#21": {
+  "kan_news#23": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "לבד בעמדה: ההבטחות וההתחייבות בנטל אל מול המציאות - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuUkZzeHlRV1FzZ1ZlQlpMQklScl8za3RWMkhYam5hbVNSQnBUbUN4eXpyQ0xZTU5DVkxSakZaV0liSDhfR1kxTTV0eEpFUjhlWk55ekZqalg0OUNyaE8yeXJuQ0hjUnp3NGlUcUxqZGRTcGk1Rmc?oc=5"
   },
-  "kan_news#22": {
+  "kan_news#24": {
    "outlet": "כאן חדשות (via Google News)",
    "title": "התנגדות עזה למתווה הגיוס במפלגתו של איזנקוט: \"זו כניעה מוחלטת לחרדים\" - כאן 11",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jZkpHaWFhYXU4M0FveGRYRGhINW93TzFDb2ZET0tNSzVneFREVWsyM2lSV1NTWGNjLWxVOGJPekZNX0xKSWx4TFNIZ0poSmJ1VGNpbnFrdHV0LWswaE54eFlaTGIwOTg?oc=5"
-  },
-  "kan_news#23": {
-   "outlet": "כאן חדשות (via Google News)",
-   "title": "סילבסטר סטאלון יקבל את פרס גלובוס הזהב למפעל חיים - כאן 11",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WU44VWlFTUNxMkpXTW9GbkFyRWJlS19xYi1uMC0zTnNJM2JwZzlJYWY1bUxoeDdnTGppdXVOSF90M1ExRXYyc25ObVdaMTYtLTJoZHV1NXpFOHJIQ3p3bjFDdlg4b0U?oc=5"
-  },
-  "kan_news#24": {
-   "outlet": "כאן חדשות (via Google News)",
-   "title": "קושנר: פירוז עזה מנשק - המפתח למימוש הפוטנציאל של תוכנית השלום - כאן 11",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXYxYzNFeWlUSlMwQnE3SExWOEV6b3FPU2lzLXV6TFNyWFRRUXFMenphWHdWamliNElOaUZwWE84Y2ttRVY2cVNBMVkwQ3JFZlNkNU4yMFFYUEZqekNDTGtwWWFVVXQ0bmRRaGU2UWwwTlBfRk9iR1FkQkpqRlEtM0xn?oc=5"
   },
   "walla_politics#0": {
    "outlet": "וואלה! — פוליטי מדיני",
@@ -1396,128 +1211,128 @@
   },
   "ynet_news#0": {
    "outlet": "ynet — חדשות",
+   "title": "עם ירי ארטילרי וסיוע ממסוקים: צה\"ל פועל בשטח סוריה לזיהוי המחבלים שחוסלו",
+   "url": "https://www.ynet.co.il/news/article/sjwxadwlqx"
+  },
+  "ynet_news#1": {
+   "outlet": "ynet — חדשות",
    "title": "דחיית התקיפה באיראן תשפר את הסיכויים להצלחתה",
    "url": "https://www.ynet.co.il/news/article/sy0n40cy7g"
   },
-  "ynet_news#1": {
+  "ynet_news#2": {
    "outlet": "ynet — חדשות",
    "title": "השר להפצת שנאה",
    "url": "https://www.ynet.co.il/news/article/yokra14977577"
   },
-  "ynet_news#2": {
+  "ynet_news#3": {
    "outlet": "ynet — חדשות",
    "title": "מוכרחים לדבר על בנט",
    "url": "https://www.ynet.co.il/news/article/yokra14979431"
   },
-  "ynet_news#3": {
+  "ynet_news#4": {
    "outlet": "ynet — חדשות",
    "title": "כל צד מדבר אחדות בתנאי שהצד השני נכנע",
    "url": "https://www.ynet.co.il/news/article/yokra14978529"
   },
-  "ynet_news#4": {
+  "ynet_news#5": {
    "outlet": "ynet — חדשות",
    "title": "בדרך לתפנית ביחסים? הממשלה החדשה בשבדיה - ושרת החוץ שהתנדבה בצה\"ל",
    "url": "https://www.ynet.co.il/news/article/hj9aor11lml"
   },
-  "ynet_news#5": {
+  "ynet_news#6": {
    "outlet": "ynet — חדשות",
    "title": "175 מ\"מ גשם בניצן, 125 מ\"מ באשקלון: סיכום ביניים - המכ\"ם והמערכת שבדרך",
    "url": "https://www.ynet.co.il/news/article/rjubnszgml"
   },
-  "ynet_news#6": {
+  "ynet_news#7": {
    "outlet": "ynet — חדשות",
    "title": "העתירה האחרונה נדחתה: המחבל ממוצא פלסטיני יועמד מול כיתת יורים",
    "url": "https://www.ynet.co.il/news/article/bjofvb11e7e"
   },
-  "ynet_news#7": {
+  "ynet_news#8": {
    "outlet": "ynet — חדשות",
    "title": "שינוי, אבל כשנוח להם",
    "url": "https://www.ynet.co.il/news/article/yokra14978572"
   },
-  "ynet_news#8": {
+  "ynet_news#9": {
    "outlet": "ynet — חדשות",
    "title": "אחי, איפה אתה?",
    "url": "https://www.ynet.co.il/news/article/yokra14978193"
   },
-  "ynet_news#9": {
+  "ynet_news#10": {
    "outlet": "ynet — חדשות",
    "title": "בנט, לך לאופוזיציה",
    "url": "https://www.ynet.co.il/news/article/yokra14978674"
   },
-  "ynet_news#10": {
+  "ynet_news#11": {
    "outlet": "ynet — חדשות",
    "title": "גבר ואישה כבני 70 נמצאו מתים בבית באשקלון",
    "url": "https://www.ynet.co.il/news/article/b10chxbexx"
   },
-  "ynet_news#11": {
+  "ynet_news#12": {
    "outlet": "ynet — חדשות",
    "title": "טראמפ מינה את השגריר באו\"ם לדובר הבית הלבן: \"אין ספק שיהיה מצוין\"",
    "url": "https://www.ynet.co.il/news/article/s1iumfzlme"
   },
-  "ynet_news#12": {
+  "ynet_news#13": {
    "outlet": "ynet — חדשות",
    "title": "עד 100 מ\"מ גשם, חשש להצפות ושלג בחרמון - ואולי גם בגולן | התחזית - והמכ\"ם",
    "url": "https://www.ynet.co.il/news/article/ik037qnl1"
   },
-  "ynet_news#13": {
+  "ynet_news#14": {
    "outlet": "ynet — חדשות",
    "title": "מאות תשובות של \"לא יודע\" ו\"לא זוכר\": הלחץ על מנכ\"ל אנבידיה גובר, טראמפ מגונן עליו",
    "url": "https://www.ynet.co.il/news/article/byyzk5xeqg"
   },
-  "ynet_news#14": {
+  "ynet_news#15": {
    "outlet": "ynet — חדשות",
    "title": "הערכה בפנטגון: איראן הפילה מטוס קרב מעל הורמוז - ה\"תיעוד\" ותגובת טראמפ",
    "url": "https://www.ynet.co.il/news/article/r1hgt6egmx"
   },
-  "ynet_news#15": {
+  "ynet_news#16": {
    "outlet": "ynet — חדשות",
    "title": "כוכב הפודקאסטים של אמריקה שוב תוקף את ישראל: \"ההיסטוריה לא תסלח\"",
    "url": "https://www.ynet.co.il/news/article/skvn0ulx7g"
   },
-  "ynet_news#16": {
+  "ynet_news#17": {
    "outlet": "ynet — חדשות",
    "title": "לא כולל שירות: הפעם איזנקוט מחכה לרבנים | הפער בין הבטחות הגוש למציאות",
    "url": "https://www.ynet.co.il/news/article/h1dot00lx7e"
   },
-  "ynet_news#17": {
+  "ynet_news#18": {
    "outlet": "ynet — חדשות",
    "title": "איזנקוט כבר לא מותיר מקום לספק: המסר לנתניהו - והאיתות ליהדות התורה ולרע\"מ",
    "url": "https://www.ynet.co.il/news/article/rju3tdgxqe"
   },
-  "ynet_news#18": {
+  "ynet_news#19": {
    "outlet": "ynet — חדשות",
    "title": "סודות הבית הלבן שדלפו - והנקמה: היועץ שהפך ליריב המושבע יישלח לכלא",
    "url": "https://www.ynet.co.il/news/article/bysm3ylgml"
   },
-  "ynet_news#19": {
+  "ynet_news#20": {
    "outlet": "ynet — חדשות",
    "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
    "url": "https://www.ynet.co.il/news/article/skve00yggql"
   },
-  "ynet_news#20": {
+  "ynet_news#21": {
    "outlet": "ynet — חדשות",
    "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
    "url": "https://www.ynet.co.il/news/article/sj11uhwle7e"
   },
-  "ynet_news#21": {
+  "ynet_news#22": {
    "outlet": "ynet — חדשות",
    "title": "תרגיל של פוטין? \"שיחת המנהיגים\" המפוקפקת שמהדהד הקרמלין",
    "url": "https://www.ynet.co.il/news/article/hk00k8dxgmx"
   },
-  "ynet_news#22": {
+  "ynet_news#23": {
    "outlet": "ynet — חדשות",
    "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
    "url": "https://www.ynet.co.il/news/article/skozp00a1xl"
   },
-  "ynet_news#23": {
+  "ynet_news#24": {
    "outlet": "ynet — חדשות",
    "title": "המחבלים תועדו עשרות מטרים מהגבול, המסוק שנפגע קלות - של מפקד הטייסת",
    "url": "https://www.ynet.co.il/news/article/hjyd00ugeqx"
-  },
-  "ynet_news#24": {
-   "outlet": "ynet — חדשות",
-   "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
-   "url": "https://www.ynet.co.il/news/article/skfi118ggme"
   }
  },
  "business": {
@@ -2032,6 +1847,66 @@
    "outlet": "Ars Technica",
    "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
    "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+  },
+  "geektime#0": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ?",
+   "url": "https://www.geektime.co.il/how-long-did-it-take-whatsapp-to-steal-these-features-from-telegram/"
+  },
+  "geektime#1": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "ישראל רוצה להגיע לחלל, אבל הרגולציה תשאיר אותה על הקרקע",
+   "url": "https://www.geektime.co.il/israel-space-law-regulation-startups/"
+  },
+  "geektime#2": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר",
+   "url": "https://www.geektime.co.il/covenant-raised-500m-series-c/"
+  },
+  "geektime#3": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל",
+   "url": "https://www.geektime.co.il/jensen-huang-senate-hearing/"
+  },
+  "geektime#4": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול",
+   "url": "https://www.geektime.co.il/macbook-trackpad-speaker-nospeaker/"
+  },
+  "geektime#5": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "\"אל תהיו 'פרוקסי אנושי' שרק לוחץ אישור לסוכן\"",
+   "url": "https://www.geektime.co.il/aws-darko-mesaros-interview-ai-developers-future-reinvent/"
+  },
+  "geektime#6": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop",
+   "url": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/"
+  },
+  "geektime#7": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר",
+   "url": "https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/"
+  },
+  "geektime#8": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "גופייה, זיקוקים ושיר על VPN: הכרזה כמו זו של מנכ\"ל טלגרם עוד לא ראיתם",
+   "url": "https://www.geektime.co.il/telegram-news-feed-dictator-ai/"
+  },
+  "geektime#9": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור?",
+   "url": "https://www.geektime.co.il/why-hiring-in-2026-is-broken-ai-resumes/"
+  },
+  "geektime#10": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "ענקית הדיפנס-טק Anduril פותחת משרדים בישראל",
+   "url": "https://www.geektime.co.il/anduril-opening-israeli-office/"
+  },
+  "geektime#11": {
+   "outlet": "Geektime (Israeli tech)",
+   "title": "הגדיל בשקל תשעים: אסף רפפורט ומייסדי Wiz רכשו את מקדונלדס ישראל",
+   "url": "https://www.geektime.co.il/assaf-rappaport-wiz-founders-now-own-mcdonalds-israel-franchise/"
   },
   "hn_frontpage#0": {
    "outlet": "Hacker News (150+ points)",
