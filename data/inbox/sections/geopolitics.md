@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage - AP News",
-     "published": "2026-12-05T11:12:00+00:00",
-     "summary": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage AP News"
+     "title": "Nazem Kadri scores in overtime to give the Avalanche a 4-3 win over the Rangers - AP News",
+     "published": "2026-12-06T03:24:00+00:00",
+     "summary": "Nazem Kadri scores in overtime to give the Avalanche a 4-3 win over the Rangers AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
-     "published": "2026-12-05T09:11:00+00:00",
-     "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News"
+     "title": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103 - AP News",
+     "published": "2026-12-06T03:21:00+00:00",
+     "summary": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103 AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood - AP News",
-     "published": "2026-12-05T08:56:00+00:00",
-     "summary": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood AP News"
+     "title": "Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs 4-3 - AP News",
+     "published": "2026-12-06T03:15:00+00:00",
+     "summary": "Gostisbehere scores power-play winner in OT to lift Hurricanes over Maple Leafs 4-3 AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event - AP News",
-     "published": "2026-12-05T08:51:00+00:00",
-     "summary": "Even without a livestream, military execution of Hasan for killing 13 people is a media event AP News"
+     "title": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says - AP News",
+     "published": "2026-12-06T03:02:00+00:00",
+     "summary": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title - AP News",
-     "published": "2026-12-05T07:19:00+00:00",
-     "summary": "Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 3 seconds left for Big 12 title AP News"
+     "title": "World News: Top & Breaking World News Today - AP News",
+     "published": "2026-12-06T02:36:02+00:00",
+     "summary": "World News: Top & Breaking World News Today AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged - AP News",
-     "published": "2026-12-05T06:42:00+00:00",
-     "summary": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged AP News"
+     "title": "‘Laugh-In’ creator tells of Goldie Hawn’s audition - AP News",
+     "published": "2026-12-06T02:30:00+00:00",
+     "summary": "‘Laugh-In’ creator tells of Goldie Hawn’s audition AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "Monet died 100 years ago. His ‘Water Lilies’ still challenge the eye - AP News",
-     "published": "2026-12-05T06:04:27+00:00",
-     "summary": "Monet died 100 years ago. His ‘Water Lilies’ still challenge the eye AP News"
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26 - AP News",
+     "published": "2026-12-06T02:19:00+00:00",
+     "summary": "Fire breaks out in Chinese traffic tunnel, killing 26 AP News"
     },
     {
      "ref": "ap_world#7",
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary - AP News",
-     "published": "2026-12-05T06:03:00+00:00",
-     "summary": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary AP News"
+     "title": "One last championship Saturday for conference title games before they fade away - AP News",
+     "published": "2026-12-06T02:07:00+00:00",
+     "summary": "One last championship Saturday for conference title games before they fade away AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "ICE officer shoots a man near a San Antonio strip mall - AP News",
-     "published": "2026-12-05T06:03:00+00:00",
-     "summary": "ICE officer shoots a man near a San Antonio strip mall AP News"
+     "title": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal - AP News",
+     "published": "2026-12-06T02:05:00+00:00",
+     "summary": "Abdul El-Sayed, incoming US senator from Michigan, agrees to book deal AP News"
     },
     {
      "ref": "ap_world#9",
-     "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
-     "published": "2026-12-05T05:56:00+00:00",
-     "summary": "Warren Buffett was buried in a small ceremony, his son tells the AP AP News"
+     "title": "Women’s sports - AP News",
+     "published": "2026-12-06T01:28:47+00:00",
+     "summary": "Women’s sports AP News"
     },
     {
      "ref": "ap_world#10",
-     "title": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him - AP News",
-     "published": "2026-12-05T05:00:00+00:00",
-     "summary": "A Ukrainian soldier lost his eyes, hands and much of his face. His wife wants the world to see him AP News"
+     "title": "Watkins and Hall each score 20 to lead No. 4 USC to an 82-63 victory over No. 16 Washington - AP News",
+     "published": "2026-12-06T01:02:00+00:00",
+     "summary": "Watkins and Hall each score 20 to lead No. 4 USC to an 82-63 victory over No. 16 Washington AP News"
     },
     {
      "ref": "ap_world#11",
-     "title": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term - AP News",
-     "published": "2026-12-05T04:37:16+00:00",
-     "summary": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term AP News"
+     "title": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief - AP News",
+     "published": "2026-12-06T00:58:00+00:00",
+     "summary": "Fort Hood families and survivors meet Nidal Hasan’s execution with anguish and relief AP News"
     },
     {
      "ref": "ap_world#12",
-     "title": "Trump renames California national forest after John Wayne days after airport removal - AP News",
-     "published": "2026-12-05T04:29:00+00:00",
-     "summary": "Trump renames California national forest after John Wayne days after airport removal AP News"
+     "title": "STEVE REED - AP News",
+     "published": "2026-12-06T00:55:01+00:00",
+     "summary": "STEVE REED AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
-     "published": "2026-12-05T04:02:00+00:00",
-     "summary": "As winter arrives, flooding in Gaza increases health risks for families living in tents AP News"
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-06T00:41:33+00:00",
+     "summary": "College football | Latest News & Updates AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Foreign executives’ concerns grow over China as US warns of risks - AP News",
-     "published": "2026-12-05T04:00:00+00:00",
-     "summary": "Foreign executives’ concerns grow over China as US warns of risks AP News"
+     "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people - AP News",
+     "published": "2026-12-06T00:23:00+00:00",
+     "summary": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot - AP News",
-     "published": "2026-12-05T03:45:00+00:00",
-     "summary": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot AP News"
+     "title": "Gio Lopez leads the way as MVP in No. 7 Wake Forest’s ACC title-game win vs. No. 4 Miami - AP News",
+     "published": "2026-12-06T00:23:00+00:00",
+     "summary": "Gio Lopez leads the way as MVP in No. 7 Wake Forest’s ACC title-game win vs. No. 4 Miami AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "Election board in Ohio county with missing votes certifies updated results in state legislative race - AP News",
-     "published": "2026-12-05T03:33:00+00:00",
-     "summary": "Election board in Ohio county with missing votes certifies updated results in state legislative race AP News"
+     "title": "2026 World Cup venue map - AP News",
+     "published": "2026-12-06T00:18:34+00:00",
+     "summary": "2026 World Cup venue map AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines - AP News",
-     "published": "2026-12-05T03:18:00+00:00",
-     "summary": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines AP News"
+     "title": "Exclusive: Katie Hobbs outlines plan to grow Democratic gains as new head of governors association - AP News",
+     "published": "2026-12-06T00:05:00+00:00",
+     "summary": "Exclusive: Katie Hobbs outlines plan to grow Democratic gains as new head of governors association AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood - AP News",
-     "published": "2026-12-05T03:05:00+00:00",
-     "summary": "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood AP News"
+     "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
+     "published": "2026-12-05T23:52:00+00:00",
+     "summary": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "AP coverage of executions balances graphic subject matter with the public’s right to know - AP News",
-     "published": "2026-12-05T03:04:00+00:00",
-     "summary": "AP coverage of executions balances graphic subject matter with the public’s right to know AP News"
+     "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages - AP News",
+     "published": "2026-12-05T23:48:00+00:00",
+     "summary": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico - AP News",
-     "published": "2026-12-05T02:55:00+00:00",
-     "summary": "A video of a drone bombing offers a glimpse into modern criminal warfare in Mexico AP News"
+     "title": "2026 World Cup schedule and results - AP News",
+     "published": "2026-12-05T23:42:20+00:00",
+     "summary": "2026 World Cup schedule and results AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth - AP News",
-     "published": "2026-12-05T02:38:00+00:00",
-     "summary": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth AP News"
+     "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
+     "published": "2026-12-05T23:42:00+00:00",
+     "summary": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs - AP News",
-     "published": "2026-12-05T02:34:00+00:00",
-     "summary": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs AP News"
+     "title": "Alijah Arenas scores 20, leads No. 22 USC to 81-75 over Oregon - AP News",
+     "published": "2026-12-05T23:38:00+00:00",
+     "summary": "Alijah Arenas scores 20, leads No. 22 USC to 81-75 over Oregon AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction - AP News",
-     "published": "2026-12-05T02:33:00+00:00",
-     "summary": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction AP News"
+     "title": "Kaden Williams, Chris Parson lead Austin Peay to 43-37 win over Lamar in 2nd-round FCS game - AP News",
+     "published": "2026-12-05T23:38:00+00:00",
+     "summary": "Kaden Williams, Chris Parson lead Austin Peay to 43-37 win over Lamar in 2nd-round FCS game AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
-     "published": "2026-12-05T02:24:00+00:00",
-     "summary": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches AP News"
+     "title": "People gather outside Fort Hood as witnesses react to Hasan execution, in photos - AP News",
+     "published": "2026-12-05T23:22:00+00:00",
+     "summary": "People gather outside Fort Hood as witnesses react to Hasan execution, in photos AP News"
     }
    ]
   },
@@ -174,123 +174,123 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "published": "2026-12-05T11:20:56+00:00",
-     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "published": "2026-12-06T03:21:21+00:00",
+     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
      "ref": "bbc_world#1",
-     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "published": "2026-12-05T10:59:40+00:00",
-     "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+     "title": "Watch: What we know about attack on Pakistan mine",
+     "published": "2026-12-05T22:59:01+00:00",
+     "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
     },
     {
      "ref": "bbc_world#2",
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-     "published": "2026-12-05T08:54:40+00:00",
-     "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "published": "2026-12-05T21:48:29+00:00",
+     "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
     },
     {
      "ref": "bbc_world#3",
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-     "published": "2026-12-05T08:10:36+00:00",
-     "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+     "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+     "published": "2026-12-05T20:46:13+00:00",
+     "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
     },
     {
      "ref": "bbc_world#4",
+     "title": "Greece tax site temporarily taken offline over cyber-attack",
+     "published": "2026-12-05T20:16:36+00:00",
+     "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "published": "2026-12-05T19:04:15+00:00",
+     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Hezbollah says it is launching political movement to defend its existence",
+     "published": "2026-12-05T18:55:01+00:00",
+     "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+    },
+    {
+     "ref": "bbc_world#7",
+     "title": "Trump renames California forest after film star John Wayne",
+     "published": "2026-12-05T16:59:38+00:00",
+     "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
+    },
+    {
+     "ref": "bbc_world#8",
+     "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+     "published": "2026-12-05T15:55:50+00:00",
+     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
+    },
+    {
+     "ref": "bbc_world#9",
+     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+     "published": "2026-12-05T10:04:08+00:00",
+     "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+    },
+    {
+     "ref": "bbc_world#10",
+     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+     "published": "2026-12-05T08:54:40+00:00",
+     "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
+    },
+    {
+     "ref": "bbc_world#11",
      "title": "Meet the face behind a viral AI chatbot",
      "published": "2026-12-05T06:56:25+00:00",
      "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#12",
      "title": "Highway tunnel fire in China kills 26, state media reports",
      "published": "2026-12-05T06:05:38+00:00",
      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#13",
      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
      "published": "2026-12-05T06:02:51+00:00",
      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
     },
     {
-     "ref": "bbc_world#7",
-     "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-     "published": "2026-12-05T05:25:10+00:00",
-     "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
-    },
-    {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#14",
      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
      "published": "2026-12-05T03:48:08+00:00",
      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#15",
      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
      "published": "2026-12-05T03:44:06+00:00",
      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
     },
     {
-     "ref": "bbc_world#10",
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "published": "2026-12-05T02:34:15+00:00",
-     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-    },
-    {
-     "ref": "bbc_world#11",
-     "title": "The biggest revelations of Jensen Huang's week in Washington",
-     "published": "2026-12-05T02:08:26+00:00",
-     "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
-    },
-    {
-     "ref": "bbc_world#12",
-     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-     "published": "2026-12-05T02:00:24+00:00",
-     "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
-    },
-    {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#16",
      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
      "published": "2026-12-05T01:42:21+00:00",
      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#17",
      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
      "published": "2026-12-05T01:32:28+00:00",
      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
     },
     {
-     "ref": "bbc_world#15",
-     "title": "Second US judge blocks Trump's plan to build giant arch",
-     "published": "2026-12-05T01:32:05+00:00",
-     "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
-    },
-    {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#18",
      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
      "published": "2026-12-05T00:11:33+00:00",
      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#19",
      "title": "Why are Cubans scavenging for goods on a beach?",
      "published": "2026-12-04T23:00:13+00:00",
      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding."
-    },
-    {
-     "ref": "bbc_world#18",
-     "title": "Trump posthumously pardons jazz legend Billie Holiday",
-     "published": "2026-12-04T21:55:57+00:00",
-     "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics."
-    },
-    {
-     "ref": "bbc_world#19",
-     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-     "published": "2026-12-04T20:54:46+00:00",
-     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
     },
     {
      "ref": "bbc_world#20",
@@ -306,21 +306,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#22",
-     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-     "published": "2026-12-04T18:34:47+00:00",
-     "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Five killed in explosion at Russian nuclear centre, officials say",
-     "published": "2026-12-04T18:19:52+00:00",
-     "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "Chris Hemsworth charged at by man at Avengers event",
-     "published": "2026-12-04T17:17:58+00:00",
-     "summary": "Australian police have charged a 27-year-old with causing public nuisance."
+     "title": "What we know about deadly accident at Russian nuclear centre",
+     "published": "2026-12-04T14:19:25+00:00",
+     "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said."
     }
    ]
   },
@@ -420,153 +408,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says - Reuters",
-     "published": "2026-12-05T10:33:58+00:00",
-     "summary": "Four killed by Russian attacks on Ukraine, Zelenskiy says Reuters"
+     "title": "Surfer killed in shark attack in Australia's New South Wales - Reuters",
+     "published": "2026-12-06T02:16:05+00:00",
+     "summary": "Surfer killed in shark attack in Australia's New South Wales Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
-     "published": "2026-12-05T10:19:21+00:00",
-     "summary": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement Reuters"
+     "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+     "published": "2026-12-06T02:08:10+00:00",
+     "summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
-     "published": "2026-12-05T09:36:53+00:00",
-     "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters"
+     "title": "New Zealand's Labour wins second recount in setback for National - Reuters",
+     "published": "2026-12-06T01:22:46+00:00",
+     "summary": "New Zealand's Labour wins second recount in setback for National Reuters"
     },
     {
      "ref": "reuters_world#3",
-     "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued - Reuters",
-     "published": "2026-12-05T09:34:39+00:00",
-     "summary": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-     "published": "2026-12-05T08:52:09+00:00",
+     "published": "2026-12-06T01:22:17+00:00",
      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters"
     },
     {
+     "ref": "reuters_world#4",
+     "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says - Reuters",
+     "published": "2026-12-06T00:12:25+00:00",
+     "summary": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says Reuters"
+    },
+    {
      "ref": "reuters_world#5",
-     "title": "How does the vote for Saxony-Anhalt state premier work? - Reuters",
-     "published": "2026-12-05T08:15:43+00:00",
-     "summary": "How does the vote for Saxony-Anhalt state premier work? Reuters"
+     "title": "Brazil ex-president Bolsonaro released from hospital - Reuters",
+     "published": "2026-12-06T00:06:43+00:00",
+     "summary": "Brazil ex-president Bolsonaro released from hospital Reuters"
     },
     {
      "ref": "reuters_world#6",
-     "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt - Reuters",
-     "published": "2026-12-05T08:09:43+00:00",
-     "summary": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt Reuters"
+     "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad - Reuters",
+     "published": "2026-12-05T22:52:01+00:00",
+     "summary": "US Army executes Fort Hood shooter Nidal Hasan by firing squad Reuters"
     },
     {
      "ref": "reuters_world#7",
-     "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts - Reuters",
-     "published": "2026-12-05T07:52:43+00:00",
-     "summary": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts Reuters"
+     "title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+     "published": "2026-12-05T19:36:54+00:00",
+     "summary": "Hezbollah chief vows more protests against Lebanese government Reuters"
     },
     {
      "ref": "reuters_world#8",
-     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
-     "published": "2026-12-05T07:49:54+00:00",
-     "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters"
+     "title": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
+     "published": "2026-12-05T18:35:43+00:00",
+     "summary": "Incumbent Barrow seeks third term as Gambia votes for president Reuters"
     },
     {
      "ref": "reuters_world#9",
-     "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters",
-     "published": "2026-12-05T07:01:13+00:00",
-     "summary": "US Army prepares to execute Fort Hood shooter Nidal Hasan Reuters"
+     "title": "China says it used water cannon against Philippine vessel in South China Sea - Reuters",
+     "published": "2026-12-05T17:25:42+00:00",
+     "summary": "China says it used water cannon against Philippine vessel in South China Sea Reuters"
     },
     {
      "ref": "reuters_world#10",
-     "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
-     "published": "2026-12-05T06:35:13+00:00",
-     "summary": "TSMC says it has not increased investment in Arizona factory Reuters"
+     "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted - Reuters",
+     "published": "2026-12-05T16:24:28+00:00",
+     "summary": "Twelve killed by Russian attacks on Ukraine, key dam targeted Reuters"
     },
     {
      "ref": "reuters_world#11",
-     "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
-     "published": "2026-12-05T06:07:22+00:00",
-     "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
-     "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says - Reuters",
-     "published": "2026-12-05T05:40:51+00:00",
-     "summary": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
-     "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
-     "published": "2026-12-05T05:20:48+00:00",
-     "summary": "Trump appoints Michael Waltz as White House press secretary Reuters"
-    },
-    {
-     "ref": "reuters_world#14",
-     "title": "Recount confirms Labour as winner in tightly contested NZ electorate - Reuters",
-     "published": "2026-12-05T04:38:42+00:00",
-     "summary": "Recount confirms Labour as winner in tightly contested NZ electorate Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
-     "title": "ICE agent shoots man in Texas, leaving him hospitalized - Reuters",
-     "published": "2026-12-05T04:07:12+00:00",
-     "summary": "ICE agent shoots man in Texas, leaving him hospitalized Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
-     "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
-     "published": "2026-12-05T02:38:00+00:00",
-     "summary": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "Trump touts US industrial revival at defense forum - Reuters",
-     "published": "2026-12-05T02:19:43+00:00",
-     "summary": "Trump touts US industrial revival at defense forum Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "Takeaways from Nvidia CEO Huang's US House testimony - Reuters",
-     "published": "2026-12-05T02:16:24+00:00",
-     "summary": "Takeaways from Nvidia CEO Huang's US House testimony Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters",
-     "published": "2026-12-05T01:26:33+00:00",
-     "summary": "Trump signs orders renaming California forest, peak after John Wayne airport dispute Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
-     "published": "2026-12-05T01:16:12+00:00",
-     "summary": "US Supreme Court clears way for Fort Hood shooter's execution Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt - Reuters",
-     "published": "2026-12-05T01:12:34+00:00",
-     "summary": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
      "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered - Reuters",
-     "published": "2026-12-05T00:42:41+00:00",
+     "published": "2026-12-05T15:46:26+00:00",
      "summary": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered Reuters"
     },
     {
+     "ref": "reuters_world#12",
+     "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+     "published": "2026-12-05T15:23:42+00:00",
+     "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
+     "title": "Former shooter Narang becomes India's Olympic chief as 2036 bid gathers pace - Reuters",
+     "published": "2026-12-05T15:18:17+00:00",
+     "summary": "Former shooter Narang becomes India's Olympic chief as 2036 bid gathers pace Reuters"
+    },
+    {
+     "ref": "reuters_world#14",
+     "title": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke - Reuters",
+     "published": "2026-12-05T14:43:33+00:00",
+     "summary": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
+     "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
+     "published": "2026-12-05T14:35:46+00:00",
+     "summary": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO Reuters"
+    },
+    {
+     "ref": "reuters_world#16",
+     "title": "India's finance minister confident of meeting FY27 fiscal deficit target - Reuters",
+     "published": "2026-12-05T13:36:02+00:00",
+     "summary": "India's finance minister confident of meeting FY27 fiscal deficit target Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
+     "title": "VIDEO: Why the NSA and Big Tech are pushing for new encryption, and fast - Reuters",
+     "published": "2026-12-05T13:27:35+00:00",
+     "summary": "VIDEO: Why the NSA and Big Tech are pushing for new encryption, and fast Reuters"
+    },
+    {
+     "ref": "reuters_world#18",
+     "title": "India's IOC approves $1.8 billion green ammonia, petrochemical projects - Reuters",
+     "published": "2026-12-05T13:19:37+00:00",
+     "summary": "India's IOC approves $1.8 billion green ammonia, petrochemical projects Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
+     "title": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report - Reuters",
+     "published": "2026-12-05T13:05:43+00:00",
+     "summary": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report Reuters"
+    },
+    {
+     "ref": "reuters_world#20",
+     "title": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says - Reuters",
+     "published": "2026-12-05T12:26:28+00:00",
+     "summary": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says Reuters"
+    },
+    {
+     "ref": "reuters_world#21",
+     "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+     "published": "2026-12-05T11:58:22+00:00",
+     "summary": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says Reuters"
+    },
+    {
+     "ref": "reuters_world#22",
+     "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports - Reuters",
+     "published": "2026-12-05T11:19:20+00:00",
+     "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters"
+    },
+    {
      "ref": "reuters_world#23",
-     "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
-     "published": "2026-12-05T00:09:20+00:00",
-     "summary": "Iranian president says Iran is ready for dialogue with US Reuters"
+     "title": "Channel 4 shakes up board amid documentary tensions, Sky News reports - Reuters",
+     "published": "2026-12-05T11:00:01+00:00",
+     "summary": "Channel 4 shakes up board amid documentary tensions, Sky News reports Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-     "published": "2026-12-04T23:30:01+00:00",
-     "summary": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says Reuters"
+     "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement - Reuters",
+     "published": "2026-12-05T10:19:21+00:00",
+     "summary": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement Reuters"
     }
    ]
   }

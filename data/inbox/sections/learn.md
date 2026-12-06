@@ -24,142 +24,217 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2013,
-   "text": "Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.",
+   "year": 2017,
+   "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
    "context": [
-    "On 5 December 2013, a coordinated terrorist attack occurred targeting the Ministry of Defense complex in Sanaa, Yemen. Heavily armed militants utilized a car bomb to breach the gates of the complex before storming it and occupying a hospital within it. The attack, which killed 52 people and injured 167, was claimed by Ansar al-Sharia, an affiliate of al-Qaeda in the Arabian Peninsula (AQAP). AQAP later issued an apology for the attack after footage from within the hospital was broadcast showing the gunmen murdering medical personnel."
+    "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2007,
-   "text": "A gunman killed nine people at a shopping mall in Omaha, Nebraska.",
+   "year": 1999,
+   "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
    "context": [
-    "On December 5, 2007, 19-year-old Robert Arthur Hawkins fatally shot eight people and injured four others in a Von Maur department store at Westroads Mall in Omaha, Nebraska, United States, before dying by suicide. It was the deadliest shooting rampage in Nebraska since the rampage of Charles Starkweather in 1958."
+    "The Recording Industry Association of America (RIAA) is a trade organization representing the United States recording industry. Its members include major record labels and distributors, which the RIAA states \"create, manufacture, and/or distribute approximately 85 percent of all legally sold recorded music in the United States\". The RIAA is headquartered in Washington, D.C."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1972,
-   "text": "Gough Whitlam took office as the 21st Prime Minister of Australia and formed a duumvirate with his deputy Lance Barnard, ending 23 years of Liberal–Country Party government.",
+   "year": 1992,
+   "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
    "context": [
-    "Edward Gough Whitlam was the 21st prime minister of Australia, serving from December 1972 to November 1975. To date the longest-serving federal leader of the Australian Labor Party (ALP), he was notable for being the head of a reformist and socially progressive government that ended with his controversial dismissal by the then governor-general of Australia, Sir John Kerr, at the climax of the 1975 constitutional crisis. Whitlam remains the only Australian prime minister to have been removed from office by a governor-general."
+    "The Babri Masjid was a mosque located in Ayodhya, in the state of Uttar Pradesh, India. According to the mosque's inscriptions, it was built in 935 AH (1528/1529 CE) by Mir Baqi, a commander of the Mughal emperor Babur. The mosque was attacked and demolished by a Hindu nationalist mob in 1992, which ignited communal violence across the Indian subcontinent."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1965,
-   "text": "The \"glasnost meeting\" took place in Moscow, becoming the first demonstration in the Soviet Union after World War II and marking the beginning of the civil rights movement in the country.",
+   "year": 1990,
+   "text": "An Italian Air Force military jet, abandoned by its pilot after an on-board fire, crashed into a high school near Bologna, killing 12 students and injuring 88 other people.",
    "context": [
-    "The glasnost meeting, also known as the glasnost rally, was the first spontaneous public political demonstration in the Soviet Union after the Second World War. It took place in Moscow on 5 December 1965 as a response to the trial of writers Andrei Sinyavsky and Yuli Daniel. The demonstration is considered to mark the beginning of a movement for civil rights in the Soviet Union."
+    "The Italian Air Force is the air force of the Italian Republic. The Italian Air Force was founded as an independent service arm on 28 March 1923 by King Victor Emmanuel III as the Regia Aeronautica. After World War II, when Italy became a republic following a referendum, the Regia Aeronautica was given its current name. Since its formation, the service has held a prominent role in modern Italian military history. The acrobatic display team is the Frecce Tricolori."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1958,
-   "text": "Britain's first motorway, the Preston Bypass, opened to the public.",
+   "year": 1989,
+   "text": "25-year-old Marc Lépine, claiming to be \"fighting feminism\", killed fourteen women before committing suicide at the École Polytechnique in Montreal, Canada.",
    "context": [
-    "A controlled-access highway is a type of highway that has been designed for high-speed vehicular traffic, with all traffic flow—ingress and egress—regulated. Common English terms are freeway, motorway, and expressway. Other similar terms include throughway or thruway and parkway. Some of these may be limited-access highways, although this term can also refer to a class of highways with somewhat less isolation from other traffic."
+    "Marc Lépine was a Canadian mass murderer who perpetrated the École Polytechnique massacre, where he murdered 14 women and wounded another 10 women and four men at École Polytechnique de Montréal, on December 6, 1989."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1952,
-   "text": "The \"Great Smog of London\" (pictured) began and lasted for five days, causing 12,000 deaths and leading to the Clean Air Act 1956.",
+   "year": 1988,
+   "text": "Self-government was granted to the Australian Capital Territory.",
    "context": [
-    "The Great Smog was a severe air pollution event that affected London, England, in December 1952. A period of unusually cold weather, combined with an anticyclone and windless conditions, collected airborne pollutants—mostly arising from the use of coal—to form a thick layer of smog over the city. It lasted from Friday, 5 December, to Tuesday, 9 December 1952, then dispersed quickly when the weather changed."
+    "The history of the Australian Capital Territory (ACT) as a separate administrative division began in 1911, when the land that would comprise the Territory was transferred from New South Wales to the Australian federal government. The territory contains Australia's capital city Canberra and various smaller settlements. Until 1989, it also administered the Jervis Bay Territory, a small coastal region."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1936,
-   "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+   "year": 1982,
+   "text": "The Irish National Liberation Army exploded a time bomb in Ballykelly, Northern Ireland, killing eleven British Army soldiers and six civilians.",
    "context": [
-    "The 1936 Constitution of the Soviet Union, also known as the Stalin Constitution, was the basic law of the USSR adopted on 5 December 1936."
+    "The Irish National Liberation Army is an Irish republican socialist paramilitary group formed on 8 December 1974, during the 30-year period of conflict known as \"the Troubles\". The group seeks to remove Northern Ireland from the United Kingdom and create a socialist republic encompassing all of Ireland. With membership estimated at 80–100 at their peak, it is the paramilitary wing of the Irish Republican Socialist Party (IRSP)."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1936,
-   "text": "The 1936 Soviet constitution, also known as the \"Stalin constitution\", was adopted.",
+   "year": 1975,
+   "text": "Four members of the Provisional Irish Republican Army took two people hostage in a house on Balcombe Street in London, surrendering six days later.",
    "context": [
-    "The 1936 Constitution of the Soviet Union, also known as the Stalin Constitution, was the basic law of the USSR adopted on 5 December 1936."
+    "The Provisional Irish Republican Army, officially known as the Irish Republican Army and informally known as the Provos, was an Irish republican paramilitary force that sought to end British rule in Northern Ireland, facilitate Irish reunification and bring about an independent socialist republic, which would encompass all of Ireland. It was the most active republican paramilitary group during the Troubles. It argued that the all-island Irish Republic continued to exist, and it saw itself as that state's army, the sole legitimate successor to the original IRA from the Irish War of Independence. It was designated a terrorist organisation in the United Kingdom and an unlawful organisation in the Republic of Ireland, both of whose authority it rejected."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1918,
-   "text": "National Guards and Sokol volunteers protested in Zagreb, leading to an armed clash with regiments of the Home Guard and former Common Army.",
+   "year": 1967,
+   "text": "American physician Adrian Kantrowitz and his team performed the world's first pediatric heart transplant at Maimonides Medical Center in New York City.",
    "context": [
-    "The Sokol movement is an all-age gymnastics organization founded in Prague in the Czech lands of Austria-Hungary in 1862 by Miroslav Tyrš and Jindřich Fügner. It was based upon the principle of \"a strong mind in a sound body\". Sokol, through lectures, discussions, and group outings, provided what Tyrš viewed as physical, moral, and intellectual training for the nation. This training extended to men of all ages and classes, and eventually to women."
+    "Adrian Kantrowitz was an American cardiac surgeon whose team performed the world's second heart transplant attempt at Maimonides Medical Center in Brooklyn, New York on December 6, 1967. The infant lived for only six hours. At a press conference afterwards, Kantrowitz emphasized that he considered the operation to have been a failure."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1914,
-   "text": "The Imperial Trans-Antarctic Expedition began in an attempt to make the first land crossing of Antarctica.",
+   "year": 1957,
+   "text": "The first U.S. attempt to launch a satellite failed with an explosion on the launch pad at Cape Canaveral.",
    "context": [
-    "The Imperial Trans-Antarctic Expedition of 1914–1917 is considered to be the last major expedition of the Heroic Age of Antarctic Exploration. Conceived by Sir Ernest Shackleton, the expedition was an attempt to make the first land crossing of the Antarctic continent. After Roald Amundsen's South Pole expedition in 1911, this crossing remained, in Shackleton's words, the \"one great main object of Antarctic journeyings\". Shackleton's expedition failed to accomplish this objective but became recognised instead as an epic feat of endurance."
+    "Vanguard TV-3, was the first attempt of the United States to launch a satellite into orbit around the Earth, after the successful Soviet launches of Sputnik 1 and Sputnik 2. Vanguard TV-3 was a small satellite designed to test the launch capabilities of the three-stage Vanguard and study the effects of the environment on a satellite and its systems in Earth orbit. It was also to be used to obtain geodetic measurements through orbit analysis. Solar cells on Vanguard TV-3 were manufactured by Bell Laboratories."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1807,
-   "text": "Napoleonic Wars: British ships began a raid on Griessie after the Dutch captain refused a British demand for surrender.",
+   "year": 1956,
+   "text": "At the Melbourne Olympics, 14-year-old swimmer Sandra Morgan became the youngest Australian to win an Olympic gold medal.",
    "context": [
-    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
+    "The 1956 Summer Olympics, officially the Games of the XVI Olympiad and officially branded as Melbourne 1956, were an international multi-sport event held in Melbourne, Victoria, Australia, from 22 November to 8 December 1956, with the exception of the equestrian events, which were held in Stockholm, Sweden, in June 1956. The Soviet Union won the most gold and overall medals at these Games."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1775,
-   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
+   "year": 1956,
+   "text": "In what became known as the Blood in the Water match at the Melbourne Olympics, the Hungarian water polo team defeated the Soviet Union 4–0 against the background of the Hungarian Revolution.",
    "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+    "\n\nThe \"Blood in the Water\" match was a water polo match between Hungary and the USSR at the 1956 Melbourne Olympics. The semi-final match took place on 6 December 1956 against the background of the recent Hungarian Revolution, and saw Hungary defeat the USSR 4–0. The name was coined after Hungarian player Ervin Zádor emerged during the last two minutes with blood pouring from above his eye after being punched by Soviet player Valentin Prokopov."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1775,
-   "text": "American Revolutionary War: Continental Army colonel Henry Knox arrived at Fort Ticonderoga in New York to arrange the transport of 60 tons of artillery (depicted) to support the siege of Boston.",
+   "year": 1942,
+   "text": "The Holocaust: Members of the German Ordnungspolizei massacred 31 people in Stary Ciepielów and Rekówka within occupied Poland for helping Jews.",
    "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1757,
-   "text": "Seven Years' War: Prussian troops under Frederick the Great defeated Austrian forces at the Battle of Leuthen (pictured).",
+   "year": 1941,
+   "text": "The British Secret Intelligence Service established a facility known as Camp X (pictured) in Ontario, Canada, to train covert agents in clandestine operations.",
    "context": [
-    "The Seven Years' War, 1756 to 1763, was a global conflict fought by numerous great powers, primarily in Europe, with significant subsidiary campaigns in North America and the Indian subcontinent. The primary warring states were Great Britain and Prussia fighting against France and Austria, with other countries joining these coalitions: Portugal, Spain, Sweden, and Russia, plus Saxony and many other minor states of the Holy Roman Empire. Related conflicts include the Third Silesian War, French and Indian War, Third Carnatic War, Anglo-Spanish War (1762–1763), and Spanish–Portuguese War."
+    "The Secret Intelligence Service (SIS), commonly known as MI6, is the foreign intelligence service of the United Kingdom, tasked mainly with the covert overseas collection and analysis of human intelligence on foreign nationals in support of its Five Eyes partners. SIS is one of the British intelligence agencies and the chief of the Secret Intelligence Service is directly accountable to the foreign secretary."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1484,
-   "text": "Pope Innocent VIII issued the papal bull Summis desiderantes affectibus, which gave the Dominican inquisitor Heinrich Kramer the explicit authority to prosecute witchcraft in Germany.",
+   "year": 1933,
+   "text": "In United States v. One Book Called Ulysses  Judge John M. Woolsey ruled that James Joyce's novel Ulysses was not obscene, allowing it to be imported into the United States.",
    "context": [
-    "Pope Innocent VIII, born Giovanni Battista Cybo, was head of the Catholic Church and leader of the Papal States from 29 August 1484 to his death, in July 1492. Son of the viceroy of Naples, Cybo spent his early years at the Neapolitan court. He became a priest in the retinue of Cardinal Calandrini, half-brother to Pope Nicholas V (1447–55); Bishop of Savona under Pope Paul II; and with the support of Cardinal Giuliano Della Rovere he was made a cardinal by Pope Sixtus IV. After intense politicking by Della Rovere, Cybo was elected pope in 1484. King Ferdinand I of Naples had supported Cybo's competitor, Rodrigo Borgia. The following year, Pope Innocent supported the barons in their failed revolt."
+    "\n\n\nUnited States v. One Book Called Ulysses, 5 F. Supp. 182, affirmed in United States v. One Book Entitled Ulysses by James Joyce , 72 F. 705 (1934) is a landmark decision of the United States District Court for the Southern District of New York in a case dealing with freedom of expression. At issue was whether James Joyce's 1922 novel Ulysses was obscene. In deciding it was not, District Court Judge John Munro Woolsey opened the door to importation and publication of serious works of literature that used coarse language or involved sexual subjects."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1456,
-   "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
+   "year": 1917,
+   "text": "A ship carrying TNT and picric acid in Halifax Harbour, Canada, caught fire after a collision and caused one of the largest accidental explosions in history (pictured).",
    "context": [
-    "On December 5, 1456, the largest earthquake to occur on the Italian Peninsula in historical times struck the Kingdom of Naples. The earthquake had an estimated moment magnitude of Mw 7.19–7.4, and was centred near the town of Pontelandolfo in the present-day Province of Benevento, southern Italy. Earning a level of XI (Extreme) on the Modified Mercalli intensity scale, the earthquake caused widespread destruction in central and southern Italy. Estimates of the death toll range greatly with up to 70,000 deaths reported. It was followed by two strong Mw 7.0 and 6.0 earthquakes to the north on December 30. The earthquake sequence is considered the largest in Italian history, and one of the most studied."
+    "Trinitrotoluene, more commonly known as TNT, is a chemical compound with the formula C6H2(NO2)3CH3. TNT is occasionally used as a reagent in chemical synthesis, but it is best known as an explosive material with convenient handling properties. The explosive yield of TNT is a standard comparative convention of bombs and asteroid impacts. In chemistry, TNT is used to generate charge transfer salts. TNT has contaminated ecosystems, and been found in fish."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1456,
-   "text": "The first of two major earthquakes struck the Kingdom of Naples, killing up to 70,000 people.",
+   "year": 1917,
+   "text": "World War I: USS Jacob Jones became the first American destroyer to be sunk by enemy action when it was torpedoed by German submarine SM U-53.",
    "context": [
-    "On December 5, 1456, the largest earthquake to occur on the Italian Peninsula in historical times struck the Kingdom of Naples. The earthquake had an estimated moment magnitude of Mw 7.19–7.4, and was centred near the town of Pontelandolfo in the present-day Province of Benevento, southern Italy. Earning a level of XI (Extreme) on the Modified Mercalli intensity scale, the earthquake caused widespread destruction in central and southern Italy. Estimates of the death toll range greatly with up to 70,000 deaths reported. It was followed by two strong Mw 7.0 and 6.0 earthquakes to the north on December 30. The earthquake sequence is considered the largest in Italian history, and one of the most studied."
+    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1912,
+   "text": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
+   "context": [
+    "The Nefertiti Bust is a painted stucco-coated limestone bust of Nefertiti, the Great Royal Wife of Egyptian pharaoh Akhenaten. It is on display in the Neues Museum of Berlin."
+   ]
+  },
+  {
+   "ref": "wikipedia#18",
+   "year": 1907,
+   "text": "A mine explosion in Monongah, West Virginia, killed 362 people and led to the establishment of the United States Bureau of Mines.",
+   "context": [
+    "The Monongah mining disaster was a coal mine explosion on December 6, 1907, at Fairmont Coal Company's Nos. 6 and 8 mines in Monongah, West Virginia, which killed 362 miners. It has been described as \"the worst mining disaster in American history\" and was one of the contributing events that led to the creation of the United States Bureau of Mines."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1904,
+   "text": "President Theodore Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, justifying the exercise of \"international police power\" by the U.S. in the Western Hemisphere.",
+   "context": [
+    "Theodore Roosevelt Jr. was the 26th president of the United States, serving from 1901 to 1909. A member of the Republican Party and the 25th vice president, he assumed the presidency after President William McKinley was assassinated. Roosevelt was the youngest person to be president, at 42 years old."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 1865,
+   "text": "Slavery in the United States was officially abolished with the ratification of the Thirteenth Amendment to the U.S. Constitution.",
+   "context": [
+    "The legal institution of chattel slavery, comprising the enslavement primarily of Africans and African Americans, was prevalent in the United States from its founding in 1776 until 1865, predominantly in the South. Slavery was found throughout European colonization in the Americas. From 1526, during the early colonial period, it was practiced in what became Britain's colonies, including the Thirteen Colonies that formed the United States. Under the law, children were born into slavery, and an enslaved person was treated as property that could be bought, sold, or given away. Slavery persisted in about half of the U.S. states until its abolition after the civil war between the North and the South in 1865. Issues involving slavery seeped into every aspect of national politics, economics, and social customs. In the decades after Reconstruction ended in 1877, many of slavery's economic and social functions continued through segregation, sharecropping, and convict leasing. Involuntary servitude as a punishment for crime remains legal."
+   ]
+  },
+  {
+   "ref": "wikipedia#21",
+   "year": 1846,
+   "text": "Mexican–American War: American and Mexican forces clashed at the Battle of San Pasqual, a series of skirmishes near San Diego, California.",
+   "context": [
+    "The Mexican–American War, also known in the United States as the Mexican War and in Mexico as the United States intervention in Mexico, was an invasion of Mexico by the United States. It followed the 1845 American annexation of Texas, which Mexico still considered its territory because it refused to recognize the Treaties of Velasco, signed by then-general Antonio López de Santa Anna when he was held captive by the Texian Army during the 1836 Texas Revolution. The Republic of Texas was de facto an independent country, but most of its Anglo-American citizens who had moved from the United States to Texas after 1822 wanted to be annexed by the United States."
+   ]
+  },
+  {
+   "ref": "wikipedia#22",
+   "year": 1803,
+   "text": "Haitian Revolution: Nearly all the final French ships in Haiti were captured by the Royal Navy when they attempted to evade the blockade of Saint-Domingue.",
+   "context": [
+    "The Haitian Revolution, also known as the Haitian War of Independence, was an armed conflict and insurrection by enslaved Black Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti. The revolution is one of the only known slave rebellions in human history that led to the founding of a state which was both free from slavery and ruled by former enslaved captives."
+   ]
+  },
+  {
+   "ref": "wikipedia#23",
+   "year": 1240,
+   "text": "After days of bombardment, Mongol invaders under Batu Khan breached the walls of Kiev and sacked the city.",
+   "context": [
+    "The Mongol Empire invaded and conquered much of the Kievan Rus' in the mid-13th century, sacking numerous cities such as Ryazan, Yaroslavl, Pereyaslavl and Vladimir, including the largest: Kiev and Chernigov. The siege of Kiev in 1240 by the Mongols is generally held to mark the end of the state of Kievan Rus', which had already been undergoing fragmentation. Many other principalities and urban centres in the northwest and southwest escaped complete destruction or suffered little to no damage from the Mongol invasion, including Galicia–Volhynia, Pskov, Smolensk, Polotsk, Vitebsk, and probably Rostov and Uglich."
+   ]
+  },
+  {
+   "ref": "wikipedia#24",
+   "year": 1060,
+   "text": "Béla I (pictured) was crowned King of Hungary in Székesfehérvár.",
+   "context": [
+    "Béla I the Boxer or the Wisent was King of Hungary from 1060 until his death. He descended from a younger branch of the Árpád dynasty. Béla's baptismal name was Adalbert. He left Hungary in 1031, together with his brothers, Levente and Andrew, after the execution of their father, Vazul. Béla settled in Poland and married Richeza, daughter of Polish king Mieszko II Lambert."
+   ]
+  },
+  {
+   "ref": "wikipedia#25",
+   "year": 963,
+   "text": "Leo VIII was ordained a bishop, claiming the Holy See as an antipope supported by Otto the Great.",
+   "context": [
+    "Pope Leo VIII was a Roman prelate who claimed the Holy See from 963 until 964 in opposition to John XII and Benedict V and again from 23 June 964 to his death. Today, he is considered by the Catholic Church to have been an antipope during the first period and the legitimate pope during the second. An appointee of Holy Roman Emperor Otto I, Leo VIII's pontificate occurred after the period known as the saeculum obscurum."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Runway (זמן עד שנגמר הכסף)",
+  "Greenwashing (הלבנה ירוקה)",
+  "Move the needle (להזיז את המחוג)",
   "Covenant (תנאי מגן בחוזה חוב)",
   "Asset-light (מודל עסקי קל-נכסים)",
   "Too big to fail (גדול מכדי להיכשל)",
@@ -246,10 +321,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "In the weeds (שקוע בפרטים הקטנים)",
   "Circuit breaker (מנתק מעגל)",
   "Risk-off (מצב הימנעות מסיכון)",
-  "Throwing the baby out with the bathwater (לשפוך את התינוק עם המים)",
-  "Net interest margin (מרווח ריבית נקי)",
-  "Race to the bottom (מירוץ לתחתית)",
-  "Skin in the game (עור במשחק)"
+  "Throwing the baby out with the bathwater (לשפוך את התינוק עם המים)"
  ]
 }
 </input>

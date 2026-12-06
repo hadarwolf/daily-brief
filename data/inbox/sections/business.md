@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+     "published": "2026-12-06T01:00:00+00:00",
+     "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+     "published": "2026-12-06T00:13:07+00:00",
+     "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+     "published": "2026-12-06T00:00:00+00:00",
+     "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+     "published": "2026-12-05T20:22:24+00:00",
+     "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027."
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+     "published": "2026-12-05T20:00:00+00:00",
+     "summary": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market."
+    },
+    {
+     "ref": "bloomberg_markets#5",
+     "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+     "published": "2026-12-05T16:26:55+00:00",
+     "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#6",
+     "title": "By The Way: Headlines You May Have Missed",
+     "published": "2026-12-05T16:23:17+00:00",
+     "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#7",
+     "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
+     "published": "2026-12-05T15:54:36+00:00",
+     "summary": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming case involving deportations to third countries and the political challenges surrounding potential Su"
+    },
+    {
+     "ref": "bloomberg_markets#8",
+     "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+     "published": "2026-12-05T15:38:35+00:00",
+     "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#9",
+     "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+     "published": "2026-12-05T15:11:25+00:00",
+     "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speaking with host David Gura they offer differing perspectives on Trump’s diplomatic approach, NATO’s secu"
+    },
+    {
+     "ref": "bloomberg_markets#10",
+     "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+     "published": "2026-12-05T15:03:56+00:00",
+     "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 200 years. Former Bridgewater chief investment strategist Rebecca Patterson discusses why sovereign w"
+    },
+    {
+     "ref": "bloomberg_markets#11",
+     "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+     "published": "2026-12-05T14:57:41+00:00",
+     "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial hub. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#12",
+     "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+     "published": "2026-12-05T14:43:32+00:00",
+     "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedules, overspending and limited credit reporting can create hidden debt risks as consumers face growin"
+    },
+    {
+     "ref": "bloomberg_markets#13",
+     "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+     "published": "2026-12-05T14:14:24+00:00",
+     "summary": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter."
+    },
+    {
+     "ref": "bloomberg_markets#14",
+     "title": "Midwest Steel Hub Gets More Pollution Under Trump",
+     "published": "2026-12-05T13:43:31+00:00",
+     "summary": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 postponed them. Bloomberg’s Leslie Kaufman speaks to Gary residents to explain the repercussion of those delays. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#15",
+     "title": "Trump’s Defense Vision Meets a Divided Congress",
+     "published": "2026-12-05T13:15:27+00:00",
+     "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alongside Christina Ruffini and Tim Stenovec, speaks with Bloomberg’s Courtney McBride and Axios’ Hans N"
+    },
+    {
+     "ref": "bloomberg_markets#16",
+     "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+     "published": "2026-12-05T13:03:02+00:00",
+     "summary": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#17",
      "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
      "published": "2026-12-05T10:59:54+00:00",
      "summary": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#18",
      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
      "published": "2026-12-05T10:35:45+00:00",
      "summary": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region."
     },
     {
-     "ref": "bloomberg_markets#2",
-     "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-     "published": "2026-12-05T09:45:02+00:00",
-     "summary": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data."
-    },
-    {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#19",
      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
      "published": "2026-12-05T09:00:00+00:00",
      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and plowed much of the cash into the booming AI trade in the US."
-    },
-    {
-     "ref": "bloomberg_markets#4",
-     "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-     "published": "2026-12-05T08:22:43+00:00",
-     "summary": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive."
-    },
-    {
-     "ref": "bloomberg_markets#5",
-     "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
-     "published": "2026-12-05T06:00:00+00:00",
-     "summary": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer."
-    },
-    {
-     "ref": "bloomberg_markets#6",
-     "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
-     "published": "2026-12-05T05:05:02+00:00",
-     "summary": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances."
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
-     "published": "2026-12-05T03:15:20+00:00",
-     "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive."
-    },
-    {
-     "ref": "bloomberg_markets#8",
-     "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
-     "published": "2026-12-05T02:07:25+00:00",
-     "summary": "At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
-     "published": "2026-12-05T00:13:10+00:00",
-     "summary": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a freight railroad shows why patient capital plays a different game. Plus, what happens to affordable hou"
-    },
-    {
-     "ref": "bloomberg_markets#10",
-     "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-     "published": "2026-12-05T00:03:34+00:00",
-     "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, and why his core principles still apply in a world of AI and rapid technological change. Irv Blumkin"
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
-     "published": "2026-12-04T22:18:13+00:00",
-     "summary": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's push into banking and financial services. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
-     "published": "2026-12-04T22:15:57+00:00",
-     "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
-     "published": "2026-12-04T21:57:34+00:00",
-     "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PensionBee CEO Romi Savova and Mastercard Economics Institute Chief Economist Michelle Meyer. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
-     "published": "2026-12-04T21:56:22+00:00",
-     "summary": "El auge de los pequeños inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociación a 23 horas diarias. Sin embargo, los críticos advierten que la falta de liquidez podría aumentar la volatilidad."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
-     "published": "2026-12-04T21:54:49+00:00",
-     "summary": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
-     "published": "2026-12-04T21:53:34+00:00",
-     "summary": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations."
-    },
-    {
-     "ref": "bloomberg_markets#17",
-     "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-     "published": "2026-12-04T18:03:45+00:00",
-     "summary": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors."
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
-     "published": "2026-12-04T12:26:06+00:00",
-     "summary": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
-     "published": "2026-12-03T22:25:57+00:00",
-     "summary": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence."
     }
    ]
   },
@@ -144,75 +144,51 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+     "published": "2026-12-05T21:31:08+00:00",
+     "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper"
+    },
+    {
+     "ref": "ft_home#1",
+     "title": "US military executes Fort Hood murderer by firing squad",
+     "published": "2026-12-05T21:07:45+00:00",
+     "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009"
+    },
+    {
+     "ref": "ft_home#2",
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "published": "2026-12-05T19:33:59+00:00",
+     "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+     "published": "2026-12-05T15:37:42+00:00",
+     "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+     "published": "2026-12-05T12:00:09+00:00",
+     "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident"
+    },
+    {
+     "ref": "ft_home#5",
      "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
      "published": "2026-12-05T09:50:43+00:00",
      "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says"
     },
     {
-     "ref": "ft_home#1",
-     "title": "The rise of the populist right is not a mystery",
-     "published": "2026-12-05T05:01:15+00:00",
-     "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip"
-    },
-    {
-     "ref": "ft_home#2",
+     "ref": "ft_home#6",
      "title": "Suffer more to savour more",
      "published": "2026-12-05T05:00:57+00:00",
      "summary": "The case for winter and other hardships"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#7",
      "title": "Warren Buffett and the triumph of the casino",
      "published": "2026-12-05T05:00:56+00:00",
      "summary": "Value still matters in an era of frothy technology stocks and social media hype"
-    },
-    {
-     "ref": "ft_home#4",
-     "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-     "published": "2026-12-05T04:18:42+00:00",
-     "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang"
-    },
-    {
-     "ref": "ft_home#5",
-     "title": "Nvidia filing delay raises new questions for chip group",
-     "published": "2026-12-05T02:50:21+00:00",
-     "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting"
-    },
-    {
-     "ref": "ft_home#6",
-     "title": "US pilot rescued after F-16 fighter jet downed near Iran",
-     "published": "2026-12-05T01:57:11+00:00",
-     "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down"
-    },
-    {
-     "ref": "ft_home#7",
-     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-     "published": "2026-12-04T23:08:10+00:00",
-     "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens"
-    },
-    {
-     "ref": "ft_home#8",
-     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-     "published": "2026-12-04T21:53:10+00:00",
-     "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research"
-    },
-    {
-     "ref": "ft_home#9",
-     "title": "US Supreme Court allows firing squad execution of former soldier",
-     "published": "2026-12-04T20:47:13+00:00",
-     "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009"
-    },
-    {
-     "ref": "ft_home#10",
-     "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
-     "published": "2026-12-04T18:36:42+00:00",
-     "summary": "Department of Justice had asked US district judge to order former Trump official to serve five-year term"
-    },
-    {
-     "ref": "ft_home#11",
-     "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-     "published": "2026-12-04T17:04:25+00:00",
-     "summary": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action"
     }
    ]
   },
@@ -222,150 +198,151 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "אבישר בן חורין תהיה שרת האוצר הראשונה; איתן גינזבורג — שר הבריאות",
+     "published": "2026-12-05T23:36:53+00:00",
+     "summary": "מינויה המפתיע של אבישר בן חורין התאפשר לאחר שחברי ביחד הסכימו להתמזג עם מפלגת ישר של גדי איזנקוט ■ המינוי צפוי לקשיים ברקע הפוטנציאל לניגוד עניינים עם עסקי התקשורת של בעלה ■ שאול מרידור צפוי לכהן כשר הכלכלה"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "אנתרופיק ו-OpenAI בהודעה משותפת: זיהינו חולשות בהצפנת האינטרנט — ונגביר מאמצי אבטחה",
+     "published": "2026-12-05T19:49:27+00:00",
+     "summary": "שתי חברות הבינה המלאכותית הודיעו כי יעבירו את המערכות שלהן לתקני הצפנה פוסט־קוונטיים עד סוף המחצית הראשונה של 2027 ■ ההודעה מצטרפת לשורת התבטאויות מצד ענקיות טכנולוגיה וממשלת ארה\"ב הקוראות לשנות מן היסוד את אופן פעולת ההצפנה"
+    },
+    {
+     "ref": "themarker#2",
+     "title": "די להתפתל: זה המחיר שננקב עבור הראש של נתניהו, ואיזנקוט הסכים לשלם",
+     "published": "2026-12-05T18:03:02+00:00",
+     "summary": "זה לא חוק גיוס. זו פצצה עם מנגנון השהיה, כשהנצרה בידי יהדות התורה ■ איזנקוט ויתר על משילות, ותקציב 2027 יוכרע אצל הרבנים ■ היו\"ר המיועד לוועדת הכספים אופטימי כי \"לאשכנזים חילונים מהמרכז מותר הכל\""
+    },
+    {
+     "ref": "themarker#3",
+     "title": "נטפים תעבור לשליטת מאט הולדינג הספרדית לפי שווי של 1.2 מיליארד דולר",
+     "published": "2026-12-05T14:40:51+00:00",
+     "summary": "מאט הולדינג תרכוש 70% ממניות חברת ההשקיה ■ קיבוץ חצרים, שהקים את נטפים, יגדיל את אחזקתו מ–20% ל–30%"
+    },
+    {
+     "ref": "themarker#4",
+     "title": "השבוע הקשה של אנבידיה מאותת: המשבר בחברה רחוק מלהסתיים",
+     "published": "2026-12-05T14:38:33+00:00",
+     "summary": "ההודעה לגבי דחיית פרסום דו\"חותיה של אנבידיה התפרסמה לאחר השימועים הלא מחמיאים למנכ\"ל ג'נסן הואנג בקונגרס ■ וזו רק ההתחלה"
+    },
+    {
+     "ref": "themarker#5",
+     "title": "הביטקוין יורד קרוב ל–42 אלף דולר — והחששות בוול סטריט רק מעמיקים",
+     "published": "2026-12-05T13:32:53+00:00",
+     "summary": "בוול סטריט מוטרדים כבר חודשים מהשאלה אם קדחת הבינה המלאכותית תניב מספיק רווחים כדי להצדיק את הסכומים העצומים המושקעים בה ■ נפילת הביטקוין העלתה למוקד סיכון טכנולוגי אחר"
+    },
+    {
+     "ref": "themarker#6",
+     "title": "אחרי האמירויות, גם עיראק מאיימת לעזוב: האם אופ\"ק בדרך להתפרק?",
+     "published": "2026-12-05T11:36:40+00:00",
+     "summary": "עיראק, שנתונה תחת לחץ פיננסי כבד, מטילה ספק בנחיצות קרטל הנפט ושוקלת לפרוש ממנו ■ איחוד האמירויות ואנגולה כבר פרשו מהארגון ■ האם סעודיה תצליח למנוע ממדינות נוספות לעזוב?"
+    },
+    {
+     "ref": "themarker#7",
      "title": "המכוניות בעולם הולכות וגדלות — וזה עלול להיות מסוכן",
      "published": "2026-12-05T10:32:46+00:00",
      "summary": "קמפיין בבריטניה הטביע את המונח Carspreading לתיאור הממדים ההולכים וגדלים של מכוניות וההשפעה השלילית שלהן על חיי בני האדם ובריאותם"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#8",
      "title": "\"היתרון הגדול הפך לחולשה של הביטקוין\": בענף הקריפטו חוששים מפריצת דרך קוונטית",
      "published": "2026-12-05T09:51:00+00:00",
      "summary": "האזהרה מפני הסכנה של התקדמות בתחום המחשוב הקוונטי בסיוע כלי AI עוררה מחדש את הדיון בפתרונות הצפנה חלופיים להגנה על נכסים דיגיטליים ■ הביטקוין נפל ביום שישי מתחת לכ־48 אלף דולר, רמתו הנמוכה מאז פברואר 2024"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#9",
      "title": "דחיית הדו\"ח של אנבידיה היא לא תקלה טכנית — היא מבחן לבקרה הפנימית",
      "published": "2026-12-05T09:40:30+00:00",
      "summary": "אנבידיה אומרת שהחולשות בבקרה שלה לא גרמו לעיוות התוצאות שכבר פירסמה, אך מודה שטעות מהותית עלולה הייתה לחמוק מהבדיקות ■ הגילוי מעורר ספק ביכולתו של הדירקטוריון לפקח על הדיווח הכספי של החברה"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#10",
      "title": "אאוטבריין מפטרת 220 עובדים, שנה אחרי סבב הקיצוצים הקודם",
      "published": "2026-12-05T09:25:21+00:00",
      "summary": "טידס, לשעבר אאוטבריין, תקצץ 17% מכוח האדם שלה במסגרת תוכנית התייעלות שצפויה לחסוך לה 60 מיליון דולר בשנה ■ החברה לא פירטה כמה מהמפוטרים יהיו עובדים בישראל"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#11",
      "title": "\"לא קיימה סביבת בקרה אפקטיבית\": אנבידיה דוחה את הגשת הדו\"ח הרבעוני בגלל פרשת הואנג",
      "published": "2026-12-05T05:16:35+00:00",
      "summary": "החברה הודיעה לרשות ניירות ערך כי \"חולשה מהותית בבקרה הפנימית\" שלה מעוררת ספק באמינות הדו\"חות שלה, לרבות אלה שכבר הוגשו"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#12",
      "title": "וול סטריט נסגרה בירידות, בהובלת מניות השבבים",
      "published": "2026-12-04T21:01:00+00:00",
      "summary": "אנבידיה נפלה ב-8% ■ בניגוד לתחזיות הצמיחה: שוק העבודה בארה\"ב איבד אלפי משרות בנובמבר ■ דיווח של וול סטריט ג'ורנל לפיו OpenAI לא עומדת ביעדים שקבעה לרבעון הרביעי טילטל את שוק המניות ■ הביטקוין צנח ב-8%"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#13",
      "title": "המפולת בקריפטו מחריפה: הביטקוין נפל מתחת ל-50 אלף דולר",
      "published": "2026-12-04T20:09:23+00:00",
      "summary": "המטבע ירד לרמתו הנמוכה מאז אוגוסט 2024, על רקע חששות מהשלכות הבינה המלאכותית והמחשוב הקוונטי על אבטחת הנכסים הדיגיטליים ■ דו\"ח התעסוקה החלש בארה\"ב לא הצליח לעורר את תיאבון המשקיעים לנכסים מסוכנים"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#14",
      "title": "ירושלים התחדשה בעוד מקטע של רכבת קלה; ליאון: המקטע בבר אילן ייפתח ב-2027",
      "published": "2026-12-04T14:51:07+00:00",
      "summary": "הנוסעים שהגיעו למרות הגשם והקור העידו על \"קצב לא רע\" של הרכבת הקלה במקטע החדש בקו הירוק, שמגיע עד שכונת גילה ■ אחרי מעשי ונדליזם באתר העבודות במקטע בר אילן בידי חרדים קיצוניים, ראש העיר משה ליאון אמר ל–TheMarker כי גם מקטע זה ייפתח ב-2027, ובסוף 2028 יפעל חלק מהקו הכחול"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#15",
      "title": "חברת טילי השיוט קובננט גייסה עוד 500 מיליון דולר – והגיעה לשווי של 4 מיליארד דולר",
      "published": "2026-12-04T14:34:05+00:00",
      "summary": "הגיוס מתבצע שנתיים וחצי לאחר הקמת החברה ו-3 חודשים לאחר שנחשפה לראשונה ■ החברה פיתחה טיל שיוט בשם Anthem, שנועד להיות אלטרנטיבה זולה לטילי שיוט יקרים כמו הטומהוק האמריקאי ■ לקובננט יש פעילות ייצור ומו\"פ בשטח כולל של כ–3,000 מ\"ר בישראל, ולפי הערכה היא מעסיקה במדינה יותר מ–200 עובדים"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#16",
      "title": "הרכב נתקע בשטחים. המבוטחת נטשה מחשש לחייה ומנורה סירבה לשלם על גניבתו",
      "published": "2026-12-04T14:32:13+00:00",
      "summary": "לין נאלצה להשאיר את רכבה בשולי הכביש סמוך לכפר פלסטיני, מחשש לביטחונה, וכעבור כמה שעות גילתה כי הוא נגנב ■ בית המשפט קבע כי החלטתה לעזוב את המקום הייתה מוצדקת, ובכל זאת פסק לה פיצוי חלקי בלבד"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#17",
      "title": "אפקט אנבידיה הגיע לדו\"חות OECD: ישראל תצמח ב-3.1% בלעדיה",
      "published": "2026-12-04T12:58:33+00:00",
      "summary": "ה-OECD מצטרף לבנק ישראל וללמ\"ס ומצביע על נתוני הצמיחה של אנבידיה כגורם מקרו כלכלי במשק הישראלי, שיש להציג בנפרד בניתוח הכלכלה הישראלית"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#18",
      "title": "\"הדבר האחרון שהשוק היה צריך\": ספקות סביב OpenAI מפילים את בורסות העולם",
      "published": "2026-12-04T11:37:15+00:00",
      "summary": "הדיווח לפיו חברת הבינה המלאכותית החמיצה את יעדי הצמיחה של עצמה הביאו לנפילות חדות במסחר באסיה - והחוזים על מדדי וול סטריט נסוגים בעד 2% ■ \"הפצע שהשוק עדיין לא החלים ממנו נפתח כעת מחדש\", אומרת אנליסטית שווקים בחברת ואנטג'"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#19",
      "title": "חדרה: דירת 3 חדרים נמכרה ב–2.1 מיליון שקל — ודירת 4 חדרים ב–1.3 מיליון",
      "published": "2026-12-04T11:04:53+00:00",
      "summary": "וגם: דירת גג בת 5 חדרים בפתח תקווה, עם גג של 93 מ\"ר, עם חניה, נמכרה ב-2 מיליון שקל ■ ובכמה נמכר קוטג' דו־משפחתי עם 5 חדרים בבאר שבע?"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#20",
      "title": "נשיא ארגנטינה מטיל סנקציות על גופים ישראליים המעורבים בפרויקט הנפט של נאוויטס",
      "published": "2026-12-04T11:03:59+00:00",
      "summary": "ממשלת ארגנטינה תפתח בהליכים מנהליים ותטיל סנקציות נגד גופים המעורבים בפרויקט סי-ליון שבאיי פוקלנד, ביניהם שלושה ישראליים: איילים קרנות נאמנות, תמיר פישמן ומור ■ נאוויטס: \"ארגנטינה מנסה להלך אימים על גופים עסקיים ומשקיעים\""
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#21",
      "title": "הבורסה ננעלה ביציבות; הולנדיה נחלשה ביומה הראשון",
      "published": "2026-12-04T08:18:00+00:00"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#22",
      "title": "\"האמינות שלך מוטלת בספק כבד\": הואנג ספג מתקפה דו־מפלגתית בעדותו בסנאט",
      "published": "2026-12-04T07:32:49+00:00",
      "summary": "הנשיא טראמפ קרא לחקירה של ענקית השבבים אנבידיה ובכיריה \"קשוחה וממצה\", כשהמנכ\"ל העיד בוועדת הבנקאות של הסנאט ■ הואנג הודה בראשונה כי באנבידיה התעוררו ספקות לגבי החברה הסינגפורית שעם המייסדת שלה הוא ניהל רומן — החשודה בריגול למען סין"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#23",
      "title": "בעוד המשקיעים בת\"א ממתינים ל\"עלה בידי\", הדיווח על OpenAI מסבך את התמונה",
      "published": "2026-12-04T06:48:59+00:00",
      "summary": "חברת OpenAI אינה עומדת ביעדי הצמיחה, ובענף הנדל\"ן עשויים המשקיעים גם היום להזרים ביקושים למניות הסקטור ■ אילו עוד מניות ירכזו עניין במסחר?"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#24",
      "title": "מאמינה במתחרה: כלל ביטוח רכשה כ-7% ממניות הפניקס בכ-3 מיליארד שקל",
      "published": "2026-12-04T05:56:22+00:00"
-    },
-    {
-     "ref": "themarker#18",
-     "title": "דיווח: קצב ההכנסות של OpenAI לא צמח מאז ספטמבר, ונמוך מהיעד לרבעון הרביעי",
-     "published": "2026-12-04T05:29:06+00:00",
-     "summary": "מקורות המעורים בפרטים אמרו לוול סטריט ג'ורנל כי חברת הבינה המלאכותית החמיצה ב-20% את יעד הצמיחה שלה. הדיווח מחולל ירידות שערים במסחר באסיה. OpenAI נערכת להנפקה בשנה הבאה לפי שווי של 1.25 טריליון דולר"
-    },
-    {
-     "ref": "themarker#19",
-     "title": "חברת הסייבר זניטי נרכשת על ידי חברת F5 ב-700 מיליון דולר",
-     "published": "2026-12-04T05:15:48+00:00",
-     "summary": "סכום הרכישה עליו הודיעה F5 אינו כולל כ-50 מיליון דולר שנותרו בקופת זניטי ויחזרו למשקיעים ו-150 מיליון דולר שיוקצו לעובדים וליזמים במניות ■ זניטי היא אחת מהחברות המובילות בתחום אבטחת AI"
-    },
-    {
-     "ref": "themarker#20",
-     "title": "ביקוש נמוך, צניחה בבנייה וירידת מחירים: שוק הנדל\"ן בבריטניה כבר לא מחכה לאף אחד",
-     "published": "2026-12-04T04:23:24+00:00",
-     "summary": "הביקוש הנמוך וירידת המחירים באזורים רבים בממלכה המאוחדת מעיבים על היזמים הגדולים, וקצב התחלות הבנייה המדשדש מקשה על הממשלה לעמוד ביעדי תוכנית הדיור שלה, והתחזית ל–2027 עגומה למדי. \"המצב קודר למדי עבור חברות הבנייה בעת הזו\""
-    },
-    {
-     "ref": "themarker#21",
-     "title": "דני בולר: \"מהרגע שהתחלתי להתעסק בפוליטיקה אני יותר עצוב, יותר כועס והרבה מפרסמים לא רצו לעבוד איתי יותר\"",
-     "published": "2026-12-04T04:18:12+00:00"
-    },
-    {
-     "ref": "themarker#22",
-     "title": "הקריסה של לידספייס: החברה שראתה את העתיד - ולא הצליחה להדביק אותו",
-     "published": "2026-12-04T04:16:38+00:00",
-     "summary": "20 שנה לאחר שהוקמה בחממת הטכניון וגייסה כ–100 מיליון דולר, חברת הטכנולוגיה לידספייס במשבר עמוק. העובדים לא קיבלו שכר, הקופה ריקה והקניין הרוחני בסכנה. מי שהתבססה על בינה מלאכותית גילתה שסוכני ה–AI עקפו אותה"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "\"המחירים בשכונת דובנוב בתל אביב גבוהים מאוד וכל הזמן עולים, אבל זוגות צעירים מוכנים לשלם כאן את המחיר\"",
-     "published": "2026-12-04T04:15:56+00:00",
-     "summary": "רונית מושונוב גרה כבר שנים בשכונת דובנוב במרכז תל אביב, ואוהבת את האוכלוסייה המגוונת -למרות מחירי הדיור הגבוהים, ואת הבניינים הוותיקים - למרות שהאזור עובר התחדשות מואצת. \"כמי שאוהבת את תל אביב של פעם, הבנייה החדשה לא תמיד יפה ומעניינת בעיניי\""
-    },
-    {
-     "ref": "themarker#24",
-     "title": "כמה מהאוצרות החשובים בעולם נמצאים שם, ובחיים לא נעלה על הדעת לבקר",
-     "published": "2026-12-04T04:14:50+00:00",
-     "summary": "מיטב הסיפורים החשובים והמעניינים בכלכלה העולמית השבוע"
     }
    ]
   },
@@ -375,153 +352,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+     "published": "2026-12-06T01:00:00+00:00",
+     "summary": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Did Warren Buffett Say It? Take Our Quiz",
+     "published": "2026-12-06T00:00:00+00:00",
+     "summary": "Legendary investor Warren Buffett, who died Tuesday at age 96, left behind a vast fortune and countless Buffett-isms."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider",
+     "published": "2026-12-05T23:51:00+00:00",
+     "summary": "We analyzed everything from advisor credentials to portfolio options to fees and customer support at some of the larger and more well-known registered investment advisor firms to help connect you with a fiduciary wealth manager."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "The Toll of Caring for Both Your Parents and Children",
+     "published": "2026-12-05T13:05:00+00:00",
+     "summary": "Plus, smartglasses in the office, the modern dinner party and lessons from conversations with Warren Buffett."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Bank of America Investors Privately Question CEO’s Future",
+     "published": "2026-12-05T11:56:00+00:00",
+     "summary": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett."
+    },
+    {
+     "ref": "wsj_markets#5",
      "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank."
     },
     {
-     "ref": "wsj_markets#1",
-     "title": "Lessons From Years of Conversation With Warren Buffett",
+     "ref": "wsj_markets#6",
+     "title": "Lessons From My Years of Conversation With Warren Buffett",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "The investing legend seemed even more curious and eager to learn in person."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#7",
      "title": "Nvidia Should Not Be Too Big to Fail",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#8",
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "published": "2026-12-05T01:19:00+00:00",
      "summary": "The AI chip maker says failures in the reporting of executives’ relationships mean that past audit reports can’t be relied upon."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#9",
+     "title": "Could Meeting With a Death Doula Make Shutting Down a Company Less Painful?",
+     "published": "2026-12-05T00:00:00+00:00",
+     "summary": "Meet the executive coaches helping startups go bust with dignity."
+    },
+    {
+     "ref": "wsj_markets#10",
      "title": "Opinion | A Lesson in Digital Fool’s Gold",
      "published": "2026-12-04T22:38:00+00:00",
      "summary": "The risk to encryption shows the folly of a Bitcoin stockpile."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#11",
      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
      "published": "2026-12-04T22:27:00+00:00",
      "summary": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#12",
      "title": "Wall Street’s AI Revival Is Running on Fumes",
      "published": "2026-12-04T22:18:00+00:00",
      "summary": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#13",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-04T22:09:00+00:00",
      "summary": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#14",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-04T21:57:00+00:00",
      "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#15",
      "title": "Auto & Transport Roundup: Market Talk",
      "published": "2026-12-04T21:53:00+00:00",
      "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#16",
      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
      "published": "2026-12-04T21:52:00+00:00",
      "summary": "U.S. stocks fell sharply after a revenue-growth warning from OpenAI and unconvincing Senate testimony from Nvidia Chief Executive Jensen Huang extended a crisis of confidence in the artificial-intelligence boom."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#17",
      "title": "OpenAI Misses Targets",
      "published": "2026-12-04T21:24:00+00:00",
      "summary": "Plus, Nvidia’s shares plunge, crypto slide continues and equities fall"
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#18",
      "title": "Oil Futures Extend Losses on Supply Outlook",
      "published": "2026-12-04T20:51:00+00:00",
      "summary": "Oil futures fell for a second straight session on an abundant supply outlook, ending the week close to where they started."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#19",
      "title": "U.S. Natural Gas Futures Give Back Some Gains",
      "published": "2026-12-04T20:24:00+00:00",
      "summary": "U.S. natural gas futures pulled back after three straight sessions of gains amid a mild start to the winter."
     },
     {
-     "ref": "wsj_markets#14",
-     "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-     "published": "2026-12-04T19:45:00+00:00",
-     "summary": "U.S. Treasury and European government bond yields extended their falls on Friday after a sharp miss in November’s U.S. employment report."
-    },
-    {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#20",
      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
      "published": "2026-12-04T19:41:00+00:00",
      "summary": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang’s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#21",
      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
      "published": "2026-12-04T19:24:00+00:00",
      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#22",
      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
      "published": "2026-12-04T19:12:00+00:00",
      "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#23",
      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
      "published": "2026-12-04T18:58:00+00:00",
      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#24",
      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
      "published": "2026-12-04T18:52:00+00:00",
      "summary": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets."
-    },
-    {
-     "ref": "wsj_markets#20",
-     "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
-     "published": "2026-12-04T17:02:00+00:00",
-     "summary": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange’s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs."
-    },
-    {
-     "ref": "wsj_markets#21",
-     "title": "How One Walmart Executive Changed Card Fees Everywhere",
-     "published": "2026-12-04T17:01:00+00:00",
-     "summary": "Mike Cook wanted lower fees and more options for debit cards and credit cards. “To be a great negotiator, you have to be someone who’s not afraid of conflict.”"
-    },
-    {
-     "ref": "wsj_markets#22",
-     "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
-     "published": "2026-12-04T16:38:00+00:00",
-     "summary": "The SEC said the financial services company was misleading about its overseas brokerage business and financial condition, and now owes customers almost $4 billion."
-    },
-    {
-     "ref": "wsj_markets#23",
-     "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
-     "published": "2026-12-04T14:14:00+00:00",
-     "summary": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
-     "published": "2026-12-04T11:30:00+00:00",
-     "summary": "Plus, OpenAI has hit a rut"
     }
    ]
   }
@@ -557,13 +534,14 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44034.9883,
+   "last": 44345.5781,
    "prev_close": 45358.2891,
-   "change_pct": -2.92,
-   "as_of": "2026-12-05"
+   "change_pct": -2.23,
+   "as_of": "2026-12-06"
   }
  },
  "recent_weekly_concepts": [
+  "Network effects: why some products get more valuable the more people use them",
   "Network effects: why some products get more valuable as more people use them",
   "Network effects: why some products get more valuable the more people use them",
   "Concept of the day: Margin of safety",
@@ -592,8 +570,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   "Mark-to-Market Accounting: Why a Paper Gain Can Move Reported Profit",
   "Network effects: why some products get more valuable the more people use them",
   "Network effects: why some products get more valuable the more people use them",
-  "Financial contagion",
-  "Network effects: why some products get more valuable as more people use them"
+  "Financial contagion"
  ]
 }
 </input>
