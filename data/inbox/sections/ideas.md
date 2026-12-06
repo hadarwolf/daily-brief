@@ -209,12 +209,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "The cryptography rumors?",
      "published": "2026-12-03T13:00:20+00:00",
      "summary": "Here is one version, here is another version. And another view. Proceed with caution, and do note that many accounts of what is going on may be exaggerated. But you should be monitoring this issue closely. You will note that Bitcoin was down about 12 percent not too long ago. The post The cryptography rumors? appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Podcast with Shruti Rajagopalan",
-     "published": "2026-12-03T10:11:33+00:00",
-     "summary": "With the excellent Ashlee Vance, find it here. I’m quite convinced that Shruti Rajagopalan has changed the course of India. In recent years, she’s been dishing out no-strings-attached grants to youngsters across the country. Many of them have gone on to start some of India’s most interesting companies. If you go visit,… pic.twitter.com/7hTyFCYook — Ashlee […] The post Podcast with Shruti Rajagopal"
     }
    ]
   },

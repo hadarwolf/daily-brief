@@ -190,55 +190,55 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
      "published": "2026-12-06T05:37:18+00:00",
-     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 154 # Comments: 28"
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 161 # Comments: 29"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
      "published": "2026-12-06T04:03:56+00:00",
-     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 217 # Comments: 60"
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 223 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
      "published": "2026-12-06T02:14:12+00:00",
-     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 165 # Comments: 63"
+     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 167 # Comments: 68"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Open Music Theory",
      "published": "2026-12-06T02:03:12+00:00",
-     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 161 # Comments: 28"
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 165 # Comments: 28"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "The bitter lesson for agent memory",
      "published": "2026-12-06T00:06:28+00:00",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 327 # Comments: 110"
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 331 # Comments: 110"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "I gave Claude a $100 drone and some instructions",
      "published": "2026-12-05T23:13:03+00:00",
-     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 197 # Comments: 66"
+     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 201 # Comments: 67"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "OpenBridge, a modern standard for industrial UIs",
      "published": "2026-12-05T21:31:51+00:00",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 316 # Comments: 65"
+     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 317 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Cryptography rumors are getting more specific",
      "published": "2026-12-05T20:59:58+00:00",
-     "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 202 # Comments: 131"
+     "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 202 # Comments: 134"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "The need for at least a third mobile OS option",
      "published": "2026-12-05T19:30:07+00:00",
-     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 274 # Comments: 191"
+     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 280 # Comments: 198"
     },
     {
      "ref": "hn_frontpage#9",
@@ -250,25 +250,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#10",
      "title": "Yes, P-256 is probably cooked",
      "published": "2026-12-05T17:37:21+00:00",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 323 # Comments: 171"
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 325 # Comments: 172"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
      "published": "2026-12-05T17:22:31+00:00",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1102 # Comments: 738"
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1106 # Comments: 743"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "Mistral Vibe: The coding agent for chonky codebases",
      "published": "2026-12-05T15:38:36+00:00",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 418 # Comments: 143"
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 421 # Comments: 145"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Owls in Towels",
      "published": "2026-12-04T14:55:21+00:00",
-     "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 473 # Comments: 46"
+     "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 476 # Comments: 47"
     }
    ]
   },

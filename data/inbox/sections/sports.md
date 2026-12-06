@@ -31,336 +31,336 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-05T12:30:00Z",
      "home": "Bolton",
      "away": "Blackburn",
-     "status": "FINISHED",
-     "score": "3-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-05T12:30:00Z",
-     "home": "Watford",
-     "away": "Millwall",
-     "status": "FINISHED",
-     "score": "1-2"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T12:30:00Z",
      "home": "Chelsea",
      "away": "Liverpool",
-     "status": "FINISHED",
-     "score": "3-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T12:30:00Z",
      "home": "Bristol City",
      "away": "Swansea",
-     "status": "FINISHED",
-     "score": "2-4"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T12:30:00Z",
      "home": "Middlesbrough",
      "away": "Derby County",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-05T12:30:00Z",
+     "home": "Watford",
+     "away": "Millwall",
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T13:00:00Z",
      "home": "Santander",
      "away": "Deportivo",
-     "status": "FINISHED",
-     "score": "1-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-05T14:00:00Z",
      "home": "Monza",
      "away": "Como 1907",
-     "status": "FINISHED",
-     "score": "2-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "RB Leipzig",
      "away": "Mainz",
-     "status": "FINISHED",
-     "score": "1-3"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "Union Berlin",
      "away": "HSV",
-     "status": "FINISHED",
-     "score": "1-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "Freiburg",
      "away": "Hoffenheim",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "Leverkusen",
      "away": "M'gladbach",
-     "status": "FINISHED",
-     "score": "3-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T14:30:00Z",
      "home": "Augsburg",
      "away": "1. FC Köln",
-     "status": "FINISHED",
-     "score": "2-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Cardiff",
      "away": "Lincoln City",
-     "status": "FINISHED",
-     "score": "3-2"
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-05T15:00:00Z",
+     "home": "Man United",
+     "away": "Coventry City",
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Portsmouth",
      "away": "West Brom",
-     "status": "FINISHED",
-     "score": "0-2"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Aston Villa",
      "away": "Crystal Palace",
-     "status": "FINISHED",
-     "score": "3-3"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Charlton",
      "away": "Birmingham",
-     "status": "FINISHED",
-     "score": "2-1"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Bournemouth",
      "away": "Hull City",
-     "status": "FINISHED",
-     "score": "0-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Norwich",
      "away": "Wrexham",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Leeds United",
      "away": "Ipswich Town",
-     "status": "FINISHED",
-     "score": "2-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Stoke",
      "away": "QPR",
-     "status": "FINISHED",
-     "score": "1-0"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-05T15:00:00Z",
      "home": "Wolverhampton",
      "away": "Southampton",
-     "status": "FINISHED",
-     "score": "4-1"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T15:15:00Z",
      "home": "Rayo Vallecano",
      "away": "Levante",
-     "status": "FINISHED",
-     "score": "2-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-05T15:30:00Z",
      "home": "CD Nacional",
      "away": "SL Benfica",
-     "status": "FINISHED",
-     "score": "0-4"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-05T15:30:00Z",
      "home": "Willem II",
      "away": "Feyenoord",
-     "status": "FINISHED",
-     "score": "1-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T16:15:00Z",
      "home": "Lille",
      "away": "Auxerre",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-05T16:35:00Z",
-     "home": "Man United",
-     "away": "Coventry City",
-     "status": "FINISHED",
-     "score": "3-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-05T17:00:00Z",
      "home": "Frosinone",
      "away": "Inter",
-     "status": "FINISHED",
-     "score": "4-4"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-05T17:30:00Z",
      "home": "Frankfurt",
      "away": "Bremen",
-     "status": "FINISHED",
-     "score": "2-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T17:30:00Z",
      "home": "Nottingham",
      "away": "Brighton Hove",
-     "status": "FINISHED",
-     "score": "0-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T17:30:00Z",
      "home": "Villarreal",
      "away": "Real Sociedad",
-     "status": "FINISHED",
-     "score": "3-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-05T17:45:00Z",
      "home": "Sparta",
      "away": "NEC",
-     "status": "FINISHED",
-     "score": "0-3"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-05T18:00:00Z",
      "home": "Santa Clara",
      "away": "Porto",
-     "status": "FINISHED",
-     "score": "2-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-05T19:00:00Z",
      "home": "AZ",
      "away": "PSV",
-     "status": "FINISHED",
-     "score": "1-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "Monaco",
      "away": "Angers SCO",
-     "status": "FINISHED",
-     "score": "2-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "Paris FC",
      "away": "Le Mans",
-     "status": "FINISHED",
-     "score": "0-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "Strasbourg",
      "away": "Lorient",
-     "status": "FINISHED",
-     "score": "0-2"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "RC Lens",
      "away": "Le Havre",
-     "status": "FINISHED",
-     "score": "0-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-05T19:45:00Z",
      "home": "Napoli",
      "away": "Lecce",
-     "status": "FINISHED",
-     "score": "0-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-05T20:00:00Z",
      "home": "Brentford",
      "away": "Man City",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-05T20:00:00Z",
      "home": "Barça",
      "away": "Celta",
-     "status": "FINISHED",
-     "score": "4-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-05T20:00:00Z",
      "home": "Sittard",
      "away": "Zwolle",
-     "status": "FINISHED",
-     "score": "0-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-05T20:30:00Z",
      "home": "Braga",
      "away": "Arouca",
-     "status": "FINISHED",
-     "score": "3-2"
+     "status": "TIMED",
+     "score": null
     }
    ],
    "today": [
@@ -413,6 +413,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-06T14:00:00Z",
+     "home": "Everton",
+     "away": "Fulham",
+     "status": "TIMED",
+     "score": null
+    },
+    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-06T14:00:00Z",
      "home": "Lazio",
@@ -425,14 +433,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-06T14:00:00Z",
      "home": "Newcastle",
      "away": "Sunderland",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-06T14:00:00Z",
-     "home": "Everton",
-     "away": "Fulham",
      "status": "TIMED",
      "score": null
     },
@@ -463,16 +463,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-06T15:30:00Z",
-     "home": "Amadora",
-     "away": "Gil Vicente",
+     "home": "Rio Ave",
+     "away": "Casa Pia",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-06T15:30:00Z",
-     "home": "Rio Ave",
-     "away": "Casa Pia",
+     "home": "Amadora",
+     "away": "Gil Vicente",
      "status": "TIMED",
      "score": null
     },
@@ -1058,13 +1058,13 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "ref": "bbc_football#10",
      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
      "published": "2026-12-06T06:23:39+00:00",
-     "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been."
+     "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been."
     },
     {
      "ref": "bbc_football#11",
      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
      "published": "2026-12-06T06:23:39+00:00",
-     "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to one of the most complicated there has ever been."
+     "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been."
     },
     {
      "ref": "bbc_football#12",
@@ -1230,75 +1230,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#13",
+     "title": "New England vs. Columbus Crew: The team that knocked out Messi wants more - Hooligan Soccer",
+     "published": "2026-12-05T20:45:00+00:00",
+     "summary": "New England vs. Columbus Crew: The team that knocked out Messi wants more Hooligan Soccer"
+    },
+    {
+     "ref": "gnews_inter_miami#14",
      "title": "adidas Samba OG Miami Brings Ice Blue and Pink to Foot Locker on December 5 - stupidDOPE",
      "published": "2026-12-05T19:08:42+00:00",
      "summary": "adidas Samba OG Miami Brings Ice Blue and Pink to Foot Locker on December 5 stupidDOPE"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Who Did Miami Lose To: Inter Miami eliminated by the Columbus Crew - El-Balad.com",
      "published": "2026-12-05T17:44:47+00:00",
      "summary": "Who Did Miami Lose To: Inter Miami eliminated by the Columbus Crew El-Balad.com"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF 2027 Squad - ESPN India",
      "published": "2026-12-05T17:39:02+00:00",
      "summary": "Inter Miami CF 2027 Squad ESPN India"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Cremaschi: Serie A a dream, Parma fans' support and pressure both felt - 懂球帝",
      "published": "2026-12-05T17:35:00+00:00",
      "summary": "Cremaschi: Serie A a dream, Parma fans' support and pressure both felt 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Javier Mascherano in advanced talks to become Tigre coach - reports - Tribuna.com",
      "published": "2026-12-05T15:42:46+00:00",
      "summary": "Javier Mascherano in advanced talks to become Tigre coach - reports Tribuna.com"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Messi's net worth passes €1bn as Forbes details property, hotels and club buys - 懂球帝",
      "published": "2026-12-05T14:22:00+00:00",
      "summary": "Messi's net worth passes €1bn as Forbes details property, hotels and club buys 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF Names American Airlines Official Airline Partner - https://safariindia.com/",
      "published": "2026-12-05T12:34:47+00:00",
      "summary": "Inter Miami CF Names American Airlines Official Airline Partner https://safariindia.com/"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Messi gives Inter Miami a 2-1 lead - ESPN",
      "published": "2026-12-05T10:41:39+00:00",
      "summary": "Messi gives Inter Miami a 2-1 lead ESPN"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Jordi Alba gets his first goal with Inter Miami - ESPN",
      "published": "2026-12-05T08:11:16+00:00",
      "summary": "Jordi Alba gets his first goal with Inter Miami ESPN"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Lionel Messi set to lose key ally: When will Rodrigo De Paul leave Inter Miami? - Diario AS",
      "published": "2026-12-05T06:51:43+00:00",
      "summary": "Lionel Messi set to lose key ally: When will Rodrigo De Paul leave Inter Miami? Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Columbus Crew 1 - 0 Inter Miami (11/28) - Game Report - 365Scores",
      "published": "2026-12-05T05:35:10+00:00",
      "summary": "Columbus Crew 1 - 0 Inter Miami (11/28) - Game Report 365Scores"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami Eliminated by Columbus Crew as Messi's Final Years Slip Away - 懂球帝",
-     "published": "2026-12-05T03:33:00+00:00",
-     "summary": "Inter Miami Eliminated by Columbus Crew as Messi's Final Years Slip Away 懂球帝"
     }
    ]
   },
@@ -1356,105 +1356,105 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#8",
+     "title": "Deni Avdija Ranks 10th on Kia MVP Ladder After 23.9-Point Start for Trail Blazers - 懂球帝",
+     "published": "2026-12-05T21:02:00+00:00",
+     "summary": "Deni Avdija Ranks 10th on Kia MVP Ladder After 23.9-Point Start for Trail Blazers 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija Makes NBA MVP List - Blazer's Edge",
      "published": "2026-12-05T20:39:41+00:00",
      "summary": "Deni Avdija Makes NBA MVP List Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Portland vs. Memphis matchup on the 6th… focus on Deni Avdija and Ty Jerome scoring duel - 재경일보",
      "published": "2026-12-05T17:50:00+00:00",
      "summary": "Portland vs. Memphis matchup on the 6th… focus on Deni Avdija and Ty Jerome scoring duel 재경일보"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija Makes NBA MVP Ladder's Top 10 for the First Time - Haaretz",
      "published": "2026-12-05T02:19:00+00:00",
      "summary": "Deni Avdija Makes NBA MVP Ladder's Top 10 for the First Time Haaretz"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Avdija getting higher usage with Portland injuries - NBC Sports",
      "published": "2026-12-04T19:06:36+00:00",
      "summary": "Avdija getting higher usage with Portland injuries NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija has moved past All-Star and into All-NBA territory for Blazers - Rip City Project",
      "published": "2026-12-04T18:30:36+00:00",
      "summary": "Deni Avdija has moved past All-Star and into All-NBA territory for Blazers Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Israeli NBA star Deni Avdija cracks top 10 in league’s MVP rankings - The Times of Israel",
      "published": "2026-12-04T17:43:00+00:00",
      "summary": "Israeli NBA star Deni Avdija cracks top 10 in league’s MVP rankings The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Trail Blazers Beat Jazz As Deni Avdija Posts 27 Points, 10 Assists - Yardbarker",
      "published": "2026-12-04T15:18:19+00:00",
      "summary": "Trail Blazers Beat Jazz As Deni Avdija Posts 27 Points, 10 Assists Yardbarker"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija flirts with triple-double in Thursday’s win over Jazz - FantasyPros",
      "published": "2026-12-04T13:38:18+00:00",
      "summary": "Deni Avdija flirts with triple-double in Thursday’s win over Jazz FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win - Al Jazeera",
      "published": "2026-12-04T09:32:51+00:00",
      "summary": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win Al Jazeera"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija Posts 27 As Trail Blazers Rally Past Jazz 118-109 - PhilNews",
      "published": "2026-12-04T09:22:53+00:00",
      "summary": "Deni Avdija Posts 27 As Trail Blazers Rally Past Jazz 118-109 PhilNews"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz - KPTV",
      "published": "2026-12-04T07:16:00+00:00",
      "summary": "Avdija and Henderson lead the Trail Blazers to a 118-109 victory over the Jazz KPTV"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Deni Avdija posts 27 points, 8 rebounds, 10 assists as Trail Blazers beat Jazz 118-109 - 懂球帝",
      "published": "2026-12-04T06:51:00+00:00",
      "summary": "Deni Avdija posts 27 points, 8 rebounds, 10 assists as Trail Blazers beat Jazz 118-109 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Trail Blazers vs Jazz: Deni Avdija, Scoot Henderson lead Portland to 118-109 NBA win over Utah - Livemint",
      "published": "2026-12-04T06:47:14+00:00",
      "summary": "Trail Blazers vs Jazz: Deni Avdija, Scoot Henderson lead Portland to 118-109 NBA win over Utah Livemint"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija, Scoot Henderson combine for 53 points vs. Jazz - NBA.com",
      "published": "2026-12-04T06:08:08+00:00",
      "summary": "Deni Avdija, Scoot Henderson combine for 53 points vs. Jazz NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija turns in 27/8/10 line vs. Utah - NBC Sports",
      "published": "2026-12-04T06:00:00+00:00",
      "summary": "Deni Avdija turns in 27/8/10 line vs. Utah NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Jazz–Trail Blazers, 109–118: Avdija and Henderson erase an 18-point deficit - www.razonysaber.com",
      "published": "2026-12-04T05:56:52+00:00",
      "summary": "Jazz–Trail Blazers, 109–118: Avdija and Henderson erase an 18-point deficit www.razonysaber.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Deni Avdija Fantasy Outlook & Stats - FantasySP",
-     "published": "2026-12-04T05:49:23+00:00",
-     "summary": "Deni Avdija Fantasy Outlook & Stats FantasySP"
     }
    ]
   }
