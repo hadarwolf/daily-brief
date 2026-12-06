@@ -360,153 +360,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
+     "published": "2026-12-06T10:30:00+00:00",
+     "summary": "Earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they’ve been since 2000."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+     "published": "2026-12-06T10:30:00+00:00",
+     "summary": "U.S. markets are taking a big step toward round-the-clock operations this weekend. Many traders are taking it slow."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+     "published": "2026-12-06T10:30:00+00:00",
+     "summary": "Investors are looking for assurances that the chip maker’s historical numbers are still solid, and that its auditor stands behind them."
+    },
+    {
+     "ref": "wsj_markets#3",
      "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
      "published": "2026-12-06T01:00:00+00:00",
      "summary": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#4",
      "title": "Did Warren Buffett Say It? Take Our Quiz",
      "published": "2026-12-06T00:00:00+00:00",
      "summary": "Legendary investor Warren Buffett, who died Tuesday at age 96, left behind a vast fortune and countless Buffett-isms."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#5",
      "title": "10 of the Best Wealth Management Firms: Well-Known Fiduciary Investment Companies to Consider",
      "published": "2026-12-05T23:51:00+00:00",
      "summary": "We analyzed everything from advisor credentials to portfolio options to fees and customer support at some of the larger and more well-known registered investment advisor firms to help connect you with a fiduciary wealth manager."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#6",
      "title": "The Toll of Caring for Both Your Parents and Children",
      "published": "2026-12-05T13:05:00+00:00",
      "summary": "Plus, smartglasses in the office, the modern dinner party and lessons from conversations with Warren Buffett."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#7",
      "title": "Bank of America Investors Privately Question CEO’s Future",
      "published": "2026-12-05T11:56:00+00:00",
      "summary": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#8",
      "title": "Bank of America Investors Privately Ask if It’s Time for Brian Moynihan to Go",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "The lawyer by trade was viewed as a steady hand in the wake of the financial crisis, but now some say his cautious approach is costing the bank."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#9",
      "title": "Lessons From My Years of Conversation With Warren Buffett",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "The investing legend seemed even more curious and eager to learn in person."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#10",
      "title": "Nvidia Should Not Be Too Big to Fail",
      "published": "2026-12-05T02:00:00+00:00",
      "summary": "Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#11",
      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
      "published": "2026-12-05T01:19:00+00:00",
      "summary": "The AI chip maker says failures in the reporting of executives’ relationships mean that past audit reports can’t be relied upon."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#12",
      "title": "Could Meeting With a Death Doula Make Shutting Down a Company Less Painful?",
      "published": "2026-12-05T00:00:00+00:00",
      "summary": "Meet the executive coaches helping startups go bust with dignity."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#13",
      "title": "Opinion | A Lesson in Digital Fool’s Gold",
      "published": "2026-12-04T22:38:00+00:00",
      "summary": "The risk to encryption shows the folly of a Bitcoin stockpile."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#14",
      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
      "published": "2026-12-04T22:27:00+00:00",
      "summary": "Plus, a pilot’s highflying “beef” with Cuba and John Bolton’s prison sentence."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#15",
      "title": "Wall Street’s AI Revival Is Running on Fumes",
      "published": "2026-12-04T22:18:00+00:00",
      "summary": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#16",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-04T22:09:00+00:00",
      "summary": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#17",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-04T21:57:00+00:00",
      "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities."
     },
     {
-     "ref": "wsj_markets#15",
-     "title": "Auto & Transport Roundup: Market Talk",
-     "published": "2026-12-04T21:53:00+00:00",
-     "summary": "Find insight on Ford, BMW, Michelin and more in the latest Market Talks covering the auto and transport sector."
-    },
-    {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#18",
      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
      "published": "2026-12-04T21:52:00+00:00",
      "summary": "U.S. stocks fell sharply after a revenue-growth warning from OpenAI and unconvincing Senate testimony from Nvidia Chief Executive Jensen Huang extended a crisis of confidence in the artificial-intelligence boom."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#19",
      "title": "OpenAI Misses Targets",
      "published": "2026-12-04T21:24:00+00:00",
      "summary": "Plus, Nvidia’s shares plunge, crypto slide continues and equities fall"
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#20",
      "title": "Oil Futures Extend Losses on Supply Outlook",
      "published": "2026-12-04T20:51:00+00:00",
      "summary": "Oil futures fell for a second straight session on an abundant supply outlook, ending the week close to where they started."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#21",
      "title": "U.S. Natural Gas Futures Give Back Some Gains",
      "published": "2026-12-04T20:24:00+00:00",
      "summary": "U.S. natural gas futures pulled back after three straight sessions of gains amid a mild start to the winter."
     },
     {
-     "ref": "wsj_markets#20",
-     "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
-     "published": "2026-12-04T19:41:00+00:00",
-     "summary": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang’s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets."
-    },
-    {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
      "published": "2026-12-04T19:24:00+00:00",
      "summary": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
      "published": "2026-12-04T19:12:00+00:00",
      "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
      "published": "2026-12-04T18:58:00+00:00",
      "summary": "Freedom Holding, run by Kazakhstani Timur Turlov, faked holdings in big deals like Airbnb, the agency says."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
-     "published": "2026-12-04T18:52:00+00:00",
-     "summary": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets."
     }
    ]
   }
@@ -542,9 +542,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44778.6719,
+   "last": 44801.5195,
    "prev_close": 43018.3359,
-   "change_pct": 4.09,
+   "change_pct": 4.15,
    "as_of": "2026-12-06"
   }
  },

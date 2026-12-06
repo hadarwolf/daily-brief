@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-06T10:25:30+00:00",
-     "summary": "College football | Latest News & Updates AP News"
+     "title": "Texas - AP News",
+     "published": "2026-12-06T10:40:56+00:00",
+     "summary": "Texas AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "MLB | Latest News, Stats, and Scores - AP News",
+     "published": "2026-12-06T10:40:55+00:00",
+     "summary": "MLB | Latest News, Stats, and Scores AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Crime - AP News",
+     "published": "2026-12-06T10:37:04+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "War and unrest - AP News",
+     "published": "2026-12-06T10:34:57+00:00",
+     "summary": "War and unrest AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "United Nations - AP News",
+     "published": "2026-12-06T10:34:55+00:00",
+     "summary": "United Nations AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-06T10:31:09+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#6",
      "title": "International News - AP News",
      "published": "2026-12-06T10:20:35+00:00",
      "summary": "International News AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#7",
      "title": "Animals - AP News",
      "published": "2026-12-06T10:20:34+00:00",
      "summary": "Animals AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#8",
      "title": "Trending News - AP News",
      "published": "2026-12-06T10:18:37+00:00",
      "summary": "Trending News AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#9",
      "title": "Latin American News | Latest Latin American News - AP News",
      "published": "2026-12-06T10:18:33+00:00",
      "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#10",
      "title": "2026 World Cup venue map - AP News",
      "published": "2026-12-06T10:06:34+00:00",
      "summary": "2026 World Cup venue map AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#11",
      "title": "Ohio - AP News",
      "published": "2026-12-06T09:56:18+00:00",
      "summary": "Ohio AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#12",
      "title": "My Fan Picks - AP News",
      "published": "2026-12-06T09:51:50+00:00",
      "summary": "My Fan Picks AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#13",
      "title": "Golf - AP News",
      "published": "2026-12-06T09:51:03+00:00",
      "summary": "Golf AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#14",
      "title": "Women’s sports - AP News",
      "published": "2026-12-06T09:50:58+00:00",
      "summary": "Women’s sports AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#15",
      "title": "AP News Search - AP News",
      "published": "2026-12-06T09:50:56+00:00",
      "summary": "AP News Search AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#16",
      "title": "College sports - AP News",
      "published": "2026-12-06T09:50:54+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#17",
      "title": "Israel says it killed a top Hamas militant in Gaza strike - AP News",
      "published": "2026-12-06T09:50:00+00:00",
      "summary": "Israel says it killed a top Hamas militant in Gaza strike AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Texas - AP News",
-     "published": "2026-12-06T09:41:01+00:00",
-     "summary": "Texas AP News"
-    },
-    {
-     "ref": "ap_world#14",
-     "title": "Information technology - AP News",
-     "published": "2026-12-06T09:40:59+00:00",
-     "summary": "Information technology AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "New Jersey - AP News",
-     "published": "2026-12-06T09:37:09+00:00",
-     "summary": "New Jersey AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Trump lawsuits - AP News",
-     "published": "2026-12-06T09:37:06+00:00",
-     "summary": "Trump lawsuits AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Crime - AP News",
-     "published": "2026-12-06T09:37:03+00:00",
-     "summary": "Crime AP News"
-    },
-    {
      "ref": "ap_world#18",
-     "title": "War and unrest - AP News",
-     "published": "2026-12-06T09:35:09+00:00",
-     "summary": "War and unrest AP News"
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-06T09:39:01+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "United Nations - AP News",
-     "published": "2026-12-06T09:35:03+00:00",
-     "summary": "United Nations AP News"
+     "title": "Immigration - AP News",
+     "published": "2026-12-06T09:35:06+00:00",
+     "summary": "Immigration AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
-     "published": "2026-12-06T09:35:01+00:00",
-     "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
+     "title": "Music - AP News",
+     "published": "2026-12-06T08:56:58+00:00",
+     "summary": "Music AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Soccer - AP News",
-     "published": "2026-12-06T09:33:04+00:00",
-     "summary": "Soccer AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "MLB | Latest News, Stats, and Scores - AP News",
-     "published": "2026-12-06T09:30:58+00:00",
-     "summary": "MLB | Latest News, Stats, and Scores AP News"
-    },
-    {
-     "ref": "ap_world#23",
      "title": "Christmas - AP News",
      "published": "2026-12-06T08:37:10+00:00",
      "summary": "Christmas AP News"
     },
     {
+     "ref": "ap_world#22",
+     "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" - AP News",
+     "published": "2026-12-06T08:01:00+00:00",
+     "summary": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" AP News"
+    },
+    {
+     "ref": "ap_world#23",
+     "title": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages - AP News",
+     "published": "2026-12-06T08:00:49+00:00",
+     "summary": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages AP News"
+    },
+    {
      "ref": "ap_world#24",
-     "title": "Music - AP News",
-     "published": "2026-12-06T08:06:28+00:00",
-     "summary": "Music AP News"
+     "title": "2026 World Cup schedule and results - AP News",
+     "published": "2026-12-06T07:04:12+00:00",
+     "summary": "2026 World Cup schedule and results AP News"
     }
    ]
   },
@@ -420,117 +420,117 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#1",
+     "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack - Reuters",
+     "published": "2026-12-06T10:07:11+00:00",
+     "summary": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
      "published": "2026-12-06T10:05:30+00:00",
      "summary": "Ukrainian drones strike factory in Russia's Tver region Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
      "published": "2026-12-06T09:12:10+00:00",
      "summary": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
      "published": "2026-12-06T09:07:09+00:00",
      "summary": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike - Reuters",
      "published": "2026-12-06T08:33:43+00:00",
      "summary": "Israeli military says chief of Hamas' armed wing killed in Gaza strike Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival - Reuters",
      "published": "2026-12-06T08:29:16+00:00",
      "summary": "India's SpiceJet auditors flag 'significant doubt' over airline's survival Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains - Reuters",
      "published": "2026-12-06T08:10:09+00:00",
      "summary": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports - Reuters",
      "published": "2026-12-06T08:03:48+00:00",
      "summary": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
      "published": "2026-12-06T07:37:28+00:00",
      "summary": "North Korea says China summit concludes most significant year in bilateral ties Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Search for missing MH370 plane resumes, families say - Reuters",
      "published": "2026-12-06T06:25:43+00:00",
      "summary": "Search for missing MH370 plane resumes, families say Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
      "published": "2026-12-06T05:03:15+00:00",
      "summary": "Israel's Eisenkot faces deadline in bid to end Netanyahu era Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
      "published": "2026-12-06T05:02:13+00:00",
      "summary": "The execution of Nidal Hasan: a Reuters eyewitness account Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad - Reuters",
      "published": "2026-12-06T04:53:03+00:00",
      "summary": "US Army executes Fort Hood shooter Nidal Hasan by firing squad Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
      "published": "2026-12-06T03:45:19+00:00",
      "summary": "New Zealand acting Prime Minister Luxon to be acting finance minister Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
      "published": "2026-12-06T03:22:53+00:00",
      "summary": "China fires water cannon at Philippine vessel in South China Sea Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Surfer killed in shark attack in Australia's New South Wales - Reuters",
      "published": "2026-12-06T02:16:05+00:00",
      "summary": "Surfer killed in shark attack in Australia's New South Wales Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
      "published": "2026-12-06T02:08:10+00:00",
      "summary": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "New Zealand's Labour wins second recount in setback for National - Reuters",
      "published": "2026-12-06T01:22:46+00:00",
      "summary": "New Zealand's Labour wins second recount in setback for National Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
      "published": "2026-12-06T01:22:17+00:00",
      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says - Reuters",
-     "published": "2026-12-06T00:12:25+00:00",
-     "summary": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says Reuters"
     },
     {
      "ref": "reuters_world#20",
