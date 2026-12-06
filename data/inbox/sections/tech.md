@@ -111,80 +111,164 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI",
+     "published": "2026-12-06T09:37:41+00:00",
+     "summary": "מאת עומר ניניו ארבעה מחשבים קומפקטיים על השולחן במשרד, כמה כבלים ביניהם – וזהו, יש לכם תשתית AI ארגונית. בלי להקים חדר שרתים, בלי לשלוח כל פיסת קוד לענן (ולשבור את הראש על אבטחה מורכבת) ובלי לחשוש מחשבונית שמנה בסוף החודש. נשמע קצת כמו פנטזיה? אז זהו, שזה בדיוק הרעיון מאחורי ה-Mac Studio Cluster. נניח […] The post חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI appeared first on גיקטיים "
+    },
+    {
+     "ref": "geektime#1",
+     "title": "יו! תראו איזו אפליקציה עושה קאמבק",
+     "published": "2026-12-06T08:43:58+00:00",
+     "summary": "בשנת 2014 קשה היה להתעלם מהתופעה הוויראלית שנקראה Yo. הרבה לפני הוייב-קודינג וכל האייג'נטים והקלודים שלכם, בנה המפתח הישראלי אור ארבל אפליקציית מובייל בתוך שמונה שעות בלבד (זמן שיא אז לבניית אפליקציה) שכל מה שהיא עשתה היה לשלוח התראת \"Yo\" לטלפון אחר. ארבל בנה את האפליקציה לבקשת משה חוגג, שהיה אז הבוס שלו ומנכ\"ל חברת […] The post יו! תראו איזו אפליקציה עושה קאמבק appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
+     "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
+     "published": "2026-12-06T07:56:35+00:00",
+     "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת – חריגה שוב – עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד […] The post יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-O"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "שני וובינרים מעולים (בחינם) וסיבה אחת טובה לצאת מהבית בגשם",
+     "published": "2026-12-05T17:19:10+00:00",
+     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Design AI 8.0 – הכנס הפרקטי לבינה מלאכותית מתי? 16 […] The post שני וובינרים מעולים (בחינם) וסיבה אחת טובה לצאת מהב"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי",
+     "published": "2026-12-05T15:03:29+00:00",
+     "summary": "קשה לפעמים להאמין שהגענו לרגע הזה, אבל רק לפני קצת יותר משבועיים שוחרר GTA 6. לא משנה מי אתם ואיפה אתם עובדים, כנראה ששמתם לב שרבים סביבכם לא מצליחים להפסיק לדבר על זה. וזה לא קורה סתם ככה. בשבועות האחרונים אני חורש את העולם של GTA 6 כדי לכתוב את הסקירה המלאה שלנו למשחק, רק […] The post אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "אולי די כבר עם ה-LeetCode?!",
+     "published": "2026-12-05T12:41:35+00:00",
+     "summary": "לאחרונה שוחחתי עם כמה מפתחים בכירים שהתראיינו בחברות שונות. הם תיארו מבחני קוד מוכרים: שאלות אלגוריתמיות, תרגילים מבודדים, LeetCode ומשימות בית. מה שהפתיע אותי היה עד כמה המבחנים האלה כמעט לא בחנו עבודה עם AI, גם כשהמועמדים היו צפויים להשתמש בו אחרי שיצטרפו לחברה. העליתי את הנושא בפוסט בלינקדאין, בפודקאסט ואפילו גם בהרצאה שלי ב-Devoxx UK, […] The post אולי די כבר עם ה-LeetCode?! appeared first on "
+    },
+    {
+     "ref": "geektime#6",
+     "title": "עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ?",
+     "published": "2026-12-05T09:15:53+00:00",
+     "summary": "פיצ'ר ההודעות המתוזמנות של וואטסאפ החל להגיע בשבוע האחרון למשתמשים, בשעה טובה. אבל מי מכם שמשתמש בטלגרם יודע שלאורך השנים WhatsApp \"שאלה\" הרבה יותר מפיצ'ר אחד בדרך, ולעיתים זה לקח לה לא מעט זמן. אז איגדנו בשבילכם כמה מהפיצ'רים השווים של טלגרם שהגיעו לוואטסאפ – וכמה זמן עבר עד שזה קרה. כמו הפער בין סמסונג […] The post עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ? appeared first on"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "ישראל רוצה להגיע לחלל, אבל הרגולציה תשאיר אותה על הקרקע",
+     "published": "2026-12-04T15:06:32+00:00",
+     "summary": "ישראל, מעצמת טכנולוגיה עולמית, היא אחת המדינות המפותחות היחידות שאין בהן חוק ייעודי לפעילות בחלל. תזכיר חוק החלל החיצון, התשפ\"ז-2027, שפרסם בשבוע שעבר משרד החדשנות, המדע והטכנולוגיה, אמור לשנות זאת. הכיוון המסתמן נכון, אבל כמה מההוראות בנוסח המוצע עלולות להשיג את התוצאה ההפוכה ולהכביד דווקא על התעשייה שהחוק נועד לשרת. העיקרון פשוט: כל \"פעילות חלל\" […] The post ישראל רוצה להגיע לחלל, אבל הרגולציה ת"
+    },
+    {
+     "ref": "geektime#8",
+     "title": "דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר",
+     "published": "2026-12-04T14:30:35+00:00",
+     "summary": "סטארטאפ הדיפנס-טק הישראלי Covenant נחשף רק בחודש ספטמבר האחרון עם גיוסים של רבע מיליארד דולר. עכשיו, הוא מודיע על השלמת סבב גיוס עצום בהיקף של 500 מיליון דולר. מערכות נשק במחיר נמוך המוצר המרכזי של החברה הוא Anthem, מערכת נשק לטווח ארוך שמסוגלת לשאת חימוש כבד. הרעיון של Covenant הוא לייצר את המערכת באלפי יחידות […] The post דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר app"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל",
+     "published": "2026-12-04T13:22:35+00:00",
+     "summary": "אחרי שהתפטר והוחזר לתפקידו בעקבות התערבות הנשיא דונלד טראמפ, מנכ\"ל אנבידיה ג'נסן הואנג התייצב בפני ועדת הבנקאות של הסנאט בנושא הברחת שבבי AI לסין. הואנג הודה לראשונה כי מחשבים עם שבבים של החברה כנראה מוברחים לסין איפשהו בשרשרת האספקה אצל לקוחות של לקוחות של לקוחות, והוסיף כי \"קשה לנו לעקוב\" אחרי השבבים לאחר ההתקנה. עם […] The post השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל appeared fir"
+    },
+    {
+     "ref": "geektime#10",
+     "title": "אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול",
+     "published": "2026-12-04T12:47:39+00:00",
+     "summary": "הרמקולים של המקבוק של קודי קולייר מושתקים. ובכל זאת, בסרטון שהעלה ל-X שומעים את המחשב מדבר, מנגן מנגינה ואפילו עושה ראפ. אז איך הוא עושה את זה? כשקליק הופך לקול כשאתם לוחצים על משטח המגע במקבוק שלכם, חיישני לחץ מזהים את הלחיצה ומנוע קטן מרעיד לרגע את הזכוכית עם מה שמכונה פידבק הפטי. זה מה […] The post אנחנו לא יודעים למה, אבל מישהו הופך את הטראקפד של המקבוק שלכם לרמקול appeared first on גיקטיים ."
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "The bitter lesson for agent memory",
-     "published": "2026-12-06T00:06:28+00:00",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 152 # Comments: 46"
+     "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+     "published": "2026-12-06T05:37:18+00:00",
+     "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 154 # Comments: 28"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "RSS Still Works",
-     "published": "2026-12-05T21:37:19+00:00",
-     "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 268 # Comments: 92"
+     "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+     "published": "2026-12-06T04:03:56+00:00",
+     "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 217 # Comments: 60"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "OpenBridge, a modern standard for industrial UIs",
-     "published": "2026-12-05T21:31:51+00:00",
-     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 219 # Comments: 38"
+     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+     "published": "2026-12-06T02:14:12+00:00",
+     "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 165 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Anthropic is not living up to its ideals",
-     "published": "2026-12-05T20:43:01+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 311 # Comments: 211"
+     "title": "Open Music Theory",
+     "published": "2026-12-06T02:03:12+00:00",
+     "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 161 # Comments: 28"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-     "published": "2026-12-05T19:12:56+00:00",
-     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 182 # Comments: 31"
+     "title": "The bitter lesson for agent memory",
+     "published": "2026-12-06T00:06:28+00:00",
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 327 # Comments: 110"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Yes, P-256 is probably cooked",
-     "published": "2026-12-05T17:37:21+00:00",
-     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 241 # Comments: 125"
+     "title": "I gave Claude a $100 drone and some instructions",
+     "published": "2026-12-05T23:13:03+00:00",
+     "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 197 # Comments: 66"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "published": "2026-12-05T17:22:31+00:00",
-     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 953 # Comments: 685"
+     "title": "OpenBridge, a modern standard for industrial UIs",
+     "published": "2026-12-05T21:31:51+00:00",
+     "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 316 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Mistral Vibe: The coding agent for chonky codebases",
-     "published": "2026-12-05T15:38:36+00:00",
-     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 344 # Comments: 120"
+     "title": "Cryptography rumors are getting more specific",
+     "published": "2026-12-05T20:59:58+00:00",
+     "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 202 # Comments: 131"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Why not rewrite ESLint in Rust?",
-     "published": "2026-12-05T13:19:55+00:00",
-     "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 243 # Comments: 221"
+     "title": "The need for at least a third mobile OS option",
+     "published": "2026-12-05T19:30:07+00:00",
+     "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 274 # Comments: 191"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-     "published": "2026-12-05T12:51:07+00:00",
-     "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 569 # Comments: 291"
+     "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+     "published": "2026-12-05T19:12:56+00:00",
+     "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 212 # Comments: 35"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Your Attention Costs $100k",
-     "published": "2026-12-05T10:41:53+00:00",
-     "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 1070 # Comments: 453"
+     "title": "Yes, P-256 is probably cooked",
+     "published": "2026-12-05T17:37:21+00:00",
+     "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 323 # Comments: 171"
     },
     {
      "ref": "hn_frontpage#11",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "published": "2026-12-05T17:22:31+00:00",
+     "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1102 # Comments: 738"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "published": "2026-12-05T15:38:36+00:00",
+     "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 418 # Comments: 143"
+    },
+    {
+     "ref": "hn_frontpage#13",
      "title": "Owls in Towels",
      "published": "2026-12-04T14:55:21+00:00",
-     "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 206 # Comments: 21"
+     "summary": "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 473 # Comments: 46"
     }
    ]
   },
@@ -335,12 +419,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "datasette-graphql 3.1a0",
      "published": "2026-12-03T19:04:57+00:00",
      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct en"
-    },
-    {
-     "ref": "simon_willison#9",
-     "title": "Quoting Matthew Prince",
-     "published": "2026-12-03T05:06:41+00:00",
-     "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on t"
     }
    ]
   },

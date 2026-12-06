@@ -143,78 +143,78 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "To what extent can AI replace economists?",
+     "published": "2026-12-06T07:21:36+00:00",
+     "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine […] The post To what extent can AI replace economists? appea"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Incentives matter, installment #1637",
+     "published": "2026-12-06T05:24:49+00:00",
+     "summary": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases […] The post Incentives matter, installment #16"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Saturday assorted links",
      "published": "2026-12-05T16:43:51+00:00",
      "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker…regional thinker!). 5. Assay, a monthly review of AI for science. 6. AI and surveillance worries. 7. […] The post Saturday assorted links appear"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Charter city for St. Nevis?",
      "published": "2026-12-05T08:06:57+00:00",
      "summary": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island of Nevis has published a bill that would allow a court in “Destiny”, the project from Olivier Janssens’s company, South Nevis Ltd, […] The post Charter city for St. Nevis? appeared f"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Microinsurance sales from Kalshi?",
      "published": "2026-12-05T05:25:27+00:00",
      "summary": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market’s director of business development, calls the offering “almost a form of microinsurance”. He says about 500 businesses have used Kalshi to protect themselves against risks such as commodity price swings, extreme weather and outages. […] The post Microinsurance sales from K",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Friday assorted links",
      "published": "2026-12-04T18:14:48+00:00",
      "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "High-skilled immigration and wages",
      "published": "2026-12-04T16:57:24+00:00",
      "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at […] The post High-skilled immigration and wages appeared first on Marginal R",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "What if the past internet became decryptable?",
      "published": "2026-12-04T08:14:26+00:00",
      "summary": "I understand this and the NSA announcement to mean “migrate off of P256/RSA-2048 ASAP” But even if we do so perfectly and immediately, essentially everything transmitted over the internet over the last 25 years is about to become decryptable! Nobody can even imagine what that world will look like. That is from Samir Menon. I […] The post What if the past internet became decryptable? appeared first"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Giorcelligate and reinstatement",
      "published": "2026-12-04T05:31:18+00:00",
      "summary": "My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community. I do not recall anyone ever saying that they should be allowed to resume regular research at all, at least assuming the initial charges can be proven beyond a […] The post Giorcelligate and reinstatement appeared first o",
-     "full_text_file": "essays/marginal_revolution_6.txt"
+     "full_text_file": "essays/marginal_revolution_8.txt"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Thursday assorted links",
      "published": "2026-12-03T17:04:10+00:00",
      "summary": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind of lump sum taxation for the wealthy? (FT). Here is a non-gated overview of the practice. 6. […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "The cryptography rumors?",
      "published": "2026-12-03T13:00:20+00:00",
      "summary": "Here is one version, here is another version. And another view. Proceed with caution, and do note that many accounts of what is going on may be exaggerated. But you should be monitoring this issue closely. You will note that Bitcoin was down about 12 percent not too long ago. The post The cryptography rumors? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Podcast with Shruti Rajagopalan",
      "published": "2026-12-03T10:11:33+00:00",
      "summary": "With the excellent Ashlee Vance, find it here. I’m quite convinced that Shruti Rajagopalan has changed the course of India. In recent years, she’s been dishing out no-strings-attached grants to youngsters across the country. Many of them have gone on to start some of India’s most interesting companies. If you go visit,… pic.twitter.com/7hTyFCYook — Ashlee […] The post Podcast with Shruti Rajagopal"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "Solve for the (Haitian) equilibrium?",
-     "published": "2026-12-03T08:09:09+00:00",
-     "summary": "The force of some 2,500 Salvadorans, as many as the GSF, is presenting a challenge to the volatile mix of Haitian police and soldiers, international troops, private security contractors and vigilantes trying to beat back the gangs that are destabilizing this Caribbean nation… “Haiti now has five forces operating side by side, under five different […] The post Solve for the (Haitian) equilibrium? a"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Emergent Ventures, 61st cohort",
-     "published": "2026-12-03T06:28:46+00:00",
-     "summary": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia. Zubin Jain, Singapore, new magazine about Singapore. Aarav Chouhan, 17, North Carolina, general career support. Victoria Ren, DC, Abundance and Progress. Viktoriia Portnaia, Kyiv, adv"
     }
    ]
   },
