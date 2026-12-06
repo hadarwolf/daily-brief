@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-06",
+  "questions": [
+    {
+      "id": "q-avdija-mvp",
+      "section": "sports",
+      "story_id": "avdija-cracks-mvp-top-10",
+      "answer_index": 2,
+      "en": {
+        "question": "What milestone did Deni Avdija reach for the first time in his NBA career this week?",
+        "options": [
+          "He became the league's leading scorer",
+          "He was named Western Conference Player of the Week",
+          "He became the first Israeli player to crack the top 10 of the NBA's official MVP ladder",
+          "He was voted an All-Star starter"
+        ],
+        "explanation": "Avdija broke into the top 10 of the NBA's Kia MVP ladder for the first time, a first for an Israeli player, after a near triple-double against Utah."
+      },
+      "he": {
+        "question": "לאיזו אבן דרך הגיע דני אבדיה בפעם הראשונה בקריירה שלו ב-NBA השבוע?",
+        "options": [
+          "הוא הפך לקלע המוביל של הליגה",
+          "הוא נבחר לשחקן השבוע של הקונפרנס המערבי",
+          "הוא הפך לשחקן הישראלי הראשון שחודר לעשירייה הראשונה בסולם ה-MVP הרשמי של ה-NBA",
+          "הוא נבחר להרכב הפותח של משחק הכל-כוכבים"
+        ],
+        "explanation": "אבדיה חדר לעשירייה הראשונה בסולם ה-Kia MVP בפעם הראשונה, כשחקן ישראלי ראשון, בזכות משחק קרוב לטריפל-דאבל נגד יוטה."
+      }
+    },
+    {
+      "id": "q-ai-crypto",
+      "section": "tech",
+      "story_id": "ai-crypto-weakness",
+      "answer_index": 3,
+      "en": {
+        "question": "What did OpenAI and Anthropic researchers discover while testing unreleased AI models?",
+        "options": [
+          "A flaw in NIST's post-quantum encryption standards themselves",
+          "That the P-256 elliptic curve had already been publicly broken",
+          "A critical bug in Chrome's certificate validation code",
+          "Weaknesses in the underlying mathematics that protects internet cryptography"
+        ],
+        "explanation": "The companies said the flaws sit in the underlying mathematics of existing cryptography, not in a specific product or in the post-quantum standards."
+      },
+      "he": {
+        "question": "מה גילו חוקרים ב-OpenAI וב-Anthropic בזמן בדיקת מודלים שעוד לא פורסמו?",
+        "options": [
+          "פגם בתקני ההצפנה הפוסט-קוונטית של ה-NIST עצמם",
+          "שהעקומה האליפטית P-256 נפרצה כבר באופן פומבי",
+          "באג קריטי בקוד אימות התעודות של כרום",
+          "חריגות במתמטיקה הבסיסית שמגינה על הקריפטוגרפיה של האינטרנט"
+        ],
+        "explanation": "החברות ציינו שהפגם נמצא במתמטיקה הבסיסית של הקריפטוגרפיה הקיימת, ולא במוצר ספציפי או בתקני הפוסט-קוונטיות."
+      }
+    },
+    {
+      "id": "q-eisenkot-yachad",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-mandate-race",
+      "answer_index": 3,
+      "en": {
+        "question": "What boosted Gadi Eisenkot's Yesh party to 27 seats, level with Likud, over the weekend?",
+        "options": [
+          "Yachad formed a separate alliance with the Haredi parties",
+          "Bennett publicly endorsed Eisenkot without merging the factions",
+          "Yachad disbanded and its members ran as independents",
+          "The six MKs of Naftali Bennett's Yachad faction merged into Yesh"
+        ],
+        "explanation": "Yachad's six MKs, who had broken with Bennett earlier in the week, agreed to merge fully into Yesh, bringing it level with Likud's 27 seats."
+      },
+      "he": {
+        "question": "מה הביא את מפלגת ישר של גדי איזנקוט ל-27 חברי כנסת, בדיוק כמו הליכוד, בסוף השבוע?",
+        "options": [
+          "ביחד יצרה הסכם נפרד עם המפלגות החרדיות",
+          "בנט תמך פומבית באיזנקוט בלי למזג את הסיעות",
+          "ביחד התפרקה וחבריה רצו כעצמאים",
+          "שישת חברי הכנסת של סיעת ביחד של נפתלי בנט מוזגו לתוך ישר"
+        ],
+        "explanation": "שישת חברי הכנסת של ביחד, שהתנתקו מבנט מוקדם יותר בשבוע, הסכימו למיזוג מלא לתוך ישר, והעלו אותה ל-27 מושבים כמו הליכוד."
+      }
+    }
+  ]
+}

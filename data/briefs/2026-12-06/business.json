@@ -1,0 +1,116 @@
+{
+  "section": "business",
+  "date": "2026-12-06",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-06T03:48:25+00:00",
+  "stories": [
+    {
+      "id": "nvidia-internal-controls-weakness",
+      "kind": "analysis",
+      "en": {
+        "headline": "Nvidia Tells Investors It Can't Vouch for Its Own Books",
+        "scroll": "Nvidia delayed its quarterly filing after finding a \"material weakness\" in how it discloses executives' personal relationships, reviving doubts about its governance just as confidence in the AI trade wobbles.",
+        "coffee": "Nvidia missed the SEC deadline for its latest quarterly report, saying it has identified a \"material weakness\" in internal control over financial reporting (ICFR) — the systems a company uses to make sure its numbers and disclosures are accurate. The specific gap: how Nvidia tracks and discloses executives' personal relationships. That matters to regulators because an undisclosed relationship can be a conflict of interest, biasing decisions in ways investors can't see. Nvidia says the weakness didn't distort results it has already published, but admits a material error could have slipped through unnoticed.\n\nThe trigger was CEO Jensen Huang's Senate Banking Committee hearing, where he acknowledged for the first time that Nvidia had internal doubts about a Singaporean company whose founder he had a personal relationship with — a founder suspected of spying for China. Lawmakers from both parties pressed him hard, and President Trump separately called for a \"tough and thorough\" investigation of Nvidia and its executives.\n\nNvidia's stock fell 8% the day the filing delay became public, part of a broader slide in AI-linked shares also hit by a report that OpenAI is missing its own growth targets. Former IBM CEO Sam Palmisano argued the episode exposes a real governance gap: a company this central to the AI boom should have institutionalized conflict-of-interest and succession processes rather than leaning on one CEO's judgment. What to watch: whether Nvidia's remediation turns up any need to restate past results, and whether the SEC pursues it further.",
+        "deep": "## Background: what a \"material weakness\" actually means\n\nUS-listed companies must maintain internal control over financial reporting (ICFR) — the processes, checks and sign-offs that are supposed to catch errors or omissions before they reach investors. Since the Sarbanes-Oxley Act (SOX) of 2002, management must assess those controls every year and say so publicly, and auditors must test that assessment.\n\nNot every control failure gets the same label. A minor gap is a \"deficiency.\" A \"significant deficiency\" is more serious but still below the top tier. A \"material weakness\" is the most severe category: a reasonable possibility that a material misstatement in the financial statements would not be prevented or detected in a timely way. Declaring one is rare, and it is a red flag precisely because it says the safety net itself has a hole in it — not that a mistake has definitely happened, but that the company can no longer promise one hasn't.\n\n## The story\n\nNvidia missed the SEC's filing deadline for its most recent quarterly report, telling the regulator that it has a material weakness in internal controls — specifically around how it identifies and discloses executives' personal relationships. The company's own language was stark: it said investors and auditors could not rely on prior audit opinions covering periods affected by the gap, even though it maintains the actual numbers it has already published were not distorted. In its own words, a material error \"could have\" gone undetected; it says, as far as it can tell, one didn't.\n\nThe weakness traces back to a specific episode. At a Senate Banking Committee hearing, CEO Jensen Huang faced bipartisan questioning and, for the first time, acknowledged that Nvidia had internal doubts about a Singaporean company whose founder he had a personal relationship with. That founder is suspected of spying for China on behalf of the Chinese government. Huang's halting answers were widely described as one of his roughest outings in front of lawmakers, and President Trump publicly called for a \"tough and thorough\" investigation into Nvidia and its executives.\n\nThe disclosure landed amid an already jittery market for AI-linked stocks. Nvidia shares fell roughly 8% the day the filing delay became public, part of a wider sell-off that also reflected a Wall Street Journal report that OpenAI — Nvidia's biggest customer story — is lagging its own internal revenue targets. Commentary quickly moved from the numbers to the institution: former IBM CEO Sam Palmisano said Nvidia should simply \"take its lumps and get on with it,\" but argued the deeper issue is that the board lacked a succession plan and had let too much ride on one person's judgment calls about conflicts of interest.\n\n## Second-order effects\n\nNvidia sits at the center of the AI capital-expenditure boom: its chips, its revenue guidance and its credibility function as a proxy for confidence in the whole trade. A governance scare at Nvidia therefore does more damage than an equivalent scare at a smaller company, because investors who might otherwise separate \"is the AI buildout real\" from \"can I trust this one company's books\" are now forced to ask both questions at once. Expect renewed scrutiny of related-party and conflict-of-interest disclosures at other companies central to the AI trade, and more attention from boards and D&O insurers to how personal relationships of senior executives get reported internally, not just how revenue is recognized.\n\n## What to watch next\n\nThe key test is whether Nvidia's remediation process — the work it now has to do to fix the control gap — turns up anything that forces an actual restatement of past financial statements. A material weakness without a restatement is a process failure; one with a restatement is a credibility crisis. Also worth watching: whether the SEC opens a formal inquiry beyond the company's own disclosure, and whether Nvidia's board makes any leadership or oversight changes in response to the governance criticism."
+      },
+      "he": {
+        "headline": "אנבידיה מודיעה למשקיעים: אנחנו לא יכולים להתחייב על הדוחות שלנו",
+        "scroll": "אנבידיה דחתה את פרסום הדוח הרבעוני שלה לאחר שאיתרה \"חולשה מהותית\" (material weakness) באופן שבו היא מדווחת על קשרים אישיים של בכירים שלה — וזה מעלה שוב שאלות על הממשל התאגידי שלה בדיוק כשהאמון במסחר הבינה המלאכותית מתערער.",
+        "coffee": "אנבידיה לא עמדה בלוח הזמנים שקבעה רשות ניירות הערך האמריקאית (SEC) לפרסום הדוח הרבעוני שלה, ומסרה כי זיהתה \"חולשה מהותית\" (material weakness) בבקרה הפנימית על הדיווח הכספי (internal control over financial reporting) — המערכות שנועדו להבטיח שהנתונים והגילויים של החברה מדויקים. הפער הספציפי: האופן שבו החברה מאתרת ומדווחת על קשרים אישיים של בכירים. זה חשוב לרגולטור כי קשר אישי שלא דווח יכול להיות ניגוד עניינים (conflict of interest) שמטה החלטות באופן שהמשקיעים לא רואים. אנבידיה אומרת שהחולשה לא עיוותה תוצאות שכבר פורסמו, אך מודה שטעות מהותית הייתה יכולה לחמוק מהבדיקות בלי שיבחינו בה.\n\nהטריגר היה שימוע של המנכ\"ל ג'נסן הואנג בוועדת הבנקאות של הסנאט, שבו הוא הודה לראשונה כי באנבידיה התעוררו ספקות פנימיים לגבי חברה סינגפורית שעם המייסדת שלה ניהל קשר אישי — מייסדת החשודה בריגול למען סין. חברי קונגרס משני המחנות תקפו אותו בחדות, ונשיא ארה\"ב טראמפ קרא בנפרד לחקירה \"קשוחה וממצה\" של אנבידיה ובכיריה.\n\nמניית אנבידיה נפלה כ-8% ביום שבו התפרסמה דחיית הדוח, כחלק מירידה רחבה יותר במניות הקשורות לבינה מלאכותית, שהוחמרה גם בשל דיווח כי OpenAI מחמיצה את יעדי הצמיחה שהציבה לעצמה. מנכ\"ל IBM לשעבר, סם פלמיסאנו, טען כי הפרשה חושפת בעיה אמיתית בממשל התאגידי: חברה כה מרכזית לבועת ההשקעות בבינה מלאכותית הייתה צריכה לבנות תהליכים מובנים לניהול ניגודי עניינים ותחלופת מנהלים, ולא להישען על שיקול הדעת של מנכ\"ל אחד. מה שכדאי לעקוב אחריו: האם תהליך התיקון של אנבידיה יחשוף צורך בהצגת דוחות מתוקנים, והאם ה-SEC יעמיק את הבדיקה.",
+        "deep": "## רקע: מה זאת בעצם \"חולשה מהותית\"\n\nחברות הנסחרות בארה\"ב מחויבות לקיים בקרה פנימית על הדיווח הכספי (internal control over financial reporting, ICFR) — התהליכים, הבדיקות והאישורים שנועדו לתפוס טעויות או מחדלים לפני שהם מגיעים למשקיעים. מאז חוק סרבנס-אוקסלי (Sarbanes-Oxley, SOX) מ-2002, על הנהלת החברה להעריך בקרות אלה כל שנה ולהצהיר על כך בפומבי, ועל רואי החשבון המבקרים לבדוק את ההערכה הזו.\n\nלא כל כשל בבקרה מקבל את אותה תווית. פער קטן הוא \"מחדל\" (deficiency). \"מחדל משמעותי\" (significant deficiency) חמור יותר אך עדיין לא בדרגה הגבוהה ביותר. \"חולשה מהותית\" (material weakness) היא הקטגוריה החמורה ביותר: קיימת אפשרות סבירה שטעות מהותית בדוחות הכספיים לא תימנע או תתגלה בזמן. הצהרה כזו נדירה, וזו דגל אדום בדיוק בשל כך — היא לא אומרת שטעות בהכרח קרתה, אלא שהחברה לא יכולה יותר להתחייב שלא קרתה.\n\n## הסיפור\n\nאנבידיה לא עמדה בלוח הזמנים של ה-SEC לפרסום הדוח הרבעוני האחרון שלה, ומסרה לרגולטור כי יש לה חולשה מהותית בבקרה הפנימית — באופן ספציפי בכל הנוגע לאיתור ודיווח על קשרים אישיים של בכירים. הניסוח של החברה עצמה היה חד: היא אמרה שמשקיעים ומבקרים לא יכולים להסתמך על חוות דעת ביקורת קודמות שחלות על תקופות שהושפעו מהפער, אף שהיא עומדת על כך שהנתונים שכבר פרסמה לא עוותו. במילותיה שלה, טעות מהותית \"הייתה יכולה\" לחמוק מבלי שתתגלה; ככל שהיא יכולה לדעת, זה לא קרה בפועל.\n\nהחולשה מתחקה אחורה לאירוע ספציפי. בשימוע בוועדת הבנקאות של הסנאט, המנכ\"ל ג'נסן הואנג עמד מול שאלות משני המחנות, והודה לראשונה כי באנבידיה התעוררו ספקות פנימיים לגבי חברה סינגפורית שעם מייסדתה הוא ניהל קשר אישי. אותה מייסדת חשודה בריגול למען ממשלת סין. תשובותיו המתגלגלות של הואנג תוארו כאחת ההופעות הקשות שלו מול מחוקקים, ונשיא ארה\"ב טראמפ קרא בפומבי לחקירה \"קשוחה וממצה\" של אנבידיה ובכיריה.\n\nהגילוי הגיע על רקע שוק עצבני כבר למניות הקשורות לבינה מלאכותית. מניית אנבידיה נפלה בכ-8% ביום שבו התפרסמה דחיית הדוח, כחלק ממכירה רחבה יותר שהוזנה גם מדיווח של וול סטריט ג'ורנל לפיו OpenAI — הלקוחה שסיפור הצמיחה שלה קשור הכי הדוק לאנבידיה — מפגרת מאחורי יעדי ההכנסות הפנימיים שלה. השיח עבר מהר מהמספרים למבנה המוסדי: מנכ\"ל IBM לשעבר, סם פלמיסאנו, אמר שאנבידיה צריכה פשוט \"לקבל את המכות ולהמשיך קדימה\", אך טען שהבעיה העמוקה היא שלדירקטוריון לא היה תוכנית תחלופת מנהלים, ושהוא נתן למשקל רב מדי לשיקול הדעת של אדם אחד בנושאי ניגודי עניינים.\n\n## השפעות מסדר שני\n\nאנבידיה נמצאת במרכז בועת ההשקעות בבינה מלאכותית (AI capex boom): השבבים שלה, תחזיות ההכנסות שלה והאמינות שלה משמשים כפרוקסי לאמון בכל הסחר הזה. בהלת ממשל תאגידי באנבידיה גורמת לכן נזק גדול יותר מאירוע מקביל בחברה קטנה יותר, כי משקיעים שהיו מפרידים בין השאלה \"האם בועת הבינה המלאכותית אמיתית\" לבין \"האם אפשר לסמוך על הדוחות של החברה הזו\" נאלצים כעת לשאול את שתי השאלות בבת אחת. אפשר לצפות לבדיקה מחודשת של גילויים על צדדים קשורים וניגודי עניינים בחברות מרכזיות אחרות בסחר הבינה המלאכותית, ולתשומת לב רבה יותר של דירקטוריונים ומבטחי D&O לאופן שבו מדווחים פנימית על קשרים אישיים של בכירים, לא רק על הכרה בהכנסות.\n\n## מה לעקוב אחריו\n\nהמבחן המרכזי הוא אם תהליך התיקון של אנבידיה — העבודה שהיא נדרשת לעשות כעת כדי לסגור את פער הבקרה — יחשוף משהו שיחייב הצגה מחדש בפועל של דוחות כספיים קודמים. חולשה מהותית בלי הצגה מחדש היא כשל תהליכי; חולשה מהותית עם הצגה מחדש היא משבר אמון. כדאי לעקוב גם אחרי השאלה אם ה-SEC יפתח בירור פורמלי מעבר לגילוי של החברה עצמה, ואם דירקטוריון אנבידיה יבצע שינויים בהנהלה או בפיקוח בתגובה לביקורת על הממשל התאגידי."
+      },
+      "tags": [
+        "nvidia",
+        "corporate-governance",
+        "sec-disclosure",
+        "ai"
+      ],
+      "sources": [
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+          "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "דחיית הדו\"ח של אנבידיה היא לא תקלה טכנית — היא מבחן לבקרה הפנימית",
+          "url": "https://www.themarker.com/markets/2026-12-05/ty-article/.premium/000001a2-4564-d919-afbb-d5ef97cc0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "\"לא קיימה סביבת בקרה אפקטיבית\": אנבידיה דוחה את הגשת הדו\"ח הרבעוני בגלל פרשת הואנג",
+          "url": "https://www.themarker.com/wallstreet/2026-12-05/ty-article/000001a2-449a-dbe4-a3bb-65bbc9690000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "\"האמינות שלך מוטלת בספק כבד\": הואנג ספג מתקפה דו־מפלגתית בעדותו בסנאט",
+          "url": "https://www.themarker.com/wallstreet/2026-12-04/ty-article/.premium/000001a2-3d88-dbe4-a3bb-7dbb86070000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "השבוע הקשה של אנבידיה מאותת: המשבר בחברה רחוק מלהסתיים",
+          "url": "https://www.themarker.com/wallstreet/2026-12-05/ty-article/.premium/000001a2-4672-dd1f-a9a3-cf77bef70000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4190.9502,
+      "prev_close": 4192.9199,
+      "change_pct": -0.05,
+      "as_of": "2026-12-04"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7297.0698,
+      "prev_close": 7405.98,
+      "change_pct": -1.47,
+      "as_of": "2026-12-04"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2574,
+      "prev_close": 3.2644,
+      "change_pct": -0.21,
+      "as_of": "2026-12-04"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 91.63,
+      "prev_close": 92.94,
+      "change_pct": -1.41,
+      "as_of": "2026-12-04"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 44345.5781,
+      "prev_close": 45358.2891,
+      "change_pct": -2.23,
+      "as_of": "2026-12-06"
+    }
+  }
+}

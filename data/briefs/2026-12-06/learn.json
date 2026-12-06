@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-06",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-06T03:48:25+00:00",
+  "stories": [
+    {
+      "id": "crowding-out",
+      "kind": "word",
+      "en": {
+        "headline": "Crowding out (דחיקה)",
+        "scroll": "Crowding out is what happens when heavy government borrowing eats into the money and credit private businesses need.",
+        "coffee": "When a government ramps up borrowing to cover a budget deficit, it's competing with private companies for the same pool of lenders. Because government debt is seen as the safest bet around, it tends to win that competition, pushing interest rates up and leaving less capital — and pricier capital — for everyone else. The effect isn't universal: in a slack economy with lots of idle savings, extra government borrowing may not crowd out much at all. But in a tight credit market, it's the standard argument against funding every new program with debt.\n\nExample: \"The central bank's economists argued that the surge in government bond issuance was crowding out small-business lending.\"",
+        "deep": "Crowding out sits at the center of a decades-old argument between economists over whether government spending can grow an economy or just reshuffles who gets to spend. Advocates of stimulus argue that in a recession, with slack capacity and savings sitting idle, government borrowing doesn't really compete with the private sector — it puts unused money to work and can even crowd private investment in, by boosting demand for whatever the government buys. Skeptics counter that credit is never perfectly elastic: more government debt raises interest rates and the perceived risk of future taxes, discouraging firms from investing.\n\nThe mechanism works through prices: as the government issues more bonds, it has to offer a better yield to attract lenders, pulling money away from corporate bonds and bank loans. A classic sign of crowding out is rising real interest rates alongside rising government deficits, though both can also be driven by other forces like inflation expectations, which makes the effect hard to isolate in practice.\n\nA common confusion is treating crowding out as all-or-nothing. In practice it's a spectrum: the tighter the economy's capacity, the stronger the crowding-out effect tends to be. דחיקה (dehika) is the standard Hebrew term economists use for this."
+      },
+      "he": {
+        "headline": "Crowding out (דחיקה)",
+        "scroll": "דחיקה (crowding out) היא התופעה שבה חוב ממשלתי גדול סופג כסף ואשראי שהיו יכולים לשמש עסקים פרטיים.",
+        "coffee": "כשממשלה מגדילה את ההלוואות שלה כדי לכסות גירעון בתקציב, היא בעצם מתחרה עם חברות פרטיות על אותה בריכת מלווים. מכיוון שחוב ממשלתי נחשב להשקעה הבטוחה ביותר שיש, הוא נוטה לנצח בתחרות הזו - מה שמעלה את הריבית ומשאיר פחות הון, ובמחיר גבוה יותר, לכולם האחרים. האפקט אינו אוניברסלי: בכלכלה עם קיבולת פנויה והרבה חיסכון לא מנוצל, הלוואות ממשלתיות נוספות אולי לא ידחקו הרבה. אבל בשוק אשראי צפוף, זה הטיעון הקלאסי נגד מימון כל תוכנית חדשה בחוב.\n\nמשפט לדוגמה באנגלית: \"The central bank's economists argued that the surge in government bond issuance was crowding out small-business lending.\"",
+        "deep": "דחיקה (crowding out) נמצאת במרכז מחלוקת כלכלית ישנה בין קיינסיאנים למבקריהם, בשאלה אם הוצאה ממשלתית מגדילה את הכלכלה או רק מסדרת מחדש מי מקבל להוציא. תומכי גירויים פיסקליים טוענים שבמיתון, עם קיבולת פנויה וחיסכון שלא מנוצל, חוב ממשלתי לא ממש מתחרה עם המגזר הפרטי - הוא מפעיל כסף שהיה עומד בצד, ואף יכול 'לדחוף פנימה' השקעה פרטית על ידי הגדלת הביקוש למה שהממשלה קונה. המבקרים עונים שאשראי לעולם אינו אלסטי לחלוטין: חוב ממשלתי נוסף מעלה ריביות ואת הסיכון הנתפס למיסים עתידיים, מה שמרתיע חברות מהשקעה.\n\nהמנגנון עובד דרך מחירים: ככל שהממשלה מנפיקה יותר אג״ח, היא צריכה להציע תשואה טובה יותר כדי למשוך מלווים, מה שמשיך כסף מאג״ח קונצרניות ומהלוואות בנקאיות. סימן קלאסי לדחיקה הוא עלייה בריבית הריאלית במקביל לעלייה בגירעון הממשלתי, אם כי שניהם יכולים גם להיגרם מכוחות אחרים כמו ציפיות אינפלציה, מה שמקשה להפריד את האפקט בפועל.\n\nבלבול נפוץ הוא להתייחס לדחיקה כתופעה של הכל-או-כלום. בפועל זה ספקטרום: ככל שקיבולת הכלכלה צפופה יותר, כך האפקט חזק יותר."
+      },
+      "tags": [
+        "economics",
+        "fiscal-policy",
+        "government-debt"
+      ],
+      "sources": []
+    },
+    {
+      "id": "soft-circle",
+      "kind": "word",
+      "en": {
+        "headline": "Soft-circle a round (לגייס סבב באופן לא מחייב)",
+        "scroll": "To soft-circle a round is to line up investors' informal, non-binding commitments before any paperwork is signed.",
+        "coffee": "Before a startup actually closes a funding round, founders often spend weeks lining up informal \"yeses\" from investors — verbal or emailed interest at a rough price and amount, with nothing legally binding yet. That's soft-circling: it lets a founder gauge demand, build momentum, and tell other investors the round is filling up, without anyone being on the hook if terms change.\n\nExample: \"By Thursday the founder had soft-circled $2 million, enough to go back to the lead investor and push for a better valuation.\"",
+        "deep": "Soft-circling is the informal stage that happens before a round is \"hard-circled\" — meaning investors have actually signed a term sheet or wired money, at which point commitments become binding. Founders use soft circles strategically: showing a pile of soft-circled interest to a hesitant investor is a common way to create urgency, since nobody wants to be the one who passed on a round everyone else is joining.\n\nThe catch is that soft commitments can evaporate. An investor who said \"I'm in for $250k\" over email can still walk away if due diligence turns up something unexpected, if the valuation moves, or if a more attractive deal shows up. Founders who mistake a soft circle for a guaranteed close sometimes find their round short at the last minute.\n\nA related confusion: soft-circling a round is different from a verbal term sheet, which is more specific about price and structure but is still non-binding until signed. The Hebrew phrase for this, לגייס סבב באופן לא מחייב, literally means \"to raise a round in a non-binding way\" — there's no single-word Hebrew equivalent, so Israeli founders usually just say \"סופט סירקל\" in English."
+      },
+      "he": {
+        "headline": "Soft-circle a round (לגייס סבב באופן לא מחייב)",
+        "scroll": "לגייס סבב באופן לא מחייב (to soft-circle a round) פירושו לאסוף הבטחות עקרוניות ולא מחייבות ממשקיעים, לפני שנחתם מסמך כלשהו.",
+        "coffee": "לפני שסטארטאפ סוגר בפועל סבב גיוס, מייסדים מבלים שבועות באיסוף 'כן'-ים לא רשמיים ממשקיעים - התעניינות מילולית או במייל, במחיר ובסכום משוערים, בלי שום דבר מחייב משפטית עדיין. זה נקרא soft-circling: זה מאפשר למייסד למדוד ביקוש, לבנות מומנטום, ולהגיד למשקיעים אחרים שהסבב מתמלא, בלי שאף אחד יהיה מחויב אם התנאים ישתנו.\n\nמשפט לדוגמה באנגלית: \"By Thursday the founder had soft-circled $2 million, enough to go back to the lead investor and push for a better valuation.\"",
+        "deep": "שלב ה-soft circle הוא השלב הלא רשמי שקודם ל'hard circle' - המצב שבו משקיעים בפועל חתמו על term sheet או העבירו כסף, ואז ההתחייבויות הופכות למחייבות. מייסדים משתמשים בסבבים הרכים הללו באופן אסטרטגי: הצגת כמות גדולה של התעניינות 'רכה' למשקיע מתלבט היא דרך נפוצה ליצור תחושת דחיפות, כי אף אחד לא רוצה להיות זה שפספס סבב שכולם מצטרפים אליו.\n\nהקאץ' הוא שהתחייבויות רכות יכולות להתפוגג. משקיע שאמר 'אני בפנים על 250 אלף דולר' במייל עדיין יכול לסגת אם הדיליג'נס (due diligence) מעלה משהו לא צפוי, אם השווי משתנה, או אם מופיעה עסקה מושכת יותר. מייסדים שמתבלבלים בין סבב רך לסגירה מובטחת מוצאים את עצמם לפעמים עם חוסר בסבב ברגע האחרון.\n\nבלבול נוסף: soft-circling סבב שונה מ-term sheet מילולי, שהוא ספציפי יותר לגבי מחיר ומבנה אבל עדיין לא מחייב עד שנחתם. בעברית אין מילה אחת מקבילה, ולכן יזמים ישראלים בדרך כלל אומרים פשוט 'סופט סירקל' באנגלית."
+      },
+      "tags": [
+        "startups",
+        "venture-capital",
+        "fundraising"
+      ],
+      "sources": []
+    },
+    {
+      "id": "spaghetti-wall",
+      "kind": "word",
+      "en": {
+        "headline": "Throw spaghetti at the wall (לזרוק ספגטי על הקיר)",
+        "scroll": "Throwing spaghetti at the wall means trying many different approaches quickly to see which one happens to work.",
+        "coffee": "The idiom comes from an old (inaccurate) kitchen myth that you can tell if pasta is cooked by throwing a strand at the wall and seeing if it sticks. In business, it describes a scattershot strategy: launching several products, marketing messages, or features at once without a strong hypothesis for which will succeed, then doubling down on whatever gets traction.\n\nExample: \"With three unproven growth channels to test and a shrinking runway, the team decided to just throw spaghetti at the wall for a quarter and see what stuck.\"",
+        "deep": "Startups use this idiom both as a confession and as a strategy. Confessed as a weakness, it signals a lack of focus — a team that hasn't done the work to form a real hypothesis about its customers, so it's guessing instead of testing. Used deliberately as a strategy, it describes a disciplined form of experimentation: running many small, cheap tests in parallel, each one designed to be killed quickly and cheaply if it doesn't show a signal, with the goal of finding the few that are worth real investment.\n\nThe difference between the weak and strong versions is measurement. \"Spaghetti\" without a way to tell which strand stuck is just noise; spaghetti with clear success metrics and a kill criterion for each experiment is closer to what growth teams call rapid experimentation or a \"test-and-learn\" approach.\n\nIt's often paired, approvingly or critically, with \"see what sticks\" — as in \"we're throwing spaghetti at the wall to see what sticks.\" In Hebrew, לזרוק ספגטי על הקיר is used the same way, sometimes shortened to just \"ספגטי על הקיר\" when the context is already about strategy."
+      },
+      "he": {
+        "headline": "Throw spaghetti at the wall (לזרוק ספגטי על הקיר)",
+        "scroll": "לזרוק ספגטי על הקיר (to throw spaghetti at the wall) פירושו לנסות הרבה גישות שונות במהירות ולראות מה דווקא עובד.",
+        "coffee": "הניב מגיע ממיתוס מטבח ישן (ולא מדויק) שלפיו אפשר לבדוק אם פסטה מוכנה על ידי לזרוק חוט אחד לקיר ולראות אם הוא נדבק. בעסקים, הוא מתאר אסטרטגיה מפוזרת: השקת כמה מוצרים, מסרים שיווקיים או פיצ'רים בבת אחת בלי הנחת יסוד חזקה לגבי מה יצליח, ואז להשקיע יותר במה שתופס.\n\nמשפט לדוגמה באנגלית: \"With three unproven growth channels to test and a shrinking runway, the team decided to just throw spaghetti at the wall for a quarter and see what stuck.\"",
+        "deep": "סטארטאפים משתמשים בניב הזה גם כהודאה בחיסרון וגם כאסטרטגיה מכוונת. כהודאה, הוא מסמן חוסר מיקוד - צוות שלא עשה את העבודה לגבש הנחת יסוד אמיתית על הלקוחות שלו, ולכן הוא מנחש במקום לבדוק. כאסטרטגיה מכוונת, הוא מתאר צורה ממושמעת של ניסוי: הרצת הרבה בדיקות קטנות וזולות במקביל, כל אחת מתוכננת להיסגר במהירות ובזול אם היא לא מראה סיגנל, במטרה למצוא את המעטות שבאמת שוות השקעה.\n\nההבדל בין הגרסה החלשה לחזקה הוא מדידה. 'ספגטי' בלי דרך לדעת איזה חוט נדבק הוא פשוט רעש; ספגטי עם מדדי הצלחה ברורים וקריטריון עצירה לכל ניסוי קרוב יותר למה שצוותי גרואת' קוראים ניסוי מהיר (rapid experimentation) או גישת 'test-and-learn'.\n\nלעיתים קרובות משתמשים בו לצד הביטוי 'see what sticks' - כמו ב-'we're throwing spaghetti at the wall to see what sticks'. בעברית אומרים את אותו הדבר, ולעיתים בקצרה רק 'ספגטי על הקיר' כשההקשר כבר ברור."
+      },
+      "tags": [
+        "startups",
+        "strategy",
+        "growth"
+      ],
+      "sources": []
+    },
+    {
+      "id": "price-elasticity",
+      "kind": "concept",
+      "en": {
+        "headline": "Price elasticity of demand (אלסטיות מחיר של ביקוש)",
+        "scroll": "Price elasticity of demand measures how much the quantity people buy changes when the price changes.",
+        "coffee": "Price elasticity of demand answers a simple question: if a product's price rises by 1%, how much does the quantity sold fall? When demand is \"elastic,\" a small price increase causes a big drop in sales — think of a generic grocery brand sitting next to several near-identical competitors. When demand is \"inelastic,\" people keep buying almost the same amount even as the price rises — think of insulin, or gasoline in the short run, where substitutes are scarce or buyers have no real choice.\n\nThis matters for business because it tells you whether raising prices grows or shrinks revenue, and tells policymakers how a tax on something will actually change behavior versus just reshuffling who pays.",
+        "deep": "## Definition\nPrice elasticity of demand is calculated as the percentage change in quantity demanded divided by the percentage change in price. If a 10% price hike causes a 20% drop in units sold, elasticity is -2 — economists usually just call this \"elastic\" since the number's magnitude is above 1. If the same price hike only causes a 5% drop, elasticity is -0.5, or \"inelastic.\"\n\n## A worked example\nSuppose a coffee shop sells 1,000 lattes a week at $5 each ($5,000 revenue). It raises the price to $5.50, a 10% increase, and weekly sales fall to 900 lattes, a 10% decrease — elasticity of exactly -1, where revenue barely moves (900 × $5.50 = $4,950, versus $5,000 before). If instead sales had only dropped to 950 (elasticity around -0.5, inelastic), revenue would have risen to about $5,225 — the price increase would have been worth it. If sales had collapsed to 700 (elasticity around -3, elastic), revenue would have fallen to $3,850 — the price increase would have backfired.\n\n## What drives it\nElasticity depends mainly on how many substitutes exist (more substitutes, more elastic), how large a share of a buyer's budget the product takes up, and how urgently it's needed. Luxuries and discretionary purchases tend to be elastic; necessities with no substitute tend to be inelastic.\n\n## Why it matters\nA business with inelastic demand for its product has real pricing power — it can raise prices without losing many customers, which is one of the hallmarks of a strong economic moat. A government taxing an inelastic good, like cigarettes, can raise substantial revenue precisely because consumption barely changes; taxing an elastic good is a much less reliable way to raise money, since it just pushes buyers toward substitutes."
+      },
+      "he": {
+        "headline": "Price elasticity of demand (אלסטיות מחיר של ביקוש)",
+        "scroll": "אלסטיות מחיר של ביקוש (price elasticity of demand) מודדת כמה הכמות שאנשים קונים משתנה כשהמחיר משתנה.",
+        "coffee": "אלסטיות מחיר של ביקוש עונה על שאלה פשוטה: אם מחיר המוצר עולה ב-1%, כמה הכמות שנמכרת יורדת? כשהביקוש 'אלסטי', עליית מחיר קטנה גורמת לירידה גדולה במכירות - חשבו על מותג גנרי בסופר שעומד לצד כמה מתחרים כמעט זהים. כשהביקוש 'לא אלסטי' (inelastic), אנשים ממשיכים לקנות כמות דומה אפילו כשהמחיר עולה - חשבו על אינסולין, או על דלק בטווח הקצר, כשתחליפים נדירים או שלקונים אין בחירה אמיתית.\n\nזה חשוב לעסקים כי זה מגלה אם העלאת מחירים מגדילה או מקטינה הכנסות, ולקובעי מדיניות זה מגלה איך מס על מוצר מסוים משנה בפועל התנהגות, לעומת רק העברת מי משלם.",
+        "deep": "## הגדרה\nאלסטיות מחיר של ביקוש מחושבת כאחוז השינוי בכמות המבוקשת חלקי אחוז השינוי במחיר. אם עליית מחיר של 10% גורמת לירידה של 20% בכמות הנמכרת, האלסטיות היא -2 - כלכלנים בדרך כלל קוראים לזה 'אלסטי' כי הגודל המוחלט גדול מ-1. אם אותה עליית מחיר גורמת לירידה של 5% בלבד, האלסטיות היא -0.5, או 'לא אלסטי'.\n\n## דוגמה מחושבת\nנניח שבית קפה מוכר 1,000 לאטים בשבוע ב-5 דולר כל אחד (5,000 דולר הכנסה). הוא מעלה את המחיר ל-5.50 דולר, עלייה של 10%, והמכירות השבועיות יורדות ל-900 לאטים, ירידה של 10% - אלסטיות של בדיוק -1, כשההכנסה בקושי זזה (900 × 5.50 = 4,950 דולר, לעומת 5,000 דולר קודם). אם המכירות היו יורדות רק ל-950 (אלסטיות של בערך -0.5, לא אלסטי), ההכנסה הייתה עולה לכ-5,225 דולר - העלאת המחיר הייתה משתלמת. אם המכירות היו קורסות ל-700 (אלסטיות של בערך -3, אלסטי), ההכנסה הייתה יורדת ל-3,850 דולר - העלאת המחיר הייתה פוגעת.\n\n## מה קובע את האלסטיות\nהאלסטיות תלויה בעיקר בכמה תחליפים קיימים (יותר תחליפים, יותר אלסטי), באיזה חלק מתקציב הקונה המוצר תופס, ובדחיפות הצורך בו. מוצרי יוקרה ורכישות לא הכרחיות נוטים להיות אלסטיים; מוצרי יסוד בלי תחליף נוטים להיות לא אלסטיים.\n\n## למה זה חשוב\nעסק עם ביקוש לא אלסטי למוצר שלו נהנה מכוח תמחור אמיתי - הוא יכול להעלות מחירים בלי לאבד הרבה לקוחות, שזה אחד הסימנים לחפיר כלכלי (economic moat) חזק. ממשלה שמטילה מס על מוצר לא אלסטי, כמו סיגריות, יכולה לגייס הכנסה משמעותית בדיוק בגלל שהצריכה כמעט לא משתנה; מיסוי על מוצר אלסטי הוא דרך הרבה פחות אמינה לגייס כסף, כי הוא פשוט דוחף קונים לתחליפים."
+      },
+      "tags": [
+        "economics",
+        "pricing",
+        "microeconomics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "jerusalem-capital-2017",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "2017: The US recognizes Jerusalem as Israel's capital",
+        "scroll": "On this day in 2017, President Trump announced the US would recognize Jerusalem as Israel's capital, breaking decades of American policy.",
+        "coffee": "On December 6, 2017, President Donald Trump announced that the United States would officially recognize Jerusalem as the capital of Israel, reversing nearly seven decades in which successive US administrations had avoided the question, treating Jerusalem's status as something to be settled in final peace negotiations. Trump also directed the State Department to begin the process of moving the US embassy there from Tel Aviv, which it did in May 2018.\n\nThe announcement broke with the position of virtually the entire international community, which had never recognized any country's sovereignty over the city, and the UN General Assembly passed a resolution days later, 128 to 9, declaring the move \"null and void.\" It triggered protests across the Palestinian territories and the wider Arab and Muslim world, and the Palestinian leadership said it disqualified the US as a neutral broker.\n\nThe move is now cited both as an example of a long-promised campaign pledge actually being delivered on, and as a case study in how upending a decades-old diplomatic status quo plays out — a handful of other countries followed the US's lead in the years after, while most did not.",
+        "deep": "## Background\nJerusalem's status has been one of the most contested questions in the Israeli-Palestinian conflict since Israel's founding in 1948. Under the UN's 1947 partition plan, Jerusalem was meant to become an international city under neither Israeli nor Arab sovereignty. That plan was never implemented: the 1948 war left the city divided, with Israel controlling the west and Jordan the east, including the Old City. Israel captured and annexed East Jerusalem in the 1967 Six-Day War, a move not recognized internationally, and in 1980 passed a law declaring the unified city its \"eternal and indivisible capital.\" Palestinians claim East Jerusalem, including the Old City's holy sites, as the capital of a future Palestinian state. For decades, the US — like nearly every country — kept its embassy to Israel in Tel Aviv rather than Jerusalem, treating the city's final status as a matter for negotiation rather than unilateral declaration, even as it recognized Jerusalem informally as Israel's seat of government.\n\n## The announcement\nOn December 6, 2017, President Trump broke with that approach, declaring US recognition of Jerusalem as Israel's capital and ordering the State Department to plan for relocating the embassy. He framed it as acknowledging reality rather than prejudging the city's final boundaries, arguing the US was not taking a position on specific borders or on sovereignty over contested sites. The embassy move was completed on May 14, 2018, timed to the 70th anniversary of Israel's founding.\n\n## Reaction\nThe decision drew near-unanimous international pushback. The UN General Assembly voted 128–9 for a non-binding resolution calling the recognition \"null and void\" and urging it be rescinded; the US had already vetoed a similar resolution in the Security Council. Palestinian President Mahmoud Abbas said the move disqualified the US from any future role as a mediator. Violent protests broke out across Gaza, the West Bank, and parts of the wider Muslim world, and several Arab governments condemned the decision even while largely maintaining ties with Washington.\n\n## Second-order effects\nA small number of countries — including Guatemala, and later others — followed the US and moved or opened embassies in Jerusalem, while most of the world did not. The move became a marker in a broader realignment: it coincided with, and arguably helped set the stage for, the 2020 Abraham Accords, as several Gulf states ultimately prioritized strategic and economic ties with Israel over the Jerusalem question. It also hardened the Palestinian Authority's distrust of Washington as an honest broker for years afterward.\n\n## What to remember\nThe episode is often cited as a test case for what happens when a major power abandons calculated ambiguity on a frozen conflict: it can lock in facts on the ground and reward a long-time ally, but at the cost of the mediating credibility that ambiguity had preserved."
+      },
+      "he": {
+        "headline": "2017: ארה״ב מכירה בירושלים כבירת ישראל",
+        "scroll": "בתאריך זה ב-2017 הכריז הנשיא טראמפ שארה״ב תכיר בירושלים כבירת ישראל, בשבירת מדיניות אמריקאית של עשרות שנים.",
+        "coffee": "ב-6 בדצמבר 2017 הכריז הנשיא דונלד טראמפ שארצות הברית תכיר רשמית בירושלים כבירת ישראל, במהפך ממדיניות שנמשכה כשבעים שנה ושבה ממשלות אמריקאיות עוקבות נמנעו מלהכריע בשאלה, והתייחסו למעמד ירושלים כנושא שיוסדר במסגרת הסכם שלום סופי. טראמפ גם הנחה את מחלקת המדינה להתחיל בתהליך העברת השגרירות האמריקאית לשם מתל אביב, מה שבוצע במאי 2018.\n\nההכרזה שברה עם העמדה של כמעט כל הקהילה הבינלאומית, שלא הכירה מעולם בריבונות של אף מדינה על העיר, והאסיפה הכללית של האו״ם אישרה ימים אחר כך, ברוב של 128 מול 9, החלטה שהגדירה את הצעד כ'בטל ומבוטל'. ההכרזה עוררה הפגנות ברחבי השטחים הפלסטיניים ובעולם הערבי והמוסלמי הרחב יותר, וההנהגה הפלסטינית אמרה שהיא פוסלת את ארה״ב מתפקיד מתווך נייטרלי.\n\nהצעד מצוטט כיום גם כדוגמה להבטחת קמפיין שבאמת קוימה, וגם כמקרה מבחן לאיך שינוי סטטוס קוו דיפלומטי בן עשרות שנים מתגלגל בפועל - מספר קטן של מדינות הלכו בעקבות ארה״ב בשנים שאחרי, בעוד שרוב העולם לא.",
+        "deep": "## רקע\nמעמד ירושלים הוא אחת השאלות השנויות ביותר במחלוקת בסכסוך הישראלי-פלסטיני מאז הקמת ישראל ב-1948. לפי תוכנית החילוקי של האו״ם מ-1947, ירושלים הייתה אמורה להפוך לעיר בינלאומית שלא תהיה תחת ריבונות ישראלית או ערבית. התוכנית הזו לא יושמה אף פעם: מלחמת 1948 הפרידה את העיר, עם שליטה ישראלית במערב ושליטה ירדנית במזרח, כולל העיר העתיקה. ישראל כבשה וסיפחה את מזרח ירושלים במלחמת ששת הימים ב-1967, צעד שלא הוכר בינלאומית, וב-1980 חוקקה חוק שהגדיר את העיר המאוחדת כ'בירתה הנצחית והבלתי מחולקת'. הפלסטינים טוענים למזרח ירושלים, כולל האתרים הקדושים בעיר העתיקה, כבירה של מדינה פלסטינית עתידית. במשך עשרות שנים, ארה״ב - כמו כמעט כל מדינה - שמרה את השגרירות שלה לישראל בתל אביב ולא בירושלים, והתייחסה למעמד הסופי של העיר כנושא למשא ומתן ולא להכרזה חד-צדדית, אף שהכירה באופן לא רשמי בירושלים כמקום מושב הממשלה הישראלית.\n\n## ההכרזה\nב-6 בדצמבר 2017 שבר הנשיא טראמפ עם הגישה הזו, והכריז על הכרה אמריקאית בירושלים כבירת ישראל, והורה למחלקת המדינה לתכנן את העברת השגרירות. הוא הציג את הצעד כהכרה במציאות ולא כקביעה מוקדמת של גבולות סופיים, וטען שארה״ב לא נוקטת עמדה לגבי גבולות ספציפיים או ריבונות על אתרים שנויים במחלוקת. העברת השגרירות הושלמה ב-14 במאי 2018, בתזמון שחגג 70 שנה להקמת ישראל.\n\n## התגובה\nההחלטה עוררה דחייה בינלאומית כמעט גורפת. האסיפה הכללית של האו״ם אישרה ברוב של 128 מול 9 החלטה לא מחייבת שהגדירה את ההכרה כ'בטלה ומבוטלת' וקראה לבטלה; ארה״ב כבר הטילה וטו על החלטה דומה במועצת הביטחון. יו״ר הרשות הפלסטינית מחמוד עבאס אמר שהצעד פוסל את ארה״ב מתפקיד מתווך בעתיד. פרצו הפגנות אלימות ברחבי עזה, הגדה המערבית וחלקים בעולם המוסלמי הרחב יותר, וכמה ממשלות ערביות גינו את ההחלטה אף ששמרו ברובן על קשרים עם וושינגטון.\n\n## אפקטים מסדר שני\nמספר קטן של מדינות - בהן גואטמלה, ואחר כך נוספות - הלכו בעקבות ארה״ב והעבירו או פתחו שגרירויות בירושלים, בעוד שרוב העולם לא. הצעד הפך לנקודת ציון בתוך סידור מחדש רחב יותר: הוא חפף, וניתן לטעון שתרם, להנחת הקרקע להסכמי אברהם ב-2020, כאשר כמה מדינות מפרץ בחרו בסוף להעדיף קשרים אסטרטגיים וכלכליים עם ישראל על פני שאלת ירושלים. הוא גם חידד את חוסר האמון של הרשות הפלסטינית בוושינגטון כמתווכת הוגנת לשנים רבות אחר כך.\n\n## מה חשוב לזכור\nהפרשה מצוטטת לעיתים קרובות כמקרה מבחן למה שקורה כשמעצמה גדולה מוותרת על אי-בהירות מחושבת בסכסוך קפוא: זה יכול לקבע עובדות בשטח ולתגמל בעל ברית ארוך שנים, אבל במחיר האמינות כמתווך שאי-הבהירות הזו שימרה."
+      },
+      "tags": [
+        "jerusalem",
+        "israel",
+        "diplomacy"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "2017: Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+          "url": "https://en.wikipedia.org/wiki/Donald_Trump"
+        }
+      ]
+    }
+  ]
+}
