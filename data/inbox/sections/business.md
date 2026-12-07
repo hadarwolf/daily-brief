@@ -18,81 +18,81 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Albania Urges Review of Allegations Over Ukraine’s Libya Attack",
+     "published": "2026-12-07T11:38:18+00:00",
+     "summary": "Albania called for an independent international review of claims that link its territory to a Nov. 22 Ukrainian attack on Russian vessels at the eastern Libyan port of Behghazi."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Polymarket-Betting Soldier Faces Gamble at Insider Trading Trial",
+     "published": "2026-12-07T11:30:00+00:00",
+     "summary": "The first criminal prosecution of alleged insider trading using prediction markets is heading to the courtroom, and the outcome could determine if there will more cases like it in the future."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
      "published": "2026-12-07T11:29:00+00:00",
      "summary": "Tata Sons Ltd.’s proposed initial public offering, potentially one of India’s largest ever, is expected to comprise a mix of new and existing shares, with some Tata Group companies likely to sell part of their holdings, according to people familiar with the matter."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#3",
      "title": "Wall Street Enters a New Sleepless Era",
      "published": "2026-12-07T11:27:13+00:00",
      "summary": "The first overnight session finished without a hitch."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#4",
      "title": "South East Water Is Speaking to Investors for Sterling Bond Sale",
      "published": "2026-12-07T11:20:57+00:00",
      "summary": "South East Water Ltd is speaking to investors this week as it prepares to raise money from the debt markets after a previous attempt stalled three months ago."
     },
     {
-     "ref": "bloomberg_markets#3",
-     "title": "Morgan Stanley’s Caron Lifts Rates Exposure After Three-Year Gap",
+     "ref": "bloomberg_markets#5",
+     "title": "Morgan Stanley’s Caron Boosts US Rates Risk After Three-Year Gap",
      "published": "2026-12-07T11:01:21+00:00",
      "summary": "Jim Caron at Morgan Stanley’s $2 trillion asset management arm is looking to buy long-dated US Treasuries, increasing his interest-rate exposure for the first time in three years."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#6",
      "title": "UK Government Lays Out Road Map for Tokenizing Markets",
      "published": "2026-12-07T10:41:48+00:00",
      "summary": "The UK unveiled plans to expand the use of digital assets in its wholesale financial markets, stepping up efforts to keep London competitive as new technologies transform global finance."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#7",
+     "title": "Glencore Raises Marketing Profit Goal as Traders Cash In",
+     "published": "2026-12-07T10:34:58+00:00",
+     "summary": "Glencore Plc said it now expects its commodity-trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history."
+    },
+    {
+     "ref": "bloomberg_markets#8",
+     "title": "US-Backed Congo Copper Miner Chemaf Is Finalizing Gemcorp Loan",
+     "published": "2026-12-07T10:27:11+00:00",
+     "summary": "The new owners of Chemaf SA, a Congolese copper and cobalt miner at the heart of US efforts to shore up supplies of critical minerals, are finalizing a financing agreement with Gemcorp Capital Management Ltd."
+    },
+    {
+     "ref": "bloomberg_markets#9",
      "title": "EEX to Expand Trading Hours for Gas Derivatives From February",
      "published": "2026-12-07T10:22:31+00:00",
      "summary": "European Energy Exchange AG will extend trading hours for its natural gas derivatives contracts from 10 to 19 hours a day, joining a broader shift toward nearly round-the-clock trading."
     },
     {
-     "ref": "bloomberg_markets#6",
-     "title": "Record Coffee Crop in Brazil May Fail to Rebuild Exchange Stocks",
-     "published": "2026-12-07T10:20:00+00:00",
-     "summary": "A record Brazilian coffee crop this year might not be enough to meaningfully rebuild historically low exchange inventories, keeping the market volatile for longer."
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "Abu Dhabi’s XRG Eyes US Natural Gas Deals from Fields to Trading",
-     "published": "2026-12-07T10:07:47+00:00",
-     "summary": "XRG, the energy investment unit of the United Arab Emirates’ biggest oil producer, is looking for natural gas deals around the world in all parts of the industry, from production to transport and trading."
-    },
-    {
-     "ref": "bloomberg_markets#8",
-     "title": "Morgan Stanley’s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-     "published": "2026-12-07T09:30:11+00:00",
-     "summary": "Wednesday’s Federal Reserve meeting is likely to provide a fresh spark for the recent stock market rally, clearing the path to a strong end to the year, according to Morgan Stanley strategists."
-    },
-    {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "US Diesel Falls Below $5.50 for the First Time Since August",
      "published": "2026-12-07T08:30:37+00:00",
      "summary": "US retail diesel prices dropped below $5.50 a gallon for the first time since August, easing the inflationary pressures caused by soaring fuel costs."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
      "published": "2026-12-07T08:30:27+00:00",
-     "summary": "Vestas Wind Systems A/S stock slumped the most since March after a turbine blade broke at a recently completed offshore wind farm in the Netherlands, at least the second such incident involving the company’s turbines this year."
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Tech Rout Drags EM Stock Benchmark Lower, Masks Gains Elsewhere",
-     "published": "2026-12-07T06:41:57+00:00",
-     "summary": "Emerging-market equities fell for a second day as concerns surrounding Nvidia Corp. triggered a selloff in Taiwanese technology shares, eclipsing gains across much of the broader developing-nation equity market."
+     "summary": "Vestas Wind Systems A/S stock slumped to the lowest since March after a turbine blade broke at a recently completed offshore wind farm in the Netherlands, at least the second such incident involving the company’s turbines this year."
     },
     {
      "ref": "bloomberg_markets#12",
-     "title": "Turkey Pledges Harsher Penalties in Wake of Fund Crisis",
-     "published": "2026-12-07T06:31:31+00:00",
-     "summary": "Turkey’s market regulator pledged greater surveillance measures on capital markets and tougher penalties on offenses to rebuild investor trust following a fund crisis that’s rattled the asset-management industry."
+     "title": "Tech Rout Drags EM Stock Benchmark Lower, Masks Gains Elsewhere",
+     "published": "2026-12-07T06:41:57+00:00",
+     "summary": "Emerging-market equities fell for a second day as concerns surrounding Nvidia Corp. triggered a selloff in Taiwanese technology shares, eclipsing gains across much of the broader developing-nation equity market."
     },
     {
      "ref": "bloomberg_markets#13",
@@ -114,9 +114,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#16",
-     "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-     "published": "2026-12-06T23:32:20+00:00",
-     "summary": "Gold declined, snapping a three-day gain, as stocks lost momentum and investors weighed the prospects for interest-rate hikes ahead of the Federal Reserve’s last meeting of the year."
+     "title": "Latest Oil Market News and Analysis for Dec. 7",
+     "published": "2026-12-06T23:03:02+00:00",
+     "summary": "Oil traded little changed on Monday after a two-day decline as continued hostilities in the Middle East heightened concerns about supply disruption."
     },
     {
      "ref": "bloomberg_markets#17",
@@ -144,33 +144,33 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Tesla and SpaceX end merger talks",
+     "published": "2026-12-07T11:53:22+00:00",
+     "summary": "Elon Musk’s companies failed to agree on terms including valuation"
+    },
+    {
+     "ref": "ft_home#1",
+     "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+     "published": "2026-12-07T11:38:12+00:00",
+     "summary": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges"
+    },
+    {
+     "ref": "ft_home#2",
+     "title": "Accenture fires Americas chief over relationship with employee",
+     "published": "2026-12-07T11:35:08+00:00",
+     "summary": "John Walsh forced out after 40-year career at IT consulting group"
+    },
+    {
+     "ref": "ft_home#3",
      "title": "Wall Street begins 23-hour trading",
      "published": "2026-12-07T11:22:45+00:00",
      "summary": "Start of US stock exchange activity moves up to Asia morning"
     },
     {
-     "ref": "ft_home#1",
-     "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
-     "published": "2026-12-07T11:01:03+00:00",
-     "summary": "Chipmaker’s decline puts pressure on tech stocks in first extended pre-market session for Wall Street exchanges"
-    },
-    {
-     "ref": "ft_home#2",
-     "title": "China touts stealth fighters and humanoid robots at Zhuhai air show",
-     "published": "2026-12-07T09:17:32+00:00",
-     "summary": "Beijing’s biennial showcase of military tech aims to demonstrate military ambitions and deter rivals"
-    },
-    {
-     "ref": "ft_home#3",
+     "ref": "ft_home#4",
      "title": "The case for collective defined contribution pension schemes",
      "published": "2026-12-07T05:00:25+00:00",
      "summary": "Defined benefit schemes died because they required employers to bear all risks — but individuals should not shoulder them alone either"
-    },
-    {
-     "ref": "ft_home#4",
-     "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
-     "published": "2026-12-07T05:00:25+00:00",
-     "summary": "Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week"
     },
     {
      "ref": "ft_home#5",
@@ -363,153 +363,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
+     "published": "2026-12-07T11:51:00+00:00",
+     "summary": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Sterling’s Main Influences Likely U.S. Fed Rate Meeting, Global Risk Tone",
+     "published": "2026-12-07T11:44:00+00:00",
+     "summary": "Sterling rose against the dollar and Monex said the Federal Reserve’s interest rate meeting on Wednesday and wider risk sentiment could be the main drivers.."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Tech, Media & Telecom Roundup: Market Talk",
      "published": "2026-12-07T11:29:00+00:00",
      "summary": "Find insight on Nvidia, Malaysian Pacific Industries and more in the latest Market Talks covering Technology, Media and Telecom."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#3",
      "title": "Weighing U.S. Jobs Data and the Labor Supply",
      "published": "2026-12-07T11:25:00+00:00",
      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#4",
      "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
      "published": "2026-12-07T11:24:00+00:00",
      "summary": "Nvidia stock fell sharply in early extended trade, as investors scrutinized the chip company’s accounts and the congressional appearances of its leader, Jensen Huang."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#5",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-07T11:23:00+00:00",
      "summary": "Find insight on TotalEnergies, Shell, MidOcean and more in the latest Market Talks covering Energy and Utilities."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#6",
      "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
      "published": "2026-12-07T11:22:00+00:00",
      "summary": "Plus, bitcoin’s wild ride."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#7",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-07T11:18:00+00:00",
      "summary": "Find insight on the ASX, Hong Leong Bank and more in the latest Market Talks covering Financial Services."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#8",
      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
      "published": "2026-12-07T10:30:00+00:00",
      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error."
     },
     {
-     "ref": "wsj_markets#7",
-     "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
+     "ref": "wsj_markets#9",
+     "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
      "published": "2026-12-07T10:08:32+00:00",
-     "summary": "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000"
+     "summary": "Nvidia stock drops as tech dominates first extended trading session"
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#10",
      "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
      "published": "2026-12-07T10:04:00+00:00",
      "summary": "U.S. stock indexes steadied though concerns around Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#11",
      "title": "London’s FTSE 100 Extends Gains, on Pace for Record",
      "published": "2026-12-07T10:02:00+00:00",
      "summary": "London’s blue-chip stock index was on pace for a fresh record close as energy stocks lifted the index ."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#12",
      "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
      "published": "2026-12-07T10:00:00+00:00",
      "summary": "The London-based lender said that mobile banking services are running in the majority of its markets, including Singapore and Hong Kong."
     },
     {
-     "ref": "wsj_markets#11",
-     "title": "Dollar Index Declines But Stabilizing Treasury Yields Provide Some Support",
-     "published": "2026-12-07T10:00:00+00:00",
-     "summary": "The DXY dollar index declined but stabilizing Treasury yields provided some support."
-    },
-    {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed",
      "published": "2026-12-07T09:54:00+00:00",
      "summary": "Treasury yields were stable to marginally higher in anticipation of an interest-rate hike by the Federal Reserve, while eurozone bond yields traded mixed."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Gold Above $3,800 an Ounce Ahead of Fed Meeting",
      "published": "2026-12-07T08:48:00+00:00",
      "summary": "Gold prices rose, so too did silver futures, as focus remained on Wednesday’s Federal Reserve meeting and developments across AI-related equities and cryptocurrencies."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "European Gas Prices Fall on Higher U.S. Supplies",
      "published": "2026-12-07T08:45:00+00:00",
      "summary": "European natural-gas prices fell and remained below 80 euros a megawatt-hour as rising U.S. supply eased concerns over winter shortages."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Arrival of Extended U.S. Trading Lands to Much Fanfare, Little Action in Asia",
      "published": "2026-12-07T08:28:00+00:00",
      "summary": "The change is unlikely to spur major changes to global trading flows near term, brokers and analysts say."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "Bitcoin Rises as AI Companies Seek to Ease Encryption Fears",
      "published": "2026-12-07T08:09:00+00:00",
      "summary": "Bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
      "published": "2026-12-07T06:51:00+00:00",
      "summary": "Oil prices rose amid renewed concerns over the security of Middle Eastern oil shipments following a series of tanker attacks and continued military hostilities in the region."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
      "published": "2026-12-07T03:53:00+00:00",
      "summary": "Investors also braced for a round of central bank decisions this week, including from the Federal Reserve"
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
      "published": "2026-12-07T00:55:00+00:00",
      "summary": "Oil was flat in Asian trade. A risk-off tone could be weighing on sentiment, as traders appear reluctant to build aggressive positions in Brent, said ANZ."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
      "published": "2026-12-07T00:00:00+00:00",
      "summary": "AI breakthroughs have set off an urgent effort to reinforce bitcoin—and the many other digital currencies that rely on similar technology—before it’s too late."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "Opinion | The Trump Crypto Crash",
      "published": "2026-12-06T21:16:00+00:00",
      "summary": "The $WLFI coin has done well for the family, but not for investors."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Opinion | The Oracle Knew How to Pivot",
      "published": "2026-12-06T19:59:00+00:00",
      "summary": "Warren Buffett had three investing phases. Know which one fits today’s market."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
      "published": "2026-12-06T16:13:00+00:00",
      "summary": "An independent probe shows the folly of Barr-Warren supervision."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
-     "published": "2026-12-06T16:00:00+00:00",
-     "summary": "As the ultrarich keep getting richer, their fortunes come under growing public scrutiny."
     }
    ]
   }
@@ -517,9 +517,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4145.4399,
+   "last": 4155.7002,
    "prev_close": 4190.9502,
-   "change_pct": -1.09,
+   "change_pct": -0.84,
    "as_of": "2026-12-07"
   },
   "SP500": {
@@ -531,23 +531,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2812,
+   "last": 3.2843,
    "prev_close": 3.2574,
-   "change_pct": 0.73,
+   "change_pct": 0.82,
    "as_of": "2026-12-07"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 92.21,
+   "last": 91.84,
    "prev_close": 91.63,
-   "change_pct": 0.63,
+   "change_pct": 0.23,
    "as_of": "2026-12-07"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47708.3594,
+   "last": 47377.5898,
    "prev_close": 46408.9492,
-   "change_pct": 2.8,
+   "change_pct": 2.09,
    "as_of": "2026-12-07"
   }
  },

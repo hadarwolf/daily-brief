@@ -69,18 +69,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-06T13:30:00Z",
-     "home": "Ajax",
-     "away": "Utrecht",
-     "status": "FINISHED",
-     "score": "4-0"
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-06T13:30:00Z",
      "home": "Go Ahead",
      "away": "Twente",
      "status": "FINISHED",
      "score": "3-2"
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-06T13:30:00Z",
+     "home": "Ajax",
+     "away": "Utrecht",
+     "status": "FINISHED",
+     "score": "4-0"
     },
     {
      "competition": "Premier League",
@@ -89,6 +89,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Sunderland",
      "status": "FINISHED",
      "score": "0-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-06T14:00:00Z",
+     "home": "Everton",
+     "away": "Fulham",
+     "status": "FINISHED",
+     "score": "2-2"
     },
     {
      "competition": "Ligue 1",
@@ -103,14 +111,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-06T14:00:00Z",
      "home": "Lazio",
      "away": "Atalanta",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-06T14:00:00Z",
-     "home": "Everton",
-     "away": "Fulham",
      "status": "FINISHED",
      "score": "2-2"
     },
@@ -155,20 +155,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-3"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-06T16:30:00Z",
-     "home": "Tottenham",
-     "away": "Arsenal",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-06T16:30:00Z",
      "home": "Elversberg",
      "away": "Stuttgart",
      "status": "FINISHED",
      "score": "5-2"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-06T16:30:00Z",
+     "home": "Tottenham",
+     "away": "Arsenal",
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "Serie A",
@@ -195,18 +195,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-0"
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-06T19:45:00Z",
-     "home": "Marseille",
-     "away": "Nice",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-06T19:45:00Z",
      "home": "Milan",
      "away": "Parma",
+     "status": "FINISHED",
+     "score": "1-0"
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-06T19:45:00Z",
+     "home": "Marseille",
+     "away": "Nice",
      "status": "FINISHED",
      "score": "1-0"
     },
@@ -704,33 +704,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Bellamy determined to lead co-hosts Wales to Euros",
+     "published": "2026-12-07T11:49:36+00:00",
+     "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Mourinho criticises VAR officials after Real red card",
      "published": "2026-12-07T11:31:46+00:00",
      "summary": "Real Madrid manager Jose Mourinho questions the consistency of VAR officials after they stepped in to send off Aurelien Tchouameni in his side's 1-1 draw with Atheltic Bilbao."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
      "published": "2026-12-07T11:16:18+00:00",
      "summary": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Bezos consortium wins approval to buy Liverpool stake",
      "published": "2026-12-07T11:09:03+00:00",
      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Norwich boss Clement to take medical leave from club",
      "published": "2026-12-07T10:19:06+00:00",
      "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    },
-    {
-     "ref": "bbc_football#4",
-     "title": "The young Lionesses with a point to prove before Brazil 2027",
-     "published": "2026-12-07T09:56:51+00:00",
-     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
     },
     {
      "ref": "bbc_football#5",
@@ -740,57 +740,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#6",
+     "title": "The young Lionesses with a point to prove before Brazil 2027",
+     "published": "2026-12-07T09:56:51+00:00",
+     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
+    },
+    {
+     "ref": "bbc_football#7",
      "title": "Which Premier League players are close to yellow-card suspensions?",
      "published": "2026-12-07T09:30:47+00:00",
      "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "The no pros - the EFL managers bucking the trend",
      "published": "2026-12-07T09:13:26+00:00",
      "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers"
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
      "published": "2026-12-07T08:26:52+00:00",
      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Denmark out for 'revenge' against Scotland - Riemer",
      "published": "2026-12-07T08:26:52+00:00",
      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Championship leaders Partick held - Scottish league highlights",
      "published": "2026-12-07T08:02:26+00:00",
      "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and Clyde both win at the top of League 2."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Listen: What must Hibs do to halt Rangers' momentum?",
      "published": "2026-12-07T08:00:00+00:00",
      "summary": "A tactical look at Rangers, Hibs, Dundee Utd and the changing ideas of Scottish football."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "'Barron future at Middlebrough in further doubt' - gossip",
      "published": "2026-12-07T07:41:34+00:00",
      "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-07T06:55:24+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    },
-    {
-     "ref": "bbc_football#14",
-     "title": "Is this the end for Wales' golden generation?",
-     "published": "2026-12-07T05:28:22+00:00",
-     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
     },
     {
      "ref": "bbc_football#15",
@@ -800,9 +800,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#16",
-     "title": "Bellamy determined to lead co-hosts Wales to Euros",
-     "published": "2026-12-07T05:06:49+00:00",
-     "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach."
+     "title": "Is this the end for Wales' golden generation?",
+     "published": "2026-12-07T05:28:22+00:00",
+     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
     },
     {
      "ref": "bbc_football#17",
@@ -884,129 +884,129 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#4",
-     "title": "Inter Miami CF Corners & Cards Stats 2026 (MLS): Corners per Game, Yellow Cards, Shots | All Football - 懂球帝",
-     "published": "2026-12-06T20:50:20+00:00",
-     "summary": "Inter Miami CF Corners & Cards Stats 2026 (MLS): Corners per Game, Yellow Cards, Shots | All Football 懂球帝"
+     "title": "Cristiano Ronaldo or Lionel Messi: One GOAT left out as Gianluigi Buffon names the best penalty taker he ev... - World Soccer Talk",
+     "published": "2026-12-06T19:56:00+00:00",
+     "summary": "Cristiano Ronaldo or Lionel Messi: One GOAT left out as Gianluigi Buffon names the best penalty taker he ev... World Soccer Talk"
     },
     {
      "ref": "gnews_inter_miami#5",
+     "title": "Racing push to sign Rodrigo De Paul for 2027 rebuild as Milito leads talks - 懂球帝",
+     "published": "2026-12-06T19:33:00+00:00",
+     "summary": "Racing push to sign Rodrigo De Paul for 2027 rebuild as Milito leads talks 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#6",
      "title": "Former Inter Miami teammate reveals incredible Lionel Messi anecdote: “I felt like Goku was there” - Pasión Fútbol",
      "published": "2026-12-06T17:02:00+00:00",
      "summary": "Former Inter Miami teammate reveals incredible Lionel Messi anecdote: “I felt like Goku was there” Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "A debate over Leo Messi and Cristiano Ronaldo ends in tragedy: Five young men face murder trial - MARCA",
      "published": "2026-12-06T16:24:10+00:00",
      "summary": "A debate over Leo Messi and Cristiano Ronaldo ends in tragedy: Five young men face murder trial MARCA"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Rodrigo De Paul moves closer to leaving Inter Miami as Lionel Messi could lose his key teammate in 2027 - Pasión Fútbol",
      "published": "2026-12-06T15:14:00+00:00",
      "summary": "Rodrigo De Paul moves closer to leaving Inter Miami as Lionel Messi could lose his key teammate in 2027 Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Tevez on copying Messi's moves: \"I'd smash my face into the wall\" - LiveScore",
      "published": "2026-12-06T14:45:25+00:00",
      "summary": "Tevez on copying Messi's moves: \"I'd smash my face into the wall\" LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Lionel Messi Net Worth Now: Inter Miami Star Hits $1.1 Billion as Billionaire Status Holds After Playoff Exit - International Business Times Australia",
      "published": "2026-12-06T13:16:01+00:00",
      "summary": "Lionel Messi Net Worth Now: Inter Miami Star Hits $1.1 Billion as Billionaire Status Holds After Playoff Exit International Business Times Australia"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "MLS Salary Figures Show Messi and Inter Miami's Lead - Football.com",
      "published": "2026-12-06T11:15:26+00:00",
      "summary": "MLS Salary Figures Show Messi and Inter Miami's Lead Football.com"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami CF Goals Stats 2023 (MLS): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
      "published": "2026-12-06T10:11:43+00:00",
      "summary": "Inter Miami CF Goals Stats 2023 (MLS): Over 2.5, BTTS and Clean Sheets | All Football 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
+     "title": "​Inter Miami coach: Messi is at peace after father's death - Bota Sot",
+     "published": "2026-12-06T09:29:17+00:00",
+     "summary": "​Inter Miami coach: Messi is at peace after father's death Bota Sot"
+    },
+    {
+     "ref": "gnews_inter_miami#14",
      "title": "Messi's \"enemy\", now Inter Miami's \"friend\" - Bota Sot",
      "published": "2026-12-06T07:56:45+00:00",
      "summary": "Messi's \"enemy\", now Inter Miami's \"friend\" Bota Sot"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#15",
      "title": "Rodrigo De Paul set to leave Inter Miami to wear the Racing shirt again in 2027 - Tribuna.com",
      "published": "2026-12-06T06:58:29+00:00",
      "summary": "Rodrigo De Paul set to leave Inter Miami to wear the Racing shirt again in 2027 Tribuna.com"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "New England Revolution v Charlotte LIVE 12/12/2026 | Soccer - Flashscore.co.za",
      "published": "2026-12-06T06:37:40+00:00",
      "summary": "New England Revolution v Charlotte LIVE 12/12/2026 | Soccer Flashscore.co.za"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "David Beckham wanted Glazers out and gave green light for Man Utd takeover - The Mirror",
      "published": "2026-12-06T06:00:00+00:00",
      "summary": "David Beckham wanted Glazers out and gave green light for Man Utd takeover The Mirror"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "Highlights Inter Miami CF vs New York City: Inter Miami CF 2-1 New York City, goals and key moments | All Football - 懂球帝",
      "published": "2026-12-06T03:37:51+00:00",
      "summary": "Highlights Inter Miami CF vs New York City: Inter Miami CF 2-1 New York City, goals and key moments | All Football 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "Is he saying goodbye to Lionel Messi? Facundo Mura’s future at Inter Miami ahead of the 2027 season - Pasión Fútbol",
      "published": "2026-12-06T02:24:33+00:00",
      "summary": "Is he saying goodbye to Lionel Messi? Facundo Mura’s future at Inter Miami ahead of the 2027 season Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
+     "title": "Leagues Cup 2027: América, Chivas and Cruz Azul headline the Liga MX teams looking to conquer the tournamen... - Pasión Fútbol",
+     "published": "2026-12-06T00:24:19+00:00",
+     "summary": "Leagues Cup 2027: América, Chivas and Cruz Azul headline the Liga MX teams looking to conquer the tournamen... Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
      "title": "Neither Inter Miami nor Seattle Sounders: LAFC emerges as MLS’ top contender to win the 2027 Leagues Cup - Pasión Fútbol",
      "published": "2026-12-06T00:21:06+00:00",
      "summary": "Neither Inter Miami nor Seattle Sounders: LAFC emerges as MLS’ top contender to win the 2027 Leagues Cup Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#22",
      "title": "Leagues Cup 2027: The 18 qualified MLS teams and the biggest absences ahead of the clash against Liga MX - Pasión Fútbol",
      "published": "2026-12-06T00:18:35+00:00",
      "summary": "Leagues Cup 2027: The 18 qualified MLS teams and the biggest absences ahead of the clash against Liga MX Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami faces Rodrigo De Paul uncertainty: Three potential signings to strengthen Lionel Messi’s midfie... - Pasión Fútbol",
      "published": "2026-12-05T23:23:04+00:00",
      "summary": "Inter Miami faces Rodrigo De Paul uncertainty: Three potential signings to strengthen Lionel Messi’s midfie... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#24",
      "title": "Tigre target Javier Mascherano as head coach for 2027 season - 懂球帝",
      "published": "2026-12-05T22:33:00+00:00",
      "summary": "Tigre target Javier Mascherano as head coach for 2027 season 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "Aroyo on Messi's arrival at Inter Miami: I felt li… | Yalla Shoot - YSscores",
-     "published": "2026-12-05T21:46:54+00:00",
-     "summary": "Aroyo on Messi's arrival at Inter Miami: I felt li… | Yalla Shoot YSscores"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Dixon Arroyo recalls first Inter Miami meeting with Lionel Messi: \"Da miedo y al mismo tiempo alegría\" - 懂球帝",
-     "published": "2026-12-05T21:17:00+00:00",
-     "summary": "Dixon Arroyo recalls first Inter Miami meeting with Lionel Messi: \"Da miedo y al mismo tiempo alegría\" 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "adidas Samba OG Miami Brings Ice Blue and Pink to Foot Locker on December 5 - stupidDOPE",
-     "published": "2026-12-05T19:08:42+00:00",
-     "summary": "adidas Samba OG Miami Brings Ice Blue and Pink to Foot Locker on December 5 stupidDOPE"
     }
    ]
   },
@@ -1016,153 +1016,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis - 懂球帝",
+     "published": "2026-12-06T18:02:00+00:00",
+     "summary": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "Blazers Report Card: Staff Grades After 23 Games - Sports Illustrated",
      "published": "2026-12-06T17:00:01+00:00",
      "summary": "Blazers Report Card: Staff Grades After 23 Games Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench - ClutchPoints",
      "published": "2026-12-06T16:12:18+00:00",
      "summary": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench ClutchPoints"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss - CBS Sports",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija News: Drops 23 in Saturday's loss - RotoWire",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Deni Avdija News: Drops 23 in Saturday's loss RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense - The Jerusalem Post",
      "published": "2026-12-06T14:42:30+00:00",
      "summary": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - NewsBreak: Local News & Alerts",
      "published": "2026-12-06T13:41:45+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - FantasyPros",
      "published": "2026-12-06T13:29:55+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange - AOL.com",
      "published": "2026-12-06T13:07:50+00:00",
      "summary": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange AOL.com"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Avdija, Lillard Argue as Portland Exits NBA Cup - JFeed",
      "published": "2026-12-06T11:44:06+00:00",
      "summary": "Avdija, Lillard Argue as Portland Exits NBA Cup JFeed"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "The Jerusalem Post - The Jerusalem Post",
      "published": "2026-12-06T11:36:47+00:00",
      "summary": "The Jerusalem Post The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "NBA star and former Deni Avdija teammate Jerami Grant appears at game wearing keffiyeh - The Jerusalem Post",
      "published": "2026-12-06T11:36:47+00:00",
      "summary": "NBA star and former Deni Avdija teammate Jerami Grant appears at game wearing keffiyeh The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija clashes with Damian Lillard as Portland exit NBA Cup to Grizzlies - 懂球帝",
      "published": "2026-12-06T10:19:00+00:00",
      "summary": "Deni Avdija clashes with Damian Lillard as Portland exit NBA Cup to Grizzlies 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija clashes with Damian Lillard as Portland exits NBA Cup: ‘Can he lead a title contender?’ - Ynetnews",
      "published": "2026-12-06T08:58:46+00:00",
      "summary": "Deni Avdija clashes with Damian Lillard as Portland exits NBA Cup: ‘Can he lead a title contender?’ Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "'Make Those Damn Free Throws': Damian Lillard's Intense Exchange With Deni Avdija Catches Attention In Blazers Loss - NDTV Sports",
      "published": "2026-12-06T08:55:16+00:00",
      "summary": "'Make Those Damn Free Throws': Damian Lillard's Intense Exchange With Deni Avdija Catches Attention In Blazers Loss NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija gets the and-1 to fall - ESPN",
      "published": "2026-12-06T08:31:54+00:00",
      "summary": "Deni Avdija gets the and-1 to fall ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs - Click2Houston",
      "published": "2026-12-06T08:19:32+00:00",
      "summary": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs Click2Houston"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Blazers need more shooting around Deni Avdija after NBA Cup loss to Grizzlies - Rip City Project",
      "published": "2026-12-06T07:12:17+00:00",
      "summary": "Blazers need more shooting around Deni Avdija after NBA Cup loss to Grizzlies Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Portland Trail Blazers vs. Memphis Grizzlies in the NBA Cup: Dec. 5, 2026 - OregonLive.com",
      "published": "2026-12-06T06:18:11+00:00",
      "summary": "Portland Trail Blazers vs. Memphis Grizzlies in the NBA Cup: Dec. 5, 2026 OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs - KSAT",
      "published": "2026-12-06T06:17:26+00:00",
      "summary": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs KSAT"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs - Times Union",
      "published": "2026-12-06T05:38:38+00:00",
      "summary": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs Times Union"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs - WKMG",
      "published": "2026-12-06T05:31:22+00:00",
      "summary": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs WKMG"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija with the hoop & harm, 12/05/2026 - Yahoo Sports",
      "published": "2026-12-06T05:27:37+00:00",
      "summary": "Deni Avdija with the hoop & harm, 12/05/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Winners and Losers From Blazers Defeat in NBA Cup Quarterfinals vs Grizzlies - Sports Illustrated",
      "published": "2026-12-06T05:27:35+00:00",
      "summary": "Winners and Losers From Blazers Defeat in NBA Cup Quarterfinals vs Grizzlies Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Grizzlies 102-88 Trail Blazers (6 Dec, 2026) Final Score - ESPN",
      "published": "2026-12-06T05:18:24+00:00",
      "summary": "Grizzlies 102-88 Trail Blazers (6 Dec, 2026) Final Score ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "The new-look Blazers are proving Deni Avdija is more than a regular star - Rip City Project",
-     "published": "2026-12-06T01:00:00+00:00",
-     "summary": "The new-look Blazers are proving Deni Avdija is more than a regular star Rip City Project"
     }
    ]
   }

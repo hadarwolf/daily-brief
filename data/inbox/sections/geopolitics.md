@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Soccer - AP News",
+     "published": "2026-12-07T11:59:59+00:00",
+     "summary": "Soccer AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-07T11:59:58+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "My Fan Picks - AP News",
+     "published": "2026-12-07T11:54:04+00:00",
+     "summary": "My Fan Picks AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "2026 World Cup schedule and results - AP News",
+     "published": "2026-12-07T11:47:55+00:00",
+     "summary": "2026 World Cup schedule and results AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Golf - AP News",
+     "published": "2026-12-07T11:47:53+00:00",
+     "summary": "Golf AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "South America - AP News",
      "published": "2026-12-07T11:37:05+00:00",
      "summary": "South America AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#6",
      "title": "TIM REYNOLDS - AP News",
      "published": "2026-12-07T11:37:03+00:00",
      "summary": "TIM REYNOLDS AP News"
     },
     {
-     "ref": "ap_world#2",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-12-07T11:37:00+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+     "ref": "ap_world#7",
+     "title": "AP News Search - AP News",
+     "published": "2026-12-07T11:35:09+00:00",
+     "summary": "AP News Search AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#8",
      "title": "War and unrest - AP News",
      "published": "2026-12-07T11:32:05+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#9",
      "title": "Minnesota - AP News",
      "published": "2026-12-07T11:32:03+00:00",
      "summary": "Minnesota AP News"
     },
     {
-     "ref": "ap_world#5",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-07T11:27:51+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#6",
+     "ref": "ap_world#10",
      "title": "Venezuela’s oil push brings jobs for some, but hardship deepens beyond the platforms and fields - AP News",
      "published": "2026-12-07T11:25:00+00:00",
      "summary": "Venezuela’s oil push brings jobs for some, but hardship deepens beyond the platforms and fields AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-12-07T11:16:52+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
-    },
-    {
-     "ref": "ap_world#8",
-     "title": "2026 World Cup venue map - AP News",
-     "published": "2026-12-07T11:01:07+00:00",
-     "summary": "2026 World Cup venue map AP News"
-    },
-    {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "AP Breakthrough Entertainer: IShowSpeed's whirlwind year included World Cup history and Africa tour - AP News",
      "published": "2026-12-07T11:00:00+00:00",
      "summary": "AP Breakthrough Entertainer: IShowSpeed's whirlwind year included World Cup history and Africa tour AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News",
      "published": "2026-12-07T10:59:00+00:00",
      "summary": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
+     "title": "Christmas - AP News",
+     "published": "2026-12-07T10:58:41+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#14",
      "title": "Africa News Reports | Latest News in Africa - AP News",
      "published": "2026-12-07T10:54:20+00:00",
      "summary": "Africa News Reports | Latest News in Africa AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "New York City - AP News",
-     "published": "2026-12-07T10:51:49+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "Wake Forest Demon Deacons football - AP News",
-     "published": "2026-12-07T10:51:48+00:00",
-     "summary": "Wake Forest Demon Deacons football AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
      "title": "Record-breaking haul in Beijing: 32 world marks fall at short-course swimming championships - AP News",
      "published": "2026-12-07T10:51:00+00:00",
      "summary": "Record-breaking haul in Beijing: 32 world marks fall at short-course swimming championships AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "Women’s sports - AP News",
-     "published": "2026-12-07T10:49:51+00:00",
-     "summary": "Women’s sports AP News"
-    },
-    {
      "ref": "ap_world#16",
-     "title": "2026 World Cup schedule and results - AP News",
-     "published": "2026-12-07T10:47:47+00:00",
-     "summary": "2026 World Cup schedule and results AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Golf - AP News",
-     "published": "2026-12-07T10:47:46+00:00",
-     "summary": "Golf AP News"
-    },
-    {
-     "ref": "ap_world#18",
      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died - AP News",
      "published": "2026-12-07T10:44:00+00:00",
      "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#17",
      "title": "A new generation of actors take on the iconic world of Harry Potter - AP News",
      "published": "2026-12-07T10:29:00+00:00",
      "summary": "A new generation of actors take on the iconic world of Harry Potter AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#18",
      "title": "Trending News - AP News",
      "published": "2026-12-07T10:22:44+00:00",
      "summary": "Trending News AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#19",
      "title": "Kennedy Center Honors move across town on Monday as the venue itself is closed for repairs - AP News",
      "published": "2026-12-07T10:21:26+00:00",
      "summary": "Kennedy Center Honors move across town on Monday as the venue itself is closed for repairs AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#20",
      "title": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit - AP News",
      "published": "2026-12-07T10:15:00+00:00",
      "summary": "Russia plans to increase hybrid attacks against Europe, Zelenskyy says on UK visit AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#21",
+     "title": "Bomb threat against Turkish airliner closes airport in Croatian capital - AP News",
+     "published": "2026-12-07T09:55:00+00:00",
+     "summary": "Bomb threat against Turkish airliner closes airport in Croatian capital AP News"
+    },
+    {
+     "ref": "ap_world#22",
      "title": "Global shares mostly decline as caution sets in over AI-related shares - AP News",
      "published": "2026-12-07T09:18:00+00:00",
      "summary": "Global shares mostly decline as caution sets in over AI-related shares AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#23",
      "title": "2 years after Assad, Syria faces multiple crises and slow progress - AP News",
      "published": "2026-12-07T09:15:48+00:00",
      "summary": "2 years after Assad, Syria faces multiple crises and slow progress AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "China displays its growing military capabilities at its largest air show - AP News",
+     "published": "2026-12-07T09:04:00+00:00",
+     "summary": "China displays its growing military capabilities at its largest air show AP News"
     }
    ]
   },
@@ -174,51 +174,51 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "New 23-hour-a-day Wall Street trading kicks off",
+     "published": "2026-12-07T11:56:44+00:00",
+     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+     "published": "2026-12-07T11:46:54+00:00",
+     "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "Zelensky warns UK that Russia 'hates you'",
      "published": "2026-12-07T11:38:45+00:00",
      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets."
     },
     {
-     "ref": "bbc_world#1",
-     "title": "New 23-hour-a-day Wall Street trading kicks off",
-     "published": "2026-12-07T11:37:33+00:00",
-     "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
-    },
-    {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
      "published": "2026-12-07T11:28:46+00:00",
      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "One of last WW2 Navajo Code Talkers dies",
      "published": "2026-12-07T11:16:10+00:00",
      "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
      "published": "2026-12-07T11:11:22+00:00",
      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\"."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
      "published": "2026-12-07T10:49:32+00:00",
      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
      "published": "2026-12-07T10:47:52+00:00",
      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-    },
-    {
-     "ref": "bbc_world#7",
-     "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-     "published": "2026-12-07T09:34:52+00:00",
-     "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition."
     },
     {
      "ref": "bbc_world#8",
@@ -426,153 +426,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Israel must prevent more sanctions and cut debt, central bank chief says - Reuters",
+     "published": "2026-12-07T11:52:43+00:00",
+     "summary": "Israel must prevent more sanctions and cut debt, central bank chief says Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Pope Leo to visit Croatia, Slovenia in May on first confirmed 2027 trip - Reuters",
+     "published": "2026-12-07T11:51:44+00:00",
+     "summary": "Pope Leo to visit Croatia, Slovenia in May on first confirmed 2027 trip Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case - Reuters",
+     "published": "2026-12-07T11:50:12+00:00",
+     "summary": "German court gives 9-1/2-year sentence in 'White Tiger' online murder case Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "South Africa's Transnet expects full port operations to resume on Monday after cyberattack - Reuters",
+     "published": "2026-12-07T11:33:43+00:00",
+     "summary": "South Africa's Transnet expects full port operations to resume on Monday after cyberattack Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "China touts new era of military capability at air show as US officers look on - Reuters",
+     "published": "2026-12-07T11:29:43+00:00",
+     "summary": "China touts new era of military capability at air show as US officers look on Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "Anthropic CEO says US should only pause AI development if China does too - Reuters",
      "published": "2026-12-07T11:29:12+00:00",
      "summary": "Anthropic CEO says US should only pause AI development if China does too Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#6",
      "title": "Norway's government limits future Arctic oil drilling to secure backing for budget - Reuters",
      "published": "2026-12-07T11:24:58+00:00",
      "summary": "Norway's government limits future Arctic oil drilling to secure backing for budget Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#7",
      "title": "Britain and Switzerland sign deal to boost services trade - Reuters",
      "published": "2026-12-07T11:22:55+00:00",
      "summary": "Britain and Switzerland sign deal to boost services trade Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#8",
      "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation - Reuters",
      "published": "2026-12-07T11:21:05+00:00",
      "summary": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#9",
+     "title": "Texas dad deported to Africa in one family's American nightmare - Reuters",
+     "published": "2026-12-07T11:19:30+00:00",
+     "summary": "Texas dad deported to Africa in one family's American nightmare Reuters"
+    },
+    {
+     "ref": "reuters_world#10",
      "title": "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say - Reuters",
      "published": "2026-12-07T11:19:00+00:00",
      "summary": "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#11",
      "title": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets - Reuters",
      "published": "2026-12-07T11:15:57+00:00",
      "summary": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#12",
+     "title": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+     "published": "2026-12-07T11:13:03+00:00",
+     "summary": "Gambia's Barrow holds off six challengers to win third term as president Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
      "title": "Insight: Texas dad deported to Africa in one family's American nightmare - Reuters",
      "published": "2026-12-07T11:11:37+00:00",
      "summary": "Insight: Texas dad deported to Africa in one family's American nightmare Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#14",
      "title": "Syngenta to cut global workforce by 2% in response to farming downturn, source says - Reuters",
-     "published": "2026-12-07T11:04:25+00:00",
+     "published": "2026-12-07T11:08:39+00:00",
      "summary": "Syngenta to cut global workforce by 2% in response to farming downturn, source says Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#15",
+     "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
+     "published": "2026-12-07T11:03:51+00:00",
+     "summary": "Taiwan working with US to investigate transshipment of AI servers to China Reuters"
+    },
+    {
+     "ref": "reuters_world#16",
      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
      "published": "2026-12-07T10:58:49+00:00",
      "summary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#17",
      "title": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters",
-     "published": "2026-12-07T10:47:34+00:00",
+     "published": "2026-12-07T10:53:09+00:00",
      "summary": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#18",
      "title": "Sri Lanka investigates 120 foreigners over cybercrime, official says - Reuters",
      "published": "2026-12-07T10:40:21+00:00",
      "summary": "Sri Lanka investigates 120 foreigners over cybercrime, official says Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#19",
      "title": "China's Vice Premier Zhang Guoqing will serve as Shanghai party chief, Xinhua says - Reuters",
      "published": "2026-12-07T10:33:49+00:00",
      "summary": "China's Vice Premier Zhang Guoqing will serve as Shanghai party chief, Xinhua says Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#20",
      "title": "Two years after Assad’s fall, Syrians rebuild largely on their own - Reuters",
      "published": "2026-12-07T10:33:08+00:00",
      "summary": "Two years after Assad’s fall, Syrians rebuild largely on their own Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#21",
      "title": "Conservative Lisnard surges in French election poll but trails Le Pen, Melenchon - Reuters",
      "published": "2026-12-07T10:32:35+00:00",
      "summary": "Conservative Lisnard surges in French election poll but trails Le Pen, Melenchon Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#22",
      "title": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting - Reuters",
      "published": "2026-12-07T10:30:12+00:00",
      "summary": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#23",
      "title": "Economists lift India peak rate forecasts after RBI's jumbo hike - Reuters",
      "published": "2026-12-07T10:25:09+00:00",
      "summary": "Economists lift India peak rate forecasts after RBI's jumbo hike Reuters"
     },
     {
-     "ref": "reuters_world#16",
-     "title": "Ulrich Siegmund, sunny face of the AfD, on brink of power in German state - Reuters",
-     "published": "2026-12-07T10:14:40+00:00",
-     "summary": "Ulrich Siegmund, sunny face of the AfD, on brink of power in German state Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "Dollar gives back some gains as traders turn to the Fed - Reuters",
-     "published": "2026-12-07T10:05:30+00:00",
-     "summary": "Dollar gives back some gains as traders turn to the Fed Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
-     "published": "2026-12-07T10:04:22+00:00",
-     "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters - Reuters",
-     "published": "2026-12-07T10:03:28+00:00",
-     "summary": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "French holdout student protesters risk losing a year as they keep up the struggle - Reuters",
-     "published": "2026-12-07T09:43:43+00:00",
-     "summary": "French holdout student protesters risk losing a year as they keep up the struggle Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
-     "published": "2026-12-07T09:38:29+00:00",
-     "summary": "China pledges to modernise factories as US trade truce nears expiry Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Euro zone investor morale falls in December, Sentix survey shows - Reuters",
-     "published": "2026-12-07T09:35:55+00:00",
-     "summary": "Euro zone investor morale falls in December, Sentix survey shows Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Polish teenager arrested for threatening to bomb school, stab classmate - Reuters",
-     "published": "2026-12-07T09:29:56+00:00",
-     "summary": "Polish teenager arrested for threatening to bomb school, stab classmate Reuters"
-    },
-    {
      "ref": "reuters_world#24",
-     "title": "Meta introduces new safeguards to protect UK teens online, regulator says - Reuters",
-     "published": "2026-12-07T09:22:26+00:00",
-     "summary": "Meta introduces new safeguards to protect UK teens online, regulator says Reuters"
+     "title": "IT helps Indian shares eke out gains contrasting Asia slide - Reuters",
+     "published": "2026-12-07T10:22:57+00:00",
+     "summary": "IT helps Indian shares eke out gains contrasting Asia slide Reuters"
     }
    ]
   }
