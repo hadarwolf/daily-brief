@@ -50,75 +50,87 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35?",
+     "published": "2026-12-07T09:01:49+00:00",
+     "summary": "מאת קובי אוחנה נניח שאתם מרוויחים 25 אלף שקל ברוטו בחודש. לא רע בכלל. אולי יש לכם גם תוכנית בונוסים, רכב או אופציות בחברה. החלטתם לעשות סדר בחשבון שלכם ואתם פותחים סוף סוף את דוח הפנסיה, שמגיע כל חודש במייל המשעמם ביקום. ואז אתם מגלים משהו מעניין: הקרן מחשבת את הפנסיה שלכם לפי משכורת של […] The post מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35? appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
+     "title": "אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה",
+     "published": "2026-12-07T07:49:48+00:00",
+     "summary": "חודש דצמבר הגיע, וזה אומר שהגיע הזמן לסיכומי השנה. בין ה-Spotify Wrapped שלכם שמעיד על טעם מוזיקלי עילאי ויוצא דופן לתחרות פודקאסט השנה שתתחיל ממש בקרוב, יש גם את רשימת אפליקציות השנה של חברת Apple, שמדי שנה בוחרת את הזרקור על האפליקציות והמשחקים הכי טובים לדעתה. אז השנה אמנם אין אפליקציה או משחק ישראלי ברשימה […] The post אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה appeared f"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD",
+     "published": "2026-12-07T07:00:49+00:00",
+     "summary": "יש לא מעט שיקולים שמשפיעים על קבלת החלטות בחברה של 1.5 טריליון דולר. זה יכול להיות נתונים, החלטות של רגולטור, נתחי שוק, בעיות בשרשראות אספקה וכן, לפעמים זה גם יכול להיות פשוט אגו. בפגישת המשקיעים השנתית של טסלה הודה אילון מאסק כי שינה את לוחות הזמנים של אחת ההשקות הקריטיות ביותר של החברה – ולא […] The post מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
      "title": "הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפית בעולם",
      "published": "2026-12-06T17:23:13+00:00",
      "summary": "אם השתמשתם במחשב בתחילת שנות ה-2000, יש סיכוי מצוין שהדבר הראשון שראיתם היה גבעה ירוקה, שמעליה שמיים כחולים יפהפיים עם עננים לבנים. על Bliss, התמונה הזו, שנחשבת לתמונה הנצפית ביותר בהיסטוריה, אחראי הצלם האמריקאי הוותיק צ'ארלס \"צ'אק\" או'ריר. עכשיו נודע שאו'ריר הלך לעולמו ב-17 בנובמבר בביתו בצפון קרוליינה בגיל 84, לאחר מאבק קצר במחלת הסרטן, […] The post הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפ"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#4",
      "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\"",
      "published": "2026-12-06T15:17:07+00:00",
      "summary": "בואו נודה על האמת, עד שנסיים לכתוב את השורות האלה, בטח כבר נוציא עוד פוש על מודל שטורף מחדש את הקלפים במחלקות ה-R&D,‏ Product,‏ BizTech,‏ DevOps,‏ Data Science ועוד. קצב העדכונים סביבנו רץ על סטרואידים, ומושגים כמו יעילות וזמן עבודה משתנים ב-180 מעלות. אז איך בכלל מפתחים במציאות כזאת, ומה קריטי לעשות כדי להישאר במשחק? […] The post \"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\" appeared fi"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#5",
      "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
      "published": "2026-12-06T14:52:06+00:00",
      "summary": "אם חשבתם שהשבוע שלכם בעבודה היה קשוח, כנראה שלא ישבתם בחקירה של חברי הקונגרס האמריקאי. במהלך סוף השבוע התפרסם התמליל הרשמי מעדותו של מנכ\"ל אנבידיה, ג'נסן הואנג, שהעיד בדלתיים סגורות בפני ועדת החוץ של בית הנבחרים (להבדיל מעדותו מול ועדת הבנקאות של הסנאט), והמספרים שם… איך נאמר… לא מחמיאים במיוחד. על פי הודעת הוועדה, במהלך […] The post 138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\" appeared first "
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#6",
      "title": "היזם של Oculus ו-Anduril: \"אני ציוני רדיקלי\"",
      "published": "2026-12-06T12:47:06+00:00",
      "summary": "בשבוע שעבר, הכריז רשמית נשיא Anduril, מת'יו סטקמן, על פתיחה של משרדים בתל אביב של חברת הדיפנס-טק האמריקאית המצליחה. \"אני נרגש להיות פה, לפתוח משרד בתל אביב ולהכות כאן שורשים, באחד המקומות הראשונים בעולם שפיתחו תעשיית דיפנס-טק עצמאית\", אמר סטקמן במהלך כנס דיפנס-טק שנערך באוניברסיטת תל אביב. הצעד הזה הציף שוב ריאיון שהעניק לפני כשנה […] The post היזם של Oculus ו-Anduril: \"אני ציוני רדיקלי\" appeared "
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#7",
      "title": "חברה ראשונה בישראל מציעה אינטרנט בהפסקות חשמל וכסף חזרה על תקלות",
      "published": "2026-12-06T10:32:57+00:00",
      "summary": "תקופת החורף הגיעה. הטמפרטורות צונחות. הרחובות מוצפים למרות שהרשות שלכם הבטיחה שטיפלה בכל הקולטנים, ורשמית מתחילה עונת הפסקות החשמל עם התשתיות המשובחות של אומת הסטארטאפ. היום (א') מכריזה חברת התקשורת הישראלית סלקום על פיצ'ר חדש ושירות מעניין שהיא משיקה עכשיו, שאמורים לטפל בדיוק בבעיות התקשורת הצפויות לכם בחורף. יש תקלה? קבלו כסף וגיבוי בואו נתחיל […] The post חברה ראשונה בישראל מציעה אינטרנט בהפסקו"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#8",
      "title": "חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI",
      "published": "2026-12-06T09:37:41+00:00",
      "summary": "מאת עומר ניניו ארבעה מחשבים קומפקטיים על השולחן במשרד, כמה כבלים ביניהם – וזהו, יש לכם תשתית AI ארגונית. בלי להקים חדר שרתים, בלי לשלוח כל פיסת קוד לענן (ולשבור את הראש על אבטחה מורכבת) ובלי לחשוש מחשבונית שמנה בסוף החודש. נשמע קצת כמו פנטזיה? אז זהו, שזה בדיוק הרעיון מאחורי ה-Mac Studio Cluster. נניח […] The post חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI appeared first on גיקטיים "
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#9",
      "title": "יו! תראו איזו אפליקציה עושה קאמבק",
      "published": "2026-12-06T08:43:58+00:00",
      "summary": "בשנת 2014 קשה היה להתעלם מהתופעה הוויראלית שנקראה Yo. הרבה לפני הוייב-קודינג וכל האייג'נטים והקלודים שלכם, בנה המפתח הישראלי אור ארבל אפליקציית מובייל בתוך שמונה שעות בלבד (זמן שיא אז לבניית אפליקציה) שכל מה שהיא עשתה היה לשלוח התראת \"Yo\" לטלפון אחר. ארבל בנה את האפליקציה לבקשת משה חוגג, שהיה אז הבוס שלו ומנכ\"ל חברת […] The post יו! תראו איזו אפליקציה עושה קאמבק appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#10",
      "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
      "published": "2026-12-06T07:56:35+00:00",
      "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת – חריגה שוב – עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד […] The post יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-O"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#11",
      "title": "שני וובינרים מעולים (בחינם) וסיבה אחת טובה לצאת מהבית בגשם",
      "published": "2026-12-05T17:19:10+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Design AI 8.0 – הכנס הפרקטי לבינה מלאכותית מתי? 16 […] The post שני וובינרים מעולים (בחינם) וסיבה אחת טובה לצאת מהב"
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#12",
      "title": "אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי",
      "published": "2026-12-05T15:03:29+00:00",
      "summary": "קשה לפעמים להאמין שהגענו לרגע הזה, אבל רק לפני קצת יותר משבועיים שוחרר GTA 6. לא משנה מי אתם ואיפה אתם עובדים, כנראה ששמתם לב שרבים סביבכם לא מצליחים להפסיק לדבר על זה. וזה לא קורה סתם ככה. בשבועות האחרונים אני חורש את העולם של GTA 6 כדי לכתוב את הסקירה המלאה שלנו למשחק, רק […] The post אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#13",
      "title": "אולי די כבר עם ה-LeetCode?!",
      "published": "2026-12-05T12:41:35+00:00",
      "summary": "לאחרונה שוחחתי עם כמה מפתחים בכירים שהתראיינו בחברות שונות. הם תיארו מבחני קוד מוכרים: שאלות אלגוריתמיות, תרגילים מבודדים, LeetCode ומשימות בית. מה שהפתיע אותי היה עד כמה המבחנים האלה כמעט לא בחנו עבודה עם AI, גם כשהמועמדים היו צפויים להשתמש בו אחרי שיצטרפו לחברה. העליתי את הנושא בפוסט בלינקדאין, בפודקאסט ואפילו גם בהרצאה שלי ב-Devoxx UK, […] The post אולי די כבר עם ה-LeetCode?! appeared first on "
-    },
-    {
-     "ref": "geektime#11",
-     "title": "עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ?",
-     "published": "2026-12-05T09:15:53+00:00",
-     "summary": "פיצ'ר ההודעות המתוזמנות של וואטסאפ החל להגיע בשבוע האחרון למשתמשים, בשעה טובה. אבל מי מכם שמשתמש בטלגרם יודע שלאורך השנים WhatsApp \"שאלה\" הרבה יותר מפיצ'ר אחד בדרך, ולעיתים זה לקח לה לא מעט זמן. אז איגדנו בשבילכם כמה מהפיצ'רים השווים של טלגרם שהגיעו לוואטסאפ – וכמה זמן עבר עד שזה קרה. כמו הפער בין סמסונג […] The post עד 12 שנות המתנה: כמה זמן לקח לפיצ'רים של טלגרם להגיע לוואטסאפ? appeared first on"
     }
    ]
   },
@@ -128,63 +140,93 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-     "published": "2026-12-06T22:53:09+00:00",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 194 # Comments: 49"
+     "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+     "published": "2026-12-07T03:41:28+00:00",
+     "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 516 # Comments: 106"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "NSA weighing restrictions on AI-powered cryptography work",
-     "published": "2026-12-06T20:29:13+00:00",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 188 # Comments: 163"
+     "title": "FreeCAD 26.3 released, moving to three releases a year",
+     "published": "2026-12-07T03:31:52+00:00",
+     "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 162 # Comments: 96"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-     "published": "2026-12-06T20:21:36+00:00",
-     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 501 # Comments: 299"
+     "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+     "published": "2026-12-07T03:19:31+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 165 # Comments: 116"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "How fast can you break an elliptic curve?",
-     "published": "2026-12-06T17:44:04+00:00",
-     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 236 # Comments: 69"
+     "title": "Anonymous Lean proof of resolution of singularities",
+     "published": "2026-12-07T01:58:58+00:00",
+     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 416 # Comments: 272"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Cracking the cryptogram in a Zürich law firm's window",
-     "published": "2026-12-06T16:20:37+00:00",
-     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 448 # Comments: 75"
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "published": "2026-12-06T22:53:09+00:00",
+     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 444 # Comments: 120"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Making open-source models reliable research assistants for mathematicians",
-     "published": "2026-12-06T16:04:41+00:00",
-     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 814 # Comments: 296"
+     "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+     "published": "2026-12-06T21:33:36+00:00",
+     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 194 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-     "published": "2026-12-06T14:28:54+00:00",
-     "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 273 # Comments: 185"
+     "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+     "published": "2026-12-06T21:26:22+00:00",
+     "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 170 # Comments: 59"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "LLM UI smells and how to avoid them",
-     "published": "2026-12-06T13:36:11+00:00",
-     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 797 # Comments: 286"
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "published": "2026-12-06T20:29:13+00:00",
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 342 # Comments: 345"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Local models are good enough now",
-     "published": "2026-12-06T12:32:50+00:00",
-     "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 535 # Comments: 428"
+     "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+     "published": "2026-12-06T20:21:36+00:00",
+     "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 671 # Comments: 368"
     },
     {
      "ref": "hn_frontpage#9",
+     "title": "How fast can you break an elliptic curve?",
+     "published": "2026-12-06T17:44:04+00:00",
+     "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 275 # Comments: 81"
+    },
+    {
+     "ref": "hn_frontpage#10",
+     "title": "Cracking the cryptogram in a Zürich law firm's window",
+     "published": "2026-12-06T16:20:37+00:00",
+     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 549 # Comments: 90"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "Making open-source models reliable research assistants for mathematicians",
+     "published": "2026-12-06T16:04:41+00:00",
+     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 924 # Comments: 322"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "LLM UI smells and how to avoid them",
+     "published": "2026-12-06T13:36:11+00:00",
+     "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 982 # Comments: 316"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+     "published": "2026-12-06T07:53:47+00:00",
+     "summary": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 342 # Comments: 157"
+    },
+    {
+     "ref": "hn_frontpage#14",
      "title": "The bitter lesson for agent memory",
      "published": "2026-12-06T00:06:28+00:00",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 581 # Comments: 178"
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 633 # Comments: 187"
     }
    ]
   },
@@ -239,18 +281,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
      "published": "2026-12-04T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…"
-    },
-    {
-     "ref": "mit_tech_review#1",
-     "title": "Here’s how AI is hijacking the drug industry from the inside",
-     "published": "2026-12-04T10:00:00+00:00",
-     "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-     "published": "2026-12-04T10:00:00+00:00",
-     "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…"
     }
    ]
   },
@@ -260,48 +290,54 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "LLM UI Smells & How to Avoid Them",
+     "published": "2026-12-07T05:33:18+00:00",
+     "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m"
+    },
+    {
+     "ref": "simon_willison#1",
      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
      "published": "2026-12-06T21:40:29+00:00",
      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more "
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#2",
      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
      "published": "2026-12-05T23:57:34+00:00",
      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. "
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "datasette-llm 0.2a0",
      "published": "2026-12-05T23:12:52+00:00",
      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but "
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "Quoting Joint statement from OpenAI and Anthropic",
      "published": "2026-12-05T18:13:53+00:00",
      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#5",
      "title": "Quoting Lawrence Lessig",
      "published": "2026-12-05T06:14:18+00:00",
      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t o"
     },
     {
-     "ref": "simon_willison#5",
+     "ref": "simon_willison#6",
      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
      "published": "2026-12-04T23:54:46+00:00",
      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P"
     },
     {
-     "ref": "simon_willison#6",
+     "ref": "simon_willison#7",
      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
      "published": "2026-12-04T23:34:10+00:00",
      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Dat"
     },
     {
-     "ref": "simon_willison#7",
+     "ref": "simon_willison#8",
      "title": "November sponsors-only newsletter",
      "published": "2026-12-04T18:48:52+00:00",
      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news"
@@ -314,63 +350,45 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+     "published": "2026-12-07T09:00:02+00:00",
+     "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
      "published": "2026-12-07T01:05:21+00:00",
      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "Apple could build an App Store for AI agents",
      "published": "2026-12-06T19:11:59+00:00",
      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "The uncredited father of the CD has died",
      "published": "2026-12-06T18:25:27+00:00",
      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "YouTube is demonetizing AI music",
      "published": "2026-12-06T16:21:15+00:00",
      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
      "published": "2026-12-06T14:00:00+00:00",
      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "There are too many yearly app recaps",
      "published": "2026-12-06T13:00:00+00:00",
      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]"
-    },
-    {
-     "ref": "the_verge#6",
-     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-     "published": "2026-12-05T22:46:47+00:00",
-     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "Yo, one of the most pointless apps ever, is back",
-     "published": "2026-12-05T20:55:57+00:00",
-     "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Fortnite launches its ‘next era’ with a new way to play",
-     "published": "2026-12-05T20:33:04+00:00",
-     "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "published": "2026-12-05T19:49:32+00:00",
-     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
     }
    ]
   }
