@@ -83,12 +83,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-0"
     },
     {
-     "competition": "Premier League",
+     "competition": "Serie A",
      "kickoff_utc": "2026-12-06T14:00:00Z",
-     "home": "Newcastle",
-     "away": "Sunderland",
+     "home": "Lazio",
+     "away": "Atalanta",
      "status": "FINISHED",
-     "score": "0-1"
+     "score": "2-2"
     },
     {
      "competition": "Premier League",
@@ -107,12 +107,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-2"
     },
     {
-     "competition": "Serie A",
+     "competition": "Premier League",
      "kickoff_utc": "2026-12-06T14:00:00Z",
-     "home": "Lazio",
-     "away": "Atalanta",
+     "home": "Newcastle",
+     "away": "Sunderland",
      "status": "FINISHED",
-     "score": "2-2"
+     "score": "0-1"
     },
     {
      "competition": "Bundesliga",
@@ -133,18 +133,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-06T15:30:00Z",
-     "home": "Rio Ave",
-     "away": "Casa Pia",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Primeira Liga",
-     "kickoff_utc": "2026-12-06T15:30:00Z",
      "home": "Amadora",
      "away": "Gil Vicente",
      "status": "FINISHED",
      "score": "1-0"
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-06T15:30:00Z",
+     "home": "Rio Ave",
+     "away": "Casa Pia",
+     "status": "FINISHED",
+     "score": "2-2"
     },
     {
      "competition": "Ligue 1",
@@ -704,153 +704,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Scotland start and finish qualifying against Malta",
+     "published": "2026-12-07T12:32:16+00:00",
+     "summary": "Scotland will start and finish their Euro 2028 qualifying campaign against Malta, with the other Group J minnows, Latvia, being the first of the four opponents to visit Hampden Park on Monday, 29 March."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "Pickford fined £86k for careless driving in Lamborghini",
+     "published": "2026-12-07T12:04:07+00:00",
+     "summary": "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "Bellamy determined to lead co-hosts Wales to Euros",
      "published": "2026-12-07T11:49:36+00:00",
      "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#3",
      "title": "Mourinho criticises VAR officials after Real red card",
      "published": "2026-12-07T11:31:46+00:00",
      "summary": "Real Madrid manager Jose Mourinho questions the consistency of VAR officials after they stepped in to send off Aurelien Tchouameni in his side's 1-1 draw with Atheltic Bilbao."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#4",
      "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
      "published": "2026-12-07T11:16:18+00:00",
      "summary": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#5",
      "title": "Bezos consortium wins approval to buy Liverpool stake",
      "published": "2026-12-07T11:09:03+00:00",
      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#6",
      "title": "Norwich boss Clement to take medical leave from club",
      "published": "2026-12-07T10:19:06+00:00",
      "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
     },
     {
-     "ref": "bbc_football#5",
-     "title": "The young Lionesses with a point to prove before Brazil 2027",
-     "published": "2026-12-07T09:56:51+00:00",
-     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
-    },
-    {
-     "ref": "bbc_football#6",
-     "title": "The young Lionesses with a point to prove before Brazil 2027",
-     "published": "2026-12-07T09:56:51+00:00",
-     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
-    },
-    {
      "ref": "bbc_football#7",
+     "title": "The young Lionesses with a point to prove before Brazil 2027",
+     "published": "2026-12-07T09:56:51+00:00",
+     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
+    },
+    {
+     "ref": "bbc_football#8",
+     "title": "The young Lionesses with a point to prove before Brazil 2027",
+     "published": "2026-12-07T09:56:51+00:00",
+     "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June."
+    },
+    {
+     "ref": "bbc_football#9",
      "title": "Which Premier League players are close to yellow-card suspensions?",
      "published": "2026-12-07T09:30:47+00:00",
      "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#10",
      "title": "The no pros - the EFL managers bucking the trend",
      "published": "2026-12-07T09:13:26+00:00",
      "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers"
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#11",
      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
      "published": "2026-12-07T08:26:52+00:00",
      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#12",
      "title": "Denmark out for 'revenge' against Scotland - Riemer",
      "published": "2026-12-07T08:26:52+00:00",
      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#13",
      "title": "Championship leaders Partick held - Scottish league highlights",
      "published": "2026-12-07T08:02:26+00:00",
      "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and Clyde both win at the top of League 2."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#14",
      "title": "Listen: What must Hibs do to halt Rangers' momentum?",
      "published": "2026-12-07T08:00:00+00:00",
      "summary": "A tactical look at Rangers, Hibs, Dundee Utd and the changing ideas of Scottish football."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#15",
      "title": "'Barron future at Middlebrough in further doubt' - gossip",
      "published": "2026-12-07T07:41:34+00:00",
      "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#16",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-07T06:55:24+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#15",
-     "title": "Is this the end for Wales' golden generation?",
-     "published": "2026-12-07T05:28:22+00:00",
-     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
-    },
-    {
-     "ref": "bbc_football#16",
-     "title": "Is this the end for Wales' golden generation?",
-     "published": "2026-12-07T05:28:22+00:00",
-     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
-    },
-    {
      "ref": "bbc_football#17",
+     "title": "Is this the end for Wales' golden generation?",
+     "published": "2026-12-07T05:28:22+00:00",
+     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
+    },
+    {
+     "ref": "bbc_football#18",
+     "title": "Is this the end for Wales' golden generation?",
+     "published": "2026-12-07T05:28:22+00:00",
+     "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?"
+    },
+    {
+     "ref": "bbc_football#19",
      "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
      "published": "2026-12-07T00:12:23+00:00",
      "summary": "Charlie Lakin scored a 112th-minute winner for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#20",
      "title": "Are we finally seeing the best of De Zerbi's Spurs?",
      "published": "2026-12-07T00:03:40+00:00",
      "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#21",
      "title": "Were Sunderland 'lucky' with penalty decisions?",
      "published": "2026-12-07T00:03:34+00:00",
      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#22",
      "title": "Can anyone catch Arsenal in Premier League title race?",
      "published": "2026-12-06T23:45:07+00:00",
      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#23",
      "title": "Football Daily",
      "published": "2026-12-06T23:34:00+00:00",
      "summary": "Joe Smith and Laurie Whitwell join Rick and Lloyd to discuss the Man United fan protests"
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#24",
      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
      "published": "2026-12-06T23:27:20+00:00",
      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Who has made Troy's Premier League team of the week?",
-     "published": "2026-12-06T22:06:07+00:00",
-     "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Kroupi on Arsenal's radar - Monday's gossip",
-     "published": "2026-12-06T21:38:23+00:00",
-     "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more."
     }
    ]
   },
@@ -914,39 +914,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#9",
+     "title": "Inter Miami faces a lengthy offseason as Lionel Messi and his teammates prepare for a fresh start in 2027 - Pasión Fútbol",
+     "published": "2026-12-06T15:10:00+00:00",
+     "summary": "Inter Miami faces a lengthy offseason as Lionel Messi and his teammates prepare for a fresh start in 2027 Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#10",
      "title": "Tevez on copying Messi's moves: \"I'd smash my face into the wall\" - LiveScore",
      "published": "2026-12-06T14:45:25+00:00",
      "summary": "Tevez on copying Messi's moves: \"I'd smash my face into the wall\" LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi Net Worth Now: Inter Miami Star Hits $1.1 Billion as Billionaire Status Holds After Playoff Exit - International Business Times Australia",
      "published": "2026-12-06T13:16:01+00:00",
      "summary": "Lionel Messi Net Worth Now: Inter Miami Star Hits $1.1 Billion as Billionaire Status Holds After Playoff Exit International Business Times Australia"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "MLS Salary Figures Show Messi and Inter Miami's Lead - Football.com",
      "published": "2026-12-06T11:15:26+00:00",
      "summary": "MLS Salary Figures Show Messi and Inter Miami's Lead Football.com"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Inter Miami CF Goals Stats 2023 (MLS): Over 2.5, BTTS and Clean Sheets | All Football - 懂球帝",
      "published": "2026-12-06T10:11:43+00:00",
      "summary": "Inter Miami CF Goals Stats 2023 (MLS): Over 2.5, BTTS and Clean Sheets | All Football 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "​Inter Miami coach: Messi is at peace after father's death - Bota Sot",
      "published": "2026-12-06T09:29:17+00:00",
      "summary": "​Inter Miami coach: Messi is at peace after father's death Bota Sot"
-    },
-    {
-     "ref": "gnews_inter_miami#14",
-     "title": "Messi's \"enemy\", now Inter Miami's \"friend\" - Bota Sot",
-     "published": "2026-12-06T07:56:45+00:00",
-     "summary": "Messi's \"enemy\", now Inter Miami's \"friend\" Bota Sot"
     },
     {
      "ref": "gnews_inter_miami#15",
@@ -980,33 +980,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#20",
-     "title": "Leagues Cup 2027: América, Chivas and Cruz Azul headline the Liga MX teams looking to conquer the tournamen... - Pasión Fútbol",
-     "published": "2026-12-06T00:24:19+00:00",
-     "summary": "Leagues Cup 2027: América, Chivas and Cruz Azul headline the Liga MX teams looking to conquer the tournamen... Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
      "title": "Neither Inter Miami nor Seattle Sounders: LAFC emerges as MLS’ top contender to win the 2027 Leagues Cup - Pasión Fútbol",
      "published": "2026-12-06T00:21:06+00:00",
      "summary": "Neither Inter Miami nor Seattle Sounders: LAFC emerges as MLS’ top contender to win the 2027 Leagues Cup Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Leagues Cup 2027: The 18 qualified MLS teams and the biggest absences ahead of the clash against Liga MX - Pasión Fútbol",
      "published": "2026-12-06T00:18:35+00:00",
      "summary": "Leagues Cup 2027: The 18 qualified MLS teams and the biggest absences ahead of the clash against Liga MX Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami faces Rodrigo De Paul uncertainty: Three potential signings to strengthen Lionel Messi’s midfie... - Pasión Fútbol",
      "published": "2026-12-05T23:23:04+00:00",
      "summary": "Inter Miami faces Rodrigo De Paul uncertainty: Three potential signings to strengthen Lionel Messi’s midfie... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#23",
      "title": "Tigre target Javier Mascherano as head coach for 2027 season - 懂球帝",
      "published": "2026-12-05T22:33:00+00:00",
      "summary": "Tigre target Javier Mascherano as head coach for 2027 season 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Aroyo on Messi's arrival at Inter Miami: I felt li… | Yalla Shoot - YSscores",
+     "published": "2026-12-05T21:46:54+00:00",
+     "summary": "Aroyo on Messi's arrival at Inter Miami: I felt li… | Yalla Shoot YSscores"
     }
    ]
   },
@@ -1016,9 +1016,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
-     "title": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis - 懂球帝",
-     "published": "2026-12-06T18:02:00+00:00",
-     "summary": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis 懂球帝"
+     "title": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball - FantasyPros",
+     "published": "2026-12-07T06:56:59+00:00",
+     "summary": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball FantasyPros"
     },
     {
      "ref": "gnews_israeli_nba#1",
@@ -1082,9 +1082,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#11",
-     "title": "NBA star and former Deni Avdija teammate Jerami Grant appears at game wearing keffiyeh - The Jerusalem Post",
+     "title": "NBA star Jerami Grant arrives at game wearing keffiyeh, 'save Gaza' bracelet - The Jerusalem Post",
      "published": "2026-12-06T11:36:47+00:00",
-     "summary": "NBA star and former Deni Avdija teammate Jerami Grant appears at game wearing keffiyeh The Jerusalem Post"
+     "summary": "NBA star Jerami Grant arrives at game wearing keffiyeh, 'save Gaza' bracelet The Jerusalem Post"
     },
     {
      "ref": "gnews_israeli_nba#12",

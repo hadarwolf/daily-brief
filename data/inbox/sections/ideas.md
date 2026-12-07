@@ -144,79 +144,86 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
-     "title": "Structural Macroeconomics with AI Agents",
-     "published": "2026-12-07T12:01:05+00:00",
-     "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post S",
+     "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+     "published": "2026-12-07T12:17:17+00:00",
+     "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the […] The post The Economics of Trinity: Who Really Benefits from a Giant Gas",
      "full_text_file": "essays/marginal_revolution_0.txt"
     },
     {
      "ref": "marginal_revolution#1",
+     "title": "Structural Macroeconomics with AI Agents",
+     "published": "2026-12-07T12:01:05+00:00",
+     "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post S",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Ideas that were surprisingly early, or late",
      "published": "2026-12-07T06:11:37+00:00",
      "summary": "Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600 BC Eratosthenos estimates the circumference of Earth with reasonable accuracy And for the surprisingly late: Double-entry bookkeeping, from the […] The post Ideas that were surprisi"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "The show so far",
      "published": "2026-12-06T22:31:10+00:00",
      "summary": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry. – The NSA is […] The post The show so far appeared first o"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "Sunday assorted links",
      "published": "2026-12-06T17:19:41+00:00",
      "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on AI […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "LaMonte Young, RIP",
      "published": "2026-12-06T12:34:05+00:00",
      "summary": "One of the truly great and original composers of his time, here is coverage from Pitchfork. The post LaMonte Young, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "Tsimerman on the What Riemann Heralds",
      "published": "2026-12-06T12:11:48+00:00",
      "summary": "Fields Medalist Jacob Tsimerman: Riemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https://t.co/yGOGMsnXiK — Alex Tabarrok (@ATabarrok) December 5, 2026 The post Tsimerman on the What Riemann Heralds appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "To what extent can AI replace economists?",
      "published": "2026-12-06T07:21:36+00:00",
      "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine […] The post To what extent can AI replace economists? appea"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "Incentives matter, installment #1637",
      "published": "2026-12-06T05:24:49+00:00",
      "summary": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases […] The post Incentives matter, installment #16"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Saturday assorted links",
      "published": "2026-12-05T16:43:51+00:00",
      "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker…regional thinker!). 5. Assay, a monthly review of AI for science. 6. AI and surveillance worries. 7. […] The post Saturday assorted links appear"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Charter city for St. Nevis?",
      "published": "2026-12-05T08:06:57+00:00",
      "summary": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island of Nevis has published a bill that would allow a court in “Destiny”, the project from Olivier Janssens’s company, South Nevis Ltd, […] The post Charter city for St. Nevis? appeared f"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "Microinsurance sales from Kalshi?",
      "published": "2026-12-05T05:25:27+00:00",
      "summary": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market’s director of business development, calls the offering “almost a form of microinsurance”. He says about 500 businesses have used Kalshi to protect themselves against risks such as commodity price swings, extreme weather and outages. […] The post Microinsurance sales from K"
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#12",
      "title": "Friday assorted links",
      "published": "2026-12-04T18:14:48+00:00",
      "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#12",
+     "ref": "marginal_revolution#13",
      "title": "High-skilled immigration and wages",
      "published": "2026-12-04T16:57:24+00:00",
      "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at […] The post High-skilled immigration and wages appeared first on Marginal R"
@@ -290,15 +297,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#10",
-     "title": "There and back",
-     "published": "2026-11-26T11:00:00+00:00",
-     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-    },
-    {
-     "ref": "psyche#11",
      "title": "What exile was like for the first people called ‘refugees’",
      "published": "2026-11-26T11:00:00+00:00",
      "summary": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+    },
+    {
+     "ref": "psyche#11",
+     "title": "There and back",
+     "published": "2026-11-26T11:00:00+00:00",
+     "summary": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
     },
     {
      "ref": "psyche#12",

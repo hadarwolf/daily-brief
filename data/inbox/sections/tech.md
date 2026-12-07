@@ -20,18 +20,24 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+     "published": "2026-12-07T12:18:49+00:00",
+     "summary": "“You always gotta make a choice, Miles, or the choice will make you.”"
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
      "published": "2026-12-06T17:29:12+00:00",
      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\""
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
      "published": "2026-12-06T12:15:42+00:00",
      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "US official: China tested a new kind of space weapon nobody else has",
      "published": "2026-12-05T20:24:32+00:00",
      "summary": "\"China appears to have done something the United States has not done.\""
@@ -131,12 +137,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי",
      "published": "2026-12-05T15:03:29+00:00",
      "summary": "קשה לפעמים להאמין שהגענו לרגע הזה, אבל רק לפני קצת יותר משבועיים שוחרר GTA 6. לא משנה מי אתם ואיפה אתם עובדים, כנראה ששמתם לב שרבים סביבכם לא מצליחים להפסיק לדבר על זה. וזה לא קורה סתם ככה. בשבועות האחרונים אני חורש את העולם של GTA 6 כדי לכתוב את הסקירה המלאה שלנו למשחק, רק […] The post אני צריך לסיים את GTA 6 בשביל הביקורת, אבל למשחק הזה יש תוכניות אחרות בשבילי appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#15",
-     "title": "אולי די כבר עם ה-LeetCode?!",
-     "published": "2026-12-05T12:41:35+00:00",
-     "summary": "לאחרונה שוחחתי עם כמה מפתחים בכירים שהתראיינו בחברות שונות. הם תיארו מבחני קוד מוכרים: שאלות אלגוריתמיות, תרגילים מבודדים, LeetCode ומשימות בית. מה שהפתיע אותי היה עד כמה המבחנים האלה כמעט לא בחנו עבודה עם AI, גם כשהמועמדים היו צפויים להשתמש בו אחרי שיצטרפו לחברה. העליתי את הנושא בפוסט בלינקדאין, בפודקאסט ואפילו גם בהרצאה שלי ב-Devoxx UK, […] The post אולי די כבר עם ה-LeetCode?! appeared first on "
     }
    ]
   },
@@ -148,73 +148,73 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
      "published": "2026-12-07T03:41:28+00:00",
-     "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 545 # Comments: 114"
+     "summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 564 # Comments: 118"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "FreeCAD 26.3 released, moving to three releases a year",
      "published": "2026-12-07T03:31:52+00:00",
-     "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 175 # Comments: 103"
+     "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 193 # Comments: 113"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
      "published": "2026-12-07T03:19:31+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 175 # Comments: 129"
+     "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 182 # Comments: 138"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Anonymous Lean proof of resolution of singularities",
      "published": "2026-12-07T01:58:58+00:00",
-     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 424 # Comments: 282"
+     "summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 427 # Comments: 295"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-     "published": "2026-12-06T22:53:09+00:00",
-     "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 470 # Comments: 128"
+     "title": "Show HN: German Enigma Machine Walkthrough",
+     "published": "2026-12-06T21:36:50+00:00",
+     "summary": "Article URL: https://raemond.com/enigma/ Comments URL: https://news.ycombinator.com/item?id=50788058 Points: 150 # Comments: 14"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
      "published": "2026-12-06T21:33:36+00:00",
-     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 196 # Comments: 68"
+     "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 200 # Comments: 69"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
      "published": "2026-12-06T21:26:22+00:00",
-     "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 179 # Comments: 62"
+     "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 185 # Comments: 67"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "NSA weighing restrictions on AI-powered cryptography work",
      "published": "2026-12-06T20:29:13+00:00",
-     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 357 # Comments: 357"
+     "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 369 # Comments: 375"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Cracking the cryptogram in a Zürich law firm's window",
      "published": "2026-12-06T16:20:37+00:00",
-     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 558 # Comments: 92"
+     "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 562 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Making open-source models reliable research assistants for mathematicians",
      "published": "2026-12-06T16:04:41+00:00",
-     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 934 # Comments: 324"
+     "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 939 # Comments: 327"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
      "published": "2026-12-06T07:53:47+00:00",
-     "summary": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 348 # Comments: 157"
+     "summary": "https://edc.intel.com/content/www/us/en/design/ipla/software... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... https://edc.intel.com/content/www/us/en/design/products/plat... Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 350 # Comments: 159"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "The bitter lesson for agent memory",
      "published": "2026-12-06T00:06:28+00:00",
-     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 642 # Comments: 187"
+     "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 649 # Comments: 193"
     }
    ]
   },
@@ -344,48 +344,60 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Welcome to the age of AI paranoia",
+     "published": "2026-12-07T12:30:00+00:00",
+     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Tesla and SpaceX give up on their mega merger",
+     "published": "2026-12-07T12:14:03+00:00",
+     "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger \"a good idea,\" but admitted that the required shareholder approval for any deal was \"a high hurdle to try to achieve.\" Special committees had been […]"
+    },
+    {
+     "ref": "the_verge#2",
      "title": "The biggest game of the year is made up of the tiniest details",
      "published": "2026-12-07T12:00:00+00:00",
      "summary": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#3",
      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
      "published": "2026-12-07T09:00:02+00:00",
      "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#4",
      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
      "published": "2026-12-07T01:05:21+00:00",
      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#5",
      "title": "Apple could build an App Store for AI agents",
      "published": "2026-12-06T19:11:59+00:00",
      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#6",
      "title": "The uncredited father of the CD has died",
      "published": "2026-12-06T18:25:27+00:00",
      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#7",
      "title": "YouTube is demonetizing AI music",
      "published": "2026-12-06T16:21:15+00:00",
      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#8",
      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
      "published": "2026-12-06T14:00:00+00:00",
      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#9",
      "title": "There are too many yearly app recaps",
      "published": "2026-12-06T13:00:00+00:00",
      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]"
