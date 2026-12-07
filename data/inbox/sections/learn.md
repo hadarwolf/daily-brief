@@ -24,214 +24,121 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2017,
-   "text": "Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel.",
+   "year": 2015,
+   "text": "The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
    "context": [
-    "Donald John Trump is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021."
+    "The Japan Aerospace Exploration Agency (JAXA) is the operator of the Japanese space program and Japan's national aeronautics research agency. It was formed in 2003 through the merger of the Institute of Space and Astronautical Science, the National Aerospace Laboratory of Japan, and the National Space Development Agency of Japan."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 1999,
-   "text": "The Recording Industry Association of America filed a lawsuit against the peer-to-peer file sharing network Napster, alleging that the service facilitated widespread copyright infringement.",
+   "year": 2014,
+   "text": "The annual furry convention Midwest FurFest was targeted in an unsolved chlorine gas attack.",
    "context": [
-    "The Recording Industry Association of America (RIAA) is a trade organization representing the United States recording industry. Its members include major record labels and distributors, which the RIAA states \"create, manufacture, and/or distribute approximately 85 percent of all legally sold recorded music in the United States\". The RIAA is headquartered in Washington, D.C."
+    "A furry convention is a formal gathering of members of the furry fandom – people who are interested in the concept of fictional non-human animal characters with human characteristics. These conventions provide a place for fans to meet, exchange ideas, transact business and engage in entertainment and recreation centered on this concept. Originating in California during the mid-1980s, as of 2016 there are over 50 furry conventions worldwide each year."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1992,
-   "text": "The Babri Masjid in Ayodhya, India, was demolished by Hindu Kar Sevaks, who believed that it was built on the birthplace of Rama.",
+   "year": 2011,
+   "text": "Iraq War: The last American base in the Al Anbar Governorate was transferred to the Iraqi government, ending the Anbar campaign against insurgents.",
    "context": [
-    "The Babri Masjid was a mosque located in Ayodhya, in the state of Uttar Pradesh, India. According to the mosque's inscriptions, it was built in 935 AH (1528/1529 CE) by Mir Baqi, a commander of the Mughal emperor Babur. The mosque was attacked and demolished by a Hindu nationalist mob in 1992, which ignited communal violence across the Indian subcontinent."
+    "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1990,
-   "text": "An Italian Air Force military jet, abandoned by its pilot after an on-board fire, crashed into a high school near Bologna, killing 12 students and injuring 88 other people.",
+   "year": 1995,
+   "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
    "context": [
-    "The Italian Air Force is the air force of the Italian Republic. The Italian Air Force was founded as an independent service arm on 28 March 1923 by King Victor Emmanuel III as the Regia Aeronautica. After World War II, when Italy became a republic following a referendum, the Regia Aeronautica was given its current name. Since its formation, the service has held a prominent role in modern Italian military history. The acrobatic display team is the Frecce Tricolori."
+    "Galileo was an American robotic space probe that studied the planet Jupiter and its moons, as well as the asteroids Gaspra and Ida. Named after the Italian astronomer Galileo Galilei, it consisted of an orbiter and an entry probe. It was delivered into Earth orbit on October 18, 1989, by Space Shuttle Atlantis, during STS-34. Galileo arrived at Jupiter on December 7, 1995, after gravitational assist flybys of Venus and Earth, and became the first spacecraft to orbit an outer planet."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1989,
-   "text": "25-year-old Marc Lépine, claiming to be \"fighting feminism\", killed fourteen women before committing suicide at the École Polytechnique in Montreal, Canada.",
+   "year": 1988,
+   "text": "A magnitude-6.8 earthquake struck the Spitak region of Armenia, killing at least 25,000 people.",
    "context": [
-    "Marc Lépine was a Canadian mass murderer who perpetrated the École Polytechnique massacre, where he murdered 14 women and wounded another 10 women and four men at École Polytechnique de Montréal, on December 6, 1989."
+    "An earthquake occurred in northern Armenia on 7 December 1988, at 11:41 local time with a surface-wave magnitude of 6.8 and a maximum MSK intensity of X (Devastating). The region is vulnerable to large and destructive earthquakes and is part of a larger active seismic belt that stretches from the Alps to the Himalayas. Activity in the area is associated with tectonic plate boundary interaction and the source of the event was slip on a thrust fault just to the north of Spitak. The complex incident ruptured multiple faults, with a strike-slip event occurring shortly after the initiation of the mainshock. Between 25,000 and 50,000 people were killed and up to 130,000 were injured."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1988,
-   "text": "Self-government was granted to the Australian Capital Territory.",
+   "year": 1975,
+   "text": "The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism.",
    "context": [
-    "The history of the Australian Capital Territory (ACT) as a separate administrative division began in 1911, when the land that would comprise the Territory was transferred from New South Wales to the Australian federal government. The territory contains Australia's capital city Canberra and various smaller settlements. Until 1989, it also administered the Jervis Bay Territory, a small coastal region."
+    "The Indonesian occupation of East Timor began in December 1975 and lasted until October 1999. After centuries of Portuguese colonial rule in East Timor, the 1974 Carnation Revolution in Portugal led to the decolonisation of its former colonies, creating instability in East Timor and leaving its future uncertain. After a small-scale civil war, the pro-independence Fretilin declared victory in the capital city of Dili and declared an independent East Timor on 28 November 1975."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1982,
-   "text": "The Irish National Liberation Army exploded a time bomb in Ballykelly, Northern Ireland, killing eleven British Army soldiers and six civilians.",
+   "year": 1972,
+   "text": "Construction workers found the remains of Martin Bormann near Lehrter Station in Berlin, ending a decades-long search after his conviction in absentia at the Nuremberg trials.",
    "context": [
-    "The Irish National Liberation Army is an Irish republican socialist paramilitary group formed on 8 December 1974, during the 30-year period of conflict known as \"the Troubles\". The group seeks to remove Northern Ireland from the United Kingdom and create a socialist republic encompassing all of Ireland. With membership estimated at 80–100 at their peak, it is the paramilitary wing of the Irish Republican Socialist Party (IRSP)."
+    "Martin Ludwig Bormann was a German Nazi Party official, head of the Nazi Party Chancellery, and private secretary to Adolf Hitler. Bormann gained immense power by using his position as Hitler's private secretary to control the flow of information and access to Hitler. He used his position to create an extensive bureaucracy and involve himself as much as possible in decision-making."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1975,
-   "text": "Four members of the Provisional Irish Republican Army took two people hostage in a house on Balcombe Street in London, surrendering six days later.",
+   "year": 1943,
+   "text": "Article 5 of the Constitution of Lebanon was adopted, establishing the design of the flag of Lebanon.",
    "context": [
-    "The Provisional Irish Republican Army, officially known as the Irish Republican Army and informally known as the Provos, was an Irish republican paramilitary force that sought to end British rule in Northern Ireland, facilitate Irish reunification and bring about an independent socialist republic, which would encompass all of Ireland. It was the most active republican paramilitary group during the Troubles. It argued that the all-island Irish Republic continued to exist, and it saw itself as that state's army, the sole legitimate successor to the original IRA from the Irish War of Independence. It was designated a terrorist organisation in the United Kingdom and an unlawful organisation in the Republic of Ireland, both of whose authority it rejected."
+    "The Constitution of Lebanon was adopted on 23 May 1926. Initiated during the French Mandate, it established a governance model based on confessionalism to accommodate Lebanon's religious communities."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1967,
-   "text": "American physician Adrian Kantrowitz and his team performed the world's first pediatric heart transplant at Maimonides Medical Center in New York City.",
+   "year": 1942,
+   "text": "Second World War: A small unit of Royal Marines launched Operation Frankton, in which they damaged six ships in the port of Bordeaux in German-occupied France.",
    "context": [
-    "Adrian Kantrowitz was an American cardiac surgeon whose team performed the world's second heart transplant attempt at Maimonides Medical Center in Brooklyn, New York on December 6, 1967. The infant lived for only six hours. At a press conference afterwards, Kantrowitz emphasized that he considered the operation to have been a failure."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1957,
-   "text": "The first U.S. attempt to launch a satellite failed with an explosion on the launch pad at Cape Canaveral.",
+   "year": 1936,
+   "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
    "context": [
-    "Vanguard TV-3, was the first attempt of the United States to launch a satellite into orbit around the Earth, after the successful Soviet launches of Sputnik 1 and Sputnik 2. Vanguard TV-3 was a small satellite designed to test the launch capabilities of the three-stage Vanguard and study the effects of the environment on a satellite and its systems in Earth orbit. It was also to be used to obtain geodetic measurements through orbit analysis. Solar cells on Vanguard TV-3 were manufactured by Bell Laboratories."
+    "Cricket is a bat-and-ball game that is played between two teams of eleven players on a field, at the centre of which is a 22-yard pitch with a wicket at each end, each comprising two bails balanced on three stumps. Two players from the batting team, the striker and nonstriker, stand in front of either wicket holding bats, while one player from the fielding team, the bowler, bowls the ball toward the striker's wicket from the opposite end of the pitch. The striker's goal is to hit the bowled ball with the bat and then switch places with the nonstriker, with the batting team scoring one run for each of these swaps. Runs are also scored when the ball reaches the boundary of the field or when the ball is bowled illegally."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1956,
-   "text": "At the Melbourne Olympics, 14-year-old swimmer Sandra Morgan became the youngest Australian to win an Olympic gold medal.",
+   "year": 1862,
+   "text": "American Civil War: The Battle of Prairie Grove ended a Confederate attempt to regain control of northwestern Arkansas.",
    "context": [
-    "The 1956 Summer Olympics, officially the Games of the XVI Olympiad and officially branded as Melbourne 1956, were an international multi-sport event held in Melbourne, Victoria, Australia, from 22 November to 8 December 1956, with the exception of the equestrian events, which were held in Stockholm, Sweden, in June 1956. The Soviet Union won the most gold and overall medals at these Games."
+    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1956,
-   "text": "In what became known as the Blood in the Water match at the Melbourne Olympics, the Hungarian water polo team defeated the Soviet Union 4–0 against the background of the Hungarian Revolution.",
+   "year": 1837,
+   "text": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
    "context": [
-    "\n\nThe \"Blood in the Water\" match was a water polo match between Hungary and the USSR at the 1956 Melbourne Olympics. The semi-final match took place on 6 December 1956 against the background of the recent Hungarian Revolution, and saw Hungary defeat the USSR 4–0. The name was coined after Hungarian player Ervin Zádor emerged during the last two minutes with blood pouring from above his eye after being punched by Soviet player Valentin Prokopov."
+    "William Lyon Mackenzie was a Scottish-born Canadian-American journalist and politician. He founded newspapers critical of the Family Compact, a term used to identify the establishment of Upper Canada. He represented York County in the Legislative Assembly of Upper Canada and aligned with Reformers. He led the rebels in the Upper Canada Rebellion; after its defeat, he unsuccessfully rallied American support for an invasion of Upper Canada as part of the Patriot War. Although popular for criticising government officials, he failed to implement most of his policy objectives. He is one of the most recognizable Reformers of the early 19th century."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1942,
-   "text": "The Holocaust: Members of the German Ordnungspolizei massacred 31 people in Stary Ciepielów and Rekówka within occupied Poland for helping Jews.",
+   "year": 574,
+   "text": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
    "context": [
-    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs."
+    "Justin II was Eastern Roman emperor from 565 until 578. He was the nephew of Justinian I and the husband of Sophia, the niece of Justinian's wife Theodora."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1941,
-   "text": "The British Secret Intelligence Service established a facility known as Camp X (pictured) in Ontario, Canada, to train covert agents in clandestine operations.",
+   "year": -43,
+   "text": "Cicero (bust pictured), widely considered one of ancient Rome's greatest orators and prose stylists, was killed after having been proscribed as an enemy of the state.",
    "context": [
-    "The Secret Intelligence Service (SIS), commonly known as MI6, is the foreign intelligence service of the United Kingdom, tasked mainly with the covert overseas collection and analysis of human intelligence on foreign nationals in support of its Five Eyes partners. SIS is one of the British intelligence agencies and the chief of the Secret Intelligence Service is directly accountable to the foreign secretary."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
-   "year": 1933,
-   "text": "In United States v. One Book Called Ulysses  Judge John M. Woolsey ruled that James Joyce's novel Ulysses was not obscene, allowing it to be imported into the United States.",
-   "context": [
-    "\n\n\nUnited States v. One Book Called Ulysses, 5 F. Supp. 182, affirmed in United States v. One Book Entitled Ulysses by James Joyce , 72 F. 705 (1934) is a landmark decision of the United States District Court for the Southern District of New York in a case dealing with freedom of expression. At issue was whether James Joyce's 1922 novel Ulysses was obscene. In deciding it was not, District Court Judge John Munro Woolsey opened the door to importation and publication of serious works of literature that used coarse language or involved sexual subjects."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1917,
-   "text": "A ship carrying TNT and picric acid in Halifax Harbour, Canada, caught fire after a collision and caused one of the largest accidental explosions in history (pictured).",
-   "context": [
-    "Trinitrotoluene, more commonly known as TNT, is a chemical compound with the formula C6H2(NO2)3CH3. TNT is occasionally used as a reagent in chemical synthesis, but it is best known as an explosive material with convenient handling properties. The explosive yield of TNT is a standard comparative convention of bombs and asteroid impacts. In chemistry, TNT is used to generate charge transfer salts. TNT has contaminated ecosystems, and been found in fish."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 1917,
-   "text": "World War I: USS Jacob Jones became the first American destroyer to be sunk by enemy action when it was torpedoed by German submarine SM U-53.",
-   "context": [
-    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1912,
-   "text": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
-   "context": [
-    "The Nefertiti Bust is a painted stucco-coated limestone bust of Nefertiti, the Great Royal Wife of Egyptian pharaoh Akhenaten. It is on display in the Neues Museum of Berlin."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1907,
-   "text": "A mine explosion in Monongah, West Virginia, killed 362 people and led to the establishment of the United States Bureau of Mines.",
-   "context": [
-    "The Monongah mining disaster was a coal mine explosion on December 6, 1907, at Fairmont Coal Company's Nos. 6 and 8 mines in Monongah, West Virginia, which killed 362 miners. It has been described as \"the worst mining disaster in American history\" and was one of the contributing events that led to the creation of the United States Bureau of Mines."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1904,
-   "text": "President Theodore Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, justifying the exercise of \"international police power\" by the U.S. in the Western Hemisphere.",
-   "context": [
-    "Theodore Roosevelt Jr. was the 26th president of the United States, serving from 1901 to 1909. A member of the Republican Party and the 25th vice president, he assumed the presidency after President William McKinley was assassinated. Roosevelt was the youngest person to be president, at 42 years old."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 1865,
-   "text": "Slavery in the United States was officially abolished with the ratification of the Thirteenth Amendment to the U.S. Constitution.",
-   "context": [
-    "The legal institution of chattel slavery, comprising the enslavement primarily of Africans and African Americans, was prevalent in the United States from its founding in 1776 until 1865, predominantly in the South. Slavery was found throughout European colonization in the Americas. From 1526, during the early colonial period, it was practiced in what became Britain's colonies, including the Thirteen Colonies that formed the United States. Under the law, children were born into slavery, and an enslaved person was treated as property that could be bought, sold, or given away. Slavery persisted in about half of the U.S. states until its abolition after the civil war between the North and the South in 1865. Issues involving slavery seeped into every aspect of national politics, economics, and social customs. In the decades after Reconstruction ended in 1877, many of slavery's economic and social functions continued through segregation, sharecropping, and convict leasing. Involuntary servitude as a punishment for crime remains legal."
-   ]
-  },
-  {
-   "ref": "wikipedia#21",
-   "year": 1846,
-   "text": "Mexican–American War: American and Mexican forces clashed at the Battle of San Pasqual, a series of skirmishes near San Diego, California.",
-   "context": [
-    "The Mexican–American War, also known in the United States as the Mexican War and in Mexico as the United States intervention in Mexico, was an invasion of Mexico by the United States. It followed the 1845 American annexation of Texas, which Mexico still considered its territory because it refused to recognize the Treaties of Velasco, signed by then-general Antonio López de Santa Anna when he was held captive by the Texian Army during the 1836 Texas Revolution. The Republic of Texas was de facto an independent country, but most of its Anglo-American citizens who had moved from the United States to Texas after 1822 wanted to be annexed by the United States."
-   ]
-  },
-  {
-   "ref": "wikipedia#22",
-   "year": 1803,
-   "text": "Haitian Revolution: Nearly all the final French ships in Haiti were captured by the Royal Navy when they attempted to evade the blockade of Saint-Domingue.",
-   "context": [
-    "The Haitian Revolution, also known as the Haitian War of Independence, was an armed conflict and insurrection by enslaved Black Africans against French colonial rule in Saint-Domingue, now the sovereign state of Haiti. The revolution is one of the only known slave rebellions in human history that led to the founding of a state which was both free from slavery and ruled by former enslaved captives."
-   ]
-  },
-  {
-   "ref": "wikipedia#23",
-   "year": 1240,
-   "text": "After days of bombardment, Mongol invaders under Batu Khan breached the walls of Kiev and sacked the city.",
-   "context": [
-    "The Mongol Empire invaded and conquered much of the Kievan Rus' in the mid-13th century, sacking numerous cities such as Ryazan, Yaroslavl, Pereyaslavl and Vladimir, including the largest: Kiev and Chernigov. The siege of Kiev in 1240 by the Mongols is generally held to mark the end of the state of Kievan Rus', which had already been undergoing fragmentation. Many other principalities and urban centres in the northwest and southwest escaped complete destruction or suffered little to no damage from the Mongol invasion, including Galicia–Volhynia, Pskov, Smolensk, Polotsk, Vitebsk, and probably Rostov and Uglich."
-   ]
-  },
-  {
-   "ref": "wikipedia#24",
-   "year": 1060,
-   "text": "Béla I (pictured) was crowned King of Hungary in Székesfehérvár.",
-   "context": [
-    "Béla I the Boxer or the Wisent was King of Hungary from 1060 until his death. He descended from a younger branch of the Árpád dynasty. Béla's baptismal name was Adalbert. He left Hungary in 1031, together with his brothers, Levente and Andrew, after the execution of their father, Vazul. Béla settled in Poland and married Richeza, daughter of Polish king Mieszko II Lambert."
-   ]
-  },
-  {
-   "ref": "wikipedia#25",
-   "year": 963,
-   "text": "Leo VIII was ordained a bishop, claiming the Holy See as an antipope supported by Otto the Great.",
-   "context": [
-    "Pope Leo VIII was a Roman prelate who claimed the Holy See from 963 until 964 in opposition to John XII and Benedict V and again from 23 June 964 to his death. Today, he is considered by the Catholic Church to have been an antipope during the first period and the legitimate pope during the second. An appointee of Holy Roman Emperor Otto I, Leo VIII's pontificate occurred after the period known as the saeculum obscurum."
+    "Marcus Tullius Cicero was a Roman statesman, lawyer, scholar, philosopher, orator, and writer who tried to uphold optimate principles during the political crises of the Roman Republic that led to the establishment of the Roman Empire. The extensive writings of Cicero include treatises on rhetoric, philosophy, and politics. He is considered one of Rome's greatest orators and prose stylists and the innovator of what became known as \"Ciceronian rhetoric\". Cicero was educated in Rome and in Greece. He came from a wealthy municipal family of the Roman equestrian order, and served as consul in 63 BC."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Crowding out (דחיקה)",
+  "Soft-circle a round (לגייס סבב באופן לא מחייב)",
+  "Throw spaghetti at the wall (לזרוק ספגטי על הקיר)",
   "Runway (זמן עד שנגמר הכסף)",
   "Greenwashing (הלבנה ירוקה)",
   "Move the needle (להזיז את המחוג)",
@@ -318,10 +225,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "The elephant in the room (הפיל בחדר)",
   "Creative destruction (הרס יצירתי)",
   "Ballpark figure (הערכה גסה)",
-  "In the weeds (שקוע בפרטים הקטנים)",
-  "Circuit breaker (מנתק מעגל)",
-  "Risk-off (מצב הימנעות מסיכון)",
-  "Throwing the baby out with the bathwater (לשפוך את התינוק עם המים)"
+  "In the weeds (שקוע בפרטים הקטנים)"
  ]
 }
 </input>

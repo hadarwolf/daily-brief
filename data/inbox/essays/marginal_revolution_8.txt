@@ -1,17 +1,9 @@
-My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community.
+Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market’s director of business development, calls the offering “almost a form of microinsurance”. He says about 500 businesses have used Kalshi to protect themselves against risks such as commodity price swings, extreme weather and outages.
 
-I do not recall anyone ever saying that they should be allowed to resume regular research at all, at least assuming the initial charges can be proven beyond a reasonable doubt. Yet these same people do not in general favor life sentences for all violent criminals, much less shoplifters. Those individuals at some point (not Charles Manson) can be allowed to re-enter polite society. Sometimes we are even encouraged to hire them.
+What stands out is who’s buying what the predictions market has to offer. Hull has acknowledged that almost every small business he talks to has never hedged before. These are firms that have never bought a futures contract and may not carry much commercial cover beyond a basic business owner’s policy (BOP).
 
-Why the difference? I can see a few hypotheses:
+Not So Boring, a New York health-food rice brand, is Kalshi’s showcase customer. It faces new tariffs on Indian rice that could cost it more than $60,000. Brokerage start-up Herisson structured a Kalshi contract asking whether the additional duty on Indian-origin rice will exceed a set rate by a set date. The company will pay about $9,000. If the duty hits 30%, it collects $30,000; at 50%, it collects $60,000. If the duty stays low, the $9,000 is gone.
 
-1. Jail is so terrible we cannot keep many people there forever, so we construct a myth of rehabilitation, even if it does not make entire sense.
+An underwriter would call this a single-peril parametric policy with a binary trigger. On IB’s math, it isn’t a bargain. The premium is a 15% rate on line at the full $60,000 payout and 30% if only the first trigger is hit. Buyers aren’t paying for cheap capacity. They’re paying for simplicity: no application, no adjuster, no exclusions to argue over, and cover for a risk that no BOP or BI form will touch.
 
-2. Protecting the integrity of the scholarly community is more important than protecting the integrity and safety of society, so harsher and longer punishments are needed.
-
-2b. Most academics live in reasonably safe neighborhoods, so they do not so much mind releasing violent criminals.
-
-3. There is so much scholarly fraud going on, and it is so hard to catch, that we need very tough penalties, a’la Gary Becker. Maybe violent criminals are easier to apprehend.
-
-4. With violent crime, there is a whole category of “impulsive young toughs,” who eventually grow out of it with a bit of age. Perhaps there is no comparable group for scholarly fraud, which occurs at relatively mature ages and would just continue throughout the perpetrator’s career, if allowed to do so.
-
-5. We should at least pretend to academic frauds that they are banned forever, but in fact much later allow some of them to return to active research and discourse, with the optimal policy being time inconsistent.
+Chief executive Izzy Sarrafzadeh told the Financial Times that the contract was easier to grasp than rice futures, and that no bank would build a custom hedge for a company her size.

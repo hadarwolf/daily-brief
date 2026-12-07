@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "prepared_at": "2026-12-06T11:36:29+00:00",
+ "date": "2026-12-07",
+ "prepared_at": "2026-12-07T03:38:40+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -24,11 +24,11 @@
   "is_match_day": true,
   "events": [
    {
-    "sport": "soccer",
-    "competition": "Premier League",
-    "home": "Tottenham",
-    "away": "Arsenal",
-    "kickoff_utc": "2026-12-06T16:30:00Z"
+    "sport": "nba",
+    "competition": "NBA",
+    "home": "Chicago Bulls",
+    "away": "Brooklyn Nets",
+    "kickoff_utc": "2026-12-08T01:00:00.000Z"
    }
   ]
  },
@@ -49,25 +49,25 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2574,
-   "prev_close": 3.2644,
-   "change_pct": -0.21,
-   "as_of": "2026-12-04"
+   "last": 3.282,
+   "prev_close": 3.2574,
+   "change_pct": 0.75,
+   "as_of": "2026-12-07"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 91.63,
-   "prev_close": 92.94,
-   "change_pct": -1.41,
-   "as_of": "2026-12-04"
+   "last": 92.88,
+   "prev_close": 91.63,
+   "change_pct": 1.36,
+   "as_of": "2026-12-06"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44978.0117,
+   "last": 46855.7305,
    "prev_close": 43018.3359,
-   "change_pct": 4.56,
-   "as_of": "2026-12-06"
+   "change_pct": 8.92,
+   "as_of": "2026-12-07"
   }
  },
- "essays_fetched": 6
+ "essays_fetched": 3
 }
