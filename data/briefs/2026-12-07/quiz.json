@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "id": "quiz-arsenal-title-race",
+      "section": "sports",
+      "story_id": "arsenal-derby-four-point-lead",
+      "answer_index": 1,
+      "en": {
+        "question": "What does Arsenal's draw at Tottenham say about the Premier League title race?",
+        "options": [
+          "The draw eliminated Arsenal from Champions League qualification",
+          "Arsenal's form has cooled, but no rival has capitalized, so they stay clear at the top",
+          "Tottenham moved above Arsenal in the table",
+          "Arsenal lost the lead to Manchester City after the draw"
+        ],
+        "explanation": "Arsenal drew for the third time in four games yet still lead by four points, because Man City and Liverpool haven't taken advantage of the dip in form."
+      },
+      "he": {
+        "question": "מה אומר השוויון של ארסנל בטוטנהאם על מרוץ האליפות בפרמייר ליג?",
+        "options": [
+          "השוויון הוציא את ארסנל מהמירוץ להשתתפות בליגת האלופות",
+          "הצורה של ארסנל התקררה, אבל שום יריבה לא ניצלה את זה, וארסנל נשארת בפסגה בנוחות",
+          "טוטנהאם עלתה מעל ארסנל בטבלה",
+          "ארסנל איבדה את ההובלה למנצ'סטר סיטי בעקבות השוויון"
+        ],
+        "explanation": "ארסנל סיימה בשוויון בפעם השלישית בארבעה משחקים, אך עדיין מובילה בארבע נקודות כי סיטי וליברפול לא ניצלו את הירידה בצורתה."
+      }
+    },
+    {
+      "id": "quiz-eisenkot-government",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-forms-government",
+      "answer_index": 0,
+      "en": {
+        "question": "What did Gadi Eisenkot tell President Herzog on Sunday evening?",
+        "options": [
+          "That he had succeeded in forming a government and would bring it to the Knesset for approval",
+          "That he was returning his mandate because he could not form a coalition",
+          "That he had agreed to a unity government with Likud",
+          "That he was resigning as chairman of the Yisrael party"
+        ],
+        "explanation": "With less than three hours left on his mandate, Eisenkot informed Herzog he had formed the 38th government, planning to start with an emergency coalition built on the bloc-of-change parties."
+      },
+      "he": {
+        "question": "מה הודיע גדי איזנקוט לנשיא הרצוג במוצאי השבת?",
+        "options": [
+          "שהצליח להרכיב ממשלה ויביא אותה לאישור הכנסת",
+          "שהוא מחזיר את המנדט כי לא הצליח להרכיב קואליציה",
+          "שהסכים על ממשלת אחדות עם הליכוד",
+          "שהוא מתפטר מתפקיד יו\"ר מפלגת ישר!"
+        ],
+        "explanation": "פחות משלוש שעות לפני תום המנדט, איזנקוט הודיע להרצוג שהרכיב את הממשלה ה-38, ובתחילה יקים ממשלת חירום המבוססת על מפלגות גוש השינוי."
+      }
+    },
+    {
+      "id": "quiz-ai-crypto-weakness",
+      "section": "tech",
+      "story_id": "ai-found-crypto-weakness",
+      "answer_index": 1,
+      "en": {
+        "question": "What did OpenAI and Anthropic say about the cryptography weaknesses their unreleased models found?",
+        "options": [
+          "The weaknesses have already been exploited by hackers at scale",
+          "The flaws are in long-standing underlying math, which the AI found but did not create",
+          "The AI invented an entirely new encryption method meant to replace current standards",
+          "The flaws only exist in quantum computers, not today's internet"
+        ],
+        "explanation": "Both companies stressed the cryptographic flaws always existed in the underlying mathematics; their AI models found them, they didn't create them."
+      },
+      "he": {
+        "question": "מה אמרו OpenAI ואנת'רופיק על חולשות ההצפנה שהמודלים שעוד לא פורסמו שלהן גילו?",
+        "options": [
+          "החולשות כבר נוצלו בפועל על ידי האקרים בהיקף נרחב",
+          "החולשות קיימות זמן רב במתמטיקה הבסיסית, וה-AI רק מצא אותן ולא יצר אותן",
+          "ה-AI המציא שיטת הצפנה חדשה שצריכה להחליף את התקנים הקיימים",
+          "החולשות קיימות רק במחשבים קוונטיים ולא באינטרנט של היום"
+        ],
+        "explanation": "שתי החברות הדגישו שהחולשות בהצפנה תמיד היו קיימות במתמטיקה הבסיסית, והמודלים שלהן רק מצאו אותן ולא יצרו אותן."
+      }
+    }
+  ]
+}
