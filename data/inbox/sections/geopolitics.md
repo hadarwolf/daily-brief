@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "A far-right party will lead a German state for the first time since the Nazi era - AP News",
+     "published": "2026-12-08T12:29:00+00:00",
+     "summary": "A far-right party will lead a German state for the first time since the Nazi era AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it - AP News",
+     "published": "2026-12-08T12:05:00+00:00",
+     "summary": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it AP News"
+    },
+    {
+     "ref": "ap_world#2",
      "title": "France's presidential vote may mark an end to its political center and a turning point for Europe - AP News",
      "published": "2026-12-08T11:59:00+00:00",
      "summary": "France's presidential vote may mark an end to its political center and a turning point for Europe AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#3",
      "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right - AP News",
      "published": "2026-12-08T11:52:00+00:00",
      "summary": "What to know about the Alternative for Germany and how it broke the firewall against the far right AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#4",
      "title": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype - AP News",
      "published": "2026-12-08T11:38:00+00:00",
      "summary": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#5",
      "title": "Progressives await Ocasio-Cortez’s decision after Schumer says he will retire at end of term - AP News",
      "published": "2026-12-08T11:26:00+00:00",
      "summary": "Progressives await Ocasio-Cortez’s decision after Schumer says he will retire at end of term AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#6",
      "title": "Fighting in Somalia city enters third day as wounded reach hospital in wheelbarrows - AP News",
      "published": "2026-12-08T11:16:00+00:00",
      "summary": "Fighting in Somalia city enters third day as wounded reach hospital in wheelbarrows AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#7",
      "title": "AP Breakthrough Entertainer: 'La Bola Negra' made pop star Guitarricadelafuente into a movie star - AP News",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "AP Breakthrough Entertainer: 'La Bola Negra' made pop star Guitarricadelafuente into a movie star AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#8",
+     "title": "AP Breakthrough Entertainer: Ashley Padilla is one good reason to stay home on Saturday nights - AP News",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "AP Breakthrough Entertainer: Ashley Padilla is one good reason to stay home on Saturday nights AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-08T10:52:43+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "A Kenyan court nullifies a $2.5bn ‘America First’ health deal - AP News",
      "published": "2026-12-08T10:42:00+00:00",
      "summary": "A Kenyan court nullifies a $2.5bn ‘America First’ health deal AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-08T10:20:46+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#8",
+     "ref": "ap_world#11",
      "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower - AP News",
      "published": "2026-12-08T10:12:00+00:00",
      "summary": "World stocks advance after Nvidia and other AI stocks drag Wall St lower AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#12",
      "title": "The rise of Letterboxd and its dedicated movie fans - AP News",
      "published": "2026-12-08T10:11:00+00:00",
      "summary": "The rise of Letterboxd and its dedicated movie fans AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#13",
      "title": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl - AP News",
      "published": "2026-12-08T09:54:00+00:00",
      "summary": "Testimony begins in Thailand trial of Australian accused of killing 17-year-old girl AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#14",
      "title": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died - AP News",
      "published": "2026-12-08T09:52:00+00:00",
      "summary": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#15",
      "title": "Britain will ban children under 16 from social media platforms from May - AP News",
      "published": "2026-12-08T09:31:00+00:00",
      "summary": "Britain will ban children under 16 from social media platforms from May AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#16",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-12-08T09:29:17+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it - AP News",
-     "published": "2026-12-08T09:02:00+00:00",
-     "summary": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "Australia’s federal police arrest a man they accuse of compiling spy dossiers for China - AP News",
      "published": "2026-12-08T08:10:00+00:00",
      "summary": "Australia’s federal police arrest a man they accuse of compiling spy dossiers for China AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Van carrying wedding guests plunges into ravine in northwestern Pakistan, killing at least 9 - AP News",
      "published": "2026-12-08T08:06:00+00:00",
      "summary": "Van carrying wedding guests plunges into ravine in northwestern Pakistan, killing at least 9 AP News"
     },
     {
-     "ref": "ap_world#17",
-     "title": "Tyson Fury masks up in Cardiff, fearing flu ahead of Anthony Joshua fight - AP News",
-     "published": "2026-12-08T07:49:00+00:00",
-     "summary": "Tyson Fury masks up in Cardiff, fearing flu ahead of Anthony Joshua fight AP News"
-    },
-    {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case - AP News",
      "published": "2026-12-08T07:17:00+00:00",
      "summary": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News",
      "published": "2026-12-08T06:39:00+00:00",
      "summary": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
      "published": "2026-12-08T06:30:00+00:00",
      "summary": "China’s trade surplus is on track for a record year as November exports soar AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "Supreme Court will consider deportations of people to countries other than their own - AP News",
      "published": "2026-12-08T06:21:41+00:00",
      "summary": "Supreme Court will consider deportations of people to countries other than their own AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access - AP News",
      "published": "2026-12-08T06:18:44+00:00",
      "summary": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left - AP News",
      "published": "2026-12-08T06:14:00+00:00",
      "summary": "Carney’s Liberals expand majority in Canadian special elections but face setback from left AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs - AP News",
-     "published": "2026-12-08T05:25:00+00:00",
-     "summary": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs AP News"
     }
    ]
   },
@@ -309,12 +309,6 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
      "title": "Watch: Destruction as tornadoes hit southern US states",
      "published": "2026-12-06T21:27:27+00:00",
      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "One year on from Bondi Beach shooting, Australia remembers",
-     "published": "2026-12-06T13:04:25+00:00",
-     "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
     }
    ]
   },
@@ -420,153 +414,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited - Reuters",
+     "published": "2026-12-08T12:44:47+00:00",
+     "summary": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Singapore's DayOne joins Portugal's data centre boom with $5.4 billion project - Reuters",
      "published": "2026-12-08T12:42:01+00:00",
      "summary": "Singapore's DayOne joins Portugal's data centre boom with $5.4 billion project Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
      "published": "2026-12-08T12:37:52+00:00",
      "summary": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
      "published": "2026-12-08T12:36:36+00:00",
      "summary": "Gold steady ahead of Fed rate call, US inflation data Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules - Reuters",
      "published": "2026-12-08T12:29:59+00:00",
      "summary": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
      "published": "2026-12-08T12:20:47+00:00",
      "summary": "AfD to lead Germany's first far-right state government since World War Two Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Chess-Gukesh's victory overshadowed by accusations of racist comments in broadcast - Reuters",
      "published": "2026-12-08T12:19:02+00:00",
      "summary": "Chess-Gukesh's victory overshadowed by accusations of racist comments in broadcast Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions - Reuters",
      "published": "2026-12-08T12:12:30+00:00",
      "summary": "Stocks bounce as tech selloff eases ahead of key central bank decisions Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "AI and cloud services are priority, with more investigations coming, EU's Ribera says - Reuters",
      "published": "2026-12-08T12:11:35+00:00",
      "summary": "AI and cloud services are priority, with more investigations coming, EU's Ribera says Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track - Reuters",
      "published": "2026-12-08T11:59:11+00:00",
      "summary": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Far-right candidate becomes premier in Germany's Saxony-Anhalt - Reuters",
      "published": "2026-12-08T11:43:05+00:00",
      "summary": "Far-right candidate becomes premier in Germany's Saxony-Anhalt Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Zelenskiy set to meet 'Trump whisperer' Stubb, seeks funding in Finland - Reuters",
      "published": "2026-12-08T11:21:39+00:00",
      "summary": "Zelenskiy set to meet 'Trump whisperer' Stubb, seeks funding in Finland Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Nvidia investor sues board for damage caused by rehiring Huang - Reuters",
      "published": "2026-12-08T11:21:00+00:00",
      "summary": "Nvidia investor sues board for damage caused by rehiring Huang Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
+     "title": "Serbia indicts seven for smuggling Russian explosives and drones to EU - Reuters",
+     "published": "2026-12-08T11:15:16+00:00",
+     "summary": "Serbia indicts seven for smuggling Russian explosives and drones to EU Reuters"
+    },
+    {
+     "ref": "reuters_world#14",
      "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack - Reuters",
      "published": "2026-12-08T11:04:54+00:00",
      "summary": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#15",
      "title": "China's Li to visit Britain in latest step towards improved ties - Reuters",
      "published": "2026-12-08T10:59:32+00:00",
      "summary": "China's Li to visit Britain in latest step towards improved ties Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#16",
      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training - Reuters",
      "published": "2026-12-08T10:54:54+00:00",
      "summary": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#17",
      "title": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows - Reuters",
      "published": "2026-12-08T10:52:59+00:00",
      "summary": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
+     "title": "Renault India hikes vehicle prices by up to 3.5% - Reuters",
+     "published": "2026-12-08T10:51:48+00:00",
+     "summary": "Renault India hikes vehicle prices by up to 3.5% Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Reuters",
      "published": "2026-12-08T10:51:45+00:00",
      "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#20",
      "title": "France may force budget through after pension concession to Le Pen's RN - Reuters",
      "published": "2026-12-08T10:43:56+00:00",
      "summary": "France may force budget through after pension concession to Le Pen's RN Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales - Reuters",
      "published": "2026-12-08T10:29:06+00:00",
      "summary": "Takeaways from Nvidia lawyer's testimony on China chip sales Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
      "published": "2026-12-08T10:27:28+00:00",
      "summary": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#23",
      "title": "Persistent above-target inflation could require rate hike, Polish central banker says - Reuters",
      "published": "2026-12-08T10:14:21+00:00",
      "summary": "Persistent above-target inflation could require rate hike, Polish central banker says Reuters"
     },
     {
-     "ref": "reuters_world#21",
-     "title": "Rupee closes at one-week high on foreign inflows, exporter hedging - Reuters",
-     "published": "2026-12-08T10:03:03+00:00",
-     "summary": "Rupee closes at one-week high on foreign inflows, exporter hedging Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds - Reuters",
-     "published": "2026-12-08T09:53:30+00:00",
-     "summary": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine - Reuters",
-     "published": "2026-12-08T09:26:09+00:00",
-     "summary": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine Reuters"
-    },
-    {
      "ref": "reuters_world#24",
-     "title": "Australia cyber wave hits Woolworths as retailer suspends online services - Reuters",
-     "published": "2026-12-08T09:22:14+00:00",
-     "summary": "Australia cyber wave hits Woolworths as retailer suspends online services Reuters"
+     "title": "The battle over how to fund Britain's BBC - Reuters",
+     "published": "2026-12-08T10:03:14+00:00",
+     "summary": "The battle over how to fund Britain's BBC Reuters"
     }
    ]
   }

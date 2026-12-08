@@ -110,108 +110,114 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
+     "published": "2026-12-08T12:59:02+00:00",
+     "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. […] The post בואו לפגוש את הישראלים שאחראים על הפיתוח"
+    },
+    {
+     "ref": "geektime#1",
      "title": "חושבים להקים סטארטאפ בלי לעזוב את העבודה הנוכחית שלכם? תחשבו שוב",
      "published": "2026-12-08T12:00:17+00:00",
      "summary": "\"יש לי סטארטאפ, אבל אגיע ל-ARR של חצי מיליון דולר – ורק אז אתפטר מהעבודה\". המשפט הזה אולי נשמע אחראי, נשמע בוגר, נשמע כמו תוכנית, אבל בפועל, זו אחת מההחלטות היקרות ביותר שמייסד יכול לקבל. בשנים האחרונות אנחנו נחשפים לטרנד חדש – יותר ויותר יזמים ישראלים בוחרים להמשיך לעבוד במשרה מלאה בזמן שהם מקימים את […] The post חושבים להקים סטארטאפ בלי לעזוב את העבודה הנוכחית שלכם? תחשבו שוב appeared first on ג"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם",
      "published": "2026-12-08T09:38:02+00:00",
      "summary": "ארגונים רבים גילו בשנה האחרונה מכשול מרכזי בדרך לפרודקשן: הפער בין דמו מוצלח של סוכן AI לבין מערכת שבאמת מחוברת לדאטה העסקי, ופועלת בצורה מאובטחת. זאת כבר לא אפשרות תיאורטית, אלא דרישה עסקית מיידית למערכת סוכנים שמבינה את ההקשר הארגוני, משתמשת בכלים מותאמים אישית ושומרת על חיבוריות מאובטחת. כדי לגשר על הפער הזה, חברת Commit […] The post מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם "
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי",
      "published": "2026-12-08T09:12:23+00:00",
      "summary": "חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, […] The post חצי שנה אחרי שנחשף: A Security רוכש סטארט"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "\"הסעיף הסודי\" נחשף וגורר את ישראל לסערת NVIDIA",
      "published": "2026-12-08T08:15:10+00:00",
      "summary": "בשבועות האחרונים NVIDIA היתה במוקד של הכותרות בעולם סביב שערוריות ג'נסן הואנג וקשריו עם אליס הואנג, החשודה לכאורה בריגול עבור סין. במקביל לשערוריות הללו, הגיעו החקירות של הממשל האמריקאי, וכעת גם מתחילים להיחשף סודות נוספים של החברה, כשהפעם גם הפעילות הישראלית של החברה נמצאת על המוקד. ההסכם הסודי של NVIDIA סביב ישראל ב-CBS News פרסמו […] The post \"הסעיף הסודי\" נחשף וגורר את ישראל לסערת NVIDIA appea"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "וואטסאפ חושפת כלי חדש שיגן עליכם מעקיצות",
      "published": "2026-12-08T07:26:39+00:00",
      "summary": "כולנו מכירים את ההודעות האלו: \"החבילה שלך ממתינה במכס\" או הצעה מפתה להכנסה פסיבית מהבית ממספר לא מוכר. וואטסאפ החליטה לשים לזה סוף ומשיקה כלי הגנה חדש שיזהה ניסיונות עוקץ בזמן אמת. החלק המעניין? החברה מבטיחה לעשות את זה בלי לשבור את ההצפנה מקצה לקצה שלה. וואטסאפ הודיעה היום (ג') כי השיקה כלי חדש בשם […] The post וואטסאפ חושפת כלי חדש שיגן עליכם מעקיצות appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר",
      "published": "2026-12-08T07:01:47+00:00",
      "summary": "כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה – אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים […] The post 4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר a"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "הפסקת לכתוב קוד ועברת \"לנהל סוכנים\"? ברכותיי, נפלת למלכודת",
      "published": "2026-12-07T17:22:52+00:00",
      "summary": "אני בנאדם מאוד אסוציאטיבי מטבעו, המוח שלי קופץ כל הזמן בין עולמות לא קשורים ומחבר נקודות שבמבט ראשון אין ביניהן שום קשר. בגלל המערכונים שלי על ההייטק, אנשים נוטים להניח שזו פשוט \"יצירתיות\", אבל בעולם הקומדיה יש לזה שם ושיטה. יש סטוריטלינג, יש הקצנה אבסורדית, ויש קומדיה אובזרבטיבית (שאני מת על זה), לתפוס סיטואציות יומיומיות […] The post הפסקת לכתוב קוד ועברת \"לנהל סוכנים\"? ברכותיי, נפלת למלכודת app"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר",
      "published": "2026-12-07T14:00:41+00:00",
      "summary": "חברת Chainalysis, שמפתחת פלטפורמה למעקב אחרי תנועות כספים בבלוקצ'יין ומניעת הונאות, הודיעה היום (ב') על רכישת Gen Labs, סטארטאפ ישראלי שפעל עד עכשיו מתחת לרדאר, ופיתח תשתיות בלוקצ'יין לתשלומים של סוכני AI. סכום העסקה לא פורסם רשמית, אבל לפי הערכות בשוק מדובר בעסקת מניות שעשויה להגיע לשווי של כ-100 מיליון דולר. \"סוכני AI מתחילים להעביר […] The post סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליו"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
      "published": "2026-12-07T13:05:34+00:00",
      "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר – ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. […] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם? "
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
      "published": "2026-12-07T13:00:00+00:00",
      "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד […] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק app"
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#11",
      "title": "לפני שאתם רצים להוסיף עוד GPU… בדקתם את הקאש?",
      "published": "2026-12-07T12:00:19+00:00",
      "summary": "מאת גיל כהן נניח שחזרתם אחרי כמה ימים לשיחה ישנה בקלוד, וכתבתם רק חמש מילים: \"תקן את הבאג שמצאנו קודם\". מבחינתכם זו בקשה קטנה, אבל כדי להבין אותה, המודל זקוק להקשר: ההודעות הקודמות, הקוד שכתבתם, הקבצים שצירפתם ואולי גם פלט של פקודות שהסוכן הריץ לאורך השיחה. קלוד אמנם שומר את היסטוריית השיחה, אבל מודל השפה […] The post לפני שאתם רצים להוסיף עוד GPU… בדקתם את הקאש? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#12",
      "title": "חבילות \"החו\"ל כלול\" בסלולר חוזרות. כמה זה עולה ומה תקבלו?",
      "published": "2026-12-07T11:17:56+00:00",
      "summary": "עונת הטיסות כבר מאחורינו וחופשת פסח נראית רחוקה מאי פעם, אולם חברת פלאפון הכריזה היום על כמה חבילות סלולר חדשות עם טוויסט שהחזיר אותנו ל-2018 ול-2022: החו\"ל כלול. לא צריך לרכוש חבילות או eSIM נפרד פלאפון השיקה הבוקר מספר חבילות סלולר יקרות יותר ופחות, וחלקן כוללות כבר חבילות גלישה ושיחות בחו\"ל במחיר החודשי שתשלמו. בואו […] The post חבילות \"החו\"ל כלול\" בסלולר חוזרות. כמה זה עולה ומה תקבלו? appeared"
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#13",
      "title": "מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35?",
      "published": "2026-12-07T09:01:49+00:00",
      "summary": "מאת קובי אוחנה נניח שאתם מרוויחים 25 אלף שקל ברוטו בחודש. לא רע בכלל. אולי יש לכם גם תוכנית בונוסים, רכב או אופציות בחברה. החלטתם לעשות סדר בחשבון שלכם ואתם פותחים סוף סוף את דוח הפנסיה, שמגיע כל חודש במייל המשעמם ביקום. ואז אתם מגלים משהו מעניין: הקרן מחשבת את הפנסיה שלכם לפי משכורת של […] The post מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#14",
      "title": "אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה",
      "published": "2026-12-07T07:49:48+00:00",
      "summary": "חודש דצמבר הגיע, וזה אומר שהגיע הזמן לסיכומי השנה. בין ה-Spotify Wrapped שלכם שמעיד על טעם מוזיקלי עילאי ויוצא דופן לתחרות פודקאסט השנה שתתחיל ממש בקרוב, יש גם את רשימת אפליקציות השנה של חברת Apple, שמדי שנה בוחרת את הזרקור על האפליקציות והמשחקים הכי טובים לדעתה. אז השנה אמנם אין אפליקציה או משחק ישראלי ברשימה […] The post אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה appeared f"
     },
     {
-     "ref": "geektime#14",
+     "ref": "geektime#15",
      "title": "מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD",
      "published": "2026-12-07T07:00:49+00:00",
      "summary": "יש לא מעט שיקולים שמשפיעים על קבלת החלטות בחברה של 1.5 טריליון דולר. זה יכול להיות נתונים, החלטות של רגולטור, נתחי שוק, בעיות בשרשראות אספקה וכן, לפעמים זה גם יכול להיות פשוט אגו. בפגישת המשקיעים השנתית של טסלה הודה אילון מאסק כי שינה את לוחות הזמנים של אחת ההשקות הקריטיות ביותר של החברה – ולא […] The post מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#15",
+     "ref": "geektime#16",
      "title": "הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפית בעולם",
      "published": "2026-12-06T17:23:13+00:00",
      "summary": "אם השתמשתם במחשב בתחילת שנות ה-2000, יש סיכוי מצוין שהדבר הראשון שראיתם היה גבעה ירוקה, שמעליה שמיים כחולים יפהפיים עם עננים לבנים. על Bliss, התמונה הזו, שנחשבת לתמונה הנצפית ביותר בהיסטוריה, אחראי הצלם האמריקאי הוותיק צ'ארלס \"צ'אק\" או'ריר. עכשיו נודע שאו'ריר הלך לעולמו ב-17 בנובמבר בביתו בצפון קרוליינה בגיל 84, לאחר מאבק קצר במחלת הסרטן, […] The post הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפ"
     },
     {
-     "ref": "geektime#16",
+     "ref": "geektime#17",
      "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\"",
      "published": "2026-12-06T15:17:07+00:00",
      "summary": "בואו נודה על האמת, עד שנסיים לכתוב את השורות האלה, בטח כבר נוציא עוד פוש על מודל שטורף מחדש את הקלפים במחלקות ה-R&D,‏ Product,‏ BizTech,‏ DevOps,‏ Data Science ועוד. קצב העדכונים סביבנו רץ על סטרואידים, ומושגים כמו יעילות וזמן עבודה משתנים ב-180 מעלות. אז איך בכלל מפתחים במציאות כזאת, ומה קריטי לעשות כדי להישאר במשחק? […] The post \"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\" appeared fi"
     },
     {
-     "ref": "geektime#17",
+     "ref": "geektime#18",
      "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
      "published": "2026-12-06T14:52:06+00:00",
      "summary": "אם חשבתם שהשבוע שלכם בעבודה היה קשוח, כנראה שלא ישבתם בחקירה של חברי הקונגרס האמריקאי. במהלך סוף השבוע התפרסם התמליל הרשמי מעדותו של מנכ\"ל אנבידיה, ג'נסן הואנג, שהעיד בדלתיים סגורות בפני ועדת החוץ של בית הנבחרים (להבדיל מעדותו מול ועדת הבנקאות של הסנאט), והמספרים שם… איך נאמר… לא מחמיאים במיוחד. על פי הודעת הוועדה, במהלך […] The post 138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\" appeared first "
@@ -232,43 +238,43 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
      "published": "2026-12-08T01:43:08+00:00",
-     "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 280 # Comments: 149"
+     "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 288 # Comments: 153"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Finding a zero-day RCE in Zoom's custom video codec",
      "published": "2026-12-08T01:32:55+00:00",
-     "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 249 # Comments: 43"
+     "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 257 # Comments: 43"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
      "published": "2026-12-07T23:34:06+00:00",
-     "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 403 # Comments: 343"
+     "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 427 # Comments: 368"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
      "published": "2026-12-07T21:20:41+00:00",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 302 # Comments: 107"
+     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 308 # Comments: 108"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
      "published": "2026-12-07T21:06:26+00:00",
-     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 659 # Comments: 152"
+     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 666 # Comments: 154"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
      "published": "2026-12-07T19:49:54+00:00",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 384 # Comments: 111"
+     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 386 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
      "published": "2026-12-07T19:11:24+00:00",
-     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 401 # Comments: 87"
+     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 412 # Comments: 88"
     },
     {
      "ref": "hn_frontpage#8",
@@ -286,13 +292,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#10",
      "title": "They are vibecoding in the field",
      "published": "2026-12-07T17:00:54+00:00",
-     "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 598 # Comments: 323"
+     "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 606 # Comments: 326"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Small acts of kindness matter more than you think (2023)",
      "published": "2026-12-07T16:44:34+00:00",
-     "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 394 # Comments: 230"
+     "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 401 # Comments: 231"
     },
     {
      "ref": "hn_frontpage#12",
@@ -304,13 +310,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#13",
      "title": "Critical Vulnerability Chain in TeamViewer Clients",
      "published": "2026-12-07T11:35:17+00:00",
-     "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 560 # Comments: 151"
-    },
-    {
-     "ref": "hn_frontpage#14",
-     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-     "published": "2026-12-07T10:46:20+00:00",
-     "summary": "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 575 # Comments: 187"
+     "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 562 # Comments: 151"
     }
    ]
   },
@@ -452,63 +452,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "The year the techlash came to city council",
+     "published": "2026-12-08T13:00:00+00:00",
+     "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In San Diego, Darth Vader showed up to mock support for Flock surveillance cameras. At a fiscal court meeting […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Laptops in 2026 are all about the haves and the have-nots",
      "published": "2026-12-08T12:00:00+00:00",
      "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised costs - asking people to pay more for […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
      "published": "2026-12-08T12:00:00+00:00",
      "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent […]"
     },
     {
-     "ref": "the_verge#2",
-     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+     "ref": "the_verge#3",
+     "title": "New York Times sues SpaceX over Grok copyright infringement",
      "published": "2026-12-08T11:35:34+00:00",
      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
      "published": "2026-12-08T00:40:03+00:00",
      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
      "published": "2026-12-07T23:51:17+00:00",
      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
      "published": "2026-12-07T23:46:01+00:00",
      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "The Verge’s 2026 fitness and wellness gift guide",
      "published": "2026-12-07T22:04:32+00:00",
      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
      "published": "2026-12-07T21:27:55+00:00",
      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
      "published": "2026-12-07T21:06:34+00:00",
      "summary": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Amazon’s Echo Time is back down to its Black Friday price",
-     "published": "2026-12-07T20:22:14+00:00",
-     "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]"
     }
    ]
   }
