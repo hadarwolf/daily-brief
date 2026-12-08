@@ -19,38 +19,38 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "ap_world#0",
      "title": "A far-right party will lead a German state for the first time since the Nazi era - AP News",
-     "published": "2026-12-08T12:29:00+00:00",
+     "published": "2026-12-08T13:28:00+00:00",
      "summary": "A far-right party will lead a German state for the first time since the Nazi era AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right - AP News",
+     "published": "2026-12-08T13:06:00+00:00",
+     "summary": "What to know about the Alternative for Germany and how it broke the firewall against the far right AP News"
+    },
+    {
+     "ref": "ap_world#2",
      "title": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it - AP News",
      "published": "2026-12-08T12:05:00+00:00",
      "summary": "NYC Mayor Zohran Mamdani wants to ‘tax the rich.’ Here’s how he would do it AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "France's presidential vote may mark an end to its political center and a turning point for Europe - AP News",
      "published": "2026-12-08T11:59:00+00:00",
      "summary": "France's presidential vote may mark an end to its political center and a turning point for Europe AP News"
     },
     {
-     "ref": "ap_world#3",
-     "title": "What to know about the Alternative for Germany and how it broke the firewall against the far right - AP News",
-     "published": "2026-12-08T11:52:00+00:00",
-     "summary": "What to know about the Alternative for Germany and how it broke the firewall against the far right AP News"
-    },
-    {
      "ref": "ap_world#4",
-     "title": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype - AP News",
-     "published": "2026-12-08T11:38:00+00:00",
-     "summary": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype AP News"
+     "title": "Judge considers a request to block Trump’s Washington golf course plans - AP News",
+     "published": "2026-12-08T11:51:00+00:00",
+     "summary": "Judge considers a request to block Trump’s Washington golf course plans AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Progressives await Ocasio-Cortez’s decision after Schumer says he will retire at end of term - AP News",
-     "published": "2026-12-08T11:26:00+00:00",
-     "summary": "Progressives await Ocasio-Cortez’s decision after Schumer says he will retire at end of term AP News"
+     "title": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype - AP News",
+     "published": "2026-12-08T11:38:00+00:00",
+     "summary": "Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype AP News"
     },
     {
      "ref": "ap_world#6",
@@ -72,15 +72,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#9",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-08T10:52:43+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#10",
      "title": "A Kenyan court nullifies a $2.5bn ‘America First’ health deal - AP News",
      "published": "2026-12-08T10:42:00+00:00",
      "summary": "A Kenyan court nullifies a $2.5bn ‘America First’ health deal AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-08T10:20:46+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
      "ref": "ap_world#11",
@@ -132,39 +132,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#19",
+     "title": "Tyson Fury masks up in Cardiff, fearing flu ahead of Anthony Joshua fight - AP News",
+     "published": "2026-12-08T07:49:00+00:00",
+     "summary": "Tyson Fury masks up in Cardiff, fearing flu ahead of Anthony Joshua fight AP News"
+    },
+    {
+     "ref": "ap_world#20",
      "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case - AP News",
      "published": "2026-12-08T07:17:00+00:00",
      "summary": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News",
      "published": "2026-12-08T06:39:00+00:00",
      "summary": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "China’s trade surplus is on track for a record year as November exports soar - AP News",
      "published": "2026-12-08T06:30:00+00:00",
      "summary": "China’s trade surplus is on track for a record year as November exports soar AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Supreme Court will consider deportations of people to countries other than their own - AP News",
      "published": "2026-12-08T06:21:41+00:00",
      "summary": "Supreme Court will consider deportations of people to countries other than their own AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access - AP News",
      "published": "2026-12-08T06:18:44+00:00",
      "summary": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Carney’s Liberals expand majority in Canadian special elections but face setback from left - AP News",
-     "published": "2026-12-08T06:14:00+00:00",
-     "summary": "Carney’s Liberals expand majority in Canadian special elections but face setback from left AP News"
     }
    ]
   },
@@ -174,138 +174,144 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+     "published": "2026-12-08T13:33:28+00:00",
+     "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he would retire in 2028."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "Far right takes power in German state for first time since World War Two",
      "published": "2026-12-08T12:47:17+00:00",
      "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
      "published": "2026-12-08T12:34:08+00:00",
      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
      "published": "2026-12-08T12:18:11+00:00",
      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
      "published": "2026-12-08T11:35:44+00:00",
      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
      "published": "2026-12-08T11:15:45+00:00",
      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
      "published": "2026-12-08T10:17:17+00:00",
      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
      "published": "2026-12-08T09:21:13+00:00",
      "summary": "The court found the Kenyan government in breach of public participation and data protection rules."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
      "published": "2026-12-08T08:53:27+00:00",
      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
      "published": "2026-12-08T08:09:19+00:00",
      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Two years after Assad, optimism gives way to realism in Syria",
      "published": "2026-12-08T05:53:15+00:00",
      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "North Koreans told to use app to donate for warships",
      "published": "2026-12-08T04:19:33+00:00",
      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#12",
      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
      "published": "2026-12-08T02:51:57+00:00",
      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#13",
      "title": "Indigenous deaths in custody jump to record level in Australia",
      "published": "2026-12-08T02:28:45+00:00",
      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#14",
      "title": "Nasa publishes first images of the Universe from new space telescope",
      "published": "2026-12-07T21:42:06+00:00",
      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#15",
      "title": "Snubs and surprises from this year's Golden Globe nominations",
      "published": "2026-12-07T21:19:41+00:00",
      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#16",
      "title": "White House uses $300m in settlement funds for Trump's DC projects",
      "published": "2026-12-07T20:59:09+00:00",
      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "What we know about New York subway killing of chef Liang Jie Cai",
      "published": "2026-12-07T20:04:54+00:00",
      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#18",
      "title": "Israel is on the verge of a new government. What next?",
      "published": "2026-12-07T19:41:02+00:00",
      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#19",
      "title": "Belgian murderer swaps clothes with daughter to escape prison",
      "published": "2026-12-07T17:08:23+00:00",
      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#20",
      "title": "What do Australian teenagers think of the social media ban one year on?",
      "published": "2026-12-07T11:51:28+00:00",
      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#21",
      "title": "India wants to be a chip powerhouse. What's standing in its way?",
      "published": "2026-12-07T00:28:13+00:00",
      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
     },
     {
-     "ref": "bbc_world#21",
+     "ref": "bbc_world#22",
      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
      "published": "2026-12-06T22:51:59+00:00",
      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
     },
     {
-     "ref": "bbc_world#22",
+     "ref": "bbc_world#23",
      "title": "Watch: Destruction as tornadoes hit southern US states",
      "published": "2026-12-06T21:27:27+00:00",
      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi."
@@ -414,123 +420,123 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Reuters",
+     "published": "2026-12-08T13:26:19+00:00",
+     "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout - Reuters",
+     "published": "2026-12-08T13:14:58+00:00",
+     "summary": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack - Reuters",
+     "published": "2026-12-08T13:01:24+00:00",
+     "summary": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited - Reuters",
      "published": "2026-12-08T12:44:47+00:00",
      "summary": "Dollar near 21-month high as risk appetite stays fragile, Fed awaited Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#4",
      "title": "Singapore's DayOne joins Portugal's data centre boom with $5.4 billion project - Reuters",
      "published": "2026-12-08T12:42:01+00:00",
      "summary": "Singapore's DayOne joins Portugal's data centre boom with $5.4 billion project Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#5",
      "title": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
      "published": "2026-12-08T12:37:52+00:00",
      "summary": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#6",
      "title": "Gold steady ahead of Fed rate call, US inflation data - Reuters",
      "published": "2026-12-08T12:36:36+00:00",
      "summary": "Gold steady ahead of Fed rate call, US inflation data Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#7",
      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules - Reuters",
      "published": "2026-12-08T12:29:59+00:00",
      "summary": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#8",
      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
      "published": "2026-12-08T12:20:47+00:00",
      "summary": "AfD to lead Germany's first far-right state government since World War Two Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#9",
      "title": "Chess-Gukesh's victory overshadowed by accusations of racist comments in broadcast - Reuters",
      "published": "2026-12-08T12:19:02+00:00",
      "summary": "Chess-Gukesh's victory overshadowed by accusations of racist comments in broadcast Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#10",
      "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions - Reuters",
      "published": "2026-12-08T12:12:30+00:00",
      "summary": "Stocks bounce as tech selloff eases ahead of key central bank decisions Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#11",
      "title": "AI and cloud services are priority, with more investigations coming, EU's Ribera says - Reuters",
      "published": "2026-12-08T12:11:35+00:00",
      "summary": "AI and cloud services are priority, with more investigations coming, EU's Ribera says Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#12",
      "title": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track - Reuters",
      "published": "2026-12-08T11:59:11+00:00",
      "summary": "Kazakhstan's Freedom Holding says chip deal with Nvidia on track Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#13",
      "title": "Far-right candidate becomes premier in Germany's Saxony-Anhalt - Reuters",
      "published": "2026-12-08T11:43:05+00:00",
      "summary": "Far-right candidate becomes premier in Germany's Saxony-Anhalt Reuters"
     },
     {
-     "ref": "reuters_world#11",
-     "title": "Zelenskiy set to meet 'Trump whisperer' Stubb, seeks funding in Finland - Reuters",
-     "published": "2026-12-08T11:21:39+00:00",
-     "summary": "Zelenskiy set to meet 'Trump whisperer' Stubb, seeks funding in Finland Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "Nvidia investor sues board for damage caused by rehiring Huang - Reuters",
      "published": "2026-12-08T11:21:00+00:00",
      "summary": "Nvidia investor sues board for damage caused by rehiring Huang Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#15",
      "title": "Serbia indicts seven for smuggling Russian explosives and drones to EU - Reuters",
      "published": "2026-12-08T11:15:16+00:00",
      "summary": "Serbia indicts seven for smuggling Russian explosives and drones to EU Reuters"
     },
     {
-     "ref": "reuters_world#14",
-     "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack - Reuters",
-     "published": "2026-12-08T11:04:54+00:00",
-     "summary": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "China's Li to visit Britain in latest step towards improved ties - Reuters",
      "published": "2026-12-08T10:59:32+00:00",
      "summary": "China's Li to visit Britain in latest step towards improved ties Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training - Reuters",
      "published": "2026-12-08T10:54:54+00:00",
      "summary": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows - Reuters",
      "published": "2026-12-08T10:52:59+00:00",
      "summary": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Renault India hikes vehicle prices by up to 3.5% - Reuters",
      "published": "2026-12-08T10:51:48+00:00",
      "summary": "Renault India hikes vehicle prices by up to 3.5% Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers - Reuters",
-     "published": "2026-12-08T10:51:45+00:00",
-     "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters"
     },
     {
      "ref": "reuters_world#20",
