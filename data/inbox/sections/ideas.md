@@ -44,8 +44,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "aeon#2",
      "title": "Permission to belong",
      "published": "2026-12-07T11:00:00+00:00",
-     "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
-     "full_text_file": "essays/aeon_2.txt"
+     "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon"
     },
     {
      "ref": "aeon#3",
@@ -146,81 +145,87 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "GMU assistant professor of economics advertisement",
+     "published": "2026-12-08T13:57:47+00:00",
+     "summary": "Two tenure-track slots, here is the ad. The post GMU assistant professor of economics advertisement appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Questions that are rarely asked",
      "published": "2026-12-08T07:54:13+00:00",
      "summary": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results. Obviously you should press the button, as positive and negative utilities do not in […] The post Questions that are rarely asked appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "Classical music listening in 2026",
      "published": "2026-12-08T05:37:21+00:00",
      "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […] The post Classical music listening in 2026 appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_2.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "Monday assorted links",
      "published": "2026-12-07T16:54:21+00:00",
      "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
      "published": "2026-12-07T12:17:17+00:00",
      "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the […] The post The Economics of Trinity: Who Really Benefits from a Giant Gas",
-     "full_text_file": "essays/marginal_revolution_3.txt"
-    },
-    {
-     "ref": "marginal_revolution#4",
-     "title": "Structural Macroeconomics with AI Agents",
-     "published": "2026-12-07T12:01:05+00:00",
-     "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post S",
      "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
      "ref": "marginal_revolution#5",
+     "title": "Structural Macroeconomics with AI Agents",
+     "published": "2026-12-07T12:01:05+00:00",
+     "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing […] The post S",
+     "full_text_file": "essays/marginal_revolution_5.txt"
+    },
+    {
+     "ref": "marginal_revolution#6",
      "title": "Ideas that were surprisingly early, or late",
      "published": "2026-12-07T06:11:37+00:00",
      "summary": "Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600 BC Eratosthenos estimates the circumference of Earth with reasonable accuracy And for the surprisingly late: Double-entry bookkeeping, from the […] The post Ideas that were surprisi"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "The show so far",
      "published": "2026-12-06T22:31:10+00:00",
      "summary": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry. – The NSA is […] The post The show so far appeared first o"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "Sunday assorted links",
      "published": "2026-12-06T17:19:41+00:00",
      "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on AI […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "LaMonte Young, RIP",
      "published": "2026-12-06T12:34:05+00:00",
      "summary": "One of the truly great and original composers of his time, here is coverage from Pitchfork. The post LaMonte Young, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Tsimerman on the What Riemann Heralds",
      "published": "2026-12-06T12:11:48+00:00",
      "summary": "Fields Medalist Jacob Tsimerman: Riemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https://t.co/yGOGMsnXiK — Alex Tabarrok (@ATabarrok) December 5, 2026 The post Tsimerman on the What Riemann Heralds appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "To what extent can AI replace economists?",
      "published": "2026-12-06T07:21:36+00:00",
      "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine […] The post To what extent can AI replace economists? appea"
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#12",
      "title": "Incentives matter, installment #1637",
      "published": "2026-12-06T05:24:49+00:00",
      "summary": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases […] The post Incentives matter, installment #16"
     },
     {
-     "ref": "marginal_revolution#12",
+     "ref": "marginal_revolution#13",
      "title": "Saturday assorted links",
      "published": "2026-12-05T16:43:51+00:00",
      "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker…regional thinker!). 5. Assay, a monthly review of AI for science. 6. AI and surveillance worries. 7. […] The post Saturday assorted links appear"

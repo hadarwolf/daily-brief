@@ -63,17 +63,41 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T17:45:00Z",
-     "home": "Viking",
-     "away": "Feyenoord",
+     "home": "Villarreal",
+     "away": "Sabah FK",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T17:45:00Z",
-     "home": "Villarreal",
-     "away": "Sabah FK",
+     "home": "Viking",
+     "away": "Feyenoord",
      "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Swansea",
+     "away": "Bolton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Blackburn",
+     "away": "Norwich",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Wrexham",
+     "away": "Charlton",
+     "status": "SCHEDULED",
      "score": null
     },
     {
@@ -101,59 +125,11 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Wrexham",
-     "away": "Charlton",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Swansea",
-     "away": "Bolton",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Blackburn",
-     "away": "Norwich",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Man United",
-     "away": "RB Leipzig",
+     "home": "Roma",
+     "away": "Sporting CP",
      "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Aston Villa",
-     "away": "PSG",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "West Ham",
-     "away": "Middlesbrough",
-     "status": "SCHEDULED",
      "score": null
     },
     {
@@ -191,9 +167,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Roma",
-     "away": "Sporting CP",
+     "home": "Man United",
+     "away": "RB Leipzig",
      "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Aston Villa",
+     "away": "PSG",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "status": "SCHEDULED",
      "score": null
     }
    ],
@@ -766,153 +766,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "\"The Second Half Of The Year Was Very Difficult For Me” Lionel Messi Opens Up After Tragic Year - Sportscape Magazine",
+     "published": "2026-12-08T13:54:31+00:00",
+     "summary": "\"The Second Half Of The Year Was Very Difficult For Me” Lionel Messi Opens Up After Tragic Year Sportscape Magazine"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
+     "title": "Lionel Messi admits he is facing a harsh reality. - Vietnam.vn",
+     "published": "2026-12-08T13:39:19+00:00",
+     "summary": "Lionel Messi admits he is facing a harsh reality. Vietnam.vn"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
+     "title": "Lionel Messi reflects on retirement: ‘I want to take a break’ - Yahoo Sports",
+     "published": "2026-12-08T13:38:52+00:00",
+     "summary": "Lionel Messi reflects on retirement: ‘I want to take a break’ Yahoo Sports"
+    },
+    {
+     "ref": "gnews_inter_miami#3",
      "title": "Lionel Messi Inter Miami Future: Star To Decide Year By Year Beyond 2028 - theopenpress.in",
      "published": "2026-12-08T13:26:14+00:00",
      "summary": "Lionel Messi Inter Miami Future: Star To Decide Year By Year Beyond 2028 theopenpress.in"
     },
     {
-     "ref": "gnews_inter_miami#1",
-     "title": "Messi Confirms Inter Miami Commitment for 2027 MLS Season - bsinews.id",
-     "published": "2026-12-08T13:08:45+00:00",
-     "summary": "Messi Confirms Inter Miami Commitment for 2027 MLS Season bsinews.id"
-    },
-    {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#4",
      "title": "Messi considering future 'year by year' after Argentina retirement - beIN SPORTS",
      "published": "2026-12-08T12:52:57+00:00",
      "summary": "Messi considering future 'year by year' after Argentina retirement beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi makes honest admission about his future in football - The Independent",
      "published": "2026-12-08T12:52:00+00:00",
      "summary": "Lionel Messi makes honest admission about his future in football The Independent"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#6",
+     "title": "Lionel Messi admits he has struggled for motivation as he considers future - The Independent",
+     "published": "2026-12-08T12:41:00+00:00",
+     "summary": "Lionel Messi admits he has struggled for motivation as he considers future The Independent"
+    },
+    {
+     "ref": "gnews_inter_miami#7",
      "title": "In talking about grief and his search for ‘joy’, Lionel Messi has revealed a side we never see - The New York Times",
      "published": "2026-12-08T12:37:48+00:00",
      "summary": "In talking about grief and his search for ‘joy’, Lionel Messi has revealed a side we never see The New York Times"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#8",
      "title": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS - Capital Gazette",
      "published": "2026-12-08T12:32:01+00:00",
      "summary": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS Capital Gazette"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#9",
      "title": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS - Baltimore Sun",
      "published": "2026-12-08T12:31:41+00:00",
      "summary": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS Baltimore Sun"
     },
     {
-     "ref": "gnews_inter_miami#7",
-     "title": "Lionel Messi admits he has struggled for motivation as he considers future - The Independent",
-     "published": "2026-12-08T12:17:00+00:00",
-     "summary": "Lionel Messi admits he has struggled for motivation as he considers future The Independent"
+     "ref": "gnews_inter_miami#10",
+     "title": "Messi Says he Must Take Future 'Year by Year' as he Seeks to Rediscover Joy - ASHARQ AL-AWSAT English",
+     "published": "2026-12-08T12:15:53+00:00",
+     "summary": "Messi Says he Must Take Future 'Year by Year' as he Seeks to Rediscover Joy ASHARQ AL-AWSAT English"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi admits taking career 'year by year' and admits struggling to enjoy football - LBC",
      "published": "2026-12-08T12:15:29+00:00",
      "summary": "Lionel Messi admits taking career 'year by year' and admits struggling to enjoy football LBC"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#12",
+     "title": "Messi struggled to find ‘joy’ on pitch in difficult end to Miami season - Dafanews India",
+     "published": "2026-12-08T12:01:04+00:00",
+     "summary": "Messi struggled to find ‘joy’ on pitch in difficult end to Miami season Dafanews India"
+    },
+    {
+     "ref": "gnews_inter_miami#13",
      "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027 - The Guardian",
      "published": "2026-12-08T11:50:00+00:00",
      "summary": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027 The Guardian"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#14",
      "title": "Lionel Messi Says He’ll Decide Retirement ‘Year by Year’ After ‘Six Very Difficult Months’: 14 outlets compared - NewsCord",
      "published": "2026-12-08T11:25:58+00:00",
      "summary": "Lionel Messi Says He’ll Decide Retirement ‘Year by Year’ After ‘Six Very Difficult Months’: 14 outlets compared NewsCord"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#15",
      "title": "\"I Struggled to Find That Joy\": Lionel Messi Opens Up on Grief, Burnout, and His Future at Inter Miami - 365Scores",
      "published": "2026-12-08T11:19:06+00:00",
      "summary": "\"I Struggled to Find That Joy\": Lionel Messi Opens Up on Grief, Burnout, and His Future at Inter Miami 365Scores"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#16",
      "title": "Lionel Messi confirms Inter Miami future amid retirement uncertainty - Khel Now",
      "published": "2026-12-08T11:10:00+00:00",
      "summary": "Lionel Messi confirms Inter Miami future amid retirement uncertainty Khel Now"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi responds when asked if he could stay at Inter Miami beyond his current contract - HITC",
      "published": "2026-12-08T11:03:00+00:00",
      "summary": "Lionel Messi responds when asked if he could stay at Inter Miami beyond his current contract HITC"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#18",
      "title": "Messi reaffirms Inter Miami commitment, weighs football future - سانا",
      "published": "2026-12-08T10:52:51+00:00",
      "summary": "Messi reaffirms Inter Miami commitment, weighs football future سانا"
     },
     {
-     "ref": "gnews_inter_miami#15",
-     "title": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" - La Gazzetta dello Sport",
-     "published": "2026-12-08T10:52:45+00:00",
-     "summary": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" La Gazzetta dello Sport"
-    },
-    {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#19",
      "title": "Lionel Messi confirms he will stay at Inter Miami for shortened 14-match MLS season - 懂球帝",
      "published": "2026-12-08T10:50:00+00:00",
      "summary": "Lionel Messi confirms he will stay at Inter Miami for shortened 14-match MLS season 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#20",
+     "title": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" - La Gazzetta dello Sport",
+     "published": "2026-12-08T10:49:21+00:00",
+     "summary": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" La Gazzetta dello Sport"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
      "title": "Messi to consider football future ‘year by year’ after difficult period - Al Jazeera",
      "published": "2026-12-08T10:37:30+00:00",
      "summary": "Messi to consider football future ‘year by year’ after difficult period Al Jazeera"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#22",
      "title": "Messi says he could not find joy or full fitness after father Jorge's death - 懂球帝",
      "published": "2026-12-08T10:36:00+00:00",
      "summary": "Messi says he could not find joy or full fitness after father Jorge's death 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#23",
      "title": "Messi: 'Very hard to find happiness' on pitch after death of father - TNT Sports",
      "published": "2026-12-08T10:26:00+00:00",
      "summary": "Messi: 'Very hard to find happiness' on pitch after death of father TNT Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#24",
      "title": "I Lost Joy For Football After Father’s Death — Messi - OsunDefender",
      "published": "2026-12-08T10:22:04+00:00",
      "summary": "I Lost Joy For Football After Father’s Death — Messi OsunDefender"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "Messi says he could not focus on football after father Jorge's death, needs a break - 懂球帝",
-     "published": "2026-12-08T10:20:00+00:00",
-     "summary": "Messi says he could not focus on football after father Jorge's death, needs a break 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "Messi on retirement: taking career year by year after difficult 2026 season - 懂球帝",
-     "published": "2026-12-08T10:05:00+00:00",
-     "summary": "Messi on retirement: taking career year by year after difficult 2026 season 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Messi says he plans career year by year, confirms 2027 short-season decision - 懂球帝",
-     "published": "2026-12-08T09:49:00+00:00",
-     "summary": "Messi says he plans career year by year, confirms 2027 short-season decision 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Lionel Messi Says Football Was No Longer Joyful After Father's Death - 조선일보",
-     "published": "2026-12-08T09:48:40+00:00",
-     "summary": "Lionel Messi Says Football Was No Longer Joyful After Father's Death 조선일보"
     }
    ]
   },
@@ -922,9 +922,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
-     "title": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic - roundtable.io",
-     "published": "2026-12-08T13:13:57+00:00",
-     "summary": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic roundtable.io"
+     "title": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic - Yahoo Sports",
+     "published": "2026-12-08T13:00:35+00:00",
+     "summary": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic Yahoo Sports"
     },
     {
      "ref": "gnews_israeli_nba#1",
@@ -934,141 +934,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#2",
+     "title": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss - 懂球帝",
+     "published": "2026-12-08T08:34:00+00:00",
+     "summary": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#3",
      "title": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' - OregonLive.com",
      "published": "2026-12-08T02:52:00+00:00",
      "summary": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard - BasketNews.com",
      "published": "2026-12-08T01:53:36+00:00",
      "summary": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard - Larry Brown Sports",
      "published": "2026-12-08T01:09:32+00:00",
      "summary": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard Larry Brown Sports"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' - HoopsHype",
      "published": "2026-12-08T00:43:00+00:00",
      "summary": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard - Heavy.com",
      "published": "2026-12-07T23:02:45+00:00",
      "summary": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers - NBA.com",
      "published": "2026-12-07T21:43:55+00:00",
      "summary": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Israel’s First NBA All-Star: Can Avdija Repeat? - The Times of Israel",
      "published": "2026-12-07T16:40:00+00:00",
      "summary": "Israel’s First NBA All-Star: Can Avdija Repeat? The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball - FantasyPros",
      "published": "2026-12-07T06:56:59+00:00",
      "summary": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball - FantasyPros",
      "published": "2026-12-07T01:55:04+00:00",
      "summary": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis - 懂球帝",
      "published": "2026-12-06T18:02:00+00:00",
      "summary": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench - ClutchPoints",
      "published": "2026-12-06T16:12:18+00:00",
      "summary": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench ClutchPoints"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss - CBS Sports",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija News: Drops 23 in Saturday's loss - RotoWire",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Deni Avdija News: Drops 23 in Saturday's loss RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense - The Jerusalem Post",
      "published": "2026-12-06T14:42:30+00:00",
      "summary": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - NewsBreak: Local News & Alerts",
      "published": "2026-12-06T13:41:45+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - FantasyPros",
      "published": "2026-12-06T13:29:55+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange - AOL.com",
      "published": "2026-12-06T13:07:50+00:00",
      "summary": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange AOL.com"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Avdija, Lillard Argue as Portland Exits NBA Cup - JFeed",
      "published": "2026-12-06T11:44:06+00:00",
      "summary": "Avdija, Lillard Argue as Portland Exits NBA Cup JFeed"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "NBA star Jerami Grant arrives at game wearing keffiyeh, 'save Gaza' bracelet - The Jerusalem Post",
      "published": "2026-12-06T11:36:47+00:00",
      "summary": "NBA star Jerami Grant arrives at game wearing keffiyeh, 'save Gaza' bracelet The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija clashes with Damian Lillard as Portland exit NBA Cup to Grizzlies - 懂球帝",
      "published": "2026-12-06T10:19:00+00:00",
      "summary": "Deni Avdija clashes with Damian Lillard as Portland exit NBA Cup to Grizzlies 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija clashes with Damian Lillard as Portland exits NBA Cup: ‘Can he lead a title contender?’ - Ynetnews",
      "published": "2026-12-06T08:58:46+00:00",
      "summary": "Deni Avdija clashes with Damian Lillard as Portland exits NBA Cup: ‘Can he lead a title contender?’ Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "'Make Those Damn Free Throws': Damian Lillard's Intense Exchange With Deni Avdija Catches Attention In Blazers Loss - NDTV Sports",
      "published": "2026-12-06T08:55:16+00:00",
      "summary": "'Make Those Damn Free Throws': Damian Lillard's Intense Exchange With Deni Avdija Catches Attention In Blazers Loss NDTV Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Deni Avdija gets the and-1 to fall - ESPN",
-     "published": "2026-12-06T08:31:54+00:00",
-     "summary": "Deni Avdija gets the and-1 to fall ESPN"
     }
    ]
   }
