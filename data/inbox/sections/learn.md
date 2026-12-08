@@ -24,118 +24,153 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2015,
-   "text": "The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
+   "year": 2024,
+   "text": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.",
    "context": [
-    "The Japan Aerospace Exploration Agency (JAXA) is the operator of the Japanese space program and Japan's national aeronautics research agency. It was formed in 2003 through the merger of the Institute of Space and Astronautical Science, the National Aerospace Laboratory of Japan, and the National Space Development Agency of Japan."
+    "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring. The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups, and the civilian uprising descending into a civil war. The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024. Many sources regard this as the end of the civil war even though clashes have continued into 2026."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2014,
-   "text": "The annual furry convention Midwest FurFest was targeted in an unsolved chlorine gas attack.",
+   "year": 2013,
+   "text": "After a fatal bus accident in the Little India subzone of Singapore, angry mobs of workers attacked the bus involved and emergency vehicles, the first riot in the country in over 40 years.",
    "context": [
-    "A furry convention is a formal gathering of members of the furry fandom – people who are interested in the concept of fictional non-human animal characters with human characteristics. These conventions provide a place for fans to meet, exchange ideas, transact business and engage in entertainment and recreation centered on this concept. Originating in California during the mid-1980s, as of 2016 there are over 50 furry conventions worldwide each year."
+    "Little India is an ethnic enclave in Singapore located east of the Singapore River, across from Chinatown, and north of Kampong Glam. Little India is commonly known as Tekka among the Indian Singaporean community. The precinct is notable for its markets, including the Tekka Market, and the festivals it hosts throughout the year, such as Deepavali and Thaipusam."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2011,
-   "text": "Iraq War: The last American base in the Al Anbar Governorate was transferred to the Iraqi government, ending the Anbar campaign against insurgents.",
+   "year": 2013,
+   "text": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
    "context": [
-    "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency."
+    "Metallica is an American heavy metal band. It was formed in Los Angeles in 1981 by vocalist/guitarist James Hetfield and drummer Lars Ulrich, and has been based in San Francisco for most of its career. The band's fast tempos, instrumentals, progressive song structures and aggressive musicianship made them one of the founding \"big four\" bands of thrash metal, alongside Megadeth, Anthrax and Slayer. Metallica's current lineup comprises founding members and primary songwriters Hetfield and Ulrich, longtime lead guitarist Kirk Hammett and bassist Robert Trujillo. Former members of the band are bassists Ron McGovney, Cliff Burton and Jason Newsted, as well as guitarist Dave Mustaine, who formed Megadeth after being fired from Metallica in 1983."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1995,
-   "text": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+   "year": 2010,
+   "text": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
    "context": [
-    "Galileo was an American robotic space probe that studied the planet Jupiter and its moons, as well as the asteroids Gaspra and Ida. Named after the Italian astronomer Galileo Galilei, it consisted of an orbiter and an entry probe. It was delivered into Earth orbit on October 18, 1989, by Space Shuttle Atlantis, during STS-34. Galileo arrived at Jupiter on December 7, 1995, after gravitational assist flybys of Venus and Earth, and became the first spacecraft to orbit an outer planet."
+    "IKAROS is a Japan Aerospace Exploration Agency (JAXA) experimental spacecraft. The spacecraft was launched on 20 May 2010, aboard an H-IIA rocket, together with the Akatsuki probe and four other small spacecraft. IKAROS is the first spacecraft to successfully demonstrate solar sail technology in interplanetary space. The craft's name is an allusion to the legendary Icarus, who flew close to the Sun on wings made of bird-feathers and wax."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1988,
-   "text": "A magnitude-6.8 earthquake struck the Spitak region of Armenia, killing at least 25,000 people.",
+   "year": 2009,
+   "text": "Bombings in Baghdad carried out by the Islamic State of Iraq killed at least 127 people and injured at least 448 others.",
    "context": [
-    "An earthquake occurred in northern Armenia on 7 December 1988, at 11:41 local time with a surface-wave magnitude of 6.8 and a maximum MSK intensity of X (Devastating). The region is vulnerable to large and destructive earthquakes and is part of a larger active seismic belt that stretches from the Alps to the Himalayas. Activity in the area is associated with tectonic plate boundary interaction and the source of the event was slip on a thrust fault just to the north of Spitak. The complex incident ruptured multiple faults, with a strike-slip event occurring shortly after the initiation of the mainshock. Between 25,000 and 50,000 people were killed and up to 130,000 were injured."
+    "The December 2009 Baghdad bombings were attacks in Baghdad, Iraq, which resulted in the deaths of at least 127 people and injuries to at least 448 more. The attacks have been condemned internationally as acts of terrorism. Opposition parties within Iraqi politics have suggested that the attacks were aided by corruption within the Iraqi security forces and that the Iraqi Prime Minister, Nouri al-Maliki, was incompetent in managing the incident."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1975,
-   "text": "The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism.",
+   "year": 2004,
+   "text": "Guitarist Dimebag Darrell was shot and killed while performing on stage with his band Damageplan in a nightclub in Columbus, Ohio, U.S.",
    "context": [
-    "The Indonesian occupation of East Timor began in December 1975 and lasted until October 1999. After centuries of Portuguese colonial rule in East Timor, the 1974 Carnation Revolution in Portugal led to the decolonisation of its former colonies, creating instability in East Timor and leaving its future uncertain. After a small-scale civil war, the pro-independence Fretilin declared victory in the capital city of Dili and declared an independent East Timor on 28 November 1975."
+    "Darrell Lance Abbott, known professionally as Dimebag Darrell, was an American musician. He was the guitarist of the heavy metal bands Pantera and Damageplan, both of which he co-founded with his brother Vinnie Paul. He is considered one of the greatest heavy metal guitarists of all time."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1972,
-   "text": "Construction workers found the remains of Martin Bormann near Lehrter Station in Berlin, ending a decades-long search after his conviction in absentia at the Nuremberg trials.",
+   "year": 1998,
+   "text": "The Australian Cricket Board's cover-up of Shane Warne and Mark Waugh's involvement with bookmakers was revealed.",
    "context": [
-    "Martin Ludwig Bormann was a German Nazi Party official, head of the Nazi Party Chancellery, and private secretary to Adolf Hitler. Bormann gained immense power by using his position as Hitler's private secretary to control the flow of information and access to Hitler. He used his position to create an extensive bureaucracy and involve himself as much as possible in decision-making."
+    "Cricket Australia  (CA) is a company which operates some professional and amateur cricket competitions and teams in Australia. It had its origins in the 'Australian Board of Control for International Cricket', formed in 1905. The company was incorporated in 1982, with members' liability limited by guarantee."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1943,
-   "text": "Article 5 of the Constitution of Lebanon was adopted, establishing the design of the flag of Lebanon.",
+   "year": 1991,
+   "text": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
    "context": [
-    "The Constitution of Lebanon was adopted on 23 May 1926. Initiated during the French Mandate, it established a governance model based on confessionalism to accommodate Lebanon's religious communities."
+    "The Agreement on the creation of the Commonwealth of Independent States (officially), or unofficially the Minsk Agreement and best known as the Belovezha Accords, is the agreement declaring that the Soviet Union (USSR) had effectively ceased to exist and establishing the Commonwealth of Independent States (CIS) in its place as an organization created by the same Union Republics. The documentation was signed at the state dacha near Viskuli in Belovezhskaya Pushcha, Belarus on 8 December 1991, by leaders of three of the four republics which had signed the 1922 Treaty on the Creation of the USSR:Belarusian Parliament chairman Stanislav Shushkevich and Prime Minister of Belarus Vyacheslav Kebich\nRussian president Boris Yeltsin and First Deputy Prime Minister of the RSFSR/Russian Federation Gennady Burbulis\nUkrainian president Leonid Kravchuk and Ukrainian prime minister Vitold Fokin"
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1942,
-   "text": "Second World War: A small unit of Royal Marines launched Operation Frankton, in which they damaged six ships in the port of Bordeaux in German-occupied France.",
+   "year": 1987,
+   "text": "Arab–Israeli conflict: An Israeli army tank transporter killed four Palestinian refugees and injured seven others during a traffic accident at the Erez Crossing on the Israel–Gaza Strip border, sparking the First Intifada.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
+    "Since the declaration of Israel's establishment in 1948, conflict has existed between Israel and the surrounding Arab countries, rooted in the Israeli–Palestinian conflict. Zionists viewed the region of Palestine as the Jewish ancestral homeland and sought to establish a Jewish state or homeland there through colonization, while Arabs generally opposed Zionism, envisioning Palestine as Arab Palestinian land and an essential part of the Arab world."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1936,
-   "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
+   "year": 1987,
+   "text": "A man shot and killed eight people at the Australia Post building in Melbourne, before jumping to his death.",
    "context": [
-    "Cricket is a bat-and-ball game that is played between two teams of eleven players on a field, at the centre of which is a 22-yard pitch with a wicket at each end, each comprising two bails balanced on three stumps. Two players from the batting team, the striker and nonstriker, stand in front of either wicket holding bats, while one player from the fielding team, the bowler, bowls the ball toward the striker's wicket from the opposite end of the pitch. The striker's goal is to hit the bowled ball with the bat and then switch places with the nonstriker, with the batting team scoring one run for each of these swaps. Runs are also scored when the ball reaches the boundary of the field or when the ball is bowled illegally."
+    "The Queen Street massacre was a mass shooting that occurred on 8 December 1987 at Australia Post offices on 191 Queen Street in Melbourne, Victoria, when 22-year-old Frank Vitkovic, a former tennis player and law school withdrawee, entered the building on the pretext of visiting a friend, and opened fire on office workers at random with an illegally modified M1 carbine, killing eight and injuring five. After being disarmed, he crawled from an 11th-floor window and died on impact."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1862,
-   "text": "American Civil War: The Battle of Prairie Grove ended a Confederate attempt to regain control of northwestern Arkansas.",
+   "year": 1980,
+   "text": "English musician John Lennon  was murdered at the entrance of the Dakota, where he resided in New York City.",
    "context": [
-    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
+    "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1837,
-   "text": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
+   "year": 1963,
+   "text": "Pan Am Flight 214 was struck by lightning while in a holding pattern and crashed near Elkton, Maryland, U.S. killing all 81 people on board.",
    "context": [
-    "William Lyon Mackenzie was a Scottish-born Canadian-American journalist and politician. He founded newspapers critical of the Family Compact, a term used to identify the establishment of Upper Canada. He represented York County in the Legislative Assembly of Upper Canada and aligned with Reformers. He led the rebels in the Upper Canada Rebellion; after its defeat, he unsuccessfully rallied American support for an invasion of Upper Canada as part of the Patriot War. Although popular for criticising government officials, he failed to implement most of his policy objectives. He is one of the most recognizable Reformers of the early 19th century."
+    "Pan Am Flight 214 was a scheduled flight of Pan American World Airways from San Juan, Puerto Rico, to Baltimore, and then to Philadelphia in the United States. On December 8, 1963, while flying from Baltimore to Philadelphia, the Boeing 707 crashed near Elkton, Maryland. All 81 passengers and crew on the plane were killed. The crash was Pan Am's first fatal accident with the 707, which it had introduced to its fleet five years earlier."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 574,
-   "text": "Suffering from mental illness, Eastern Roman emperor Justin II had his general Tiberius proclaimed Caesar, adopting him as his own son.",
+   "year": 1941,
+   "text": "The Holocaust: The Chełmno extermination camp in occupied Poland, the first such Nazi camp to kill Jews, began operations.",
    "context": [
-    "Justin II was Eastern Roman emperor from 565 until 578. He was the nephew of Justinian I and the husband of Sophia, the niece of Justinian's wife Theodora."
+    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": -43,
-   "text": "Cicero (bust pictured), widely considered one of ancient Rome's greatest orators and prose stylists, was killed after having been proscribed as an enemy of the state.",
+   "year": 1880,
+   "text": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
    "context": [
-    "Marcus Tullius Cicero was a Roman statesman, lawyer, scholar, philosopher, orator, and writer who tried to uphold optimate principles during the political crises of the Roman Republic that led to the establishment of the Roman Empire. The extensive writings of Cicero include treatises on rhetoric, philosophy, and politics. He is considered one of Rome's greatest orators and prose stylists and the innovator of what became known as \"Ciceronian rhetoric\". Cicero was educated in Rome and in Greece. He came from a wealthy municipal family of the Roman equestrian order, and served as consul in 63 BC."
+    "Boers are the descendants of the proto Afrikaans-speaking Free Burghers of the eastern Cape frontier in Southern Africa during the 17th, 18th, and 19th centuries. From 1652 to 1795, the Dutch East India Company controlled the Dutch Cape Colony, which the United Kingdom incorporated into the British Empire in 1806. The name of the group is derived from Trekbœr then later \"boer\", which means \"farmer\" in Dutch and Afrikaans."
+   ]
+  },
+  {
+   "ref": "wikipedia#14",
+   "year": 1854,
+   "text": "Pope Pius IX promulgated the apostolic constitution Ineffabilis Deus, proclaiming the dogmatic definition of the Immaculate Conception, which holds that the Virgin Mary was conceived free of original sin.",
+   "context": [
+    "Pope Pius IX was head of the Catholic Church from 16 June 1846 until his death in February 1878."
+   ]
+  },
+  {
+   "ref": "wikipedia#15",
+   "year": 1777,
+   "text": "American Revolutionary War: British commander-in-chief Sir William Howe withdrew his troops from the Battle of White Marsh to Philadelphia.",
+   "context": [
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1660,
+   "text": "Margaret Hughes (pictured) appeared professionally on the English stage; she is thought to have been the first woman to do so.",
+   "context": [
+    "Margaret Hughes, also Peg Hughes or Margaret Hewes, was an English actress who is often credited as the first professional actress on the English stage, as a result of her appearance on 8 December 1660. \nHughes was the mistress of the Royalist English Civil War general Prince Rupert of the Rhine."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1504,
+   "text": "Ahmad ibn Abi Jum'ah wrote the Oran fatwa, arguing for the relaxation of Islamic law for forcibly converted Muslims in Spain.",
+   "context": [
+    "Abu al-Abbas Ahmad ibn Abi Jum'ah al-Maghrawi al-Wahrani was an Algerian Maliki scholar of Islamic law, active in North Africa from the end of the fifteenth century until his death. He was identified as the author of the 1504 fatwa commonly named the Oran fatwa, instructing the Muslims in Spain about how to secretly practice Islam, and granting comprehensive dispensations for them to publicly conform to Christianity and performing acts normally forbidden in Islam when necessary to survive. Because of his authorship of the fatwa he is often referred to as \"the Mufti of Oran\", although he likely issued the fatwa in Fez, not in Oran and he did not have any official capacity in either city."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Net revenue retention (NRR) (שימור הכנסות נטו)",
+  "Race to the bottom (מירוץ לתחתית)",
+  "Skin in the game (עור במשחק)",
   "Crowding out (דחיקה)",
   "Soft-circle a round (לגייס סבב באופן לא מחייב)",
   "Throw spaghetti at the wall (לזרוק ספגטי על הקיר)",
@@ -222,10 +257,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Catching a falling knife (לתפוס סכין נופל)",
   "Run rate (קצב שנתי)",
   "Golden handcuffs (אזיקי זהב)",
-  "The elephant in the room (הפיל בחדר)",
-  "Creative destruction (הרס יצירתי)",
-  "Ballpark figure (הערכה גסה)",
-  "In the weeds (שקוע בפרטים הקטנים)"
+  "The elephant in the room (הפיל בחדר)"
  ]
 }
 </input>
