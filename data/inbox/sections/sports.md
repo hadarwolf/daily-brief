@@ -63,40 +63,24 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T17:45:00Z",
-     "home": "Villarreal",
-     "away": "Sabah FK",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T17:45:00Z",
      "home": "Viking",
      "away": "Feyenoord",
      "status": "TIMED",
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Swansea",
-     "away": "Bolton",
-     "status": "SCHEDULED",
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T17:45:00Z",
+     "home": "Villarreal",
+     "away": "Sabah FK",
+     "status": "TIMED",
      "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Blackburn",
-     "away": "Norwich",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Wrexham",
-     "away": "Charlton",
+     "home": "West Brom",
+     "away": "Cardiff",
      "status": "SCHEDULED",
      "score": null
     },
@@ -119,48 +103,32 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "West Brom",
-     "away": "Cardiff",
+     "home": "Wrexham",
+     "away": "Charlton",
      "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Bayern",
-     "away": "Slavia Praha",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Roma",
-     "away": "Sporting CP",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Barça",
-     "away": "Man City",
-     "status": "TIMED",
      "score": null
     },
     {
      "competition": "Championship",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Birmingham",
-     "away": "Watford",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Swansea",
+     "away": "Bolton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Blackburn",
+     "away": "Norwich",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "PAE AEK",
-     "away": "Galatasaray",
+     "home": "Aston Villa",
+     "away": "PSG",
      "status": "TIMED",
      "score": null
     },
@@ -189,10 +157,42 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Birmingham",
+     "away": "Watford",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Aston Villa",
-     "away": "PSG",
+     "home": "PAE AEK",
+     "away": "Galatasaray",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Bayern",
+     "away": "Slavia Praha",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Roma",
+     "away": "Sporting CP",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Barça",
+     "away": "Man City",
      "status": "TIMED",
      "score": null
     }
@@ -539,8 +539,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "New Orleans Pelicans",
     "away": "Golden State Warriors",
-    "score": "116-116",
-    "status": "4th Qtr"
+    "score": "119-120",
+    "status": "Final"
    }
   ],
   "games_today": [
@@ -610,153 +610,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Football's hidden climate costs - could clubs go out of business?",
+     "published": "2026-12-08T12:54:30+00:00",
+     "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "When is the Women's World Cup draw and how does it work?",
+     "published": "2026-12-08T11:33:47+00:00",
+     "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
+    },
+    {
+     "ref": "bbc_football#2",
+     "title": "When is the Women's World Cup draw and how does it work?",
+     "published": "2026-12-08T11:33:47+00:00",
+     "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
+    },
+    {
+     "ref": "bbc_football#3",
+     "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+     "published": "2026-12-08T11:01:45+00:00",
+     "summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club."
+    },
+    {
+     "ref": "bbc_football#4",
+     "title": "Northampton name ex-York boss Maynard as manager",
+     "published": "2026-12-08T10:48:43+00:00",
+     "summary": "Northampton Town appoint former York City boss Stuart Maynard as their new manager."
+    },
+    {
+     "ref": "bbc_football#5",
+     "title": "How to follow the Champions League on the BBC",
+     "published": "2026-12-08T09:51:36+00:00",
+     "summary": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC."
+    },
+    {
+     "ref": "bbc_football#6",
+     "title": "Watch: Rangers go top by beating Hibs amid controversy",
+     "published": "2026-12-08T09:04:50+00:00",
+     "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian."
+    },
+    {
+     "ref": "bbc_football#7",
+     "title": "Watch: Rangers go top by beating Hibs amid controversy",
+     "published": "2026-12-08T09:04:50+00:00",
+     "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian."
+    },
+    {
+     "ref": "bbc_football#8",
+     "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+     "published": "2026-12-08T08:59:42+00:00",
+     "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level."
+    },
+    {
+     "ref": "bbc_football#9",
+     "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+     "published": "2026-12-08T08:46:12+00:00",
+     "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success."
+    },
+    {
+     "ref": "bbc_football#10",
+     "title": "Speed merchant Mbaye only getting started at Villa",
+     "published": "2026-12-08T08:22:28+00:00",
+     "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?"
+    },
+    {
+     "ref": "bbc_football#11",
+     "title": "Arsenal midfielder Rice commits to new long-term contract",
+     "published": "2026-12-08T08:11:06+00:00",
+     "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031."
+    },
+    {
+     "ref": "bbc_football#12",
+     "title": "Listen: Rangers win, Hibs rage while Scotland have mountain to climb",
+     "published": "2026-12-08T08:00:00+00:00",
+     "summary": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes."
+    },
+    {
+     "ref": "bbc_football#13",
+     "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
+     "published": "2026-12-08T07:23:40+00:00",
+     "summary": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe."
+    },
+    {
+     "ref": "bbc_football#14",
+     "title": "Messi considering future 'year by year'",
+     "published": "2026-12-08T07:22:25+00:00",
+     "summary": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\"."
+    },
+    {
+     "ref": "bbc_football#15",
+     "title": "Pochettino's attacking tactics need time but early signs impressive",
+     "published": "2026-12-08T06:50:32+00:00",
+     "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?"
+    },
+    {
+     "ref": "bbc_football#16",
+     "title": "Who am I? Plus today's other quizzes",
+     "published": "2026-12-08T06:35:17+00:00",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    },
+    {
+     "ref": "bbc_football#17",
+     "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+     "published": "2026-12-08T06:21:47+00:00",
+     "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!"
+    },
+    {
+     "ref": "bbc_football#18",
      "title": "The best goals from round two of the FA Cup",
      "published": "2026-12-07T23:59:39+00:00",
      "summary": "Watch the best goals from round two of the FA Cup."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#19",
      "title": "VAR dominates narrative in cup final dress rehearsal",
      "published": "2026-12-07T23:37:34+00:00",
      "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#20",
      "title": "VAR dominates narrative in cup final dress rehearsal",
      "published": "2026-12-07T23:37:34+00:00",
      "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#21",
      "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
      "published": "2026-12-07T23:21:30+00:00",
      "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#22",
      "title": "Somali ref denied World Cup duty is given Conference League game",
      "published": "2026-12-07T23:04:37+00:00",
      "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football."
     },
     {
-     "ref": "bbc_football#5",
-     "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
-     "published": "2026-12-07T22:47:03+00:00",
-     "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle."
-    },
-    {
-     "ref": "bbc_football#6",
-     "title": "Podcast: Rangers back on top after dramatic night at Hibs",
-     "published": "2026-12-07T22:43:00+00:00",
-     "summary": "Rangers beat Hibs in an action packed night of Scottish Premiership football."
-    },
-    {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#23",
      "title": "Football Daily",
      "published": "2026-12-07T21:20:00+00:00",
      "summary": "Joe Hart, Andros Townsend, Rory Smith & Alistair Bruce Ball reflect on the weekend."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#24",
      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
      "published": "2026-12-07T21:16:15+00:00",
      "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
-    },
-    {
-     "ref": "bbc_football#9",
-     "title": "Birmingham keeper Beadle to serve extra suspension",
-     "published": "2026-12-07T19:57:34+00:00",
-     "summary": "Birmingham City goalkeeper James Beadle is to serve an extra game's ban for dissent after his red card against Bolton."
-    },
-    {
-     "ref": "bbc_football#10",
-     "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-     "published": "2026-12-07T19:31:34+00:00",
-     "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties."
-    },
-    {
-     "ref": "bbc_football#11",
-     "title": "The unexpected and surprising details in the 958-page Man City document",
-     "published": "2026-12-07T18:37:10+00:00",
-     "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
-    },
-    {
-     "ref": "bbc_football#12",
-     "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-     "published": "2026-12-07T18:23:54+00:00",
-     "summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach."
-    },
-    {
-     "ref": "bbc_football#13",
-     "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-     "published": "2026-12-07T18:23:54+00:00",
-     "summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach."
-    },
-    {
-     "ref": "bbc_football#14",
-     "title": "BBC Women's Football Weekly",
-     "published": "2026-12-07T18:22:00+00:00",
-     "summary": "What changes are we seeing in the Lionesses squad as the 2027 World Cup approaches?"
-    },
-    {
-     "ref": "bbc_football#15",
-     "title": "BBC Women's Football Weekly",
-     "published": "2026-12-07T18:22:00+00:00",
-     "summary": "What changes are we seeing in the Lionesses squad as the 2027 World Cup approaches?"
-    },
-    {
-     "ref": "bbc_football#16",
-     "title": "Sheff Utd win appeal against Tanganga red card",
-     "published": "2026-12-07T17:31:57+00:00",
-     "summary": "Sheffield United successfully appeal against the red card shown to defender Japhet Tanganga in Friday's draw with West Ham."
-    },
-    {
-     "ref": "bbc_football#17",
-     "title": "Former South Africa footballer found murdered in Johannesburg",
-     "published": "2026-12-07T17:16:57+00:00",
-     "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him."
-    },
-    {
-     "ref": "bbc_football#18",
-     "title": "Norwich boss Clement to take medical leave from club",
-     "published": "2026-12-07T16:34:55+00:00",
-     "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "Wales memories led Coleman to shock Lithuania role",
-     "published": "2026-12-07T16:02:00+00:00",
-     "summary": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management."
-    },
-    {
-     "ref": "bbc_football#20",
-     "title": "Pochettino criticises Premier League over Yoro injury",
-     "published": "2026-12-07T15:56:57+00:00",
-     "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
-    },
-    {
-     "ref": "bbc_football#21",
-     "title": "Tiverton Town seek funding as fears for future grow",
-     "published": "2026-12-07T15:15:18+00:00",
-     "summary": "Two-time FA Vase winners Tiverton Town could go out of business unless they can raise £40,000 to keep going until the end of the season."
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "Maresca 'did not speak' about charges when joining Man City",
-     "published": "2026-12-07T15:07:05+00:00",
-     "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "England to host Nations League finals if Three Lions beat Norway",
-     "published": "2026-12-07T14:26:13+00:00",
-     "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-     "published": "2026-12-07T13:57:30+00:00",
-     "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches."
     }
    ]
   },
@@ -766,153 +766,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
-     "title": "Lionel Messi confirms he will play for Inter Miami in 2027 - Field Level Media",
-     "published": "2026-12-08T03:25:50+00:00",
-     "summary": "Lionel Messi confirms he will play for Inter Miami in 2027 Field Level Media"
+     "title": "Lionel Messi makes honest admission about his future in football - The Independent",
+     "published": "2026-12-08T12:52:00+00:00",
+     "summary": "Lionel Messi makes honest admission about his future in football The Independent"
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "Messi commits to Inter Miami’s MLS Sprint Season amid possible move reports - ESPN La Crosse 105.5",
-     "published": "2026-12-08T03:06:55+00:00",
-     "summary": "Messi commits to Inter Miami’s MLS Sprint Season amid possible move reports ESPN La Crosse 105.5"
+     "title": "In talking about grief and his search for ‘joy’, Lionel Messi has revealed a side we never see - The New York Times",
+     "published": "2026-12-08T12:37:48+00:00",
+     "summary": "In talking about grief and his search for ‘joy’, Lionel Messi has revealed a side we never see The New York Times"
     },
     {
      "ref": "gnews_inter_miami#2",
-     "title": "Messi speaks out about his new contract with Inter Miami, revealing the difficult times. - Vietnam.vn",
-     "published": "2026-12-08T02:37:45+00:00",
-     "summary": "Messi speaks out about his new contract with Inter Miami, revealing the difficult times. Vietnam.vn"
+     "title": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS - Baltimore Sun",
+     "published": "2026-12-08T12:31:41+00:00",
+     "summary": "Baltimore loves soccer. Why can’t it land a professional team? | ANALYSIS Baltimore Sun"
     },
     {
      "ref": "gnews_inter_miami#3",
-     "title": "Lionel Messi says he must take future ‘year by year’ as he seeks to rediscover joy - The Straits Times",
-     "published": "2026-12-08T02:05:00+00:00",
-     "summary": "Lionel Messi says he must take future ‘year by year’ as he seeks to rediscover joy The Straits Times"
+     "title": "Lionel Messi admits he has struggled for motivation as he considers future - The Independent",
+     "published": "2026-12-08T12:17:00+00:00",
+     "summary": "Lionel Messi admits he has struggled for motivation as he considers future The Independent"
     },
     {
      "ref": "gnews_inter_miami#4",
-     "title": "Messi Says Contract Is Year-to-Year - Wisevoter",
-     "published": "2026-12-08T02:04:00+00:00",
-     "summary": "Messi Says Contract Is Year-to-Year Wisevoter"
+     "title": "Lionel Messi admits taking career 'year by year' and admits struggling to enjoy football - LBC",
+     "published": "2026-12-08T12:15:29+00:00",
+     "summary": "Lionel Messi admits taking career 'year by year' and admits struggling to enjoy football LBC"
     },
     {
      "ref": "gnews_inter_miami#5",
-     "title": "Lionel Messi Addresses Possible Inter Miami Contract Extension in New Video After MLS Playoff Loss - Bleacher Report",
-     "published": "2026-12-08T01:55:15+00:00",
-     "summary": "Lionel Messi Addresses Possible Inter Miami Contract Extension in New Video After MLS Playoff Loss Bleacher Report"
+     "title": "Lionel Messi Inter Miami Future: Star To Decide Year By Year Beyond 2028 - theopenpress.in",
+     "published": "2026-12-08T11:56:59+00:00",
+     "summary": "Lionel Messi Inter Miami Future: Star To Decide Year By Year Beyond 2028 theopenpress.in"
     },
     {
      "ref": "gnews_inter_miami#6",
-     "title": "💔 Messi: I could never focus 100% on playing football - OneFootball",
-     "published": "2026-12-08T01:54:48+00:00",
-     "summary": "💔 Messi: I could never focus 100% on playing football OneFootball"
+     "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027 - The Guardian",
+     "published": "2026-12-08T11:50:00+00:00",
+     "summary": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027 The Guardian"
     },
     {
      "ref": "gnews_inter_miami#7",
-     "title": "💔 Messi: I could never focus 100% on playing football - Yahoo Sports",
-     "published": "2026-12-08T01:51:00+00:00",
-     "summary": "💔 Messi: I could never focus 100% on playing football Yahoo Sports"
+     "title": "\"I Struggled to Find That Joy\": Lionel Messi Opens Up on Grief, Burnout, and His Future at Inter Miami - 365Scores",
+     "published": "2026-12-08T11:19:06+00:00",
+     "summary": "\"I Struggled to Find That Joy\": Lionel Messi Opens Up on Grief, Burnout, and His Future at Inter Miami 365Scores"
     },
     {
      "ref": "gnews_inter_miami#8",
-     "title": "Messi excited about 2027 MLS Sprint Season amid possible move reports - ESPN",
-     "published": "2026-12-08T01:20:00+00:00",
-     "summary": "Messi excited about 2027 MLS Sprint Season amid possible move reports ESPN"
+     "title": "‘I’VE BEEN THROUGH A LOT’ – Messi Reveals Painful Impact of Father’s Death - Brila.net",
+     "published": "2026-12-08T11:10:07+00:00",
+     "summary": "‘I’VE BEEN THROUGH A LOT’ – Messi Reveals Painful Impact of Father’s Death Brila.net"
     },
     {
      "ref": "gnews_inter_miami#9",
-     "title": "Lionel Messi ready to go for MLS Sprint Season - ESPN",
-     "published": "2026-12-08T01:09:04+00:00",
-     "summary": "Lionel Messi ready to go for MLS Sprint Season ESPN"
+     "title": "Lionel Messi confirms Inter Miami future amid retirement uncertainty - Khel Now",
+     "published": "2026-12-08T11:10:00+00:00",
+     "summary": "Lionel Messi confirms Inter Miami future amid retirement uncertainty Khel Now"
     },
     {
      "ref": "gnews_inter_miami#10",
-     "title": "Messi struggled to find ‘joy’ on pitch in difficult end to Miami season - ESPN La Crosse 105.5",
-     "published": "2026-12-08T01:07:05+00:00",
-     "summary": "Messi struggled to find ‘joy’ on pitch in difficult end to Miami season ESPN La Crosse 105.5"
+     "title": "Lionel Messi responds when asked if he could stay at Inter Miami beyond his current contract - HITC",
+     "published": "2026-12-08T11:03:00+00:00",
+     "summary": "Lionel Messi responds when asked if he could stay at Inter Miami beyond his current contract HITC"
     },
     {
      "ref": "gnews_inter_miami#11",
-     "title": "Messi says father’s death affected his second-half form - Operativ Məlumat Mərkəzi",
-     "published": "2026-12-08T01:01:29+00:00",
-     "summary": "Messi says father’s death affected his second-half form Operativ Məlumat Mərkəzi"
+     "title": "Messi reaffirms Inter Miami commitment, weighs football future - سانا",
+     "published": "2026-12-08T10:52:51+00:00",
+     "summary": "Messi reaffirms Inter Miami commitment, weighs football future سانا"
     },
     {
      "ref": "gnews_inter_miami#12",
-     "title": "Is Lionel Messi Retiring? Inter Miami Star Opens Up About His Future - Heavy.com",
-     "published": "2026-12-08T00:41:00+00:00",
-     "summary": "Is Lionel Messi Retiring? Inter Miami Star Opens Up About His Future Heavy.com"
+     "title": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" - La Gazzetta dello Sport",
+     "published": "2026-12-08T10:49:21+00:00",
+     "summary": "Messi: \"Without Dad it's hard to find motivation again. Right now I just want to switch off\" La Gazzetta dello Sport"
     },
     {
      "ref": "gnews_inter_miami#13",
-     "title": "Lionel Messi Gets Emotional About Personal Struggles After World Cup - Heavy.com",
-     "published": "2026-12-08T00:35:00+00:00",
-     "summary": "Lionel Messi Gets Emotional About Personal Struggles After World Cup Heavy.com"
+     "title": "Messi to consider football future ‘year by year’ after difficult period - Al Jazeera",
+     "published": "2026-12-08T10:37:30+00:00",
+     "summary": "Messi to consider football future ‘year by year’ after difficult period Al Jazeera"
     },
     {
      "ref": "gnews_inter_miami#14",
-     "title": "Messi struggled to find 'joy' on pitch in difficult end to Miami season - ESPN",
-     "published": "2026-12-08T00:32:00+00:00",
-     "summary": "Messi struggled to find 'joy' on pitch in difficult end to Miami season ESPN"
+     "title": "Messi says he could not find joy or full fitness after father Jorge's death - 懂球帝",
+     "published": "2026-12-08T10:36:00+00:00",
+     "summary": "Messi says he could not find joy or full fitness after father Jorge's death 懂球帝"
     },
     {
      "ref": "gnews_inter_miami#15",
-     "title": "Inter Miami CF (DECIMATOR) v LA Galaxy (ENT) Odds - FanDuel Sportsbook",
-     "published": "2026-12-08T00:10:58+00:00",
-     "summary": "Inter Miami CF (DECIMATOR) v LA Galaxy (ENT) Odds FanDuel Sportsbook"
+     "title": "Messi: 'Very hard to find happiness' on pitch after death of father - TNT Sports",
+     "published": "2026-12-08T10:26:00+00:00",
+     "summary": "Messi: 'Very hard to find happiness' on pitch after death of father TNT Sports"
     },
     {
      "ref": "gnews_inter_miami#16",
-     "title": "Inter Miami CF (DECIMATOR) v New York City FC (HAYMAKER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-07T23:12:46+00:00",
-     "summary": "Inter Miami CF (DECIMATOR) v New York City FC (HAYMAKER) Odds FanDuel Sportsbook"
+     "title": "I Lost Joy For Football After Father’s Death — Messi - OsunDefender",
+     "published": "2026-12-08T10:22:04+00:00",
+     "summary": "I Lost Joy For Football After Father’s Death — Messi OsunDefender"
     },
     {
      "ref": "gnews_inter_miami#17",
-     "title": "Dixon Arroyo Reveals What It Was Like to Share an Inter Miami Locker Room With Lionel Messi: “I Felt Like G... - Pasión Fútbol",
-     "published": "2026-12-07T20:05:26+00:00",
-     "summary": "Dixon Arroyo Reveals What It Was Like to Share an Inter Miami Locker Room With Lionel Messi: “I Felt Like G... Pasión Fútbol"
+     "title": "Messi on retirement: taking career year by year after difficult 2026 season - 懂球帝",
+     "published": "2026-12-08T10:05:00+00:00",
+     "summary": "Messi on retirement: taking career year by year after difficult 2026 season 懂球帝"
     },
     {
      "ref": "gnews_inter_miami#18",
-     "title": "Rui Vitoria Faces Al-Ittihad Hoodoo Again as Al-Wasl Seek AFC Champions League Win - SSBCrack",
-     "published": "2026-12-07T17:13:12+00:00",
-     "summary": "Rui Vitoria Faces Al-Ittihad Hoodoo Again as Al-Wasl Seek AFC Champions League Win SSBCrack"
+     "title": "Messi says he plans career year by year, confirms 2027 short-season decision - 懂球帝",
+     "published": "2026-12-08T09:49:00+00:00",
+     "summary": "Messi says he plans career year by year, confirms 2027 short-season decision 懂球帝"
     },
     {
      "ref": "gnews_inter_miami#19",
-     "title": "MIAvsNSH 09-12-2026 - Inter Miami CF",
-     "published": "2026-12-07T16:48:44+00:00",
-     "summary": "MIAvsNSH 09-12-2026 Inter Miami CF"
+     "title": "Lionel Messi Says Football Was No Longer Joyful After Father's Death - 조선일보",
+     "published": "2026-12-08T09:48:40+00:00",
+     "summary": "Lionel Messi Says Football Was No Longer Joyful After Father's Death 조선일보"
     },
     {
      "ref": "gnews_inter_miami#20",
-     "title": "What’s Next for Inter Miami? - Yahoo Sports",
-     "published": "2026-12-07T16:26:00+00:00",
-     "summary": "What’s Next for Inter Miami? Yahoo Sports"
+     "title": "I've Struggled to Find Happiness Playing Football – Messi - Nigerian Voice",
+     "published": "2026-12-08T09:45:00+00:00",
+     "summary": "I've Struggled to Find Happiness Playing Football – Messi Nigerian Voice"
     },
     {
      "ref": "gnews_inter_miami#21",
-     "title": "Lionel Messi Gets MVP Update After Record-Breaking Inter Miami Campaign - Athlon Sports",
-     "published": "2026-12-07T14:39:00+00:00",
-     "summary": "Lionel Messi Gets MVP Update After Record-Breaking Inter Miami Campaign Athlon Sports"
+     "title": "Messi opens up on grief, lost joy on the pitch and uncertainty over his football future - https://www.footballmuse.com/",
+     "published": "2026-12-08T09:41:00+00:00",
+     "summary": "Messi opens up on grief, lost joy on the pitch and uncertainty over his football future https://www.footballmuse.com/"
     },
     {
      "ref": "gnews_inter_miami#22",
-     "title": "Inter Miami CF Names American Airlines Official Airline Partner - https://safariindia.com/",
-     "published": "2026-12-07T06:28:18+00:00",
-     "summary": "Inter Miami CF Names American Airlines Official Airline Partner https://safariindia.com/"
+     "title": "Messi says father’s death made soccer difficult to enjoy in 2026 - Chosunbiz",
+     "published": "2026-12-08T09:40:00+00:00",
+     "summary": "Messi says father’s death made soccer difficult to enjoy in 2026 Chosunbiz"
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Carlos Henrique Casemiro stats 2026: assists, goals and appearances - VAVEL.com",
-     "published": "2026-12-07T04:45:34+00:00",
-     "summary": "Carlos Henrique Casemiro stats 2026: assists, goals and appearances VAVEL.com"
+     "title": "‘Second half of the year was really hard for me’: Lionel Messi on his father’s death - The Indian Express",
+     "published": "2026-12-08T09:39:21+00:00",
+     "summary": "‘Second half of the year was really hard for me’: Lionel Messi on his father’s death The Indian Express"
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Messi tops MLS salary list at €25.5m as Griezmann, Son and Embolo follow - 懂球帝",
-     "published": "2026-12-07T04:03:00+00:00",
-     "summary": "Messi tops MLS salary list at €25.5m as Griezmann, Son and Embolo follow 懂球帝"
+     "title": "Lionel Messi rules out Argentina move and commits to Inter Miami for MLS Sprint season - 101 Great Goals",
+     "published": "2026-12-08T09:36:51+00:00",
+     "summary": "Lionel Messi rules out Argentina move and commits to Inter Miami for MLS Sprint season 101 Great Goals"
     }
    ]
   },
@@ -922,117 +922,117 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' - HoopsHype",
+     "published": "2026-12-08T09:25:00+00:00",
+     "summary": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' HoopsHype"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
+     "title": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' - OregonLive.com",
+     "published": "2026-12-08T02:52:00+00:00",
+     "summary": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' OregonLive.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard - BasketNews.com",
      "published": "2026-12-08T01:53:36+00:00",
      "summary": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#3",
      "title": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard - Larry Brown Sports",
      "published": "2026-12-08T01:09:32+00:00",
      "summary": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard Larry Brown Sports"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' - HoopsHype",
      "published": "2026-12-08T00:43:00+00:00",
      "summary": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#3",
-     "title": "Trail Blazers say Deni Avdija-Damian Lillard bench argument is healthy and common: ‘We’re family here’ - OregonLive.com",
-     "published": "2026-12-07T23:59:00+00:00",
-     "summary": "Trail Blazers say Deni Avdija-Damian Lillard bench argument is healthy and common: ‘We’re family here’ OregonLive.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard - Heavy.com",
      "published": "2026-12-07T23:02:45+00:00",
      "summary": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers - NBA.com",
      "published": "2026-12-07T21:43:55+00:00",
      "summary": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Israel’s First NBA All-Star: Can Avdija Repeat? - The Times of Israel",
      "published": "2026-12-07T16:40:00+00:00",
      "summary": "Israel’s First NBA All-Star: Can Avdija Repeat? The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
+     "title": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball - FantasyPros",
+     "published": "2026-12-07T06:56:59+00:00",
+     "summary": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball FantasyPros"
+    },
+    {
+     "ref": "gnews_israeli_nba#9",
      "title": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball - FantasyPros",
      "published": "2026-12-07T01:55:04+00:00",
      "summary": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis - 懂球帝",
      "published": "2026-12-06T18:02:00+00:00",
      "summary": "Deni Avdija scores 23 in Trail Blazers' 102-88 loss to Memphis 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#9",
-     "title": "Blazers Report Card: Staff Grades After 23 Games - Sports Illustrated",
-     "published": "2026-12-06T17:00:01+00:00",
-     "summary": "Blazers Report Card: Staff Grades After 23 Games Sports Illustrated"
-    },
-    {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench - ClutchPoints",
      "published": "2026-12-06T16:12:18+00:00",
      "summary": "Blazers star Deni Avdija’s NBA Cup frustrations break through in tense Damian Lillard moment on bench ClutchPoints"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss - CBS Sports",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Trail Blazers' Deni Avdija: Drops 23 in Saturday's loss CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija News: Drops 23 in Saturday's loss - RotoWire",
      "published": "2026-12-06T15:25:03+00:00",
      "summary": "Deni Avdija News: Drops 23 in Saturday's loss RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense - The Jerusalem Post",
      "published": "2026-12-06T14:42:30+00:00",
      "summary": "Deni Avdija and Portland eliminated from NBA Cup after a rough night on offense The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - NewsBreak: Local News & Alerts",
      "published": "2026-12-06T13:41:45+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies - FantasyPros",
      "published": "2026-12-06T13:29:55+00:00",
      "summary": "Deni Avdija posts near triple-double in Saturday's loss to Grizzlies FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange - AOL.com",
      "published": "2026-12-06T13:07:50+00:00",
      "summary": "‘Sign of a Good Team,’ ‘Nothing To See Here’ — Hoops Fans Refuse To Buy Into Trail Blazers Drama After Deni Avdija–Damian Lillard Bench Exchange AOL.com"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Avdija, Lillard Argue as Portland Exits NBA Cup - JFeed",
      "published": "2026-12-06T11:44:06+00:00",
      "summary": "Avdija, Lillard Argue as Portland Exits NBA Cup JFeed"
-    },
-    {
-     "ref": "gnews_israeli_nba#18",
-     "title": "The Jerusalem Post - The Jerusalem Post",
-     "published": "2026-12-06T11:36:47+00:00",
-     "summary": "The Jerusalem Post The Jerusalem Post"
     },
     {
      "ref": "gnews_israeli_nba#19",
