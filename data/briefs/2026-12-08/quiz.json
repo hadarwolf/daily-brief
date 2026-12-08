@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-08",
+  "questions": [
+    {
+      "id": "q-tesla-spacex-stock-reaction",
+      "section": "business",
+      "story_id": "tesla-spacex-merger-collapse",
+      "answer_index": 2,
+      "en": {
+        "question": "When Tesla and SpaceX called off talks to merge into one $3.5 trillion company, how did the two stocks react?",
+        "options": [
+          "Tesla rose while SpaceX's private shares fell",
+          "Both stocks fell sharply on the news",
+          "Tesla fell while SpaceX's private shares rose",
+          "Both stocks rose on the news"
+        ],
+        "explanation": "Tesla shares dropped 8.6% while SpaceX's privately traded shares rose 3.6%, suggesting investors on both sides were relieved the merger fell through rather than disappointed."
+      },
+      "he": {
+        "question": "כשטסלה וספייס-אקס ביטלו שיחות למיזוג לחברה אחת בשווי של כ-3.5 טריליון דולר, איך הגיבו שתי המניות?",
+        "options": [
+          "מניית טסלה עלתה בעוד מניית ספייס-אקס הפרטית צנחה",
+          "שתי המניות צנחו בחדות עם היוודע הדבר",
+          "מניית טסלה צנחה בעוד מניית ספייס-אקס הפרטית עלתה",
+          "שתי המניות עלו עם היוודע הדבר"
+        ],
+        "explanation": "מניית טסלה צנחה ב-8.6% בעוד מניית ספייס-אקס הנסחרת באופן פרטי עלתה ב-3.6%, מה שמרמז שמשקיעים בשני הצדדים הרגישו הקלה ולא אכזבה מקריסת המיזוג."
+      }
+    },
+    {
+      "id": "q-hormuz-f16-cause",
+      "section": "geopolitics",
+      "story_id": "hormuz-friendly-fire",
+      "answer_index": 0,
+      "en": {
+        "question": "What did the US military say actually caused the F-16 to go down near the Strait of Hormuz?",
+        "options": [
+          "An accidental strike by another US aircraft",
+          "An Iranian anti-aircraft missile",
+          "A mechanical failure during routine patrol",
+          "A drone operated by a Gulf ally"
+        ],
+        "explanation": "The US military attributed the loss to friendly fire from another American aircraft, not to any Iranian or hostile action, even as Vance denied the US was in major combat operations with Iran."
+      },
+      "he": {
+        "question": "מה, לפי הצבא האמריקאי, גרם בפועל להפלת ה-F-16 סמוך למיצר הורמוז?",
+        "options": [
+          "פגיעה בטעות ממטוס אמריקאי אחר",
+          "טיל נגד מטוסים איראני",
+          "תקלה מכנית בזמן טיסת שיגרה",
+          "רחפן שהופעל על ידי בעלת ברית במפרץ"
+        ],
+        "explanation": "הצבא האמריקאי ייחס את אובדן המטוס לאש כוחותינו ממטוס אמריקאי אחר, לא לפעולה איראנית או אויבת, בעוד ואנס הכחיש שארה\"ב מעורבת בפעולות קרביות נרחבות מול איראן."
+      }
+    },
+    {
+      "id": "q-boltzmann-brain-rejection",
+      "section": "ideas",
+      "story_id": "boltzmann-brain-problem",
+      "answer_index": 1,
+      "en": {
+        "question": "Why do physicists like Sean Carroll and Alan Guth argue that any cosmological theory predicting we're probably \"Boltzmann brains\" should be rejected outright?",
+        "options": [
+          "No telescope has ever detected a Boltzmann brain in deep space",
+          "Such a theory undermines itself, since a hallucinating brain couldn't trust the reasoning that led to the conclusion",
+          "The term was coined as a joke and was never meant seriously",
+          "The idea violates the deterministic laws of physics"
+        ],
+        "explanation": "Carroll and Guth call such theories self-defeating, or \"cognitively unstable\": if you were really a randomly fluctuating brain, every memory and measurement behind that very conclusion would itself be a hallucination you couldn't trust."
+      },
+      "he": {
+        "question": "למה פיזיקאים כמו סון קרול ואלן גות' טוענים שכל תאוריה קוסמולוגית שמנבאת שסביר שאנחנו 'מוחות בולצמן' צריכה להיפסל מראש?",
+        "options": [
+          "שום טלסקופ לא גילה אי פעם מוח בולצמן בחלל העמוק",
+          "תאוריה כזו מערערת את עצמה, כי מוח הזוי לא יכול לבטוח בהיגיון שהוביל אותו למסקנה הזו",
+          "המונח נוצר כבדיחה ולא נועד מעולם להילקח בכובד ראש",
+          "הרעיון סותר את חוקי הפיזיקה הדטרמיניסטיים"
+        ],
+        "explanation": "קרול וגות' מכנים תאוריות כאלה 'לא יציבות קוגניטיבית': אם הייתם באמת מוח מתנודד אקראי, כל זיכרון ומדידה שהובילו למסקנה הזו היו הם עצמם הזיה שאי אפשר לבטוח בה."
+      }
+    }
+  ]
+}

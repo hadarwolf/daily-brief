@@ -1,0 +1,131 @@
+{
+  "section": "learn",
+  "date": "2026-12-08",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-08T03:49:56+00:00",
+  "stories": [
+    {
+      "id": "word-vertical-integration",
+      "kind": "word",
+      "en": {
+        "headline": "Vertical integration (אינטגרציה אנכית)",
+        "scroll": "Controlling multiple stages of your own supply chain — from raw materials to the customer — instead of buying those stages from outside suppliers.",
+        "coffee": "Vertical integration means a company owns links in its production chain that are normally handled by separate suppliers or distributors — mining its own raw materials, manufacturing its own components, or selling directly to customers instead of through retailers. The appeal is control: over costs, quality, and timing, especially when outside suppliers are unreliable or expensive. The cost is flexibility — a vertically integrated company carries more fixed investment and can't easily switch to a cheaper supplier if the market shifts.\n\nExample: \"By making its own chips instead of buying them from Qualcomm, Apple pushed vertical integration further into its supply chain.\"",
+        "deep": "Use vertical integration when a company's strategy depends on tightly controlling a stage of production that outside vendors handle poorly, inconsistently, or at a markup it can't accept — chip design, battery manufacturing, last-mile delivery. The two directions matter: \"backward integration\" means moving toward raw materials and suppliers (a car maker buying a steel mill); \"forward integration\" means moving toward the customer (a steel mill opening its own distribution centers).\n\nThe common confusion is with horizontal integration, which is the opposite move: buying competitors at the *same* stage of the chain, to gain scale or market share, not control over inputs or outputs.\n\nMore examples: \"Netflix's move into producing its own shows, instead of only licensing content, was forward integration into content creation.\" \"A coffee chain that buys its own farms to secure bean supply is backward integration.\"\n\nIn Hebrew: אינטגרציה אנכית."
+      },
+      "he": {
+        "headline": "Vertical integration (אינטגרציה אנכית)",
+        "scroll": "שליטה על כמה שלבים בשרשרת האספקה של החברה עצמה — מחומרי גלם ועד הלקוח — במקום לקנות את השלבים האלה מספקים חיצוניים.",
+        "coffee": "אינטגרציה אנכית (vertical integration) היא מצב שבו חברה מחזיקה בעצמה חלקים בשרשרת הייצור שבדרך כלל מנוהלים על ידי ספקים או מפיצים נפרדים — כרייה של חומרי גלם, ייצור רכיבים, או מכירה ישירה לצרכן במקום דרך קמעונאים. היתרון הוא שליטה: על עלויות, איכות ותזמון, בעיקר כשספקים חיצוניים לא אמינים או יקרים מדי. המחיר הוא פחות גמישות — חברה עם אינטגרציה אנכית נושאת השקעה קבועה גדולה יותר, ולא יכולה להחליף בקלות לספק זול יותר אם השוק משתנה.\n\nלדוגמה: \"כשאפל עברה לייצר שבבים בעצמה במקום לקנות מקוואלקום, היא העמיקה את האינטגרציה האנכית בשרשרת האספקה שלה.\"",
+        "deep": "להשתמש במונח אינטגרציה אנכית (vertical integration) כשהאסטרטגיה של חברה תלויה בשליטה הדוקה על שלב ייצור שספקים חיצוניים מנהלים בצורה גרועה, לא עקבית, או בתמחור שהחברה לא מוכנה לשלם — תכנון שבבים, ייצור סוללות, משלוח מייל אחרון. לכיוון יש חשיבות: \"אינטגרציה לאחור\" (backward integration) פירושה תזוזה לכיוון חומרי הגלם והספקים (יצרנית רכב שקונה מפעל פלדה); \"אינטגרציה קדימה\" (forward integration) פירושה תזוזה לכיוון הלקוח (מפעל פלדה שפותח מרכזי הפצה משלו).\n\nהבלבול הנפוץ הוא עם אינטגרציה אופקית (horizontal integration), שהיא התנועה ההפוכה: קנייה של מתחרים באותו שלב בשרשרת, כדי להשיג גודל או נתח שוק, לא שליטה על תשומות או תפוקות.\n\nעוד דוגמאות: \"המעבר של נטפליקס לייצור תוכן משלה, במקום רק לרכוש רישיונות, היה אינטגרציה קדימה לתחום יצירת התוכן.\" \"רשת קפה שקונה חוות קפה משלה כדי להבטיח אספקת פולים היא אינטגרציה לאחור.\"\n\nבמונחים אנגליים: vertical integration."
+      },
+      "tags": [
+        "business",
+        "strategy",
+        "vocabulary",
+        "supply-chain"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-paper-profits",
+      "kind": "word",
+      "en": {
+        "headline": "Paper profits (רווחים על הנייר)",
+        "scroll": "Gains that exist only on paper — in an account statement or balance sheet — because the asset hasn't actually been sold yet.",
+        "coffee": "Paper profits are unrealized gains: the value of an investment has gone up, but until you actually sell, that gain is just a number on a statement, not cash in hand. It can vanish before it's ever collected if the price falls back down.\n\nExample: \"His paper profits from the stock rally disappeared within a week once the market corrected.\"",
+        "deep": "Use \"paper profits\" (or \"paper gains\") to describe a position whose value has risen on your account statement but hasn't been locked in by a sale — common in volatile markets, real estate during a boom, or private company shares before an exit. The common confusion is treating paper profits as spendable: they aren't liquid, and they're often taxed only once realized (sold), which is why investors with large paper gains can still face a genuine cash squeeze. The flip side is a \"paper loss\" — a decline you haven't locked in by selling.\n\nMore examples: \"The founders had millions in paper profits after the funding round valued the company higher, but none of it was cash they could spend.\" \"Day traders sometimes hold onto paper profits too long, hoping for more, and watch them evaporate.\"\n\nIn Hebrew: רווחים על הנייר."
+      },
+      "he": {
+        "headline": "Paper profits (רווחים על הנייר)",
+        "scroll": "רווחים שקיימים רק \"על הנייר\" — בדוח חשבון או במאזן — כי הנכס עדיין לא נמכר בפועל.",
+        "coffee": "רווחים על הנייר (paper profits) הם רווחים לא ממומשים: שווי ההשקעה עלה, אבל עד שלא מוכרים בפועל, הרווח הזה הוא רק מספר בדוח ולא כסף ביד. הוא יכול להיעלם לפני שמספיקים לגבות אותו, אם המחיר יורד בחזרה.\n\nלדוגמה: \"הרווחים על הנייר שלו ממסע המניה נמחקו תוך שבוע כשהשוק תוקן.\"",
+        "deep": "משתמשים במונח רווחים על הנייר (paper profits, או paper gains) לתיאור השקעה ששוויה עלה בדוח החשבון אבל לא מומש במכירה — נפוץ בשווקים תנודתיים, בנדל\"ן בתקופת גאות, או במניות של חברה פרטית לפני exit. הבלבול הנפוץ הוא להתייחס לרווחים על הנייר כאילו הם נזילים: הם לא, ולעיתים ממוסים רק כשהם ממומשים (נמכרים), וזו הסיבה שמשקיעים עם רווחי נייר גדולים יכולים עדיין להיתקל במחסור אמיתי במזומן. ההפך הוא \"הפסד על הנייר\" (paper loss) — ירידה שלא מימשתם במכירה.\n\nעוד דוגמאות: \"למייסדים היו מיליונים ברווחי נייר אחרי שסבב הגיוס העלה את שווי החברה, אבל זה לא היה כסף שיכלו להוציא.\" \"סוחרי יום מחזיקים לפעמים ברווחי נייר זמן רב מדי, בתקווה ליותר, ורואים אותם נמחקים.\"\n\nבמונחים אנגליים: paper profits."
+      },
+      "tags": [
+        "finance",
+        "investing",
+        "vocabulary",
+        "markets"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-robbing-peter-to-pay-paul",
+      "kind": "word",
+      "en": {
+        "headline": "Robbing Peter to pay Paul (לשדוד את פיטר כדי לשלם לפול)",
+        "scroll": "Solving one financial problem by creating another — moving money around instead of actually earning more of it.",
+        "coffee": "This idiom describes \"solving\" a shortfall by taking funds from one obligation to cover another, leaving the first problem unsolved and often worse. It shows up constantly in finance: refinancing one debt with another, raiding a reserve fund to make payroll, or cutting R&D to hit this quarter's margin target.\n\nExample: \"Using the pension fund to cover this year's bonuses is robbing Peter to pay Paul — next year's shortfall just gets bigger.\"",
+        "deep": "Use this idiom when a fix only moves a problem around rather than resolving it — classic signs are borrowing against the future to patch the present, or draining one budget line to plug another, with no new revenue or savings created anywhere in the system. It's a useful shorthand in meetings for calling out short-termism without sounding accusatory.\n\nThe common confusion is applying it to any transfer of funds — it specifically implies the transfer creates a new, comparable problem rather than a genuine solution. Shifting cash from a healthy surplus to a one-time cost isn't robbing Peter to pay Paul; shifting it from a future obligation you can't actually afford to skip is.\n\nMore examples: \"The startup covered this month's payroll with next month's revenue — classic robbing Peter to pay Paul.\" \"Governments sometimes delay infrastructure maintenance to balance this year's budget, robbing Peter to pay Paul with public safety.\"\n\nIn Hebrew: לשדוד את פיטר כדי לשלם לפול."
+      },
+      "he": {
+        "headline": "Robbing Peter to pay Paul (לשדוד את פיטר כדי לשלם לפול)",
+        "scroll": "פתרון של בעיה כלכלית אחת על ידי יצירת בעיה אחרת — הזזת כסף במקום להרוויח יותר ממנו בפועל.",
+        "coffee": "הניב הזה מתאר \"פתרון\" של גירעון על ידי לקיחת כספים מהתחייבות אחת כדי לכסות אחרת, כך שהבעיה הראשונה נשארת בלי פתרון ולעיתים מחמירה. זה קורה כל הזמן בעולם הפיננסי: מימון מחדש של חוב אחד בעזרת חוב אחר, שימוש בקרן רזרבה כדי לשלם משכורות, או קיצוץ במחקר ופיתוח כדי לעמוד ברווחיות הרבעון.\n\nלדוגמה: \"להשתמש בקרן הפנסיה כדי לכסות את הבונוסים של השנה זה לשדוד את פיטר כדי לשלם לפול — הגירעון של השנה הבאה רק יגדל.\"",
+        "deep": "משתמשים בניב הזה כשפתרון רק מזיז בעיה ולא פותר אותה — סימנים קלאסיים הם לקיחת הלוואה מהעתיד כדי לתקן את ההווה, או ריקון שורת תקציב אחת כדי לסתום אחרת, בלי ליצור הכנסה או חיסכון אמיתי באף מקום במערכת. זה קיצור שימושי בפגישות כדי להצביע על חשיבה קצרת-טווח בלי להישמע מאשים.\n\nהבלבול הנפוץ הוא להשתמש בו על כל העברת כספים — הניב מרמז באופן ספציפי שההעברה יוצרת בעיה חדשה ודומה, ולא פותרת באמת. הזזת מזומן מעודף בריא לעלות חד-פעמית אינה \"לשדוד את פיטר כדי לשלם לפול\"; הזזתו מהתחייבות עתידית שאי אפשר באמת להתחמק ממנה — כן.\n\nעוד דוגמאות: \"הסטארט-אפ כיסה את המשכורות של החודש הזה בהכנסות של החודש הבא — זה שוד של פיטר כדי לשלם לפול בצורה קלאסית.\" \"ממשלות דוחות לעיתים תחזוקת תשתיות כדי לאזן את התקציב של השנה, שודדות את פיטר כדי לשלם לפול על חשבון הבטיחות הציבורית.\"\n\nבמונחים אנגליים: robbing Peter to pay Paul."
+      },
+      "tags": [
+        "finance",
+        "idiom",
+        "vocabulary",
+        "risk"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-economies-of-scale",
+      "kind": "concept",
+      "en": {
+        "headline": "Economies of scale: why getting bigger makes things cheaper",
+        "scroll": "As a company produces more units, its average cost per unit tends to fall, because fixed costs get spread over a larger output.",
+        "coffee": "Economies of scale are the cost advantages a company gets simply from producing more. A factory's rent, equipment, and head office staff cost roughly the same whether it makes 1,000 units or 100,000 — so spreading that fixed cost over more units lowers the average cost of each one. Scale also lets a company negotiate better prices from suppliers, specialize its workforce, and invest in efficient equipment that only makes sense at high volume.\n\nThis is why large incumbents are hard to dislodge in capital-intensive industries like chipmaking or airlines: a new entrant producing at a tenth of the volume faces a much higher cost per unit, even with identical technology.",
+        "deep": "## The basic mechanism\nA business has fixed costs (rent, equipment, salaried staff, R&D) that don't change much with output, and variable costs (raw materials, hourly labor, shipping) that rise roughly in proportion to output. Average cost per unit is total cost divided by units produced. As output rises, the fixed-cost portion gets divided among more units, so average cost falls — even though total cost is rising.\n\n## A worked example\nSuppose a chip fab costs $2 billion a year to run (equipment, staff, R&D) regardless of how many chips it ships, plus $10 in materials and processing per chip.\n- At 10 million chips/year: average cost = ($2,000,000,000 / 10,000,000) + $10 = $200 + $10 = $210 per chip.\n- At 100 million chips/year: average cost = ($2,000,000,000 / 100,000,000) + $10 = $20 + $10 = $30 per chip.\n\nProducing ten times as many chips didn't cost ten times as much — the fixed $2 billion was the same either way — so the average cost per chip fell by nearly 86%. A smaller competitor with the same technology but a tenth of the volume simply cannot match that price and stay profitable.\n\n## Where it comes from, beyond fixed costs\nScale also brings purchasing power (bulk discounts from suppliers), specialization (workers and machines each doing one task very efficiently instead of many tasks poorly), and access to techniques that only pay off at high volume (full automation, large-batch chemistry, dedicated logistics networks).\n\n## The limit: diseconomies of scale\nEconomies of scale don't continue forever. Past some size, coordination costs, bureaucracy, and communication overhead start pushing average costs back up — this is called a diseconomy of scale. Large organizations often split into smaller, semi-independent units for exactly this reason.\n\n## Why it matters\nEconomies of scale explain why some industries (semiconductors, airlines, cloud computing, retail) consolidate into a handful of giants, while others (restaurants, hairdressers, consulting) stay fragmented: the fixed costs in the latter are small relative to output, so there's little cost advantage to being bigger."
+      },
+      "he": {
+        "headline": "תמורות לגודל (economies of scale): למה גדול יותר עולה פחות ליחידה",
+        "scroll": "כשחברה מייצרת יותר יחידות, העלות הממוצעת ליחידה יורדת, כי העלויות הקבועות מתפרסות על תפוקה גדולה יותר.",
+        "coffee": "תמורות לגודל (economies of scale) הן היתרון בעלויות שחברה מקבלת רק מכך שהיא מייצרת יותר. שכר הדירה, הציוד וצוות ההנהלה של מפעל עולים בערך אותו דבר בין אם הוא מייצר 1,000 יחידות או 100,000 — כך שפיזור העלות הקבועה הזו על פני יותר יחידות מוריד את העלות הממוצעת של כל אחת מהן. הגודל גם מאפשר לחברה לנהל משא ומתן על מחירים טובים יותר מספקים, להתמחות בכוח העבודה שלה, ולהשקיע בציוד יעיל שמשתלם רק בנפחים גבוהים.\n\nזו הסיבה שחברות גדולות וקיימות קשה להזיז בתעשיות עתירות הון כמו ייצור שבבים או תעופה: שחקן חדש שמייצר בעשירית מהנפח מתמודד עם עלות ליחידה גבוהה בהרבה, אפילו עם טכנולוגיה זהה.",
+        "deep": "## המכניזם הבסיסי\nלעסק יש עלויות קבועות (שכר דירה, ציוד, עובדי שכר, מו\"פ) שלא משתנות הרבה עם התפוקה, ועלויות משתנות (חומרי גלם, עבודה שעתית, שילוח) שעולות בקירוב ביחס לתפוקה. העלות הממוצעת ליחידה היא העלות הכוללת חלקי מספר היחידות שיוצרו. כשהתפוקה עולה, חלק העלות הקבועה מתחלק בין יותר יחידות, כך שהעלות הממוצעת יורדת — גם אם העלות הכוללת עולה.\n\n## דוגמה מספרית\nנניח שמפעל שבבים עולה 2 מיליארד דולר בשנה להפעלה (ציוד, צוות, מו\"פ) בלי קשר לכמה שבבים הוא משלח, בתוספת 10 דולר לחומרים ועיבוד לכל שבב.\n- ב-10 מיליון שבבים בשנה: עלות ממוצעת = (2,000,000,000 / 10,000,000) + 10 = 200 + 10 = 210 דולר לשבב.\n- ב-100 מיליון שבבים בשנה: עלות ממוצעת = (2,000,000,000 / 100,000,000) + 10 = 20 + 10 = 30 דולר לשבב.\n\nייצור של עשר פעמים יותר שבבים לא עלה עשר פעמים יותר — ה-2 מיליארד הקבועים היו אותו הדבר בשני המקרים — כך שהעלות הממוצעת לשבב צנחה בכמעט 86%. מתחרה קטן יותר עם אותה טכנולוגיה אבל עשירית מהנפח פשוט לא יכול להתאים למחיר הזה ולהישאר רווחי.\n\n## מניין זה מגיע, מעבר לעלויות קבועות\nהגודל גם מביא כוח קנייה (הנחות כמות מספקים), התמחות (עובדים ומכונות שמתמקדים במשימה אחת ביעילות גבוהה במקום בהרבה משימות בינוניות), וגישה לשיטות שמשתלמות רק בנפח גבוה (אוטומציה מלאה, כימיה בסבב גדול, רשתות לוגיסטיקה ייעודיות).\n\n## הגבול: תמורות שליליות לגודל\nתמורות לגודל לא נמשכות לנצח. מעבר לגודל מסוים, עלויות תיאום, בירוקרטיה ועומס תקשורת מתחילים לדחוף את העלות הממוצעת בחזרה למעלה — זה נקרא תמורה שלילית לגודל (diseconomy of scale). ארגונים גדולים מתפצלים לעיתים ליחידות קטנות וחצי-עצמאיות בדיוק מהסיבה הזו.\n\n## למה זה חשוב\nתמורות לגודל מסביר למה תעשיות מסוימות (מוליכים למחצה, תעופה, מחשוב עננים, קמעונאות) מתמזגות לכמה שחקנים גדולים, בעוד אחרות (מסעדות, מספרות, ייעוץ) נשארות מפוזרות: העלויות הקבועות באחרונות קטנות יחסית לתפוקה, כך שאין יתרון עלות גדול בלהיות גדול יותר."
+      },
+      "tags": [
+        "economics",
+        "business",
+        "concept",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-belovezha-accords",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1991: Soviet leaders sign the Belovezha Accords, dissolving the USSR",
+        "scroll": "On this day in 1991, the leaders of Belarus, Russia and Ukraine signed an agreement declaring the Soviet Union dissolved and creating the Commonwealth of Independent States in its place.",
+        "coffee": "On 8 December 1991, at a state dacha in Belovezhskaya Pushcha, Belarus, the leaders of three of the four republics that had founded the USSR in 1922 — Russian president Boris Yeltsin, Ukrainian president Leonid Kravchuk, and Belarusian parliament chairman Stanislav Shushkevich, along with their prime ministers — signed what became known as the Belovezha Accords. The document declared that the Soviet Union had ceased to exist as a subject of international law, and established the Commonwealth of Independent States (CIS) in its place.\n\nThe accords moved faster than Soviet president Mikhail Gorbachev could respond, and within weeks the USSR was formally gone, ending nearly 70 years of Communist rule over a territory spanning eleven time zones. The CIS itself never became the integrated bloc its founders described — it has mostly functioned as a loose forum, while several former republics drifted toward the EU and NATO and others toward Russia, a divide still shaping the region today.",
+        "deep": "## Background\nBy late 1991, the Soviet Union was collapsing in practice even though it still existed on paper. A failed hardline coup against reformist president Mikhail Gorbachev in August 1991 had discredited the central Communist Party apparatus, Baltic states had already declared independence, and a referendum in Ukraine on 1 December 1991 had returned an overwhelming vote for full independence from Moscow. Gorbachev was still negotiating a new, looser union treaty to keep the remaining republics together in some form.\n\n## The signing\nOn 8 December 1991, Yeltsin, Kravchuk and Shushkevich met at a government dacha near Viskuli, in the Belovezhskaya Pushcha forest on the Belarus–Poland border — reportedly without informing Gorbachev in advance. The three signed the Agreement on the Creation of the Commonwealth of Independent States, which stated bluntly that \"the USSR, as a subject of international law and a geopolitical reality, is ceasing its existence.\" In its place, they created the CIS, open to any former Soviet republic, as a coordinating body rather than a sovereign state. Eight more republics joined weeks later at a follow-up meeting in Almaty, Kazakhstan.\n\n## Why it moved so fast\nThe three signatories represented the original founding republics of the USSR (alongside the Transcaucasian Federation, since dissolved), which gave the move a claim to legal legitimacy — they argued they were simply undoing the 1922 treaty that had created the union. Gorbachev had no army or institution left loyal enough to stop it. He resigned as Soviet president on 25 December 1991, and the Soviet flag over the Kremlin was lowered that evening.\n\n## Second-order effects\nThe dissolution instantly created fifteen new states, several with no recent experience of independent statehood, nuclear weapons scattered across four of them (Russia, Ukraine, Belarus, Kazakhstan), and an economy that had to be unwound from decades of central planning almost overnight — producing the hyperinflation and oligarch-driven privatizations of 1990s Russia and Ukraine. The CIS structure the accords created never developed real political or military integration; most members treated it as a transitional framework for an orderly divorce rather than a new union.\n\n## What to watch\nThe fault line the Belovezha Accords opened — between former Soviet republics pulled toward European and Atlantic institutions and those remaining closely tied to Moscow — is the same fault line underlying the wars and tensions in the region in the decades since, which is why historians still treat 8 December 1991 as one of the Cold War's genuine closing dates, alongside the Malta summit and the fall of the Berlin Wall."
+      },
+      "he": {
+        "headline": "1991: מנהיגים סובייטים חותמים על הסכמי בלובייז'ה, ומפרקים את ברית המועצות",
+        "scroll": "בתאריך זה ב-1991 חתמו מנהיגי בלארוס, רוסיה ואוקראינה על הסכם שהכריז על פירוק ברית המועצות והקים במקומה את חבר המדינות העצמאיות.",
+        "coffee": "ב-8 בדצמבר 1991, בדאצ'ה ממשלתית ביערות בלובייז'סקיה פושצ'ה שבבלארוס, חתמו מנהיגי שלוש משלוש הרפובליקות שהקימו את ברית המועצות ב-1922 — נשיא רוסיה בוריס ילצין, נשיא אוקראינה לאוניד קרבצ'וק, ויושב ראש פרלמנט בלארוס סטניסלב שושקביץ', לצד ראשי הממשלות שלהם — על המסמך שנודע בשם הסכמי בלובייז'ה. המסמך הכריז שברית המועצות חדלה להתקיים כנושא במשפט הבינלאומי, והקים במקומה את חבר המדינות העצמאיות (CIS).\n\nההסכם נחתם מהר יותר משהנשיא הסובייטי מיכאיל גורבצ'וב הצליח להגיב, ובתוך שבועות ברית המועצות חדלה להתקיים באופן רשמי, לאחר כמעט 70 שנות שלטון קומוניסטי על שטח שמשתרע על פני אחת עשרה אזורי זמן. חבר המדינות העצמאיות עצמו מעולם לא הפך לגוף משולב כפי שמייסדיו תיארו — הוא פעל בעיקר כפורום רפוי, בעוד כמה מהרפובליקות לשעבר נסחפו לכיוון האיחוד האירופי ונאט\"ו, ואחרות לכיוון רוסיה — פילוג שעדיין מעצב את האזור כיום.",
+        "deep": "## רקע\nבסוף 1991, ברית המועצות קרסה בפועל אף על פי שהתקיימה עדיין על הנייר. ניסיון הפיכה כושל של גורמים שמרניים נגד הנשיא הרפורמיסט מיכאיל גורבצ'וב באוגוסט 1991 פגע באמינות המנגנון המרכזי של המפלגה הקומוניסטית, מדינות הבלטי כבר הכריזו על עצמאות, ומשאל עם באוקראינה ב-1 בדצמבר 1991 הניב רוב מכריע לעצמאות מלאה ממוסקבה. גורבצ'וב עדיין ניהל משא ומתן על הסכם איחוד חדש ורפוי יותר כדי לשמור על הרפובליקות הנותרות מאוחדות בצורה כלשהי.\n\n## החתימה\nב-8 בדצמבר 1991 נפגשו ילצין, קרבצ'וק ושושקביץ' בדאצ'ה ממשלתית סמוך לוויסקולי, ביער בלובייז'סקיה פושצ'ה שעל הגבול בלארוס-פולין — ככל הנראה בלי לעדכן את גורבצ'וב מראש. השלושה חתמו על ההסכם להקמת חבר המדינות העצמאיות, שקבע באופן נחרץ כי \"ברית המועצות, כנושא במשפט הבינלאומי ומציאות גאופוליטית, חדלה מלהתקיים\". במקומה הם הקימו את ה-CIS, פתוח לכל רפובליקה סובייטית לשעבר, כגוף מתאם ולא כמדינה עצמאית. שמונה רפובליקות נוספות הצטרפו שבועות לאחר מכן בפגישת המשך באלמטי שבקזחסטן.\n\n## למה זה קרה כך בחיפזון\nשלושת החותמים ייצגו את הרפובליקות המקוריות שהקימו את ברית המועצות (לצד הפדרציה הטרנס-קווקזית, שפורקה כבר קודם לכן), מה שנתן למעשה תוקף משפטי מסוים — הם טענו שהם למעשה מבטלים את הסכם 1922 שהקים את האיחוד. לגורבצ'וב לא נותרו צבא או מוסד נאמנים מספיק כדי לעצור את זה. הוא התפטר מנשיאות ברית המועצות ב-25 בדצמבר 1991, ודגל ברית המועצות על הקרמלין הורד באותו ערב.\n\n## השלכות מסדר שני\nהפירוק יצר באופן מיידי חמש עשרה מדינות חדשות, חלקן בלי שום ניסיון קרוב בעצמאות מדינתית, נשק גרעיני מפוזר בארבע מהן (רוסיה, אוקראינה, בלארוס וקזחסטן), וכלכלה שהייתה צריכה להתפרק מעשרות שנות תכנון מרכזי כמעט בן לילה — מה שהוביל להיפר-אינפלציה ולהפרטות שהעשירו אוליגרכים ברוסיה ובאוקראינה בשנות ה-90. מבנה ה-CIS שההסכמים יצרו מעולם לא התפתח לאינטגרציה פוליטית או צבאית ממשית; רוב החברות התייחסו אליו כמסגרת מעבר לגירושין מסודרים ולא כאיחוד חדש.\n\n## למה לשים לב\nקו השבר שהסכמי בלובייז'ה פתחו — בין רפובליקות סובייטיות לשעבר שנמשכו למוסדות אירופיים ואטלנטיים לבין אלה שנשארו קרובות למוסקבה — הוא אותו קו שבר שעומד בבסיס המלחמות והמתחים באזור בעשורים שלאחר מכן, וזו הסיבה שהיסטוריונים עדיין מתייחסים ל-8 בדצמבר 1991 כאחד מתאריכי הסיום האמיתיים של המלחמה הקרה, לצד פגישת מלטה ונפילת חומת ברלין."
+      },
+      "tags": [
+        "history",
+        "soviet-union",
+        "geopolitics",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1991: Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+          "url": "https://en.wikipedia.org/wiki/Belovezha_Accords"
+        }
+      ]
+    }
+  ]
+}
