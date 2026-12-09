@@ -24,150 +24,185 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2024,
-   "text": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.",
+   "year": 2022,
+   "text": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.",
    "context": [
-    "The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protests and pro-democracy rallies across Syria, as part of the wider Arab Spring. The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups, and the civilian uprising descending into a civil war. The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024. Many sources regard this as the end of the civil war even though clashes have continued into 2026."
+    "A member of the European Parliament (MEP) is a person who has been elected to serve as a popular representative in the European Parliament."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2013,
-   "text": "After a fatal bus accident in the Little India subzone of Singapore, angry mobs of workers attacked the bus involved and emergency vehicles, the first riot in the country in over 40 years.",
+   "year": 2017,
+   "text": "Same-sex marriage in Australia became legal as the Marriage Amendment (Definition and Religious Freedoms) Act 2017 came into effect.",
    "context": [
-    "Little India is an ethnic enclave in Singapore located east of the Singapore River, across from Chinatown, and north of Kampong Glam. Little India is commonly known as Tekka among the Indian Singaporean community. The precinct is notable for its markets, including the Tekka Market, and the festivals it hosts throughout the year, such as Deepavali and Thaipusam."
+    "Same-sex marriage has been legal in Australia since 9 December 2017. Legislation permitting same-sex marriage, the Marriage Amendment Act 2017, became law on 8 December 2017 and came into effect the next day. This immediately recognised overseas same-sex marriages. The first same-sex wedding under Australian law was held on 15 December 2017. The passage of the law followed a voluntary postal survey of all Australians, in which 61.6% of respondents supported the legalisation of same-sex marriage. Australia was the second country in Oceania, after New Zealand, and the 23rd in the world to allow same-sex couples to marry nationwide. Prior to legalisation, 22 bills to allow same-sex marriage were introduced to Parliament between September 2004 and May 2017. These failed attempts came after the Howard government amended the Marriage Act 1961 in 2004 to codify the then-exclusively heterosexual common law definition of marriage. The Australian Capital Territory passed a same-sex marriage law in December 2013 that was struck down by the High Court for inconsistency with federal law."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2013,
-   "text": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
+   "year": 2016,
+   "text": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of a political scandal in the country.",
    "context": [
-    "Metallica is an American heavy metal band. It was formed in Los Angeles in 1981 by vocalist/guitarist James Hetfield and drummer Lars Ulrich, and has been based in San Francisco for most of its career. The band's fast tempos, instrumentals, progressive song structures and aggressive musicianship made them one of the founding \"big four\" bands of thrash metal, alongside Megadeth, Anthrax and Slayer. Metallica's current lineup comprises founding members and primary songwriters Hetfield and Ulrich, longtime lead guitarist Kirk Hammett and bassist Robert Trujillo. Former members of the band are bassists Ron McGovney, Cliff Burton and Jason Newsted, as well as guitarist Dave Mustaine, who formed Megadeth after being fired from Metallica in 1983."
+    "Park Geun-hye is a South Korean politician who served as the 11th President of South Korea from 2013 until her removal from office in 2017. A member of the Grand National, Saenuri and Liberty Korea parties and the eldest daughter of the third president, Park Chung Hee, she was the first woman in the country and in East Asia to be elected as head of state. Park previously served as the acting first lady of South Korea under her father's presidency from 1974 until her father's assassination in 1979."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2010,
-   "text": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
+   "year": 2008,
+   "text": "Rod Blagojevich, the governor of Illinois, was arrested on corruption charges, including for attempting to sell the U.S. Senate seat being vacated by president-elect Barack Obama.",
    "context": [
-    "IKAROS is a Japan Aerospace Exploration Agency (JAXA) experimental spacecraft. The spacecraft was launched on 20 May 2010, aboard an H-IIA rocket, together with the Akatsuki probe and four other small spacecraft. IKAROS is the first spacecraft to successfully demonstrate solar sail technology in interplanetary space. The craft's name is an allusion to the legendary Icarus, who flew close to the Sun on wings made of bird-feathers and wax."
+    "Rod R. Blagojevich, often referred to by his nickname \"Blago\", is an American politician who served as the 40th governor of Illinois from 2003 to 2009. A member of the Democratic Party, Blagojevich previously worked in both the state and federal legislatures. He served as an Illinois state representative from 1993 to 1997, and the U.S. representative from Illinois's 5th district from 1997 to 2003."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 2009,
-   "text": "Bombings in Baghdad carried out by the Islamic State of Iraq killed at least 127 people and injured at least 448 others.",
+   "year": 1990,
+   "text": "In Serbia's first multi-party election, Slobodan Milošević won the presidential election and the Socialist Party of Serbia won the majority of seats in the National Assembly.",
    "context": [
-    "The December 2009 Baghdad bombings were attacks in Baghdad, Iraq, which resulted in the deaths of at least 127 people and injuries to at least 448 more. The attacks have been condemned internationally as acts of terrorism. Opposition parties within Iraqi politics have suggested that the attacks were aided by corruption within the Iraqi security forces and that the Iraqi Prime Minister, Nouri al-Maliki, was incompetent in managing the incident."
+    "General elections were held in Serbia, a constituent federal unit of SFR Yugoslavia, in December 1990 to elect the president of Serbia and members of the National Assembly. The presidential election and the first round of the parliamentary elections were held on 9 December, with the second round of the parliamentary elections taking place on 23 December. The elections were scheduled after the ratification of a new constitution on 28 September, which was approved by voters in a referendum held in July. These were Serbia's first multi-party elections, and the only parliamentary election to be held using a two-round voting system with single-member constituencies; all future elections used proportional representation."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 2004,
-   "text": "Guitarist Dimebag Darrell was shot and killed while performing on stage with his band Damageplan in a nightclub in Columbus, Ohio, U.S.",
+   "year": 1990,
+   "text": "Lech Wałęsa became the first president of Poland to be elected in a direct presidential election after the collapse of communism across Eastern Europe.",
    "context": [
-    "Darrell Lance Abbott, known professionally as Dimebag Darrell, was an American musician. He was the guitarist of the heavy metal bands Pantera and Damageplan, both of which he co-founded with his brother Vinnie Paul. He is considered one of the greatest heavy metal guitarists of all time."
+    "Lech Wałęsa is a Polish statesman, anti-communist dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995. After winning the 1990 election, Wałęsa became the first democratically elected president of Poland since 1922 and the first-ever Polish president elected by popular vote. An electrician by trade, Wałęsa became the leader of the opposition Solidarity movement and led a successful pro-democratic effort, which in 1989 ended Communist rule in Poland and ushered in the end of the Cold War."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1998,
-   "text": "The Australian Cricket Board's cover-up of Shane Warne and Mark Waugh's involvement with bookmakers was revealed.",
+   "year": 1981,
+   "text": "Mumia Abu-Jamal was arrested for the murder of Philadelphia police officer Daniel Faulkner; his subsequent conviction and death sentence generated controversy in the United States.",
    "context": [
-    "Cricket Australia  (CA) is a company which operates some professional and amateur cricket competitions and teams in Australia. It had its origins in the 'Australian Board of Control for International Cricket', formed in 1905. The company was incorporated in 1982, with members' liability limited by guarantee."
+    "Mumia Abu-Jamal is an American political activist, journalist and author who was convicted of murder and sentenced to death in 1982 for the 1981 murder of Philadelphia police officer Daniel Faulkner. While on death row, he wrote and commented on the criminal justice system in the United States. After numerous appeals, his death sentence was overturned by a federal court. In 2011, the prosecution agreed to a sentence of life imprisonment without parole. He entered the general prison population early the following year."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1991,
-   "text": "Belarusian, Russian and Ukrainian leaders signed the Belovezha Accords (signing pictured), agreeing to dissolve the Soviet Union and establish the Commonwealth of Independent States.",
+   "year": 1979,
+   "text": "A World Health Organization commission of scientists certified the global eradication of smallpox, making it the only human infectious disease to date to have been completely eradicated.",
    "context": [
-    "The Agreement on the creation of the Commonwealth of Independent States (officially), or unofficially the Minsk Agreement and best known as the Belovezha Accords, is the agreement declaring that the Soviet Union (USSR) had effectively ceased to exist and establishing the Commonwealth of Independent States (CIS) in its place as an organization created by the same Union Republics. The documentation was signed at the state dacha near Viskuli in Belovezhskaya Pushcha, Belarus on 8 December 1991, by leaders of three of the four republics which had signed the 1922 Treaty on the Creation of the USSR:Belarusian Parliament chairman Stanislav Shushkevich and Prime Minister of Belarus Vyacheslav Kebich\nRussian president Boris Yeltsin and First Deputy Prime Minister of the RSFSR/Russian Federation Gennady Burbulis\nUkrainian president Leonid Kravchuk and Ukrainian prime minister Vitold Fokin"
+    "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1987,
-   "text": "Arab–Israeli conflict: An Israeli army tank transporter killed four Palestinian refugees and injured seven others during a traffic accident at the Erez Crossing on the Israel–Gaza Strip border, sparking the First Intifada.",
+   "year": 1969,
+   "text": "U.S. secretary of state William P. Rogers proposed a plan, later called the Rogers Plan, for a ceasefire in the War of Attrition; Egypt's and Jordan's acceptance of the plan over Palestine Liberation Organization objections led to civil war in Jordan in September 1970.",
    "context": [
-    "Since the declaration of Israel's establishment in 1948, conflict has existed between Israel and the surrounding Arab countries, rooted in the Israeli–Palestinian conflict. Zionists viewed the region of Palestine as the Jewish ancestral homeland and sought to establish a Jewish state or homeland there through colonization, while Arabs generally opposed Zionism, envisioning Palestine as Arab Palestinian land and an essential part of the Arab world."
+    "William Pierce Rogers was an American politician, diplomat, and attorney. A member of the Republican Party, he served as Attorney General in the administration of Dwight D. Eisenhower and as U.S. Secretary of State in the administration of Richard Nixon."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1987,
-   "text": "A man shot and killed eight people at the Australia Post building in Melbourne, before jumping to his death.",
+   "year": 1968,
+   "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
    "context": [
-    "The Queen Street massacre was a mass shooting that occurred on 8 December 1987 at Australia Post offices on 191 Queen Street in Melbourne, Victoria, when 22-year-old Frank Vitkovic, a former tennis player and law school withdrawee, entered the building on the pretext of visiting a friend, and opened fire on office workers at random with an illegally modified M1 carbine, killing eight and injuring five. After being disarmed, he crawled from an 11th-floor window and died on impact."
+    "Douglas Carl Engelbart was an American engineer, inventor, and a pioneer in many aspects of computer science. He is best known for his work on founding the field of human–computer interaction, particularly while at his Augmentation Research Center Lab in SRI International, which resulted in creation of the computer mouse, and the development of hypertext, networked computers, and precursors to graphical user interfaces. These were demonstrated at The Mother of All Demos in 1968. Engelbart's law, the observation that the intrinsic rate of human performance is exponential, is named after him."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1980,
-   "text": "English musician John Lennon  was murdered at the entrance of the Dakota, where he resided in New York City.",
+   "year": 1965,
+   "text": "A large, brilliant fireball was seen by thousands in midwestern North America before landing in Kecksburg, Pennsylvania.",
    "context": [
-    "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history."
+    "The Kecksburg UFO incident occurred on December 9, 1965, at Kecksburg, Pennsylvania, United States, when a fireball was reported by citizens of six U.S. states and Canada over Detroit, Michigan, and Windsor, Ontario. Astronomer John Balafoutas said it was likely to have been a meteor bolide burning up in the atmosphere and descending at a steep angle. NASA released a statement in 2005 reporting that experts had examined fragments from the area and determined they were from a Soviet satellite, but those original records were lost in 1987. NASA responded to court orders and Freedom of Information Act requests to search for the records. The incident gained wide notoriety in popular culture and ufology, with speculation ranging from extraterrestrial craft to debris from the Soviet space probe Kosmos 96, and is often called \"Pennsylvania's Roswell\"."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1963,
-   "text": "Pan Am Flight 214 was struck by lightning while in a holding pattern and crashed near Elkton, Maryland, U.S. killing all 81 people on board.",
+   "year": 1961,
+   "text": "Tanganyika Territory gained independence from Britain before becoming part of Tanzania three years later.",
    "context": [
-    "Pan Am Flight 214 was a scheduled flight of Pan American World Airways from San Juan, Puerto Rico, to Baltimore, and then to Philadelphia in the United States. On December 8, 1963, while flying from Baltimore to Philadelphia, the Boeing 707 crashed near Elkton, Maryland. All 81 passengers and crew on the plane were killed. The crash was Pan Am's first fatal accident with the 707, which it had introduced to its fleet five years earlier."
+    "Tanganyika was a colonial territory in East Africa which was administered by the United Kingdom in many forms from 1916 until 1961. It was initially administered under military occupation. From 20 July 1922, it was formalised into a League of Nations mandate under British rule. From 1946, it was administered by the UK as a United Nations trust territory. It bordered British East Africa to the northeast."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1941,
-   "text": "The Holocaust: The Chełmno extermination camp in occupied Poland, the first such Nazi camp to kill Jews, began operations.",
+   "year": 1960,
+   "text": "Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.",
    "context": [
-    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs."
+    "Coronation Street is a British television soap opera created by Granada Television and shown on ITV since 9 December 1960. The programme centres on a cobbled, terraced street in the fictional town of Weatherfield in Greater Manchester. The location was itself based on Salford, the hometown of the show's first screenwriter and creator, Tony Warren."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1880,
-   "text": "At an assembly of 10,000 Boers, Paul Kruger announced the fulfilment of the decision to restore the government and volksraad of the South African Republic.",
+   "year": 1948,
+   "text": "The United Nations General Assembly adopted the Genocide Convention, which defines genocide in legal terms and obligates its signatories to pursue the enforcement of its prohibition.",
    "context": [
-    "Boers are the descendants of the proto Afrikaans-speaking Free Burghers of the eastern Cape frontier in Southern Africa during the 17th, 18th, and 19th centuries. From 1652 to 1795, the Dutch East India Company controlled the Dutch Cape Colony, which the United Kingdom incorporated into the British Empire in 1806. The name of the group is derived from Trekbœr then later \"boer\", which means \"farmer\" in Dutch and Afrikaans."
+    "The United Nations General Assembly is one of the six principal organs of the United Nations (UN), serving as its main deliberative, policymaking, and representative organ. Currently in its 81st session, its powers, composition, functions, and procedures are set out in Chapter IV of the United Nations Charter."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1854,
-   "text": "Pope Pius IX promulgated the apostolic constitution Ineffabilis Deus, proclaiming the dogmatic definition of the Immaculate Conception, which holds that the Virgin Mary was conceived free of original sin.",
+   "year": 1940,
+   "text": "Second World War: British and Commonwealth forces began Operation Compass, the first major Allied military operation of the Western Desert campaign.",
    "context": [
-    "Pope Pius IX was head of the Catholic Church from 16 June 1846 until his death in February 1878."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1777,
-   "text": "American Revolutionary War: British commander-in-chief Sir William Howe withdrew his troops from the Battle of White Marsh to Philadelphia.",
+   "year": 1917,
+   "text": "First World War: Hussein al-Husayni, the Ottoman mayor of Jerusalem, surrendered the city to British forces.",
+   "context": [
+    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1911,
+   "text": "A mine explosion near Briceville, Tennessee, killed 84 miners despite a well-organized rescue effort led by the United States Bureau of Mines.",
+   "context": [
+    "The Cross Mountain Mine disaster was a coal mine explosion that occurred on December 9, 1911, near the community of Briceville, Tennessee, in the southeastern United States. In spite of a well-organized rescue effort led by the newly created Bureau of Mines, 84 miners died in the disaster. The cause of the explosion was the ignition of dust and methane gas released by a roof fall. Miners would use open oil lamps to provide a light source down in the mines."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1897,
+   "text": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
+   "context": [
+    "Marguerite Durand was a French stage actress, journalist, and a leading suffragette. She founded her own newspaper, and ran for election. She is also known for having a pet lion. The Bibliothèque Marguerite Durand was named in her honour for her contributions to the women's suffrage movement in France."
+   ]
+  },
+  {
+   "ref": "wikipedia#18",
+   "year": 1882,
+   "text": "The first edition of the magazine Argosy was published under the title The Golden Argosy as a children's weekly.",
+   "context": [
+    "Argosy was an American magazine, founded in 1882 as The Golden Argosy, a children's weekly, edited by Frank Munsey and published by E. G. Rideout. Munsey took over as publisher when Rideout went bankrupt in 1883, and after many struggles made the magazine profitable. He shortened the title to The Argosy in 1888 and targeted an audience of men and boys with adventure stories. In 1894 he switched it to a monthly schedule and in 1896 he eliminated all non-fiction and started using cheap pulp paper, making it the first pulp magazine. Circulation had reached half a million by 1907, and remained strong until the 1930s. The name was changed to Argosy All-Story Weekly in 1920 after the magazine merged with All-Story Weekly, another Munsey pulp, and from 1929 it became just Argosy."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1822,
+   "text": "In a memoir read to the French Academy of Sciences, Augustin-Jean Fresnel coined the terms linear, circular, and elliptical polarization, and reported a direct refraction experiment verifying his theory that optical rotation is a form of birefringence.",
+   "context": [
+    "The French Academy of Sciences is a learned society, founded in 1666 by Louis XIV at the suggestion of Jean-Baptiste Colbert, to encourage and protect the spirit of French scientific research. It was at the forefront of scientific developments in Europe in the 17th and 18th centuries, and is one of the earliest Academies of Sciences."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 1775,
+   "text": "American Revolutionary War: After their loss in the Battle of Great Bridge, British authorities were forced to evacuate from the Colony of Virginia.",
    "context": [
     "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
-   "ref": "wikipedia#16",
-   "year": 1660,
-   "text": "Margaret Hughes (pictured) appeared professionally on the English stage; she is thought to have been the first woman to do so.",
+   "ref": "wikipedia#21",
+   "year": 1688,
+   "text": "In one of two substantial military actions in England during the Glorious Revolution, forces loyal to William of Orange were decisively victorious at the Battle of Reading.",
    "context": [
-    "Margaret Hughes, also Peg Hughes or Margaret Hewes, was an English actress who is often credited as the first professional actress on the English stage, as a result of her appearance on 8 December 1660. \nHughes was the mistress of the Royalist English Civil War general Prince Rupert of the Rhine."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1504,
-   "text": "Ahmad ibn Abi Jum'ah wrote the Oran fatwa, arguing for the relaxation of Islamic law for forcibly converted Muslims in Spain.",
-   "context": [
-    "Abu al-Abbas Ahmad ibn Abi Jum'ah al-Maghrawi al-Wahrani was an Algerian Maliki scholar of Islamic law, active in North Africa from the end of the fifteenth century until his death. He was identified as the author of the 1504 fatwa commonly named the Oran fatwa, instructing the Muslims in Spain about how to secretly practice Islam, and granting comprehensive dispensations for them to publicly conform to Christianity and performing acts normally forbidden in Islam when necessary to survive. Because of his authorship of the fatwa he is often referred to as \"the Mufti of Oran\", although he likely issued the fatwa in Fez, not in Oran and he did not have any official capacity in either city."
+    "The Glorious Revolution was the deposition of King James II of England in November 1688. He was replaced by his daughter Mary II and her Dutch husband, James's nephew William III of Orange. The two reigned as joint monarchs of England, Scotland, and Ireland until Mary's death in 1694, after which William continued to reign alone. Jacobitism, the political movement that aimed to restore the exiled James or his descendants of the House of Stuart to the throne, persisted into the late 18th century. William's invasion has been described as the last successful invasion of England."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Vertical integration (אינטגרציה אנכית)",
+  "Paper profits (רווחים על הנייר)",
+  "Robbing Peter to pay Paul (לשדוד את פיטר כדי לשלם לפול)",
   "Net revenue retention (NRR) (שימור הכנסות נטו)",
   "Race to the bottom (מירוץ לתחתית)",
   "Skin in the game (עור במשחק)",
@@ -254,10 +289,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Kitchen-sinking (לרוקן את כל הבעיות בבת אחת)",
   "Natural hedge (גידור טבעי)",
   "Beat-and-raise (רבעון של עקיפת תחזיות והעלאת תחזית)",
-  "Catching a falling knife (לתפוס סכין נופל)",
-  "Run rate (קצב שנתי)",
-  "Golden handcuffs (אזיקי זהב)",
-  "The elephant in the room (הפיל בחדר)"
+  "Catching a falling knife (לתפוס סכין נופל)"
  ]
 }
 </input>

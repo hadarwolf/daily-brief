@@ -106,6 +106,12 @@ A general issue is that sometimes what you want to convey is a structure of clai
 
 Understanding natural selection as a concept in broad strokes is exceedingly shocking and valuable to people in the 1800s, even while you may have very vague or hazy understanding of how aggressively selection happens or the units of selection or what exactly is selected on, and a piece of writing that was throwing out claims without probabilities that conveyed the theory would be about as valuable as one that has them all very precisely right.
 
+An important part of communication is the back channel. And your "node in a network" example made me consider it's impact on information integrity. I'm not talking about replies. I'm talking about the nods, sounds, and facial expressions.
+
+It takes courage when hearing dubious things to not nod and smile politely. But by failing this test of courage, the informer is mislead, and I believe encouraged to repeat that information rather than verify it.
+
+Being a healthy node in a network requires integrity in both transmitting information and not allowing your back channel to mis-confirm information.
+
 The framing is very clear and digestible, thank you for writing.
 
 From my experience learning how to write academically all the way back in high school, "redundancy" is penalized in general academic writing (i.e. the SAT's reading section where if a word or an idea is repeated, you have to point it out as a mistake of recurrence, or the writing section where a redudant claim is deducted), and thus has a negative connotation. Though I understand the point you make as virtue no. 7, perhaps thoroughness or meticulousness in communication might serve even better as the virtue in question especially for younger readers of this post.
@@ -119,6 +125,8 @@ Quality agrees with Hygiene, Relation agrees with Targeting.
 But you reach a different conclusion on redundancy. Quantity is to not tell someone something they don't need. And while you sort of agree, you're just saying since you can't be sure what someone knows it might be worth it to say something they already know.
 
 And your point about integrity assumes an adversary. When Grice's points were about to write for someone trying to understand (And I have to agree with him. You can't make someone who wants to misunderstand understand, you shouldn't speak like a lawyer 24/7 'just in case', so just write for the people who want to understand.)
+
+There are adversaries in the world, even if your audience isn't one of them. I think the version passed through lossy compression is "don't get suckered into passing on bad info" and "don't pass on bad info on purpose".
 
 The information you think you transmit is not the information that the other receives. You require skill and constant vigilance to ensure the delta between those is as small as affordable.
 

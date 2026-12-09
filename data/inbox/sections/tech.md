@@ -20,219 +20,123 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+     "published": "2026-12-08T23:27:28+00:00",
+     "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge."
+    },
+    {
+     "ref": "ars_technica#1",
+     "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+     "published": "2026-12-08T23:09:00+00:00",
+     "summary": "Microsoft hands migration control to IT administrators."
+    },
+    {
+     "ref": "ars_technica#2",
+     "title": "US government loosens block on wind power approvals",
+     "published": "2026-12-08T20:14:43+00:00",
+     "summary": "The recent infrastructure law may be driving the approvals."
+    },
+    {
+     "ref": "ars_technica#3",
+     "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+     "published": "2026-12-08T20:04:38+00:00",
+     "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government."
+    },
+    {
+     "ref": "ars_technica#4",
+     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "published": "2026-12-08T19:53:50+00:00",
+     "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+    },
+    {
+     "ref": "ars_technica#5",
+     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+     "published": "2026-12-08T19:44:47+00:00",
+     "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+    },
+    {
+     "ref": "ars_technica#6",
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "published": "2026-12-08T19:22:29+00:00",
+     "summary": "NYT wants all Grok models trained on its articles destroyed."
+    },
+    {
+     "ref": "ars_technica#7",
+     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "published": "2026-12-08T17:53:05+00:00",
+     "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+    },
+    {
+     "ref": "ars_technica#8",
+     "title": "A tale of two production designs: Ramayana and Whalefall",
+     "published": "2026-12-08T17:42:47+00:00",
+     "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life."
+    },
+    {
+     "ref": "ars_technica#9",
+     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+     "published": "2026-12-08T17:23:27+00:00",
+     "summary": "Help raise a charity haul that's already near $9,000 in just a few days."
+    },
+    {
+     "ref": "ars_technica#10",
+     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "published": "2026-12-08T17:14:00+00:00",
+     "summary": "The new model rolls out across Google's Gemini ecosystem today."
+    },
+    {
+     "ref": "ars_technica#11",
+     "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+     "published": "2026-12-08T16:52:35+00:00",
+     "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions."
+    },
+    {
+     "ref": "ars_technica#12",
+     "title": "The EV market isn't getting a fair shake in America",
+     "published": "2026-12-08T15:00:12+00:00",
+     "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand."
+    },
+    {
+     "ref": "ars_technica#13",
+     "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+     "published": "2026-12-08T14:30:39+00:00",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
+     "ref": "ars_technica#14",
+     "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+     "published": "2026-12-08T14:12:55+00:00",
+     "summary": "These have a few neat tricks, but none are worth the price of admission."
+    },
+    {
+     "ref": "ars_technica#15",
+     "title": "After efficiency and performance, Lucid’s new platform focuses on cost",
+     "published": "2026-12-08T14:00:17+00:00",
+     "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency."
+    },
+    {
+     "ref": "ars_technica#16",
      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
      "published": "2026-12-08T02:25:21+00:00",
      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\""
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#17",
      "title": "Recovered files expose years of bar exam tampering in Arkansas",
      "published": "2026-12-07T22:30:19+00:00",
      "summary": "Alleged tampering went on for 5 years."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#18",
      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
      "published": "2026-12-07T22:07:54+00:00",
-     "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%."
+     "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#19",
      "title": "California orders wireless carriers to publish accurate signal strength maps",
      "published": "2026-12-07T21:41:12+00:00",
      "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret."
-    },
-    {
-     "ref": "ars_technica#4",
-     "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-     "published": "2026-12-07T19:02:43+00:00",
-     "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
-    },
-    {
-     "ref": "ars_technica#5",
-     "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-     "published": "2026-12-07T17:52:54+00:00",
-     "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient."
-    },
-    {
-     "ref": "ars_technica#6",
-     "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-     "published": "2026-12-07T17:17:43+00:00",
-     "summary": "The 2026 season delivered some good racing despite flawed technical regulations."
-    },
-    {
-     "ref": "ars_technica#7",
-     "title": "Ars Live: How to make sure AI benefits society",
-     "published": "2026-12-07T16:00:39+00:00",
-     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
-    },
-    {
-     "ref": "ars_technica#8",
-     "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
-     "published": "2026-12-07T15:15:45+00:00",
-     "summary": "The new GT-S is more performance-focused than the Grand Touring."
-    },
-    {
-     "ref": "ars_technica#9",
-     "title": "A love letter to arcades: How I helped make Arcade Dreams",
-     "published": "2026-12-07T14:37:31+00:00",
-     "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games."
-    },
-    {
-     "ref": "ars_technica#10",
-     "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-     "published": "2026-12-07T14:27:44+00:00",
-     "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
-    },
-    {
-     "ref": "ars_technica#11",
-     "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-     "published": "2026-12-07T13:20:40+00:00",
-     "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not."
-    },
-    {
-     "ref": "ars_technica#12",
-     "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-     "published": "2026-12-07T12:18:49+00:00",
-     "summary": "“You always gotta make a choice, Miles, or the choice will make you.”"
-    },
-    {
-     "ref": "ars_technica#13",
-     "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-     "published": "2026-12-06T17:29:12+00:00",
-     "summary": "\"We will transform you from tools of the military into symbols of prosperity.\""
-    }
-   ]
-  },
-  {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "עם 5.1 מיליארד דולר גיוסים, 29 אקזיטים ו-5 יוניקורנים חדשים, הסייבר הישראלי הוא ליגה משל עצמו",
-     "published": "2026-12-08T13:05:01+00:00",
-     "summary": "תחום הסייבר הישראלי מראה שהוא כנראה משחק בליגה משל עצמו. לפי דוח State of the Cyber Nation של קרן ההון סיכון YL Ventures שמתפרסם היום (ג'), חברות הסייבר הישראליות גייסו מתחילת 2026 סכום של 5.1 מיליארד דולר. מדובר בנתון זהה לזה של 2025 כולה – למרות שהשנה עוד לא נגמרה, כך שהוא יכול עוד לצמוח, […] The post עם 5.1 מיליארד דולר גיוסים, 29 אקזיטים ו-5 יוניקורנים חדשים, הסייבר הישראלי הוא ליגה משל עצמו a"
-    },
-    {
-     "ref": "geektime#1",
-     "title": "הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים",
-     "published": "2026-12-08T13:00:05+00:00",
-     "summary": "רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת\"מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים – ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות. איש […] The post הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים appeared first"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
-     "published": "2026-12-08T12:59:02+00:00",
-     "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. […] The post בואו לפגוש את הישראלים שאחראים על הפיתוח"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "חושבים להקים סטארטאפ בלי לעזוב את העבודה הנוכחית שלכם? תחשבו שוב",
-     "published": "2026-12-08T12:00:17+00:00",
-     "summary": "\"יש לי סטארטאפ, אבל אגיע ל-ARR של חצי מיליון דולר – ורק אז אתפטר מהעבודה\". המשפט הזה אולי נשמע אחראי, נשמע בוגר, נשמע כמו תוכנית, אבל בפועל, זו אחת מההחלטות היקרות ביותר שמייסד יכול לקבל. בשנים האחרונות אנחנו נחשפים לטרנד חדש – יותר ויותר יזמים ישראלים בוחרים להמשיך לעבוד במשרה מלאה בזמן שהם מקימים את […] The post חושבים להקים סטארטאפ בלי לעזוב את העבודה הנוכחית שלכם? תחשבו שוב appeared first on ג"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם",
-     "published": "2026-12-08T09:38:02+00:00",
-     "summary": "ארגונים רבים גילו בשנה האחרונה מכשול מרכזי בדרך לפרודקשן: הפער בין דמו מוצלח של סוכן AI לבין מערכת שבאמת מחוברת לדאטה העסקי, ופועלת בצורה מאובטחת. זאת כבר לא אפשרות תיאורטית, אלא דרישה עסקית מיידית למערכת סוכנים שמבינה את ההקשר הארגוני, משתמשת בכלים מותאמים אישית ושומרת על חיבוריות מאובטחת. כדי לגשר על הפער הזה, חברת Commit […] The post מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם "
-    },
-    {
-     "ref": "geektime#5",
-     "title": "חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי",
-     "published": "2026-12-08T09:12:23+00:00",
-     "summary": "חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, […] The post חצי שנה אחרי שנחשף: A Security רוכש סטארט"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "\"הסעיף הסודי\" נחשף וגורר את ישראל לסערת NVIDIA",
-     "published": "2026-12-08T08:15:10+00:00",
-     "summary": "בשבועות האחרונים NVIDIA היתה במוקד של הכותרות בעולם סביב שערוריות ג'נסן הואנג וקשריו עם אליס הואנג, החשודה לכאורה בריגול עבור סין. במקביל לשערוריות הללו, הגיעו החקירות של הממשל האמריקאי, וכעת גם מתחילים להיחשף סודות נוספים של החברה, כשהפעם גם הפעילות הישראלית של החברה נמצאת על המוקד. ההסכם הסודי של NVIDIA סביב ישראל ב-CBS News פרסמו […] The post \"הסעיף הסודי\" נחשף וגורר את ישראל לסערת NVIDIA appea"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "וואטסאפ חושפת כלי חדש שיגן עליכם מעקיצות",
-     "published": "2026-12-08T07:26:39+00:00",
-     "summary": "כולנו מכירים את ההודעות האלו: \"החבילה שלך ממתינה במכס\" או הצעה מפתה להכנסה פסיבית מהבית ממספר לא מוכר. וואטסאפ החליטה לשים לזה סוף ומשיקה כלי הגנה חדש שיזהה ניסיונות עוקץ בזמן אמת. החלק המעניין? החברה מבטיחה לעשות את זה בלי לשבור את ההצפנה מקצה לקצה שלה. וואטסאפ הודיעה היום (ג') כי השיקה כלי חדש בשם […] The post וואטסאפ חושפת כלי חדש שיגן עליכם מעקיצות appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#8",
-     "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר",
-     "published": "2026-12-08T07:01:47+00:00",
-     "summary": "כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה – אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים […] The post 4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר a"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "הפסקת לכתוב קוד ועברת \"לנהל סוכנים\"? ברכותיי, נפלת למלכודת",
-     "published": "2026-12-07T17:22:52+00:00",
-     "summary": "אני בנאדם מאוד אסוציאטיבי מטבעו, המוח שלי קופץ כל הזמן בין עולמות לא קשורים ומחבר נקודות שבמבט ראשון אין ביניהן שום קשר. בגלל המערכונים שלי על ההייטק, אנשים נוטים להניח שזו פשוט \"יצירתיות\", אבל בעולם הקומדיה יש לזה שם ושיטה. יש סטוריטלינג, יש הקצנה אבסורדית, ויש קומדיה אובזרבטיבית (שאני מת על זה), לתפוס סיטואציות יומיומיות […] The post הפסקת לכתוב קוד ועברת \"לנהל סוכנים\"? ברכותיי, נפלת למלכודת app"
-    },
-    {
-     "ref": "geektime#10",
-     "title": "סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר",
-     "published": "2026-12-07T14:00:41+00:00",
-     "summary": "חברת Chainalysis, שמפתחת פלטפורמה למעקב אחרי תנועות כספים בבלוקצ'יין ומניעת הונאות, הודיעה היום (ב') על רכישת Gen Labs, סטארטאפ ישראלי שפעל עד עכשיו מתחת לרדאר, ופיתח תשתיות בלוקצ'יין לתשלומים של סוכני AI. סכום העסקה לא פורסם רשמית, אבל לפי הערכות בשוק מדובר בעסקת מניות שעשויה להגיע לשווי של כ-100 מיליון דולר. \"סוכני AI מתחילים להעביר […] The post סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליו"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
-     "published": "2026-12-07T13:05:34+00:00",
-     "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר – ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. […] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם? "
-    },
-    {
-     "ref": "geektime#12",
-     "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
-     "published": "2026-12-07T13:00:00+00:00",
-     "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד […] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק app"
-    },
-    {
-     "ref": "geektime#13",
-     "title": "לפני שאתם רצים להוסיף עוד GPU… בדקתם את הקאש?",
-     "published": "2026-12-07T12:00:19+00:00",
-     "summary": "מאת גיל כהן נניח שחזרתם אחרי כמה ימים לשיחה ישנה בקלוד, וכתבתם רק חמש מילים: \"תקן את הבאג שמצאנו קודם\". מבחינתכם זו בקשה קטנה, אבל כדי להבין אותה, המודל זקוק להקשר: ההודעות הקודמות, הקוד שכתבתם, הקבצים שצירפתם ואולי גם פלט של פקודות שהסוכן הריץ לאורך השיחה. קלוד אמנם שומר את היסטוריית השיחה, אבל מודל השפה […] The post לפני שאתם רצים להוסיף עוד GPU… בדקתם את הקאש? appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#14",
-     "title": "חבילות \"החו\"ל כלול\" בסלולר חוזרות. כמה זה עולה ומה תקבלו?",
-     "published": "2026-12-07T11:17:56+00:00",
-     "summary": "עונת הטיסות כבר מאחורינו וחופשת פסח נראית רחוקה מאי פעם, אולם חברת פלאפון הכריזה היום על כמה חבילות סלולר חדשות עם טוויסט שהחזיר אותנו ל-2018 ול-2022: החו\"ל כלול. לא צריך לרכוש חבילות או eSIM נפרד פלאפון השיקה הבוקר מספר חבילות סלולר יקרות יותר ופחות, וחלקן כוללות כבר חבילות גלישה ושיחות בחו\"ל במחיר החודשי שתשלמו. בואו […] The post חבילות \"החו\"ל כלול\" בסלולר חוזרות. כמה זה עולה ומה תקבלו? appeared"
-    },
-    {
-     "ref": "geektime#15",
-     "title": "מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35?",
-     "published": "2026-12-07T09:01:49+00:00",
-     "summary": "מאת קובי אוחנה נניח שאתם מרוויחים 25 אלף שקל ברוטו בחודש. לא רע בכלל. אולי יש לכם גם תוכנית בונוסים, רכב או אופציות בחברה. החלטתם לעשות סדר בחשבון שלכם ואתם פותחים סוף סוף את דוח הפנסיה, שמגיע כל חודש במייל המשעמם ביקום. ואז אתם מגלים משהו מעניין: הקרן מחשבת את הפנסיה שלכם לפי משכורת של […] The post מדריך ההייטקיסט לפנסיה: איך עושים 3.9 מיליון שקלים בגיל 35? appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#16",
-     "title": "אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה",
-     "published": "2026-12-07T07:49:48+00:00",
-     "summary": "חודש דצמבר הגיע, וזה אומר שהגיע הזמן לסיכומי השנה. בין ה-Spotify Wrapped שלכם שמעיד על טעם מוזיקלי עילאי ויוצא דופן לתחרות פודקאסט השנה שתתחיל ממש בקרוב, יש גם את רשימת אפליקציות השנה של חברת Apple, שמדי שנה בוחרת את הזרקור על האפליקציות והמשחקים הכי טובים לדעתה. אז השנה אמנם אין אפליקציה או משחק ישראלי ברשימה […] The post אפל בחרה את המשחק הטוב ביותר ל-2026, וישראלים לא יאהבו את הבחירה appeared f"
-    },
-    {
-     "ref": "geektime#17",
-     "title": "מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD",
-     "published": "2026-12-07T07:00:49+00:00",
-     "summary": "יש לא מעט שיקולים שמשפיעים על קבלת החלטות בחברה של 1.5 טריליון דולר. זה יכול להיות נתונים, החלטות של רגולטור, נתחי שוק, בעיות בשרשראות אספקה וכן, לפעמים זה גם יכול להיות פשוט אגו. בפגישת המשקיעים השנתית של טסלה הודה אילון מאסק כי שינה את לוחות הזמנים של אחת ההשקות הקריטיות ביותר של החברה – ולא […] The post מאסק מודה: שינינו את ההשקה של טסלה כדי לנצח את MKBHD appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#18",
-     "title": "הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפית בעולם",
-     "published": "2026-12-06T17:23:13+00:00",
-     "summary": "אם השתמשתם במחשב בתחילת שנות ה-2000, יש סיכוי מצוין שהדבר הראשון שראיתם היה גבעה ירוקה, שמעליה שמיים כחולים יפהפיים עם עננים לבנים. על Bliss, התמונה הזו, שנחשבת לתמונה הנצפית ביותר בהיסטוריה, אחראי הצלם האמריקאי הוותיק צ'ארלס \"צ'אק\" או'ריר. עכשיו נודע שאו'ריר הלך לעולמו ב-17 בנובמבר בביתו בצפון קרוליינה בגיל 84, לאחר מאבק קצר במחלת הסרטן, […] The post הלך לעולמו צלם הרקע של Windows XP, התמונה הנצפ"
-    },
-    {
-     "ref": "geektime#19",
-     "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\"",
-     "published": "2026-12-06T15:17:07+00:00",
-     "summary": "בואו נודה על האמת, עד שנסיים לכתוב את השורות האלה, בטח כבר נוציא עוד פוש על מודל שטורף מחדש את הקלפים במחלקות ה-R&D,‏ Product,‏ BizTech,‏ DevOps,‏ Data Science ועוד. קצב העדכונים סביבנו רץ על סטרואידים, ומושגים כמו יעילות וזמן עבודה משתנים ב-180 מעלות. אז איך בכלל מפתחים במציאות כזאת, ומה קריטי לעשות כדי להישאר במשחק? […] The post \"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\" appeared fi"
-    },
-    {
-     "ref": "geektime#20",
-     "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
-     "published": "2026-12-06T14:52:06+00:00",
-     "summary": "אם חשבתם שהשבוע שלכם בעבודה היה קשוח, כנראה שלא ישבתם בחקירה של חברי הקונגרס האמריקאי. במהלך סוף השבוע התפרסם התמליל הרשמי מעדותו של מנכ\"ל אנבידיה, ג'נסן הואנג, שהעיד בדלתיים סגורות בפני ועדת החוץ של בית הנבחרים (להבדיל מעדותו מול ועדת הבנקאות של הסנאט), והמספרים שם… איך נאמר… לא מחמיאים במיוחד. על פי הודעת הוועדה, במהלך […] The post 138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\" appeared first "
     }
    ]
   },
@@ -242,93 +146,93 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "HashiCorp Has Been Breached",
-     "published": "2026-12-08T12:57:15+00:00",
-     "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 206 # Comments: 46"
+     "title": "GameStop exits its entire Bitcoin position at below purchase price",
+     "published": "2026-12-09T00:32:14+00:00",
+     "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 158 # Comments: 81"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Ten years ago I asked HN for help",
-     "published": "2026-12-08T08:17:34+00:00",
-     "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to any"
+     "title": "After the Lead Detonation in Iowa",
+     "published": "2026-12-08T20:58:32+00:00",
+     "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 301 # Comments: 202"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-     "published": "2026-12-08T01:43:08+00:00",
-     "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 295 # Comments: 162"
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "published": "2026-12-08T19:57:30+00:00",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 246 # Comments: 88"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Finding a zero-day RCE in Zoom's custom video codec",
-     "published": "2026-12-08T01:32:55+00:00",
-     "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 263 # Comments: 44"
+     "title": "Vega",
+     "published": "2026-12-08T19:19:10+00:00",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 315 # Comments: 82"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-     "published": "2026-12-07T23:34:06+00:00",
-     "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 446 # Comments: 401"
+     "title": "Copilot Fusion",
+     "published": "2026-12-08T17:50:55+00:00",
+     "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 168 # Comments: 102"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-     "published": "2026-12-07T21:20:41+00:00",
-     "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 315 # Comments: 108"
+     "title": "Frank Miller has died",
+     "published": "2026-12-08T17:15:28+00:00",
+     "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 269 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "published": "2026-12-07T21:06:26+00:00",
-     "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 675 # Comments: 155"
+     "title": "Nano Banana 3",
+     "published": "2026-12-08T17:03:55+00:00",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 895 # Comments: 448"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-     "published": "2026-12-07T19:49:54+00:00",
-     "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 388 # Comments: 114"
+     "title": "State of AI, 2026",
+     "published": "2026-12-08T17:00:16+00:00",
+     "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 343 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-     "published": "2026-12-07T19:11:24+00:00",
-     "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 418 # Comments: 89"
+     "title": "The EU is sneaking Chat Control through the backdoor",
+     "published": "2026-12-08T16:59:41+00:00",
+     "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 692 # Comments: 286"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Thank You HN: Six Years of Mathematics",
-     "published": "2026-12-07T18:46:09+00:00",
-     "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year"
+     "title": "Life has seven secrets but I can only remember one at a time",
+     "published": "2026-12-08T16:36:12+00:00",
+     "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 216 # Comments: 83"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Ask HN: Is learning a waste of time?",
-     "published": "2026-12-07T17:37:36+00:00",
-     "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" i"
+     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "published": "2026-12-08T14:48:53+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 716 # Comments: 501"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "They are vibecoding in the field",
-     "published": "2026-12-07T17:00:54+00:00",
-     "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 615 # Comments: 327"
+     "title": "Ask HN: I'm burned out",
+     "published": "2026-12-08T14:25:02+00:00",
+     "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work o"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Small acts of kindness matter more than you think (2023)",
-     "published": "2026-12-07T16:44:34+00:00",
-     "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 405 # Comments: 236"
+     "title": "Security Update Regarding HashiCorp CI Systems",
+     "published": "2026-12-08T12:57:15+00:00",
+     "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 761 # Comments: 329"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-     "published": "2026-12-07T15:39:06+00:00",
-     "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (f"
+     "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+     "published": "2026-12-08T12:47:49+00:00",
+     "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 164 # Comments: 29"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Critical Vulnerability Chain in TeamViewer Clients",
-     "published": "2026-12-07T11:35:17+00:00",
-     "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 564 # Comments: 152"
+     "title": "Local LLM development is here?",
+     "published": "2026-12-08T11:43:29+00:00",
+     "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 272 # Comments: 291"
     }
    ]
   },
@@ -359,18 +263,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
      "published": "2026-12-03T19:00:01+00:00",
      "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes . Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engi"
-    },
-    {
-     "ref": "ieee_spectrum#4",
-     "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-     "published": "2026-12-01T19:00:01+00:00",
-     "summary": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent p"
-    },
-    {
-     "ref": "ieee_spectrum#5",
-     "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-     "published": "2026-12-01T15:00:01+00:00",
-     "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the"
     }
    ]
   },
@@ -380,30 +272,41 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
+     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+     "published": "2026-12-08T17:00:00+00:00",
+     "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+    },
+    {
+     "ref": "mit_tech_review#1",
+     "title": "Energy Systems for the Future",
+     "published": "2026-12-08T15:54:39+00:00"
+    },
+    {
+     "ref": "mit_tech_review#2",
      "title": "The Download: The retro tech revival and AI’s communication problem",
      "published": "2026-12-08T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…"
     },
     {
-     "ref": "mit_tech_review#1",
+     "ref": "mit_tech_review#3",
      "title": "Why nostalgia and retro tech went mainstream this year",
      "published": "2026-12-08T09:40:15+00:00",
      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…"
     },
     {
-     "ref": "mit_tech_review#2",
+     "ref": "mit_tech_review#4",
      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
      "published": "2026-12-07T18:28:21+00:00",
      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
     },
     {
-     "ref": "mit_tech_review#3",
+     "ref": "mit_tech_review#5",
      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
      "published": "2026-12-07T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…"
     },
     {
-     "ref": "mit_tech_review#4",
+     "ref": "mit_tech_review#6",
      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
      "published": "2026-12-07T11:21:08+00:00",
      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
@@ -416,51 +319,51 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "The Datasette JSON API (Datasette Advent Day 8)",
+     "published": "2026-12-08T23:58:28+00:00",
+     "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette"
+    },
+    {
+     "ref": "simon_willison#1",
+     "title": "Earshot: speech to text that stays on your device",
+     "published": "2026-12-08T22:38:00+00:00",
+     "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to"
+    },
+    {
+     "ref": "simon_willison#2",
+     "title": "Quoting Anthropic",
+     "published": "2026-12-08T19:17:25+00:00",
+     "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography"
+    },
+    {
+     "ref": "simon_willison#3",
      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
      "published": "2026-12-07T23:57:32+00:00",
      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display "
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#4",
      "title": "A web app for running live transcription through Cohere Transcribe 2",
      "published": "2026-12-07T21:46:56+00:00",
      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#5",
      "title": "datasette-llm 0.3a0",
      "published": "2026-12-07T07:03:41+00:00",
      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#6",
      "title": "LLM UI Smells & How to Avoid Them",
      "published": "2026-12-07T05:33:18+00:00",
      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#7",
      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
      "published": "2026-12-06T21:40:29+00:00",
      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more "
-    },
-    {
-     "ref": "simon_willison#5",
-     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-     "published": "2026-12-05T23:57:34+00:00",
-     "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. "
-    },
-    {
-     "ref": "simon_willison#6",
-     "title": "datasette-llm 0.2a0",
-     "published": "2026-12-05T23:12:52+00:00",
-     "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but "
-    },
-    {
-     "ref": "simon_willison#7",
-     "title": "Quoting Joint statement from OpenAI and Anthropic",
-     "published": "2026-12-05T18:13:53+00:00",
-     "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca"
     }
    ]
   },
@@ -470,63 +373,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "Roblox’s AI game-making tool is rolling out in the US",
-     "published": "2026-12-08T14:00:00+00:00",
-     "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players aged nine or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier this year, initially making it […]"
+     "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+     "published": "2026-12-08T22:37:20+00:00",
+     "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]"
     },
     {
      "ref": "the_verge#1",
-     "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-     "published": "2026-12-08T14:00:00+00:00",
-     "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in addition to the other people or pets in their Circle. The new app works on […]"
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "published": "2026-12-08T21:31:00+00:00",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]"
     },
     {
      "ref": "the_verge#2",
-     "title": "The Verge’s 2026 in review",
-     "published": "2026-12-08T13:35:49+00:00",
-     "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]"
+     "title": "Apple’s robot HomeView may launch next year",
+     "published": "2026-12-08T21:25:51+00:00",
+     "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]"
     },
     {
      "ref": "the_verge#3",
-     "title": "The year the techlash came to city council",
-     "published": "2026-12-08T13:00:00+00:00",
-     "summary": "In town meetings across the country this year, citizens got angry - and creative. In Huntington, West Virginia, residents appeared to make enough of a ruckus in an overflow room that it shook the livestream camera. In San Diego, Darth Vader showed up to mock support for Flock surveillance cameras. At a fiscal court meeting […]"
+     "title": "Brand-new PS5 games can ship on disc in 2028",
+     "published": "2026-12-08T20:34:50+00:00",
+     "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]"
     },
     {
      "ref": "the_verge#4",
-     "title": "Laptops in 2026 are all about the haves and the have-nots",
-     "published": "2026-12-08T12:00:00+00:00",
-     "summary": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised costs - asking people to pay more for […]"
+     "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+     "published": "2026-12-08T20:31:25+00:00",
+     "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]"
     },
     {
      "ref": "the_verge#5",
-     "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
-     "published": "2026-12-08T12:00:00+00:00",
-     "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent […]"
+     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+     "published": "2026-12-08T19:40:46+00:00",
+     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]"
     },
     {
      "ref": "the_verge#6",
-     "title": "New York Times sues SpaceX over Grok copyright infringement",
-     "published": "2026-12-08T11:35:34+00:00",
-     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]"
+     "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+     "published": "2026-12-08T19:23:46+00:00",
+     "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]"
     },
     {
      "ref": "the_verge#7",
-     "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-     "published": "2026-12-08T00:40:03+00:00",
-     "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]"
+     "title": "A data center trade group set new standards for companies",
+     "published": "2026-12-08T18:46:52+00:00",
+     "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]"
     },
     {
      "ref": "the_verge#8",
-     "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-     "published": "2026-12-07T23:51:17+00:00",
-     "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]"
+     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+     "published": "2026-12-08T18:21:20+00:00",
+     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]"
     },
     {
      "ref": "the_verge#9",
-     "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-     "published": "2026-12-07T23:46:01+00:00",
-     "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]"
+     "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+     "published": "2026-12-08T18:14:38+00:00",
+     "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]"
     }
    ]
   }
