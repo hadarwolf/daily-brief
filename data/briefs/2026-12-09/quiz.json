@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-09",
+  "questions": [
+    {
+      "id": "quiz-ai-cryptography-freeze",
+      "section": "tech",
+      "story_id": "ai-cryptography-freeze",
+      "answer_index": 3,
+      "en": {
+        "question": "What change did Anthropic make to its usage policy this week?",
+        "options": [
+          "It open-sourced a new post-quantum encryption algorithm",
+          "It required every cryptography researcher to get a government security clearance before using Claude",
+          "It stopped offering Claude to companies in the financial industry",
+          "It banned using Claude to develop new or improved methods for breaking widely used cryptography"
+        ],
+        "explanation": "Anthropic updated its usage policy to prohibit using Claude to find new ways to break widely used cryptography, after its own models proved capable of finding genuine weaknesses in cryptographic systems."
+      },
+      "he": {
+        "question": "איזה שינוי ביצעה אנתרופיק במדיניות השימוש שלה השבוע?",
+        "options": [
+          "היא פתחה בקוד פתוח אלגוריתם הצפנה פוסט-קוונטי חדש",
+          "היא חייבה כל חוקר קריפטוגרפיה לקבל אישור סיווג ביטחוני ממשלתי לפני שימוש בקלוד",
+          "היא הפסיקה להציע את קלוד לחברות בענף הפיננסי",
+          "היא אסרה להשתמש בקלוד לפיתוח שיטות חדשות או משופרות לפריצת הצפנה נפוצה"
+        ],
+        "explanation": "אנתרופיק עידכנה את מדיניות השימוש שלה כדי לאסור שימוש בקלוד למציאת דרכים חדשות לפריצת הצפנה נפוצה, אחרי שהמודלים שלה עצמם הוכיחו יכולת למצוא חולשות אמיתיות במערכות הצפנה."
+      }
+    },
+    {
+      "id": "quiz-europe-security-cracks",
+      "section": "geopolitics",
+      "story_id": "europe-security-cracks",
+      "answer_index": 1,
+      "en": {
+        "question": "What is the Pentagon threatening to do if the US government shuts down?",
+        "options": [
+          "Impose new sanctions on European Union member states",
+          "Pull US troops out of Europe and halt aid to Ukraine",
+          "Deploy additional US troops to NATO's eastern flank",
+          "Cancel all upcoming joint NATO military exercises"
+        ],
+        "explanation": "The Pentagon is using the threat of withdrawing US troops from Europe and halting Ukraine aid as leverage to push Congress toward a budget deal before the shutdown deadline."
+      },
+      "he": {
+        "question": "במה מאיים הפנטגון אם הממשל האמריקאי יושבת?",
+        "options": [
+          "להטיל סנקציות חדשות על מדינות האיחוד האירופי",
+          "להוציא כוחות אמריקאים מאירופה ולהקפיא סיוע לאוקראינה",
+          "לפרוס כוחות אמריקאים נוספים באגף המזרחי של נאט\"ו",
+          "לבטל את כל התרגילים הצבאיים המשותפים הקרובים של נאט\"ו"
+        ],
+        "explanation": "הפנטגון משתמש באיום של הוצאת כוחות אמריקאים מאירופה והקפאת הסיוע לאוקראינה כקלף מיקוח כדי לדחוף את הקונגרס להסכם תקציבי לפני המועד האחרון."
+      }
+    },
+    {
+      "id": "quiz-eisenkot-coalition-draft-deal",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-coalition-draft-deal",
+      "answer_index": 1,
+      "en": {
+        "question": "What does the disputed coalition framework between Yesh! and United Torah Judaism actually do?",
+        "options": [
+          "It merges the ultra-Orthodox school system into the state curriculum",
+          "It exempts full-time yeshiva students from military service while requiring conscription for those who aren't studying, without preset recruitment quotas",
+          "It allocates a new state budget for settlement expansion",
+          "It lowers Israel's electoral threshold for small parties"
+        ],
+        "explanation": "The leaked framework exempts full-time yeshiva students from service and requires conscription for ultra-Orthodox men who aren't studying, but critics say it sets no binding recruitment quotas, sanctions or oversight."
+      },
+      "he": {
+        "question": "מה בפועל קובע מתווה הגיוס השנוי במחלוקת בין ישר! ליהדות התורה?",
+        "options": [
+          "הוא ממזג את מערכת החינוך החרדית לתוך תוכנית הלימודים הממלכתית",
+          "הוא פוטר לומדי תורה במשרה מלאה משירות צבאי, לצד חובת גיוס למי שאינו לומד, בלי מכסות גיוס מראש",
+          "הוא מקצה תקציב מדינה חדש להרחבת התיישבות",
+          "הוא מוריד את אחוז החסימה בבחירות לכנסת"
+        ],
+        "explanation": "המתווה שדלף פוטר לומדי תורה במשרה מלאה משירות ומחייב גיוס למי שאינו לומד, אך מבקריו טוענים שהוא נעדר יעדי גיוס מחייבים, סנקציות או פיקוח."
+      }
+    }
+  ]
+}

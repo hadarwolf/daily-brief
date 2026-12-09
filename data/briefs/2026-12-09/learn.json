@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-09",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-09T03:51:27+00:00",
+  "stories": [
+    {
+      "id": "word-capex",
+      "kind": "word",
+      "en": {
+        "headline": "Capex (הוצאת הון)",
+        "scroll": "Capex is what a company spends on long-term assets like factories or equipment, as opposed to its day-to-day running costs.",
+        "coffee": "Capex, short for capital expenditure, is money spent buying or upgrading assets a business expects to use for years — machinery, buildings, a data center — rather than consuming right away. It sits opposite opex (operating expenditure), the recurring cost of simply keeping the lights on. Analysts track capex closely because it signals how aggressively a company is investing in future growth versus returning cash to shareholders. Example: \"The chipmaker raised its capex guidance by 20% to fund new fabs.\"",
+        "deep": "Accountants treat capex differently from an ordinary expense: instead of hitting the income statement all at once, it's capitalized on the balance sheet and depreciated over the asset's useful life, spreading the cost across the years it actually helps generate revenue.\n\nThe common confusion is capex versus opex. Buying a delivery truck is capex; the fuel and repairs to run it are opex. A cloud company buying servers books capex; renting the same capacity from AWS turns that capex into opex for the renter — one reason \"cloud migration\" is often pitched to CFOs as a balance-sheet story, not just a technical one.\n\nA second distinction worth knowing: maintenance capex (replacing worn-out equipment, just to stand still) versus growth capex (new factories, new stores, meant to expand the business). Investors read heavy growth capex as a bet on the future, and shrinking maintenance capex as a warning sign that a company is under-investing in its existing assets.\n\nExample sentences: \"Capex intensity is unusually high for a software firm because they're building their own data centers.\" \"Free cash flow is operating cash flow minus capex.\" In Hebrew: הוצאת הון (hotza'at hon)."
+      },
+      "he": {
+        "headline": "Capex (הוצאת הון)",
+        "scroll": "הוצאת הון (capex) היא כסף שחברה משקיעה בנכסים לטווח ארוך, כמו מפעלים או ציוד, בניגוד להוצאות התפעול השוטפות שלה.",
+        "coffee": "Capex, קיצור של capital expenditure, הוא כסף שמשמש לרכישה או שיפור של נכסים שהחברה מתכננת להשתמש בהם לשנים — מכונות, מבנים, מרכז נתונים — בניגוד לצריכה מיידית. הוא עומד בניגוד ל-opex (הוצאות תפעול), ההוצאה השוטפת רק כדי להחזיק את העסק פעיל. אנליסטים עוקבים אחרי ה-capex כי הוא מעיד עד כמה אגרסיבית החברה משקיעה בצמיחה עתידית לעומת החזרת מזומן לבעלי המניות. לדוגמה: \"יצרנית השבבים העלתה את תחזית ה-capex שלה ב-20% למימון מפעלי ייצור חדשים\".",
+        "deep": "רואי חשבון מתייחסים ל-capex אחרת מהוצאה רגילה: במקום לרשום אותו בבת אחת בדוח רווח והפסד, הוא נרשם כנכס במאזן ומופחת (depreciation) על פני אורך החיים השימושי של הנכס, כך שההוצאה מתפזרת על פני השנים שבהן הוא בפועל מייצר הכנסה.\n\nהבלבול הנפוץ הוא capex לעומת opex. רכישת משאית הפצה היא capex; הדלק והתיקונים להפעלתה הם opex. חברת מחשוב ענן שרוכשת שרתים רושמת capex; חברה ששוכרת את אותה יכולת מ-AWS הופכת אותו ל-opex עבור השוכר — אחת הסיבות ש\"מעבר לענן\" נמכר למנהלי כספים כסיפור של מאזן, לא רק סיפור טכנולוגי.\n\nהבחנה שנייה שחשוב להכיר: capex לתחזוקה (החלפת ציוד מתכלה, רק כדי לעמוד במקום) לעומת capex לצמיחה (מפעלים וחנויות חדשות, שנועדו להרחיב את העסק). משקיעים קוראים capex גבוה לצמיחה כהתערבות על העתיד, וירידה ב-capex לתחזוקה כסימן אזהרה שחברה משקיעה פחות מהנדרש בנכסים הקיימים שלה.\n\nמשפטי דוגמה: \"עצימות ה-capex גבוהה באופן חריג לחברת תוכנה כי הם בונים מרכזי נתונים משלהם\". \"תזרים מזומנים חופשי הוא תזרים מזומנים מפעילות בניכוי capex\"."
+      },
+      "tags": [
+        "business-vocab",
+        "accounting",
+        "investing"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-golden-handcuffs",
+      "kind": "word",
+      "en": {
+        "headline": "Golden handcuffs (אזיקי זהב)",
+        "scroll": "Golden handcuffs are financial incentives, like unvested stock or a big bonus, structured so that leaving a job too soon costs an employee real money.",
+        "coffee": "The phrase describes compensation designed to retain, not just reward: a multi-year stock vesting schedule, a retention bonus that must be repaid if you quit early, or a pension that only pays out after a long tenure. The employee is well paid, but walking away means forfeiting money already \"earned\" on paper. Example: \"She hated the job but stayed three more years because of the golden handcuffs — a million dollars in unvested shares.\"",
+        "deep": "Golden handcuffs are a retention tool, distinct from a golden parachute, which pays an executive on the way out (often after a takeover or firing), not for staying. Handcuffs work in the opposite direction: they impose a cost on leaving.\n\nThe classic form is equity with a vesting cliff — stock that converts to real ownership only after, say, four years, with nothing paid if you leave in year one. Tech and finance firms use this heavily to stop employees from being poached. A softer version is deferred cash bonuses that claw back if you resign before a set date.\n\nA common confusion: golden handcuffs aren't illegal or secret — they're disclosed in an offer letter — but they can trap people in jobs they've outgrown, which is why some employees deliberately negotiate shorter vesting periods. Example sentences: \"The startup used golden handcuffs to keep its founding engineers through the acquisition.\" \"He finally broke free of the golden handcuffs when his last tranche vested.\" In Hebrew: אזיקי זהב (azikei zahav)."
+      },
+      "he": {
+        "headline": "Golden handcuffs (אזיקי זהב)",
+        "scroll": "אזיקי זהב הם תמריצים כספיים, כמו מניות שלא הבשילו עדיין או בונוס גדול, שבנויים כך שעזיבת העבודה מוקדם מדי עולה לעובד כסף ממשי.",
+        "coffee": "המונח מתאר תגמול שנועד להשאיר את העובד במקום, לא רק לתגמל אותו: תוכנית הבשלה (vesting) של מניות על פני כמה שנים, בונוס שימור שצריך להחזיר אם מתפטרים מוקדם, או פנסיה שמשתלמת רק אחרי קביעות ארוכה. העובד מתוגמל היטב, אבל עזיבה פירושה הפסד של כסף שכבר \"הרוויח\" על הנייר. לדוגמה: \"היא שנאה את העבודה אבל נשארה עוד שלוש שנים בגלל אזיקי הזהב — מיליון דולר במניות שלא הבשילו\".",
+        "deep": "אזיקי זהב הם כלי שימור, בשונה ממצנח זהב (golden parachute) שמשלם למנהל בדרך לצאת, לעתים קרובות אחרי רכישה או פיטורים, ולא על הישארות. אזיקי הזהב פועלים בכיוון ההפוך: הם מטילים מחיר על עזיבה.\n\nהצורה הקלאסית היא הון מניות עם \"צוק הבשלה\" (vesting cliff) — מניות שמתממשות לבעלות ממשית רק לאחר, למשל, ארבע שנים, בלי שום תשלום אם עוזבים בשנה הראשונה. חברות טכנולוגיה ופיננסים משתמשות בכך רבות כדי למנוע מעובדים לעבור לחברה מתחרה. גרסה רכה יותר היא בונוסים דחויים במזומן שצריך להחזיר אם מתפטרים לפני תאריך מסוים.\n\nבלבול נפוץ: אזיקי זהב אינם בלתי חוקיים או סודיים — הם מפורטים במכתב ההצעה — אבל הם יכולים לכלוא אנשים בעבודות שהם כבר התעלו מהן, ולכן חלק מהעובדים מנהלים משא ומתן מכוון לתקופת הבשלה קצרה יותר. משפטי דוגמה: \"הסטארטאפ השתמש באזיקי זהב כדי לשמור על המהנדסים המייסדים שלו אחרי הרכישה\". \"הוא סוף סוף השתחרר מאזיקי הזהב כשהחלק האחרון של המניות שלו הבשיל\"."
+      },
+      "tags": [
+        "business-vocab",
+        "compensation",
+        "hr"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-paper-tiger",
+      "kind": "word",
+      "en": {
+        "headline": "Paper tiger (נמר של נייר)",
+        "scroll": "A paper tiger is a person, company or country that looks powerful or threatening but is actually weak once tested.",
+        "coffee": "The term describes something whose strength is mostly reputation or appearance rather than substance — a competitor with a big brand but no real moat, a regulator with tough rules but no enforcement budget, a rival firm whose balance sheet can't back up its ambitions. The phrase comes from Chinese political rhetoric and spread into general English usage. Example: \"Analysts called the new entrant a paper tiger — all marketing spend, no distribution.\"",
+        "deep": "In business, a company gets called a paper tiger when its market position looks dominant on the surface — a famous name, splashy funding announcement, loud press coverage — but collapses under real competitive pressure: thin margins, weak customer retention, or a balance sheet too stretched to survive a downturn. It's related to, but distinct from, a house of cards (something built on an unstable foundation that's about to collapse); a paper tiger specifically emphasizes the gap between perceived and actual strength.\n\nThe term is often used about a rival a company is trying to talk itself out of fearing, so it's worth treating skeptically in competitive analysis: calling a well-funded competitor a paper tiger can be wishful thinking as much as a sober read.\n\nExample sentences: \"The incumbent dismissed the startup as a paper tiger — right until it took 20% of their market share.\" \"Critics say the sanctions regime is a paper tiger if nobody actually enforces it.\" In Hebrew: נמר של נייר (namer shel nayar)."
+      },
+      "he": {
+        "headline": "Paper tiger (נמר של נייר)",
+        "scroll": "נמר של נייר הוא אדם, חברה או מדינה שנראים חזקים או מאיימים, אך בפועל חלשים כשבאמת בודקים אותם.",
+        "coffee": "המונח מתאר דבר שהעוצמה שלו היא בעיקר תדמית או מוניטין ולא ממשות — מתחרה עם מותג גדול אבל בלי חפיר תחרותי אמיתי, רגולטור עם חוקים נוקשים אבל בלי תקציב אכיפה, חברה יריבה שהמאזן שלה לא תומך בשאיפותיה. הביטוי מקורו ברטוריקה פוליטית סינית והתפשט לשימוש כללי באנגלית. לדוגמה: \"אנליסטים הגדירו את השחקנית החדשה בשוק כנמר של נייר — כל התקציב שיווק, בלי הפצה\".",
+        "deep": "בעולם העסקי, חברה מתוארת כנמר של נייר כשמיצובה בשוק נראה דומיננטי על פני השטח — שם מוכר, הכרזת גיוס מרשימה, כיסוי תקשורתי רב — אבל קורס תחת לחץ תחרותי אמיתי: רווחיות דלה, שימור לקוחות חלש, או מאזן רעוע מכדי לשרוד משבר. זה קרוב, אך שונה, מ\"מגדל קלפים\" (house of cards) — דבר שבנוי על יסוד לא יציב שעומד לקרוס; נמר של נייר מדגיש בעיקר את הפער בין העוצמה הנתפסת לעוצמה האמיתית.\n\nהמונח נפוץ בדיוק כשחברה מנסה לשכנע את עצמה לא לפחד ממתחרה, ולכן כדאי להתייחס אליו בספקנות בניתוח תחרותי: לתאר מתחרה ממומן היטב כ\"נמר של נייר\" יכול לנבוע מאיווי לב לא פחות מקריאה מפוכחת של המצב.\n\nמשפטי דוגמה: \"החברה המובילה בשוק פיטרה את הסטארטאפ כנמר של נייר — עד שהוא תפס 20% מנתח השוק שלהם\". \"מבקרים אומרים שמשטר הסנקציות הוא נמר של נייר אם אף אחד לא באמת אוכף אותו\"."
+      },
+      "tags": [
+        "business-vocab",
+        "idiom",
+        "competition"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why some products get more valuable the more people use them",
+        "scroll": "A network effect is when a product becomes more valuable to each user as more people use it — which is why dominant platforms are so hard to dislodge.",
+        "coffee": "Most goods don't work this way: one more customer buying a sandwich doesn't make your sandwich taste better. But a phone, a messaging app or a marketplace is different — each additional user makes the product more useful to everyone already on it, because there's more to connect to, trade with, or communicate with. That dynamic can turn an early lead into a runaway advantage, which is why so much of tech strategy is about reaching critical mass first.",
+        "deep": "A network effect exists when the value of a product to one user increases as more other users join it. It's the single biggest reason a handful of platforms — not the technically best product — end up dominating categories like messaging, social networking, or payments.\n\n## Direct vs indirect effects\nA direct network effect is the simple case: a phone network, or WhatsApp, is useful mainly because other people you want to reach are on it. An indirect (or \"two-sided\") network effect is more common in marketplaces: an app like Uber or a marketplace like Amazon gets more valuable to buyers as more sellers join (more selection, better prices), and more valuable to sellers as more buyers join (more demand). Each side feeds the other.\n\n## A worked example\nSuppose a ride-hailing app starts in a city with 100 drivers and 100 riders. A rider's average wait time depends on how many drivers are nearby, so doubling drivers to 200 might cut average wait time in half, making the app far more attractive to riders — which draws more riders, which makes it worth more drivers' time to join, and so on. This is why ride-hailing and food-delivery apps are willing to lose money for years in a new city: they're racing to cross a density threshold before a competitor does, because once one app has the critical mass of drivers, a rival with fewer drivers offers worse wait times and struggles to catch up even with a better app.\n\n## The limits\nNetwork effects aren't unlimited. Beyond a point, more users can make a product worse (a crowded marketplace is harder to search, a social feed gets noisier) — this is sometimes called negative network effects or congestion. And a strong network effect in one product doesn't block a determined competitor who offers something different enough (a better algorithm, a niche community, a lower price) to get a foothold before the incumbent's lead compounds. That's why new entrants to networked markets usually attack a narrow segment first, rather than competing head-on for the whole market."
+      },
+      "he": {
+        "headline": "אפקט רשת: למה מוצרים מסוימים נהיים יותר שימושיים כשיותר אנשים משתמשים בהם",
+        "scroll": "אפקט רשת (network effect) הוא מצב שבו מוצר נהיה שימושי יותר לכל משתמש כשיותר אנשים משתמשים בו — וזו הסיבה שקשה כל כך להדיח פלטפורמות דומיננטיות.",
+        "coffee": "רוב המוצרים לא עובדים כך: לקוח נוסף שקונה כריך לא גורם לכריך שלך להיות טעים יותר. אבל טלפון, אפליקציית הודעות או שוק מקוון הם שונים — כל משתמש נוסף הופך את המוצר לשימושי יותר לכולם שכבר נמצאים בו, כי יש יותר אנשים להתחבר אליהם, לסחור איתם או לתקשר איתם. הדינמיקה הזו יכולה להפוך יתרון מוקדם ליתרון שאי אפשר להשיג, ולכן חלק גדול מהאסטרטגיה של חברות טכנולוגיה מתמקד בלהיות הראשון להגיע למסה קריטית.",
+        "deep": "אפקט רשת קיים כשהערך של מוצר למשתמש אחד עולה ככל שיותר משתמשים אחרים מצטרפים אליו. זו הסיבה המרכזית לכך שקבוצה קטנה של פלטפורמות — לא בהכרח המוצר הטוב ביותר טכנית — מגיעה לשלוט בתחומים כמו הודעות, רשתות חברתיות או תשלומים.\n\n## אפקט ישיר מול עקיף\nאפקט רשת ישיר הוא המקרה הפשוט: רשת טלפונים, או WhatsApp, שימושית בעיקר כי האנשים שאתם רוצים להגיע אליהם נמצאים בה. אפקט רשת עקיף (או \"דו-צדדי\") נפוץ יותר בשווקים מתווכים: אפליקציה כמו Uber, או שוק מקוון כמו אמזון, נהיית שימושית יותר לקונים כשיותר מוכרים מצטרפים (יותר בחירה, מחירים טובים יותר), ושימושית יותר למוכרים כשיותר קונים מצטרפים (יותר ביקוש). כל צד מזין את הצד השני.\n\n## דוגמה מספרית\nנניח שאפליקציית הזמנת נסיעות מתחילה בעיר עם 100 נהגים ו-100 נוסעים. זמן ההמתנה הממוצע של נוסע תלוי בכמה נהגים נמצאים בקרבתו, כך שהכפלת מספר הנהגים ל-200 יכולה לקצר את זמן ההמתנה הממוצע בחצי, מה שהופך את האפליקציה לאטרקטיבית הרבה יותר לנוסעים — מה שמביא יותר נוסעים, מה שהופך את ההצטרפות לשווה יותר לנהגים נוספים, וכך הלאה. זו הסיבה שאפליקציות הזמנת נסיעות ומשלוחי אוכל מוכנות להפסיד כסף שנים בעיר חדשה: הן מתחרות על חציית סף צפיפות לפני שמתחרה יעשה זאת, כי ברגע שלאפליקציה אחת יש את המסה הקריטית של נהגים, מתחרה עם פחות נהגים מציע זמני המתנה גרועים יותר ומתקשה להדביק את הפער גם אם המוצר שלו טוב יותר.\n\n## המגבלות\nאפקט רשת אינו בלתי מוגבל. מעבר לנקודה מסוימת, יותר משתמשים יכולים להפוך מוצר לגרוע יותר (שוק מקוון עמוס קשה יותר לחפש בו, פיד חברתי נהיה רועש יותר) — זה נקרא לעתים אפקט רשת שלילי או עומס. ואפקט רשת חזק במוצר אחד לא חוסם מתחרה נחוש שמציע משהו שונה מספיק (אלגוריתם טוב יותר, קהילת נישה, מחיר נמוך יותר) כדי לתפוס דריסת רגל לפני שהיתרון של השחקן הקיים מצטבר. זו הסיבה שמתחרים חדשים בשווקים מבוססי רשת תוקפים בדרך כלל פלח צר תחילה, ולא מתמודדים ישירות על השוק כולו."
+      },
+      "tags": [
+        "economics",
+        "network-effects",
+        "tech-strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-mother-of-all-demos",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1968: Douglas Engelbart gives \"The Mother of All Demos\"",
+        "scroll": "On this day in 1968, Douglas Engelbart publicly demoed the computer mouse, hypertext and a bit-mapped graphical interface for the first time — decades before personal computers existed.",
+        "coffee": "On December 9, 1968, in San Francisco, Douglas Engelbart and his team at Stanford Research Institute gave a 90-minute live demonstration of a computer system called NLS (oN-Line System) that is now remembered as \"The Mother of All Demos.\" In front of a stunned audience, Engelbart showed off the computer mouse, windows, hypertext links, real-time collaborative editing, and video conferencing — technologies that wouldn't become commercially mainstream for another 15 to 25 years.\n\nIt mattered because almost nothing in personal computing existed yet: there were no graphical interfaces, no mice, and computers were still mostly room-sized machines accessed by typing commands. Engelbart's demo wasn't a product pitch; it was a proof of concept for his broader idea that computers should \"augment human intellect,\" not just calculate numbers. Many of the engineers who later built the Xerox Alto, and then the Apple Macintosh, pointed directly back to this demo as their starting point.",
+        "deep": "## Background\nIn the 1960s, computing meant mainframes fed by punch cards or typed commands, operated by specialists, not something an individual sat in front of to think with. Douglas Engelbart, an engineer at Stanford Research Institute (SRI), had a different vision: that computers could \"augment human intellect\" — help people think, write, and collaborate better, not just compute faster.\n\n## The demo\nOn December 9, 1968, at a conference in San Francisco, Engelbart's team at SRI's Augmentation Research Center demonstrated NLS, a system they had been building for years. Engelbart sat on stage with a custom keyboard, a chord keyset, and the first public computer mouse, his image projected on a 22-foot screen via a video link back to SRI's lab 30 miles away — itself a remarkable technical feat for the era. Over 90 minutes, he showed: windows that could be resized and rearranged; hypertext links connecting documents; outline editing; and, most strikingly, real-time collaborative document editing with a remote colleague, including live video of that colleague's face in a window — essentially a 1968 version of a video call with shared screen editing.\n\n## Why it mattered\nNearly every element of a modern computer interface appeared in that single demo, decades before any of it reached ordinary users. The mouse didn't appear in a mass-market product until the Xerox Alto (1973, in-house only) and then the Apple Macintosh (1984). Hypertext links are the literal basis of the World Wide Web, invented over 20 years later. Real-time collaborative editing, now ordinary in tools like Google Docs, took until the 2000s to reach consumers.\n\n## Second-order effects\nThe demo directly shaped the research culture at Xerox PARC, where several of Engelbart's ideas were refined into the graphical user interface that Apple and later Microsoft commercialized. It also cemented a philosophy — that computers are tools for augmenting human thought and collaboration, not just calculation — that still underlies how interface designers think about software today.\n\n## What to remember\nThe demo is a reminder of how long the gap can be between a working prototype and mass adoption: every core idea was demonstrated live in 1968, yet the mouse took 16 years and hypertext took over 20 to reach ordinary users."
+      },
+      "he": {
+        "headline": "1968: דאגלס אנגלברט מציג את \"אמת כל ההדגמות\"",
+        "scroll": "בתאריך הזה ב-1968 הציג דאגלס אנגלברט לראשונה בפומבי את עכבר המחשב, היפרטקסט וממשק גרפי מבוסס פיקסלים — עשרות שנים לפני שהמחשב האישי בכלל התקיים.",
+        "coffee": "ב-9 בדצמבר 1968, בסן פרנסיסקו, דאגלס אנגלברט וצוותו ב-Stanford Research Institute קיימו הדגמה חיה של 90 דקות של מערכת מחשב בשם NLS (oN-Line System), הדגמה שזכורה היום בשם \"אמת כל ההדגמות\" (The Mother of All Demos). בפני קהל מופתע, אנגלברט הציג את עכבר המחשב, חלונות, קישורי היפרטקסט, עריכה שיתופית בזמן אמת ושיחת וידאו — טכנולוגיות שלא יהפכו לנפוצות מסחרית עד 15 עד 25 שנה לאחר מכן.\n\nההדגמה היתה חשובה כי כמעט שום דבר בתחום המחשוב האישי עדיין לא היה קיים: לא היו ממשקים גרפיים, לא היו עכברים, ומחשבים היו עדיין בעיקר מכונות בגודל חדר שהופעלו בהקלדת פקודות. ההדגמה של אנגלברט לא היתה הצגת מוצר; היא היתה הוכחת היתכנות לרעיון הרחב שלו שמחשבים צריכים \"להרחיב את האינטלקט האנושי\", ולא רק לחשב מספרים. רבים מהמהנדסים שבנו מאוחר יותר את Xerox Alto, ולאחר מכן את ה-Macintosh של אפל, ציינו ישירות שההדגמה הזו היתה נקודת ההתחלה שלהם.",
+        "deep": "## רקע\nבשנות ה-60, מחשוב פירושו מחשבי מיינפריים שהוזנו בכרטיסי ניקוב או פקודות מוקלדות, שהופעלו על ידי מומחים, ולא משהו שאדם פרטי יושב לפניו כדי לחשוב. דאגלס אנגלברט, מהנדס ב-Stanford Research Institute (SRI), חזה משהו אחר: שמחשבים יכולים \"להרחיב את האינטלקט האנושי\" — לעזור לאנשים לחשוב, לכתוב ולשתף פעולה טוב יותר, לא רק לחשב מהר יותר.\n\n## ההדגמה\nב-9 בדצמבר 1968, בכנס בסן פרנסיסקו, צוותו של אנגלברט ב-Augmentation Research Center של SRI הדגים את NLS, מערכת שעליה עבדו שנים. אנגלברט ישב על הבמה עם מקלדת מיוחדת, מכשיר הקלדה נוסף, והעכבר הציבורי הראשון, והתמונה שלו הוקרנה על מסך בגודל 22 רגל (כ-6.7 מטר) באמצעות קישור וידאו חזרה למעבדת SRI, במרחק 30 מייל — הישג טכני מרשים כשלעצמו לאותה תקופה. במשך 90 דקות הוא הציג: חלונות שאפשר לשנות גודל ולסדר מחדש; קישורי היפרטקסט המחברים בין מסמכים; עריכת מתווה (outline); והמרשים מכל — עריכה שיתופית של מסמך בזמן אמת עם קולגה מרוחק, כולל וידאו חי של פניו של אותו קולגה בתוך חלון — בעצם גרסת 1968 לשיחת וידאו עם עריכה משותפת של מסך.\n\n## למה זה היה חשוב\nכמעט כל מרכיב בממשק מחשב מודרני הופיע באותה הדגמה אחת, עשרות שנים לפני שמשהו מזה הגיע למשתמשים רגילים. העכבר לא הופיע במוצר נפוץ עד ה-Xerox Alto (1973, לשימוש פנימי בלבד) ואחר כך ה-Macintosh של אפל (1984). קישורי היפרטקסט הם הבסיס הישיר לרשת האינטרנט (World Wide Web), שהומצאה יותר מ-20 שנה מאוחר יותר. עריכה שיתופית בזמן אמת, שכיום רגילה בכלים כמו Google Docs, לקחה עד שנות ה-2000 להגיע לצרכנים.\n\n## השפעות מסדר שני\nההדגמה עיצבה באופן ישיר את תרבות המחקר ב-Xerox PARC, שם כמה מהרעיונות של אנגלברט זוקקו לממשק המשתמש הגרפי ששווק מסחרית על ידי אפל ולאחר מכן מיקרוסופט. היא גם חרטה פילוסופיה — שמחשבים הם כלים להרחבת מחשבה ושיתוף פעולה אנושיים, ולא רק חישוב — שעדיין עומדת בבסיס האופן שבו מעצבי ממשקים חושבים על תוכנה כיום.\n\n## מה חשוב לזכור\nההדגמה היא תזכורת לכך שהפער בין אבטיפוס עובד לאימוץ המוני יכול להיות ארוך: כל הרעיונות המרכזיים הודגמו בשידור חי ב-1968, ובכל זאת לעכבר נדרשו 16 שנה וליפרטקסט למעלה מ-20 שנה כדי להגיע למשתמשים רגילים."
+      },
+      "tags": [
+        "computer-history",
+        "on-this-day",
+        "engelbart"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1968: Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
+          "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+        }
+      ]
+    }
+  ]
+}

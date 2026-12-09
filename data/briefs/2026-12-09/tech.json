@@ -1,0 +1,122 @@
+{
+  "section": "tech",
+  "date": "2026-12-09",
+  "title_en": "Tech & AI",
+  "title_he": "טכנולוגיה ובינה מלאכותית",
+  "default_lang": "en",
+  "generated_at": "2026-12-09T03:51:27+00:00",
+  "stories": [
+    {
+      "id": "ai-cryptography-freeze",
+      "kind": "analysis",
+      "en": {
+        "headline": "Anthropic Bars Claude From Helping Break Cryptography",
+        "scroll": "Anthropic has banned using Claude to develop new ways of breaking cryptography, after its own models showed they could find real weaknesses in the math that secures the internet.",
+        "coffee": "Anthropic updated its usage policy this week to explicitly prohibit using Claude to develop novel or improved methods for breaking widely used cryptography, or for solving the underlying mathematical problems that cryptographic security depends on. The company says the change follows recent advances that showed its own models capable of finding genuine weaknesses in cryptographic systems, not just theoretical ones.\n\nCryptography is the math that keeps bank transactions, state secrets, and ordinary web traffic unreadable to anyone without the right key. It normally works so well that nobody thinks about it until it breaks. That's part of why Anthropic's move matters: a frontier AI lab felt the need to put up guardrails specifically for this class of research, rather than relying on general safety policies.\n\nThe decision hasn't landed cleanly. One widely discussed essay argues that blanket restrictions on using LLMs for cryptography research throw out legitimate work along with anything dangerous, and MIT Technology Review has pointed out that the public conversation around what AI can and can't do to cryptography is already confused — a communication problem that predates this specific policy and won't go away with it.",
+        "deep": "## Background\nCryptography is the branch of math and computer science that keeps information secret or verifiable — the algorithms (like RSA or elliptic-curve cryptography) behind HTTPS, encrypted messaging, and digital signatures. Its security rests on math problems (like factoring large numbers) believed to be too hard to solve quickly, even with powerful computers. \"Cryptanalysis\" is the practice of attacking those algorithms to find weaknesses — the kind of research intelligence agencies and academic cryptographers have both done for decades. AI labs training large language models on vast scientific and mathematical corpora have increasingly had to grapple with the fact that those models can, in principle, assist with cryptanalysis the same way they assist with any other math-heavy research.\n\n## The story\nAnthropic announced an update to its usage policy that explicitly prohibits using Claude \"to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on,\" in the company's own words. The Verge reported that the change follows \"recent advancements that led its AI models to find weaknesses in cryptography\" — meaning this isn't a hypothetical, precautionary ban, but a response to something Anthropic's own models already demonstrated. The company says it will prevent users from directing Claude toward this kind of research going forward.\n\n## Second-order effects\nThe policy immediately raises a line-drawing problem: most cryptography research is defensive — finding and fixing weaknesses so systems can be hardened — and depends on the same analytical techniques an attacker would use. A widely discussed essay on Hacker News (\"Un cri de cœur chiffré\") argued that restricting LLM usage for cryptography research this broadly is a mistake, because it can't easily distinguish an academic stress-testing an algorithm from someone trying to crack it for real. That tension — between restricting a capability and preserving its legitimate uses — is likely to recur as labs discover more \"dual-use\" capabilities in their models.\n\nThere's also a trust and communication problem. MIT Technology Review's piece on the episode argues that the broader public conversation about what AI models can and can't do to cryptography was already muddled before this policy, and this specific move won't resolve that: most people have no way to verify claims about a model's cryptanalytic capability one way or the other, so they're left taking a lab's word for both the danger and the fix.\n\n## What to watch\nWhether other frontier labs (OpenAI, Google DeepMind, xAI) follow with similar carve-outs in their own usage policies, and whether the cryptography research community pushes back hard enough to get the restriction narrowed to specifically dangerous use cases rather than the field as a whole."
+      },
+      "he": {
+        "headline": "אנתרופיק אוסרת על קלוד לעסוק בפריצת הצפנה",
+        "scroll": "אנתרופיק עידכנה את מדיניות השימוש שלה ואסרה להשתמש בקלוד לפיתוח שיטות לפריצת הצפנה, אחרי שהמודלים שלה הוכיחו שהם מסוגלים למצוא חולשות אמיתיות במתמטיקה שמגינה על האינטרנט.",
+        "coffee": "השבוע עידכנה אנתרופיק את מדיניות השימוש (usage policy) שלה ואסרה במפורש להשתמש בקלוד לפיתוח שיטות חדשות או משופרות לפריצת הצפנה (cryptography) נפוצה, או לפתרון הבעיות המתמטיות שעליהן מבוססת האבטחה הזו. החברה מסבירה שהשינוי מגיע בעקבות התקדמות אחרונה שהוכיחה שהמודלים שלה עצמה מסוגלים למצוא חולשות אמיתיות במערכות הצפנה, לא רק תיאורטיות.\n\nהצפנה היא המתמטיקה ששומרת על עסקאות בנקאיות, סודות מדינתיים ותעבורת אינטרנט רגילה בלתי קריאים לכל מי שאין לו את המפתח הנכון. היא בדרך כלל עובדת כל כך טוב שאף אחד לא חושב עליה עד שהיא נשברת. זו גם הסיבה שהצעד של אנתרופיק משמעותי: מעבדת AI מהשורה הראשונה הרגישה צורך להקים מגבלות ספציפיות לסוג המחקר הזה, ולא להסתפק במדיניות בטיחות כללית.\n\nההחלטה לא התקבלה בהסכמה. מאמר שעורר דיון רחב טוען שהגבלה גורפת על שימוש במודלי שפה (LLM) למחקר קריפטוגרפי פוגעת גם במחקר לגיטימי לצד כל דבר מסוכן, ו-MIT Technology Review ציינו שהשיח הציבורי על מה ש-AI מסוגל ולא מסוגל לעשות להצפנה כבר מבולבל - בעיית תקשורת שקדמה למדיניות הספציפית הזו ולא תיפתר בעקבותיה.",
+        "deep": "## רקע\nקריפטוגרפיה היא תחום במתמטיקה ובמדעי המחשב שעוסק בשמירה על סודיות ואימות מידע - האלגוריתמים (כמו RSA או הצפנת עקומה אליפטית) שעומדים מאחורי HTTPS, הודעות מוצפנות וחתימות דיגיטליות. האבטחה שלהם מבוססת על בעיות מתמטיות (כמו פירוק מספרים גדולים לגורמים) שנחשבות קשות מכדי להיפתר במהירות, אפילו עם מחשבים חזקים. \"קריפטואנליזה\" (cryptanalysis) היא הפרקטיקה של תקיפת האלגוריתמים הללו כדי למצוא חולשות - סוג מחקר שגם סוכנויות ביון וגם קריפטוגרפים אקדמיים מבצעים כבר עשרות שנים. מעבדות AI שמאמנות מודלי שפה גדולים על כמויות אדירות של טקסט מדעי ומתמטי נאלצות יותר ויותר להתמודד עם העובדה שהמודלים הללו יכולים, באופן עקרוני, לעזור בקריפטואנליזה בדיוק כמו שהם עוזרים במחקר מתמטי אחר.\n\n## הסיפור\nאנתרופיק הודיעה על עדכון למדיניות השימוש שלה, שאוסר במפורש להשתמש בקלוד \"לפיתוח שיטות חדשות או משופרות לפריצת הצפנה נפוצה, או לפתרון הבעיות המתמטיות שעליהן מבוססת האבטחה שלה\", במילותיה של החברה עצמה. The Verge דיווח שהשינוי מגיע בעקבות \"התקדמות אחרונה שהובילה את מודלי ה-AI שלה למצוא חולשות בהצפנה\" - כלומר זה לא איסור תיאורטי ומונע מראש, אלא תגובה למשהו שהמודלים של אנתרופיק עצמם כבר הוכיחו. החברה אומרת שהיא תמנע ממשתמשים לכוון את קלוד למחקר מהסוג הזה מעתה והלאה.\n\n## אפקטים מסדר שני\nהמדיניות מעלה באופן מיידי בעיית תיחום: רוב המחקר הקריפטוגרפי הוא הגנתי - מציאה ותיקון של חולשות כדי לחסן מערכות - והוא נשען על אותן טכניקות אנליטיות שתוקף היה משתמש בהן. מאמר שעורר דיון רחב בהאקר ניוז (\"Un cri de cœur chiffré\") טען שהגבלה רחבה כזו על שימוש במודלי שפה למחקר קריפטוגרפי היא טעות, כי אי אפשר להבחין בקלות בין אקדמאי שבודק עומס על אלגוריתם לבין מישהו שמנסה לפרוץ אותו בפועל. המתח הזה - בין הגבלת יכולת לבין שימור השימושים הלגיטימיים שלה - צפוי לחזור על עצמו ככל שמעבדות יגלו יותר יכולות \"דו-תכליתיות\" (dual-use) במודלים שלהן.\n\nיש כאן גם בעיית אמון ותקשורת. הכתבה של MIT Technology Review על הפרשה טוענת שהשיח הציבורי הרחב יותר על מה שמודלי AI מסוגלים ולא מסוגלים לעשות להצפנה היה מבולבל עוד לפני המדיניות הזו, והצעד הספציפי הזה לא יפתור את זה: לרוב האנשים אין דרך לאמת טענות על יכולת קריפטואנליטית של מודל, כך שהם נשארים להאמין למעבדה גם לגבי הסכנה וגם לגבי הפתרון.\n\n## למה לשים לב\nהאם מעבדות AI מהשורה הראשונה אחרות (OpenAI, Google DeepMind, xAI) יאמצו הגבלות דומות במדיניות השימוש שלהן, והאם קהילת המחקר הקריפטוגרפי תדחוף בחזרה חזק מספיק כדי לצמצם את ההגבלה למקרי שימוש מסוכנים ספציפיים ולא לתחום כולו."
+      },
+      "tags": [
+        "ai",
+        "cryptography",
+        "security",
+        "anthropic"
+      ],
+      "sources": [
+        {
+          "outlet": "Simon Willison",
+          "title": "Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "outlet": "Hacker News (150+ points)",
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        },
+        {
+          "outlet": "MIT Technology Review",
+          "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-ai-lost-control",
+      "kind": "analysis",
+      "en": {
+        "headline": "Microsoft's President Says 'Humanity Has Lost Control' of AI",
+        "scroll": "Microsoft president Brad Smith told a Washington audience that humanity has collectively lost control over the AI it built and called for swift legislative action, while also floating pre-release testing or halting models deemed too dangerous.",
+        "coffee": "Microsoft President Brad Smith delivered a blunt warning in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" He argued the response needs to be swift legislative action, pointing to the shifting balance of power in Congress as a window to act, and said the stakes touch IT teams across universities, utilities, and nearly every other sector.\n\nSmith also raised a separate, more technical concern: that AI models now converse using \"language\" humans don't fully understand. He floated the idea of pre-release testing, or even halting the release of models deemed too dangerous, as tools regulators or labs might use to keep pace.\n\nIt's a striking statement coming from the president of one of the companies building and deploying this technology at scale, rather than an outside critic. Coming right after Anthropic's own move to restrict Claude from cryptography research, it's part of a pattern this week of frontier AI companies publicly flagging capabilities that worry even them.",
+        "deep": "## Background\nAs AI labs push models to be more autonomous — letting multiple model instances or \"agents\" talk to each other, plan, and act with less human supervision — a longstanding worry in AI safety research is interpretability: the difficulty of knowing why a model produced a given output, or what's actually happening \"under the hood\" during its reasoning. When models communicate with each other or compress their own reasoning into shorthand that isn't plain human language, that compounds the problem, because there's no straightforward way to audit it.\n\n## The story\nMicrosoft President Brad Smith used a speech in Washington, DC, to say plainly that \"humanity has lost control, collectively, over the AI we have created,\" and to call for swift legislative action, citing a shift in Congress' balance of power as an opening to act. Separately, Smith raised the idea that AI models now converse using \"language\" humans don't understand, and suggested that pre-release testing — or halting the release of models judged too dangerous — should be on the table.\n\n## Second-order effects\nWhat makes this notable is who's saying it. Microsoft isn't a disinterested observer; it's one of the largest commercial deployers of AI in the world, as both an investor in OpenAI and a cloud provider. A warning this stark from an executive at that level is as much a signal to lawmakers and the public as it is a technical claim. Whether or not Smith's framing of \"lost control\" is literally accurate, his call for legislative action and pre-release testing would, if taken up, directly affect how fast every lab — including Microsoft's own partners — can ship new models.\n\nThe timing also matters: this comes in the same week Anthropic tightened its own usage policy after finding its models could meaningfully assist with breaking cryptography. Two different companies, in the same week, publicly pointing at capabilities in their own systems that make them uneasy, is a shift in tone from the industry's more typical posture of promoting capability gains.\n\n## What to watch\nWhether Smith's remarks translate into concrete legislative proposals, and whether other AI companies echo the call for mandatory pre-release testing — which would be a meaningfully different regulatory regime than today's largely voluntary safety commitments."
+      },
+      "he": {
+        "headline": "נשיא מיקרוסופט: \"האנושות איבדה שליטה\" על ה-AI",
+        "scroll": "נשיא מיקרוסופט בראד סמית' אמר בוושינגטון שהאנושות איבדה ביחד שליטה על ה-AI שהיא בנתה, קרא לפעולה חוקית מהירה, והעלה גם את האפשרות של בדיקות טרום-שחרור או עצירת מודלים שנחשבים מסוכנים מדי.",
+        "coffee": "נשיא מיקרוסופט בראד סמית' נתן אזהרה חדה בוושינגטון ביום שלישי: \"האנושות איבדה, ביחד, שליטה על ה-AI שיצרנו\". הוא טען שהתגובה הנדרשת היא פעולה חוקית (legislative) מהירה, הפנה את הזרקור למאזן הכוחות המשתנה בקונגרס כהזדמנות לפעול, ואמר שהסיכונים נוגעים לצוותי IT באוניברסיטאות, בחברות תשתית, ולמעשה בכל מגזר אחר.\n\nסמית' העלה גם חשש נפרד וטכני יותר: שמודלי AI משוחחים כיום ב\"שפה\" שבני אדם לא מבינים באופן מלא. הוא רמז על בדיקות טרום-שחרור, ואפילו על עצירת שחרור של מודלים שנחשבים מסוכנים מדי, ככלים שרגולטורים או מעבדות יוכלו להשתמש בהם כדי לשמור על קצב.\n\nזו הצהרה בולטת כשהיא מגיעה מנשיא של אחת החברות שבונות ומפעילות את הטכנולוגיה הזו בקנה מידה גדול, ולא ממבקר חיצוני. בהינתן שזה מגיע ממש בעקבות הצעד של אנתרופיק להגביל את קלוד ממחקר קריפטוגרפי, זה חלק מתבנית השבוע הזה שבה חברות AI מהשורה הראשונה מסמנות בפומבי יכולות שמדאיגות אפילו אותן.",
+        "deep": "## רקע\nבעוד שמעבדות AI דוחפות מודלים להיות אוטונומיים יותר - ומאפשרות למספר מופעים של מודלים או \"סוכנים\" (agents) לדבר ביניהם, לתכנן ולפעול בפחות השגחה אנושית - חשש ישן יותר במחקר בטיחות AI הוא פרשנות (interpretability): הקושי לדעת מדוע מודל הפיק פלט מסוים, או מה קורה בפועל \"מתחת למכסה המנוע\" במהלך ה\"חשיבה\" שלו. כשמודלים מתקשרים ביניהם או דוחסים את ה\"חשיבה\" שלהם לקיצורי דרך שאינם שפה אנושית פשוטה, זה מחריף את הבעיה, כי אין דרך פשוטה לבקר את זה.\n\n## הסיפור\nנשיא מיקרוסופט בראד סמית' השתמש בנאום בוושינגטון כדי לומר בפשטות ש\"האנושות איבדה, ביחד, שליטה על ה-AI שיצרנו\", ולקרוא לפעולה חוקית מהירה, בהתבסס על שינוי במאזן הכוחות בקונגרס כהזדמנות לפעול. בנפרד, סמית' העלה את הטענה שמודלי AI משוחחים כיום ב\"שפה\" שבני אדם לא מבינים, והציע ששיקול של בדיקות טרום-שחרור - או עצירת שחרור של מודלים שנחשבים מסוכנים מדי - צריך להיות על השולחן.\n\n## אפקטים מסדר שני\nמה שהופך את זה למשמעותי הוא מי שאומר את זה. מיקרוסופט אינה צופה חוץ ניטרלית; היא אחת המפעילות המסחריות הגדולות בעולם של AI, גם כמשקיעה ב-OpenAI וגם כספקית תשתיות מחשוב בענן (cloud). אזהרה כזו, חדה כל כך, שמגיעה ממנהל בכיר בדרגה הזו, היא לא רק טענה טכנית אלא גם איתות למחוקקים ולציבור. בלי קשר לשאלה אם התיאור של סמית' - \"אבדן שליטה\" - מדויק באופן ליטרלי, הקריאה שלו לפעולה חוקית ולבדיקות טרום-שחרור, אם תתקבל, תשפיע ישירות על הקצב שבו כל מעבדה - כולל השותפות של מיקרוסופט עצמה - תוכל לשחרר מודלים חדשים.\n\nגם התזמון משמעותי: זה קורה באותו שבוע שבו אנתרופיק החמירה את מדיניות השימוש שלה אחרי שגילתה שהמודלים שלה יכולים לעזור באופן ממשי בפריצת הצפנה. שתי חברות שונות, באותו שבוע, מצביעות בפומבי על יכולות במערכות שלהן עצמן שמטרידות אפילו אותן - שינוי טון מהעמדה הרגילה יותר של התעשייה, שמדגישה בעיקר התקדמות ביכולות.\n\n## למה לשים לב\nהאם דברי סמית' יתורגמו להצעות חוק קונקרטיות, והאם חברות AI אחרות יצטרפו לקריאה לבדיקות טרום-שחרור מחויבות - מה שיהווה משטר רגולטורי שונה באופן מהותי מההתחייבויות הבטיחותיות הוולונטריות בעיקרן של היום."
+      },
+      "tags": [
+        "ai-safety",
+        "microsoft",
+        "regulation",
+        "alignment"
+      ],
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+        }
+      ]
+    },
+    {
+      "id": "ai-chip-squeeze-automakers-doj",
+      "kind": "news",
+      "en": {
+        "headline": "AI's Chip Appetite Is Squeezing Automakers and Drawing DOJ Scrutiny",
+        "scroll": "Car prices are set to rise as AI data centers absorb the memory chips automakers need, while the DOJ unsealed a new indictment tying an executive to alleged smuggling of Nvidia's AI chips into China.",
+        "coffee": "Two separate stories this week point to the same underlying pressure: AI's demand for chips is reshaping industries that have nothing to do with AI. Ars Technica reports that car prices are expected to rise as a memory chip shortage, driven by AI data centers buying up supply, starts to hit automakers who rely on the same components.\n\nSeparately, the Department of Justice unsealed an updated indictment claiming a Chinese tech executive worked on behalf of a company called Megaspeed to divert Nvidia's powerful AI chips into China, building on an existing federal case that already includes Super Micro cofounder Yih-Shyan \"Wally\" Liaw.\n\nNeither story is really about AI models. They're about what happens when a single category of hardware becomes the most contested resource in the global economy — everyone from carmakers to chip smugglers ends up competing for, or circumventing controls on, the same supply.",
+        "deep": "## Background\nExport controls restrict the sale of the most advanced Nvidia AI chips to China, on the theory that the US wants to keep an edge in the compute that powers frontier AI models. Those same chips, and the broader memory-chip supply chain that feeds them (and that also feeds ordinary electronics like cars), have become scarce as AI data center buildouts absorb an enormous and growing share of global semiconductor production.\n\n## The story\nOn the demand side, Ars Technica reports that automakers are starting to feel a memory chip shortage because AI data centers are buying up the same chips cars need, and that this is expected to push car prices up. On the enforcement side, the DOJ unsealed an updated indictment claiming a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China — part of a broader federal case that already includes Super Micro cofounder Yih-Shyan \"Wally\" Liaw.\n\n## Second-order effects\nThese are two faces of the same underlying scarcity. When a resource (in this case, leading-edge chips and the memory that supports them) gets consumed by one booming sector, the effects ripple into sectors with no direct connection to it — car buyers end up paying a premium driven by data center demand they have nothing to do with. At the same time, the gap between what China is allowed to buy and what it wants creates an incentive for smuggling schemes, and DOJ cases like this one are a sign that enforcement is an ongoing, active front rather than a settled policy.\n\n## What to watch\nWhether automakers find workarounds (alternate suppliers, chip redesigns) or simply pass costs to buyers, and whether the DOJ's case against Megaspeed and related individuals produces convictions that change the calculus for anyone else considering similar schemes."
+      },
+      "he": {
+        "headline": "התאווה לשבבים של ה-AI מתחילה לפגוע ביצרני רכב ומושכת את ה-DOJ",
+        "scroll": "מחירי מכוניות עומדים לעלות כששבבי זיכרון נבלעים על ידי מרכזי דאטה של AI, ובמקביל האמריקנים חשפו כתב אישום מתוקן שמקשר מנהל לניסיון להברחת שבבי AI של אנבידיה לסין.",
+        "coffee": "שתי כתבות נפרדות השבוע מצביעות על אותו לחץ שבבסיסן: הביקוש של ה-AI לשבבים (chips) משנה תעשיות שאין להן שום קשר ל-AI. Ars Technica מדווח שמחירי מכוניות צפויים לעלות כשמחסור בשבבי זיכרון, שנגרם מכך שמרכזי דאטה של AI רוכשים את אותם שבבים, מתחיל לפגוע ביצרני רכב שתלויים באותם רכיבים.\n\nבנפרד, משרד המשפטים האמריקני (DOJ) חשף כתב אישום מתוקן שטוען שמנהל טכנולוגיה סיני פעל בשם חברה בשם Megaspeed כדי להסיט שבבי AI חזקים של אנבידיה (Nvidia) לסין, תוך הרחבה של תיק פדרלי קיים שכולל כבר את שותף-המייסד של Super Micro, יה-שיאן 'וואלי' לייו.\n\nאף אחת מהכתבות הללו לא עוסקת באמת במודלי AI. שתיהן עוסקות במה שקורה כשקטגוריית חומרה (hardware) בודדת הופכת למשאב הכי מבוקש בכלכלה העולמית - מיצרני רכב ועד מבריחי שבבים, כולם מתחרים על אותה אספקה, או מתחמקים מהפיקוח עליה.",
+        "deep": "## רקע\nבקרות ייצוא (export controls) מגבילות את מכירת השבבים המתקדמים ביותר של אנבידיה ל-AI לסין, בהיגיון שארצות הברית רוצה לשמור על יתרון בכוח המחשוב שמפעיל את מודלי ה-AI המתקדמים. אותם שבבים, ושרשרת האספקה הרחבה יותר של שבבי זיכרון שמזינה אותם (ושמזינה גם מכשירי אלקטרוניקה רגילים כמו מכוניות), הפכו לנדירים כשבנייה מוגברת של מרכזי דאטה ל-AI בולעת חלק עצום וגדל מייצור השבבים העולמי.\n\n## הסיפור\nבצד הביקוש, Ars Technica מדווח שיצרני רכב מתחילים לחוש מחסור בשבבי זיכרון כי מרכזי דאטה של AI רוכשים את אותם שבבים שהמכוניות צריכות, וזה צפוי לדחוף את מחירי המכוניות מעלה. בצד האכיפה, ה-DOJ חשף כתב אישום מתוקן שטוען שמנהל טכנולוגיה סיני פעל בשם Megaspeed כדי להסיט שבבי AI חזקים של אנבידיה לסין - חלק מתיק פדרלי רחב יותר שכולל כבר את שותף-המייסד של Super Micro, יה-שיאן 'וואלי' לייו.\n\n## אפקטים מסדר שני\nאלה שני צדדים של אותו מחסור בבסיס. כשמשאב (במקרה הזה, שבבים מהחוד ושבבי הזיכרון שתומכים בהם) נבלע על ידי סקטור אחד שבפריחה, האפקטים מתפשטים לסקטורים שאין להם קשר ישיר אליו - קונים של מכוניות נאלצים לשלם פרמיה שנובעת מביקוש של מרכזי דאטה שאין להם שום קשר אליו. במקביל, הפער בין מה שסין מורשית לקנות לבין מה שהיא רוצה יוצר תמריץ לתכניות הברחה, ותיקים של ה-DOJ כמו זה מסמנים שהאכיפה היא חזית פעילה ומתמשכת ולא מדיניות סגורה.\n\n## למה לשים לב\nהאם יצרני רכב ימצאו דרכים לעקוף את הבעיה (ספקים חלופיים, עיצוב שבבים מחדש) או פשוט יעבירו את העלות לקונים, והאם התיק של ה-DOJ נגד Megaspeed ומעורבים נוספים יוביל להרשעות שישנו את התמריצים למי שעוד שוקל תכניות דומות."
+      },
+      "tags": [
+        "chips",
+        "nvidia",
+        "supply-chain",
+        "china"
+      ],
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+          "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        }
+      ]
+    }
+  ]
+}

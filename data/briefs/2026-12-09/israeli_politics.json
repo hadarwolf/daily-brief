@@ -1,0 +1,205 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-09",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-09T03:51:27+00:00",
+  "stories": [
+    {
+      "id": "eisenkot-coalition-draft-deal",
+      "kind": "news",
+      "en": {
+        "headline": "Eisenkot's coalition reaches draft deal with ultra-Orthodox party, eyes Thursday swearing-in",
+        "scroll": "Eisenkot's bloc and United Torah Judaism talked through the night over a yeshiva-draft deal, still aiming to swear in the government Thursday despite a resignation and pressure on holdouts.",
+        "coffee": "Gadi Eisenkot, head of the Yesh! party, told President Isaac Herzog two days ago that he had succeeded in forming Israel's 38th government. Negotiating teams from Yesh! and United Torah Judaism (UTJ) spent Tuesday night into Wednesday at a Herzliya hotel trying to close a coalition deal built around a disputed military-service framework for yeshiva students.\n\nThe leaked framework, marked \"internal, not for distribution,\" exempts full-time yeshiva students from service while requiring conscription for ultra-Orthodox men who aren't studying, without preset recruitment quotas or targets — drawing criticism from politicians, reservists and protest groups who say it lacks binding goals, real sanctions or oversight. In an apparent breakthrough, the Gur Rebbe, long opposed to any law including recruitment targets, gave the go-ahead to proceed; UTJ chairman Yitzhak Goldknopf said after the talks \"we haven't signed yet\" but that \"all the great Torah sages agree to the framework.\" A Hebrew University law professor assessed the arrangement has \"a reasonable chance\" of surviving Supreme Court review, at least at first.\n\nThe deal has a political cost: Yesh! MK Chili Trooper resigned from the Knesset on Tuesday over internal disagreement about joining the coalition — his third political move in seven months — while the opposition is pressuring seven coalition-aligned lawmakers seen as possible holdouts. Eisenkot's bloc still aims to be sworn in Thursday at 13:30.",
+        "deep": "## Background\nGadi Eisenkot, a former IDF chief of general staff, leads the \"Yesh!\" party and has been trying to form Israel's next government after telling President Isaac Herzog he had secured a majority. The question of military-service exemptions for ultra-Orthodox (Haredi) yeshiva students is one of Israeli politics' longest-running fights: courts have repeatedly struck down earlier arrangements for failing to treat Haredi and non-Haredi citizens equally, and every coalition that has needed Haredi parties has had to find new language that both satisfies the ultra-Orthodox leadership and has a chance of surviving the Supreme Court (Bagatz).\n\n## The story\nOver Tuesday night into Wednesday, negotiating teams for Eisenkot and United Torah Judaism (UTJ) held marathon talks at a hotel in Herzliya, trying to close a coalition agreement centered on a new \"service framework.\" A document describing it, headed \"Service Framework: Principles and Comparison\" and marked \"internal, not for distribution,\" leaked during the day: it exempts full-time yeshiva students from military service while requiring conscription for ultra-Orthodox men who are not studying, but without predetermined recruitment quotas or targets.\n\nThe leak set off immediate political backlash. A range of politicians, reservists and protest organizations criticized the draft framework for lacking binding recruitment goals, effective sanctions or sufficient oversight mechanisms, with some accusing Eisenkot of abandoning commitments he made to voters during the campaign. UTJ, for its part, said through sources that the recruitment question in its talks with Yesh! had already been resolved, with remaining disagreements centered on Haredi education and religion-and-state issues.\n\nThe most significant single move came from the ultra-Orthodox side: the Gur Rebbe, who for years had firmly opposed any draft law that included explicit recruitment targets, gave his approval on Monday evening to proceed with the coalition talks on this framework — a reversal UTJ figures described as dramatic. Rabbi Moshe Hillel Hirsch, a senior figure in the Lithuanian (non-Hasidic) ultra-Orthodox leadership, had separately voiced opposition, arguing the exemption framework shown to Haredi representatives did not adequately resolve the status of yeshiva students. By Tuesday, though, Kan News reported rabbis had given a \"green light\" to the exemption framework whose approval would bring UTJ into the government. Leaving the talks around 2 a.m., UTJ chairman Yitzhak Goldknopf said \"we haven't signed yet,\" explaining that the party wanted to be sure every detail was satisfactory, but added that \"all the great Torah sages agree to the draft framework.\"\n\nA legal assessment featured in the coverage came from Prof. Yoav Dotan of the Hebrew University law faculty, who said in a radio interview that, having seen fairly detailed drafts of the arrangement, he believed it had \"a reasonable chance\" of surviving Supreme Court scrutiny, at least in its first stage — a notable claim given that previous Haredi-draft arrangements have repeatedly failed that test.\n\n## Political fallout\nThe coalition-building process has already cost Eisenkot political capital within his own bloc. MK Chili Trooper of the Yesh! party resigned from the Knesset on Tuesday evening, with the resignation set to take effect Thursday at noon — before Eisenkot's planned swearing-in, which could now be pushed to Sunday. Trooper, who could still retract the resignation before Thursday, said the dilemmas involved were real and wished Eisenkot success; within Yesh!, some colleagues criticized him for resigning rather than voting against the government outright, accusing him of evading responsibility. It was Trooper's third political move in seven months, after leaving Benny Gantz's party in May and dissolving a political partnership with Yoaz Hendel in September. His Knesset seat is expected to pass to Col. (res.) Nir Hajabi, whose son was killed on October 7, 2023.\n\nOpposition lawmakers, meanwhile, have identified seven coalition-aligned MKs they see as potential holdouts and are running a pressure campaign aimed at getting them to vote against the government outright rather than abstain or resign.\n\n## What to watch\nThe immediate marker is Thursday at 13:30, when Eisenkot's bloc hopes to swear in the government in the Knesset plenum — a deadline that requires finalizing the UTJ deal, signing agreements with all coalition partners, and tabling them 24 hours in advance. Beyond that, watch whether the finished text of the service framework survives contact with the Supreme Court given the history of such arrangements, and whether UTJ's Hasidic and Lithuanian wings stay aligned now that the Gur Rebbe has shifted position."
+      },
+      "he": {
+        "headline": "הקואליציה של איזנקוט קרובה להסכם עם יהדות התורה על מתווה הגיוס, שואפת להשבעה ביום חמישי",
+        "scroll": "צוותי המשא ומתן של איזנקוט ויהדות התורה שוחחו עד הבוקר על מתווה הפטור מגיוס לבני ישיבות, וגוש השינוי עדיין מכוון להשבעת הממשלה ביום חמישי, חרף התפטרות ולחץ על מתנדנדים.",
+        "coffee": "גדי איזנקוט, יו\"ר מפלגת ישר!, הודיע לפני יומיים לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב את הממשלה ה-38. צוותי המשא ומתן של ישר! ויהדות התורה קיימו הלילה (שלישי-רביעי) מרתון שיחות בבית מלון בהרצליה, בניסיון לסגור הסכם קואליציוני שבמרכזו מתווה שנוי במחלוקת לפטור בני ישיבות משירות צבאי.\n\nמסמך שדלף, המסומן \"פנימי, לא להפצה\", פוטר לומדי תורה במשרה מלאה משירות, לצד חובת גיוס למי שאינו לומד - בלי מכסות או יעדי גיוס מראש. הדבר עורר ביקורת מצד פוליטיקאים, אנשי מילואים וארגוני מחאה, שטענו כי המתווה נעדר יעדים מחייבים, סנקציות אפקטיביות או מנגנוני פיקוח. בפריצת דרך מסתמנת, האדמו\"ר מגור, שהתנגד שנים לכל חוק הכולל יעדי גיוס, נתן אור ירוק להתקדמות; יו\"ר יהדות התורה יצחק גולדקנופף אמר בצאתו מהשיחות \"עוד לא חתמנו\", אך הדגיש כי \"כל גדולי ישראל מסכימים למתווה\". פרופ' יואב דותן מהפקולטה למשפטים באוניברסיטה העברית העריך כי להסדר המתגבש \"סיכוי סביר\" לעמוד בביקורת בג\"ץ, לפחות בשלב הראשון.\n\nלהסכם יש גם מחיר פוליטי: חבר הכנסת חילי טרופר מישר! התפטר מהכנסת ביום שלישי בעקבות מחלוקת פנימית על ההצטרפות לממשלה - תחנתו הפוליטית השלישית בתוך שבעה חודשים - בעוד האופוזיציה מפעילה לחץ על שבעה חברי כנסת המזוהים עם הקואליציה שנחשבים למתנדנדים אפשריים. גוש איזנקוט עדיין מכוון להשבעה ביום חמישי בשעה 13:30.",
+        "deep": "## רקע\nגדי איזנקוט, רמטכ\"ל צה\"ל בעברו, עומד בראש מפלגת ישר! ומנסה להרכיב את הממשלה הבאה של ישראל, לאחר שהודיע לנשיא יצחק הרצוג כי עלה בידו להרכיב ממשלה. סוגיית הפטור מגיוס לבני ישיבות חרדים היא אחת המחלוקות המתמשכות ביותר בפוליטיקה הישראלית: בתי המשפט פסלו בעבר הסדרים קודמים בטענה שאינם משווים בין אזרחים חרדים לשאינם חרדים, וכל קואליציה שנזקקה למפלגות החרדיות נדרשה למצוא נוסח שיניח את דעתה של ההנהגה החרדית ויעמוד גם במבחן בג\"ץ.\n\n## הסיפור\nבליל שלישי-רביעי קיימו צוותי המשא ומתן של איזנקוט ויהדות התורה מרתון שיחות בבית מלון בהרצליה, בניסיון לסגור הסכם קואליציוני שבמרכזו \"מתווה שירות\" חדש. מסמך שמתאר אותו, שכותרתו \"מתווה השירות: עיקרים והשוואה\" ומסומן \"פנימי, לא להפצה\", דלף במהלך היום: הוא פוטר לומדי תורה במשרה מלאה משירות צבאי, לצד חובת גיוס למי שאינו לומד - אך בלי מכסות או יעדי גיוס מראש.\n\nהדלף עורר תגובה פוליטית מהירה. שורה של פוליטיקאים, אנשי מילואים וארגוני מחאה תקפו את המתווה המסתמן בטענה שהוא נעדר יעדי גיוס מחייבים, סנקציות אפקטיביות או מנגנוני פיקוח מספקים, וחלקם האשימו את איזנקוט בנטישת הבטחות שנתן לבוחרים במהלך הקמפיין. יהדות התורה, מצידה, מסרה דרך מקורות כי סוגיית הגיוס במשא ומתן עם ישר! נפתרה כבר, וכי המחלוקות שנותרו נוגעות לחינוך החרדי ולענייני דת ומדינה.\n\nהמהלך המשמעותי ביותר הגיע מהצד החרדי: האדמו\"ר מגור, שהתנגד במשך שנים בנחרצות לכל חוק גיוס הכולל יעדים מפורשים, נתן ביום שני בערב את אישורו להתקדם במשא ומתן על המתווה הזה - מהפך שבתוך יהדות התורה תואר כדרמטי. הרב משה הלל הירש, מההנהגה הליטאית, הביע בנפרד התנגדות וטען שמתווה הפטור שהוצג לנציגים החרדים אינו פותר את סוגיית מעמד בני הישיבות. עם זאת, עד יום שלישי דיווחה כאן חדשות כי הרבנים נתנו \"אור ירוק\" למתווה הפטור שאישורו יכניס את יהדות התורה לממשלה. יו\"ר יהדות התורה יצחק גולדקנופף, בצאתו מהשיחות בשעה 2 בלילה, אמר \"עוד לא חתמנו\" והסביר שהצדדים מוודאים שכל הפרטים סגורים לשביעות רצונם - אך הוסיף כי \"כל גדולי ישראל מסכימים למתווה הגיוס\".\n\nהערכה משפטית שעלתה בסיקור הגיעה מפרופ' יואב דותן, מהפקולטה למשפטים באוניברסיטה העברית, שאמר בריאיון לרדיו כי לאחר שנחשף לטיוטות מפורטות יחסית של ההסדר, הוא מעריך שיש לו \"סיכוי סביר\" לעמוד בביקורת בג\"ץ, לפחות בשלב הראשון - הערכה בולטת בהתחשב בכך שהסדרי גיוס חרדים קודמים נכשלו שוב ושוב במבחן הזה.\n\n## התגובה הפוליטית\nתהליך הקמת הקואליציה כבר גבה מחיר פוליטי מאיזנקוט בתוך הגוש שלו עצמו. חבר הכנסת חילי טרופר ממפלגת ישר! התפטר מהכנסת ביום שלישי בערב, וההתפטרות אמורה להיכנס לתוקף ביום חמישי בצהריים - לפני ההשבעה המתוכננת של איזנקוט, מה שעלול לדחות אותה ליום ראשון. טרופר, שיכול עדיין לחזור בו מההתפטרות עד חמישי, אמר שהדילמות היו אמיתיות ואיחל הצלחה לאיזנקוט; בתוך ישר! חלק מחבריו לסיעה ביקרו אותו על שהתפטר במקום להצביע נגד הממשלה, ברוח ההאשמה שהוא מתחמק מאחריות. זו התחנה הפוליטית השלישית של טרופר בתוך שבעה חודשים, אחרי שעזב במאי את מפלגתו של בני גנץ ופירק בספטמבר שותפות פוליטית עם יועז הנדל. מקומו בכנסת צפוי לעבור לאלוף משנה (מיל') ניר חג'בי, שבנו נהרג ב-7 באוקטובר 2023.\n\nבמקביל, חברי האופוזיציה מיפו שבעה חברי כנסת המזוהים עם הקואליציה שהם רואים כמתנגדים פוטנציאליים, ומפעילים עליהם קמפיין לחץ שמטרתו לגרום להם להצביע נגד הממשלה ולא רק להימנע או להתפטר.\n\n## למה לשים לב\nהציון הקרוב ביותר הוא יום חמישי בשעה 13:30, שבו גוש איזנקוט מקווה להשביע את הממשלה במליאת הכנסת - מועד שמחייב סגירה סופית של ההסכם עם יהדות התורה, חתימה על הסכמים עם כל שותפות הגוש, והנחתם על שולחן הכנסת 24 שעות מראש. מעבר לכך, כדאי לעקוב אחרי השאלה אם הנוסח הסופי של מתווה השירות יעמוד במבחן בג\"ץ בהתחשב בהיסטוריה של הסדרים כאלה, ואם האגפים החסידי והליטאי של יהדות התורה יישארו מיושרים זה עם זה כעת שהאדמו\"ר מגור שינה עמדה."
+      },
+      "tags": [
+        "coalition",
+        "haredi-draft",
+        "eisenkot",
+        "knesset"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מרתון של 48 שעות: לוח הזמנים עד להשבעת ממשלת איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383965099"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ליל השיחות האחרון? יעקב אשר הגיע לדן אכדיה - וזו ההערכה",
+          "url": "https://www.walla.co.il/news/politics/383965205"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מרתון השיחות של איזנקוט ויהדות התורה: מאמץ להגיע להסכם עוד הלילה",
+          "url": "https://www.walla.co.il/news/politics/383965068"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"פנימי, לא להפצה\": המתווה לפטור מגיוס של איזנקוט נחשף",
+          "url": "https://www.walla.co.il/news/politics/383965138"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "סערה בעקבות מתווה הגיוס של איזנקוט: \"חוק יסוד השתמטות\"",
+          "url": "https://www.walla.co.il/news/politics/383965166"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "גורמים ביהדות התורה: סוגיית הגיוס במו\"מ עם ישר נפתרה",
+          "url": "https://www.walla.co.il/news/politics/383965096"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מהלך היסטורי: האדמו\"ר מגור התקפל - והסכים לחוק הכולל יעדי גיוס",
+          "url": "https://www.walla.co.il/news/politics/383964984"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הדרך לממשלה נפתחת: הרב לנדו הורה להתקדם במו\"מ עם איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383965054"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "אור ירוק מהרבנים: מתווה הפטור שאישורו יכניס את יהדות התורה לממשלה - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xams1LUtmSjJBM2ZyZVlUUHQyaGFJcnhWS0xoWjQ4MURLd2c5RGtmVTVUcmEtWUdXOGlWcHJrRlpuZFhkcUY3VFpIUWVLWFZscjBXQzRDeWZ6aDVweVctZ2FZTWptVG5nS0hFclpZell0X2lwWUE?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "גולדקנופף ביציאה מדן אכדיה: \"נחתום כשהכל יהיה גמור. כל גדולי ישראל מסכימים למתווה הגיוס\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM21oZXRfMzZXQWYtWEdrdVNGb0JlNHAyU2tYU1FUa09HTmhaV3FZZEprLVQ5ZlQ2V1FkN3RaTExMbm94RzlYbVVsaldyb3I0WndFLWN3cGtxV0NOOUdMNFdHcERCRHVFcUdBV29lQjFZZ21KYzhObDMyWEFMQ3RsbjhR?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "גולדקנופף בדן אכדיה: \"כל גדולי ישראל מסכימים למתווה הגיוס\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjdzRUWElyWERjcmgtMjZsTEZxbE5wdnhrZHZNMnBybkdlcUI3Z1lPejZCQXptQm04enp4RUtOSVJSZk5LaWloYnRsT1ZyVjR6VDNCbGswelp4T1MyZEFVMm4xUHY4TXY3WW1mcmNB?oc=5"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מה הסיכוי של החוק בבג\"ץ? הפרופסור למשפטים פותח הכל על מתווה הגיוס",
+          "url": "https://www.walla.co.il/news/politics/383965160"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "חילי טרופר התפטר מהכנסת",
+          "url": "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-524c-d276-abae-dbdf5e820000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "חילי טרופר התפטר היום בצהריים, וההתפטרות תיכנס לתוקף ביום חמישי. עד אז - טרופר יוכל למשוך את התפטרותו אם ירצה; לשכת יו\"ר הכנסת הסתירה את המידע מהציבור - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnFsVFYtUmRhRl9QRlYzUXRvNjVmYTdycnA4XzFHcjBhUU9rX25jM0NBYmNNZXpCX1RiUWRfV1lUMUtqQjZVYlBSdlQtaU03V1F1WVJQa1NuVHJnOG0zLUVQY0d1NzB1bURYZTdsaGZZaVR4dTFGV3ZHWkUwb1VROG1R?oc=5"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "על רקע המחלוקת: חילי טרופר התפטר מהכנסת",
+          "url": "https://www.walla.co.il/news/politics/383965182"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שלוש פרידות פוליטיות בשבעה חודשים: המסלול של חילי טרופר מבני גנץ ועד גדי איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383965186"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בימין תוקפים את טרופר בעקבות התפטרותו: \"אל תברח מהקרב\"",
+          "url": "https://www.walla.co.il/news/politics/383965184"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בימין סימנו 7 ח\"כים לסיכול ממשלת איזנקוט: \"צריך נס חנוכה\"",
+          "url": "https://www.walla.co.il/news/politics/383965175"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
+          "url": "https://www.ynet.co.il/news/article/r1lkwtbe7e"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
+          "url": "https://www.ynet.co.il/news/article/bjtf9tbgxx"
+        }
+      ]
+    },
+    {
+      "id": "netanyahu-opposition-immunity-bid",
+      "kind": "news",
+      "en": {
+        "headline": "Netanyahu seeks dismissal of ex-Shin Bet chief's lawsuit on immunity grounds, vows to lead the opposition",
+        "scroll": "Netanyahu asked a court to dismiss ex-Shin Bet chief Ronen Bar's lawsuit on immunity grounds and vowed to lead a 'vigorous opposition,' as US Democrats warned of sanctions over delay.",
+        "coffee": "Netanyahu has asked a court to dismiss outright the lawsuit filed against him by former Shin Bet director Ronen Bar, claiming \"absolute substantive immunity\" under the Knesset Members Immunity Law and Israel's defamation law. He also asked the court to delay his own deadline for filing a formal defense until that dismissal motion is decided.\n\nThe move came as Netanyahu signaled he intends to stay politically active even if he doesn't return as prime minister. Calling on supporters to rally \"with umbrellas and coats\" outside the Knesset the following day, he said: \"I will lead a vigorous opposition here, but let's do everything so we don't have to.\"\n\nSeparately, Ynet reported on an internal memo from a senior Democratic figure on the US House Foreign Affairs Committee, warning that sanctions measures against Israel are being prepared if Netanyahu remains caretaker prime minister past the swearing-in date — arguing there is no legal distinction between a permanent and a caretaker premier, so only Gadi Eisenkot's swearing-in before that point would avert damage to US security assistance.",
+        "deep": "## Background\nIsrael's Knesset Members Immunity Law gives sitting lawmakers certain protections against lawsuits over statements made in their official capacity, while Israel's defamation law separately sets out when public remarks can or cannot give rise to legal liability. Disputes between former security chiefs and sitting politicians have periodically become legal fights in Israel, reflecting both personal friction and genuine disagreements over how security decisions were made and characterized publicly. Separately, the US Congress has long used conditions on security assistance as leverage in disputes with foreign governments, and the House Foreign Affairs Committee is one of the venues where such conditions are debated and drafted.\n\n## The story\nBenjamin Netanyahu has asked a court to dismiss, without a full hearing, the lawsuit filed against him by Ronen Bar, the former director of the Shin Bet security service. In his filing, Netanyahu claims \"absolute substantive immunity\" under both the Knesset Members Immunity Law and Israel's anti-defamation statute. He has also asked the court to push back the deadline for filing his own statement of defense until after a final ruling on the dismissal motion — meaning he would not have to answer the substance of Bar's claims unless and until the immunity argument fails.\n\nThe legal move landed alongside a political one. With the transition to a new government underway, Netanyahu made clear he intends to remain Israel's most prominent opposition figure rather than step back from politics. He called on supporters to turn out \"with umbrellas and coats\" for a demonstration outside the Knesset the next day, and framed his future role bluntly: he would \"lead a vigorous opposition,\" while adding he would try to avoid that outcome if possible — a signal he has not given up hope of returning to government even as Gadi Eisenkot moves toward being sworn in.\n\nCompounding the pressure on the timeline, Ynet reported on an internal memo circulated by a senior Democratic member of the US House Foreign Affairs Committee. The memo reportedly warns that sanctions-style measures against Israel are being prepared in case Netanyahu remains in place as caretaker prime minister beyond the point when Eisenkot's government is due to be sworn in. Its core legal argument, as reported, is that US law draws no distinction between a full prime minister and one serving in a caretaker capacity — meaning that, from Washington's perspective, every day Netanyahu remains in the post carries the same risk to the relationship regardless of his formal powers. On this reading, only Eisenkot's actual swearing-in, not merely the political agreement to form a government, would remove the risk to US security assistance.\n\n## Second-order effects\nThe combination of an immunity claim against a former intelligence chief and a foreign legislature's sanctions threat over a domestic succession timeline is unusual, and it raises the stakes of the Thursday swearing-in deadline well beyond Israeli coalition politics. If the swearing-in slips — as the Knesset speaker's handling of Chili Trooper's resignation already threatens to cause — the dispute over Netanyahu's caretaker status could move from a political talking point in Washington to an active factor in US-Israel security cooperation.\n\n## What to watch\nWatch for the court's response to Netanyahu's dismissal motion and his request to delay his own filing, which will determine whether the Bar lawsuit proceeds on its merits any time soon. On the US side, watch whether the memo's warnings translate into an actual legislative or administrative step, and whether the swearing-in date Eisenkot is racing toward removes the issue entirely."
+      },
+      "he": {
+        "headline": "נתניהו מבקש למחוק את תביעתו של רונן בר בטענת חסינות, ומתחייב להוביל את האופוזיציה",
+        "scroll": "נתניהו ביקש למחוק על הסף את תביעתו של רונן בר בטענת חסינות, והתחייב להוביל \"אופוזיציה נמרצת\" אם לא יחזור לראשות הממשלה, בעוד בוושינגטון מזהירים מסנקציות אם ההשבעה תתעכב.",
+        "coffee": "נתניהו ביקש מבית המשפט לדחות על הסף את התביעה שהגיש נגדו ראש השב\"כ לשעבר רונן בר, בטענה ל\"חסינות מהותית מוחלטת\" מכוח חוק חסינות חברי הכנסת וחוק איסור לשון הרע. במקביל ביקש נתניהו לעכב את המועד להגשת כתב ההגנה מטעמו עד להכרעה סופית בבקשת הדחייה על הסף.\n\nהמהלך המשפטי הגיע לצד מהלך פוליטי: נתניהו הבהיר שהוא מתכוון להמשיך ולפעול פוליטית גם אם לא יחזור לראשות הממשלה כרגע. הוא קרא לתומכיו להתייצב \"עם מטריות ומעילים\" בהפגנה מול הכנסת למחרת, ואמר: \"אני אוביל כאן אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה\".\n\nלפי דיווח בynet, מסמך פנימי שהכין גורם דמוקרטי בכיר בוועדת החוץ של בית הנבחרים האמריקני מזהיר כי צעדי סנקציות נגד ישראל נערכים לקראת יישום, אם נתניהו יישאר ראש ממשלת מעבר אחרי מועד ההשבעה - בטענה שאין הבחנה משפטית בין ראש ממשלה קבוע לראש ממשלת מעבר, כך שרק השבעתו של גדי איזנקוט לפני המועד תמנע פגיעה בסיוע הביטחוני האמריקני.",
+        "deep": "## רקע\nחוק חסינות חברי הכנסת וחוק איסור לשון הרע קובעים הגנות מסוימות לחברי כנסת ולנבחרי ציבור מפני תביעות על דברים שנאמרו בתפקידם. סכסוכים משפטיים בין ראשי מערכת הביטחון בעבר לפוליטיקאים מכהנים צפו ועלו לא פעם בישראל, ומשקפים גם חילוקי דעות אמיתיים על האופן שבו התקבלו החלטות ביטחוניות ותוארו בפומבי. במקביל, הקונגרס האמריקני נוהג להשתמש בתנאים על סיוע ביטחוני כאמצעי לחץ במחלוקות עם ממשלות זרות, וועדת החוץ של בית הנבחרים היא אחת הזירות שבהן מגובשים ומנוסחים תנאים כאלה.\n\n## הסיפור\nבנימין נתניהו ביקש מבית המשפט לדחות, בלי דיון לגופו של עניין, את התביעה שהגיש נגדו רונן בר, ראש השב\"כ בעברו. בבקשתו טוען נתניהו ל\"חסינות מהותית מוחלטת\" מכוח חוק חסינות חברי הכנסת וכן מכוח חוק איסור לשון הרע. הוא גם ביקש לעכב את המועד להגשת כתב ההגנה מטעמו עד לאחר הכרעה חלוטה בבקשה לדחיית התביעה על הסף - כך שלא יצטרך להתמודד עם גוף התביעה של בר אלא אם וכאשר טענת החסינות תידחה.\n\nהמהלך המשפטי הגיע לצד מהלך פוליטי. בעוד המעבר לממשלה חדשה נמצא בעיצומו, נתניהו הבהיר שבכוונתו להישאר הדמות המרכזית באופוזיציה הישראלית ולא לסגת מהפוליטיקה. הוא קרא לתומכיו להתייצב \"עם מטריות ומעילים\" בהפגנה מול הכנסת שהתקיימה למחרת, ותיאר את תפקידו הצפוי בלי לעטוף: הוא \"יוביל אופוזיציה נמרצת\", אך הוסיף שינסה למנוע את התוצאה הזו אם אפשר - סימן לכך שלא זנח את התקווה לחזור לראשות הממשלה, אפילו כשגדי איזנקוט מתקדם להשבעה.\n\nלהכבדת הלחץ על לוח הזמנים, דיווח ynet על מסמך פנימי שהפיץ גורם דמוקרטי בכיר בוועדת החוץ של בית הנבחרים האמריקני. המסמך, כפי שדווח, מזהיר כי צעדים דמויי סנקציות נגד ישראל נערכים לקראת יישום, במקרה שנתניהו יישאר במקומו כראש ממשלת מעבר אחרי המועד שבו עתידה ממשלת איזנקוט להישבע. הטענה המשפטית המרכזית, כפי שדווחה, היא שהחוק האמריקני אינו מבחין בין ראש ממשלה קבוע לבין מי שמכהן בתפקיד ממשלת מעבר - כלומר, מנקודת המבט של וושינגטון, כל יום שנתניהו נותר בתפקיד נושא את אותו הסיכון ליחסים, בלי קשר לסמכויותיו הפורמליות. לפי קריאה זו, רק ההשבעה בפועל של איזנקוט, ולא רק ההסכמה הפוליטית להקים ממשלה, תסיר את הסיכון לסיוע הביטחוני האמריקני.\n\n## השלכות מדרגה שנייה\nהשילוב של טענת חסינות נגד ראש שירות ביטחון בעברו ואיום סנקציות מצד בית מחוקקים זר על לוח זמנים של חילופי שלטון מקומיים הוא יוצא דופן, והוא מעלה את המשקל של מועד ההשבעה ביום חמישי הרבה מעבר לפוליטיקה הקואליציונית הישראלית. אם ההשבעה תידחה - כפי שהטיפול של לשכת יו\"ר הכנסת בהתפטרותו של חילי טרופר כבר מאיים לגרום - המחלוקת על מעמדו של נתניהו כראש ממשלת מעבר יכולה לעבור מנקודת שיח פוליטי בוושינגטון לגורם פעיל בשיתוף הפעולה הביטחוני בין ישראל לארצות הברית.\n\n## למה לשים לב\nיש לעקוב אחרי תגובת בית המשפט לבקשת הדחייה של נתניהו ולבקשתו לעכב את כתב ההגנה שלו עצמו, שתקבע אם תביעת בר תתקדם לגופה בזמן הקרוב. בצד האמריקני, יש לעקוב אחרי השאלה אם האזהרות במסמך יתורגמו לצעד חוקי או מנהלי ממשי, ואם מועד ההשבעה שאליו רץ איזנקוט יסיר את הסוגיה כליל."
+      },
+      "tags": [
+        "netanyahu",
+        "knesset-immunity",
+        "us-israel-relations"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו מבקש לדחות על הסף את תביעתו של רונן בר: \"חסינות מהותית מוחלטת\"",
+          "url": "https://www.walla.co.il/news/politics/383964969"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
+          "url": "https://www.ynet.co.il/news/article/ryui82hgqe"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "אזהרה מהדמוקרטים בוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות",
+          "url": "https://www.ynet.co.il/news/article/hkoc11sblxg"
+        }
+      ]
+    },
+    {
+      "id": "shin-bet-chief-conflict-of-interest",
+      "kind": "news",
+      "en": {
+        "headline": "Justice Ministry curbed Shin Bet chief from matters tied to his brother, but he's still blocking a smuggling assessment, AG says",
+        "scroll": "Shin Bet chief Zini has been barred from matters involving his brother, but is still blocking a smuggling assessment the Attorney General says bears on his brother's case.",
+        "coffee": "The Shin Bet, Israel's internal security service, is responsible for domestic intelligence and counterterrorism, including policy on smuggling into Gaza — a role that puts its director's personal conflicts of interest under particular scrutiny. The Justice Ministry has barred the current chief, Zini, from handling any matter involving his brother, Betzalel Zini, who is facing a legal case. But according to reporting, Zini is still blocking the transfer of a Shin Bet assessment on Gaza smuggling, and the Attorney General has said the agency's position on that question carries direct implications for his brother's case.\n\nSeparately, Kan News reported that a tech-industry figure with a security background is seen as a possible candidate for Shin Bet chief that Gadi Eisenkot could turn to if Zini is removed from his post — though no decision on replacing him has been announced.",
+        "deep": "## Background\nThe Shin Bet (also called the Israel Security Agency) is Israel's domestic intelligence and counterterrorism service, and its director holds significant influence over sensitive security policy, including rules governing the Gaza perimeter and smuggling into the Strip. Because the agency's assessments can affect ongoing legal and political matters, Israeli conflict-of-interest norms generally require officials to recuse themselves from anything touching their own family's legal affairs — a norm the Justice Ministry has now tried to enforce on the Shin Bet's current director, identified in reporting by his surname, Zini.\n\n## The story\nAccording to reporting, the Justice Ministry formally barred Zini from dealing with any matter connected to his brother, Betzalel Zini, who has an active legal case. Despite that restriction, the reporting says Zini has continued to block the transfer of a Shin Bet assessment on smuggling into Gaza — a policy area the Attorney General has said bears directly on the legal case involving his brother. The input does not specify the exact content of the assessment or the legal proceedings against Betzalel Zini, only that the Attorney General sees a direct connection between the Shin Bet's position and the outcome of that case.\n\nThe episode surfaced alongside a separate, speculative report: Kan News said a candidate with a technology-industry background and security experience is seen as a possible choice for Shin Bet chief that Gadi Eisenkot, as he forms a new government, could turn to if Zini were removed from his post. No decision to replace Zini has been reported, and the two items — the conflict-of-interest dispute and the succession speculation — are not explicitly linked in the reporting beyond both concerning the same office.\n\n## Second-order effects\nA dispute over a Shin Bet chief's recusal is more than an internal personnel matter: it touches on whether a security agency's operational decisions, in an active conflict zone, can be seen as untainted by a director's personal stake in a related legal case. That question matters most during precisely the kind of coalition transition now underway, when a new government will soon need to decide whether to reappoint, replace or work with the sitting Shin Bet leadership.\n\n## What to watch\nWatch for any formal response from the Shin Bet or the Attorney General's office clarifying whether the disputed assessment has since been transferred, and whether the incoming Eisenkot government addresses the Shin Bet leadership question as part of its security appointments."
+      },
+      "he": {
+        "headline": "משרד המשפטים הגביל את ראש השב\"כ מעיסוק בענייני אחיו, אך הוא עדיין חוסם הערכה - לדברי היועמ\"שית",
+        "scroll": "ראש השב\"כ זיני הוגבל מלעסוק בענייני אחיו, אך לפי הדיווחים הוא עדיין מונע העברת הערכה על הברחות לעזה שלדברי היועמ\"שית נוגעת ישירות לתיק של אחיו.",
+        "coffee": "השב\"כ, שירות הביטחון הפנימי של ישראל, אחראי בין היתר על מדיניות ההברחות אל רצועת עזה - תפקיד שמעמיד את ניגודי העניינים האישיים של ראש השירות בפיקוח מיוחד. משרד המשפטים אסר על ראש השב\"כ המכהן, זיני, לעסוק בכל עניין הנוגע לאחיו, בצלאל זיני, המעורב בתיק משפטי. אך לפי הדיווחים, זיני ממשיך למנוע העברת הערכה של השב\"כ בנושא ההברחות לעזה, והיועמ\"שית אמרה כי לעמדת השב\"כ בנושא הזה השלכה ישירה על תיקו של אחיו.\n\nבנפרד, דיווחה כאן חדשות כי איש הייטק עם רקע ביטחוני נחשב למועמד אפשרי לראשות השב\"כ שאליו יוכל גדי איזנקוט לפנות אם זיני יודח מתפקידו - אך לא דווח על החלטה להחליפו.",
+        "deep": "## רקע\nהשב\"כ (שירות הביטחון הכללי) הוא שירות המודיעין הפנימי ומניעת הטרור של ישראל, וראשו משפיע באופן משמעותי על מדיניות ביטחונית רגישה, בכלל זה הכללים החלים על היקף ההברחות אל רצועת עזה. מכיוון שהערכות השירות יכולות להשפיע על עניינים משפטיים ופוליטיים שוטפים, הנורמה הנהוגה בישראל מחייבת בעלי תפקידים להימנע מלעסוק בכל עניין הנוגע לענייניהם המשפטיים של בני משפחתם - נורמה שמשרד המשפטים ניסה כעת להחיל על ראש השב\"כ המכהן, המזוהה בדיווחים בשם משפחתו, זיני.\n\n## הסיפור\nלפי הדיווחים, משרד המשפטים אסר באופן רשמי על זיני לעסוק בכל עניין הקשור לאחיו, בצלאל זיני, המעורב בתיק משפטי פעיל. חרף ההגבלה הזו, הדיווחים מציינים כי זיני ממשיך למנוע העברת הערכה של השב\"כ בנושא ההברחות לעזה - תחום מדיניות שלדברי היועמ\"שית יש לו השלכה ישירה על התיק המשפטי הנוגע לאחיו. החומר שבידינו אינו מפרט את תוכן ההערכה המדויק או את ההליך המשפטי נגד בצלאל זיני, אלא רק שהיועמ\"שית רואה קשר ישיר בין עמדת השב\"כ לתוצאת התיק.\n\nהפרשה עלתה לצד דיווח נפרד וספקולטיבי: כאן חדשות מסרה כי מועמד עם רקע בתעשיית ההייטק ורקע ביטחוני נחשב לאפשרות שגדי איזנקוט, בעיצומה של הרכבת הממשלה, עשוי לשקול לראשות השב\"כ אם זיני יודח מתפקידו. לא דווח על החלטה להחליף את זיני, ושני הפרטים - מחלוקת ניגוד העניינים וההשערות על ההמשך - אינם מקושרים באופן מפורש בדיווחים, מעבר לכך ששניהם נוגעים לאותו תפקיד.\n\n## השלכות מדרגה שנייה\nמחלוקת על פסילתו העצמית של ראש שב\"כ היא יותר מעניין כוח אדם פנימי: היא נוגעת לשאלה אם ההחלטות התפעוליות של שירות ביטחוני, באזור סכסוך פעיל, עומדות נקיות מהאינטרס האישי של ראש השירות בתיק משפטי קשור. השאלה הזו קריטית במיוחד בדיוק בתקופת המעבר הקואליציוני הנוכחית, כשממשלה חדשה תצטרך בקרוב להכריע אם לחדש את כהונת ראש השב\"כ, להחליפו או לעבוד עם ההנהגה המכהנת.\n\n## למה לשים לב\nכדאי לעקוב אחרי כל תגובה רשמית מצד השב\"כ או משרד היועמ\"שית שתבהיר אם ההערכה השנויה במחלוקת הועברה בסופו של דבר, ואם ממשלת איזנקוט הנכנסת תתייחס לשאלת ראשות השב\"כ כחלק ממינויי הביטחון שלה."
+      },
+      "tags": [
+        "shin-bet",
+        "attorney-general",
+        "security-institutions"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "איסמן: שב\"כ שינה מדיניות לגבי הברחות – באופן שמסייע לאחיו של זיני",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/.highlight/000001a2-54d4-d276-abae-dfd7eb180000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "איש הייטק עם רקע ביטחוני: המועמד האפשרי של איזנקוט לראשות שב\"כ אם זיני יודח - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PelFWTWYzXzJjQUJ1SkpsOFNGcm4wWHhUZ1NfYVpXa19vamN0a3JQNDB4Y0p0RUF2VEZjUG1mN19vUkdISXNSajVVZVpmTllxVGIwakdCZjlsbXBZSHdUVDgtOFl2VVU?oc=5"
+        }
+      ]
+    }
+  ]
+}
