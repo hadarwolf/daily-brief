@@ -45,6 +45,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Millwall",
+     "away": "Sheffield Utd",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
      "home": "QPR",
      "away": "Wolverhampton",
      "status": "FINISHED",
@@ -57,14 +65,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Cardiff",
      "status": "FINISHED",
      "score": "1-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Millwall",
-     "away": "Sheffield Utd",
-     "status": "FINISHED",
-     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -93,6 +93,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Man United",
+     "away": "RB Leipzig",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
      "home": "Aston Villa",
      "away": "PSG",
      "status": "FINISHED",
@@ -117,10 +125,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Man United",
-     "away": "RB Leipzig",
+     "home": "Barça",
+     "away": "Man City",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "2-1"
     },
     {
      "competition": "UEFA Champions League",
@@ -153,14 +161,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Sporting CP",
      "status": "FINISHED",
      "score": "0-0"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Barça",
-     "away": "Man City",
-     "status": "FINISHED",
-     "score": "2-1"
     }
    ],
    "today": [
@@ -199,16 +199,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Derby County",
-     "away": "Bristol City",
+     "home": "Preston NE",
+     "away": "Portsmouth",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Preston NE",
-     "away": "Portsmouth",
+     "home": "Derby County",
+     "away": "Bristol City",
      "status": "SCHEDULED",
      "score": null
     },
@@ -671,147 +671,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#1",
+     "title": "Widow of Jota pays tribute at Anfield",
+     "published": "2026-12-09T14:34:52+00:00",
+     "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
      "published": "2026-12-09T14:21:07+00:00",
      "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Concern or defiance? Man City fans' verdict on the club they love",
      "published": "2026-12-09T13:36:11+00:00",
      "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
      "published": "2026-12-09T13:17:52+00:00",
      "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Eriksen retires months after second collapse on pitch",
      "published": "2026-12-09T12:31:18+00:00",
      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Wycombe condemn 'misogynistic abuse' of referee",
      "published": "2026-12-09T11:22:34+00:00",
      "summary": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Clement's absence 'a cloud' over Norwich - McLean",
      "published": "2026-12-09T11:06:36+00:00",
      "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
      "published": "2026-12-09T10:24:41+00:00",
      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
      "published": "2026-12-09T10:22:54+00:00",
      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "How Bellingham is building a brand beyond the game",
      "published": "2026-12-09T08:26:17+00:00",
      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?"
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "What xG tells us about how well Premier League teams are playing",
      "published": "2026-12-09T08:24:05+00:00",
      "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Podcast: Thistle's title test & the unstoppable Ross County",
      "published": "2026-12-09T08:00:00+00:00",
      "summary": "Ferocious Friday nights at Gayfield and Conor Sammon's plot to upset Ross County"
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
      "published": "2026-12-09T07:37:47+00:00",
      "summary": "Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-09T07:06:53+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
      "published": "2026-12-09T00:07:34+00:00",
      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Football Daily",
      "published": "2026-12-08T23:56:00+00:00",
      "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
      "published": "2026-12-08T23:51:39+00:00",
      "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Greedy Wrexham take nothing for granted amid upturn",
      "published": "2026-12-08T22:48:02+00:00",
      "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
      "published": "2026-12-08T21:06:21+00:00",
      "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
      "published": "2026-12-08T16:52:06+00:00",
      "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two"
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Manchester City say their defence is irrefutable - this is their argument",
      "published": "2026-12-08T16:11:05+00:00",
      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Manager ins and outs - 2026-27",
      "published": "2026-12-08T16:07:51+00:00",
      "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
      "published": "2026-12-08T15:51:56+00:00",
      "summary": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he been chosen?"
     },
     {
-     "ref": "bbc_football#23",
-     "title": "When is the Women's World Cup draw and how does it work?",
-     "published": "2026-12-08T11:33:47+00:00",
-     "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
-    },
-    {
      "ref": "bbc_football#24",
-     "title": "When is the Women's World Cup draw and how does it work?",
-     "published": "2026-12-08T11:33:47+00:00",
-     "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw."
+     "title": "Football's hidden climate costs - could clubs go out of business?",
+     "published": "2026-12-08T12:54:30+00:00",
+     "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate."
     }
    ]
   },
@@ -989,141 +989,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#2",
+     "title": "Which Trail Blazers Players Should be Untouchable in Trade Talks? - Blazer's Edge",
+     "published": "2026-12-09T04:36:00+00:00",
+     "summary": "Which Trail Blazers Players Should be Untouchable in Trade Talks? Blazer's Edge"
+    },
+    {
+     "ref": "gnews_israeli_nba#3",
      "title": "Avdija Calls Lillard Sideline Argument in Blazers Loss to Grizzlies Healthy - 懂球帝",
      "published": "2026-12-09T02:33:00+00:00",
      "summary": "Avdija Calls Lillard Sideline Argument in Blazers Loss to Grizzlies Healthy 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Trail Blazers vs. Mavericks - Live Score - December 10, 2026 - FOX Sports",
      "published": "2026-12-08T20:09:00+00:00",
      "summary": "Trail Blazers vs. Mavericks - Live Score - December 10, 2026 FOX Sports"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "NBA REPORT Cards Deni Avdija - Yahoo Sports",
      "published": "2026-12-08T19:53:21+00:00",
      "summary": "NBA REPORT Cards Deni Avdija Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
+     "title": "Blazers’ Blockbuster Anthony Davis Trade Idea Could Swap One Damian Lillard Playoff Tormentor for Another - roundtable.io",
+     "published": "2026-12-08T19:51:06+00:00",
+     "summary": "Blazers’ Blockbuster Anthony Davis Trade Idea Could Swap One Damian Lillard Playoff Tormentor for Another roundtable.io"
+    },
+    {
+     "ref": "gnews_israeli_nba#7",
      "title": "Can the Wizards Get Deni Avdija Back? - Audacy",
      "published": "2026-12-08T17:15:57+00:00",
      "summary": "Can the Wizards Get Deni Avdija Back? Audacy"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#8",
      "title": "Why The Blazers’ Conflict Has Been Blown Out Of Proportion - Yahoo Sports",
      "published": "2026-12-08T17:11:07+00:00",
      "summary": "Why The Blazers’ Conflict Has Been Blown Out Of Proportion Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#9",
      "title": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic - Yahoo Sports",
      "published": "2026-12-08T13:00:35+00:00",
      "summary": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' - HoopsHype",
      "published": "2026-12-08T09:25:00+00:00",
      "summary": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss - 懂球帝",
      "published": "2026-12-08T08:34:00+00:00",
      "summary": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#12",
      "title": "Blazers Practice After Day Off, Describe Deni/Dame Bench Argument as ‘Healthy Emotions’ - Blazer's Edge",
      "published": "2026-12-08T03:37:00+00:00",
      "summary": "Blazers Practice After Day Off, Describe Deni/Dame Bench Argument as ‘Healthy Emotions’ Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#13",
      "title": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' - OregonLive.com",
      "published": "2026-12-08T02:52:00+00:00",
      "summary": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard - BasketNews.com",
      "published": "2026-12-08T01:53:36+00:00",
      "summary": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard - Larry Brown Sports",
      "published": "2026-12-08T01:09:32+00:00",
      "summary": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard Larry Brown Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#16",
      "title": "Nori aims to strengthen the connection between Morant and Avdija · BlazersArgento - Howl.Link",
      "published": "2026-12-08T00:58:23+00:00",
      "summary": "Nori aims to strengthen the connection between Morant and Avdija · BlazersArgento Howl.Link"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' - HoopsHype",
      "published": "2026-12-08T00:43:00+00:00",
      "summary": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#18",
      "title": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard - Heavy.com",
      "published": "2026-12-07T23:02:45+00:00",
      "summary": "Trail Blazers Star Deni Avdija Explains Heated Exchange with Damian Lillard Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers - NBA.com",
      "published": "2026-12-07T21:43:55+00:00",
      "summary": "Deni Avdija Media Availability | Dec. 7, 2026 | Portland Trail Blazers NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#20",
      "title": "Sengun, Wagner named NBA Players of the Week for Week 7 - 懂球帝",
      "published": "2026-12-07T20:47:00+00:00",
      "summary": "Sengun, Wagner named NBA Players of the Week for Week 7 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#21",
      "title": "What First-Quarter Grade Do You Give the Blazers? - Blazer's Edge",
      "published": "2026-12-07T19:22:40+00:00",
      "summary": "What First-Quarter Grade Do You Give the Blazers? Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#22",
      "title": "Israel’s First NBA All-Star: Can Avdija Repeat? - The Times of Israel",
      "published": "2026-12-07T16:40:00+00:00",
      "summary": "Israel’s First NBA All-Star: Can Avdija Repeat? The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#23",
      "title": "NBA MVP Ladder 2026-27: Weekly MVP Race Rankings - TalkBasket.net",
      "published": "2026-12-07T08:00:00+00:00",
      "summary": "NBA MVP Ladder 2026-27: Weekly MVP Race Rankings TalkBasket.net"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#24",
      "title": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball - FantasyPros",
      "published": "2026-12-07T06:56:59+00:00",
      "summary": "Should I Trade Ben Saraf for Deni Avdija? | Fantasy Basketball FantasyPros"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
-     "title": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball - FantasyPros",
-     "published": "2026-12-07T01:55:04+00:00",
-     "summary": "Should I Trade Asa Newell for Ben Saraf? | Fantasy Basketball FantasyPros"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Grizzlies vs. Trail Blazers NBA Cup: Experts release updated predictions and player props for Saturday’s quarterfinal game - OregonLive.com",
-     "published": "2026-12-06T22:14:00+00:00",
-     "summary": "Grizzlies vs. Trail Blazers NBA Cup: Experts release updated predictions and player props for Saturday’s quarterfinal game OregonLive.com"
     }
    ]
   }

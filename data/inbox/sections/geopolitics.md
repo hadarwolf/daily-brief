@@ -96,39 +96,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#13",
-     "title": "AP Breakthrough Entertainer: Olandria has left the ‘Island.’ Up next? Her own empire - AP News",
-     "published": "2026-12-09T11:06:20+00:00",
-     "summary": "AP Breakthrough Entertainer: Olandria has left the ‘Island.’ Up next? Her own empire AP News"
+     "title": "Olandria has left the ‘Island.’ Up next? Her own empire - AP News",
+     "published": "2026-12-09T11:10:00+00:00",
+     "summary": "Olandria has left the ‘Island.’ Up next? Her own empire AP News"
     },
     {
      "ref": "ap_world#14",
+     "title": "Israeli parliament schedules vote for Eisenkot government - AP News",
+     "published": "2026-12-09T10:46:00+00:00",
+     "summary": "Israeli parliament schedules vote for Eisenkot government AP News"
+    },
+    {
+     "ref": "ap_world#15",
      "title": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project - AP News",
      "published": "2026-12-09T10:45:00+00:00",
      "summary": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#16",
+     "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B - AP News",
+     "published": "2026-12-09T10:38:38+00:00",
+     "summary": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B AP News"
+    },
+    {
+     "ref": "ap_world#17",
      "title": "You can now trade stocks in the middle of the night. That doesn’t mean you should - AP News",
      "published": "2026-12-09T10:36:00+00:00",
      "summary": "You can now trade stocks in the middle of the night. That doesn’t mean you should AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "A Mexican writer revealed she was sexually abused as a child. Her story is shocking the country - AP News",
      "published": "2026-12-09T10:05:00+00:00",
      "summary": "A Mexican writer revealed she was sexually abused as a child. Her story is shocking the country AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes - AP News",
-     "published": "2026-12-09T08:39:00+00:00",
-     "summary": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B - AP News",
-     "published": "2026-12-09T07:55:54+00:00",
-     "summary": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B AP News"
     },
     {
      "ref": "ap_world#19",
@@ -420,153 +420,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters",
+     "published": "2026-12-09T15:07:39+00:00",
+     "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
+     "published": "2026-12-09T14:50:22+00:00",
+     "summary": "Afghanistan and Pakistan say they launched strikes on each other after Barrick mine attack Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark - Reuters",
      "published": "2026-12-09T14:49:49+00:00",
      "summary": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#3",
+     "title": "Ethiopian Airlines to manage Mozambique's state carrier under 10-year deal - Reuters",
+     "published": "2026-12-09T14:40:20+00:00",
+     "summary": "Ethiopian Airlines to manage Mozambique's state carrier under 10-year deal Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "When will war be over, some Russians ask before Putin's marathon Q+A - Reuters",
+     "published": "2026-12-09T14:39:35+00:00",
+     "summary": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "ASML warns on US bill that could curb its China sales - Reuters",
      "published": "2026-12-09T14:09:57+00:00",
      "summary": "ASML warns on US bill that could curb its China sales Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#6",
+     "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
+     "published": "2026-12-09T14:01:12+00:00",
+     "summary": "EU to target magnets, inverters as first step to cut reliance on China Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms - Reuters",
+     "published": "2026-12-09T13:59:50+00:00",
+     "summary": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
      "title": "Australia hits TikTok with first fine over social media ban - Reuters",
      "published": "2026-12-09T13:56:08+00:00",
      "summary": "Australia hits TikTok with first fine over social media ban Reuters"
     },
     {
-     "ref": "reuters_world#3",
-     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters",
-     "published": "2026-12-09T13:51:43+00:00",
-     "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party Reuters"
+     "ref": "reuters_world#9",
+     "title": "Australia's social media ban turns one, but most teens are still online - Reuters",
+     "published": "2026-12-09T13:47:53+00:00",
+     "summary": "Australia's social media ban turns one, but most teens are still online Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#10",
      "title": "UK-Iranian national in court charged with spying on UK Foreign Office staff - Reuters",
      "published": "2026-12-09T13:46:48+00:00",
      "summary": "UK-Iranian national in court charged with spying on UK Foreign Office staff Reuters"
     },
     {
-     "ref": "reuters_world#5",
-     "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
-     "published": "2026-12-09T13:35:16+00:00",
-     "summary": "EU to target magnets, inverters as first step to cut reliance on China Reuters"
+     "ref": "reuters_world#11",
+     "title": "Iran opposition leader urges EU to tie Tehran relations to end of executions - Reuters",
+     "published": "2026-12-09T13:32:55+00:00",
+     "summary": "Iran opposition leader urges EU to tie Tehran relations to end of executions Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#12",
      "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
      "published": "2026-12-09T13:32:19+00:00",
      "summary": "Gold rises as dollar pauses ahead of Fed rate decision Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#13",
      "title": "Three portfolio plays for investors looking beyond the AI whiplash - Reuters",
      "published": "2026-12-09T13:23:58+00:00",
      "summary": "Three portfolio plays for investors looking beyond the AI whiplash Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#14",
      "title": "Serbia's students pick little-known doctor as candidate for PM - Reuters",
      "published": "2026-12-09T13:10:14+00:00",
      "summary": "Serbia's students pick little-known doctor as candidate for PM Reuters"
     },
     {
-     "ref": "reuters_world#9",
-     "title": "When will war be over, some Russians ask before Putin's marathon Q+A - Reuters",
-     "published": "2026-12-09T13:09:27+00:00",
-     "summary": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters"
-    },
-    {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#15",
      "title": "Global stocks steady ahead of Fed, AI jitters persist - Reuters",
      "published": "2026-12-09T13:06:13+00:00",
      "summary": "Global stocks steady ahead of Fed, AI jitters persist Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#16",
      "title": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu - Reuters",
      "published": "2026-12-09T13:05:30+00:00",
      "summary": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#17",
      "title": "Russia jails US citizen for over 10 years in drug smuggling case - Reuters",
      "published": "2026-12-09T12:59:11+00:00",
      "summary": "Russia jails US citizen for over 10 years in drug smuggling case Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#18",
      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - Reuters",
      "published": "2026-12-09T12:54:32+00:00",
      "summary": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#19",
      "title": "National Australia Bank says cyberattack disrupts banking services - Reuters",
      "published": "2026-12-09T12:49:09+00:00",
      "summary": "National Australia Bank says cyberattack disrupts banking services Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#20",
      "title": "Italy vows to keep backing Ukraine despite coalition split - Reuters",
      "published": "2026-12-09T12:45:38+00:00",
      "summary": "Italy vows to keep backing Ukraine despite coalition split Reuters"
     },
     {
-     "ref": "reuters_world#16",
-     "title": "Australia's social media ban turns one, but most teens are still online - Reuters",
-     "published": "2026-12-09T12:24:46+00:00",
-     "summary": "Australia's social media ban turns one, but most teens are still online Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#21",
      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds - Reuters",
      "published": "2026-12-09T12:20:38+00:00",
      "summary": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds Reuters"
     },
     {
-     "ref": "reuters_world#18",
-     "title": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
-     "published": "2026-12-09T11:44:12+00:00",
-     "summary": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Beirut road closures widen as Hezbollah supporters keep up pressure - Reuters",
-     "published": "2026-12-09T11:41:17+00:00",
-     "summary": "Beirut road closures widen as Hezbollah supporters keep up pressure Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Britain says Iran highly likely behind cyberattack on UK company - Reuters",
-     "published": "2026-12-09T11:38:03+00:00",
-     "summary": "Britain says Iran highly likely behind cyberattack on UK company Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
-     "published": "2026-12-09T11:31:55+00:00",
-     "summary": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters"
-    },
-    {
      "ref": "reuters_world#22",
-     "title": "France to hold fresh discussions on changing dates of 2027 presidential election - Reuters",
-     "published": "2026-12-09T11:13:33+00:00",
-     "summary": "France to hold fresh discussions on changing dates of 2027 presidential election Reuters"
+     "title": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says - Reuters",
+     "published": "2026-12-09T12:17:43+00:00",
+     "summary": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says Reuters"
     },
     {
      "ref": "reuters_world#23",
-     "title": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects - Reuters",
-     "published": "2026-12-09T11:12:37+00:00",
-     "summary": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects Reuters"
+     "title": "India's air traffic to outgrow all major economies, needing 3,480 new planes, Airbus says - Reuters",
+     "published": "2026-12-09T11:53:44+00:00",
+     "summary": "India's air traffic to outgrow all major economies, needing 3,480 new planes, Airbus says Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Iraq's media regulator bans Grand Theft Auto VI, state media reports - Reuters",
-     "published": "2026-12-09T10:54:02+00:00",
-     "summary": "Iraq's media regulator bans Grand Theft Auto VI, state media reports Reuters"
+     "title": "Beirut road closures widen as Hezbollah supporters keep up pressure - Reuters",
+     "published": "2026-12-09T11:41:17+00:00",
+     "summary": "Beirut road closures widen as Hezbollah supporters keep up pressure Reuters"
     }
    ]
   }
