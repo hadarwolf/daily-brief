@@ -45,6 +45,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "QPR",
+     "away": "Wolverhampton",
+     "status": "FINISHED",
+     "score": "0-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
      "home": "West Brom",
      "away": "Cardiff",
      "status": "FINISHED",
@@ -61,22 +69,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "QPR",
-     "away": "Wolverhampton",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Wrexham",
-     "away": "Charlton",
-     "status": "FINISHED",
-     "score": "2-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
      "home": "Swansea",
      "away": "Bolton",
      "status": "FINISHED",
@@ -89,6 +81,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Norwich",
      "status": "FINISHED",
      "score": "2-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Wrexham",
+     "away": "Charlton",
+     "status": "FINISHED",
+     "score": "2-0"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Aston Villa",
+     "away": "PSG",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "West Ham",
+     "away": "Middlesbrough",
+     "status": "FINISHED",
+     "score": "0-2"
     },
     {
      "competition": "UEFA Champions League",
@@ -109,18 +125,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Aston Villa",
-     "away": "PSG",
+     "home": "PAE AEK",
+     "away": "Galatasaray",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "3-3"
     },
     {
-     "competition": "Championship",
+     "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "West Ham",
-     "away": "Middlesbrough",
+     "home": "Bayern",
+     "away": "Slavia Praha",
      "status": "FINISHED",
-     "score": "0-2"
+     "score": "3-5"
     },
     {
      "competition": "Championship",
@@ -145,22 +161,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Man City",
      "status": "FINISHED",
      "score": "2-1"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "PAE AEK",
-     "away": "Galatasaray",
-     "status": "FINISHED",
-     "score": "3-3"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Bayern",
-     "away": "Slavia Praha",
-     "status": "FINISHED",
-     "score": "3-5"
     }
    ],
    "today": [
@@ -199,14 +199,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Preston NE",
-     "away": "Portsmouth",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-09T19:45:00Z",
      "home": "Derby County",
      "away": "Bristol City",
      "status": "SCHEDULED",
@@ -214,18 +206,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "competition": "Championship",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Southampton",
-     "away": "Burnley",
+     "kickoff_utc": "2026-12-09T19:45:00Z",
+     "home": "Preston NE",
+     "away": "Portsmouth",
      "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "RC Lens",
-     "away": "Bodø/Glimt",
-     "status": "TIMED",
      "score": null
     },
     {
@@ -253,10 +237,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Southampton",
+     "away": "Burnley",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Liverpool",
-     "away": "Porto",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
      "status": "TIMED",
      "score": null
     },
@@ -273,6 +265,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Dortmund",
      "away": "Inter",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Liverpool",
+     "away": "Porto",
      "status": "TIMED",
      "score": null
     }
@@ -821,153 +821,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
-     "title": "'Year by year' - Five takeaways from Lionel Messi's revealing interview as Inter Miami star confronts prospect of retirement - Goal.com",
-     "published": "2026-12-09T13:24:57+00:00",
-     "summary": "'Year by year' - Five takeaways from Lionel Messi's revealing interview as Inter Miami star confronts prospect of retirement Goal.com"
+     "title": "Lionel Messi Joins LeBron James in Exclusive Club With Just Four Members - Sports Illustrated",
+     "published": "2026-12-09T14:35:00+00:00",
+     "summary": "Lionel Messi Joins LeBron James in Exclusive Club With Just Four Members Sports Illustrated"
     },
     {
      "ref": "gnews_inter_miami#1",
+     "title": "'Year by year' - Five takeaways from Lionel Messi's revealing interview as Inter Miami star confronts prospect of retirement - Goal.com",
+     "published": "2026-12-09T13:33:41+00:00",
+     "summary": "'Year by year' - Five takeaways from Lionel Messi's revealing interview as Inter Miami star confronts prospect of retirement Goal.com"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "Lionel Messi Shuts Down Newell’s Old Boys Rumors, Commits to Inter Miami for 2027 Sprint Season - Yahoo Sports",
      "published": "2026-12-09T13:20:06+00:00",
      "summary": "Lionel Messi Shuts Down Newell’s Old Boys Rumors, Commits to Inter Miami for 2027 Sprint Season Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami's Lionel Messi has Struggled to Find Passion to Keep Playing Fútbol - Floridian Press",
      "published": "2026-12-09T13:05:48+00:00",
      "summary": "Inter Miami's Lionel Messi has Struggled to Find Passion to Keep Playing Fútbol Floridian Press"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Lionel Messi ready for break after 'extremely difficult' six months - The National",
      "published": "2026-12-09T11:24:17+00:00",
      "summary": "Lionel Messi ready for break after 'extremely difficult' six months The National"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Messi seeks break after 'extremely difficult' 2026 and confirms 2027 Inter Miami stay - 懂球帝",
      "published": "2026-12-09T10:50:00+00:00",
      "summary": "Messi seeks break after 'extremely difficult' 2026 and confirms 2027 Inter Miami stay 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "Messi to remain with Inter Miami for 2027 season | The Guardian - newspaper - Magzter",
      "published": "2026-12-09T08:36:31+00:00",
      "summary": "Messi to remain with Inter Miami for 2027 season | The Guardian - newspaper Magzter"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Messi says 2026 was mediocre with Inter Miami, admits grief over father's death - 懂球帝",
      "published": "2026-12-09T07:50:00+00:00",
      "summary": "Messi says 2026 was mediocre with Inter Miami, admits grief over father's death 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "LA Galaxy (EMPEROR) v Inter Miami CF (HOLLYWOOD) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T05:23:46+00:00",
      "summary": "LA Galaxy (EMPEROR) v Inter Miami CF (HOLLYWOOD) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Lionel Messi on his father's death and his MLS season - KarloBag.eu",
      "published": "2026-12-09T05:02:10+00:00",
      "summary": "Lionel Messi on his father's death and his MLS season KarloBag.eu"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (HOLLYWOOD) v LA Galaxy (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T04:25:30+00:00",
      "summary": "Inter Miami CF (HOLLYWOOD) v LA Galaxy (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "New York City FC (INFERNO) v Inter Miami CF (HOLLYWOOD) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T03:27:24+00:00",
      "summary": "New York City FC (INFERNO) v Inter Miami CF (HOLLYWOOD) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "New York City FC (UNLEASHED) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T03:27:23+00:00",
      "summary": "New York City FC (UNLEASHED) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Messi to Stay in MLS Next Year, Cautious on Contract Extension - 조선일보",
      "published": "2026-12-09T03:08:37+00:00",
      "summary": "Messi to Stay in MLS Next Year, Cautious on Contract Extension 조선일보"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Messi Says He Takes Inter Miami Future \"Year by Year\" With Contract to 2028 - 懂球帝",
      "published": "2026-12-09T02:48:00+00:00",
      "summary": "Messi Says He Takes Inter Miami Future \"Year by Year\" With Contract to 2028 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (DANTE) v New York City FC (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T01:26:59+00:00",
      "summary": "Inter Miami CF (DANTE) v New York City FC (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (DANTE) v LA Galaxy (GLORY) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T01:26:54+00:00",
      "summary": "Inter Miami CF (DANTE) v LA Galaxy (GLORY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Alex Bono and Tim Parker accuse Inter Miami of receiving referee favouritism - 懂球帝",
      "published": "2026-12-09T01:02:00+00:00",
      "summary": "Alex Bono and Tim Parker accuse Inter Miami of receiving referee favouritism 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Whitecaps FC (FAITH) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T00:14:39+00:00",
      "summary": "Whitecaps FC (FAITH) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Lionel Messi and Inter Miami accused of getting special treatment as two MLS rivals make explosive refereei... - World Soccer Talk",
      "published": "2026-12-09T00:02:18+00:00",
      "summary": "Lionel Messi and Inter Miami accused of getting special treatment as two MLS rivals make explosive refereei... World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF (EXECUTIONER) v New York City FC (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T23:34:21+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v New York City FC (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (EXECUTIONER) v Atlanta United (SALAMANDER) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T22:48:10+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v Atlanta United (SALAMANDER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T22:48:09+00:00",
      "summary": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "LA Galaxy (THREAT) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T22:48:09+00:00",
      "summary": "LA Galaxy (THREAT) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Lionel Messi reflects on Inter Miami’s mistakes in disappointing 2026 season, sets goals for 2027 sprint se... - World Soccer Talk",
      "published": "2026-12-08T22:14:52+00:00",
      "summary": "Lionel Messi reflects on Inter Miami’s mistakes in disappointing 2026 season, sets goals for 2027 sprint se... World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Messi says his father's death hurt his performance for Inter Miami and Argentina - Click2Houston",
-     "published": "2026-12-08T22:14:50+00:00",
-     "summary": "Messi says his father's death hurt his performance for Inter Miami and Argentina Click2Houston"
     }
    ]
   },

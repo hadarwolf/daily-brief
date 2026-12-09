@@ -18,99 +18,99 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Yemen's Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week - AP News",
-     "published": "2026-12-09T14:07:00+00:00",
-     "summary": "Yemen's Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week AP News"
+     "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances - AP News",
+     "published": "2026-12-09T14:44:00+00:00",
+     "summary": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - AP News",
+     "published": "2026-12-09T14:43:00+00:00",
+     "summary": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital - AP News",
+     "published": "2026-12-09T14:41:00+00:00",
+     "summary": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "British-Iranian national charged with carrying out surveillance on UK Foreign Office staff - AP News",
      "published": "2026-12-09T13:35:00+00:00",
      "summary": "British-Iranian national charged with carrying out surveillance on UK Foreign Office staff AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#4",
      "title": "A tiger on the run has commandos, drones and elephants on its trail in India - AP News",
      "published": "2026-12-09T12:52:00+00:00",
      "summary": "A tiger on the run has commandos, drones and elephants on its trail in India AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#5",
      "title": "Spain’s Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual assault conviction - AP News",
      "published": "2026-12-09T12:19:00+00:00",
      "summary": "Spain’s Supreme Court upholds acquittal of ex-Brazil defender Alves after sexual assault conviction AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#6",
      "title": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis - AP News",
      "published": "2026-12-09T12:17:00+00:00",
      "summary": "Germany shaken as AfD wins post as state governor, a first for a far-right party since Nazis AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#7",
      "title": "Rubio is set to take questions on his political future and divisive Trump policies - AP News",
      "published": "2026-12-09T11:54:00+00:00",
      "summary": "Rubio is set to take questions on his political future and divisive Trump policies AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#8",
      "title": "North Korea resumes missile tests, days after leader Kim’s visit to China - AP News",
      "published": "2026-12-09T11:50:00+00:00",
      "summary": "North Korea resumes missile tests, days after leader Kim’s visit to China AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#9",
      "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - AP News",
      "published": "2026-12-09T11:28:00+00:00",
      "summary": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "Kia Carnival Hybrid vs Toyota Sienna, an Edmunds minivan comparison - AP News",
      "published": "2026-12-09T11:24:00+00:00",
      "summary": "Kia Carnival Hybrid vs Toyota Sienna, an Edmunds minivan comparison AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news - AP News",
      "published": "2026-12-09T11:14:00+00:00",
      "summary": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "Dutch minister heads to Washington in last-ditch bid to halt ban on selling chip machines to China - AP News",
      "published": "2026-12-09T11:11:00+00:00",
      "summary": "Dutch minister heads to Washington in last-ditch bid to halt ban on selling chip machines to China AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "AP Breakthrough Entertainer: Olandria has left the ‘Island.’ Up next? Her own empire - AP News",
      "published": "2026-12-09T11:06:20+00:00",
      "summary": "AP Breakthrough Entertainer: Olandria has left the ‘Island.’ Up next? Her own empire AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project - AP News",
      "published": "2026-12-09T10:45:00+00:00",
      "summary": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas - AP News",
-     "published": "2026-12-09T10:43:00+00:00",
-     "summary": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
      "title": "You can now trade stocks in the middle of the night. That doesn’t mean you should - AP News",
      "published": "2026-12-09T10:36:00+00:00",
      "summary": "You can now trade stocks in the middle of the night. That doesn’t mean you should AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision - AP News",
-     "published": "2026-12-09T10:13:00+00:00",
-     "summary": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision AP News"
     },
     {
      "ref": "ap_world#16",
@@ -120,51 +120,51 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#17",
+     "title": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes - AP News",
+     "published": "2026-12-09T08:39:00+00:00",
+     "summary": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes AP News"
+    },
+    {
+     "ref": "ap_world#18",
      "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B - AP News",
      "published": "2026-12-09T07:55:54+00:00",
      "summary": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges - AP News",
      "published": "2026-12-09T06:38:00+00:00",
      "summary": "Former NBA star Malik Beasley expected to change his plea to guilty over gambling charges AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "Spurs guard Dylan Harper leaves NBA Cup game against Grizzlies with right ankle injury - AP News",
      "published": "2026-12-09T06:28:00+00:00",
      "summary": "Spurs guard Dylan Harper leaves NBA Cup game against Grizzlies with right ankle injury AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "Poland’s National Museum displays a chimpanzee’s painting in its ‘Bestiary’ exhibition - AP News",
      "published": "2026-12-09T06:00:00+00:00",
      "summary": "Poland’s National Museum displays a chimpanzee’s painting in its ‘Bestiary’ exhibition AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died - AP News",
      "published": "2026-12-09T05:58:00+00:00",
      "summary": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case - AP News",
      "published": "2026-12-09T05:57:00+00:00",
      "summary": "Supreme Court to hear arguments in Orthodox Jewish prayer group stopped by zoning case AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69 - AP News",
      "published": "2026-12-09T05:54:00+00:00",
      "summary": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69 AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male - AP News",
-     "published": "2026-12-09T05:12:29+00:00",
-     "summary": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male AP News"
     }
    ]
   },
@@ -421,152 +421,152 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "reuters_world#0",
      "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark - Reuters",
-     "published": "2026-12-09T14:26:27+00:00",
+     "published": "2026-12-09T14:49:49+00:00",
      "summary": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Australia hits TikTok with first fine over social media ban - Reuters",
-     "published": "2026-12-09T13:54:59+00:00",
-     "summary": "Australia hits TikTok with first fine over social media ban Reuters"
+     "title": "ASML warns on US bill that could curb its China sales - Reuters",
+     "published": "2026-12-09T14:09:57+00:00",
+     "summary": "ASML warns on US bill that could curb its China sales Reuters"
     },
     {
      "ref": "reuters_world#2",
+     "title": "Australia hits TikTok with first fine over social media ban - Reuters",
+     "published": "2026-12-09T13:56:08+00:00",
+     "summary": "Australia hits TikTok with first fine over social media ban Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters",
      "published": "2026-12-09T13:51:43+00:00",
      "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "UK-Iranian national in court charged with spying on UK Foreign Office staff - Reuters",
      "published": "2026-12-09T13:46:48+00:00",
      "summary": "UK-Iranian national in court charged with spying on UK Foreign Office staff Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
      "published": "2026-12-09T13:35:16+00:00",
      "summary": "EU to target magnets, inverters as first step to cut reliance on China Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
      "published": "2026-12-09T13:32:19+00:00",
      "summary": "Gold rises as dollar pauses ahead of Fed rate decision Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Three portfolio plays for investors looking beyond the AI whiplash - Reuters",
      "published": "2026-12-09T13:23:58+00:00",
      "summary": "Three portfolio plays for investors looking beyond the AI whiplash Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "Serbia's students pick little-known doctor as candidate for PM - Reuters",
      "published": "2026-12-09T13:10:14+00:00",
      "summary": "Serbia's students pick little-known doctor as candidate for PM Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
+     "title": "When will war be over, some Russians ask before Putin's marathon Q+A - Reuters",
+     "published": "2026-12-09T13:09:27+00:00",
+     "summary": "When will war be over, some Russians ask before Putin's marathon Q+A Reuters"
+    },
+    {
+     "ref": "reuters_world#10",
      "title": "Global stocks steady ahead of Fed, AI jitters persist - Reuters",
      "published": "2026-12-09T13:06:13+00:00",
      "summary": "Global stocks steady ahead of Fed, AI jitters persist Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu - Reuters",
      "published": "2026-12-09T13:05:30+00:00",
      "summary": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Russia jails US citizen for over 10 years in drug smuggling case - Reuters",
      "published": "2026-12-09T12:59:11+00:00",
      "summary": "Russia jails US citizen for over 10 years in drug smuggling case Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 - Reuters",
      "published": "2026-12-09T12:54:32+00:00",
      "summary": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022 Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
+     "title": "National Australia Bank says cyberattack disrupts banking services - Reuters",
+     "published": "2026-12-09T12:49:09+00:00",
+     "summary": "National Australia Bank says cyberattack disrupts banking services Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
      "title": "Italy vows to keep backing Ukraine despite coalition split - Reuters",
      "published": "2026-12-09T12:45:38+00:00",
      "summary": "Italy vows to keep backing Ukraine despite coalition split Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#16",
      "title": "Australia's social media ban turns one, but most teens are still online - Reuters",
      "published": "2026-12-09T12:24:46+00:00",
      "summary": "Australia's social media ban turns one, but most teens are still online Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#17",
      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds - Reuters",
      "published": "2026-12-09T12:20:38+00:00",
      "summary": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds Reuters"
     },
     {
-     "ref": "reuters_world#15",
-     "title": "National Australia Bank says cyberattack disrupts banking services - Reuters",
-     "published": "2026-12-09T12:01:02+00:00",
-     "summary": "National Australia Bank says cyberattack disrupts banking services Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack - Reuters",
      "published": "2026-12-09T11:44:12+00:00",
      "summary": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
+     "title": "Beirut road closures widen as Hezbollah supporters keep up pressure - Reuters",
+     "published": "2026-12-09T11:41:17+00:00",
+     "summary": "Beirut road closures widen as Hezbollah supporters keep up pressure Reuters"
+    },
+    {
+     "ref": "reuters_world#20",
      "title": "Britain says Iran highly likely behind cyberattack on UK company - Reuters",
      "published": "2026-12-09T11:38:03+00:00",
      "summary": "Britain says Iran highly likely behind cyberattack on UK company Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
      "published": "2026-12-09T11:31:55+00:00",
      "summary": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "France to hold fresh discussions on changing dates of 2027 presidential election - Reuters",
      "published": "2026-12-09T11:13:33+00:00",
      "summary": "France to hold fresh discussions on changing dates of 2027 presidential election Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#23",
      "title": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects - Reuters",
      "published": "2026-12-09T11:12:37+00:00",
      "summary": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#24",
      "title": "Iraq's media regulator bans Grand Theft Auto VI, state media reports - Reuters",
      "published": "2026-12-09T10:54:02+00:00",
      "summary": "Iraq's media regulator bans Grand Theft Auto VI, state media reports Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "China executes former official after rare death sentence in $330 million graft case - Reuters",
-     "published": "2026-12-09T10:52:02+00:00",
-     "summary": "China executes former official after rare death sentence in $330 million graft case Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Australia's most populous state bans smart glasses in public schools - Reuters",
-     "published": "2026-12-09T10:50:13+00:00",
-     "summary": "Australia's most populous state bans smart glasses in public schools Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
-     "published": "2026-12-09T10:27:10+00:00",
-     "summary": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff Reuters"
     }
    ]
   }
