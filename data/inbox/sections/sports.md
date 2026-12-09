@@ -45,14 +45,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Millwall",
-     "away": "Sheffield Utd",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-08T19:45:00Z",
      "home": "QPR",
      "away": "Wolverhampton",
      "status": "FINISHED",
@@ -69,10 +61,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-08T19:45:00Z",
-     "home": "Swansea",
-     "away": "Bolton",
+     "home": "Millwall",
+     "away": "Sheffield Utd",
      "status": "FINISHED",
-     "score": "1-2"
+     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -89,6 +81,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Charlton",
      "status": "FINISHED",
      "score": "2-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-08T19:45:00Z",
+     "home": "Swansea",
+     "away": "Bolton",
+     "status": "FINISHED",
+     "score": "1-2"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "status": "FINISHED",
+     "score": "2-1"
     },
     {
      "competition": "UEFA Champions League",
@@ -117,30 +125,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Napoli",
-     "away": "Club Brugge",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "Barça",
-     "away": "Man City",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
-     "home": "PAE AEK",
-     "away": "Galatasaray",
-     "status": "FINISHED",
-     "score": "3-3"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-08T20:00:00Z",
      "home": "Bayern",
      "away": "Slavia Praha",
      "status": "FINISHED",
@@ -161,6 +145,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Sporting CP",
      "status": "FINISHED",
      "score": "0-0"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "Barça",
+     "away": "Man City",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-08T20:00:00Z",
+     "home": "PAE AEK",
+     "away": "Galatasaray",
+     "status": "FINISHED",
+     "score": "3-3"
     }
    ],
    "today": [
@@ -199,25 +199,17 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Preston NE",
-     "away": "Portsmouth",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-09T19:45:00Z",
      "home": "Derby County",
      "away": "Bristol City",
      "status": "SCHEDULED",
      "score": null
     },
     {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Arsenal",
-     "away": "Real Madrid",
-     "status": "TIMED",
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-09T19:45:00Z",
+     "home": "Preston NE",
+     "away": "Portsmouth",
+     "status": "SCHEDULED",
      "score": null
     },
     {
@@ -255,6 +247,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Liverpool",
+     "away": "Porto",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "LASK",
      "away": "Fenerbahçe",
      "status": "TIMED",
@@ -265,14 +273,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Dortmund",
      "away": "Inter",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Liverpool",
-     "away": "Porto",
      "status": "TIMED",
      "score": null
     }
@@ -671,147 +671,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#1",
+     "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+     "published": "2026-12-09T16:03:21+00:00",
+     "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?"
+    },
+    {
+     "ref": "bbc_football#2",
+     "title": "Penalty threshold much lower this term - McInnes",
+     "published": "2026-12-09T15:35:48+00:00",
+     "summary": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outrage\" around recent Rangers spot-kicks."
+    },
+    {
+     "ref": "bbc_football#3",
+     "title": "Everybody must see penalty threshold 'immensely' lower this term - McInnes",
+     "published": "2026-12-09T15:35:48+00:00",
+     "summary": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outrage\" around recent Rangers spot-kicks."
+    },
+    {
+     "ref": "bbc_football#4",
      "title": "Widow of Jota pays tribute at Anfield",
      "published": "2026-12-09T14:34:52+00:00",
      "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#5",
      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
      "published": "2026-12-09T14:21:07+00:00",
      "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#6",
      "title": "Concern or defiance? Man City fans' verdict on the club they love",
      "published": "2026-12-09T13:36:11+00:00",
      "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#7",
      "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
      "published": "2026-12-09T13:17:52+00:00",
      "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#8",
      "title": "Eriksen retires months after second collapse on pitch",
      "published": "2026-12-09T12:31:18+00:00",
      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#9",
      "title": "Wycombe condemn 'misogynistic abuse' of referee",
      "published": "2026-12-09T11:22:34+00:00",
      "summary": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#10",
      "title": "Clement's absence 'a cloud' over Norwich - McLean",
      "published": "2026-12-09T11:06:36+00:00",
      "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#11",
+     "title": "Clement's absence 'a cloud' over Norwich - McLean",
+     "published": "2026-12-09T11:06:36+00:00",
+     "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club."
+    },
+    {
+     "ref": "bbc_football#12",
      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
      "published": "2026-12-09T10:24:41+00:00",
      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#13",
      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
      "published": "2026-12-09T10:22:54+00:00",
      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#14",
      "title": "How Bellingham is building a brand beyond the game",
      "published": "2026-12-09T08:26:17+00:00",
      "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?"
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#15",
      "title": "What xG tells us about how well Premier League teams are playing",
      "published": "2026-12-09T08:24:05+00:00",
      "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#16",
      "title": "Podcast: Thistle's title test & the unstoppable Ross County",
      "published": "2026-12-09T08:00:00+00:00",
      "summary": "Ferocious Friday nights at Gayfield and Conor Sammon's plot to upset Ross County"
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#17",
      "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
      "published": "2026-12-09T07:37:47+00:00",
      "summary": "Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#18",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-09T07:06:53+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#19",
      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
      "published": "2026-12-09T00:07:34+00:00",
      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#20",
      "title": "Football Daily",
      "published": "2026-12-08T23:56:00+00:00",
      "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#21",
      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
      "published": "2026-12-08T23:51:39+00:00",
      "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#22",
      "title": "Greedy Wrexham take nothing for granted amid upturn",
      "published": "2026-12-08T22:48:02+00:00",
      "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones."
     },
     {
-     "ref": "bbc_football#19",
-     "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-     "published": "2026-12-08T21:06:21+00:00",
-     "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more."
-    },
-    {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#23",
      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
      "published": "2026-12-08T16:52:06+00:00",
      "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two"
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#24",
      "title": "Manchester City say their defence is irrefutable - this is their argument",
      "published": "2026-12-08T16:11:05+00:00",
      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules."
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "Manager ins and outs - 2026-27",
-     "published": "2026-12-08T16:07:51+00:00",
-     "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
-     "published": "2026-12-08T15:51:56+00:00",
-     "summary": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he been chosen?"
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Football's hidden climate costs - could clubs go out of business?",
-     "published": "2026-12-08T12:54:30+00:00",
-     "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate."
     }
    ]
   },
@@ -851,111 +851,111 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#5",
+     "title": "Messi Denies Loan Rumors, Commits to Inter Miami for 2027 MLS Sprint Season - Brila.net",
+     "published": "2026-12-09T11:20:48+00:00",
+     "summary": "Messi Denies Loan Rumors, Commits to Inter Miami for 2027 MLS Sprint Season Brila.net"
+    },
+    {
+     "ref": "gnews_inter_miami#6",
      "title": "Messi seeks break after 'extremely difficult' 2026 and confirms 2027 Inter Miami stay - 懂球帝",
      "published": "2026-12-09T10:50:00+00:00",
      "summary": "Messi seeks break after 'extremely difficult' 2026 and confirms 2027 Inter Miami stay 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Messi to remain with Inter Miami for 2027 season | The Guardian - newspaper - Magzter",
      "published": "2026-12-09T08:36:31+00:00",
      "summary": "Messi to remain with Inter Miami for 2027 season | The Guardian - newspaper Magzter"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Messi says 2026 was mediocre with Inter Miami, admits grief over father's death - 懂球帝",
      "published": "2026-12-09T07:50:00+00:00",
      "summary": "Messi says 2026 was mediocre with Inter Miami, admits grief over father's death 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "LA Galaxy (EMPEROR) v Inter Miami CF (HOLLYWOOD) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T05:23:46+00:00",
      "summary": "LA Galaxy (EMPEROR) v Inter Miami CF (HOLLYWOOD) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Lionel Messi on his father's death and his MLS season - KarloBag.eu",
      "published": "2026-12-09T05:02:10+00:00",
      "summary": "Lionel Messi on his father's death and his MLS season KarloBag.eu"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami CF (HOLLYWOOD) v LA Galaxy (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T04:25:30+00:00",
      "summary": "Inter Miami CF (HOLLYWOOD) v LA Galaxy (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "New York City FC (INFERNO) v Inter Miami CF (HOLLYWOOD) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T03:27:24+00:00",
      "summary": "New York City FC (INFERNO) v Inter Miami CF (HOLLYWOOD) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "New York City FC (UNLEASHED) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T03:27:23+00:00",
      "summary": "New York City FC (UNLEASHED) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Messi to Stay in MLS Next Year, Cautious on Contract Extension - 조선일보",
      "published": "2026-12-09T03:08:37+00:00",
      "summary": "Messi to Stay in MLS Next Year, Cautious on Contract Extension 조선일보"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Messi Says He Takes Inter Miami Future \"Year by Year\" With Contract to 2028 - 懂球帝",
      "published": "2026-12-09T02:48:00+00:00",
      "summary": "Messi Says He Takes Inter Miami Future \"Year by Year\" With Contract to 2028 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (DANTE) v New York City FC (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T01:26:59+00:00",
      "summary": "Inter Miami CF (DANTE) v New York City FC (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Inter Miami CF (DANTE) v LA Galaxy (GLORY) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T01:26:54+00:00",
      "summary": "Inter Miami CF (DANTE) v LA Galaxy (GLORY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Alex Bono and Tim Parker accuse Inter Miami of receiving referee favouritism - 懂球帝",
      "published": "2026-12-09T01:02:00+00:00",
      "summary": "Alex Bono and Tim Parker accuse Inter Miami of receiving referee favouritism 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Whitecaps FC (FAITH) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T00:14:39+00:00",
      "summary": "Whitecaps FC (FAITH) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi and Inter Miami accused of getting special treatment as two MLS rivals make explosive refereei... - World Soccer Talk",
      "published": "2026-12-09T00:02:18+00:00",
      "summary": "Lionel Messi and Inter Miami accused of getting special treatment as two MLS rivals make explosive refereei... World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (EXECUTIONER) v New York City FC (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T23:34:21+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v New York City FC (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami CF (EXECUTIONER) v Atlanta United (SALAMANDER) Odds - FanDuel Sportsbook",
      "published": "2026-12-08T22:48:10+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v Atlanta United (SALAMANDER) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-08T22:48:09+00:00",
-     "summary": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
      "ref": "gnews_inter_miami#23",
@@ -965,9 +965,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Lionel Messi reflects on Inter Miami’s mistakes in disappointing 2026 season, sets goals for 2027 sprint se... - World Soccer Talk",
-     "published": "2026-12-08T22:14:52+00:00",
-     "summary": "Lionel Messi reflects on Inter Miami’s mistakes in disappointing 2026 season, sets goals for 2027 sprint se... World Soccer Talk"
+     "title": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
+     "published": "2026-12-08T22:18:45+00:00",
+     "summary": "New York City FC (EDEN) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     }
    ]
   },

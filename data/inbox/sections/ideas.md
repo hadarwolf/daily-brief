@@ -249,16 +249,16 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#2",
-     "title": "Your daydreams are stranger than you think",
+     "title": "Someone else’s war",
      "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
      "full_text_file": "essays/psyche_2.txt"
     },
     {
      "ref": "psyche#3",
-     "title": "Someone else’s war",
+     "title": "Your daydreams are stranger than you think",
      "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
+     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
      "full_text_file": "essays/psyche_3.txt"
     },
     {

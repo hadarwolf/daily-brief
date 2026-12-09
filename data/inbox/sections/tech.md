@@ -266,99 +266,87 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-     "published": "2026-12-09T05:08:06+00:00",
-     "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 310 # Comments: 140"
+     "title": "Why are we taking AI executives seriously?",
+     "published": "2026-12-09T14:23:33+00:00",
+     "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has a"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Anneal – Formal verification for Rust programs in Lean 4",
-     "published": "2026-12-09T03:30:24+00:00",
-     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 559 # Comments: 164"
+     "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+     "published": "2026-12-09T05:08:06+00:00",
+     "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 339 # Comments: 150"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-     "published": "2026-12-08T20:39:37+00:00",
-     "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 231 # Comments: 71"
+     "title": "Building a networking switch ASIC chip",
+     "published": "2026-12-09T03:59:54+00:00",
+     "summary": "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 160 # Comments: 20"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-     "published": "2026-12-08T19:57:30+00:00",
-     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 423 # Comments: 171"
+     "title": "Anneal – Formal verification for Rust programs in Lean 4",
+     "published": "2026-12-09T03:30:24+00:00",
+     "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 592 # Comments: 177"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Vega",
-     "published": "2026-12-08T19:19:10+00:00",
-     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 458 # Comments: 111"
+     "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+     "published": "2026-12-08T20:39:37+00:00",
+     "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 235 # Comments: 73"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "I am curious about the anti-AI motivations",
-     "published": "2026-12-08T18:25:27+00:00",
-     "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 317 # Comments: 757"
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "published": "2026-12-08T19:57:30+00:00",
+     "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 436 # Comments: 178"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-     "published": "2026-12-08T17:19:39+00:00",
-     "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 215 # Comments: 207"
+     "title": "Vega",
+     "published": "2026-12-08T19:19:10+00:00",
+     "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 466 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Nano Banana 3",
-     "published": "2026-12-08T17:03:55+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 1192 # Comments: 550"
+     "title": "I am curious about the anti-AI motivations",
+     "published": "2026-12-08T18:25:27+00:00",
+     "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 352 # Comments: 846"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "State of AI, 2026",
-     "published": "2026-12-08T17:00:16+00:00",
-     "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 541 # Comments: 183"
+     "title": "Nano Banana 3",
+     "published": "2026-12-08T17:03:55+00:00",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 1210 # Comments: 556"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Life has seven secrets but I can only remember one at a time",
-     "published": "2026-12-08T16:36:12+00:00",
-     "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 310 # Comments: 108"
+     "title": "State of AI, 2026",
+     "published": "2026-12-08T17:00:16+00:00",
+     "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 551 # Comments: 189"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Plasma physics progress towards fusion energy",
-     "published": "2026-12-08T16:04:57+00:00",
-     "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 181 # Comments: 140"
+     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "published": "2026-12-08T14:48:53+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 992 # Comments: 647"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-     "published": "2026-12-08T14:48:53+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 980 # Comments: 629"
-    },
-    {
-     "ref": "hn_frontpage#12",
      "title": "Ask HN: I'm burned out",
      "published": "2026-12-08T14:25:02+00:00",
      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work o"
     },
     {
-     "ref": "hn_frontpage#13",
+     "ref": "hn_frontpage#12",
      "title": "Local LLM development is here?",
      "published": "2026-12-08T11:43:29+00:00",
-     "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 433 # Comments: 381"
+     "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 445 # Comments: 392"
     },
     {
-     "ref": "hn_frontpage#14",
+     "ref": "hn_frontpage#13",
      "title": "The New Autodidacts",
      "published": "2026-12-08T05:33:10+00:00",
-     "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 206 # Comments: 83"
-    },
-    {
-     "ref": "hn_frontpage#15",
-     "title": "The War Thunder Forum Closure",
-     "published": "2026-12-07T21:11:10+00:00",
-     "summary": "Article URL: https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315 Comments URL: https://news.ycombinator.com/item?id=50800730 Points: 180 # Comments: 270"
+     "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 211 # Comments: 88"
     }
    ]
   },
@@ -547,63 +535,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "The Verge’s guide to the best gifts under $100",
+     "published": "2026-12-09T16:00:34+00:00",
+     "summary": "Even in an era of inflation like the one we're living through now, $100 can still buy a lot… if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to leave you with lingering guilt or lead to insurmountable debt. As reviewers, […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Microsoft is on a mission to improve PC gaming with Windows",
+     "published": "2026-12-09T16:00:00+00:00",
+     "summary": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations with a promise to fix Windows earlier this year, and it has been gradually improving various parts of the OS […]"
+    },
+    {
+     "ref": "the_verge#2",
      "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
      "published": "2026-12-09T15:00:52+00:00",
      "summary": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong. Full stop,\" Vigna said, speaking to Italian outlet Il Sole 24 Ore, as reported earlier by Reuters. Vigna added, \"I would have chosen darker, more elegant […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#3",
      "title": "What we predict will happen in 2027",
      "published": "2026-12-09T15:00:00+00:00",
      "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. From Apple creating its first foldable phone to the popularity of home robots and […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#4",
      "title": "Google is rolling out its Gemini AI agent for work",
      "published": "2026-12-09T14:30:00+00:00",
      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#5",
      "title": "Vevo is shutting down",
      "published": "2026-12-09T14:15:53+00:00",
      "summary": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard. In a press release viewed by the outlet, Vevo says the company will end its sales and video operations by March 30th, 2027, but its videos will remain on YouTube. Vevo […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#6",
      "title": "Spotify added a new catalog of unlimited audiobooks",
      "published": "2026-12-09T14:09:16+00:00",
      "summary": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles that don't count towards their monthly allotment, according to USA Today. Spotify's Premium Individual, Premium Duo, and Premium Family […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#7",
      "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
      "published": "2026-12-09T14:00:00+00:00",
      "summary": "Next year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point, […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#8",
      "title": "Great, now OLED owners have to worry about edge rot, too",
      "published": "2026-12-09T14:00:00+00:00",
      "summary": "TV experts - myself included - have long recommended OLED TVs for anyone looking to get the best picture quality. OLEDs deliver spectacular contrast, excellent color accuracy, and wide viewing angles, are usually wafer thin, and have fast pixel response times. But they're also susceptible to burn-in - where static onscreen elements of a picture […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#9",
      "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
      "published": "2026-12-09T14:00:00+00:00",
      "summary": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian describes the D2 as a vehicle […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Oof, tech really got expensive this year",
-     "published": "2026-12-09T12:00:00+00:00",
-     "summary": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-     "published": "2026-12-09T12:00:00+00:00",
-     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]"
     }
    ]
   }
