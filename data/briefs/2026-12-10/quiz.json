@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-10",
+  "questions": [
+    {
+      "id": "quiz-fed-put",
+      "section": "business",
+      "story_id": "fed-rate-hike-no-put",
+      "answer_index": 3,
+      "en": {
+        "question": "What did Fed Chair Kevin Warsh signal when he said he isn't \"all that focused\" on stock market swings?",
+        "options": [
+          "That the Fed will cut rates sooner than expected to support stocks",
+          "That the Fed is more worried about the housing market than stocks",
+          "That the stock market has already priced in all future rate hikes",
+          "That investors shouldn't assume the Fed will rescue falling stock prices"
+        ],
+        "explanation": "Warsh's comment challenged the long-held \"Fed put\" assumption that the central bank steps in to rescue falling share prices."
+      },
+      "he": {
+        "question": "מה איתת קווין וורש, יו\"ר הפד, כשאמר שהוא לא \"ממוקד כל כך\" בתנודות בשוק המניות?",
+        "options": [
+          "שהפד יוריד את הריבית מהר יותר מהצפוי כדי לתמוך במניות",
+          "שהפד מודאג יותר משוק הנדל\"ן מאשר משוק המניות",
+          "ששוק המניות כבר תמחר את כל העלאות הריבית העתידיות",
+          "שמשקיעים לא צריכים להניח שהפד יחלץ מחירי מניות שנופלים"
+        ],
+        "explanation": "ההערה של וורש אתגרה את ההנחה הרווחת של \"פד פוט\" (Fed put) - שהבנק המרכזי מתערב כדי להציל מחירי מניות נופלים."
+      }
+    },
+    {
+      "id": "quiz-eisenkot-coalition",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-government-sworn-in",
+      "answer_index": 0,
+      "en": {
+        "question": "What is notable about the coalition Gadi Eisenkot is set to lead as Israel's 38th government?",
+        "options": [
+          "It will have a record ten female ministers, even as some coalition MKs threaten to vote against it",
+          "It was formed without any coalition agreements being published",
+          "It is a national-unity government that includes Netanyahu's party",
+          "It excludes all ultra-Orthodox parties from the cabinet"
+        ],
+        "explanation": "The incoming cabinet is set to include a record ten female ministers, despite several coalition MKs, including defectors, threatening to vote against the government."
+      },
+      "he": {
+        "question": "מה בולט בקואליציה שגדי איזנקוט צפוי להוביל כממשלת ישראל ה-38?",
+        "options": [
+          "בה צפויות לכהן עשר שרות, שיא חדש, גם כשחלק מחברי הקואליציה מאיימים להצביע נגדה",
+          "היא הוקמה בלי שפורסמו הסכמים קואליציוניים",
+          "זו ממשלת אחדות לאומית שכוללת את מפלגת נתניהו",
+          "היא מוציאה מהקבינט את כל המפלגות החרדיות"
+        ],
+        "explanation": "הממשלה המתגבשת צפויה לכלול עשר שרות - המספר הגבוה בתולדות ישראל - חרף איומי הצבעה נגד מצד כמה חברי קואליציה, כולל עוזבים."
+      }
+    },
+    {
+      "id": "quiz-microsoft-ai-control",
+      "section": "tech",
+      "story_id": "microsoft-ai-control-warning",
+      "answer_index": 0,
+      "en": {
+        "question": "What specific policy did Microsoft president Brad Smith call for after warning that humanity has lost control of AI?",
+        "options": [
+          "A legal requirement for pre-release safety testing of frontier AI models, with power to halt dangerous ones",
+          "An immediate shutdown of Anthropic's and OpenAI's current models",
+          "Full immunity for AI companies from safety regulation",
+          "A total ban on training any new frontier AI models"
+        ],
+        "explanation": "Smith called for a legal requirement that frontier AI models undergo pre-release safety testing, with regulators empowered to halt any model judged too dangerous before it ships."
+      },
+      "he": {
+        "question": "איזו מדיניות ספציפית דרש נשיא מיקרוסופט בראד סמית' לאחר שהזהיר שהאנושות איבדה שליטה על ה-AI?",
+        "options": [
+          "חיוב חוקי בבדיקות בטיחות למודלים מתקדמים לפני השקתם, עם סמכות לעצור מודלים מסוכנים",
+          "סגירה מיידית של המודלים הנוכחיים של אנתרופיק ו-OpenAI",
+          "מתן חסינות מלאה לחברות AI מרגולציה בנושא בטיחות",
+          "איסור מוחלט על אימון כל מודל AI מתקדם חדש"
+        ],
+        "explanation": "סמית' קרא לחייב בחוק בדיקות בטיחות טרום-השקה למודלים מתקדמים, עם סמכות לרגולטורים לעצור כל מודל שיוערך כמסוכן מדי לפני השקתו."
+      }
+    }
+  ]
+}

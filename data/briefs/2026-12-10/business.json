@@ -1,0 +1,151 @@
+{
+  "section": "business",
+  "date": "2026-12-10",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-10T03:57:09+00:00",
+  "stories": [
+    {
+      "id": "fed-rate-hike-no-put",
+      "kind": "analysis",
+      "en": {
+        "headline": "The Fed Hikes Rates Again and Tells Wall Street Not to Expect a Rescue",
+        "scroll": "The Fed raised rates to 4%-4.25%, its second hike of 2026, signaled two more increases for 2027, and Chair Kevin Warsh said he won't rescue falling stocks.",
+        "coffee": "The Federal Reserve raised its benchmark rate by a quarter point (25 basis points) to a range of 4% to 4.25% on Wednesday — its second hike of 2026, approved unanimously — and signaled two more increases are likely in 2027, a more hawkish stance than some investors expected.\n\nChair Kevin Warsh added a pointed line that mattered more than the number itself: he said he isn't \"all that focused\" on swings in the stock market. That's a direct challenge to the \"Fed put\" — the long-held assumption that the central bank will step in to rescue falling share prices. Despite early declines, US stocks clawed back losses to end roughly flat, Treasury bonds gained, and the dollar actually weakened, as traders read Warsh's broader tone as less aggressive than some had feared.\n\nThe ripples spread fast: gold and copper both fell as higher rates raised the opportunity cost of holding non-yielding assets and dimmed the industrial demand outlook, while Hong Kong's dollar-pegged central bank was forced to match the hike, adding pressure on its banks and property market. Watch whether the Fed actually delivers the 2027 hikes — and whether AI-driven earnings growth can cushion markets the way it didn't in 2018's comparable tightening cycle.",
+        "deep": "## Background\n\nCentral banks do one basic job: they set the price of money. The US Federal Reserve's main tool is the federal funds rate, the interest rate banks charge each other for overnight loans, which ripples out to everything from mortgage rates to the valuation multiples investors are willing to pay for growth stocks. The Fed's dual mandate — stable prices and maximum employment — means every rate decision is a bet on which risk is bigger: inflation running too hot, or the economy cooling too much.\n\nOver the years, markets coined a shorthand for a Fed that seemed to lean toward supporting equity prices whenever they fell too sharply: the \"Fed put,\" a term borrowed from options trading (a \"put\" option protects its holder if an asset's price drops). Investors who believed in the Fed put bought stocks more aggressively during selloffs, on the assumption that the central bank would eventually cut rates or add stimulus to stop the bleeding. That assumption shapes how aggressively traders buy dips — remove it, and the market has to price risk on its own.\n\n## The story\n\nOn Wednesday, the Fed raised its policy rate by a quarter point — 25 basis points, a basis point being one-hundredth of a percentage point — to a range of 4% to 4.25%. It was the second hike of 2026, and the vote was unanimous. The more important signal was forward-looking: the Fed indicated it expects two more hikes in 2027, a more hawkish stance than some on Wall Street had priced in, and a decision taken despite President Trump's public demands for deep rate cuts.\n\nFed Chair Kevin Warsh added a comment that rattled traders more than the rate move itself: he said he isn't \"all that focused\" on swings in the stock market. For a market conditioned to expect the Fed put, that was a direct message — don't assume this Fed will rescue share prices if they fall.\n\nEven so, equities did not collapse. US futures had pointed toward a lower open and major indexes slipped initially, but stocks clawed back most of their losses to finish roughly flat, while Treasury bonds gained. The reason: traders parsed Warsh's broader tone, in the press conference that followed, as less hawkish than some had feared heading in — which was enough to lift sentiment in Asia the next morning, where AI-related stocks led the gains.\n\n## Second-order effects\n\nA rate decision doesn't stay contained to stocks and bonds. Gold, which had jumped 2% earlier in the week on hopes of a pause, reversed those gains once the hawkish 2027 signal landed — higher rates raise the opportunity cost of holding a non-yielding asset like gold. Copper slid too, as traders read tighter US policy as a drag on future industrial demand. Oddly, the dollar itself weakened, falling for the second time in three sessions — a reminder that currency markets trade on the gap between what was expected and what was actually delivered, not on the headline number alone. A hike that was already priced in can still coincide with dollar softness if the accompanying tone disappoints hawks less than feared.\n\nThe ripple effects aren't limited to the US. Hong Kong's currency is pegged to the dollar, which strips its central bank of independent monetary policy: when the Fed moves, the Hong Kong Monetary Authority has little choice but to follow. It raised its own rate for the second time in three months within hours of the Fed's decision, adding fresh pressure on local banks and on a property market still trying to recover.\n\n## What to watch\n\nThe next test is whether the Fed actually delivers the two hikes it has signaled for 2027, or whether softer data gives it room to pause — every inflation and jobs report between now and then will be read through that lens. Some investors are already drawing an uneasy parallel to 2018, when a similar Fed hiking cycle helped trigger a sharp market selloff; others argue this cycle is different because AI-driven earnings growth is strong enough to absorb higher rates. Which view wins will shape whether \"don't fight the Fed\" becomes the dominant trade again, or whether this market has enough momentum of its own — from the AI buildout — to shrug off a central bank that has explicitly said it won't catch it if it falls."
+      },
+      "he": {
+        "headline": "הפד מעלה ריבית בשנית ומבהיר לוול סטריט: אל תסמכו על חילוץ",
+        "scroll": "הבנק הפדרלי העלה את הריבית לטווח של 4%–4.25%, איתת על שתי העלאות נוספות ב-2027, ויו\"ר הפד קווין וורש הבהיר שלא יחלץ את המניות אם הן ייפלו.",
+        "coffee": "הבנק הפדרלי האמריקאי (הפד) העלה ביום רביעי את ריבית הבסיס שלו ברבע נקודת אחוז (25 נקודות בסיס) לטווח של 4% עד 4.25% — העלאת הריבית השנייה של 2026, שהתקבלה פה אחד — ואיתת כי הוא צופה שתי העלאות נוספות ב-2027, עמדה ניצית (hawkish) יותר ממה שחלק מהמשקיעים ציפו לה.\n\nיו\"ר הפד קווין וורש הוסיף משפט שחשוב יותר מהמספר עצמו: הוא אמר שהוא לא \"ממוקד כל כך\" בתנודות בשוק המניות. זהו אתגור ישיר למושג \"פד פוט\" (Fed put) — ההנחה הרווחת שהבנק המרכזי יתערב ויחלץ את מחירי המניות כשהן נופלות. למרות ירידות בתחילת המסחר, המניות בוול סטריט מחקו את ההפסדים ונעלו בקירוב ללא שינוי, אגרות החוב הממשלתיות עלו, והדולר בפועל נחלש — כי הסוחרים קראו את הטון הכללי של וורש כפחות תוקפני ממה שחששו.\n\nההשפעות התפשטו מהר: הזהב והנחושת ירדו שניהם, כשריבית גבוהה יותר מעלה את עלות ההחמצה של החזקת נכסים שאינם מניבים תשואה ומקהה את תחזית הביקוש התעשייתי, ובהונג קונג הבנק המרכזי הצמוד לדולר נאלץ להעלות ריבית בעקבות הפד, מה שמוסיף לחץ על הבנקים המקומיים ועל שוק הנדל\"ן. לעקוב אחרי: האם הפד אכן יממש את שתי ההעלאות שסימן ל-2027, והאם צמיחת הרווחים המובלת על ידי ה-AI תוכל לרכך את השוק בצורה שלא הצליחה ב-2018, במחזור העלאות ריבית דומה.",
+        "deep": "## רקע\n\nבנקים מרכזיים עושים בעיקרם דבר אחד: הם קובעים את מחיר הכסף. הכלי המרכזי של הבנק הפדרלי האמריקאי (הפד) הוא ריבית הבסיס שלו (federal funds rate) — הריבית שבנקים גובים זה מזה על הלוואות לילה אחד — שמשפיעה בהמשך על הכול, מריבית המשכנתא ועד למכפילים שמשקיעים מוכנים לשלם על מניות צמיחה. למנדט הכפול של הפד — מחירים יציבים ותעסוקה מלאה — יש מחיר: כל החלטת ריבית היא הימור על השאלה איזה סיכון גדול יותר, אינפלציה חמה מדי או כלכלה שמתקררת מדי.\n\nבמהלך השנים טבעו השווקים מושג לתיאור פד שנתפס כנוטה לתמוך במחירי המניות בכל פעם שהן נופלות בחדות: \"פד פוט\" (Fed put), מושג שמקורו במסחר באופציות (אופציית \"put\" מגינה על המחזיק בה אם מחיר הנכס יורד). משקיעים שהאמינו ב\"פד פוט\" קנו מניות בתוקפנות רבה יותר בזמן ירידות, בהנחה שהבנק המרכזי יוריד בסופו של דבר ריבית או יזרים תמריצים כדי לעצור את הנפילה. ההנחה הזו קובעת עד כמה אגרסיבי המסחר בזמן ירידות — וכשהיא מוסרת מהשולחן, השוק נאלץ לתמחר סיכון בעצמו.\n\n## הסיפור\n\nביום רביעי העלה הפד את הריבית ברבע נקודת אחוז — 25 נקודות בסיס (basis points), כאשר נקודת בסיס אחת שווה לאחוז אחד ממאה — לטווח של 4% עד 4.25%. זו הייתה העלאת הריבית השנייה של 2026, וההחלטה התקבלה פה אחד. האיתות המשמעותי יותר היה קדימה: הפד ציין כי הוא צופה שתי העלאות ריבית נוספות ב-2027 — עמדה ניצית יותר ממה שחלק בוול סטריט תמחרו — וההחלטה התקבלה חרף דרישותיו הפומביות של הנשיא טראמפ להורדות ריבית עמוקות.\n\nיו\"ר הפד קווין וורש הוסיף הערה שהטרידה את הסוחרים יותר מעצם העלאת הריבית: הוא אמר שהוא לא \"ממוקד כל כך\" בתנודות בשוק המניות. למשקיעים שהתרגלו להסתמך על \"פד פוט\", זה היה מסר ברור — אל תניחו שהפד הזה יחלץ את מחירי המניות אם הן יירדו.\n\nובכל זאת, המניות לא קרסו. חוזים עתידיים בוול סטריט אותתו על פתיחה נמוכה, והמדדים המרכזיים אכן נסוגו בתחילת המסחר, אך המניות מחקו את רוב ההפסדים ונעלו בקירוב ללא שינוי, בעוד אגרות החוב הממשלתיות (Treasuries) עלו. הסיבה: הסוחרים קראו את הטון הכללי של וורש במסיבת העיתונאים שאחרי ההחלטה כפחות ניצי ממה שחששו, וזה הספיק כדי לשפר את הסנטימנט למחרת בבוקר באסיה, שם הובילו מניות הקשורות ל-AI את העליות.\n\n## אפקטים מסדר שני\n\nהחלטת ריבית לא נשארת כלואה במניות ובאג\"ח. הזהב, שזינק 2% מוקדם יותר באותו שבוע על תקוות להפסקה בהעלאות, מחק את העליות הללו ברגע שהתקבל האיתות הניצי לגבי 2027 — ריבית גבוהה יותר מעלה את עלות ההחמצה (opportunity cost) של החזקת נכס שאינו מניב תשואה כמו זהב. גם הנחושת נחלשה, כשסוחרים קראו במדיניות האמריקאית המחמירה איתות לירידה בביקוש התעשייתי העתידי. באופן תמוה, הדולר עצמו נחלש וירד בפעם השנייה משלוש הפעילויות האחרונות — תזכורת לכך ששוקי המטבעות נסחרים על פי הפער בין מה שציפו לו לבין מה שסופק בפועל, ולא רק לפי המספר עצמו: העלאת ריבית שתומחרה מראש עדיין יכולה להתלוות לחולשת דולר אם הטון המלווה אותה מתגלה כפחות ניצי משחששו.\n\nההשפעות לא נעצרות בגבולות ארה\"ב. המטבע של הונג קונג צמוד לדולר, מה שמותיר לבנק המרכזי שלה מעט מדיניות מוניטרית עצמאית: כשהפד זז, רשות המטבע של הונג קונג (HKMA) נאלצת כמעט תמיד לעקוב. היא העלתה את הריבית שלה בפעם השנייה בתוך שלושה חודשים שעות אחרי הפד, והוסיפה לחץ על הבנקים המקומיים ועל שוק הנדל\"ן שעדיין מנסה להתאושש.\n\n## מה לעקוב אחריו\n\nהמבחן הבא הוא אם הפד אכן יממש את שתי העלאות הריבית שסימן ל-2027, או שנתונים רכים יותר יאפשרו לו להפסיק — כל נתון אינפלציה ותעסוקה שיתפרסם מעכשיו ועד אז יקרא לאור השאלה הזו. חלק מהמשקיעים כבר מציירים מקביל לא נוח לשנת 2018, כשמחזור העלאות ריבית דומה של הפד תרם למפולת חדה בשוק; אחרים טוענים שהמחזור הנוכחי שונה, מכיוון שצמיחת הרווחים המובלת על ידי ה-AI חזקה מספיק כדי לקלוט ריבית גבוהה יותר. איזו גרסה תנצח תקבע אם \"אל תתעסק עם הפד\" (don't fight the Fed) תחזור להיות המסחר השולט בשוק, או אם לשוק הזה יש מספיק תנופה עצמאית — מבניית תשתיות ה-AI — כדי להתעלם מבנק מרכזי שהודיע במילים ברורות שהוא לא יתפוס אותו אם הוא ייפול."
+      },
+      "tags": [
+        "federal-reserve",
+        "monetary-policy",
+        "interest-rates",
+        "markets"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "הבנק הפדרלי בארה\"ב העלה את הריבית, בפעם השנייה השנה",
+          "url": "https://www.themarker.com/wallstreet/2026-12-09/ty-article/.premium/000001a2-5bf8-ddd5-afe6-5bfa1acd0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "המשקיעים חוששים ממשבר ריבית כמו ב–2018 — אבל שוכחים דבר אחד",
+          "url": "https://www.themarker.com/wallstreet/2026-12-09/ty-article/.premium/000001a2-59cf-de2c-a7f3-dddf28f80000"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "US stocks set to fall as forecasts show more rate rises to come",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+          "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Hong Kong Follows Fed With Rate Hike, Testing Property Rebound",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-follows-federal-reserve-and-raises-interest-rate"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Gold Prices Fall Amid Inflation Concerns",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
+          "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
+          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+          "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+          "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
+          "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4119.1699,
+      "prev_close": 4153.7598,
+      "change_pct": -0.83,
+      "as_of": "2026-12-09"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7258.0698,
+      "prev_close": 7257.0801,
+      "change_pct": 0.01,
+      "as_of": "2026-12-09"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2764,
+      "prev_close": 3.2702,
+      "change_pct": 0.19,
+      "as_of": "2026-12-10"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 87.58,
+      "prev_close": 90.75,
+      "change_pct": -3.49,
+      "as_of": "2026-12-09"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 48987.7695,
+      "prev_close": 47297.5195,
+      "change_pct": 3.57,
+      "as_of": "2026-12-10"
+    }
+  }
+}
