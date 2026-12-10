@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution - AP News",
-     "published": "2026-12-10T17:02:00+00:00",
-     "summary": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution AP News"
+     "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference - AP News",
+     "published": "2026-12-10T17:48:00+00:00",
+     "summary": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Dow drops 1,000 points following the latest reminder that inflation remains too high - AP News",
+     "published": "2026-12-10T16:31:00+00:00",
+     "summary": "Dow drops 1,000 points following the latest reminder that inflation remains too high AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Police suspect dissident republicans behind letter bombs in England and Northern Ireland - AP News",
+     "published": "2026-12-10T16:26:00+00:00",
+     "summary": "Police suspect dissident republicans behind letter bombs in England and Northern Ireland AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans - AP News",
+     "published": "2026-12-10T16:21:00+00:00",
+     "summary": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans AP News"
+    },
+    {
+     "ref": "ap_world#4",
      "title": "Trump officials back off some proposals to overhaul Head Start, but will cut some quality standards - AP News",
      "published": "2026-12-10T16:09:00+00:00",
      "summary": "Trump officials back off some proposals to overhaul Head Start, but will cut some quality standards AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#5",
      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces - AP News",
      "published": "2026-12-10T16:07:00+00:00",
      "summary": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#6",
      "title": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news - AP News",
      "published": "2026-12-10T16:02:00+00:00",
      "summary": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#4",
-     "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference - AP News",
-     "published": "2026-12-10T15:57:00+00:00",
-     "summary": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference AP News"
-    },
-    {
-     "ref": "ap_world#5",
+     "ref": "ap_world#7",
      "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - AP News",
      "published": "2026-12-10T15:53:00+00:00",
      "summary": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#8",
      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy - AP News",
      "published": "2026-12-10T15:48:00+00:00",
      "summary": "Canada will create foreign spy service to gather intelligence on trade and diplomacy AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#9",
      "title": "2 arrested in NY subway violence that led to death set to appear in family court - AP News",
      "published": "2026-12-10T15:47:00+00:00",
      "summary": "2 arrested in NY subway violence that led to death set to appear in family court AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time - AP News",
      "published": "2026-12-10T15:45:00+00:00",
      "summary": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide - AP News",
      "published": "2026-12-10T15:30:00+00:00",
      "summary": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
+     "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News",
+     "published": "2026-12-10T15:30:00+00:00",
+     "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News"
+    },
+    {
+     "ref": "ap_world#13",
      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
      "published": "2026-12-10T14:56:00+00:00",
      "summary": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#14",
      "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems - AP News",
      "published": "2026-12-10T14:55:00+00:00",
      "summary": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#15",
      "title": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu - AP News",
      "published": "2026-12-10T14:45:00+00:00",
      "summary": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year - AP News",
-     "published": "2026-12-10T14:42:00+00:00",
-     "summary": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - AP News",
      "published": "2026-12-10T14:25:00+00:00",
      "summary": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches - AP News",
      "published": "2026-12-10T14:22:00+00:00",
      "summary": "Maldives president declares state of disaster as Cyclone Kaani approaches AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges - AP News",
      "published": "2026-12-10T14:09:50+00:00",
      "summary": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#19",
      "title": "EU delays budget talks until January after Spain says it can’t approve a deal - AP News",
      "published": "2026-12-10T14:06:00+00:00",
      "summary": "EU delays budget talks until January after Spain says it can’t approve a deal AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#20",
      "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says - AP News",
      "published": "2026-12-10T14:01:37+00:00",
      "summary": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#21",
      "title": "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’ - AP News",
      "published": "2026-12-10T13:58:00+00:00",
      "summary": "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’ AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#22",
+     "title": "The next Met Gala hosts: Margot Robbie, Magic Johnson, Jacob Elordi, Audra McDonald and Anna Wintour - AP News",
+     "published": "2026-12-10T13:47:00+00:00",
+     "summary": "The next Met Gala hosts: Margot Robbie, Magic Johnson, Jacob Elordi, Audra McDonald and Anna Wintour AP News"
+    },
+    {
+     "ref": "ap_world#23",
      "title": "US jobless claims tick up to 193,000 but layoffs remain rare - AP News",
      "published": "2026-12-10T13:44:00+00:00",
      "summary": "US jobless claims tick up to 193,000 but layoffs remain rare AP News"
     },
     {
-     "ref": "ap_world#21",
-     "title": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans - AP News",
-     "published": "2026-12-10T13:30:00+00:00",
-     "summary": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans AP News"
-    },
-    {
-     "ref": "ap_world#22",
+     "ref": "ap_world#24",
      "title": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade - AP News",
      "published": "2026-12-10T13:06:00+00:00",
      "summary": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure - AP News",
-     "published": "2026-12-10T12:20:00+00:00",
-     "summary": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers - AP News",
-     "published": "2026-12-10T12:05:23+00:00",
-     "summary": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers AP News"
     }
    ]
   },
@@ -174,33 +174,33 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+     "published": "2026-12-10T17:31:39+00:00",
+     "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "How much crime is there on the New York City subway?",
      "published": "2026-12-10T16:46:44+00:00",
      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "What can Germany's far-right AfD do with its new power in east?",
      "published": "2026-12-10T16:12:12+00:00",
      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "published": "2026-12-10T16:09:02+00:00",
      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
      "published": "2026-12-10T15:21:37+00:00",
      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
-    },
-    {
-     "ref": "bbc_world#4",
-     "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-     "published": "2026-12-10T14:49:33+00:00",
-     "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
     },
     {
      "ref": "bbc_world#5",
@@ -426,153 +426,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Netanyahu on brink as parliament meets for vote on new government - Reuters",
+     "published": "2026-12-10T17:30:19+00:00",
+     "summary": "Netanyahu on brink as parliament meets for vote on new government Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Insight: The private company at the center of Trump's strategic minerals plan - Reuters",
+     "published": "2026-12-10T17:15:42+00:00",
+     "summary": "Insight: The private company at the center of Trump's strategic minerals plan Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "India's aviation boom faces a brutal reality check after SpiceJet halts flights - Reuters",
+     "published": "2026-12-10T17:14:25+00:00",
+     "summary": "India's aviation boom faces a brutal reality check after SpiceJet halts flights Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters",
+     "published": "2026-12-10T17:11:42+00:00",
+     "summary": "Foreign adversary hacked two US Cyber Command networks, NBC reports Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Putin wants to convert Arctic coal mines into underground data centres with US - Reuters",
+     "published": "2026-12-10T16:52:46+00:00",
+     "summary": "Putin wants to convert Arctic coal mines into underground data centres with US Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "Paraguay races to restore services ahead of potential rains - Reuters",
      "published": "2026-12-10T16:52:10+00:00",
      "summary": "Paraguay races to restore services ahead of potential rains Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#6",
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party - Reuters",
+     "published": "2026-12-10T16:41:52+00:00",
+     "summary": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
      "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
      "published": "2026-12-10T16:15:48+00:00",
      "summary": "Getty Images loses appeal in UK copyright lawsuit over AI image generator Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#8",
      "title": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback - Reuters",
      "published": "2026-12-10T16:02:03+00:00",
      "summary": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#9",
      "title": "Trump says US will extend trade truce with China - Reuters",
      "published": "2026-12-10T15:55:03+00:00",
      "summary": "Trump says US will extend trade truce with China Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#10",
      "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
      "published": "2026-12-10T15:54:44+00:00",
      "summary": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#11",
      "title": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu - Reuters",
      "published": "2026-12-10T15:44:10+00:00",
      "summary": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#12",
      "title": "EU delays budget showdown to January after Spain says it cannot agree deal this month - Reuters",
      "published": "2026-12-10T15:32:11+00:00",
      "summary": "EU delays budget showdown to January after Spain says it cannot agree deal this month Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#13",
      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
      "published": "2026-12-10T15:24:50+00:00",
      "summary": "Putin sticks to Ukraine war demands as Russians ask when it will end Reuters"
     },
     {
-     "ref": "reuters_world#8",
-     "title": "Netanyahu on brink with parliament set for tight vote on new government - Reuters",
-     "published": "2026-12-10T15:21:42+00:00",
-     "summary": "Netanyahu on brink with parliament set for tight vote on new government Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#14",
      "title": "Britain publishes draft AI safety standards before G20 talks - Reuters",
      "published": "2026-12-10T15:16:36+00:00",
      "summary": "Britain publishes draft AI safety standards before G20 talks Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#15",
      "title": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch - Reuters",
      "published": "2026-12-10T15:12:49+00:00",
      "summary": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#16",
      "title": "AfD premier challenges Germany's 'firewall' ahead of state leaders' meeting - Reuters",
      "published": "2026-12-10T15:08:10+00:00",
      "summary": "AfD premier challenges Germany's 'firewall' ahead of state leaders' meeting Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#17",
      "title": "Trump says he is looking at Epstein files enforcement bill - Reuters",
      "published": "2026-12-10T15:01:05+00:00",
      "summary": "Trump says he is looking at Epstein files enforcement bill Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#18",
      "title": "Ukraine approves 2027 budget as defence spending hits record - Reuters",
      "published": "2026-12-10T14:53:30+00:00",
      "summary": "Ukraine approves 2027 budget as defence spending hits record Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#19",
      "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
      "published": "2026-12-10T14:51:40+00:00",
      "summary": "China says it will aim for more balanced trade, as another Trump-Xi meet looms Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#20",
      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible - Reuters",
      "published": "2026-12-10T14:37:11+00:00",
      "summary": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#21",
      "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say - Reuters",
      "published": "2026-12-10T14:34:41+00:00",
      "summary": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#22",
      "title": "Lebanon postpones cabinet session after Hezbollah protests - Reuters",
      "published": "2026-12-10T14:13:44+00:00",
      "summary": "Lebanon postpones cabinet session after Hezbollah protests Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#23",
      "title": "Honda's new boss wants to restore 'youthfulness' at struggling automaker - Reuters",
      "published": "2026-12-10T14:08:45+00:00",
      "summary": "Honda's new boss wants to restore 'youthfulness' at struggling automaker Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#24",
      "title": "US futures fall after hawkish Fed as inflation test looms - Reuters",
      "published": "2026-12-10T13:54:12+00:00",
      "summary": "US futures fall after hawkish Fed as inflation test looms Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Dollar nears 21-month highs after US inflation data - Reuters",
-     "published": "2026-12-10T13:50:04+00:00",
-     "summary": "Dollar nears 21-month highs after US inflation data Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Eight areas in South Sudan at risk of famine next year, hunger monitor says - Reuters",
-     "published": "2026-12-10T13:37:54+00:00",
-     "summary": "Eight areas in South Sudan at risk of famine next year, hunger monitor says Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Singapore's Sea Limited commits over $900 million to build data center - Reuters",
-     "published": "2026-12-10T13:26:13+00:00",
-     "summary": "Singapore's Sea Limited commits over $900 million to build data center Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Putin says Russia heeded Trump's request not to touch Coca Cola bottler's assets - Reuters",
-     "published": "2026-12-10T13:02:32+00:00",
-     "summary": "Putin says Russia heeded Trump's request not to touch Coca Cola bottler's assets Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "South Korea, US reaffirm North Korea denuclearisation goal at talks - Reuters",
-     "published": "2026-12-10T12:56:13+00:00",
-     "summary": "South Korea, US reaffirm North Korea denuclearisation goal at talks Reuters"
     }
    ]
   }

@@ -20,123 +20,123 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+     "published": "2026-12-10T17:25:57+00:00",
+     "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "The 2027 Rivian R2 more than lives up to the hype",
      "published": "2026-12-10T16:19:39+00:00",
      "summary": "The electric midsize SUV goes right to the head of the pack."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
      "published": "2026-12-10T15:15:14+00:00",
      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\""
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#4",
      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
      "published": "2026-12-09T23:04:03+00:00",
      "summary": "\"There is a time for many words, and there is also a time for sleep.\""
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#5",
      "title": "Microsoft finally addresses years of complaints about Windows Search",
      "published": "2026-12-09T22:18:23+00:00",
      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#6",
      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
      "published": "2026-12-09T21:49:28+00:00",
      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#7",
      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
      "published": "2026-12-09T21:29:30+00:00",
      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel."
     },
     {
-     "ref": "ars_technica#7",
+     "ref": "ars_technica#8",
      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
      "published": "2026-12-09T21:15:28+00:00",
      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
     },
     {
-     "ref": "ars_technica#8",
+     "ref": "ars_technica#9",
      "title": "Google will spin up quantum computer at MIT in 2028",
      "published": "2026-12-09T20:36:12+00:00",
      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT."
     },
     {
-     "ref": "ars_technica#9",
+     "ref": "ars_technica#10",
      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
      "published": "2026-12-09T20:25:04+00:00",
      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video."
     },
     {
-     "ref": "ars_technica#10",
+     "ref": "ars_technica#11",
      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
      "published": "2026-12-09T19:50:20+00:00",
      "summary": "Has the sleeping giant of the US space industry finally awoken?"
     },
     {
-     "ref": "ars_technica#11",
+     "ref": "ars_technica#12",
      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
      "published": "2026-12-09T19:24:38+00:00",
      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too."
     },
     {
-     "ref": "ars_technica#12",
+     "ref": "ars_technica#13",
      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
      "published": "2026-12-09T19:11:57+00:00",
      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors."
     },
     {
-     "ref": "ars_technica#13",
+     "ref": "ars_technica#14",
      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
      "published": "2026-12-09T17:57:19+00:00",
      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss."
     },
     {
-     "ref": "ars_technica#14",
+     "ref": "ars_technica#15",
      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
      "published": "2026-12-09T15:13:00+00:00",
      "summary": "Review calls emissions an “indisputable danger to human health.”"
     },
     {
-     "ref": "ars_technica#15",
+     "ref": "ars_technica#16",
      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
      "published": "2026-12-09T14:58:49+00:00",
      "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket."
     },
     {
-     "ref": "ars_technica#16",
+     "ref": "ars_technica#17",
      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
      "published": "2026-12-09T12:00:04+00:00",
      "summary": "And what do you need if you want to join in on the fun?"
     },
     {
-     "ref": "ars_technica#17",
+     "ref": "ars_technica#18",
      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
      "published": "2026-12-08T23:27:28+00:00",
      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge."
     },
     {
-     "ref": "ars_technica#18",
+     "ref": "ars_technica#19",
      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
      "published": "2026-12-08T23:09:00+00:00",
      "summary": "Microsoft hands migration control to IT administrators."
-    },
-    {
-     "ref": "ars_technica#19",
-     "title": "US government loosens block on wind power approvals",
-     "published": "2026-12-08T20:14:43+00:00",
-     "summary": "The recent infrastructure law may be driving the approvals."
     }
    ]
   },
@@ -248,81 +248,75 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Qwen-SVG",
-     "published": "2026-12-10T12:50:21+00:00",
-     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 358 # Comments: 57"
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "published": "2026-12-10T14:04:16+00:00",
+     "summary": "Article URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/ Comments URL: https://news.ycombinator.com/item?id=50838361 Points: 166 # Comments: 20"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-     "published": "2026-12-10T12:11:35+00:00",
-     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2061 # Comments: 455"
+     "title": "Qwen-SVG",
+     "published": "2026-12-10T12:50:21+00:00",
+     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 407 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-     "published": "2026-12-10T11:14:54+00:00",
-     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 587 # Comments: 273"
+     "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+     "published": "2026-12-10T12:11:35+00:00",
+     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2300 # Comments: 548"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-     "published": "2026-12-10T10:10:33+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 758 # Comments: 464"
+     "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+     "published": "2026-12-10T11:14:54+00:00",
+     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 649 # Comments: 293"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Apple tests locking iPhone apps over missed device payments",
-     "published": "2026-12-10T10:00:28+00:00",
-     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 197 # Comments: 166"
+     "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+     "published": "2026-12-10T10:10:33+00:00",
+     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 804 # Comments: 496"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Run iOS 27 as an App on Android",
-     "published": "2026-12-10T04:39:10+00:00",
-     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 434 # Comments: 145"
+     "title": "Apple tests locking iPhone apps over missed device payments",
+     "published": "2026-12-10T10:00:28+00:00",
+     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 219 # Comments: 187"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-     "published": "2026-12-10T02:39:35+00:00",
-     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 305 # Comments: 188"
+     "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+     "published": "2026-12-10T08:34:00+00:00",
+     "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ Comments URL: https://news.ycombinator.com/item?id=50835309 Points: 161 # Comments: 57"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-     "published": "2026-12-10T01:10:32+00:00",
-     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 212 # Comments: 51"
+     "title": "Run iOS 27 as an App on Android",
+     "published": "2026-12-10T04:39:10+00:00",
+     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 449 # Comments: 149"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-     "published": "2026-12-10T00:10:33+00:00",
-     "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 210 # Comments: 90"
+     "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+     "published": "2026-12-10T02:39:35+00:00",
+     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 312 # Comments: 191"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-     "published": "2026-12-09T21:29:44+00:00",
-     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 534 # Comments: 260"
+     "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+     "published": "2026-12-10T01:10:32+00:00",
+     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 218 # Comments: 51"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": ".NET Framework flaw lets unauthenticated attackers run code",
-     "published": "2026-12-09T21:03:04+00:00",
-     "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 318 # Comments: 121"
+     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+     "published": "2026-12-09T21:29:44+00:00",
+     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 540 # Comments: 265"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "The internet needs new locks. Don't let NSA pick them",
-     "published": "2026-12-09T18:16:47+00:00",
-     "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1245 # Comments: 504"
-    },
-    {
-     "ref": "hn_frontpage#12",
      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
      "published": "2026-12-09T01:34:33+00:00",
-     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 204 # Comments: 102"
+     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 215 # Comments: 105"
     }
    ]
   },
@@ -523,63 +517,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Cryptography for normies",
+     "published": "2026-12-10T17:37:01+00:00",
+     "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+     "published": "2026-12-10T17:30:00+00:00",
+     "summary": "If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling them for $10 more. That’s $30 less […]"
+    },
+    {
+     "ref": "the_verge#2",
      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
      "published": "2026-12-10T17:01:08+00:00",
      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'm confident there will be more added to the Covered List\" and […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#3",
      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
      "published": "2026-12-10T16:50:15+00:00",
      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#4",
      "title": "YouTube’s new hub is all about books",
      "published": "2026-12-10T16:00:00+00:00",
      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long-form videos about books, along with shorts filled with recommendations from creators. It also […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#5",
      "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
      "published": "2026-12-10T15:58:54+00:00",
      "summary": "The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn’t really tease at what makes it special. Under its main mouse buttons are haptics actuators that mimic the feeling of clicking mechanical switches surprisingly well. That, paired with analog sensors, lowers click latency and allows […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#6",
      "title": "The Verge’s 2026 holiday gift guide for travelers",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#7",
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#8",
      "title": "You can now ask Gemini for Home to remember things you might forget",
      "published": "2026-12-10T14:33:51+00:00",
      "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#9",
      "title": "I wore Google’s trendy new AI glasses for a week",
      "published": "2026-12-10T14:00:00+00:00",
      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
-     "published": "2026-12-10T13:48:46+00:00",
-     "summary": "The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "How do you capture a data center?",
-     "published": "2026-12-10T12:00:00+00:00",
-     "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far from Washington, was (and […]"
     }
    ]
   }
