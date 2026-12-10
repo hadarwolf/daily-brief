@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Investors Are Buying VOO, SPYM, VTI, QQM, Selling OEF, IWM, MTUM, QUAL",
+     "published": "2026-12-10T16:45:24+00:00",
+     "summary": "Investors use ETFs to put money to work, hedge their bets or simply stay in the game."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Venezuela’s $238 Billion Debt Pile Looms Over Wild Bond Rally",
+     "published": "2026-12-10T16:43:55+00:00",
+     "summary": "Just days into 2026, the dramatic capture of Nicolás Maduro sent traders scrambling to get a piece of what would quickly become one of the year’s most lucrative sovereign-debt trades."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Skyroot CEO Says Rockets Are Made in India, With 90% Local Sourcing",
+     "published": "2026-12-10T16:36:26+00:00",
+     "summary": "Pawan Kumar Chandana in conversation with Menaka Doshi at a Bloomberg subscriber event says Skyroot’s rockets are entirely designed and manufactured in India, drawing on a space ecosystem built over six decades. Turn on screen reader support (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+     "published": "2026-12-10T16:32:16+00:00",
+     "summary": "Caterpillar Inc. shares tumbled Thursday after a data center developer paused construction on a West Virginia project, raising fresh doubts about the durability of the artificial intelligence spending boom that helped propel industrial stocks to highs earlier this year."
+    },
+    {
+     "ref": "bloomberg_markets#4",
      "title": "US Consumer Prices Fall 0.1%, Core CPI Eases",
      "published": "2026-12-10T16:28:36+00:00",
      "summary": "US consumer prices declined in November on cheaper gasoline, offering some relief for Americans grappling with persistent inflation. The consumer price index fell 0.1% from a month earlier, the first decline since June, according to Bureau of Labor Statistics data out Thursday. The core CPI, which excludes food and energy, increased 0.2%, the least in four months. Tiffany Wilding, Economist: North"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#5",
      "title": "Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
      "published": "2026-12-10T16:24:02+00:00",
      "summary": "Last month, Bloomberg Economics released the Bloomberg Price Project — a newly-created index that tracks inflation. Bloomberg’s Chief US Economist Anna Wong joins Joe Weisenthal and Tracy Alloway on the Odd Lots podcast to discuss how the index draws from alternative data like USDA surveys, vehicle transactions and rental listings, drawing a more detailed picture of which parts of the economy are "
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#6",
      "title": "Neocloud Operators Drop on Nscale News; Birkenstock Falls on Forecast | Stock Movers",
      "published": "2026-12-10T16:13:52+00:00",
      "summary": "On this episode of Stock Movers: - Shares of neocloud operators drop after Bloomberg News reported that Nscale is facing financing challenges, pulling out of a deal to buy software startup Anyscale following delays in a crucial credit backstop discussion with Nvidia. - Birkenstock Holding (BIRK) shares plunged after the German shoemaker forecast a sharp slowdown in sales growth, highlighting the r"
     },
     {
-     "ref": "bloomberg_markets#3",
-     "title": "Expect 'Pause in January' from Fed, Says Tani Fukui",
+     "ref": "bloomberg_markets#7",
+     "title": "Expect 'Pause in January,' From the Fed, Says Metlife Investment's Fukui",
      "published": "2026-12-10T16:12:11+00:00",
      "summary": "It’s clear the majority of the FOMC has run out of patience with persistently elevated inflation. In addition to December’s unanimous hike, almost half of the committee — just a hair short of majority — forecast 75 basis points of further hikes next year. Tani Fukui, Senior Director of Economic & Market Strategy at MetLife Investment Management, discusses the Fed's rate path following the December"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#8",
      "title": "Skyroot CEO Recalls Modi’s Call for Weekly Launches",
      "published": "2026-12-10T16:04:02+00:00",
      "summary": "Shown a photograph of himself with Prime Minister Narendra Modi, Pawan Kumar Chandana recalls their interaction, describing the PM’s remarks as “really positive” in a conversation with Menaka Doshi in Bloomberg India's subscriber event in Mumbai. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#9",
      "title": "Building India's Space Infrastructure",
      "published": "2026-12-10T16:02:11+00:00",
      "summary": "At a Bloomberg.com subscriber event in Mumbai, Bloomberg India senior editor Menaka Doshi speaks with Pawan Kumar Chandana, CEO and co-founder of Skyroot Aerospace. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#10",
      "title": "Investing in India's Space Infrastructure",
      "published": "2026-12-10T15:59:51+00:00",
      "summary": "At a Bloomberg.com subscriber event in Mumbai, Bloomberg India senior editor Menaka Doshi speaks with Morgan Stanley's Ridham Desai, Blume Ventures' Arpit Agarwal and IIT Madras group CEO Nat Malupillai about India's investment in space infrastructure. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#11",
      "title": "Bloomberg India Presents: Space, Defense and the New Economy",
      "published": "2026-12-10T15:59:04+00:00",
      "summary": "India is emerging as a new frontier for space and defense technology. Bloomberg India senior editor Menaka Doshi speaks with guests at a Bloomberg.com subscriber event on how private capital, homegrown innovation and shifting geopolitical priorities are accelerating growth across both private and government sectors. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#12",
      "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
      "published": "2026-12-10T15:39:03+00:00",
      "summary": "Shares of large US lenders were on track to enter their first bear market since April 2025’s tariff selloff after a report showing a slight easing in inflation failed to alter expectations for further Federal Reserve interest-rate hikes and tighter financial conditions."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#13",
      "title": "Dollar Rises to 20-Month High as CPI Cements Rate-Hike Bets",
      "published": "2026-12-10T15:36:41+00:00",
      "summary": "The dollar rallied by the most in nearly three months, rising sharply against all of its major counterparts, after US inflation data cemented expectations that the Federal Reserve will continue raising interest rates."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#14",
      "title": "Wall Street’s Arms Race for Leveraged Funds Enters a New Era",
      "published": "2026-12-10T15:34:41+00:00",
      "summary": "On Wall Street, one maxim has long held true: When it comes to leverage, investors want more."
     },
     {
-     "ref": "bloomberg_markets#11",
-     "title": "Dutch Treasury Warns Hedge Funds Holding More Government Bonds Risk Stability",
-     "published": "2026-12-10T15:09:17+00:00",
-     "summary": "The increasing activity of hedge funds in government bond markets poses broader risks to financial stability and could amplify volatility at times of stress, the Dutch treasury warned."
-    },
-    {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#15",
      "title": "Brazil Sells Its First Panda Bonds in Bid to Broaden Funding",
      "published": "2026-12-10T13:47:17+00:00",
      "summary": "Brazil raised 4.5 billion yuan ($674 million) in its first-ever bond sale in China, marking its return to international debt markets for the first time since President Luiz Inácio Lula da Silva’s reelection and advancing the government’s push to diversify its borrowing."
     },
     {
-     "ref": "bloomberg_markets#13",
-     "title": "Treasuries Slip as CPI Data Backs Case for More Fed Hikes",
-     "published": "2026-12-10T13:44:58+00:00",
-     "summary": "Treasuries edged lower after US consumer prices data in line with expectations affirmed traders’ bets that the Federal Reserve will keep raising interest rates in the coming months."
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "US Stocks Fall With Rate-Hike Bets Reinforced, AI Fears Renewed",
-     "published": "2026-12-10T08:06:57+00:00",
-     "summary": "US stocks fell after an in-line inflation report bolstered the case for the Federal Reserve to keep raising interest rates. Traders are also contending with renewed concerns about the AI trade after updates from Nscale Plc and Nvidia Corp."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Soy Rises as Trump Says China Will ‘Buy a Lot More’ Beans",
-     "published": "2026-12-10T04:52:45+00:00",
-     "summary": "Soybeans rose as US President Donald Trump said the US and China would extend a trade truce and that the Asian nation would “buy a lot more soybeans.”"
-    },
-    {
      "ref": "bloomberg_markets#16",
+     "title": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
+     "published": "2026-12-10T13:44:58+00:00",
+     "summary": "Treasuries rose as stock-market declines underscored the risk to the US economy of Federal Reserve interest-rate hikes aimed at quelling inflation."
+    },
+    {
+     "ref": "bloomberg_markets#17",
      "title": "Gold Falls as US Inflation Fuels Bets on Higher Rates for Longer",
      "published": "2026-12-09T23:33:11+00:00",
      "summary": "Gold slid as the latest US inflation print fueled bets that interest rates will remain higher for longer as the Federal Reserve continues to rein in sticky price pressures."
     },
     {
-     "ref": "bloomberg_markets#17",
-     "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
-     "published": "2026-12-09T23:05:36+00:00",
-     "summary": "A selloff in technology companies dragged down stocks, which also got hit by concerns the Federal Reserve will keep raising interest rates to fight inflation."
-    },
-    {
      "ref": "bloomberg_markets#18",
-     "title": "Latest Oil Market News and Analysis for Dec. 10",
-     "published": "2026-12-09T23:02:18+00:00",
-     "summary": "Oil fluctuated in thin trading as a robust supply outlook and a stronger dollar tempered investor concerns that escalating attacks in the Middle East would disrupt flows further."
+     "title": "Stocks Fall as AI Jitters, Fed Bets Rattle Trading: Markets Wrap",
+     "published": "2026-12-09T23:05:36+00:00",
+     "summary": "A selloff in some of the world’s largest technology companies dragged down stocks, which also fell on bets the Federal Reserve will keep lifting rates to fight inflation."
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Barrick’s (B) Mining Empire Faces Reckoning After Hostage Crisis",
-     "published": "2026-12-09T21:06:06+00:00",
-     "summary": "A deadly hostage crisis at Pakistan’s marquee copper-and-gold project threatens to put an end to decades of bold bets from Barrick Mining Corp. in some of the world’s riskiest jurisdictions."
+     "title": "Latest Oil Market News and Analysis for Dec. 10",
+     "published": "2026-12-09T23:02:18+00:00",
+     "summary": "Oil fluctuated in thin trading as a robust supply outlook and a stronger dollar tempered investor concerns that escalating attacks in the Middle East would disrupt flows further."
     }
    ]
   },
@@ -370,63 +370,63 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
+     "published": "2026-12-10T16:44:00+00:00",
+     "summary": "Gold prices fell after the latest U.S. inflation data matched expectations, as the prospect of further Federal Reserve interest-rate hikes next year weighed on bullion’s outlook."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+     "published": "2026-12-10T16:43:00+00:00",
+     "summary": "Vanda Pharmaceuticals rejected an unsolicited $7-a-share takeover proposal and adopted a stockholder rights plan to block any hostile share accumulation."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
      "published": "2026-12-10T16:25:00+00:00",
      "summary": "Treasury yields fell, but the two-year tenor slipped more slowly than the 10-year. Investors expect the Fed to keep hiking in coming months."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#3",
      "title": "EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4",
      "published": "2026-12-10T16:05:00+00:00",
      "summary": "Natural gas futures were up in morning trade. The EIA said natural gas storage declined for the week ended Dec. 4."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#4",
      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
      "published": "2026-12-10T15:50:00+00:00",
      "summary": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#5",
      "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
      "published": "2026-12-10T15:29:00+00:00",
      "summary": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#6",
      "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
      "published": "2026-12-10T15:11:00+00:00",
      "summary": "The dollar rose to a 21-month high against a basket of currencies, supported by the prospect of the Federal Reserve delivering further interest-rate hikes."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#7",
      "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
      "published": "2026-12-10T14:54:00+00:00",
      "summary": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns."
     },
     {
-     "ref": "wsj_markets#6",
-     "title": "Gold Turns Lower Following Cooler CPI",
-     "published": "2026-12-10T14:34:00+00:00",
-     "summary": "Gold prices turned lower after cooler U.S. CPI data."
-    },
-    {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
      "published": "2026-12-10T14:25:00+00:00",
      "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "A White Christmas Is the Last Thing Europe Needs",
      "published": "2026-12-10T14:09:00+00:00",
      "summary": "Plus: Illicit oil tankers are emerging from the shadows, an invasive weed chokes Lake Austin, and can a sawmill save the Sierra Nevada?"
-    },
-    {
-     "ref": "wsj_markets#9",
-     "title": "Bausch Health Submits Bid to Buy Vanda Pharmaceuticals",
-     "published": "2026-12-10T13:39:00+00:00",
-     "summary": "Bausch Health has offered to acquire all of Vanda Pharmaceuticals’ outstanding shares for $7 apiece, as the company seeks a stronger footing in psychiatric medications."
     },
     {
      "ref": "wsj_markets#10",
@@ -531,30 +531,30 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7114.9302,
+   "last": 7122.8701,
    "prev_close": 7258.0698,
-   "change_pct": -1.97,
+   "change_pct": -1.86,
    "as_of": "2026-12-10"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3044,
+   "last": 3.3042,
    "prev_close": 3.2702,
-   "change_pct": 1.05,
+   "change_pct": 1.04,
    "as_of": "2026-12-10"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.41,
+   "last": 89.51,
    "prev_close": 89.7,
-   "change_pct": -0.32,
+   "change_pct": -0.21,
    "as_of": "2026-12-10"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47466.3203,
+   "last": 47656.1484,
    "prev_close": 50420.1289,
-   "change_pct": -5.86,
+   "change_pct": -5.48,
    "as_of": "2026-12-10"
   }
  },

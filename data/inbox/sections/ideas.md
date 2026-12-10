@@ -222,12 +222,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Classical music listening in 2026",
      "published": "2026-12-08T05:37:21+00:00",
      "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […] The post Classical music listening in 2026 appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Monday assorted links",
-     "published": "2026-12-07T16:54:21+00:00",
-     "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },

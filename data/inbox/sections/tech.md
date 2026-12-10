@@ -233,12 +233,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "מודל Nano Banana 3 החדש של גוגל מציג בפעם הראשונה יכולות של פוטושופ",
      "published": "2026-12-09T06:14:23+00:00",
      "summary": "אם יצא לכם לנסות לג'נרט או לערוך תמונה שנוצרה בעזרת AI, אתם בטח מכירים את זה: אתם כולה מבקשים להזיז כוס קפה שמאלה, והמודל מחליט על הדרך להחליף לכם את כל הסלון, להפוך את הכלב לחתול ואם אפשר גם לחרב את הטקסט שמופיע שם לג'יבריש. עכשיו גוגל מנסה לפתור את זה עם Nano Banana 3, […] The post מודל Nano Banana 3 החדש של גוגל מציג בפעם הראשונה יכולות של פוטושופ appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#15",
-     "title": "אני מקווה שלא נקשרתם יותר מדי לדפדפן שלכם, כי הוא בדרך למוזיאון",
-     "published": "2026-12-08T16:42:41+00:00",
-     "summary": "להערכתי, הדפדפן הבא יהיה מסנג'ר. נפתח אותו כדי לדבר עם חברים, עמיתים וסוכני AI, והתשובה שנקבל תוכל להיות אפליקציית web אינטראקטיבית שנבנתה אד-הוק עבורנו. נבקש עזרה בבחירת גיטרה חשמלית, ונקבל כלי השוואה לפי התקציב, סגנון הנגינה וההעדפות שלנו. ככל שנחדד את הבקשה, האפליקציה תשתנה. בדפדפן אנחנו עוברים בין טאבים; במסנג'ר, בין שיחות. כשהסוכנים יכולים להשיב […] The post אני מקווה שלא נקשרתם יותר מדי לדפד"
     }
    ]
   },
@@ -250,73 +244,79 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Qwen-SVG",
      "published": "2026-12-10T12:50:21+00:00",
-     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 313 # Comments: 52"
+     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 330 # Comments: 53"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
      "published": "2026-12-10T12:11:35+00:00",
-     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 1865 # Comments: 396"
+     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 1966 # Comments: 423"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
      "published": "2026-12-10T11:14:54+00:00",
-     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 542 # Comments: 239"
+     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 561 # Comments: 260"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
      "published": "2026-12-10T10:10:33+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 715 # Comments: 439"
+     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 735 # Comments: 451"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Apple tests locking iPhone apps over missed device payments",
      "published": "2026-12-10T10:00:28+00:00",
-     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 185 # Comments: 147"
+     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 193 # Comments: 154"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Run iOS 27 as an App on Android",
      "published": "2026-12-10T04:39:10+00:00",
-     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 425 # Comments: 140"
+     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 430 # Comments: 143"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
      "published": "2026-12-10T02:39:35+00:00",
-     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 301 # Comments: 185"
+     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 301 # Comments: 186"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
      "published": "2026-12-10T01:10:32+00:00",
-     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 210 # Comments: 47"
+     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 210 # Comments: 49"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-     "published": "2026-12-09T21:29:44+00:00",
-     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 529 # Comments: 258"
+     "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+     "published": "2026-12-10T00:10:33+00:00",
+     "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 209 # Comments: 89"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": ".NET Framework flaw lets unauthenticated attackers run code",
-     "published": "2026-12-09T21:03:04+00:00",
-     "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 315 # Comments: 118"
+     "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+     "published": "2026-12-09T21:29:44+00:00",
+     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 532 # Comments: 259"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "The internet needs new locks. Don't let NSA pick them",
-     "published": "2026-12-09T18:16:47+00:00",
-     "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1243 # Comments: 501"
+     "title": ".NET Framework flaw lets unauthenticated attackers run code",
+     "published": "2026-12-09T21:03:04+00:00",
+     "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 316 # Comments: 119"
     },
     {
      "ref": "hn_frontpage#11",
+     "title": "The internet needs new locks. Don't let NSA pick them",
+     "published": "2026-12-09T18:16:47+00:00",
+     "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1244 # Comments: 504"
+    },
+    {
+     "ref": "hn_frontpage#12",
      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
      "published": "2026-12-09T01:34:33+00:00",
-     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 191 # Comments: 96"
+     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 194 # Comments: 100"
     }
    ]
   },
@@ -517,63 +517,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+     "published": "2026-12-10T16:50:15+00:00",
+     "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "YouTube’s new hub is all about books",
      "published": "2026-12-10T16:00:00+00:00",
      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long-form videos about books, along with shorts filled with recommendations from creators. It also […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
      "published": "2026-12-10T15:58:54+00:00",
      "summary": "The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn’t really tease at what makes it special. Under its main mouse buttons are haptics actuators that mimic the feeling of clicking mechanical switches surprisingly well. That, paired with analog sensors, lowers click latency and allows […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "The Verge’s 2026 holiday gift guide for travelers",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "You can now ask Gemini for Home to remember things you might forget",
      "published": "2026-12-10T14:33:51+00:00",
      "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "I wore Google’s trendy new AI glasses for a week",
      "published": "2026-12-10T14:00:00+00:00",
      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
      "published": "2026-12-10T13:48:46+00:00",
      "summary": "The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "How do you capture a data center?",
      "published": "2026-12-10T12:00:00+00:00",
      "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far from Washington, was (and […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
      "published": "2026-12-10T10:00:00+00:00",
      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-     "published": "2026-12-10T05:00:00+00:00",
-     "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't […]"
     }
    ]
   }

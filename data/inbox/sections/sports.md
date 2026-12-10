@@ -36,114 +36,114 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T17:45:00Z",
-     "home": "Real Betis",
-     "away": "Como 1907",
-     "status": "FINISHED",
-     "score": "0-0"
+     "home": "Sl. Bratislava",
+     "away": "Shaktar",
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T17:45:00Z",
-     "home": "Sl. Bratislava",
-     "away": "Shaktar",
-     "status": "FINISHED",
-     "score": "0-3"
+     "home": "Real Betis",
+     "away": "Como 1907",
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-09T19:00:00Z",
      "home": "Rayo Vallecano",
      "away": "Athletic",
-     "status": "FINISHED",
-     "score": "0-5"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Preston NE",
-     "away": "Portsmouth",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Derby County",
-     "away": "Bristol City",
-     "status": "FINISHED",
-     "score": "3-0"
+     "status": "TIMED",
+     "score": "0-0"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
      "home": "Lincoln City",
      "away": "Stoke",
-     "status": "FINISHED",
-     "score": "2-0"
+     "status": "SCHEDULED",
+     "score": null
     },
     {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Dortmund",
-     "away": "Inter",
-     "status": "FINISHED",
-     "score": "2-1"
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-09T19:45:00Z",
+     "home": "Derby County",
+     "away": "Bristol City",
+     "status": "SCHEDULED",
+     "score": null
     },
     {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Liverpool",
-     "away": "Porto",
-     "status": "FINISHED",
-     "score": "1-2"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "LASK",
-     "away": "Fenerbahçe",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Stuttgart",
-     "away": "Lille",
-     "status": "FINISHED",
-     "score": "0-1"
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-09T19:45:00Z",
+     "home": "Preston NE",
+     "away": "Portsmouth",
+     "status": "SCHEDULED",
+     "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "PSV",
      "away": "Atleti",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "RC Lens",
      "away": "Bodø/Glimt",
-     "status": "FINISHED",
-     "score": "4-0"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Arsenal",
      "away": "Real Madrid",
-     "status": "FINISHED",
-     "score": "2-4"
+     "status": "TIMED",
+     "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Southampton",
      "away": "Burnley",
-     "status": "FINISHED",
-     "score": "1-1"
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Stuttgart",
+     "away": "Lille",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Liverpool",
+     "away": "Porto",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "LASK",
+     "away": "Fenerbahçe",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Dortmund",
+     "away": "Inter",
+     "status": "TIMED",
+     "score": null
     }
    ],
    "today": [],
@@ -757,153 +757,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "International Duty Roundup: Inter Miami CF Academy Players Represent National Teams in November - Inter Miami CF",
+     "published": "2026-12-10T16:45:36+00:00",
+     "summary": "International Duty Roundup: Inter Miami CF Academy Players Represent National Teams in November Inter Miami CF"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "The Commercials Messi Has Appeared in Since Joining MLS - beIN SPORTS",
      "published": "2026-12-10T14:32:59+00:00",
      "summary": "The Commercials Messi Has Appeared in Since Joining MLS beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Leagues Cup 2027 schedule revealed: Inter Miami vs. Toluca headlines Liga MX vs. MLS showdown - Diario AS",
      "published": "2026-12-10T14:09:48+00:00",
      "summary": "Leagues Cup 2027 schedule revealed: Inter Miami vs. Toluca headlines Liga MX vs. MLS showdown Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Leo Messi vs Gilberto Mora: this is how the highly anticipated clash of the \"10s\" in the Leagues Cup will unfold - MARCA",
      "published": "2026-12-10T12:39:38+00:00",
      "summary": "Leo Messi vs Gilberto Mora: this is how the highly anticipated clash of the \"10s\" in the Leagues Cup will unfold MARCA"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
+     "title": "Messi to Decide Retirement 'Year by Year' After 'Six Very Difficult Months' - 懂球帝",
+     "published": "2026-12-10T10:50:00+00:00",
+     "summary": "Messi to Decide Retirement 'Year by Year' After 'Six Very Difficult Months' 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi admits he struggles to find desire to keep playing at 39 - 懂球帝",
      "published": "2026-12-10T09:04:00+00:00",
      "summary": "Lionel Messi admits he struggles to find desire to keep playing at 39 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#6",
      "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
      "published": "2026-12-10T08:07:13+00:00",
      "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#7",
      "title": "Get ready for Messi vs Mora - Diario AS",
      "published": "2026-12-10T07:31:16+00:00",
      "summary": "Get ready for Messi vs Mora Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#8",
      "title": "Messi weighs football future after difficult six months - سانا",
      "published": "2026-12-10T06:44:17+00:00",
      "summary": "Messi weighs football future after difficult six months سانا"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#9",
      "title": "Lionel Messi Makes Surprise Appearance Amid Early Offseason - Yahoo Sports",
      "published": "2026-12-10T06:06:00+00:00",
      "summary": "Lionel Messi Makes Surprise Appearance Amid Early Offseason Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#10",
      "title": "LA Galaxy (ORACLE) v Inter Miami CF (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T04:54:46+00:00",
      "summary": "LA Galaxy (ORACLE) v Inter Miami CF (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami CF (EMPEROR) v Whitecaps FC (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T04:54:42+00:00",
      "summary": "Inter Miami CF (EMPEROR) v Whitecaps FC (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#12",
      "title": "Thiago Messi nutmeg video in Inter Miami U15 academy goes viral - 懂球帝",
      "published": "2026-12-10T04:33:00+00:00",
      "summary": "Thiago Messi nutmeg video in Inter Miami U15 academy goes viral 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#13",
      "title": "Whitecaps FC (UNLEASHED) v Inter Miami CF (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T03:44:23+00:00",
      "summary": "Whitecaps FC (UNLEASHED) v Inter Miami CF (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#14",
      "title": "Thiago Messi, 14, draws praise for dribbling with Inter Miami U15 - 懂球帝",
      "published": "2026-12-10T03:18:00+00:00",
      "summary": "Thiago Messi, 14, draws praise for dribbling with Inter Miami U15 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (EMPEROR) v LA Galaxy (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T03:06:10+00:00",
      "summary": "Inter Miami CF (EMPEROR) v LA Galaxy (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (ODYSSEY) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T02:58:07+00:00",
      "summary": "Inter Miami CF (ODYSSEY) v New York City FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "LA Galaxy (GHOST) v Inter Miami CF (ODYSSEY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T02:58:07+00:00",
      "summary": "LA Galaxy (GHOST) v Inter Miami CF (ODYSSEY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
+     "title": "Messi primed to copy Ronaldo as Inter Miami plan White House visit - Pulse Nigeria",
+     "published": "2026-12-10T02:01:24+00:00",
+     "summary": "Messi primed to copy Ronaldo as Inter Miami plan White House visit Pulse Nigeria"
+    },
+    {
+     "ref": "gnews_inter_miami#19",
+     "title": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds - FanDuel Sportsbook",
+     "published": "2026-12-10T01:59:56+00:00",
+     "summary": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF - DAZN",
      "published": "2026-12-10T01:54:21+00:00",
      "summary": "Inter Miami CF DAZN"
     },
     {
-     "ref": "gnews_inter_miami#17",
-     "title": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds - FanDuel Sportsbook",
-     "published": "2026-12-10T01:23:58+00:00",
-     "summary": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#21",
      "title": "New York City FC (NAVY) v Inter Miami CF (ODYSSEY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T01:23:57+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (ODYSSEY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#22",
      "title": "Barcelona legend Lionel Messi says he uses La Masia lessons ‘now more than ever’ - Yahoo Sports",
      "published": "2026-12-10T00:00:00+00:00",
      "summary": "Barcelona legend Lionel Messi says he uses La Masia lessons ‘now more than ever’ Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami CF (THREAT) v Whitecaps FC (SALAMANDER) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T23:51:24+00:00",
      "summary": "Inter Miami CF (THREAT) v Whitecaps FC (SALAMANDER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#24",
      "title": "LA Galaxy (DECIMATOR) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T23:51:23+00:00",
      "summary": "LA Galaxy (DECIMATOR) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "Lionel Messi’s Inter Miami learn Leagues Cup 2027 opponents, set for three first-time matchups - World Soccer Talk",
-     "published": "2026-12-09T22:19:42+00:00",
-     "summary": "Lionel Messi’s Inter Miami learn Leagues Cup 2027 opponents, set for three first-time matchups World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Inter Miami CF (THREAT) v LA Galaxy (DECIMATOR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-09T22:14:59+00:00",
-     "summary": "Inter Miami CF (THREAT) v LA Galaxy (DECIMATOR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Whitecaps FC (SALAMANDER) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
-     "published": "2026-12-09T21:54:55+00:00",
-     "summary": "Whitecaps FC (SALAMANDER) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
     }
    ]
   },
@@ -979,21 +979,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#11",
+     "title": "Blazers podcast names Avdija, Clingan, Camara untouchable in trade talks - 懂球帝",
+     "published": "2026-12-09T04:49:00+00:00",
+     "summary": "Blazers podcast names Avdija, Clingan, Camara untouchable in trade talks 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#12",
      "title": "Avdija Calls Lillard Sideline Argument in Blazers Loss to Grizzlies Healthy - 懂球帝",
      "published": "2026-12-09T02:33:00+00:00",
      "summary": "Avdija Calls Lillard Sideline Argument in Blazers Loss to Grizzlies Healthy 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "NBA REPORT Cards Deni Avdija - Yahoo Sports",
      "published": "2026-12-08T19:53:21+00:00",
      "summary": "NBA REPORT Cards Deni Avdija Yahoo Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#13",
-     "title": "NBA REPORT Cards Deni Avdija - NewsBreak: Local News & Alerts",
-     "published": "2026-12-08T19:53:21+00:00",
-     "summary": "NBA REPORT Cards Deni Avdija NewsBreak: Local News & Alerts"
     },
     {
      "ref": "gnews_israeli_nba#14",
@@ -1009,57 +1009,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#16",
+     "title": "Why The Blazers’ Conflict Has Been Blown Out Of Proportion - Yahoo Sports",
+     "published": "2026-12-08T17:11:07+00:00",
+     "summary": "Why The Blazers’ Conflict Has Been Blown Out Of Proportion Yahoo Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#17",
      "title": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic - Yahoo Sports",
      "published": "2026-12-08T13:00:35+00:00",
      "summary": "Damian Lillard-Deni Avdija ‘Heated Exchange’ Gives Blazers Little Reason to Panic Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija Scored 31. Where Was the Sixers' Adjustment? - NewsBreak: Local News & Alerts",
      "published": "2026-12-08T11:40:35+00:00",
      "summary": "Deni Avdija Scored 31. Where Was the Sixers' Adjustment? NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' - HoopsHype",
      "published": "2026-12-08T09:25:00+00:00",
      "summary": "Deni Avdija on Damian Lillard: 'We're family here. We have healthy discussions, healthy arguments sometimes' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss - 懂球帝",
      "published": "2026-12-08T08:34:00+00:00",
      "summary": "Deni Avdija downplays Damian Lillard sideline clash in Portland's 102-88 NBA Cup loss 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Blazers Practice After Day Off, Describe Deni/Dame Bench Argument as ‘Healthy Emotions’ - Blazer's Edge",
      "published": "2026-12-08T03:37:00+00:00",
      "summary": "Blazers Practice After Day Off, Describe Deni/Dame Bench Argument as ‘Healthy Emotions’ Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' - OregonLive.com",
      "published": "2026-12-08T02:52:00+00:00",
      "summary": "Trail Blazers call bench argument between Avdija, Lillard 'healthy' OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard - BasketNews.com",
      "published": "2026-12-08T01:53:36+00:00",
      "summary": "Deni Avdija ends silence on alarming heated exchange with Damian Lillard BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard - Larry Brown Sports",
      "published": "2026-12-08T01:09:32+00:00",
      "summary": "Deni Avdija speaks out on his sideline blow-up with Damian Lillard Larry Brown Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' - HoopsHype",
-     "published": "2026-12-08T00:43:00+00:00",
-     "summary": "Deni Avdija on heated timeout exchange with Damian Lillard: 'I think it's very healthy' HoopsHype"
     }
    ]
   }
