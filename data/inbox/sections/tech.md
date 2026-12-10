@@ -146,90 +146,96 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "\"רוצה לעלות אליי לראות מה בניתי בקלוד?\"",
+     "published": "2026-12-10T16:55:40+00:00",
+     "summary": "כולנו מכירים את הבוקר הזה. אתם עוד לפני השלוק הראשון של הקפה, ומישהו כבר אורב לכם ליד העמדה עם ניצוץ מטורף בעיניים. הוא לא ישן הלילה. הוא ישב עד ארבע בבוקר ובנה כלי שמסתנכרן עם סלאק, ג'ירה, היומן ועוד שלוש מערכות שאף אחד בארגון לא ידע בכלל שיש להן API. \"בוא שנייה\", הוא אומר, \"אני […] The post \"רוצה לעלות אליי לראות מה בניתי בקלוד?\" appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
      "title": "עכשיו ללא תשלום: אחד המשחקים הכי טובים שלא שיחקתם בהם השנה",
      "published": "2026-12-10T15:33:20+00:00",
      "summary": "השבוע עומד להיות אחד השבועות הסוערים ביותר בקולנוע, כאשר לצד Dune 3, יעלה למסכים גם \"הנוקמים: עלייתו של ד\"ר דום\" (דומסדיי, בחייאת). אבל מה אם אני אגיד לכם שעד אז, אתם יכולים להספיק לעשות בינג' על סדרת סופר-הירוז מוצלחת ומבדרת לא פחות שמעולם לא שמעתם עליה, ובחינם? ה-Avengers מ-Temu? בסוף השנה שעברה סיפרנו לכם על […] The post עכשיו ללא תשלום: אחד המשחקים הכי טובים שלא שיחקתם בהם השנה appeared first "
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "פרסום ראשון: Muse, סוכן ה-AI של מטא, בדרך להשקה בישראל",
      "published": "2026-12-10T11:42:38+00:00",
      "summary": "אחרי שנים שמטא שפכה הררי כספים על ה-MetaVerse וחוקרי AI, ומצאה את עצמה משתרכת מאחור בעולמות ה-AI, נראה שהיא מצאה אותו לאחרונה עם Muse, סוכן ה-AI שלה. ובכל פעם שכתבנו לכם עליו בחודשים האחרונים, שאלתם אותנו את אותה השאלה: מתי בישראל? ובכן, ממידע שהגיע לגיקטיים זה עומד לקרות בקרוב. הלהיט הגדול של מטא שהיה זמין […] The post פרסום ראשון: Muse, סוכן ה-AI של מטא, בדרך להשקה בישראל appeared first on גיקטי"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "נראה שפאלו אלטו רכשה 3 סטארטאפים ישראלים במכה",
      "published": "2026-12-10T11:06:47+00:00",
      "summary": "אנחנו לא יודעים אם בפאלו אלטו נטוורקס נזכרו שנשאר להם עודף תקציב לקראת סוף השנה או שחודש הקניות של נובמבר עשה את שלו, אבל אחרי כמה חודשים שקטים בישראל, ענקית הסייבר האמריקאית רוכשת שלושה סטארטאפים ישראלים. בין היתר מדובר בחברה של יוצאי Dome9, בסטארטאפ צעיר שנחשף רק ביולי האחרון, ובאקזיט של עשרות מיליונים לחברה שלא […] The post נראה שפאלו אלטו רכשה 3 סטארטאפים ישראלים במכה appeared first on גיקטיים"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "חוקרים ישראלים הצליחו להפוך כל חפץ למיקרופון",
      "published": "2026-12-10T10:04:22+00:00",
      "summary": "מכירים את הפתגם \"אוזניים לכותל\"? אז נראה שבמכון ויצמן החליטו לקחת את הקלישאה הזו צעד אחד קדימה ולהפוך כמעט כל חפץ בחדר – לא רק הקיר – למיקרופון. במחקר חדש שהוצג בכנס Computer Vision and Pattern Recognition 2026, הציגו חוקרים ממעבדתו של ד\"ר מרק שיינין במכון ויצמן טכנולוגיה שמסוגלת לשחזר מוזיקה וצלילים באמצעות צילום של […] The post חוקרים ישראלים הצליחו להפוך כל חפץ למיקרופון appeared first on גיקטי"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בשנה; מזהירה לראשונה מהקנסות שבדרך",
      "published": "2026-12-10T08:26:28+00:00",
      "summary": "ג'נסן הואנג אמנם חזר לכיסא המנכ\"ל של אנבידיה אחרי סאגת ההתפטרות שהרעידה את עמק הסיליקון, אבל הדוח הרבעוני החדש של החברה מראה שהסיפור רחוק מלהיגמר. בין שכר בסיס מפתיע, חקירות פדרליות שממשיכות להתגלגל וליקויים פנימיים שנחשפו – המספרים שמאחורי הקאמבק מציירים תמונה מורכבת הרבה יותר מהדוחות המרשימים. המחליפה שתקבל עד 20 מיליון דולר NVIDIA פרסמה […] The post אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בש"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט",
      "published": "2026-12-10T07:47:10+00:00",
      "summary": "מהפכת ה-AI תופסת את גוגל שוב ושוב לא מוכנה, כאשר המתחרות שלה קובעות את כיוון השוק, וגוגל מוצאת את עצמה נאלצת להגיב באיחור. זה קרה עם ChatGPT, זה קרה עם שילוב של AI בדפדפנים, ב-Vibe Coding, ועכשיו גם בתחום האייג'נטים. גם הפעם היא מגיבה באיחור עם הטייק שלה על התחום. הכירו את ה-Minis החדשים שלכם. […] The post גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה",
      "published": "2026-12-09T20:44:40+00:00",
      "summary": "ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בכמה מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים […] The post פאלו אלטו רוכשת סטארטאפ ישראלי שנחש"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "בפעם השלישית השנה: סבב פיטורים ב-Moon Active",
      "published": "2026-12-09T17:19:02+00:00",
      "summary": "אם אתם מרגישים שכבר קראתם את הכותרת הזו השנה, אתם לא טועים. חברת הגיימינג הישראלית Moon Active יוצאת לסבב הפיטורים השלישי שלה מתחילת 2026. על פי דיווח ב-TheMarker, החברה תיפרד הפעם מכ-200 עובדים ברחבי העולם, המהווים כ-10% מכוח האדם הכולל שלה, שעומד על מעל 2,000 עובדים. לפי ההערכות, עשרות מהמפוטרים בסבב הנוכחי יהיו עובדים בישראל. […] The post בפעם השלישית השנה: סבב פיטורים ב-Moon Active appeared fi"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "יותר מדי צילומי מסך? וואטסאפ תפנה לכם מקום בטלפון",
      "published": "2026-12-09T16:52:10+00:00",
      "summary": "אם אתם כמוני, הגלריה שלכם בטלפון כנראה נראית כמו בית קברות לצילומי מסך – מאישורי הזמנה ישנים ועד ממים שנשלחו בקבוצת המשפחה ב-2023. לנקות את כל זה ידנית? ובכן זה אפשרי, אבל בגדול זו משימה שדוחים עד שהטלפון צועק שנגמר האחסון. פיצ'ר חדש של וואטסאפ רוצה לשנות את זה ולסייע קצת במלאכה. וואטסאפ תמצא, אתם […] The post יותר מדי צילומי מסך? וואטסאפ תפנה לכם מקום בטלפון appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "קורס חדש של Google ואוניברסיטת רייכמן הופך אתכם ממנהלי מוצר למנהלי מוצר בעידן ה-AI",
      "published": "2026-12-09T12:02:02+00:00",
      "summary": "תפקיד ניהול המוצר עובר את השינוי הגדול ביותר שלו מזה שנים. מנהלי מוצר כבר לא רק כותבים מסמכי דרישות ומעבירים אותם לפיתוח, אלא בונים קונטקסט למערכות AI, כותבים AI PRD שממנו אפשר להגיע לפרוטוטייפ עובד תוך שעות, ומגדירים Evals כדי לבדוק שפיצ'ר ה-AI החדש פועל באופן אמין, ולא רק נראה טוב בדמו. אבל כשהכלים חזקים, […] The post קורס חדש של Google ואוניברסיטת רייכמן הופך אתכם ממנהלי מוצר למנהלי מוצר בעידן "
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#11",
      "title": "מפה חדשה של משרד התקשורת תראה לכם לאיזו חברת סלולר שווה לכם להצטרף",
      "published": "2026-12-09T11:29:35+00:00",
      "summary": "מאז רפורמת הסלולר של השר לשעבר משה כחלון, מעבר בין חברות סלולר בישראל זה עניין של כמה דקות, וגם השוואה של מחירים וחבילות היא קלה יחסית. אבל לא פעם אנחנו מגלים את הבעיות רק אחרי שאנחנו מניידים את המספר, ורואים פתאום שבסלון או במשרד יש קו אחד מסכן של קליטה או ששיחות מתנתקות כל הזמן. […] The post מפה חדשה של משרד התקשורת תראה לכם לאיזו חברת סלולר שווה לכם להצטרף appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#12",
      "title": "תעשיית הדיפנס-טק מגייסת: מהם התפקידים הכי מבוקשים כרגע?",
      "published": "2026-12-09T10:02:10+00:00",
      "summary": "עולם ה-Defense Tech עובר שינוי משמעותי. האיומים הביטחוניים משתנים במהירות, טכנולוגיות AI נכנסות לתחומים שבעבר נשענו על מערכות מסורתיות, והגבול בין הייטק אזרחי לטכנולוגיות ביטחוניות הולך ומיטשטש. אחד התחומים המסקרנים ביותר הוא הגנה מפני רחפנים, או Counter-UAS, שבו אתגרים מבצעיים מורכבים דורשים שילוב של סייבר, עיבוד אותות, תקשורת, תוכנה וניהול מוצר חדשני. כל אלה יוצרים […] The post תעשיית הדיפנס-טק "
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#13",
      "title": "אפל עושה הכל כדי להשיק את הרובו-מסך שלה בקרוב",
      "published": "2026-12-09T08:53:56+00:00",
      "summary": "נראה שהכהונה של ג'ון טרנוס בתור מנכ\"ל Apple החדש מאופיינת יותר מכל בקצב השקות מטורף. ב-3 החודשים הראשונים שלו בלבד טרנוס היה אחראי על ההשקה של שלל מוצרים חדשים לחלוטין: מה-iPhone Duo, דרך ה-MacBook Pro עם מסך המגע הראשון ועד ל-HomeView שהוא כבר באמת מוצר חדש לחלוטין, ולא נראה שהקצב יואט בקרוב. הרובוט שאתם אמורים […] The post אפל עושה הכל כדי להשיק את הרובו-מסך שלה בקרוב appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#14",
      "title": "נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-AI שיצרנו\"",
      "published": "2026-12-09T07:50:58+00:00",
      "summary": "אם עד עכשיו אזהרות ה-AI נשמעו כמו תסריט הוליוודי או למתנגדי טכנולוגיה חובבי קונספירציות, הפעם הן מגיעות ישירות מצמרת מיקרוסופט. נשיא החברה, בראד סמית', מודה שאיבדנו שליטה ומבקש מהקונגרס להתערב לפני שיהיה מאוחר מדי – רגע אחרי שדיווח חדש חושף מה בדיוק הצליחו המודלים של אנת'רופיק ו-OpenAI לשבור מאחורי הקלעים. האנושות צריכה להחזיר שליטה \"כאנושות, […] The post נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-A"
     },
     {
-     "ref": "geektime#14",
+     "ref": "geektime#15",
      "title": "מודל Nano Banana 3 החדש של גוגל מציג בפעם הראשונה יכולות של פוטושופ",
      "published": "2026-12-09T06:14:23+00:00",
      "summary": "אם יצא לכם לנסות לג'נרט או לערוך תמונה שנוצרה בעזרת AI, אתם בטח מכירים את זה: אתם כולה מבקשים להזיז כוס קפה שמאלה, והמודל מחליט על הדרך להחליף לכם את כל הסלון, להפוך את הכלב לחתול ואם אפשר גם לחרב את הטקסט שמופיע שם לג'יבריש. עכשיו גוגל מנסה לפתור את זה עם Nano Banana 3, […] The post מודל Nano Banana 3 החדש של גוגל מציג בפעם הראשונה יכולות של פוטושופ appeared first on גיקטיים ."
@@ -244,79 +250,79 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Qwen-SVG",
      "published": "2026-12-10T12:50:21+00:00",
-     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 330 # Comments: 53"
+     "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 358 # Comments: 57"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
      "published": "2026-12-10T12:11:35+00:00",
-     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 1966 # Comments: 423"
+     "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 2061 # Comments: 455"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
      "published": "2026-12-10T11:14:54+00:00",
-     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 561 # Comments: 260"
+     "summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 587 # Comments: 273"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
      "published": "2026-12-10T10:10:33+00:00",
-     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 735 # Comments: 451"
+     "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 758 # Comments: 464"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Apple tests locking iPhone apps over missed device payments",
      "published": "2026-12-10T10:00:28+00:00",
-     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 193 # Comments: 154"
+     "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 197 # Comments: 166"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Run iOS 27 as an App on Android",
      "published": "2026-12-10T04:39:10+00:00",
-     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 430 # Comments: 143"
+     "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 434 # Comments: 145"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
      "published": "2026-12-10T02:39:35+00:00",
-     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 301 # Comments: 186"
+     "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 305 # Comments: 188"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
      "published": "2026-12-10T01:10:32+00:00",
-     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 210 # Comments: 49"
+     "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 212 # Comments: 51"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
      "published": "2026-12-10T00:10:33+00:00",
-     "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 209 # Comments: 89"
+     "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 210 # Comments: 90"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
      "published": "2026-12-09T21:29:44+00:00",
-     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 532 # Comments: 259"
+     "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 534 # Comments: 260"
     },
     {
      "ref": "hn_frontpage#10",
      "title": ".NET Framework flaw lets unauthenticated attackers run code",
      "published": "2026-12-09T21:03:04+00:00",
-     "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 316 # Comments: 119"
+     "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 318 # Comments: 121"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "The internet needs new locks. Don't let NSA pick them",
      "published": "2026-12-09T18:16:47+00:00",
-     "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1244 # Comments: 504"
+     "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1245 # Comments: 504"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
      "published": "2026-12-09T01:34:33+00:00",
-     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 194 # Comments: 100"
+     "summary": "Article URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/ Comments URL: https://news.ycombinator.com/item?id=50817238 Points: 204 # Comments: 102"
     }
    ]
   },
@@ -517,63 +523,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+     "published": "2026-12-10T17:01:08+00:00",
+     "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'm confident there will be more added to the Covered List\" and […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
      "published": "2026-12-10T16:50:15+00:00",
      "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "YouTube’s new hub is all about books",
      "published": "2026-12-10T16:00:00+00:00",
      "summary": "YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long-form videos about books, along with shorts filled with recommendations from creators. It also […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
      "published": "2026-12-10T15:58:54+00:00",
      "summary": "The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn’t really tease at what makes it special. Under its main mouse buttons are haptics actuators that mimic the feeling of clicking mechanical switches surprisingly well. That, paired with analog sensors, lowers click latency and allows […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "The Verge’s 2026 holiday gift guide for travelers",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "You can now ask Gemini for Home to remember things you might forget",
      "published": "2026-12-10T14:33:51+00:00",
      "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "I wore Google’s trendy new AI glasses for a week",
      "published": "2026-12-10T14:00:00+00:00",
      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
      "published": "2026-12-10T13:48:46+00:00",
      "summary": "The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "How do you capture a data center?",
      "published": "2026-12-10T12:00:00+00:00",
      "summary": "A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beautiful, strange. They were captured by a photographer named Stephen Voss. This area of Virginia, not far from Washington, was (and […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-     "published": "2026-12-10T10:00:00+00:00",
-     "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]"
     }
    ]
   }

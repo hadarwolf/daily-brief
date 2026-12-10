@@ -144,81 +144,87 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
-     "title": "Berger on Kidneys",
-     "published": "2026-12-10T12:15:29+00:00",
-     "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_0.txt"
+     "title": "Thursday assorted links",
+     "published": "2026-12-10T17:00:52+00:00",
+     "summary": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The young woman seems charmed, as if she had been taken to a very scary horror movie, circa the 1980s. 4. “An […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
      "ref": "marginal_revolution#1",
+     "title": "Berger on Kidneys",
+     "published": "2026-12-10T12:15:29+00:00",
+     "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Department of Uh Oh",
      "published": "2026-12-10T09:34:46+00:00",
      "summary": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks. During the experiment, the average experimental elasticity is-0.31, whereas the average observational elasticity is-2.02. The gap is even wider in the difference-in-differences, and repl"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "My excellent Conversation with Kevin Roose",
      "published": "2026-12-10T05:55:02+00:00",
      "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […] The post My excellent Conversation with Kevin Roose appeared fi",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "What should I ask Karl Ove Knausgaard?",
      "published": "2026-12-09T19:35:25+00:00",
      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Wednesday assorted links",
      "published": "2026-12-09T16:55:56+00:00",
      "summary": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The lost Gram Parsons tapes […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "The Inferiority of Non-Inferiority Drug Approval",
      "published": "2026-12-09T12:15:42+00:00",
      "summary": "Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field competitive and prices low; doctors hold new antibiotics in reserve, shrinking the market; and finally, the FDA. I’ll focus on the FDA, but […] The post The Inferiority of Non-Inferior",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "How consistent is the body of U.S. law anyway?",
      "published": "2026-12-09T08:38:06+00:00",
      "summary": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch […] The post How consistent is the body of U.S. law anyway? appeared "
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "Adversarial Hiring",
      "published": "2026-12-09T06:07:16+00:00",
      "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption […] The post Adversarial Hiring appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Tuesday assorted links",
      "published": "2026-12-08T17:04:29+00:00",
      "summary": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps […] The post Tuesday assorted links appeared first "
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Not the worst news",
      "published": "2026-12-08T15:04:27+00:00",
      "summary": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the Bureau of Labor Statistics. Here is the link. The post Not the worst news appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "GMU assistant professor of economics advertisement",
      "published": "2026-12-08T13:57:47+00:00",
      "summary": "Two tenure-track slots, here is the ad. The post GMU assistant professor of economics advertisement appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#12",
      "title": "Questions that are rarely asked",
      "published": "2026-12-08T07:54:13+00:00",
      "summary": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results. Obviously you should press the button, as positive and negative utilities do not in […] The post Questions that are rarely asked appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#12",
+     "ref": "marginal_revolution#13",
      "title": "Classical music listening in 2026",
      "published": "2026-12-08T05:37:21+00:00",
      "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […] The post Classical music listening in 2026 appeared first on Marginal REVOLUTION ."
@@ -240,8 +246,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "psyche#1",
      "title": "Karl Ove Knausgård: writing for myself",
      "published": "2026-12-09T11:01:00+00:00",
-     "summary": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
-     "full_text_file": "essays/psyche_1.txt"
+     "summary": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche"
     },
     {
      "ref": "psyche#2",

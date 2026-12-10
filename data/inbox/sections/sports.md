@@ -38,112 +38,112 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-09T17:45:00Z",
      "home": "Sl. Bratislava",
      "away": "Shaktar",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "0-3"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T17:45:00Z",
      "home": "Real Betis",
      "away": "Como 1907",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "0-0"
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-09T19:00:00Z",
      "home": "Rayo Vallecano",
      "away": "Athletic",
-     "status": "TIMED",
-     "score": "0-0"
+     "status": "FINISHED",
+     "score": "0-5"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
      "home": "Lincoln City",
      "away": "Stoke",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-09T19:45:00Z",
-     "home": "Derby County",
-     "away": "Bristol City",
-     "status": "SCHEDULED",
-     "score": null
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T19:45:00Z",
      "home": "Preston NE",
      "away": "Portsmouth",
-     "status": "SCHEDULED",
-     "score": null
+     "status": "FINISHED",
+     "score": "0-1"
     },
     {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "PSV",
-     "away": "Atleti",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "UEFA Champions League",
-     "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "RC Lens",
-     "away": "Bodø/Glimt",
-     "status": "TIMED",
-     "score": null
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-09T19:45:00Z",
+     "home": "Derby County",
+     "away": "Bristol City",
+     "status": "FINISHED",
+     "score": "3-0"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Arsenal",
      "away": "Real Madrid",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "2-4"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Southampton",
      "away": "Burnley",
-     "status": "SCHEDULED",
-     "score": null
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Stuttgart",
      "away": "Lille",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "0-1"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
-     "home": "Liverpool",
-     "away": "Porto",
-     "status": "TIMED",
-     "score": null
+     "home": "PSV",
+     "away": "Atleti",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "RC Lens",
+     "away": "Bodø/Glimt",
+     "status": "FINISHED",
+     "score": "4-0"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "LASK",
      "away": "Fenerbahçe",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "2-2"
     },
     {
      "competition": "UEFA Champions League",
      "kickoff_utc": "2026-12-09T20:00:00Z",
      "home": "Dortmund",
      "away": "Inter",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "UEFA Champions League",
+     "kickoff_utc": "2026-12-09T20:00:00Z",
+     "home": "Liverpool",
+     "away": "Porto",
+     "status": "FINISHED",
+     "score": "1-2"
     }
    ],
    "today": [],
@@ -601,9 +601,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
-     "title": "Six sides discover Women's World Cup play-off fate",
-     "published": "2026-12-10T15:43:52+00:00",
-     "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil."
+     "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
+     "published": "2026-12-10T17:00:05+00:00",
+     "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
     },
     {
      "ref": "bbc_football#1",
@@ -613,15 +613,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#2",
-     "title": "Alalshikh visits Derby in effort to revive takeover",
-     "published": "2026-12-10T15:19:18+00:00",
-     "summary": "Saudi Arabia government official Turki Alalshikh makes his first visit to Derby County to revive his attempt to buy the lowly Championship club."
+     "title": "Six sides discover Women's World Cup play-off fate",
+     "published": "2026-12-10T15:43:52+00:00",
+     "summary": "Ghana and South Africa avoid top-ranked side Austria in the draw for the play-offs to decide the final three qualifiers for the 2027 Fifa Women's World Cup in Brazil."
     },
     {
      "ref": "bbc_football#3",
-     "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
-     "published": "2026-12-10T15:08:32+00:00",
-     "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
+     "title": "Alalshikh visits Derby in effort to revive takeover",
+     "published": "2026-12-10T15:19:18+00:00",
+     "summary": "Saudi Arabia government official Turki Alalshikh makes his first visit to Derby County to revive his attempt to buy the lowly Championship club."
     },
     {
      "ref": "bbc_football#4",
@@ -691,63 +691,63 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#15",
-     "title": "Who is close to a yellow-card suspension in Champions League?",
-     "published": "2026-12-10T08:28:00+00:00",
-     "summary": "BBC Sport's Ask Me Anything team explains what the rules are regarding yellow card suspensions in this season's Champions League"
-    },
-    {
-     "ref": "bbc_football#16",
-     "title": "Podcast: Hearts, Harry Kane & a huge European night",
-     "published": "2026-12-10T08:00:00+00:00",
-     "summary": "Can Hearts and Celtic keep their European dreams alive?"
-    },
-    {
-     "ref": "bbc_football#17",
      "title": "Hibs seek SFA clarification over ref calls - gossip",
      "published": "2026-12-10T07:31:14+00:00",
      "summary": "Hibs seek explanations over referee calls in loss to Rangers."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#16",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-10T06:37:53+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#17",
      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
      "published": "2026-12-10T00:19:27+00:00",
      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#18",
      "title": "How Liverpool's comeback kings were dethroned",
      "published": "2026-12-10T00:18:14+00:00",
      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#19",
      "title": "What went wrong for Liverpool late on against Porto?",
      "published": "2026-12-09T23:42:00+00:00",
      "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home to Porto."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#20",
      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
      "published": "2026-12-09T23:17:37+00:00",
      "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#21",
      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
      "published": "2026-12-09T22:40:46+00:00",
      "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more."
     },
     {
-     "ref": "bbc_football#24",
+     "ref": "bbc_football#22",
      "title": "Pepi nets late equaliser as PSV hold Atletico",
      "published": "2026-12-09T22:30:10+00:00",
      "summary": "PSV's Ricardo Pepi scores a late equaliser as they draw 1-1 with Atletico Madrid at the Philips Stadion in the Champions League."
+    },
+    {
+     "ref": "bbc_football#23",
+     "title": "Liverpool stunned as Porto fight back to win at Anfield",
+     "published": "2026-12-09T22:26:09+00:00",
+     "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League."
+    },
+    {
+     "ref": "bbc_football#24",
+     "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+     "published": "2026-12-09T22:21:31+00:00",
+     "summary": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League."
     }
    ]
   },
@@ -781,129 +781,129 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#4",
-     "title": "Messi to Decide Retirement 'Year by Year' After 'Six Very Difficult Months' - 懂球帝",
-     "published": "2026-12-10T10:50:00+00:00",
-     "summary": "Messi to Decide Retirement 'Year by Year' After 'Six Very Difficult Months' 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi admits he struggles to find desire to keep playing at 39 - 懂球帝",
      "published": "2026-12-10T09:04:00+00:00",
      "summary": "Lionel Messi admits he struggles to find desire to keep playing at 39 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#5",
      "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
      "published": "2026-12-10T08:07:13+00:00",
      "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#6",
      "title": "Get ready for Messi vs Mora - Diario AS",
      "published": "2026-12-10T07:31:16+00:00",
      "summary": "Get ready for Messi vs Mora Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#7",
      "title": "Messi weighs football future after difficult six months - سانا",
      "published": "2026-12-10T06:44:17+00:00",
      "summary": "Messi weighs football future after difficult six months سانا"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#8",
      "title": "Lionel Messi Makes Surprise Appearance Amid Early Offseason - Yahoo Sports",
      "published": "2026-12-10T06:06:00+00:00",
      "summary": "Lionel Messi Makes Surprise Appearance Amid Early Offseason Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#9",
      "title": "LA Galaxy (ORACLE) v Inter Miami CF (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T04:54:46+00:00",
      "summary": "LA Galaxy (ORACLE) v Inter Miami CF (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (EMPEROR) v Whitecaps FC (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T04:54:42+00:00",
      "summary": "Inter Miami CF (EMPEROR) v Whitecaps FC (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#11",
      "title": "Thiago Messi nutmeg video in Inter Miami U15 academy goes viral - 懂球帝",
      "published": "2026-12-10T04:33:00+00:00",
      "summary": "Thiago Messi nutmeg video in Inter Miami U15 academy goes viral 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "Whitecaps FC (UNLEASHED) v Inter Miami CF (EMPEROR) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T03:44:23+00:00",
      "summary": "Whitecaps FC (UNLEASHED) v Inter Miami CF (EMPEROR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Thiago Messi, 14, draws praise for dribbling with Inter Miami U15 - 懂球帝",
      "published": "2026-12-10T03:18:00+00:00",
      "summary": "Thiago Messi, 14, draws praise for dribbling with Inter Miami U15 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (EMPEROR) v LA Galaxy (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T03:06:10+00:00",
      "summary": "Inter Miami CF (EMPEROR) v LA Galaxy (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (ODYSSEY) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T02:58:07+00:00",
      "summary": "Inter Miami CF (ODYSSEY) v New York City FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#16",
      "title": "LA Galaxy (GHOST) v Inter Miami CF (ODYSSEY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T02:58:07+00:00",
      "summary": "LA Galaxy (GHOST) v Inter Miami CF (ODYSSEY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
-     "title": "Messi primed to copy Ronaldo as Inter Miami plan White House visit - Pulse Nigeria",
-     "published": "2026-12-10T02:01:24+00:00",
-     "summary": "Messi primed to copy Ronaldo as Inter Miami plan White House visit Pulse Nigeria"
-    },
-    {
-     "ref": "gnews_inter_miami#19",
-     "title": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds - FanDuel Sportsbook",
-     "published": "2026-12-10T01:59:56+00:00",
-     "summary": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#17",
      "title": "Inter Miami CF - DAZN",
      "published": "2026-12-10T01:54:21+00:00",
      "summary": "Inter Miami CF DAZN"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#18",
+     "title": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds - FanDuel Sportsbook",
+     "published": "2026-12-10T01:23:58+00:00",
+     "summary": "Inter Miami CF (ODYSSEY) v LA Galaxy (GHOST) Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_inter_miami#19",
      "title": "New York City FC (NAVY) v Inter Miami CF (ODYSSEY) Odds - FanDuel Sportsbook",
      "published": "2026-12-10T01:23:57+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (ODYSSEY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#20",
      "title": "Barcelona legend Lionel Messi says he uses La Masia lessons ‘now more than ever’ - Yahoo Sports",
      "published": "2026-12-10T00:00:00+00:00",
      "summary": "Barcelona legend Lionel Messi says he uses La Masia lessons ‘now more than ever’ Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (THREAT) v Whitecaps FC (SALAMANDER) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T23:51:24+00:00",
      "summary": "Inter Miami CF (THREAT) v Whitecaps FC (SALAMANDER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#22",
      "title": "LA Galaxy (DECIMATOR) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-09T23:51:23+00:00",
      "summary": "LA Galaxy (DECIMATOR) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Lionel Messi’s Inter Miami learn Leagues Cup 2027 opponents, set for three first-time matchups - World Soccer Talk",
+     "published": "2026-12-09T22:19:42+00:00",
+     "summary": "Lionel Messi’s Inter Miami learn Leagues Cup 2027 opponents, set for three first-time matchups World Soccer Talk"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Inter Miami CF (THREAT) v LA Galaxy (DECIMATOR) Odds - FanDuel Sportsbook",
+     "published": "2026-12-09T22:14:59+00:00",
+     "summary": "Inter Miami CF (THREAT) v LA Galaxy (DECIMATOR) Odds FanDuel Sportsbook"
     }
    ]
   },
@@ -913,75 +913,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers - Yardbarker",
+     "published": "2026-12-10T16:55:40+00:00",
+     "summary": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers Yardbarker"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "Trail Blazers vs. Mavericks - Live Score - December 10, 2026 - FOX Sports",
      "published": "2026-12-10T15:41:20+00:00",
      "summary": "Trail Blazers vs. Mavericks - Live Score - December 10, 2026 FOX Sports"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' - The Jerusalem Post",
      "published": "2026-12-10T15:05:00+00:00",
      "summary": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction - Fadeaway World",
      "published": "2026-12-10T14:59:33+00:00",
      "summary": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Blazers Hit the Road to Face Cooper Flagg and the Mavericks - Sports Illustrated",
      "published": "2026-12-10T14:00:00+00:00",
      "summary": "Blazers Hit the Road to Face Cooper Flagg and the Mavericks Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "December 10, 2026: Dallas vs Portland: Total 3-Pointers Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-10T10:59:49+00:00",
      "summary": "December 10, 2026: Dallas vs Portland: Total 3-Pointers Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks - WLTX",
      "published": "2026-12-10T05:06:00+00:00",
      "summary": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks WLTX"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Wizards continue to find out Blazers were right about Deni Avdija - Rip City Project",
      "published": "2026-12-10T04:06:00+00:00",
      "summary": "Wizards continue to find out Blazers were right about Deni Avdija Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "December 10, 2026: Dallas vs Portland: Double-doubles Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-10T01:46:02+00:00",
      "summary": "December 10, 2026: Dallas vs Portland: Double-doubles Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn - NetsDaily",
      "published": "2026-12-09T19:41:29+00:00",
      "summary": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn NetsDaily"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Improved free-throw shooting is the final piece of Deni Avdija’s superstar puzzle - Rip City Project",
      "published": "2026-12-09T19:32:29+00:00",
      "summary": "Improved free-throw shooting is the final piece of Deni Avdija’s superstar puzzle Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija, Stephon Castle among the NBA’s most improved three-point shooters - NBC Sports",
      "published": "2026-12-09T18:47:13+00:00",
      "summary": "Deni Avdija, Stephon Castle among the NBA’s most improved three-point shooters NBC Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#11",
-     "title": "Blazers podcast names Avdija, Clingan, Camara untouchable in trade talks - 懂球帝",
-     "published": "2026-12-09T04:49:00+00:00",
-     "summary": "Blazers podcast names Avdija, Clingan, Camara untouchable in trade talks 懂球帝"
     },
     {
      "ref": "gnews_israeli_nba#12",

@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution - AP News",
+     "published": "2026-12-10T17:02:00+00:00",
+     "summary": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "Trump officials back off some proposals to overhaul Head Start, but will cut some quality standards - AP News",
      "published": "2026-12-10T16:09:00+00:00",
      "summary": "Trump officials back off some proposals to overhaul Head Start, but will cut some quality standards AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#2",
+     "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces - AP News",
+     "published": "2026-12-10T16:07:00+00:00",
+     "summary": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news - AP News",
      "published": "2026-12-10T16:02:00+00:00",
      "summary": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#4",
      "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference - AP News",
      "published": "2026-12-10T15:57:00+00:00",
      "summary": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference AP News"
     },
     {
-     "ref": "ap_world#3",
-     "title": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution - AP News",
-     "published": "2026-12-10T15:57:00+00:00",
-     "summary": "Judge says Mangione’s federal guilty plea doesn’t block New York murder prosecution AP News"
-    },
-    {
-     "ref": "ap_world#4",
+     "ref": "ap_world#5",
      "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - AP News",
      "published": "2026-12-10T15:53:00+00:00",
      "summary": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#6",
      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy - AP News",
      "published": "2026-12-10T15:48:00+00:00",
      "summary": "Canada will create foreign spy service to gather intelligence on trade and diplomacy AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#7",
+     "title": "2 arrested in NY subway violence that led to death set to appear in family court - AP News",
+     "published": "2026-12-10T15:47:00+00:00",
+     "summary": "2 arrested in NY subway violence that led to death set to appear in family court AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time - AP News",
+     "published": "2026-12-10T15:45:00+00:00",
+     "summary": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time AP News"
+    },
+    {
+     "ref": "ap_world#9",
      "title": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide - AP News",
      "published": "2026-12-10T15:30:00+00:00",
      "summary": "South Korean parliament impeaches Supreme Court chief justice, intensifying political divide AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump - AP News",
-     "published": "2026-12-10T15:30:00+00:00",
-     "summary": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump AP News"
-    },
-    {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi - AP News",
      "published": "2026-12-10T14:56:00+00:00",
      "summary": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems - AP News",
      "published": "2026-12-10T14:55:00+00:00",
      "summary": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu - AP News",
      "published": "2026-12-10T14:45:00+00:00",
      "summary": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year - AP News",
      "published": "2026-12-10T14:42:00+00:00",
      "summary": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - AP News",
      "published": "2026-12-10T14:25:00+00:00",
      "summary": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches - AP News",
      "published": "2026-12-10T14:22:00+00:00",
      "summary": "Maldives president declares state of disaster as Cyclone Kaani approaches AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
+     "title": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges - AP News",
+     "published": "2026-12-10T14:09:50+00:00",
+     "summary": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges AP News"
+    },
+    {
+     "ref": "ap_world#17",
      "title": "EU delays budget talks until January after Spain says it can’t approve a deal - AP News",
      "published": "2026-12-10T14:06:00+00:00",
      "summary": "EU delays budget talks until January after Spain says it can’t approve a deal AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France - AP News",
-     "published": "2026-12-10T14:02:00+00:00",
-     "summary": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France AP News"
+     "ref": "ap_world#18",
+     "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says - AP News",
+     "published": "2026-12-10T14:01:37+00:00",
+     "summary": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#19",
      "title": "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’ - AP News",
      "published": "2026-12-10T13:58:00+00:00",
      "summary": "Pope Leo calls his predecessor’s divisive text on divorce ‘prophetic’ AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#20",
      "title": "US jobless claims tick up to 193,000 but layoffs remain rare - AP News",
      "published": "2026-12-10T13:44:00+00:00",
      "summary": "US jobless claims tick up to 193,000 but layoffs remain rare AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#21",
+     "title": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans - AP News",
+     "published": "2026-12-10T13:30:00+00:00",
+     "summary": "Essence Festival of Culture moves to Atlanta in 2027 after 30 years in New Orleans AP News"
+    },
+    {
+     "ref": "ap_world#22",
      "title": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade - AP News",
      "published": "2026-12-10T13:06:00+00:00",
      "summary": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#23",
      "title": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure - AP News",
      "published": "2026-12-10T12:20:00+00:00",
      "summary": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure AP News"
     },
     {
-     "ref": "ap_world#20",
-     "title": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers - AP News",
-     "published": "2026-12-10T12:00:00+00:00",
-     "summary": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region - AP News",
-     "published": "2026-12-10T11:54:00+00:00",
-     "summary": "How and why fake news sparked deadly unrest in Indonesia’s Papua region AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns - AP News",
-     "published": "2026-12-10T11:46:00+00:00",
-     "summary": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "An injured and aging tiger in India evades hundreds of trackers on sixth day of massive search - AP News",
-     "published": "2026-12-10T11:27:00+00:00",
-     "summary": "An injured and aging tiger in India evades hundreds of trackers on sixth day of massive search AP News"
-    },
-    {
      "ref": "ap_world#24",
-     "title": "North Korea fires ballistic missiles into sea for second straight day - AP News",
-     "published": "2026-12-10T10:42:00+00:00",
-     "summary": "North Korea fires ballistic missiles into sea for second straight day AP News"
+     "title": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers - AP News",
+     "published": "2026-12-10T12:05:23+00:00",
+     "summary": "Singapore’s Changi Airport operator investigating data theft from 1.7 million passengers AP News"
     }
    ]
   },
@@ -174,117 +174,117 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "How much crime is there on the New York City subway?",
+     "published": "2026-12-10T16:46:44+00:00",
+     "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "What can Germany's far-right AfD do with its new power in east?",
      "published": "2026-12-10T16:12:12+00:00",
      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "published": "2026-12-10T16:09:02+00:00",
      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
      "published": "2026-12-10T15:21:37+00:00",
      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
      "published": "2026-12-10T14:49:33+00:00",
      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
      "published": "2026-12-10T13:44:50+00:00",
      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Nigeria demands justice after citizen is shot dead by South African police",
      "published": "2026-12-10T12:14:04+00:00",
      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa"
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
      "published": "2026-12-10T11:25:53+00:00",
      "summary": "The airport is now warning passengers to be on alert for scam calls or emails."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
      "published": "2026-12-10T11:20:41+00:00",
      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
      "published": "2026-12-10T11:18:16+00:00",
      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
      "published": "2026-12-10T10:18:59+00:00",
      "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
      "published": "2026-12-10T10:10:25+00:00",
      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#12",
      "title": "Elephants join search for Indian tiger on the loose for six days",
      "published": "2026-12-10T09:53:36+00:00",
      "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#13",
      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
      "published": "2026-12-10T07:27:46+00:00",
      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#14",
      "title": "Indian state races to fight spread of deadly Nipah virus",
      "published": "2026-12-10T07:08:53+00:00",
      "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#15",
      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
      "published": "2026-12-10T06:07:39+00:00",
      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\"."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#16",
      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
      "published": "2026-12-10T03:04:24+00:00",
      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
      "published": "2026-12-10T00:30:51+00:00",
      "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#18",
      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
      "published": "2026-12-10T00:28:17+00:00",
      "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo."
-    },
-    {
-     "ref": "bbc_world#18",
-     "title": "Militarised and fractured: 20 years of Mexico's drug war",
-     "published": "2026-12-10T00:27:48+00:00",
-     "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue."
     },
     {
      "ref": "bbc_world#19",
@@ -427,7 +427,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "reuters_world#0",
      "title": "Paraguay races to restore services ahead of potential rains - Reuters",
-     "published": "2026-12-10T16:26:41+00:00",
+     "published": "2026-12-10T16:52:10+00:00",
      "summary": "Paraguay races to restore services ahead of potential rains Reuters"
     },
     {
