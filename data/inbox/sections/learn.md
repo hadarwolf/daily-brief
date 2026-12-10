@@ -24,182 +24,177 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2022,
-   "text": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.",
+   "year": 2021,
+   "text": "A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.",
    "context": [
-    "A member of the European Parliament (MEP) is a person who has been elected to serve as a popular representative in the European Parliament."
+    "On the evening of December 10, 2021, the Amazon Logistics DLI4 delivery facility in Edwardsville, Illinois collapsed after being struck by an EF3 tornado, killing 6 workers in the facility and injuring 4. The building was constructed with a storm shelter, but its location was not properly communicated to workers, and workers sheltering in a different part of the building were killed in the collapse."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2017,
-   "text": "Same-sex marriage in Australia became legal as the Marriage Amendment (Definition and Religious Freedoms) Act 2017 came into effect.",
+   "year": 1993,
+   "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released.",
    "context": [
-    "Same-sex marriage has been legal in Australia since 9 December 2017. Legislation permitting same-sex marriage, the Marriage Amendment Act 2017, became law on 8 December 2017 and came into effect the next day. This immediately recognised overseas same-sex marriages. The first same-sex wedding under Australian law was held on 15 December 2017. The passage of the law followed a voluntary postal survey of all Australians, in which 61.6% of respondents supported the legalisation of same-sex marriage. Australia was the second country in Oceania, after New Zealand, and the 23rd in the world to allow same-sex couples to marry nationwide. Prior to legalisation, 22 bills to allow same-sex marriage were introduced to Parliament between September 2004 and May 2017. These failed attempts came after the Howard government amended the Marriage Act 1961 in 2004 to codify the then-exclusively heterosexual common law definition of marriage. The Australian Capital Territory passed a same-sex marriage law in December 2013 that was struck down by the High Court for inconsistency with federal law."
+    "Doom is a 1993 first-person shooter game developed and published by id Software for MS-DOS. It is the first installment in the Doom franchise. The player assumes the role of a space marine, later unofficially referred to as Doomguy, fighting through hordes of undead humans and invading demons. The game begins on the moons of Mars and finishes in hell, with the player traversing each level to find its exit or defeat its final boss. It is an early example of 3D graphics in video games, and has enemies and objects as 2D images, a technique sometimes referred to as 2.5D graphics."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2016,
-   "text": "Park Geun-hye (pictured), the president of South Korea, was impeached, marking the culmination of a political scandal in the country.",
+   "year": 1992,
+   "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
    "context": [
-    "Park Geun-hye is a South Korean politician who served as the 11th President of South Korea from 2013 until her removal from office in 2017. A member of the Grand National, Saenuri and Liberty Korea parties and the eldest daughter of the third president, Park Chung Hee, she was the first woman in the country and in East Asia to be elected as head of state. Park previously served as the acting first lady of South Korea under her father's presidency from 1974 until her father's assassination in 1979."
+    "Sheikh Zayed bin Sultan Al Nahyan was an Emirati politician, philanthropist, and the founding father of the United Arab Emirates. Zayed served as the governor of Eastern Region from 1946 until he became the ruler of Abu Dhabi in 1966, and served as the first president of the United Arab Emirates from its independence on 2 December 1971 until his death in 2004. He is referred in the United Arab Emirates as the Father of the Nation for being the principal driving force behind the unification of the United Arab Emirates."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2008,
-   "text": "Rod Blagojevich, the governor of Illinois, was arrested on corruption charges, including for attempting to sell the U.S. Senate seat being vacated by president-elect Barack Obama.",
+   "year": 1989,
+   "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months later.",
    "context": [
-    "Rod R. Blagojevich, often referred to by his nickname \"Blago\", is an American politician who served as the 40th governor of Illinois from 2003 to 2009. A member of the Democratic Party, Blagojevich previously worked in both the state and federal legislatures. He served as an Illinois state representative from 1993 to 1997, and the U.S. representative from Illinois's 5th district from 1997 to 2003."
+    "Tsakhiagiin Elbegdorj, known internationally as Elbegdorj Tsakhia, is a Mongolian politician and journalist who served as the president of Mongolia from 2009 to 2017. He previously served as prime minister in 1998 and again from 2004 to 2006."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1990,
-   "text": "In Serbia's first multi-party election, Slobodan Milošević won the presidential election and the Socialist Party of Serbia won the majority of seats in the National Assembly.",
+   "year": 1983,
+   "text": "Raúl Alfonsín (pictured) became the first democratically elected president of Argentina to take office after more than seven years of military dictatorship.",
    "context": [
-    "General elections were held in Serbia, a constituent federal unit of SFR Yugoslavia, in December 1990 to elect the president of Serbia and members of the National Assembly. The presidential election and the first round of the parliamentary elections were held on 9 December, with the second round of the parliamentary elections taking place on 23 December. The elections were scheduled after the ratification of a new constitution on 28 September, which was approved by voters in a referendum held in July. These were Serbia's first multi-party elections, and the only parliamentary election to be held using a two-round voting system with single-member constituencies; all future elections used proportional representation."
+    "Raúl Ricardo Alfonsín was an Argentine lawyer and statesman who served as president of Argentina from 10 December 1983 to 8 July 1989. He was the first democratically elected president after the National Reorganization Process. Ideologically, he identified as a radical and a social democrat, serving as the leader of the Radical Civic Union from 1983 to 1991, 1993 to 1995, 1999 to 2001. His political approach was known as \"Alfonsinism\"."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1990,
-   "text": "Lech Wałęsa became the first president of Poland to be elected in a direct presidential election after the collapse of communism across Eastern Europe.",
+   "year": 1970,
+   "text": "Around the northern Thai village of Mae Salong, remnants of Chinese anti-communist forces now fighting on behalf of the Thai government launched a five-year campaign against local communist insurgents.",
    "context": [
-    "Lech Wałęsa is a Polish statesman, anti-communist dissident and Nobel Peace Prize laureate who served as the president of Poland between 1990 and 1995. After winning the 1990 election, Wałęsa became the first democratically elected president of Poland since 1922 and the first-ever Polish president elected by popular vote. An electrician by trade, Wałęsa became the leader of the opposition Solidarity movement and led a successful pro-democratic effort, which in 1989 ended Communist rule in Poland and ushered in the end of the Cold War."
+    "Mae Salong, officially known as Santikhiri, is a village in the Thai highlands on Doi Mae Salong mountain of the Daen Lao Range, in Mae Fa Luang District, Chiang Rai Province, the northernmost province of Thailand. The area has an alpine-like landscape and climate, and is known for its hill tribe villages, tea plantations, and cherry blossoms."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1981,
-   "text": "Mumia Abu-Jamal was arrested for the murder of Philadelphia police officer Daniel Faulkner; his subsequent conviction and death sentence generated controversy in the United States.",
+   "year": 1967,
+   "text": "Soul and blues singer, Otis Redding, along with members of his back-up group, The Bar-Kays, are killed when their helicopter crashes in Lake Monona in Madison, Wisconsin.",
    "context": [
-    "Mumia Abu-Jamal is an American political activist, journalist and author who was convicted of murder and sentenced to death in 1982 for the 1981 murder of Philadelphia police officer Daniel Faulkner. While on death row, he wrote and commented on the criminal justice system in the United States. After numerous appeals, his death sentence was overturned by a federal court. In 2011, the prosecution agreed to a sentence of life imprisonment without parole. He entered the general prison population early the following year."
+    "Otis Ray Redding Jr. was an American singer and songwriter. He is regarded as one of the greatest singers in the history of American popular music and an influential artist in soul music and rhythm and blues. Nicknamed the \"King of Soul\", Redding's style of singing drew inspiration from the gospel music that preceded the genre. His vocal style influenced many other soul artists of the 1960s."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1979,
-   "text": "A World Health Organization commission of scientists certified the global eradication of smallpox, making it the only human infectious disease to date to have been completely eradicated.",
+   "year": 1942,
+   "text": "Edward Raczyński of the Polish government-in-exile issued a note that was the first official report on the Holocaust.",
    "context": [
-    "The World Health Organization (WHO) is a specialized agency of the United Nations (UN) which coordinates responses to international public health issues and emergencies. It is headquartered in Geneva, Switzerland, and has six regional offices and 150 field offices worldwide. Only sovereign states are eligible to join, and it is the largest intergovernmental health organization at the international level."
+    "Count Edward Bernard Raczyński was a Polish diplomat, writer, and politician who served as President of Poland-in-exile."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1969,
-   "text": "U.S. secretary of state William P. Rogers proposed a plan, later called the Rogers Plan, for a ceasefire in the War of Attrition; Egypt's and Jordan's acceptance of the plan over Palestine Liberation Organization objections led to civil war in Jordan in September 1970.",
-   "context": [
-    "William Pierce Rogers was an American politician, diplomat, and attorney. A member of the Republican Party, he served as Attorney General in the administration of Dwight D. Eisenhower and as U.S. Secretary of State in the administration of Richard Nixon."
-   ]
-  },
-  {
-   "ref": "wikipedia#9",
-   "year": 1968,
-   "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse (pictured), hypertext, and the bit-mapped graphical user interface using the computer system NLS.",
-   "context": [
-    "Douglas Carl Engelbart was an American engineer, inventor, and a pioneer in many aspects of computer science. He is best known for his work on founding the field of human–computer interaction, particularly while at his Augmentation Research Center Lab in SRI International, which resulted in creation of the computer mouse, and the development of hypertext, networked computers, and precursors to graphical user interfaces. These were demonstrated at The Mother of All Demos in 1968. Engelbart's law, the observation that the intrinsic rate of human performance is exponential, is named after him."
-   ]
-  },
-  {
-   "ref": "wikipedia#10",
-   "year": 1965,
-   "text": "A large, brilliant fireball was seen by thousands in midwestern North America before landing in Kecksburg, Pennsylvania.",
-   "context": [
-    "The Kecksburg UFO incident occurred on December 9, 1965, at Kecksburg, Pennsylvania, United States, when a fireball was reported by citizens of six U.S. states and Canada over Detroit, Michigan, and Windsor, Ontario. Astronomer John Balafoutas said it was likely to have been a meteor bolide burning up in the atmosphere and descending at a steep angle. NASA released a statement in 2005 reporting that experts had examined fragments from the area and determined they were from a Soviet satellite, but those original records were lost in 1987. NASA responded to court orders and Freedom of Information Act requests to search for the records. The incident gained wide notoriety in popular culture and ufology, with speculation ranging from extraterrestrial craft to debris from the Soviet space probe Kosmos 96, and is often called \"Pennsylvania's Roswell\"."
-   ]
-  },
-  {
-   "ref": "wikipedia#11",
-   "year": 1961,
-   "text": "Tanganyika Territory gained independence from Britain before becoming part of Tanzania three years later.",
-   "context": [
-    "Tanganyika was a colonial territory in East Africa which was administered by the United Kingdom in many forms from 1916 until 1961. It was initially administered under military occupation. From 20 July 1922, it was formalised into a League of Nations mandate under British rule. From 1946, it was administered by the UK as a United Nations trust territory. It bordered British East Africa to the northeast."
-   ]
-  },
-  {
-   "ref": "wikipedia#12",
-   "year": 1960,
-   "text": "Coronation Street, the longest-running television soap opera in the United Kingdom, was first broadcast on ITV.",
-   "context": [
-    "Coronation Street is a British television soap opera created by Granada Television and shown on ITV since 9 December 1960. The programme centres on a cobbled, terraced street in the fictional town of Weatherfield in Greater Manchester. The location was itself based on Salford, the hometown of the show's first screenwriter and creator, Tony Warren."
-   ]
-  },
-  {
-   "ref": "wikipedia#13",
-   "year": 1948,
-   "text": "The United Nations General Assembly adopted the Genocide Convention, which defines genocide in legal terms and obligates its signatories to pursue the enforcement of its prohibition.",
-   "context": [
-    "The United Nations General Assembly is one of the six principal organs of the United Nations (UN), serving as its main deliberative, policymaking, and representative organ. Currently in its 81st session, its powers, composition, functions, and procedures are set out in Chapter IV of the United Nations Charter."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
-   "year": 1940,
-   "text": "Second World War: British and Commonwealth forces began Operation Compass, the first major Allied military operation of the Western Desert campaign.",
+   "year": 1941,
+   "text": "Second World War: The Royal Navy capital ships HMS Prince of Wales and HMS Repulse were sunk by Imperial Japanese Navy torpedo bombers east of Malaya.",
    "context": [
     "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
    ]
   },
   {
-   "ref": "wikipedia#15",
-   "year": 1917,
-   "text": "First World War: Hussein al-Husayni, the Ottoman mayor of Jerusalem, surrendered the city to British forces.",
+   "ref": "wikipedia#9",
+   "year": 1936,
+   "text": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
    "context": [
-    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+    "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year."
+   ]
+  },
+  {
+   "ref": "wikipedia#10",
+   "year": 1932,
+   "text": "The conclusion of the Emu War, after the Australian Government ordered the withdrawal of all Australian forces from the conflict.",
+   "context": [
+    "The Emu War was a nuisance wildlife management operation undertaken by the Australian Army in late 1932."
+   ]
+  },
+  {
+   "ref": "wikipedia#11",
+   "year": 1911,
+   "text": "Calbraith Perry Rodgers completed the first transcontinental flight across the United States.",
+   "context": [
+    "Calbraith Perry Rodgers Jr. was an American aviation pioneer. He made the first transcontinental airplane flight across the U.S. from September 17, 1911, to November 5, 1911, with dozens of stops, both intentional and accidental. The feat made him a national celebrity, but he was killed in a crash a few months later at an exhibition in California."
+   ]
+  },
+  {
+   "ref": "wikipedia#12",
+   "year": 1907,
+   "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial  for animals that had been vivisected.",
+   "context": [
+    "The Brown Dog affair was a political controversy about vivisection that raged in Britain from 1903 until 1910. It involved the infiltration of University of London medical lectures by Swedish feminists, battles between medical students and the police, police protection for the statue of a dog, a libel trial at the Royal Courts of Justice, and the establishment of a Royal Commission to investigate the use of animals in experiments. The affair became a cause célèbre that divided the country."
+   ]
+  },
+  {
+   "ref": "wikipedia#13",
+   "year": 1901,
+   "text": "On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel (pictured), the first Nobel Prizes were awarded in Stockholm.",
+   "context": [
+    "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes. He worked on various important contributions and inventions to science, holding 355 patents during his life."
+   ]
+  },
+  {
+   "ref": "wikipedia#14",
+   "year": 1890,
+   "text": "The New York World Building, the then-tallest building in the United States at a height of 110 meters, was completed in New York City.",
+   "context": [
+    "The New York World Building was a building in the Civic Center of Manhattan in New York City, United States, along Park Row between Frankfort Street and the Brooklyn Bridge. Part of Lower Manhattan's former \"Newspaper Row\", it was designed by George B. Post in the Renaissance Revival style, serving as the headquarters of the New York World after its completion in 1890. The New York World Building was the tallest building in New York City upon completion, becoming the first to overtop Trinity Church, and was by some accounts the world's tallest building at the time of its construction."
+   ]
+  },
+  {
+   "ref": "wikipedia#15",
+   "year": 1884,
+   "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
+   "context": [
+    "Adventures of Huckleberry Finn is a picaresque novel by American author Mark Twain that was first published in the United Kingdom in December 1884 and in the United States in February 1885. It is commonly named among the Great American Novels, and it is among the first in major American literature to be written throughout in vernacular English, characterized by local color regionalism. Being the direct sequel to The Adventures of Tom Sawyer, it is told in the first person by Huckleberry \"Huck\" Finn, the narrator of two other later Twain novels and a friend of Tom Sawyer."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1911,
-   "text": "A mine explosion near Briceville, Tennessee, killed 84 miners despite a well-organized rescue effort led by the United States Bureau of Mines.",
+   "year": 1861,
+   "text": "Militia forces led by Nguyễn Trung Trực, an anti-colonial leader in southern Vietnam, sank the French lorcha L'Esperance.",
    "context": [
-    "The Cross Mountain Mine disaster was a coal mine explosion that occurred on December 9, 1911, near the community of Briceville, Tennessee, in the southeastern United States. In spite of a well-organized rescue effort led by the newly created Bureau of Mines, 84 miners died in the disaster. The cause of the explosion was the ignition of dust and methane gas released by a roof fall. Miners would use open oil lamps to provide a light source down in the mines."
+    "Nguyễn Trung Trực, born Nguyễn Văn Lịch, was a Vietnamese fisherman who organized and led village militia forces which fought against French colonial forces in the Mekong Delta in southern Vietnam in the 1860s. He was active in Tân An and Rạch Giá from the initial French invasion until he was captured and executed."
    ]
   },
   {
    "ref": "wikipedia#17",
-   "year": 1897,
-   "text": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
+   "year": 1848,
+   "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
    "context": [
-    "Marguerite Durand was a French stage actress, journalist, and a leading suffragette. She founded her own newspaper, and ran for election. She is also known for having a pet lion. The Bibliothèque Marguerite Durand was named in her honour for her contributions to the women's suffrage movement in France."
+    "Napoleon III was the first president of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870. He was the first elected president, second emperor, and the last monarch of France. He established the Second French Empire in 1852, which began a period of rapid industrialization and expansion of infrastructure in France and saw the rise of French influence in geopolitics after several decades of instability. As head of state of France for 22 years, he was the longest-reigning French head of state since the end of the Ancien régime."
    ]
   },
   {
    "ref": "wikipedia#18",
-   "year": 1882,
-   "text": "The first edition of the magazine Argosy was published under the title The Golden Argosy as a children's weekly.",
+   "year": 1768,
+   "text": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
    "context": [
-    "Argosy was an American magazine, founded in 1882 as The Golden Argosy, a children's weekly, edited by Frank Munsey and published by E. G. Rideout. Munsey took over as publisher when Rideout went bankrupt in 1883, and after many struggles made the magazine profitable. He shortened the title to The Argosy in 1888 and targeted an audience of men and boys with adventure stories. In 1894 he switched it to a monthly schedule and in 1896 he eliminated all non-fiction and started using cheap pulp paper, making it the first pulp magazine. Circulation had reached half a million by 1907, and remained strong until the 1930s. The name was changed to Argosy All-Story Weekly in 1920 after the magazine merged with All-Story Weekly, another Munsey pulp, and from 1929 it became just Argosy."
+    "The first edition of the Encyclopædia Britannica (1768–1771) was a work of reference published in three volumes in quarto. It was founded by Colin Macfarquhar and Andrew Bell, in Edinburgh, Scotland, and was initially sold unbound in installments over the course of three years. Almost all of the articles were compiled by William Smellie, while Macfarquhar handled printing and Bell the copperplates."
    ]
   },
   {
    "ref": "wikipedia#19",
-   "year": 1822,
-   "text": "In a memoir read to the French Academy of Sciences, Augustin-Jean Fresnel coined the terms linear, circular, and elliptical polarization, and reported a direct refraction experiment verifying his theory that optical rotation is a form of birefringence.",
+   "year": 1684,
+   "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society.",
    "context": [
-    "The French Academy of Sciences is a learned society, founded in 1666 by Louis XIV at the suggestion of Jean-Baptiste Colbert, to encourage and protect the spirit of French scientific research. It was at the forefront of scientific developments in Europe in the 17th and 18th centuries, and is one of the earliest Academies of Sciences."
+    "Edmond Halley was an English astronomer, mathematician and physicist. He was the second astronomer royal in Britain, succeeding John Flamsteed in 1720."
    ]
   },
   {
    "ref": "wikipedia#20",
-   "year": 1775,
-   "text": "American Revolutionary War: After their loss in the Battle of Great Bridge, British authorities were forced to evacuate from the Colony of Virginia.",
+   "year": 1508,
+   "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
    "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
-   ]
-  },
-  {
-   "ref": "wikipedia#21",
-   "year": 1688,
-   "text": "In one of two substantial military actions in England during the Glorious Revolution, forces loyal to William of Orange were decisively victorious at the Battle of Reading.",
-   "context": [
-    "The Glorious Revolution was the deposition of King James II of England in November 1688. He was replaced by his daughter Mary II and her Dutch husband, James's nephew William III of Orange. The two reigned as joint monarchs of England, Scotland, and Ireland until Mary's death in 1694, after which William continued to reign alone. Jacobitism, the political movement that aimed to restore the exiled James or his descendants of the House of Stuart to the throne, persisted into the late 18th century. William's invasion has been described as the last successful invasion of England."
+    "The Papal States, officially the State of the Church, were a conglomeration of territories on the Italian Peninsula under the direct sovereign rule of the pope from 756 to 1870. They were among the major Italian states from the 8th century until the unification of Italy, which took place between 1859 and 1870, culminating in their incorporation into the Kingdom of Italy."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Capex (הוצאת הון)",
+  "Golden handcuffs (אזיקי זהב)",
+  "Paper tiger (נמר של נייר)",
   "Vertical integration (אינטגרציה אנכית)",
   "Paper profits (רווחים על הנייר)",
   "Robbing Peter to pay Paul (לשדוד את פיטר כדי לשלם לפול)",
@@ -286,10 +281,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Drinking the Kool-Aid (לאמץ נרטיב בעיניים עצומות)",
   "Soft landing (נחיתה רכה)",
   "Base effect (אפקט בסיס)",
-  "Kitchen-sinking (לרוקן את כל הבעיות בבת אחת)",
-  "Natural hedge (גידור טבעי)",
-  "Beat-and-raise (רבעון של עקיפת תחזיות והעלאת תחזית)",
-  "Catching a falling knife (לתפוס סכין נופל)"
+  "Kitchen-sinking (לרוקן את כל הבעיות בבת אחת)"
  ]
 }
 </input>

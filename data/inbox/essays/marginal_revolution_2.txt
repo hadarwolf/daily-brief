@@ -1,5 +1,27 @@
-This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT):
+Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field competitive and prices low; doctors hold new antibiotics in reserve, shrinking the market; and finally, the FDA. I’ll focus on the FDA, but read Brian’s piece for the whole story.
 
-We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption of automated assessments in the 2010s. We model screening as a game in which technology choices alter the information environment and firms endogenously set screening policies. The model distinguishes signal-enhancing from signal-eroding technologies, and makes opposing predictions for their impacts on hiring. We test the model using a new panel linking hiring processes and outcomes for nearly 10,000 firms, comprising 12% of US employment. Tracking changes in workers’ resumes over time, we find that AI erodes signal in text. For entry-level roles in occupations with few AI-proof signals, firms defend against signal erosion by hiring more through traditional channels like recruiters and referrals, relying more on experience and credentials, intensifying interviews, and reducing hiring. Conversely, when firms previously adopted automated assessments that enhanced signals, they expanded hiring and improved diversity on some dimensions. Our results offer a unified account of how technology has changed hiring across two eras—including explaining one-fifth of the relative slowdown in entry-level hiring since 2023—and show that technologies can worsen welfare in adversarial settings.
+You can’t ethically give a patient with a serious bacterial infection a placebo, so researchers test new antibiotics against old ones. For years, the FDA let a new drug be inferior to an existing one by 10, 15, or 20 percentage points, depending on the infection. In the early 2000s, however, the agency pushed for a flat 10-point margin. At first glance, this seems reasonable. Why should the FDA approve a drug that is worse than an existing drug? In fact, the new rule led to disaster.
 
-Especially useful and instructive is this thread on the paper, with excellent visuals. So now we have real evidence that AI is harming hiring, and entry level hiring, but it is through matching issues, not by traditional capital-labor substitution. One could do a similar study for fellowships and awards of course, as I feel I experience the same intuitively in my own activities.
+One problem is that tightening the margin, sharply increases the required number of patients—and thus the cost of the clinical trial. Suppose the two antibiotics are actually equally effective. By chance alone, the new drug will still look worse half the time. How much worse depends on the number of observations—the number of patients in the trial. Tightening the margin from 15 points to 10 points—a seemingly small change—requires more than doubling the number of patients. And that’s if the drugs are equally effective. If the new drug is slightly less effective, say 3 percentage points less, you need an even bigger trial. In short, by cutting the margin, the FDA instantly more than doubled clinical trial sizes—dramatically raising the cost of developing a new antibiotic.
+
+What makes this episode especially striking is that David Shlaes and Robert Moellering predicted it in 2002, in a paper ominously titled The United States Food and Drug Administration and the End of Antibiotics. In fact, as Shlaes et al. later reported, by 2013, only four company still ran antibiotic discovery programs down from 20 two decades earlier. To the FDA’s credit, in 2012 Janet Woodcock admitted the stricter trial rules had helped cause the antibiotic crisis and the FDA began to walk back some of the stricter requirements but it take time to rebuild entire programs.
+
+Yet non-inferiority rules have an even deeper flaw than cost. Why require a new drug to be nearly as good as an old one on average?
+
+Suppose we have two antibiotics with these cure rates:
+
+If you test Antibiotic A against Antibiotic B in a general trial, B is worse by 12 percentage points. No clinical trial, however large, will get it past a 10-point non-inferiority test. Yet if doctors have both drugs and match each to the right patient, the cure rate jumps from 80% to 88%.
+
+Thus, as I have argued for years, standard trials push against personalized medicine. Genomics and AI are making personalized medicine more and more the norm.
+
+Even when doctors can’t tell ahead of time which drug a patient needs, a backup is hugely valuable when the first one fails. Think of drugs as a portfolio—just as my work with Kremer argued for Covid vaccines. As with stocks, you don’t care just about the average return; you care about the covariance. I’d much rather have a weaker drug that works when other drugs fail than a stronger drug that fails in the exact same patients.
+
+With antibiotics, this matters even more because bacteria evolve resistance. Today’s inferior drug may be tomorrow’s superior drug. Even an antibiotic we rarely use carries insurance value. A bigger arsenal also helps us slow resistance.
+
+In effect, non-inferiority rules have the FDA asking drug companies to spend hundreds of millions of dollars proving that a new antibiotic works nearly as well as an old one—in the very patients who least need a new antibiotic.
+
+The FDA should ask whether a drug works, not whether it matches an existing one. Give doctors the data on how drugs compare, and let them—backed by ongoing research—figure out how best to use them. The same logic applies to antidepressants, epilepsy drugs, cancer drugs, and many others.
+
+A substitute that is inferior on average can still be a valuable addition on the margin.
+
+Hat tip: Mike Doherty and thanks to ChatGPT and Gemini Neon for discussion.
