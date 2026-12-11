@@ -42,44 +42,6 @@ Building counts by average load from EIA's Commercial Buildings Energy Consumpti
 
 Island counts and candidate host sites from the paper, for a run finishing within two years with H100s and a 1 Gbps link per island. Training-compute scales: GPT-4 per Epoch AI (about 2×10²⁵ FLOP); 10²⁶ FLOP was the reporting threshold in US Executive Order 14110 (2023, since rescinded); Mythos is a public estimate, not a disclosed figure. ↩︎
 
-Interesting! What about off grid electricity usage?
-
-In the paper I treated it as out-of-scope, but having made some informal estimates, I'd sum it up as "possible, but difficult". e.g. the best sites in the USA would probably be at oilfields, where natural gas is often burned off as a byproduct. There are only a few thousand of those, with well-known locations, so it becomes tractable via drones or similar.
-
-If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside, which shows up on satellites. If you don't get rid of the heat, the chips will shut down in self-preservation when the temperature gets over 40C or so. If you wanted to make the tunnels long enough that the chips wouldn't shut down over a 2-year training window, then it would mean excavating around 25 Mtonnes of rock (about the same as the largest drilling project ever); not feasible to pull that off without someone noticing.
-
-But more broadly, more islands -> more co-conspirators -> more leaks... i.e. "three can keep a secret, if two of them are dead". So grid monitoring is a super-cheap part of defense-in-depth.
-
-I might extend the work i've already done on clandestine locations, and do another paper, but wanted to get this one out the door, so I drew a hard line at "grid-side monitoring".
-
-If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside
-
-This would be a heavy constraint so I assume it's mostly irrelevant in practice, but I think if one were really trying to make a Secret Underground Laboratory, it would probably make sense (and be possible) to find a suitable thermal reservoir other than outdoor air—e.g., heat pipes extending underwater into the ocean.
-
-I've actually heard some speculation about building underwater data centers. It's at least sorta plausible, in that e.g. nuclear submarines have plenty of self-contained power, and clearly don't get too hot for the crew. My suspicion is that the site requirements would limit it so much that it would become obvious where to look. But I haven't looked into it enough yet to have a strong opinion.
-
-I remember reading about Microsoft shutting down their underwater data centers experiments (bit dated)
-
-https://www.datacenterdynamics.com/en/news/microsoft-confirms-project-natick-underwater-data-center-is-no-more/
-
-Believe more advancements in robotics, might enable others to pursue this route again.
-
-Yes, I think these are potentially feasible, but haven't dug deeply; thanks for the link!
-
-This is exactly the sort of tech gov assessment I encourage technical-minded folks to work on if they want to help, and now I have a new favorite example outside MIRI to point them at. Great work and thank you!
-
-Thanks! I'm also doing some work on the game-theory, trying to extend the "arms control for AI" analogy by porting over the cold-war inspection work. In my case I was looking for things that required no external budget, since I had no funding. This was just one that tickled my "huh, that seems weird" sense, and the deeper I dug, the more convinced I became that we'd find something.
-
-I encourage other folks to find problems where they have an edge, and have put together a list, based on review of the existing work discussing problems in compute verification; the current version is a draft, but I have something cleaner in the pipeline: https://canaryinstitute.ai/research/open-problems/
-
-Second, most businesses are open during the day and closed at night, so they typically have a load factor (average divided by peak usage) around 0.5, whereas AI training would be running 24/7.
-
-Costs matters, but why does a rogue effort need to run 24/7? If running only in plausible business hours gives enormously more space to hide in, would there not be strong incentive to do that?
-
-Sure, they could do that! But now they effectively posses half as many chips, which counts as a win from my perspective: either training takes twice as long, or the model is half the size. There are other methods that could plausibly pick up more subtle signals (in the claudeslopped appendices), and those can also be evaded at varying levels of cost and effort, but the load-factor is dead-simple, dirt-cheap, and already available (since >85% of installed meters in the USA report at 15-minute frequencies or higher).
-
-Just to reiterate, this isn't "silver bullet that means no covert training is possible", it's more like "very cheap mechanism to limit the space an evader can operate". And broadly, defense-in-depth says to grab your easy wins first; it would be silly to enact more complicated schemes without even bothering to pick up this 100-dollar bill off the sidewalk.
-
 Many of these arguments seem to start by assuming an actor that wants to evade detection while training frontier AIs, but then also assumes this actor will only do things in the US? I don't find this a convincing argument that distributed training is less scary, just that distributed training constrained to the US is less scary.
 
 Of course, there are only 4 such smelters in the USA, and counting everything including chemical companies and refineries, less than 100 sites in the USA that use electricity at that level
@@ -122,9 +84,57 @@ Not really; that's one of the cases I considered, and it's in an appendix.
 
 Car charging ramps up linearly, maxes out at ~half the island, and only runs 6 hours a day.
 
+This is exactly the sort of tech gov assessment I encourage technical-minded folks to work on if they want to help, and now I have a new favorite example outside MIRI to point them at. Great work and thank you!
+
+Thanks! I'm also doing some work on the game-theory, trying to extend the "arms control for AI" analogy by porting over the cold-war inspection work. In my case I was looking for things that required no external budget, since I had no funding. This was just one that tickled my "huh, that seems weird" sense, and the deeper I dug, the more convinced I became that we'd find something.
+
+I encourage other folks to find problems where they have an edge, and have put together a list, based on review of the existing work discussing problems in compute verification; the current version is a draft, but I have something cleaner in the pipeline: https://canaryinstitute.ai/research/open-problems/
+
+Interesting! What about off grid electricity usage?
+
+In the paper I treated it as out-of-scope, but having made some informal estimates, I'd sum it up as "possible, but difficult". e.g. the best sites in the USA would probably be at oilfields, where natural gas is often burned off as a byproduct. There are only a few thousand of those, with well-known locations, so it becomes tractable via drones or similar.
+
+If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside, which shows up on satellites. If you don't get rid of the heat, the chips will shut down in self-preservation when the temperature gets over 40C or so. If you wanted to make the tunnels long enough that the chips wouldn't shut down over a 2-year training window, then it would mean excavating around 25 Mtonnes of rock (about the same as the largest drilling project ever); not feasible to pull that off without someone noticing.
+
+But more broadly, more islands -> more co-conspirators -> more leaks... i.e. "three can keep a secret, if two of them are dead". So grid monitoring is a super-cheap part of defense-in-depth.
+
+I might extend the work i've already done on clandestine locations, and do another paper, but wanted to get this one out the door, so I drew a hard line at "grid-side monitoring".
+
+If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside
+
+This would be a heavy constraint so I assume it's mostly irrelevant in practice, but I think if one were really trying to make a Secret Underground Laboratory, it would probably make sense (and be possible) to find a suitable thermal reservoir other than outdoor air—e.g., heat pipes extending underwater into the ocean.
+
+I've actually heard some speculation about building underwater data centers. It's at least sorta plausible, in that e.g. nuclear submarines have plenty of self-contained power, and clearly don't get too hot for the crew. My suspicion is that the site requirements would limit it so much that it would become obvious where to look. But I haven't looked into it enough yet to have a strong opinion.
+
+I remember reading about Microsoft shutting down their underwater data centers experiments (bit dated)
+
+https://www.datacenterdynamics.com/en/news/microsoft-confirms-project-natick-underwater-data-center-is-no-more/
+
+Believe more advancements in robotics, might enable others to pursue this route again.
+
+Yes, I think these are potentially feasible, but haven't dug deeply; thanks for the link!
+
+Second, most businesses are open during the day and closed at night, so they typically have a load factor (average divided by peak usage) around 0.5, whereas AI training would be running 24/7.
+
+Costs matters, but why does a rogue effort need to run 24/7? If running only in plausible business hours gives enormously more space to hide in, would there not be strong incentive to do that?
+
+Sure, they could do that! But now they effectively posses half as many chips, which counts as a win from my perspective: either training takes twice as long, or the model is half the size. There are other methods that could plausibly pick up more subtle signals (in the claudeslopped appendices), and those can also be evaded at varying levels of cost and effort, but the load-factor is dead-simple, dirt-cheap, and already available (since >85% of installed meters in the USA report at 15-minute frequencies or higher).
+
+Just to reiterate, this isn't "silver bullet that means no covert training is possible", it's more like "very cheap mechanism to limit the space an evader can operate". And broadly, defense-in-depth says to grab your easy wins first; it would be silly to enact more complicated schemes without even bothering to pick up this 100-dollar bill off the sidewalk.
+
 Dan, thanks for the post. I wrote up part of this comment last night but didn’t have time to get it to you. I see some of the points I want to make might be noted by other people, sorry for any redundancy. Overall, I think it is great you are thinking about this very important question. I tried to think of ways this would not work by putting myself in the shoes of a state who was motivated to defect on the treaty. I think you would agree that the crux of the issue is getting China to trust the US is keeping its agreement and vice versa. The main issue I see is that it doesn't focus on state actors. I think you said that this was out of scope but to me this is the critical area of focus. If either state is the defector it makes the situation more complicated and that is what would be needed for an agreement. Would the US give China information of all its meters across the whole county, would China? Would either side trust that data?
 
 Another concern would be a breakout instead of trying to sneakout, a state can stay compliant, prepare for a massive training run, and then withdraw. That points to a policy question more than a technical question but worth considering. It would be great to see a similar research article focused on state actors, global monitoring, and off grid energy.
+
+Depends on your definition of distributed. Microsoft patented harvesting micro amounts of training off ordinary PCs with ordinary gaming GPUs and paying small fees in return recently; Folding@Home is proof of concept that it is possible to get nontrivial amounts of compute from a large enough number of edge devices.
+
+However, this would probably happen in the open, which could be pursued with the law if you write the law correctly. Or if something like this was to be installed surreptitiously, it would look very similar to a cryptocurrency mining botnet and likely be found by Internet security researchers accordingly.
+
+ugh, this is even more accursed than DiLoCo!
+
+Fortunately, one of the current requirements is that the full model weights be held in memory locally (well... almost... but I think the minimum you could get away with would be a single layer of the model).
+
+I think at some point the transmission/exchange overhead becomes high enough that training slows down so much that it becomes infeasible; that's certainly the case for the 16-chip islands when only using a 1 Gbps link.
 
 Great work! In retrospect I didn't sufficiently consider power intake monitoring, so this is a big update toward optimism on catching illiciet distributed training operations.
 
@@ -155,16 +165,6 @@ Given the recent "almost-to-RSI" announcements, I think in 2.5 years we're going
 Curated. This was a nice short practical writeup exploring some potential limits of governing AI compute. I'm not sure if we actually get to "trust the reporting from the smart meters" (one of the assumptions here, as I understand it?), but getting more clarity on what assumptions we need to make seems quite valuable.
 
 I'm continuing to think about the adversarial case, e.g. where we'd like to convince China that we don't have any dark compute, but that's much trickier. It's honestly kinda awesome living in a high-trust society, where we can count on our third-party reporting being reliable!
-
-Depends on your definition of distributed. Microsoft patented harvesting micro amounts of training off ordinary PCs with ordinary gaming GPUs and paying small fees in return recently; Folding@Home is proof of concept that it is possible to get nontrivial amounts of compute from a large enough number of edge devices.
-
-However, this would probably happen in the open, which could be pursued with the law if you write the law correctly. Or if something like this was to be installed surreptitiously, it would look very similar to a cryptocurrency mining botnet and likely be found by Internet security researchers accordingly.
-
-ugh, this is even more accursed than DiLoCo!
-
-Fortunately, one of the current requirements is that the full model weights be held in memory locally (well... almost... but I think the minimum you could get away with would be a single layer of the model).
-
-I think at some point the transmission/exchange overhead becomes high enough that training slows down so much that it becomes infeasible; that's certainly the case for the 16-chip islands when only using a 1 Gbps link.
 
 I did some light research into this for thinking about international agreements, and came away with similar facts but a different takeaway: it looks like it would be quite possible to run a distributed covert training project across multiple industrial sites if you had government endorsement or assistance. This generally made me more scared of distributed training, not less! It would slow down training, probably by 4-8x, but during a pause this is still a major threat.
 

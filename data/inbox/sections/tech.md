@@ -146,87 +146,87 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Stop the STOP CSAM Act",
-     "published": "2026-12-11T15:49:40+00:00",
-     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 528 # Comments: 162"
+     "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+     "published": "2026-12-11T16:36:22+00:00",
+     "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 181 # Comments: 141"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Radius",
-     "published": "2026-12-11T14:57:28+00:00",
-     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 182 # Comments: 130"
+     "title": "Stop the STOP CSAM Act",
+     "published": "2026-12-11T15:49:40+00:00",
+     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 560 # Comments: 181"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "HashiCorp hasn't updated about the breach since 44 hours",
-     "published": "2026-12-11T13:44:03+00:00",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 218 # Comments: 76"
+     "title": "Radius",
+     "published": "2026-12-11T14:57:28+00:00",
+     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 190 # Comments: 139"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-     "published": "2026-12-11T12:28:05+00:00",
-     "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1414 # Comments: 658"
+     "title": "HashiCorp hasn't updated about the breach since 44 hours",
+     "published": "2026-12-11T13:44:03+00:00",
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 247 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Don McLean has died",
-     "published": "2026-12-11T09:42:28+00:00",
-     "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 232 # Comments: 122"
+     "title": "A Statement from Cryptography Researchers",
+     "published": "2026-12-11T13:13:34+00:00",
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 166 # Comments: 33"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "OpenFace – A permanent archive for open-source AI models",
-     "published": "2026-12-11T08:57:01+00:00",
-     "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 573 # Comments: 123"
+     "title": "Don McLean has died",
+     "published": "2026-12-11T09:42:28+00:00",
+     "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 237 # Comments: 125"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Compromising Global Passport, Visa and Immigration Systems",
-     "published": "2026-12-11T08:17:03+00:00",
-     "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 356 # Comments: 129"
+     "title": "OpenFace – A permanent archive for open-source AI models",
+     "published": "2026-12-11T08:57:01+00:00",
+     "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 618 # Comments: 128"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Is your son an open source AI hacker?",
-     "published": "2026-12-11T05:00:21+00:00",
-     "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 958 # Comments: 166"
+     "title": "Compromising Global Passport, Visa and Immigration Systems",
+     "published": "2026-12-11T08:17:03+00:00",
+     "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 371 # Comments: 137"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-     "published": "2026-12-11T01:58:35+00:00",
-     "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 468 # Comments: 263"
+     "title": "Is your son an open source AI hacker?",
+     "published": "2026-12-11T05:00:21+00:00",
+     "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 972 # Comments: 167"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Bring back netbooks please",
-     "published": "2026-12-10T20:48:43+00:00",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 558 # Comments: 523"
+     "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+     "published": "2026-12-11T01:58:35+00:00",
+     "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 479 # Comments: 268"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "GitLab pushes a prompt injection to every instance",
-     "published": "2026-12-10T20:13:06+00:00",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 753 # Comments: 394"
+     "title": "Bring back netbooks please",
+     "published": "2026-12-10T20:48:43+00:00",
+     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 561 # Comments: 531"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Attention really is all you need",
-     "published": "2026-12-10T20:01:47+00:00",
-     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 765 # Comments: 256"
+     "title": "GitLab pushes a prompt injection to every instance",
+     "published": "2026-12-10T20:13:06+00:00",
+     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 758 # Comments: 395"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Evangelion UI",
-     "published": "2026-12-10T18:28:53+00:00",
-     "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 1002 # Comments: 177"
+     "title": "Attention really is all you need",
+     "published": "2026-12-10T20:01:47+00:00",
+     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 781 # Comments: 258"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "DeepSeek weighs $250B IPO, filing by February",
      "published": "2026-12-10T11:40:19+00:00",
-     "summary": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50836838 Points: 368 # Comments: 407"
+     "summary": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50836838 Points: 379 # Comments: 413"
     }
    ]
   },
