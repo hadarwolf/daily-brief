@@ -24,174 +24,113 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2021,
-   "text": "A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers.",
+   "year": 2024,
+   "text": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.",
    "context": [
-    "On the evening of December 10, 2021, the Amazon Logistics DLI4 delivery facility in Edwardsville, Illinois collapsed after being struck by an EF3 tornado, killing 6 workers in the facility and injuring 4. The building was constructed with a storm shelter, but its location was not properly communicated to workers, and workers sheltering in a different part of the building were killed in the collapse."
+    "Sara Sharif, aged 10, was murdered by her father Urfan Sharif and stepmother Beinash Batool on 8 August 2023. Her body was discovered in her family's residence in Woking, Surrey, England, two days later. An autopsy revealed that she had been regularly and severely abused. Urfan and Beinash, and Urfan's brother, Faisal Malik, fled to Pakistan on 9 August. Upon arriving, Urfan called Surrey police and reported Sara's death. After an international manhunt was launched, the three were arrested on 13 September at Gatwick Airport after voluntarily flying back to the UK."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 1993,
-   "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released.",
+   "year": 2008,
+   "text": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
    "context": [
-    "Doom is a 1993 first-person shooter game developed and published by id Software for MS-DOS. It is the first installment in the Doom franchise. The player assumes the role of a space marine, later unofficially referred to as Doomguy, fighting through hordes of undead humans and invading demons. The game begins on the moons of Mars and finishes in hell, with the player traversing each level to find its exit or defeat its final boss. It is an early example of 3D graphics in video games, and has enemies and objects as 2D images, a technique sometimes referred to as 2.5D graphics."
+    "Bernard Lawrence Madoff was an American financier, stock broker, and con artist who was the admitted mastermind of the largest-known Ponzi scheme in history, worth an estimated $65 billion. He was at one time chairman of the Nasdaq stock exchange. Madoff's firm had two basic units: a stock brokerage and an asset management business; the Ponzi scheme was centered in the asset management business."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1992,
-   "text": "Sheikh Zayed bin Sultan Al Nahyan establishes the Marriage Fund in the United Arab Emirates in response to rising wedding prices.",
+   "year": 2006,
+   "text": "Criticized worldwide as a \"meeting of Holocaust deniers\", the International Conference to Review the Global Vision of the Holocaust opened in Tehran.",
    "context": [
-    "Sheikh Zayed bin Sultan Al Nahyan was an Emirati politician, philanthropist, and the founding father of the United Arab Emirates. Zayed served as the governor of Eastern Region from 1946 until he became the ruler of Abu Dhabi in 1966, and served as the first president of the United Arab Emirates from its independence on 2 December 1971 until his death in 2004. He is referred in the United Arab Emirates as the Father of the Nation for being the principal driving force behind the unification of the United Arab Emirates."
+    "Holocaust denial is the negationist and antisemitic fringe claim that Nazi Germany and its collaborators did not commit genocide against European Jews during World War II, ignoring overwhelming historical evidence to the contrary. Deniers assert that the Holocaust is a fabrication or exaggeration, making one or more of the following false claims: that Nazi Germany's \"Final Solution\" was aimed only at deporting Jews from the Third Reich and did not include their extermination; that Nazi authorities did not use extermination camps and gas chambers for the mass murder of Jews; that the actual number of Jews murdered is significantly lower than the accepted figure of approximately six million; and that the Holocaust is a hoax perpetrated by the Allies, Jews, or the Soviet Union."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1989,
-   "text": "At the first open pro-democracy demonstration in Mongolia, journalist Tsakhiagiin Elbegdorj announced the formation of the Mongolian Democratic Union, which would be instrumental in ending communist rule four months later.",
+   "year": 2005,
+   "text": "Demonstrations in Cronulla, a suburb of Sydney, against recent violence towards locals turned into a series of race riots.",
    "context": [
-    "Tsakhiagiin Elbegdorj, known internationally as Elbegdorj Tsakhia, is a Mongolian politician and journalist who served as the president of Mongolia from 2009 to 2017. He previously served as prime minister in 1998 and again from 2004 to 2006."
+    "Cronulla is the southernmost coastal suburb of Sydney, Australia, and sits at the mouth of the Hacking River. It has surf beaches, swimming spots and reef breaks, which attract both tourists and Greater Sydney residents. Located 26 km south of the Sydney central business district, the suburb is in the local government area of the Sutherland Shire."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1983,
-   "text": "Raúl Alfonsín (pictured) became the first democratically elected president of Argentina to take office after more than seven years of military dictatorship.",
+   "year": 1972,
+   "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
    "context": [
-    "Raúl Ricardo Alfonsín was an Argentine lawyer and statesman who served as president of Argentina from 10 December 1983 to 8 July 1989. He was the first democratically elected president after the National Reorganization Process. Ideologically, he identified as a radical and a social democrat, serving as the leader of the Radical Civic Union from 1983 to 1991, 1993 to 1995, 1999 to 2001. His political approach was known as \"Alfonsinism\"."
+    "Apollo 17 was the eleventh and final crewed mission of NASA's Apollo program, the sixth and most recent time humans have set foot on the Moon. Commander Gene Cernan and Lunar Module Pilot Harrison Schmitt walked on the Moon, while Command Module Pilot Ronald Evans orbited above. Schmitt was the only professional geologist to land on the Moon; he was selected in place of Joe Engle, as NASA had been under pressure to send a scientist to the Moon. The mission's heavy emphasis on science meant the inclusion of a number of new experiments, including a biological experiment containing five mice that stayed in orbit with Evans."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1970,
-   "text": "Around the northern Thai village of Mae Salong, remnants of Chinese anti-communist forces now fighting on behalf of the Thai government launched a five-year campaign against local communist insurgents.",
+   "year": 1925,
+   "text": "Pope Pius XI promulgated the encyclical Quas primas, establishing the Feast of Christ the King.",
    "context": [
-    "Mae Salong, officially known as Santikhiri, is a village in the Thai highlands on Doi Mae Salong mountain of the Daen Lao Range, in Mae Fa Luang District, Chiang Rai Province, the northernmost province of Thailand. The area has an alpine-like landscape and climate, and is known for its hill tribe villages, tea plantations, and cherry blossoms."
+    "Pope Pius XI was head of the Catholic Church from 6 February 1922 until his death in February 1939. He was also the first sovereign of Vatican City upon its creation on 11 February 1929."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1967,
-   "text": "Soul and blues singer, Otis Redding, along with members of his back-up group, The Bar-Kays, are killed when their helicopter crashes in Lake Monona in Madison, Wisconsin.",
+   "year": 1920,
+   "text": "Irish War of Independence: Following an Irish Republican Army ambush of an Auxiliary patrol, British forces burned and looted numerous buildings in Cork (aftermath pictured).",
    "context": [
-    "Otis Ray Redding Jr. was an American singer and songwriter. He is regarded as one of the greatest singers in the history of American popular music and an influential artist in soul music and rhythm and blues. Nicknamed the \"King of Soul\", Redding's style of singing drew inspiration from the gospel music that preceded the genre. His vocal style influenced many other soul artists of the 1960s."
+    "The Irish War of Independence, also known as the Anglo-Irish War or the Tan War, was a guerrilla war fought in Ireland from 1919 to 1921 between the Irish Republican Army and British forces: the British Army, along with the quasi-military Royal Irish Constabulary (RIC) and its paramilitary forces the Auxiliaries and Ulster Special Constabulary (USC). It was part of the Irish revolutionary period."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1942,
-   "text": "Edward Raczyński of the Polish government-in-exile issued a note that was the first official report on the Holocaust.",
+   "year": 1907,
+   "text": "The original Parliament House in Wellington, New Zealand, was destroyed by fire (pictured).",
    "context": [
-    "Count Edward Bernard Raczyński was a Polish diplomat, writer, and politician who served as President of Poland-in-exile."
+    "Parliament House on Lambton Quay, Wellington, is the main building of the New Zealand Parliament Buildings. It contains the Parliament's debating chamber, speaker's office, visitors' centre, and committee rooms. It was built between 1914 and 1922, replacing an earlier building that burned down in 1907. Parliament started using the yet to be completed building from 1918. Parliament House was extensively earthquake strengthened and refurbished between 1991 and 1995. It is open for visitors almost every day of the year, and is one of Wellington's major visitor attractions. Parliament House is a Category 1 historic building registered by Heritage New Zealand."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1941,
-   "text": "Second World War: The Royal Navy capital ships HMS Prince of Wales and HMS Repulse were sunk by Imperial Japanese Navy torpedo bombers east of Malaya.",
+   "year": 1899,
+   "text": "Second Boer War: In the Battle of Magersfontein, Boers defeated British forces trying to relieve the Siege of Kimberley.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
+    "The Second Boer War was a conflict fought between 1899 and 1902 between the British Empire and the Boer republics, triggered by the discovery of gold in the Transvaal, specifically the Witwatersrand gold fields, and the ensuing political dispute over the voting rights of British expatriates (Uitlanders)."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1936,
-   "text": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
+   "year": 1886,
+   "text": "The London-based football club Arsenal, then known as Dial Square, played their first match on the Isle of Dogs.",
    "context": [
-    "Edward VIII, later known as the Duke of Windsor, was King of the United Kingdom and the British Dominions, and Emperor of India, from 20 January 1936 until his abdication in December of the same year."
+    "Association football, commonly known as football or soccer, is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1932,
-   "text": "The conclusion of the Emu War, after the Australian Government ordered the withdrawal of all Australian forces from the conflict.",
+   "year": 1789,
+   "text": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
    "context": [
-    "The Emu War was a nuisance wildlife management operation undertaken by the Australian Army in late 1932."
+    "The University of North Carolina at Chapel Hill is a public research university in Chapel Hill, North Carolina, United States. Chartered in 1789, the university began enrolling students in 1795, making it one of the oldest public universities in the United States."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1911,
-   "text": "Calbraith Perry Rodgers completed the first transcontinental flight across the United States.",
+   "year": 1640,
+   "text": "A crowd of 1,500 people presented the Root and Branch petition to the Long Parliament, calling for abolishing the episcopacy of the Church of England.",
    "context": [
-    "Calbraith Perry Rodgers Jr. was an American aviation pioneer. He made the first transcontinental airplane flight across the U.S. from September 17, 1911, to November 5, 1911, with dozens of stops, both intentional and accidental. The feat made him a national celebrity, but he was killed in a crash a few months later at an exhibition in California."
+    "The Root and Branch Petition was a petition presented to the Long Parliament on 11 December 1640. The petition had been signed by 15,000 Londoners and was presented to the English Parliament by a crowd of 1,500. The petition called on Parliament to abolish episcopacy from the 'roots' and in all its 'branches'."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1907,
-   "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial  for animals that had been vivisected.",
+   "year": 861,
+   "text": "The Abbasid caliph al-Mutawakkil was assassinated by his guards, beginning the Anarchy at Samarra.",
    "context": [
-    "The Brown Dog affair was a political controversy about vivisection that raged in Britain from 1903 until 1910. It involved the infiltration of University of London medical lectures by Swedish feminists, battles between medical students and the police, police protection for the statue of a dog, a libel trial at the Royal Courts of Justice, and the establishment of a Royal Commission to investigate the use of animals in experiments. The affair became a cause célèbre that divided the country."
-   ]
-  },
-  {
-   "ref": "wikipedia#13",
-   "year": 1901,
-   "text": "On the fifth anniversary of the death of their founder, Swedish chemist and industrialist Alfred Nobel (pictured), the first Nobel Prizes were awarded in Stockholm.",
-   "context": [
-    "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes. He worked on various important contributions and inventions to science, holding 355 patents during his life."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
-   "year": 1890,
-   "text": "The New York World Building, the then-tallest building in the United States at a height of 110 meters, was completed in New York City.",
-   "context": [
-    "The New York World Building was a building in the Civic Center of Manhattan in New York City, United States, along Park Row between Frankfort Street and the Brooklyn Bridge. Part of Lower Manhattan's former \"Newspaper Row\", it was designed by George B. Post in the Renaissance Revival style, serving as the headquarters of the New York World after its completion in 1890. The New York World Building was the tallest building in New York City upon completion, becoming the first to overtop Trinity Church, and was by some accounts the world's tallest building at the time of its construction."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1884,
-   "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
-   "context": [
-    "Adventures of Huckleberry Finn is a picaresque novel by American author Mark Twain that was first published in the United Kingdom in December 1884 and in the United States in February 1885. It is commonly named among the Great American Novels, and it is among the first in major American literature to be written throughout in vernacular English, characterized by local color regionalism. Being the direct sequel to The Adventures of Tom Sawyer, it is told in the first person by Huckleberry \"Huck\" Finn, the narrator of two other later Twain novels and a friend of Tom Sawyer."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 1861,
-   "text": "Militia forces led by Nguyễn Trung Trực, an anti-colonial leader in southern Vietnam, sank the French lorcha L'Esperance.",
-   "context": [
-    "Nguyễn Trung Trực, born Nguyễn Văn Lịch, was a Vietnamese fisherman who organized and led village militia forces which fought against French colonial forces in the Mekong Delta in southern Vietnam in the 1860s. He was active in Tân An and Rạch Giá from the initial French invasion until he was captured and executed."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1848,
-   "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
-   "context": [
-    "Napoleon III was the first president of France from 1848 to 1852 and then Emperor of the French from 1852 until his deposition in 1870. He was the first elected president, second emperor, and the last monarch of France. He established the Second French Empire in 1852, which began a period of rapid industrialization and expansion of infrastructure in France and saw the rise of French influence in geopolitics after several decades of instability. As head of state of France for 22 years, he was the longest-reigning French head of state since the end of the Ancien régime."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1768,
-   "text": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
-   "context": [
-    "The first edition of the Encyclopædia Britannica (1768–1771) was a work of reference published in three volumes in quarto. It was founded by Colin Macfarquhar and Andrew Bell, in Edinburgh, Scotland, and was initially sold unbound in installments over the course of three years. Almost all of the articles were compiled by William Smellie, while Macfarquhar handled printing and Bell the copperplates."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1684,
-   "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society.",
-   "context": [
-    "Edmond Halley was an English astronomer, mathematician and physicist. He was the second astronomer royal in Britain, succeeding John Flamsteed in 1720."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 1508,
-   "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
-   "context": [
-    "The Papal States, officially the State of the Church, were a conglomeration of territories on the Italian Peninsula under the direct sovereign rule of the pope from 756 to 1870. They were among the major Italian states from the 8th century until the unification of Italy, which took place between 1859 and 1870, culminating in their incorporation into the Kingdom of Italy."
+    "The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty. The dynasty was descended from Muhammad's uncle, Abbas ibn Abd al-Muttalib, after whom it is named. The Abbasids rose to power in 750, when the Abbasid revolution overthrew the preceding Umayyad Caliphate. They ruled as caliphs from their base in Iraq until 1258, with Baghdad as their capital for most of their history."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Clawback (החזר כספים בדיעבד)",
+  "Table stakes (תנאי סף בסיסיים)",
+  "Catching a falling knife (לתפוס סכין מתהפכת)",
   "Capex (הוצאת הון)",
   "Golden handcuffs (אזיקי זהב)",
   "Paper tiger (נמר של נייר)",
@@ -278,10 +217,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "When the music stops (כשהמוזיקה נפסקת)",
   "Vesting cliff (צוק הבשלה)",
   "Mark-to-market (הערכה לפי שווי שוק)",
-  "Drinking the Kool-Aid (לאמץ נרטיב בעיניים עצומות)",
-  "Soft landing (נחיתה רכה)",
-  "Base effect (אפקט בסיס)",
-  "Kitchen-sinking (לרוקן את כל הבעיות בבת אחת)"
+  "Drinking the Kool-Aid (לאמץ נרטיב בעיניים עצומות)"
  ]
 }
 </input>

@@ -1,0 +1,165 @@
+Existing power-grid infrastructure can tell us what we need to know
+
+Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how AI is used, so we could pace the frontier, or even pause it. Each server rack keeps part of the model in memory [1] , and gets a chunk of the data to process. After each batch of data, every rack sends its model updates to the other racks, and the One Big Model gets updated. This happens every batch. This actually produces a characteristic pulsing of the data center's power consumption, because all of the racks grind through a big pile of data, then stop calculating while the gradients get exchanged, and then start anew with the slightly-freshened model. [2]
+
+But some accursèd soul thought, "what if instead of having 16,000 chips in a single datacenter, we instead put 4,000 chips in each of 4 datacenters?". Briefly, developers split everything up into "islands", i.e. mini-datacenters, each of which would train on a separate version of the model and do those step-by-step updates internally. And then every hundred or so steps [3] , the models from each island are blended together, to bring them all back into sync.
+
+The disadvantage here is that because the models diverge, you lose a little bit of progress when you reconcile them. The advantage, as near as I can figure, is that by splitting them up you make it like 20x harder to spot datacenters via satellite... but maybe I'm just paranoid? We can reliably see datacenters that burn over 10 MW of power, which is around 8,000 homes worth of electricity: we have to get electricity in, and all of that heat has come back out, and it becomes pretty easy to spot with thermal cameras. But at sizes below that, it's much less reliable. This has led some folks to be very concerned about how distributed training might undermine attempts at compute governance in an AI Pause scenario.
+
+But heat is just the measurement of the energy which came out; what if we instead could measure the energy that went in? As a former experimental physicist, I can assure you that we are really, REALLY good at measuring electrical signals! So if we could check the energy inputs on the power grid directly, how small of an island could we hope to spot? I decided to consider the case of 1000 islands each composed of a mere 16 chips, making me more accursèd than the folks who came up with DiLoCo [4] . I also explored up to islands of 2048 chips, just to cover all the bases; the work has just gone up as a preprint on arxiv.
+
+A 16-chip island (about 26 kW at the meter) is half or more of a home's service transformer, about 1-5% of one phase of a typical feeder depending on time of day, about 10⁻³ of a 115 kV line, and under 10⁻⁴ only at 345 kV and above. [5]
+
+The most surprising thing is that AI uses quite a lot of power! [6] After accounting for cooling and overhead, a 16-chip island would be actively burning around 25 kW of power, about the same as 20 American households. This means running one inside a house would build up heat quickly: the homeowner would need to install a second air-conditioner to keep it under control, and they'd probably still have snow melting off the roof. So we can largely rule out residential locations.
+
+There aren't a lot of commercial locations that would work either, because of two simple points. First, not many businesses average > 25 kW, less than 1 million in the USA. Second, most businesses are open during the day and closed at night, so they typically have a load factor (average divided by peak usage) around 0.5, whereas AI training would be running 24/7. Those two points cut it down to only a few thousand locations in the USA that might plausibly hold a training island.
+
+US commercial buildings by average electric load. Of the roughly 943,000 that average more than 25 kW, at most a few thousand run flat enough around the clock (load factor above 0.9) to look like a training island. [7]
+
+The next obvious question is then: why not try to cloak the training datacenter, by putting it on the premises of a host which burns enough power to mask it? That's technically possible, e.g. at an aluminum smelter. Of course, there are only 4 such smelters in the USA, and counting everything including chemical companies and refineries, less than 100 sites in the USA that use electricity at that level. These are mostly in regulated industries, so datacenter construction is likely to be noticed. Also, a datacenter hosting 20k chips needs at least 5,000 square meters of building and cooling, which is pretty obvious via satellite.
+
+The more an evader tries to split up the compute, then the harder each individual island is to spot, but there are many more of them. All told, under a treaty regime where compute was restricted, it would be pretty easy to identify dark compute in a domestic scenario where we trust the reporting from the smart meters. Even for a well-below-frontier model, and without any other supplementary data, this would only require tens of thousands of annual inspections in order to catch at least one of the covert islands with 95% probability. For comparison, OSHA does around 30k inspections per year [8] , so this is definitely tractable.
+
+Random inspections a year needed to catch a covert training run within two years, by island size. Smaller runs need fewer islands, so they are harder to find. The dotted line is the worst case scenario in which small islands might be hiding at very large hosts. [9]
+
+Ultimately it comes down to physics: an evader can split the chips up as much as they like, but running those calculations has to get the energy from somewhere. So the more accursèd you get, the more meters you'll light up.
+
+This is why it's convenient to do the training in one big datacenter: you can split the model up across the VRAM, but each rack can access the memory from any other rack as needed ↩︎
+
+Meta reported "instant fluctuations of power consumption across the data center on the order of tens of megawatts" while training Llama 3 (Llama 3 paper, §3.3.4). NVIDIA puts the swings at "tens or hundreds of megawatts" at scale, repeating anywhere from about once a second to once every tens of seconds (NVIDIA 2025). That rhythm is distinctive enough to tell training apart from inference in a facility's power data: on simulated traces, Kimpson and colleagues catch at least 96% of undisguised training runs at a 1% false-alarm rate (Kimpson, Baker & Graham 2026). ↩︎
+
+The original DiLoCo paper used 500 steps between syncs, and found "very mild" degradation up to 1,000 (Douillard et al. 2023). INTELLECT-1 and Streaming DiLoCo both used 100 (INTELLECT-1, Streaming DiLoCo). ↩︎
+
+And less flippantly, this is the largest amount of compute that would be permitted under the MIRI treaty proposal without triggering KYC requirements ↩︎
+
+Grid photos from Wikimedia Commons, downscaled and cropped: transmission line, Stefan Andrej Shambora (CC BY 2.0); transmission substation, Christian David (CC BY-SA 4.0); distribution substation and feeder, Tonyglen14 (CC BY 2.0); pad-mounted transformer, Tessa Bury (CC BY 4.0); pole-mounted transformer, Kkiefuik (CC BY-SA 4.0). The combined figure is CC BY-SA 4.0. The island's share at each level is from the paper; feeder sizes are from Portland General Electric's published feeder peak loads (559 feeders, median peak 6.5 MVA). ↩︎
+
+But that energy usage is amortized over billions of prompts, so don't feel bad about using it; if you really want an offset, heat your coffee for 1 second less in the microwave. A short chatbot prompt uses roughly 0.3 Wh (Epoch AI), almost exactly the same. ↩︎
+
+Building counts by average load from EIA's Commercial Buildings Energy Consumption Survey 2018 public-use microdata. Load factors from the Building Data Genome Project 2 (measured meters; 0.8% of buildings averaging over 50 kW are flat) and NREL's ComStock (nationally representative model; about 0.002%). Details in the paper. ↩︎
+
+30,273 federal OSHA inspections in FY2025 (OSHA). ↩︎
+
+Island counts and candidate host sites from the paper, for a run finishing within two years with H100s and a 1 Gbps link per island. Training-compute scales: GPT-4 per Epoch AI (about 2×10²⁵ FLOP); 10²⁶ FLOP was the reporting threshold in US Executive Order 14110 (2023, since rescinded); Mythos is a public estimate, not a disclosed figure. ↩︎
+
+Interesting! What about off grid electricity usage?
+
+In the paper I treated it as out-of-scope, but having made some informal estimates, I'd sum it up as "possible, but difficult". e.g. the best sites in the USA would probably be at oilfields, where natural gas is often burned off as a byproduct. There are only a few thousand of those, with well-known locations, so it becomes tractable via drones or similar.
+
+If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside, which shows up on satellites. If you don't get rid of the heat, the chips will shut down in self-preservation when the temperature gets over 40C or so. If you wanted to make the tunnels long enough that the chips wouldn't shut down over a 2-year training window, then it would mean excavating around 25 Mtonnes of rock (about the same as the largest drilling project ever); not feasible to pull that off without someone noticing.
+
+But more broadly, more islands -> more co-conspirators -> more leaks... i.e. "three can keep a secret, if two of them are dead". So grid monitoring is a super-cheap part of defense-in-depth.
+
+I might extend the work i've already done on clandestine locations, and do another paper, but wanted to get this one out the door, so I drew a hard line at "grid-side monitoring".
+
+If you wanted to try to have a Secret Underground Laboratory, you'd still need to leave heat exchangers outside
+
+This would be a heavy constraint so I assume it's mostly irrelevant in practice, but I think if one were really trying to make a Secret Underground Laboratory, it would probably make sense (and be possible) to find a suitable thermal reservoir other than outdoor air—e.g., heat pipes extending underwater into the ocean.
+
+I've actually heard some speculation about building underwater data centers. It's at least sorta plausible, in that e.g. nuclear submarines have plenty of self-contained power, and clearly don't get too hot for the crew. My suspicion is that the site requirements would limit it so much that it would become obvious where to look. But I haven't looked into it enough yet to have a strong opinion.
+
+I remember reading about Microsoft shutting down their underwater data centers experiments (bit dated)
+
+https://www.datacenterdynamics.com/en/news/microsoft-confirms-project-natick-underwater-data-center-is-no-more/
+
+Believe more advancements in robotics, might enable others to pursue this route again.
+
+Yes, I think these are potentially feasible, but haven't dug deeply; thanks for the link!
+
+Many of these arguments seem to start by assuming an actor that wants to evade detection while training frontier AIs, but then also assumes this actor will only do things in the US? I don't find this a convincing argument that distributed training is less scary, just that distributed training constrained to the US is less scary.
+
+Of course, there are only 4 such smelters in the USA, and counting everything including chemical companies and refineries, less than 100 sites in the USA that use electricity at that level
+
+I don't see a good reason for not considering smelters around the globe (especially but not exclusively those in China) besides it being a lot easier to get information about the US?
+
+First, not many businesses average > 25 kW, less than 1 million in the USA
+
+For similar reasons, it's unclear to me why we shouldn't consider global business energy usage?
+
+Maybe the reason is "this post is only concerned with US distributed training runs". But then I'm worried that we're assuming a lot of the risk from distributed training runs comes from the US, and not from the rest of the globe? (e.g. a distributed training run could be globally distributed, with some or no training facilities in the US)
+
+OSHA does around 30k inspections per year[8]
+
+Not to belabour the point, but this again assumes everything is nicely contained within the US and ignores problems about international cooperation. I expect doing inspections of sites in China and other GPU-powers to be trickier than is described here.
+
+For example, the IAEA did 3k evaluations in 2025 across 179 countries and 1400 different sites. Naively, this implies one inspection every 6 months. Modern training runs are certainly less than 6 months, although these probably aren't distributed in the same way, I expect distributed training runs to be slower so maybe one inspection every 6 months is sufficient to catch at least one training site.
+
+Thanks for reading and commenting, this helps me think about which kinds of things to explain directly in the future!
+
+I agree that frontier training runs today only take a few months; in the full paper I specify that we're assuming a compute-treaty regime, in which case the target time window for a run is 2 years (see my other comment about Savelli). Some earlier work dismissed the possibility of grid detection out of hand, e.g. Koopmanschap & Barten said:
+
+"At 100 H100-equivalents the facility draws approximately 100 kW continuously. … A 100 kW continuous load fits within the existing population of mid-size commercial customers with refrigeration, telecom, or 24/7 operations, of which the United States has millions (U.S. Energy Information Administration 2022b). There is no externally distinguishing power signature at this scale."
+
+The first clause of those 3 is correct; the second clause is technically correct: there do exist commercial buildings with an average load of 100+ kW. But that led them to the third clause, which is false. This mistaken assertion led later folks (e.g. Rahman 2026) to think it wasn't worth investigating. But it smelled funny, so I started digging, and I think this points at it being a worthwhile area for future investigation!
+
+I agree, dear Glaucon, that the post and paper don't discuss the scenario outside the USA.
+
+Actually I wasn't misled by previous work, I just didn't think about it hard enough to realize it was more feasible than I initially thought.
+
+oh man, I feel that. I spent weeks bumbling around with far-too-clever solutions (e.g. the 30 pages of claudeslop appendices), but as I learned more I was able to get it simpler and simpler, until it's just 2 graphs and a single paragraph of explanation.
+
+I could have done that 5 minutes! (if only I'd known what I was looking for!)
+
+(but also, if we don't get a treaty soon, the overall progress will make this harder for small islands again)
+
+Electric car charging can consume around 10kW and can easily mask small datacenter.
+
+Not really; that's one of the cases I considered, and it's in an appendix.
+
+Car charging ramps up linearly, maxes out at ~half the island, and only runs 6 hours a day.
+
+This is exactly the sort of tech gov assessment I encourage technical-minded folks to work on if they want to help, and now I have a new favorite example outside MIRI to point them at. Great work and thank you!
+
+Thanks! I'm also doing some work on the game-theory, trying to extend the "arms control for AI" analogy by porting over the cold-war inspection work. In my case I was looking for things that required no external budget, since I had no funding. This was just one that tickled my "huh, that seems weird" sense, and the deeper I dug, the more convinced I became that we'd find something.
+
+I encourage other folks to find problems where they have an edge, and have put together a list, based on review of the existing work discussing problems in compute verification; the current version is a draft, but I have something cleaner in the pipeline: https://canaryinstitute.ai/research/open-problems/
+
+Dan, thanks for the post. I wrote up part of this comment last night but didn’t have time to get it to you. I see some of the points I want to make might be noted by other people, sorry for any redundancy. Overall, I think it is great you are thinking about this very important question. I tried to think of ways this would not work by putting myself in the shoes of a state who was motivated to defect on the treaty. I think you would agree that the crux of the issue is getting China to trust the US is keeping its agreement and vice versa. The main issue I see is that it doesn't focus on state actors. I think you said that this was out of scope but to me this is the critical area of focus. If either state is the defector it makes the situation more complicated and that is what would be needed for an agreement. Would the US give China information of all its meters across the whole county, would China? Would either side trust that data?
+
+Another concern would be a breakout instead of trying to sneakout, a state can stay compliant, prepare for a massive training run, and then withdraw. That points to a policy question more than a technical question but worth considering. It would be great to see a similar research article focused on state actors, global monitoring, and off grid energy.
+
+Great work! In retrospect I didn't sufficiently consider power intake monitoring, so this is a big update toward optimism on catching illiciet distributed training operations.
+
+Thanks, and thanks for the feedback on the draft! I'm also much more optimistic about finding domestic dark compute, and I'm slightly more optimistic about being able to use this in a "great-powers covert-adversary treaty" scenario. Most of these things can be overcome with enough money and energy, but it really limits what can be done by small rogue groups.
+
+Reminds me of this old paper: https://scienceandglobalsecurity.org/archive/2007/05/estimation_of_the_electromagne.html Perhaps there've been developments in this field since, for example in the context of Iranian nuclear program, but I haven't followed them
+
+Also, false positive and false negative rates would be important for such a methodology, and those probably need actual experimentation
+
+huh, interesting method! I spent a fair amount of time poking at other ways to look for things (e.g. harmonic analysis to pick up the training pulse), but ultimately the simplest story is pretty straightforward. More esoteric techniques can give you a lower false-positive rate against a naive opponent, but might make it harder to detect things against a determined opponent willing to install batteries or other smoothing devices. The average-and-peak load method, in contrast, is pretty robust: in order to fool it, you'd have to turn off your chips half the time, which pretty much halves your progress!
+
+As part of the paper, I did some simulations by combining real data on chip-training (taken by NREL) with regional grid data taken from the Caltech campus. In general, a 16-chip island of 25 kW shows up sometimes without any fancy methods; a 50-kW signal is pretty far above the noise floor.
+
+My focus here was primarily on what's possible physically, as opposed to legally, but I also thought about the legal ramifications. Since businesses have a much lower threshold for 4th amendment protections, it's possible to e.g. get administrative warrants to just filter for these kinds of things at a blanket level, and then once you have an idea of where to take a closer look, could probably use other methods to firm up the analysis.
+
+It's certainly not sufficient on its own, but it's an extremely cheap and effective method of winnowing out some chafe; especially since 85+% of businesses already have smart meters installed today.
+
+What about ~Moore's law and algorithmic progress? They are both exponentials. Gonna catch up fast. How many years before a single GPU---nah let's give a power threshold: let's say 1 kW---is sufficient to create a dangerous AI?
+
+So the target is normally a two-year window for a training run to be completed (see Sevilla et al. 2022, Epoch's "The longest training run": T = 1/(g_H + g_S + g_I)).
+
+And whenever an evader starts a run, they have locked in today's algorithmic progress (since future calculations won't be able to take advantage of tomorrow's architecture improvements). Improvement is 4x/year right now, split roughly between algorithms, hardware, and data. The expectation is that in a treaty regime, progress on all of those will slow dramatically (which is why the training window becomes 2 years instead of the 2 months used today)
+
+So for islands of 1 kW to become dangerous, it will take ~2.5 years until they can start that run, and then another 2 years to complete it.
+
+Given the recent "almost-to-RSI" announcements, I think in 2.5 years we're going to have a treaty, or we will have already lost control (albeit possibly ignorant of the fact).
+
+Curated. This was a nice short practical writeup exploring some potential limits of governing AI compute. I'm not sure if we actually get to "trust the reporting from the smart meters" (one of the assumptions here, as I understand it?), but getting more clarity on what assumptions we need to make seems quite valuable.
+
+Second, most businesses are open during the day and closed at night, so they typically have a load factor (average divided by peak usage) around 0.5, whereas AI training would be running 24/7.
+
+Costs matters, but why does a rogue effort need to run 24/7? If running only in plausible business hours gives enormously more space to hide in, would there not be strong incentive to do that?
+
+Sure, they could do that! But now they effectively posses half as many chips, which counts as a win from my perspective: either training takes twice as long, or the model is half the size. There are other methods that could plausibly pick up more subtle signals (in the claudeslopped appendices), and those can also be evaded at varying levels of cost and effort, but the load-factor is dead-simple, dirt-cheap, and already available (since >85% of installed meters in the USA report at 15-minute frequencies or higher).
+
+Just to reiterate, this isn't "silver bullet that means no covert training is possible", it's more like "very cheap mechanism to limit the space an evader can operate". And broadly, defense-in-depth says to grab your easy wins first; it would be silly to enact more complicated schemes without even bothering to pick up this 100-dollar bill off the sidewalk.
+
+Depends on your definition of distributed. Microsoft patented harvesting micro amounts of training off ordinary PCs with ordinary gaming GPUs and paying small fees in return recently; Folding@Home is proof of concept that it is possible to get nontrivial amounts of compute from a large enough number of edge devices.
+
+However, this would probably happen in the open, which could be pursued with the law if you write the law correctly. Or if something like this was to be installed surreptitiously, it would look very similar to a cryptocurrency mining botnet and likely be found by Internet security researchers accordingly.
+
+ugh, this is even more accursed than DiLoCo!
+
+Fortunately, one of the current requirements is that the full model weights be held in memory locally (well... almost... but I think the minimum you could get away with would be a single layer of the model).
+
+I think at some point the transmission/exchange overhead becomes high enough that training slows down so much that it becomes infeasible; that's certainly the case for the 16-chip islands when only using a 1 Gbps link.
