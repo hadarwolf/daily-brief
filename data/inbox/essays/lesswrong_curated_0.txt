@@ -140,6 +140,10 @@ Great work! In retrospect I didn't sufficiently consider power intake monitoring
 
 Thanks, and thanks for the feedback on the draft! I'm also much more optimistic about finding domestic dark compute, and I'm slightly more optimistic about being able to use this in a "great-powers covert-adversary treaty" scenario. Most of these things can be overcome with enough money and energy, but it really limits what can be done by small rogue groups.
 
+Curated. This was a nice short practical writeup exploring some potential limits of governing AI compute. I'm not sure if we actually get to "trust the reporting from the smart meters" (one of the assumptions here, as I understand it?), but getting more clarity on what assumptions we need to make seems quite valuable.
+
+I'm continuing to think about the adversarial case, e.g. where we'd like to convince China that we don't have any dark compute, but that's much trickier. It's honestly kinda awesome living in a high-trust society, where we can count on our third-party reporting being reliable!
+
 Reminds me of this old paper: https://scienceandglobalsecurity.org/archive/2007/05/estimation_of_the_electromagne.html Perhaps there've been developments in this field since, for example in the context of Iranian nuclear program, but I haven't followed them
 
 Also, false positive and false negative rates would be important for such a methodology, and those probably need actual experimentation
@@ -161,10 +165,6 @@ And whenever an evader starts a run, they have locked in today's algorithmic pro
 So for islands of 1 kW to become dangerous, it will take ~2.5 years until they can start that run, and then another 2 years to complete it.
 
 Given the recent "almost-to-RSI" announcements, I think in 2.5 years we're going to have a treaty, or we will have already lost control (albeit possibly ignorant of the fact).
-
-Curated. This was a nice short practical writeup exploring some potential limits of governing AI compute. I'm not sure if we actually get to "trust the reporting from the smart meters" (one of the assumptions here, as I understand it?), but getting more clarity on what assumptions we need to make seems quite valuable.
-
-I'm continuing to think about the adversarial case, e.g. where we'd like to convince China that we don't have any dark compute, but that's much trickier. It's honestly kinda awesome living in a high-trust society, where we can count on our third-party reporting being reliable!
 
 I did some light research into this for thinking about international agreements, and came away with similar facts but a different takeaway: it looks like it would be quite possible to run a distributed covert training project across multiple industrial sites if you had government endorsement or assistance. This generally made me more scared of distributed training, not less! It would slow down training, probably by 4-8x, but during a pause this is still a major threat.
 

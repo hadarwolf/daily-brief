@@ -28,18 +28,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-11T19:45:00Z",
-     "home": "Udinese",
-     "away": "Frosinone",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-11T19:45:00Z",
      "home": "Auxerre",
      "away": "Toulouse",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-11T19:45:00Z",
+     "home": "Udinese",
+     "away": "Frosinone",
      "status": "TIMED",
      "score": null
     },
@@ -529,9 +529,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
-     "title": "England drawn with Colombia for 2027 Women's World Cup",
-     "published": "2026-12-11T17:44:45+00:00",
-     "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+     "published": "2026-12-11T19:10:01+00:00",
+     "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\"."
     },
     {
      "ref": "bbc_football#1",
@@ -541,33 +541,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#2",
+     "title": "England drawn with Colombia for 2027 Women's World Cup",
+     "published": "2026-12-11T17:44:45+00:00",
+     "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+    },
+    {
+     "ref": "bbc_football#3",
      "title": "Clubs reminded kicking spare balls will be punished",
      "published": "2026-12-11T17:42:04+00:00",
      "summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Rosenior, a Paris derby and the Ligue 1 title race",
      "published": "2026-12-11T16:57:15+00:00",
      "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Man Utd in 'a race to believe' - Pochettino",
      "published": "2026-12-11T16:19:28+00:00",
      "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Football Daily",
      "published": "2026-12-11T16:10:00+00:00",
      "summary": "John Murray, Ian Dennis and Ali Bruce-Ball chat commentator life and Premier League."
-    },
-    {
-     "ref": "bbc_football#6",
-     "title": "Hibs & Rangers investigated over pyro incidents",
-     "published": "2026-12-11T16:02:01+00:00",
-     "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters."
     },
     {
      "ref": "bbc_football#7",
@@ -577,15 +577,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#8",
-     "title": "Coventry to file report over Man Utd delay",
-     "published": "2026-12-11T15:59:58+00:00",
-     "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United."
+     "title": "Hibs & Rangers investigated over pyro incidents",
+     "published": "2026-12-11T16:02:01+00:00",
+     "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters."
     },
     {
      "ref": "bbc_football#9",
-     "title": "Gray guards against 'knee-jerk' January decisions",
-     "published": "2026-12-11T15:47:41+00:00",
-     "summary": "David Gray vows not to make any \"kneejerk\" signings in January as he looks to steer Kilmarnock away from relegation trouble."
+     "title": "Coventry to file report over Man Utd delay",
+     "published": "2026-12-11T15:59:58+00:00",
+     "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United."
     },
     {
      "ref": "bbc_football#10",
@@ -595,9 +595,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#11",
-     "title": "Hibs can 'write history' in final, says Reedijk",
-     "published": "2026-12-11T14:58:46+00:00",
-     "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk."
+     "title": "Gray guards against 'knee-jerk' January decisions",
+     "published": "2026-12-11T15:47:41+00:00",
+     "summary": "David Gray vows not to make any \"kneejerk\" signings in January as he looks to steer Kilmarnock away from relegation trouble."
     },
     {
      "ref": "bbc_football#12",
@@ -607,45 +607,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#13",
+     "title": "Hibs can 'write history' in final, says Reedijk",
+     "published": "2026-12-11T14:58:46+00:00",
+     "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk."
+    },
+    {
+     "ref": "bbc_football#14",
      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
      "published": "2026-12-11T14:42:38+00:00",
      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Middlesbrough's Lankshear set to miss festive period",
      "published": "2026-12-11T13:53:22+00:00",
      "summary": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Libya bids to host Afcon in 2031 or 2033",
      "published": "2026-12-11T13:44:45+00:00",
      "summary": "Libya submits a bid to host the Africa Cup of Nations (Afcon) in 2031 or 2033 despite the country being run by two rival governments."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "EFL preview: Smiles and frowns among ups and downs",
      "published": "2026-12-11T13:43:47+00:00",
      "summary": "BBC Sport highlights five matches to look out for in Saturday's EFL action"
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Aberdeen & council may sign new stadium deal - gossip",
      "published": "2026-12-11T13:26:42+00:00",
      "summary": "Latest on Aberdeen stadium move and coaching departure from Kilmarnock."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Resurgent Wirtz named Premier League player of month",
      "published": "2026-12-11T12:46:58+00:00",
      "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form."
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "Fulham lose King and Sessegnon for several weeks",
-     "published": "2026-12-11T12:06:00+00:00",
-     "summary": "Josh King and Ryan Sessegnon are facing extended periods on the sidelines after suffering injuries in Fulham's 2-2 draw with Everton on Sunday."
     },
     {
      "ref": "bbc_football#20",
@@ -811,27 +811,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#21",
+     "title": "Inter Miami include Rodrigo De Paul in 2027 plans despite Racing return talk - 懂球帝",
+     "published": "2026-12-11T03:31:00+00:00",
+     "summary": "Inter Miami include Rodrigo De Paul in 2027 plans despite Racing return talk 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#22",
      "title": "Whitecaps FC (ODYSSEY) v Inter Miami CF (RESISTANCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-11T03:30:35+00:00",
      "summary": "Whitecaps FC (ODYSSEY) v Inter Miami CF (RESISTANCE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami CF (ORACLE) v LA Galaxy (HOLLYWOOD) Odds - FanDuel Sportsbook",
      "published": "2026-12-11T03:30:35+00:00",
      "summary": "Inter Miami CF (ORACLE) v LA Galaxy (HOLLYWOOD) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "LA Galaxy (HAYMAKER) v Inter Miami CF (RESISTANCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-11T03:02:31+00:00",
      "summary": "LA Galaxy (HAYMAKER) v Inter Miami CF (RESISTANCE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
-     "published": "2026-12-11T02:45:13+00:00",
-     "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     }
    ]
   },
@@ -901,9 +901,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#10",
-     "title": "Deni Avdija with the and-1 bucket - ESPN Philippines",
+     "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-11T02:08:04+00:00",
-     "summary": "Deni Avdija with the and-1 bucket ESPN Philippines"
+     "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
      "ref": "gnews_israeli_nba#11",

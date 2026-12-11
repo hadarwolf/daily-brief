@@ -18,123 +18,123 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security - AP News",
+     "published": "2026-12-11T18:57:00+00:00",
+     "summary": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root - AP News",
+     "published": "2026-12-11T17:55:00+00:00",
+     "summary": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders - AP News",
+     "published": "2026-12-11T17:49:00+00:00",
+     "summary": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Exclusive: Student presidential favorite Radomir Saicic says he wants to restore Serbia’s stability - AP News",
      "published": "2026-12-11T17:42:00+00:00",
      "summary": "Exclusive: Student presidential favorite Radomir Saicic says he wants to restore Serbia’s stability AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#4",
      "title": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended - AP News",
      "published": "2026-12-11T17:30:00+00:00",
      "summary": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#5",
      "title": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack - AP News",
      "published": "2026-12-11T17:29:00+00:00",
      "summary": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#6",
+     "title": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say - AP News",
+     "published": "2026-12-11T17:23:00+00:00",
+     "summary": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was overdue - AP News",
      "published": "2026-12-11T17:13:00+00:00",
      "summary": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was overdue AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#8",
      "title": "Senators are on the clock as they try to avert a possible government shutdown - AP News",
      "published": "2026-12-11T17:02:00+00:00",
      "summary": "Senators are on the clock as they try to avert a possible government shutdown AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#9",
      "title": "National Global War on Terrorism Memorial to be redesigned in line with Trump's preferred aesthetic - AP News",
      "published": "2026-12-11T17:00:00+00:00",
      "summary": "National Global War on Terrorism Memorial to be redesigned in line with Trump's preferred aesthetic AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "A hacker exposed VIPs’ passports by probing weaknesses in an immigration database - AP News",
-     "published": "2026-12-11T16:53:00+00:00",
-     "summary": "A hacker exposed VIPs’ passports by probing weaknesses in an immigration database AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "Tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news - AP News",
-     "published": "2026-12-11T16:53:00+00:00",
-     "summary": "Tanker attacked in Gulf of Aden, Trump invites Eisenkot to the White House, and more Mideast news AP News"
-    },
-    {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - AP News",
      "published": "2026-12-11T16:38:00+00:00",
      "summary": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "'Making a Murderer' subject Brendan Dassey asks to be released early from life prison sentence - AP News",
      "published": "2026-12-11T16:32:00+00:00",
      "summary": "'Making a Murderer' subject Brendan Dassey asks to be released early from life prison sentence AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
+     "title": "Latest US military strike on a boat accused of smuggling drugs in the eastern Pacific kills 2 people - AP News",
+     "published": "2026-12-11T16:31:00+00:00",
+     "summary": "Latest US military strike on a boat accused of smuggling drugs in the eastern Pacific kills 2 people AP News"
+    },
+    {
+     "ref": "ap_world#13",
      "title": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits - AP News",
      "published": "2026-12-11T15:55:00+00:00",
      "summary": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits AP News"
     },
     {
-     "ref": "ap_world#11",
-     "title": "Court rules Pentagon lacks authority to punish senator for video to troops - AP News",
-     "published": "2026-12-11T15:45:00+00:00",
-     "summary": "Court rules Pentagon lacks authority to punish senator for video to troops AP News"
-    },
-    {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Netflix hopes the world watches when Tyson Fury and Anthony Joshua square off in Cardiff - AP News",
      "published": "2026-12-11T15:41:00+00:00",
      "summary": "Netflix hopes the world watches when Tyson Fury and Anthony Joshua square off in Cardiff AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang - AP News",
-     "published": "2026-12-11T15:17:00+00:00",
+     "published": "2026-12-11T15:31:00+00:00",
      "summary": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US - AP News",
-     "published": "2026-12-11T14:53:00+00:00",
-     "summary": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#16",
      "title": "A legacy of bloodshed plagues Mexico’s ‘war on drugs’ 20 years later - AP News",
      "published": "2026-12-11T14:37:00+00:00",
      "summary": "A legacy of bloodshed plagues Mexico’s ‘war on drugs’ 20 years later AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "A lunar voyage, a dog’s survival tale and other stories that made us smile in 2026 - AP News",
      "published": "2026-12-11T14:34:00+00:00",
      "summary": "A lunar voyage, a dog’s survival tale and other stories that made us smile in 2026 AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "Punch, the macaque who charmed the world, in photos - AP News",
      "published": "2026-12-11T14:31:00+00:00",
      "summary": "Punch, the macaque who charmed the world, in photos AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "Michigan hopes Jake Dickert can bring much-needed success, stability to its shaken football program - AP News",
      "published": "2026-12-11T14:26:00+00:00",
      "summary": "Michigan hopes Jake Dickert can bring much-needed success, stability to its shaken football program AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Punch, the orphaned monkey in Japan that moved many worldwide, has died - AP News",
-     "published": "2026-12-11T14:26:00+00:00",
-     "summary": "Punch, the orphaned monkey in Japan that moved many worldwide, has died AP News"
     },
     {
      "ref": "ap_world#20",
@@ -150,21 +150,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#22",
+     "title": "Tanker shot at in Gulf of Aden, Eisenkot congratulated as new Israeli leader, and other Mideast news - AP News",
+     "published": "2026-12-11T12:34:00+00:00",
+     "summary": "Tanker shot at in Gulf of Aden, Eisenkot congratulated as new Israeli leader, and other Mideast news AP News"
+    },
+    {
+     "ref": "ap_world#23",
      "title": "AP Decision Notes: What to expect in Louisiana’s runoff election - AP News",
      "published": "2026-12-11T12:30:00+00:00",
      "summary": "AP Decision Notes: What to expect in Louisiana’s runoff election AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Indonesia’s parliament elects new vice president as authorities probe alleged plot - AP News",
      "published": "2026-12-11T12:29:00+00:00",
      "summary": "Indonesia’s parliament elects new vice president as authorities probe alleged plot AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "South Africa urges G20 nations to challenge its US summit exclusion - AP News",
-     "published": "2026-12-11T12:28:00+00:00",
-     "summary": "South Africa urges G20 nations to challenge its US summit exclusion AP News"
     }
    ]
   },
@@ -174,75 +174,75 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "published": "2026-12-11T18:56:18+00:00",
+     "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+     "published": "2026-12-11T18:47:24+00:00",
+     "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\"."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
      "published": "2026-12-11T17:03:26+00:00",
      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#3",
      "title": "What to know about the new US ban on popular hemp products",
      "published": "2026-12-11T16:54:17+00:00",
      "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#4",
      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
      "published": "2026-12-11T16:43:48+00:00",
      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#5",
      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
      "published": "2026-12-11T15:11:21+00:00",
      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#6",
      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
      "published": "2026-12-11T14:55:06+00:00",
      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
     },
     {
-     "ref": "bbc_world#5",
-     "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-     "published": "2026-12-11T14:22:47+00:00",
-     "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
-    },
-    {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
      "published": "2026-12-11T12:32:25+00:00",
      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
      "published": "2026-12-11T11:40:39+00:00",
      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
      "published": "2026-12-11T11:15:53+00:00",
      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
      "published": "2026-12-11T09:45:23+00:00",
      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
      "published": "2026-12-11T08:58:59+00:00",
      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion."
-    },
-    {
-     "ref": "bbc_world#11",
-     "title": "Eritreans flee to the mountains as military call-up intensifies",
-     "published": "2026-12-11T08:02:42+00:00",
-     "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
     },
     {
      "ref": "bbc_world#12",
@@ -444,141 +444,141 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#2",
+     "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters",
+     "published": "2026-12-11T18:04:01+00:00",
+     "summary": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests - Reuters",
+     "published": "2026-12-11T17:58:56+00:00",
+     "summary": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "Manchester City's auditor, BDO, and four accountants face UK watchdog investigation - Reuters",
      "published": "2026-12-11T17:56:36+00:00",
      "summary": "Manchester City's auditor, BDO, and four accountants face UK watchdog investigation Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
      "published": "2026-12-11T17:28:55+00:00",
      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
      "published": "2026-12-11T17:28:47+00:00",
      "summary": "Oil falls after US House vote to curb Iran war, Netanyahu ouster Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
+     "title": "Thirteen people die in Somalia after helicopter crash, defence ministry says - Reuters",
+     "published": "2026-12-11T17:25:39+00:00",
+     "summary": "Thirteen people die in Somalia after helicopter crash, defence ministry says Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire - Reuters",
      "published": "2026-12-11T17:23:20+00:00",
      "summary": "Trump says Russia's Putin has agreed to a holiday ceasefire Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#9",
      "title": "Punch the snow monkey dies in Japan - Reuters",
      "published": "2026-12-11T17:12:18+00:00",
      "summary": "Punch the snow monkey dies in Japan Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#10",
      "title": "UK economy stalls in October but AI-linked sectors race ahead - Reuters",
      "published": "2026-12-11T17:09:54+00:00",
      "summary": "UK economy stalls in October but AI-linked sectors race ahead Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#11",
+     "title": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes - Reuters",
+     "published": "2026-12-11T17:07:20+00:00",
+     "summary": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
+     "title": "BoE to hike rates to 4.25% on December 17, majority view flips from hold - Reuters",
+     "published": "2026-12-11T17:06:58+00:00",
+     "summary": "BoE to hike rates to 4.25% on December 17, majority view flips from hold Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
      "title": "US House passes five-year farm bill, including food-aid provision backed by Democrats - Reuters",
      "published": "2026-12-11T16:55:04+00:00",
      "summary": "US House passes five-year farm bill, including food-aid provision backed by Democrats Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#14",
+     "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - Reuters",
+     "published": "2026-12-11T16:48:07+00:00",
+     "summary": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
      "title": "Volvo Cars shares fall as CEO says it faces critical situation - Reuters",
      "published": "2026-12-11T16:47:49+00:00",
      "summary": "Volvo Cars shares fall as CEO says it faces critical situation Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#16",
      "title": "Brigadier general, two other Ukrainian officers killed in Kyiv car blast - Reuters",
      "published": "2026-12-11T16:30:17+00:00",
      "summary": "Brigadier general, two other Ukrainian officers killed in Kyiv car blast Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#17",
      "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
      "published": "2026-12-11T16:27:27+00:00",
      "summary": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#18",
      "title": "US stocks bounce back as oil prices tumble - Reuters",
      "published": "2026-12-11T16:23:03+00:00",
      "summary": "US stocks bounce back as oil prices tumble Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#19",
      "title": "US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch - Reuters",
      "published": "2026-12-11T16:10:18+00:00",
      "summary": "US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#20",
      "title": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters",
      "published": "2026-12-11T16:08:32+00:00",
      "summary": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#21",
      "title": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word - Reuters",
      "published": "2026-12-11T16:03:31+00:00",
      "summary": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#22",
      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
      "published": "2026-12-11T15:40:56+00:00",
      "summary": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#23",
      "title": "Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues - Reuters",
      "published": "2026-12-11T15:23:45+00:00",
      "summary": "Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#24",
      "title": "EXCLUSIVE: UK weighs cutting drugmakers' repayment bill to spur investment - Reuters",
      "published": "2026-12-11T15:10:01+00:00",
      "summary": "EXCLUSIVE: UK weighs cutting drugmakers' repayment bill to spur investment Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port - Reuters",
-     "published": "2026-12-11T14:51:20+00:00",
-     "summary": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - Reuters",
-     "published": "2026-12-11T14:38:56+00:00",
-     "summary": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests - Reuters",
-     "published": "2026-12-11T14:10:49+00:00",
-     "summary": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "China, Britain agree to expand military cooperation - Reuters",
-     "published": "2026-12-11T14:05:41+00:00",
-     "summary": "China, Britain agree to expand military cooperation Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Japan sets $410 billion defence plan as US presses allies for more - Reuters",
-     "published": "2026-12-11T13:57:11+00:00",
-     "summary": "Japan sets $410 billion defence plan as US presses allies for more Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Italian bishop cleared of sex abuse cover-up charges in landmark trial - Reuters",
-     "published": "2026-12-11T13:44:31+00:00",
-     "summary": "Italian bishop cleared of sex abuse cover-up charges in landmark trial Reuters"
     }
    ]
   }
