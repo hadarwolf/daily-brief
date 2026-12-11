@@ -1,0 +1,125 @@
+{
+  "section": "learn",
+  "date": "2026-12-11",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-11T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "word-rule-of-40",
+      "kind": "word",
+      "en": {
+        "headline": "Rule of 40 (כלל ה-40)",
+        "scroll": "A SaaS company's growth rate plus its profit margin should add up to at least 40%.",
+        "coffee": "The Rule of 40 is a rough health check for software (SaaS) companies: add the annual revenue growth rate to the profit margin (usually EBITDA or free cash flow margin), and the result should be 40% or higher. A fast-growing but unprofitable company can still pass; so can a slow-growing but highly profitable one. For example, a company growing 50% a year with a -15% margin scores 35, just under the bar.",
+        "deep": "Investors use the Rule of 40 as a one-number gut check for software companies, especially around funding rounds and IPOs. It only makes sense for recurring-revenue businesses — applying it to a hardware or retail company is close to meaningless, since their margin structures are completely different. A common confusion: there's no single required margin metric; some investors use EBITDA margin, others free cash flow margin, which can produce different scores for the same company in the same quarter. Early-stage startups are usually judged more on growth, since margin is expected to be weak while they scale; later-stage companies are judged more on margin.\n\nExample sentences: \"Investors flagged that the startup was growing 60% but burning cash, failing the Rule of 40.\" \"After the cost cuts, the company's margin improved enough to clear the Rule of 40 for the first time.\" \"Analysts use the Rule of 40 as a quick screen before digging into the full financials.\"\n\nIn Hebrew the term is usually kept in English, or called כלל ה-40."
+      },
+      "he": {
+        "headline": "Rule of 40 (כלל ה-40)",
+        "scroll": "אצל חברות SaaS, קצב הצמיחה השנתי בתוספת שיעור הרווחיות צריך להסתכם לפחות ב-40%.",
+        "coffee": "כלל ה-40 (Rule of 40) הוא בדיקת תקינות מהירה לחברות תוכנה מבוססות-מנוי (SaaS): מחברים את קצב צמיחת ההכנסות השנתי לשיעור הרווחיות (בדרך כלל EBITDA או תזרים מזומנים חופשי), והתוצאה צריכה להיות 40% ומעלה. חברה שצומחת מהר אך לא רווחית עדיין יכולה לעמוד בכלל; וכך גם חברה שצומחת לאט אך רווחית מאוד. למשל, חברה שצומחת 50% בשנה עם שיעור רווחיות של -15% מקבלת ציון 35, ממש מתחת לרף.",
+        "deep": "משקיעים משתמשים בכלל ה-40 כאמת מידה חד-מספרית לחברות תוכנה, בעיקר סביב סבבי גיוס והנפקות. הוא רלוונטי רק לעסקים עם הכנסות חזרתיות (recurring revenue) - החלה שלו על חברת חרושת או קמעונאות חסרת משמעות למעשה, כי מבנה שיעורי הרווחיות שלהן שונה לחלוטין. בלבול נפוץ: אין מדד רווחיות מחייב אחד; חלק מהמשקיעים משתמשים בשיעור EBITDA, אחרים בתזרים מזומנים חופשי, מה שיכול להניב ציונים שונים לאותה חברה באותו הרבעון. סטארט-אפים בשלב מוקדם נשקלים בעיקר לפי צמיחה, כי מצופה שהרווחיות תהיה חלשה בזמן שהם מתרחבים; חברות בשלב מאוחר יותר נשקלות בעיקר לפי רווחיות.\n\nמשפטי דוגמה: \"המשקיעים ציינו שהסטארט-אפ צמח ב-60% אך שרף מזומן, ולא עמד בכלל ה-40.\" \"אחרי קיצוצי העלויות, שיעור הרווחיות של החברה השתפר מספיק כדי לעמוד בכלל ה-40 בפעם הראשונה.\" \"אנליסטים משתמשים בכלל ה-40 כסינון מהיר לפני שצוללים לדוחות הכספיים המלאים.\"\n\nבעברית משתמשים בדרך כלל במונח האנגלי: כלל ה-40 (Rule of 40)."
+      },
+      "tags": [
+        "saas",
+        "metrics",
+        "venture-capital"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-back-of-the-envelope",
+      "kind": "word",
+      "en": {
+        "headline": "Back-of-the-envelope calculation (חישוב גס)",
+        "scroll": "A quick, rough estimate done with simple math and round numbers, just to sanity-check an idea.",
+        "coffee": "A back-of-the-envelope calculation is a fast, approximate estimate meant to check whether an idea is roughly plausible before investing time in a precise model. It trades accuracy for speed: you use round numbers and simple assumptions instead of real data. For example: \"Let's do a back-of-the-envelope calculation on whether this market is even big enough before we build a full forecast.\"",
+        "deep": "Use it when you want to quickly test whether a plan is even in the right order of magnitude, not when you need a decision-grade number. A common confusion: people sometimes treat a back-of-the-envelope number as if it were precise, when its whole point is to be rough — a 2x error is often acceptable at this stage. It's related to, but not quite the same as, \"napkin math\" (a close synonym), and it's the opposite of a full financial model, which is slow and precise.\n\nExample sentences: \"A back-of-the-envelope calculation showed the delivery fee alone would eat the entire margin.\" \"Before pitching investors, run a back-of-the-envelope calculation on total addressable market.\" \"His back-of-the-envelope math turned out close enough to the real figure three months later.\"\n\nIn Hebrew: חישוב גס."
+      },
+      "he": {
+        "headline": "Back-of-the-envelope calculation (חישוב גס)",
+        "scroll": "הערכה גסה ומהירה המתבססת על מתמטיקה פשוטה ומספרים עגולים, רק כדי לבדוק אם רעיון הגיוני בגדול.",
+        "coffee": "חישוב גס (back-of-the-envelope calculation) הוא הערכה מהירה ומקורבת שנועדה לבדוק אם רעיון סביר בגדול, לפני שמשקיעים זמן במודל מדויק. הוא מקריב דיוק בשביל מהירות: משתמשים במספרים עגולים ובהנחות פשוטות במקום בנתונים אמיתיים. לדוגמה: \"בואו נעשה חישוב גס אם השוק הזה בכלל גדול מספיק, לפני שנבנה תחזית מלאה.\"",
+        "deep": "משתמשים בזה כשרוצים לבדוק מהר אם תוכנית נמצאת בכלל בסדר גודל נכון, ולא כשצריך מספר מדויק שעליו מתבססת החלטה. בלבול נפוץ: אנשים מתייחסים לפעמים לחישוב גס כאילו הוא מדויק, כשכל המטרה שלו היא להיות גס - טעות של כפול שתיים לרוב מתקבלת בשלב הזה. המונח קרוב אך לא זהה ל\"חישוב על מפית\" (ביטוי נרדף), ושונה לחלוטין ממודל פיננסי מלא, שהוא איטי ומדויק.\n\nמשפטי דוגמה: \"חישוב גס הראה שדמי המשלוח בלבד יכלו את כל הרווחיות.\" \"לפני הפגישה עם המשקיעים, עשו חישוב גס על השוק הפוטנציאלי הכולל.\" \"החישוב הגס שלו התברר כקרוב מאוד למספר האמיתי שלושה חודשים אחר כך.\"\n\nבאנגלית: back-of-the-envelope calculation."
+      },
+      "tags": [
+        "estimation",
+        "business-talk"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-not-worth-the-candle",
+      "kind": "word",
+      "en": {
+        "headline": "Not worth the candle (לא שווה את הנר)",
+        "scroll": "The cost or effort of doing something outweighs any benefit you'd get from it.",
+        "coffee": "\"Not worth the candle\" means the trouble, risk or cost of pursuing something exceeds what you'd gain from it — so it's better left alone. The phrase comes from old English gambling, where the stakes in a card game weren't even worth the price of the candle burned to light the table. Example: \"We looked into suing over the contract, but the legal fees weren't worth the candle.\"",
+        "deep": "Use it for a cost-benefit judgment, not simply to say something is bad or difficult — the point is specifically that the effort or cost exceeds the payoff. A common confusion: it sounds similar to \"not worth the trouble,\" but \"not worth the candle\" carries a more financial, almost literal cost-accounting flavor, and shows up often in business and legal contexts about whether to pursue a deal, a lawsuit, or a project. It's rarer and more old-fashioned than \"not worth it,\" so it reads as slightly formal or literary.\n\nExample sentences: \"Chasing the small refund through three layers of bureaucracy wasn't worth the candle.\" \"The board decided the acquisition's integration costs weren't worth the candle given the modest revenue it would add.\" \"He dropped the appeal once his lawyer explained it wasn't worth the candle.\"\n\nIn Hebrew: לא שווה את הנר."
+      },
+      "he": {
+        "headline": "Not worth the candle (לא שווה את הנר)",
+        "scroll": "העלות או המאמץ בביצוע משהו עולים על כל תועלת שתושג ממנו.",
+        "coffee": "הביטוי \"not worth the candle\" (לא שווה את הנר) פירושו שהטרחה, הסיכון או העלות של רדיפה אחרי משהו עולים על מה שיתקבל ממנו - ולכן מוטב להניח לו. מקור הביטוי במשחקי קלפים ישנים באנגליה, שבהם הקופה במשחק לא הייתה שווה אפילו את מחיר הנר שנשרף כדי להאיר את השולחן. לדוגמה: \"בדקנו אפשרות לתבוע בגלל החוזה, אבל שכר הטרחה המשפטי לא היה שווה את הנר.\"",
+        "deep": "משתמשים בביטוי כשעושים שקלול עלות-תועלת, ולא רק כדי לומר שמשהו גרוע או קשה - הנקודה היא במפורש שהמאמץ או העלות עולים על הרווח. בלבול נפוץ: הביטוי נשמע דומה ל\"not worth the trouble\", אבל \"not worth the candle\" נושא ניחוח פיננסי וכמעט חשבונאי, ונפוץ בהקשרים עסקיים ומשפטיים כשבוחנים אם לרדוף אחרי עסקה, תביעה או פרויקט. הוא נדיר ומיושן יותר מ\"not worth it\", ולכן נשמע קצת רשמי וספרותי.\n\nמשפטי דוגמה: \"לרדוף אחרי ההחזר הקטן בשלוש שכבות בירוקרטיה לא היה שווה את הנר.\" \"הדירקטוריון קבע שעלויות האינטגרציה של העסקה לא שוות את הנר, בהתחשב בהכנסה הצנועה שהיא הייתה מוסיפה.\" \"הוא הוריד את הערעור אחרי שעורך הדין הסביר לו שזה לא שווה את הנר.\"\n\nבעברית: לא שווה את הנר."
+      },
+      "tags": [
+        "idiom",
+        "cost-benefit"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-operating-leverage",
+      "kind": "concept",
+      "en": {
+        "headline": "Operating leverage",
+        "scroll": "When fixed costs are high relative to variable costs, small changes in revenue cause much bigger changes in profit.",
+        "coffee": "Operating leverage measures how much a company's operating profit swings when revenue changes, driven by the mix of fixed versus variable costs. A business with high fixed costs (like a software company or an airline) and low variable cost per unit sees profit grow — or shrink — much faster than revenue. A business with mostly variable costs barely feels small revenue swings in its margin. High operating leverage is a double-edged sword: it amplifies gains in a good year and amplifies losses in a bad one.",
+        "deep": "## What it is\n\nOperating leverage describes the relationship between a company's cost structure and how its profit responds to changes in revenue. The key distinction is between fixed costs (rent, salaries, server infrastructure, aircraft leases — costs that don't move much with sales volume) and variable costs (raw materials, payment processing fees, delivery costs — costs that scale directly with each unit sold). A company whose cost structure is dominated by fixed costs has high operating leverage; one dominated by variable costs has low operating leverage.\n\n## Why it matters\n\nThe practical effect is that high-fixed-cost businesses see profit grow much faster than revenue once they cross their fixed-cost breakeven point, because each additional dollar of sales contributes almost entirely to profit rather than covering more costs. The same mechanism works in reverse: a modest drop in revenue can wipe out profit entirely, because fixed costs don't shrink just because sales did. This is part of why software and airline companies are so volatile in downturns and so profitable in booms, while a corner grocery store — which pays for most of its goods only when it sells them — has a steadier, if lower, margin.\n\n## Worked example\n\nImagine a software company with $10 of fixed costs (engineering, servers) and $1 of variable cost per customer, selling a subscription at $3 per customer.\n- At 10 customers: revenue = $30, variable cost = $10, fixed cost = $10, profit = $10.\n- At 15 customers (50% more revenue): revenue = $45, variable cost = $15, fixed cost = $10, profit = $20 — a 100% increase in profit from a 50% increase in revenue.\n- At 7 customers (30% less revenue): revenue = $21, variable cost = $7, fixed cost = $10, profit = $4 — profit falls 60% from a 30% revenue drop.\n\nThat ratio — profit moving faster than revenue in both directions — is operating leverage at work.\n\n## Where it shows up\n\nInvestors watch operating leverage closely when a company says it will \"scale profitably\": if most costs are already fixed (an engineering team already built, a data center already leased), new revenue should flow through to profit at a high rate. It's also why management teams sometimes deliberately add fixed costs — hiring ahead of demand, signing long leases — to boost future operating leverage, accepting more risk if demand doesn't materialize.\n\nIn Hebrew: מנוף תפעולי."
+      },
+      "he": {
+        "headline": "מנוף תפעולי (Operating leverage)",
+        "scroll": "כשההוצאות הקבועות גבוהות יחסית להוצאות המשתנות, שינויים קטנים בהכנסות מובילים לשינויים גדולים בהרבה ברווח.",
+        "coffee": "מנוף תפעולי מתאר את הקשר בין מבנה ההוצאות של חברה לבין האופן שבו הרווח שלה מגיב לשינויים בהכנסות. חברה עם הוצאות קבועות גבוהות (כמו חברת תוכנה או חברת תעופה) והוצאות משתנות נמוכות ליחידה תראה את הרווח צומח - או מצטמק - הרבה יותר מהר מההכנסות. חברה שרוב ההוצאות שלה משתנות כמעט לא מרגישה שינויים קטנים בהכנסות ברווחיות שלה. מנוף תפעולי גבוה הוא חרב פיפיות: הוא מגדיל רווחים בשנה טובה ומגדיל הפסדים בשנה רעה.",
+        "deep": "## מה זה\n\nמנוף תפעולי מתאר את הקשר בין מבנה ההוצאות של חברה לבין האופן שבו הרווח שלה מגיב לשינויי הכנסות. ההבחנה המרכזית היא בין הוצאות קבועות (שכר דירה, משכורות, תשתיות שרתים, חכירת מטוסים - הוצאות שלא משתנות הרבה עם נפח המכירות) לבין הוצאות משתנות (חומרי גלם, עמלות סליקה, עלויות משלוח - הוצאות שעולות ביחס ישיר לכל יחידה שנמכרת). חברה שמבנה ההוצאות שלה נשלט על ידי הוצאות קבועות נהנית ממנוף תפעולי גבוה; חברה שנשלטת על ידי הוצאות משתנות - ממנוף תפעולי נמוך.\n\n## למה זה חשוב\n\nהאפקט המעשי הוא שעסקים עם הוצאות קבועות גבוהות רואים את הרווח צומח הרבה יותר מהר מההכנסות לאחר שהם חוצים את נקודת האיזון של ההוצאות הקבועות, מכיוון שכל דולר נוסף במכירות תורם כמעט כולו לרווח ולא לכיסוי הוצאות נוספות. המכניזם עובד גם בכיוון ההפוך: ירידה מתונה בהכנסות יכולה למחוק את הרווח כליל, כי ההוצאות הקבועות לא מתכווצות רק כי המכירות התכווצו. זו חלק מהסיבה לכך שחברות תוכנה ותעופה כה תנודתיות בתקופות שפל וכה רווחיות בתקופות גאות, בעוד שמכולת שכונתית - שמשלמת על רוב הסחורה שלה רק כשהיא נמכרת - נהנית ממרווח יציב בהרבה, אם כי נמוך יותר.\n\n## דוגמה מספרית\n\nנניח חברת תוכנה עם הוצאות קבועות של 10$ (הנדסה, שרתים) והוצאה משתנה של 1$ לכל לקוח, שמוכרת מנוי ב-3$ ללקוח.\n- ב-10 לקוחות: הכנסה = 30$, הוצאה משתנה = 10$, הוצאה קבועה = 10$, רווח = 10$.\n- ב-15 לקוחות (50% יותר הכנסה): הכנסה = 45$, הוצאה משתנה = 15$, הוצאה קבועה = 10$, רווח = 20$ - עלייה של 100% ברווח מעלייה של 50% בהכנסה.\n- ב-7 לקוחות (30% פחות הכנסה): הכנסה = 21$, הוצאה משתנה = 7$, הוצאה קבועה = 10$, רווח = 4$ - הרווח יורד ב-60% מירידה של 30% בהכנסה.\n\nהיחס הזה - שהרווח זז מהר יותר מההכנסה בשני הכיוונים - הוא מנוף תפעולי בפעולה.\n\n## איפה זה מופיע\n\nמשקיעים עוקבים בקפידה אחרי מנוף תפעולי כשחברה אומרת שהיא תתרחב ברווחיות: אם רוב ההוצאות כבר קבועות (צוות הנדסה שכבר בנוי, מרכז נתונים שכבר מוחכר), הכנסה חדשה צריכה לזרום לרווח בשיעור גבוה. זו גם הסיבה שצוותי הנהלה מגדילים לפעמים באופן מכוון הוצאות קבועות - גיוס לפני הביקוש, חתימה על חכירות ארוכות - כדי להגדיל מנוף תפעולי עתידי, ומקבלים על עצמם יותר סיכון אם הביקוש לא יתממש.\n\nבאנגלית: operating leverage."
+      },
+      "tags": [
+        "operating-leverage",
+        "economics",
+        "unit-economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "otd-apollo-17",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1972: Apollo 17, the last crewed Moon landing, touches down",
+        "scroll": "Apollo 17 was the sixth, and — more than 50 years later — still the most recent time humans have walked on the Moon.",
+        "coffee": "On this day in 1972, Apollo 17 landed on the Moon, the eleventh and final crewed mission of NASA's Apollo program. Commander Gene Cernan and geologist Harrison Schmitt walked on the lunar surface while Ronald Evans orbited above in the command module. Schmitt, a professional geologist, was added to the crew in place of astronaut Joe Engle after NASA came under pressure to send an actual scientist to the Moon, reflecting the mission's heavy focus on science over the earlier, more exploratory landings. The mission's experiments even included five mice that flew with Evans in orbit.\n\nApollo 17 mattered less for how it ended the program than for what it represented: the peak of a decade-long sprint to the Moon, closing without anyone yet knowing it would be the last time. Budget cuts and the shifting political priorities of the early 1970s meant the remaining planned missions were cancelled, and NASA's crewed program pivoted toward Earth orbit and, eventually, the Space Shuttle.",
+        "deep": "## Background\n\nBy December 1972, NASA had already landed five crews on the Moon over three and a half years, each mission more ambitious than the last. Apollo 17 was conceived from the start as the most scientifically focused of them all. Unlike the first landings, chosen largely to prove the basic feat was possible, Apollo 17 targeted the Taurus-Littrow valley specifically for its geological diversity, in hopes of settling open questions about the Moon's volcanic history.\n\n## The mission\n\nCommander Eugene Cernan and Lunar Module Pilot Harrison Schmitt descended to the surface, while Command Module Pilot Ronald Evans remained in lunar orbit. Schmitt's inclusion was itself notable: he replaced astronaut Joe Engle after NASA leadership, facing criticism that every moonwalker so far had been a test pilot rather than a scientist, assigned the geologist to the final flight. Over three days, Cernan and Schmitt drove the lunar rover across the valley, collected the largest batch of lunar samples of any mission, and investigated orange-tinted soil that turned out to be volcanic glass beads — direct evidence of ancient eruptions. The mission even carried a biological experiment: five mice flown in Evans's command module to study the effects of cosmic radiation and weightlessness.\n\n## Why it mattered then and since\n\nApollo 17's return marked the end of an extraordinary six-mission run that had put twelve men on the Moon. It wasn't planned as humanity's final visit — three further landings, Apollo 18 through 20, had been designed — but budget cuts and waning public and political interest, as the Vietnam War and domestic priorities dominated Washington, led NASA to cancel them before Apollo 17 even flew. No one announced \"this is the last one\"; it simply turned out to be.\n\n## What came after\n\nMore than fifty years on, Apollo 17 remains the most recent crewed Moon landing. NASA's Artemis program aims to return astronauts to the lunar surface, explicitly invoking Apollo 17's legacy, including hopes of eventually revisiting its unusually rich geological site."
+      },
+      "he": {
+        "headline": "1972: אפולו 17, הנחיתה האחרונה של בני אדם על הירח",
+        "scroll": "אפולו 17 הייתה המשימה השישית, ועדיין - יותר מ-50 שנה אחר כך - הפעם האחרונה שבני אדם צעדו על הירח.",
+        "coffee": "בתאריך הזה ב-1972 נחתה אפולו 17 על הירח, המשימה האחת-עשרה והאחרונה עם אנשים בתוכנית אפולו של נאס\"א. המפקד ג'ין סרנן והגיאולוג הריסון שמידט צעדו על פני הירח, בעוד רונלד אוונס הקיף אותו בחללית הפיקוד. שמידט, גיאולוג מקצועי, הוכנס לצוות במקום האסטרונאוט ג'ו אנגל אחרי שנאס\"א עמדה בפני לחץ לשלוח מדען אמיתי לירח, מה שמשקף את ההתמקדות העזה של המשימה במדע, בהשוואה לנחיתות המוקדמות והתגליתיות יותר. הניסויים במשימה כללו אפילו חמישה עכברים שטסו עם אוונס במסלול.\n\nאפולו 17 הייתה חשובה פחות בשל האופן שבו היא סיימה את התוכנית, ויותר בשל מה שהיא ייצגה: שיא של ספרינט עשור שלם לכיוון הירח, שהסתיים בלי שמישהו ידע עדיין שזו תהיה הפעם האחרונה. קיצוצי תקציב וסדרי העדיפויות הפוליטיים המשתנים של תחילת שנות ה-70 הביאו לביטול המשימות המתוכננות הנותרות, ותוכנית הטיסות המאוישות של נאס\"א עברה למסלול כדור הארץ ובהמשך למעבורת החלל.",
+        "deep": "## רקע\n\nעד דצמבר 1972 נאס\"א כבר הנחיתה חמישה צוותים על הירח במשך שלוש וחצי שנים, כל משימה שאפתנית יותר מקודמתה. אפולו 17 תוכננה מראש להיות המדעית ביותר מכולן. בשונה מהנחיתות הראשונות, שנבחרו ברובן כדי להוכיח שההישג הבסיסי אפשרי, אפולו 17 כוונה לעמק טאורוס-ליטרו במיוחד בשל הגיוון הגיאולוגי שלו, בתקווה לפענח שאלות פתוחות על ההיסטוריה הוולקנית של הירח.\n\n## המשימה\n\nהמפקד יוג'ין סרנן וטייס מודול הנחיתה הריסון שמידט ירדו לפני הקרקע, בעוד טייס מודול הפיקוד רונלד אוונס נשאר במסלול סביב הירח. הכנסתו של שמידט לצוות הייתה בפני עצמה סיפור: הוא הגיע במקום האסטרונאוט ג'ו אנגל אחרי שהנהלת נאס\"א, שעמדה בפני ביקורת שכל מי שצעד על הירח עד כה היה טייס ניסויים ולא מדען, שיבצה את הגיאולוג לטיסה האחרונה. במהלך שלושה ימים נהגו סרנן ושמידט ברכב הירח על פני העמק, אספו את אוסף הדגימות הגדול ביותר מבין כל המשימות, ובדקו קרקע בצבע כתום שהתגלתה כגרגירי זכוכית וולקניים - עדות ישירה להתפרצויות עתיקות. המשימה נשאה גם ניסוי ביולוגי: חמישה עכברים שטסו במודול הפיקוד של אוונס כדי לבחון את השפעות הקרינה הקוסמית וחוסר המשקל.\n\n## למה זה היה חשוב אז ונשאר חשוב\n\nחזרתה של אפולו 17 סימנה את סוף רצף יוצא דופן של שש משימות שהביא שנים עשר גברים לירח. זה לא תוכנן להיות הביקור האחרון של האנושות - שלוש נחיתות נוספות, אפולו 18 עד 20, תוכננו - אבל קיצוצי תקציב והתעניינות ציבורית ופוליטית דועכת, בזמן שמלחמת וייטנאם וסדרי עדיפויות פנימיים שלטו בוושינגטון, הובילו את נאס\"א לבטל אותן עוד לפני שאפולו 17 המריאה. אף אחד לא הכריז \"זו האחרונה\"; זה סתם התברר כך בדיעבד.\n\n## מה קרה אחר כך\n\nיותר מ-50 שנה אחר כך, אפולו 17 היא עדיין הנחיתה המאוישת האחרונה על הירח. תוכנית ארטמיס של נאס\"א שואפת להחזיר אסטרונאוטים לפני הירח, ומזכירה במפורש את המורשת של אפולו 17, כולל תקוות לחזור בסופו של דבר לאתר הגיאולוגי המיוחד במינו שלה."
+      },
+      "tags": [
+        "apollo-17",
+        "nasa",
+        "moon-landing",
+        "space"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1972: Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
+          "url": "https://en.wikipedia.org/wiki/Apollo_17"
+        }
+      ]
+    }
+  ]
+}

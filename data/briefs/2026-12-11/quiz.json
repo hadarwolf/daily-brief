@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "questions": [
+    {
+      "id": "q1-israeli-politics-eisenkot",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-sworn-in",
+      "answer_index": 0,
+      "en": {
+        "question": "What kind of government did Gadi Eisenkot form after being sworn in as Israel's 15th prime minister?",
+        "options": [
+          "A minority government dependent on outside parliamentary support",
+          "A coalition with a stable majority of over 70 seats",
+          "A national unity government including Netanyahu's party",
+          "A caretaker government pending new elections within months"
+        ],
+        "explanation": "Eisenkot's coalition won only 58 of 120 seats, so it must rely on parties outside the coalition, like Ra'am, to pass legislation."
+      },
+      "he": {
+        "question": "איזה סוג ממשלה הקים גדי איזנקוט לאחר שהושבע כראש הממשלה ה-15 של ישראל?",
+        "options": [
+          "ממשלת מיעוט שתלויה בתמיכה פרלמנטרית מחוץ לקואליציה",
+          "קואליציה עם רוב יציב של למעלה מ-70 חברי כנסת",
+          "ממשלת אחדות לאומית שכוללת את מפלגתו של נתניהו",
+          "ממשלת מעבר עד לבחירות חדשות בתוך מספר חודשים"
+        ],
+        "explanation": "הקואליציה של איזנקוט זכתה רק ב-58 מתוך 120 מושבים, כך שהיא תלויה בתמיכת מפלגות מחוץ לקואליציה, כמו רע\"ם, כדי להעביר חקיקה."
+      }
+    },
+    {
+      "id": "q2-business-ai-debt",
+      "section": "business",
+      "story_id": "ai-buildout-debt-cracks",
+      "answer_index": 1,
+      "en": {
+        "question": "What is fueling the strain now showing up in the AI data-center building boom?",
+        "options": [
+          "New government regulations banning data-center construction",
+          "Heavy reliance on debt financing that becomes costlier as interest rates rise",
+          "A sudden collapse in consumer demand for AI chips",
+          "A shortage of land available for building new data centers"
+        ],
+        "explanation": "Much of the AI data-center boom was financed with debt betting on future AI revenue, and rising interest rates make that debt more expensive to service, exposing the strain."
+      },
+      "he": {
+        "question": "מה גורם למתח שמתגלה כעת בבום בניית מרכזי הנתונים ל-AI?",
+        "options": [
+          "תקנות ממשלתיות חדשות שאוסרות על בניית מרכזי נתונים",
+          "הסתמכות כבדה על מימון בחוב שהופך יקר יותר כשהריבית עולה",
+          "קריסה פתאומית בביקוש הצרכני לשבבי AI",
+          "מחסור בקרקעות זמינות לבניית מרכזי נתונים חדשים"
+        ],
+        "explanation": "חלק גדול מבום מרכזי הנתונים ל-AI מומן בחוב על הנחת הכנסות עתידיות, וריבית עולה מייקרת את שירות החוב, מה שחושף את המתח במימון."
+      }
+    },
+    {
+      "id": "q3-tech-nemesiis",
+      "section": "tech",
+      "story_id": "nemesiis-windows-exploit",
+      "answer_index": 1,
+      "en": {
+        "question": "Why is the \"NemesIIS\" Windows vulnerability considered especially dangerous?",
+        "options": [
+          "It affects only devices that have already been disconnected from the internet",
+          "Multiple attacker groups are racing to exploit it, and many compromised organizations don't yet know they've been hit",
+          "Microsoft has confirmed no organizations have been affected by it",
+          "It can only be exploited by a single, highly sophisticated state-backed hacking group"
+        ],
+        "explanation": "The flaw triggered a free-for-all among unrelated attacker groups, and because initial access often goes undetected, many victims don't know they've been compromised yet."
+      },
+      "he": {
+        "question": "למה פרצת האבטחה \"NemesIIS\" בווינדוס נחשבת מסוכנת במיוחד?",
+        "options": [
+          "היא פוגעת רק במכשירים שכבר מנותקים מהאינטרנט",
+          "קבוצות תוקפים שונות מתחרות בניצולה, ורבים מהארגונים שנפרצו עדיין לא יודעים זאת",
+          "מיקרוסופט אישרה שאף ארגון לא נפגע ממנה",
+          "היא יכולה להיות מנוצלת רק על ידי קבוצת תקיפה מתוחכמת בודדת מגובה מדינה"
+        ],
+        "explanation": "הפרצה עוררה \"מירוץ חופשי\" של קבוצות תוקפים לא קשורות, ומכיוון שהכניסה הראשונית נוטה להישאר בלתי מזוהה, רבים מהנפרצים עדיין לא יודעים שנפגעו."
+      }
+    }
+  ]
+}

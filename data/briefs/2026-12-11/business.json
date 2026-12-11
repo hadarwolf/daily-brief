@@ -1,0 +1,96 @@
+{
+  "section": "business",
+  "date": "2026-12-11",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-11T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "ai-buildout-debt-cracks",
+      "kind": "analysis",
+      "en": {
+        "headline": "Cracks Appear in the Debt-Fueled AI Data-Center Boom",
+        "scroll": "Nscale's move to sell its flagship US data-center site, a fresh chip-stock rout across Asia, and Wall Street warnings about leverage show the AI buildout's financing strain is becoming visible.",
+        "coffee": "Nscale, a data-center operator, is weighing the sale of its flagship 2,250-acre West Virginia campus as one option to raise capital amid financial uncertainty, and the news alone was enough to spark a fresh AI-linked selloff. The same day, chip-heavy markets in Taiwan, South Korea and Japan led a broader tech rout, and the Wall Street Journal flagged mounting signs of strain in the AI buildout: slowing data-center construction, rising default risk, and more cautious lenders.\n\nThe common thread is financing. Much of the AI data-center boom has been built on debt: operators borrow heavily against future compute demand to fund the chips, power infrastructure and buildings, betting that AI revenue will outrun the cost of servicing that debt. That bet gets harder to win when interest rates climb — the US Federal Reserve is now expected to keep raising rates after a hot inflation print — because every dollar of floating-rate debt gets more expensive to carry, while the revenue backing it is still unproven.\n\nA highly leveraged operator like Nscale is where that pressure shows up first: selling a flagship asset is a way to raise cash and delever when refinancing or raising new debt becomes costlier or harder to find. It doesn't mean AI demand has disappeared — it means the cheap-money assumptions behind the buildout are being tested.",
+        "deep": "## Background\n\nThe artificial-intelligence boom of the past few years has been as much a financing story as a technology story. Training and running large AI models requires enormous data centers full of chips, which in turn require huge amounts of capital spending (capex) on land, buildings, power infrastructure and the chips themselves. Rather than fund all of this from existing cash flow, many of the companies building this infrastructure — chipmakers, cloud providers, and specialized data-center operators — have leaned heavily on debt financing: borrowing money now against the expectation that AI-driven revenue will grow fast enough to cover the interest and eventually repay the principal.\n\nThis is a well-worn pattern in capital-intensive industries (railroads, telecoms, and fiber-optic networks all went through similar debt-fueled buildout cycles). It works well as long as two things hold: borrowing costs stay low, and the revenue the investment is supposed to generate actually shows up on schedule. When either assumption wobbles, the most leveraged players are the first to feel it.\n\n## The story\n\nThis week supplied evidence that both assumptions are being tested at once. Nscale, a data-center operator, is reportedly considering selling its flagship data-center campus — a 2,250-acre site in West Virginia — as one of several options to raise capital amid what reporting describes as financial uncertainty. The news itself became a catalyst: it helped trigger a renewed selloff in AI-linked stocks, described by the Wall Street Journal as a reaction to \"Nscale's data-center pause.\"\n\nThat selloff did not stay contained to one company. Technology-heavy stock markets in Taiwan and South Korea — both deeply exposed to the chip supply chain — led a broader Asian tech rout, and Japan's Nikkei fell sharply as investors reacted to concerns about financing costs for the AI buildout generally. Underpinning all of it was a US inflation report that came in hot enough to firm up expectations that the Federal Reserve will keep raising interest rates. Higher rates raise the cost of the floating-rate and refinanced debt that much of this buildout depends on, which squeezes the economics of projects that were underwritten when money was cheaper.\n\nSeparately, Israeli financial outlet TheMarker reported that the AI \"trust crisis\" — driven partly by continued congressional scrutiny of Nvidia and CEO Jensen Huang — is now creating cracks in the memory-chip market, with investors betting the current super-cycle in memory prices will end sooner than expected. That is a second channel through which doubts about AI's near-term economics are starting to feed back into company-level financial outcomes.\n\n## Second-order effects\n\nWhen a leveraged operator's financing gets tighter, selling an asset — rather than issuing new debt or equity — becomes the cheapest way to raise cash and delever (reduce debt relative to the balance sheet). That is exactly the kind of option Nscale is reportedly weighing. If more operators follow the same path, expect to see more asset sales and consolidation in the data-center sector, as financially stronger players (or outside capital, including sovereign wealth and private equity money that has already been flowing into AI infrastructure deals) pick up assets from weaker ones at a discount.\n\nThe pressure also flows upstream into the chip supply chain. If data-center construction slows or pauses, demand for the chips, power equipment and components that feed those projects slows too — which is part of why Taiwanese and Korean chip-exposed markets, not just US tech stocks, sold off.\n\n## What to watch next\n\nThree things will show whether this is a brief wobble or the start of a broader repricing of AI-infrastructure risk: whether Nscale (or peers) actually complete asset sales rather than just explore them; whether credit spreads on data-center and AI-infrastructure debt widen further as lenders demand more compensation for risk; and whether the Fed's actual rate decisions in the coming months match the hawkish expectations already priced in by markets. A Fed that hikes less than feared would ease the pressure; a Fed that confirms it would make this week's stress look like the early stage of a larger shakeout."
+      },
+      "he": {
+        "headline": "סדקים בבועת החוב שמימנה את בניית מרכזי הנתונים של ה-AI",
+        "scroll": "הניסיון של חברת נסקייל (Nscale) למכור את אתר מרכז הנתונים הדגל שלה בארה\"ב, צניחה נוספת במניות השבבים באסיה ואזהרות מוול סטריט על מינוף (leverage) חושפים שמימון בועת ה-AI מתחיל להיסדק.",
+        "coffee": "חברת מרכזי הנתונים נסקייל (Nscale) בוחנת מכירה של הקמפוס הדגל שלה בווסט וירג'יניה, בשטח של כ-2,250 אקר, כאחת האפשרות לגיוס הון על רקע אי-ודאות פיננסית - והחדשה עצמה הספיקה כדי להצית מכירה מחודשת במניות הקשורות ל-AI. באותו יום הובילו בורסות השבבים של טייוואן, דרום קוריאה ויפן צניחה רחבה יותר בטכנולוגיה, ו\"וול סטריט ג'ורנל\" דיווח על סימנים מצטברים למתח במימון הבנייה: קצב בנייה מואט של מרכזי נתונים, סיכון גדל לחדלות פירעון (default risk), ומלווים זהירים יותר.\n\nהחוט המקשר הוא מימון. חלק גדול מבניית מרכזי הנתונים ל-AI מומן בחוב (debt financing): מפעילים לוקחים הלוואות גדולות על חשבון ביקוש עתידי לכוח מחשוב, בהנחה שההכנסות מ-AI יצמחו מהר יותר מעלות שירות החוב. ההנחה הזו קשה יותר להתגשם כשהריבית עולה - הפד האמריקאי צפוי להמשיך להעלות ריבית לאחר נתון אינפלציה חם - כי כל דולר של חוב בריבית משתנה הופך יקר יותר למימון, בזמן שההכנסות שאמורות לגבות אותו עדיין לא הוכחו.\n\nמפעיל ממונף מאוד כמו נסקייל הוא המקום הראשון שבו הלחץ הזה מתגלה: מכירת נכס דגל היא דרך לגייס מזומן ולהקטין את רמת המינוף (deleverage) כשמחזור חוב חדש הופך יקר או קשה יותר להשגה. זה לא אומר שהביקוש ל-AI התפוגג - זה אומר שההנחות של כסף זול שעליהן נבנתה הבנייה האדירה הזו נבדקות כעת במציאות.",
+        "deep": "## רקע\n\nבועת הבינה המלאכותית (AI) של השנים האחרונות היתה לא פחות סיפור מימוני מאשר סיפור טכנולוגי. אימון והרצה של מודלי שפה גדולים דורשים מרכזי נתונים עצומים מלאי שבבים, ואלה מצריכים הוצאות הון (capex) אדירות על קרקע, מבנים, תשתיות חשמל והשבבים עצמם. במקום לממן את כל זה מתוך תזרים מזומנים קיים, הרבה מהחברות שבונות את התשתית הזו - יצרניות שבבים, ספקיות מחשוב עננים ומפעילים ייעודיים של מרכזי נתונים - נשענו בכבדות על מימון בחוב (debt financing): לקיחת הלוואות עכשיו על סמך הערכה שההכנסות המונעות על ידי AI יצמחו מהר דיו כדי לכסות את הריבית ובסוף להחזיר את הקרן.\n\nזה דגם מוכר בתעשיות עתירות הון (מסילות רכבת, רשתות טלקום וסיבים אופטיים עברו מחזורי בנייה מבוססי-חוב דומים). הוא עובד כל עוד שני דברים מחזיקים: עלות הגיוס נשארת נמוכה, וההכנסות שההשקעה אמורה לייצר באמת מגיעות בזמן. כשאחת מההנחות האלה מתנדנדת, השחקנים הממונפים ביותר הם הראשונים לחוש בכך.\n\n## הסיפור\n\nהשבוע הביא עדות לכך ששתי ההנחות נבדקות בבת אחת. נסקייל (Nscale), מפעילת מרכזי נתונים, שוקלת למכור את קמפוס מרכז הנתונים הדגל שלה - אתר של 2,250 אקר בווסט וירג'יניה - כאחת מכמה אפשרויות לגיוס הון על רקע מה שדיווחים מתארים כאי-ודאות פיננסית. החדשה עצמה הפכה לזרז: היא עזרה להצית מכירה מחודשת במניות הקשורות ל-AI, שתוארה על ידי \"וול סטריט ג'ורנל\" כתגובה ל\"השבתת מרכז הנתונים של נסקייל\".\n\nהמכירה הזו לא נשארה מוגבלת לחברה אחת. בורסות עתירות טכנולוגיה בטייוואן ובדרום קוריאה - שתיהן חשופות מאוד לשרשרת האספקה של השבבים - הובילו צניחה רחבה יותר באסיה, ומדד הניקיי היפני צנח בחדות על רקע חששות ממימון בניית ה-AI באופן כללי. ברקע כל זה עמד נתון אינפלציה חם בארה\"ב, שחיזק את הציפיות להמשך העלאות ריבית מצד הפד. ריבית גבוהה יותר מעלה את עלות החוב בריבית משתנה (floating-rate) ושל מחזור החוב, שעליו נשענת חלק גדול מהבנייה, ומכווצת את הכלכלה של פרויקטים שתוכננו כשהכסף היה זול יותר.\n\nבנפרד, אתר \"דה מרקר\" דיווח ש\"משבר האמון\" ב-AI - שמונע בין היתר מבדיקה מתמשכת בקונגרס האמריקאי של אנבידיה ומנכ\"לה ג'נסן הואנג - יוצר כעת סדקים גם בשוק שבבי הזיכרון, כאשר משקיעים מהמרים שמחזור-העל (super-cycle) הנוכחי במחירי הזיכרון יסתיים מוקדם מהצפוי. זהו ערוץ שני שבו ספקות לגבי הכלכלה הקרובה של AI מתחילים לחזור ולהשפיע על תוצאות פיננסיות בפועל של חברות.\n\n## אפקטים מסדר שני\n\nכשהמימון של מפעיל ממונף מתקשה, מכירת נכס - ולא הנפקת חוב או הון חדש - היא הדרך הזולה ביותר לגייס מזומן ולהקטין מינוף (deleverage). זו בדיוק האפשרות שנסקייל, לפי הדיווחים, בוחנת. אם מפעילים נוספים ילכו בדרך הזו, אפשר לצפות ליותר מכירות נכסים ולאיחוד (consolidation) בענף מרכזי הנתונים, כאשר שחקנים חזקים יותר פיננסית - או הון חוץ, כולל קרנות עושר ממלכתיות והון פרטי שכבר זרמו לעסקאות תשתית AI - יקנו נכסים משחקנים חלשים יותר במחיר מוזל.\n\nהלחץ גם זורם במעלה שרשרת האספקה. אם בניית מרכזי נתונים מואטת או נעצרת, גם הביקוש לשבבים, לציוד חשמל ולרכיבים שמזינים את הפרויקטים האלה מואט - וזו אחת הסיבות לכך שבורסות החשופות לשבבים בטייוואן ובקוריאה, לא רק מניות הטכנולוגיה האמריקאיות, נפלו.\n\n## מה לעקוב אחריו\n\nשלושה דברים יגידו אם זו תנודה חולפת או התחלה של תמחור מחדש רחב יותר של סיכון תשתיות ה-AI: האם נסקייל (או מתחרותיה) ישלימו בפועל מכירות נכסים ולא רק יבחנו אותן; האם מרווחי האשראי (credit spreads) על חוב מרכזי נתונים ותשתיות AI יתרחבו עוד יותר, כשמלווים דורשים יותר תמורה על הסיכון; והאם החלטות הריבית בפועל של הפד בחודשים הקרובים יתאמו לציפיות הניציות שהשווקים כבר מתמחרים. פד שיעלה ריבית פחות מהחשש יקל על הלחץ; פד שיאשר אותו יגרום למתח של השבוע הזה להיראות כשלב מוקדם בטלטלה גדולה יותר."
+      },
+      "tags": [
+        "ai",
+        "data-centers",
+        "debt-financing",
+        "interest-rates"
+      ],
+      "sources": [
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+          "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+          "url": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Nscale board considers selling off flagship West Virginia site",
+          "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "משבר האמון ב–AI יוצר סדקים בשוק שבבי הזיכרון",
+          "url": "https://www.themarker.com/wallstreet/2026-12-10/ty-article/.premium/000001a2-5ec5-d337-a7a6-dfd527080000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4113.9302,
+      "prev_close": 4119.1699,
+      "change_pct": -0.13,
+      "as_of": "2026-12-10"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7046.5698,
+      "prev_close": 7258.0698,
+      "change_pct": -2.91,
+      "as_of": "2026-12-10"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3324,
+      "prev_close": 3.2728,
+      "change_pct": 1.82,
+      "as_of": "2026-12-11"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.44,
+      "prev_close": 89.7,
+      "change_pct": -1.4,
+      "as_of": "2026-12-10"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 46747.1016,
+      "prev_close": 50420.1289,
+      "change_pct": -7.28,
+      "as_of": "2026-12-11"
+    }
+  }
+}
