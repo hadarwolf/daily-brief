@@ -28,18 +28,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-11T19:45:00Z",
-     "home": "Auxerre",
-     "away": "Toulouse",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-11T19:45:00Z",
      "home": "Udinese",
      "away": "Frosinone",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-11T19:45:00Z",
+     "home": "Auxerre",
+     "away": "Toulouse",
      "status": "TIMED",
      "score": null
     },
@@ -676,6 +676,288 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "title": "Have Newcastle made a mistake letting Woltemade go?",
      "published": "2026-12-11T07:45:43+00:00",
      "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies."
+    }
+   ]
+  },
+  {
+   "outlet": "ESPN NBA",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_nba#0",
+     "title": "Grading both sides of the head-scratching Nets-Pelicans trade: Why did both teams do this deal?",
+     "published": "2026-12-11T18:00:18+00:00",
+     "summary": "We determine the on-court impact, financial implications and beyond as the league barrels toward the Feb. 11 trade deadline."
+    },
+    {
+     "ref": "espn_nba#1",
+     "title": "Is Trey Murphy the big winner in Pelicans-Nets deal?",
+     "published": "2026-12-11T17:20:43+00:00",
+     "summary": "Eric Moody thinks Trey Murphy III has the most to gain after the Brooklyn Nets-New Orleans Pelicans trade."
+    },
+    {
+     "ref": "espn_nba#2",
+     "title": "'Everybody got served': The Spurs' return to the NBA Cup Final is more than revenge",
+     "published": "2026-12-11T14:26:55+00:00",
+     "summary": "The Spurs are back in the NBA Cup final and they're ready to amend unfinished business."
+    },
+    {
+     "ref": "espn_nba#3",
+     "title": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "The Nets are trading Michael Porter Jr., Terance Mann, two first-rounders and two second-rounders to the Pelicans for Trey Murphy III and Jordan Poole, sources said."
+    },
+    {
+     "ref": "espn_nba#4",
+     "title": "Dwyane Wade's son Zaire charged with attempted murder after June arrest",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "Zaire Wade pleaded not guilty to four charges, including attempted murder and animal cruelty, after an indictment was unsealed this week in Los Angeles."
+    },
+    {
+     "ref": "espn_nba#5",
+     "title": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history."
+    },
+    {
+     "ref": "espn_nba#6",
+     "title": "Sixers booed at home in 'poorest performance of the season'",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "The Sixers tied their season low in points in the 110-93 loss to the short-handed Pistons."
+    },
+    {
+     "ref": "espn_nba#7",
+     "title": "Sources: Pistons' Cunningham (knee) set to be reevaluated in 2 weeks",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "Pistons guard Cade Cunningham is expected to miss two more weeks before his injured right knee is reevaluated, sources told ESPN."
+    },
+    {
+     "ref": "espn_nba#8",
+     "title": "Moody ramping up, Butler advancing through rehab as Dubs eye midseason return",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "Both of the Warriors' injured wings, Jimmy Butler and Moses Moody, are advancing to the later stages of their rehab process."
+    },
+    {
+     "ref": "espn_nba#9",
+     "title": "NBA fines Grizzlies' Stewart $60,000 for improper conduct",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "The NBA fined Memphis Grizzlies forward-center Isaiah Stewart $60,000 on Thursday for improper conduct toward a game official."
+    },
+    {
+     "ref": "espn_nba#10",
+     "title": "No place like home: Return to Hinkle, Butler special for Celtics' Stevens",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "Celtics president Brad Stevens said it was surreal to return to Butler's Hinkle Fieldhouse for the NBA Cup Final. \"This place continues to show up in a great way,\" he said."
+    },
+    {
+     "ref": "espn_nba#11",
+     "title": "👀 Lakers legend named 2027 Met Gala co-chair, thanks KAT",
+     "published": "2026-12-11T14:25:26+00:00",
+     "summary": "The Lakers' legend will make his Met Gala debut as a co-chair in May."
+    },
+    {
+     "ref": "espn_nba#12",
+     "title": "NBA trade intel: What we're hearing on AD, Zion, Herro and more top targets",
+     "published": "2026-12-11T14:25:18+00:00",
+     "summary": "Brian Windhorst and Tim MacMahon examine the trade markets surrounding AD, Zion and six more stars."
+    },
+    {
+     "ref": "espn_nba#13",
+     "title": "Four big questions on the 2027 NBA draft: Is the race for No. 1 already over?",
+     "published": "2026-12-11T07:32:23+00:00",
+     "summary": "Jeremy Woo answers the big questions surrounding the 2027 NBA draft, including early impacts of the lottery."
+    },
+    {
+     "ref": "espn_nba#14",
+     "title": "New 2027 mock draft: Who the Pelicans, Wizards take at the top",
+     "published": "2026-12-11T07:32:23+00:00",
+     "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?"
+    },
+    {
+     "ref": "espn_nba#15",
+     "title": "What if Chris Paul had joined the Lakers 15 years ago? The 12 wild ripple effects on NBA stars",
+     "published": "2026-12-11T07:21:03+00:00",
+     "summary": "On the 15th anniversary of the Paul trade that never happened, let's examine the trajectories of 12 stars who could've had very different careers."
+    },
+    {
+     "ref": "espn_nba#16",
+     "title": "What the Lakers need from their now-unquestioned No. 2: Austin Reaves",
+     "published": "2026-12-11T07:21:03+00:00",
+     "summary": "With Luka Doncic on a historic pace, the Lakers and Reaves both know his role must expand."
+    },
+    {
+     "ref": "espn_nba#17",
+     "title": "Young stars, rising potential and future faces of the league",
+     "published": "2026-12-10T22:16:24+00:00",
+     "summary": "ESPN's 25 under 25 rankings have gotten a significant overhaul. See which young stars headline our 2026 update, and who barely makes the cut."
+    },
+    {
+     "ref": "espn_nba#18",
+     "title": "NBA Power Rankings: Lessons learned from the NBA Cup for all 30 teams",
+     "published": "2026-12-10T13:24:26+00:00",
+     "summary": "Contender or pretenders? Lessons learned from the NBA Cup and updated rankings for all 30 teams."
+    },
+    {
+     "ref": "espn_nba#19",
+     "title": "'It's complicated': What to make of the NBA's early-season injury wave",
+     "published": "2026-12-10T13:24:26+00:00",
+     "summary": "Players, coaches and league insiders offer their thoughts on the early-season injury onslaught."
+    },
+    {
+     "ref": "espn_nba#20",
+     "title": "Through grief, change and a ring, KAT knows his 'value'. Do the Knicks?",
+     "published": "2026-12-10T11:41:30+00:00",
+     "summary": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out."
+    }
+   ]
+  },
+  {
+   "outlet": "ESPN FC",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_soccer#0",
+     "title": "USWNT to face familiar foe Sweden at Women's World Cup after tough draw",
+     "published": "2026-12-11T18:10:45+00:00",
+     "summary": "The United States will face a rematch with familiar foe Sweden in the group stage of the 2027 Women's World Cup after being handed a tough draw on Friday in Rio de Janeiro."
+    },
+    {
+     "ref": "espn_soccer#1",
+     "title": "Draw recap: U.S. opens vs. Philippines, also faces Republic of Ireland, Sweden",
+     "published": "2026-12-11T18:10:45+00:00",
+     "summary": "null"
+    },
+    {
+     "ref": "espn_soccer#2",
+     "title": "Flick suggests Barcelona leaning towards no January signings",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "Hansi Flick says Barcelona are leaning away from making January signings despite calls for them to strengthen in defence."
+    },
+    {
+     "ref": "espn_soccer#3",
+     "title": "Arteta: Saka to return to full Arsenal training within two weeks",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "Mikel Arteta has said Bukayo Saka is set to return to full training before Christmas as he bids to overcome a quad injury."
+    },
+    {
+     "ref": "espn_soccer#4",
+     "title": "FIFA cancels in-person The Best gala, online relaunch planned for '27",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027."
+    },
+    {
+     "ref": "espn_soccer#5",
+     "title": "Liverpool captain Van Dijk a doubt for Leeds clash - Iraola",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "Virgil van Dijk remains a major injury doubt for Liverpool's Premier League match against Leeds after sitting out training on Thursday."
+    },
+    {
+     "ref": "espn_soccer#6",
+     "title": "Miami still in negotiations with Suárez over new deal for 2027",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "Inter Miami CF remains in negotiations with Luis Suarez over a contract extension after his current deal expired following the end of the 2026 MLS playoffs."
+    },
+    {
+     "ref": "espn_soccer#7",
+     "title": "🦖 Ranking every Women's World Cup mascot",
+     "published": "2026-12-11T17:38:45+00:00",
+     "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first."
+    },
+    {
+     "ref": "espn_soccer#8",
+     "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+     "published": "2026-12-11T17:38:44+00:00",
+     "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday."
+    },
+    {
+     "ref": "espn_soccer#9",
+     "title": "USMNT's Brenden Aaronson out for 3 months after foot surgery",
+     "published": "2026-12-11T17:38:44+00:00",
+     "summary": "United States midfielder Brenden Aaronson has had foot surgery, Leeds coach Daniel Farke said Friday, and will miss three months of Premier League games."
+    },
+    {
+     "ref": "espn_soccer#10",
+     "title": "Poch warns injured United player: Miss a meeting, buy me dinner",
+     "published": "2026-12-11T17:38:44+00:00",
+     "summary": "Mauricio Pochettino has playfully warned one of his injured Manchester United players that he will have to buy him dinner if he misses another team meeting."
+    },
+    {
+     "ref": "espn_soccer#11",
+     "title": "2027 Women's World Cup Power Rankings: USWNT doesn't have favorites tag",
+     "published": "2026-12-11T15:12:39+00:00",
+     "summary": "The 2027 Women's World Cup is a little over six months away. Ahead of Friday's draw, who are the contenders and who are the pretenders?"
+    },
+    {
+     "ref": "espn_soccer#12",
+     "title": "Ranking the Premier League managers in their first season at their clubs: From Alonso to Iraola",
+     "published": "2026-12-11T10:52:14+00:00",
+     "summary": "Of the eight current Premier League bosses who began their jobs in the summer, who is making their team better? And who is actively making them worse?"
+    },
+    {
+     "ref": "espn_soccer#13",
+     "title": "The pressure's on Man United to sign quality reinforcements in January",
+     "published": "2026-12-11T10:52:14+00:00",
+     "summary": "It's hard to do good transfer business in January, but Man United's needs and real threat of relegation mean they have to act. And the pressure is on to make the right moves."
+    },
+    {
+     "ref": "espn_soccer#14",
+     "title": "Transfer rumors, news: Man United, Chelsea want Rüdiger",
+     "published": "2026-12-11T09:30:23+00:00",
+     "summary": "Manchester United and Chelsea could be set to battle it out to sign Real Madrid defender Antonio Rüdiger. Transfer Talk has the latest."
+    },
+    {
+     "ref": "espn_soccer#15",
+     "title": "ESPN ScoutCenter: Who is the left winger Arsenal need instead of Vinícius Júnior?",
+     "published": "2026-12-11T09:29:56+00:00",
+     "summary": "Arsenal are looking to sign a left winger in January, but given that Real Madrid's Vinícius Júnior is unlikely to arrive, who should the club target instead?"
+    },
+    {
+     "ref": "espn_soccer#16",
+     "title": "Soccer's main characters this week: Arsenal, Bayern Munich are in real trouble",
+     "published": "2026-12-11T08:32:13+00:00",
+     "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was."
+    },
+    {
+     "ref": "espn_soccer#17",
+     "title": "Is Bayern Munich's season falling apart?",
+     "published": "2026-12-11T08:32:13+00:00",
+     "summary": "Bayern's shocking loss to Slavia Prague, plus all the other moments that mattered from Matchday 6."
+    },
+    {
+     "ref": "espn_soccer#18",
+     "title": "Mbappé's stunning goal shows why he's the world's best, even without a Ballon d'Or",
+     "published": "2026-12-10T15:50:29+00:00",
+     "summary": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere."
+    },
+    {
+     "ref": "espn_soccer#19",
+     "title": "Gulf in class plain to see as Mbappé rips Arsenal apart",
+     "published": "2026-12-10T15:50:29+00:00",
+     "summary": "Arsenal's lack of attacking stardust was exposed on Wednesday, with Kylian Mbappé silencing the home crowd."
+    },
+    {
+     "ref": "espn_soccer#20",
+     "title": "MLS conference finals predictions: Who's going to MLS Cup?",
+     "published": "2026-12-10T08:19:24+00:00",
+     "summary": "MLS is down to its final four, but which will make it to the final with hopes of winning their first MLS Cup? ESPN's analysts make their predictions."
+    },
+    {
+     "ref": "espn_soccer#21",
+     "title": "Conference semifinal talking points: Final four on the verge of first MLS Cup",
+     "published": "2026-12-10T08:19:24+00:00",
+     "summary": "The last four standing in the MLS Cup playoffs have never lifted the trophy before. How did they get this far? ESPN looks back at the conference semis."
+    },
+    {
+     "ref": "espn_soccer#22",
+     "title": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+     "published": "2026-12-10T08:07:12+00:00",
+     "summary": "Despite Florian Wirtz's good form, Liverpool's wastefulness in attack and poor game management are cause for concern ahead of a pivotal run of matches."
+    },
+    {
+     "ref": "espn_soccer#23",
+     "title": "Rodri reminds Man City what they lost as Barcelona earn statement win",
+     "published": "2026-12-10T08:07:12+00:00",
+     "summary": "Man City's three big-money midfield signings weren't enough to replace Rodri, who ran the show for Barcelona in a hard-fought Champions League win."
     }
    ]
   },

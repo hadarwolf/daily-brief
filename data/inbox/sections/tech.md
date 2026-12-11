@@ -20,201 +20,123 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+     "published": "2026-12-11T18:13:47+00:00",
+     "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost."
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
      "published": "2026-12-11T16:25:10+00:00",
      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\""
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "We may have spotted the first exomoons",
      "published": "2026-12-11T16:08:58+00:00",
      "summary": "We're not sure if the planet they're orbiting orbits a star."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
      "published": "2026-12-11T13:34:23+00:00",
      "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#4",
      "title": "The passport data of world leaders was exposed by flaws in border systems",
      "published": "2026-12-11T11:00:59+00:00",
      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities."
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#5",
      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
      "published": "2026-12-10T22:31:22+00:00",
      "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH."
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#6",
      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
      "published": "2026-12-10T21:02:53+00:00",
      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#7",
      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
      "published": "2026-12-10T19:48:22+00:00",
      "summary": "Panos Panay hints at smart glasses and various form factors."
     },
     {
-     "ref": "ars_technica#7",
+     "ref": "ars_technica#8",
      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
      "published": "2026-12-10T19:06:48+00:00",
      "summary": "Polymarket claims speech violation after being forced to halt trading in Utah."
     },
     {
-     "ref": "ars_technica#8",
+     "ref": "ars_technica#9",
      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
      "published": "2026-12-10T18:41:42+00:00",
      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\""
     },
     {
-     "ref": "ars_technica#9",
+     "ref": "ars_technica#10",
      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
      "published": "2026-12-10T17:25:57+00:00",
      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook."
     },
     {
-     "ref": "ars_technica#10",
+     "ref": "ars_technica#11",
      "title": "The 2027 Rivian R2 more than lives up to the hype",
      "published": "2026-12-10T16:19:39+00:00",
      "summary": "The electric midsize SUV goes right to the head of the pack."
     },
     {
-     "ref": "ars_technica#11",
+     "ref": "ars_technica#12",
      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
      "published": "2026-12-10T15:15:14+00:00",
      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons."
     },
     {
-     "ref": "ars_technica#12",
+     "ref": "ars_technica#13",
      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
      "published": "2026-12-10T15:00:00+00:00",
      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\""
     },
     {
-     "ref": "ars_technica#13",
+     "ref": "ars_technica#14",
      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
      "published": "2026-12-09T23:04:03+00:00",
      "summary": "\"There is a time for many words, and there is also a time for sleep.\""
     },
     {
-     "ref": "ars_technica#14",
+     "ref": "ars_technica#15",
      "title": "Microsoft finally addresses years of complaints about Windows Search",
      "published": "2026-12-09T22:18:23+00:00",
      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
     },
     {
-     "ref": "ars_technica#15",
+     "ref": "ars_technica#16",
      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
      "published": "2026-12-09T21:49:28+00:00",
      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances."
     },
     {
-     "ref": "ars_technica#16",
+     "ref": "ars_technica#17",
      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
      "published": "2026-12-09T21:29:30+00:00",
      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel."
     },
     {
-     "ref": "ars_technica#17",
+     "ref": "ars_technica#18",
      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
      "published": "2026-12-09T21:15:28+00:00",
      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
     },
     {
-     "ref": "ars_technica#18",
+     "ref": "ars_technica#19",
      "title": "Google will spin up quantum computer at MIT in 2028",
      "published": "2026-12-09T20:36:12+00:00",
      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT."
-    },
-    {
-     "ref": "ars_technica#19",
-     "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-     "published": "2026-12-09T20:25:04+00:00",
-     "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video."
-    }
-   ]
-  },
-  {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "על חודו של תא: כך נראה הגמר הדרמטי של אליפות העולם באקסל",
-     "published": "2026-12-11T14:23:40+00:00",
-     "summary": "לאס וגאס מארחת לא מעט אירועים גדולים. מתחרויות של פורמולה 1, לסופרבול, רסלמניה, קרבות אגרוף ו-UFC אגדיים וכמובן כנסים טכנולוגיים כמו CES ו-AWS re:Invent. אבל אם תשאלו אותנו, יש אירוע אחד שמתקיים מדי שנה בלאס וגאס והוא לא פחות מותח, מורט עצבים ומרשים מהאחרים: אליפות העולם באקסל. כל הנוסחאות מובילות לווגאס קודם כל, ונזכיר את […] The post על חודו של תא: כך נראה הגמר הדרמטי של אליפות העולם באקסל appea"
-    },
-    {
-     "ref": "geektime#1",
-     "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI",
-     "published": "2026-12-11T12:14:28+00:00",
-     "summary": "בעידן שבו סוכני AI כבר כותבים את כל הקוד במקומנו, עבודת הפיתוח הופכת בהדרגה לסדרה של פרומפטים ואישורים בעיקר – כשחלק מהעבודה אפילו לא דורש מקלדת אלא פקודות קוליות. בשוק אמנם צצים כבר גאדג'טים ייעודיים בדיוק למטרה הזו, אבל CTO ישראלי אחד החליט לשלב את העתיד וההווה דווקא עם העבר שלנו עם פתרון נוסטלגי במיוחד: […] The post המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#2",
-     "title": "בזמן שבישראל עושים הכל כדי שלא נקנה אותם, הרכבים החשמליים עוקפים את הבנזין באירופה",
-     "published": "2026-12-11T08:45:08+00:00",
-     "summary": "אין יותר מדי ספק שהרומן של מדינת ישראל עם רכבים חשמליים הסתיים. השנים שבהן רכבים חשמליים הפכו לרכבים הנמכרים ביותר בישראל נראות רחוקות, ומסירות הרכבים החשמליים בישראל ירדו בכ-27% בינואר-נובמבר לעומת התקופה המקבילה אשתקד – דווקא בזמן שמחירי הדלק מזנקים. אבל הנתון הזה מעצבן עוד יותר כשמסתכלים מה קורה בינתיים במדינות האיחוד האירופי – שם […] The post בזמן שבישראל עושים הכל כדי שלא נקנה אותם, הרכבים הח"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "בלי שקל לתוקפים: מפתח ישראלי הציל 130 גיגה-בייט ממתקפת כופר בעזרת קלוד",
-     "published": "2026-12-11T07:35:45+00:00",
-     "summary": "מתקפות כופר עלולות להיות מכה נוראית לקורבנות, שצריכים להחליט אם לפתוח את הארנק כדי אולי לקבל בחזרה מידע חשוב או לסרב לשלם ולדעת שהמידע שלהם יוצפן לנצח. אבל במקרה של מפתח ישראלי, שיתוף פעולה שלו ושל קלוד הצליח להחזיר לו מידע, שהוא חשב שלא יראה שוב לעולם. \"להחזיק טרה-בייט של זבל מוצפן זה בזבוז מקום\" […] The post בלי שקל לתוקפים: מפתח ישראלי הציל 130 גיגה-בייט ממתקפת כופר בעזרת קלוד appeared first on"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "\"רוצה לעלות אליי לראות מה בניתי בקלוד?\"",
-     "published": "2026-12-10T16:55:40+00:00",
-     "summary": "כולנו מכירים את הבוקר הזה. אתם עוד לפני השלוק הראשון של הקפה, ומישהו כבר אורב לכם ליד העמדה עם ניצוץ מטורף בעיניים. הוא לא ישן הלילה. הוא ישב עד ארבע בבוקר ובנה כלי שמסתנכרן עם סלאק, ג'ירה, היומן ועוד שלוש מערכות שאף אחד בארגון לא ידע בכלל שיש להן API. \"בוא שנייה\", הוא אומר, \"אני […] The post \"רוצה לעלות אליי לראות מה בניתי בקלוד?\" appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "עכשיו ללא תשלום: אחד המשחקים הכי טובים שלא שיחקתם בהם השנה",
-     "published": "2026-12-10T15:33:20+00:00",
-     "summary": "השבוע עומד להיות אחד השבועות הסוערים ביותר בקולנוע, כאשר לצד Dune 3, יעלה למסכים גם \"הנוקמים: עלייתו של ד\"ר דום\" (דומסדיי, בחייאת). אבל מה אם אני אגיד לכם שעד אז, אתם יכולים להספיק לעשות בינג' על סדרת סופר-הירוז מוצלחת ומבדרת לא פחות שמעולם לא שמעתם עליה, ובחינם? ה-Avengers מ-Temu? בסוף השנה שעברה סיפרנו לכם על […] The post עכשיו ללא תשלום: אחד המשחקים הכי טובים שלא שיחקתם בהם השנה appeared first "
-    },
-    {
-     "ref": "geektime#6",
-     "title": "פרסום ראשון: Muse, סוכן ה-AI של מטא, בדרך להשקה בישראל",
-     "published": "2026-12-10T11:42:38+00:00",
-     "summary": "אחרי שנים שמטא שפכה הררי כספים על ה-MetaVerse וחוקרי AI, ומצאה את עצמה משתרכת מאחור בעולמות ה-AI, נראה שהיא מצאה אותו לאחרונה עם Muse, סוכן ה-AI שלה. ובכל פעם שכתבנו לכם עליו בחודשים האחרונים, שאלתם אותנו את אותה השאלה: מתי בישראל? ובכן, ממידע שהגיע לגיקטיים זה עומד לקרות בקרוב. הלהיט הגדול של מטא שהיה זמין […] The post פרסום ראשון: Muse, סוכן ה-AI של מטא, בדרך להשקה בישראל appeared first on גיקטי"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "נראה שפאלו אלטו רכשה 3 סטארטאפים ישראלים במכה",
-     "published": "2026-12-10T11:06:47+00:00",
-     "summary": "אנחנו לא יודעים אם בפאלו אלטו נטוורקס נזכרו שנשאר להם עודף תקציב לקראת סוף השנה או שחודש הקניות של נובמבר עשה את שלו, אבל אחרי כמה חודשים שקטים בישראל, ענקית הסייבר האמריקאית רוכשת שלושה סטארטאפים ישראלים. בין היתר מדובר בחברה של יוצאי Dome9, בסטארטאפ צעיר שנחשף רק ביולי האחרון, ובאקזיט של עשרות מיליונים לחברה שלא […] The post נראה שפאלו אלטו רכשה 3 סטארטאפים ישראלים במכה appeared first on גיקטיים"
-    },
-    {
-     "ref": "geektime#8",
-     "title": "חוקרים ישראלים הצליחו להפוך כל חפץ למיקרופון",
-     "published": "2026-12-10T10:04:22+00:00",
-     "summary": "מכירים את הפתגם \"אוזניים לכותל\"? אז נראה שבמכון ויצמן החליטו לקחת את הקלישאה הזו צעד אחד קדימה ולהפוך כמעט כל חפץ בחדר – לא רק הקיר – למיקרופון. במחקר חדש שהוצג בכנס Computer Vision and Pattern Recognition 2026, הציגו חוקרים ממעבדתו של ד\"ר מרק שיינין במכון ויצמן טכנולוגיה שמסוגלת לשחזר מוזיקה וצלילים באמצעות צילום של […] The post חוקרים ישראלים הצליחו להפוך כל חפץ למיקרופון appeared first on גיקטי"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בשנה; מזהירה לראשונה מהקנסות שבדרך",
-     "published": "2026-12-10T08:26:28+00:00",
-     "summary": "ג'נסן הואנג אמנם חזר לכיסא המנכ\"ל של אנבידיה אחרי סאגת ההתפטרות שהרעידה את עמק הסיליקון, אבל הדוח הרבעוני החדש של החברה מראה שהסיפור רחוק מלהיגמר. בין שכר בסיס מפתיע, חקירות פדרליות שממשיכות להתגלגל וליקויים פנימיים שנחשפו – המספרים שמאחורי הקאמבק מציירים תמונה מורכבת הרבה יותר מהדוחות המרשימים. המחליפה שתקבל עד 20 מיליון דולר NVIDIA פרסמה […] The post אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בש"
-    },
-    {
-     "ref": "geektime#10",
-     "title": "גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט",
-     "published": "2026-12-10T07:47:10+00:00",
-     "summary": "מהפכת ה-AI תופסת את גוגל שוב ושוב לא מוכנה, כאשר המתחרות שלה קובעות את כיוון השוק, וגוגל מוצאת את עצמה נאלצת להגיב באיחור. זה קרה עם ChatGPT, זה קרה עם שילוב של AI בדפדפנים, ב-Vibe Coding, ועכשיו גם בתחום האייג'נטים. גם הפעם היא מגיבה באיחור עם הטייק שלה על התחום. הכירו את ה-Minis החדשים שלכם. […] The post גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#11",
-     "title": "פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה",
-     "published": "2026-12-09T20:44:40+00:00",
-     "summary": "ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בעשרות מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים […] The post פאלו אלטו רוכשת סטארטאפ ישראלי שנ"
     }
    ]
   },
@@ -226,91 +148,85 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Stop the STOP CSAM Act",
      "published": "2026-12-11T15:49:40+00:00",
-     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 509 # Comments: 155"
+     "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 528 # Comments: 162"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Radius",
      "published": "2026-12-11T14:57:28+00:00",
-     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 174 # Comments: 120"
+     "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 182 # Comments: 130"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "HashiCorp hasn't updated about the breach since 44 hours",
      "published": "2026-12-11T13:44:03+00:00",
-     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 205 # Comments: 73"
+     "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 218 # Comments: 76"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
      "published": "2026-12-11T12:28:05+00:00",
-     "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1403 # Comments: 648"
+     "summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1414 # Comments: 658"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Don McLean has died",
      "published": "2026-12-11T09:42:28+00:00",
-     "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 231 # Comments: 116"
+     "summary": "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 232 # Comments: 122"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "OpenFace – A permanent archive for open-source AI models",
      "published": "2026-12-11T08:57:01+00:00",
-     "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 540 # Comments: 117"
+     "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 573 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Compromising Global Passport, Visa and Immigration Systems",
      "published": "2026-12-11T08:17:03+00:00",
-     "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 348 # Comments: 126"
+     "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 356 # Comments: 129"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Is your son an open source AI hacker?",
      "published": "2026-12-11T05:00:21+00:00",
-     "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 946 # Comments: 163"
+     "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 958 # Comments: 166"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
      "published": "2026-12-11T01:58:35+00:00",
-     "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 458 # Comments: 261"
+     "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 468 # Comments: 263"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Pretraining data can play a large role in misalignment",
-     "published": "2026-12-11T01:42:06+00:00",
-     "summary": "Article URL: https://alignment.anthropic.com/2026/pretraining-misalignment/ Comments URL: https://news.ycombinator.com/item?id=50847451 Points: 237 # Comments: 175"
+     "title": "Bring back netbooks please",
+     "published": "2026-12-10T20:48:43+00:00",
+     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 558 # Comments: 523"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Bring back netbooks please",
-     "published": "2026-12-10T20:48:43+00:00",
-     "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 551 # Comments: 523"
+     "title": "GitLab pushes a prompt injection to every instance",
+     "published": "2026-12-10T20:13:06+00:00",
+     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 753 # Comments: 394"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "GitLab pushes a prompt injection to every instance",
-     "published": "2026-12-10T20:13:06+00:00",
-     "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 750 # Comments: 393"
+     "title": "Attention really is all you need",
+     "published": "2026-12-10T20:01:47+00:00",
+     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 765 # Comments: 256"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Attention really is all you need",
-     "published": "2026-12-10T20:01:47+00:00",
-     "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 759 # Comments: 256"
+     "title": "Evangelion UI",
+     "published": "2026-12-10T18:28:53+00:00",
+     "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 1002 # Comments: 177"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Evangelion UI",
-     "published": "2026-12-10T18:28:53+00:00",
-     "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 996 # Comments: 176"
-    },
-    {
-     "ref": "hn_frontpage#14",
      "title": "DeepSeek weighs $250B IPO, filing by February",
      "published": "2026-12-10T11:40:19+00:00",
-     "summary": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50836838 Points: 362 # Comments: 405"
+     "summary": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50836838 Points: 368 # Comments: 407"
     }
    ]
   },
@@ -500,63 +416,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "This is Microsoft’s new Windows 11 wallpaper",
+     "published": "2026-12-11T18:10:38+00:00",
+     "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+     "published": "2026-12-11T18:09:24+00:00",
+     "summary": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to […]"
+    },
+    {
+     "ref": "the_verge#2",
+     "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+     "published": "2026-12-11T18:02:18+00:00",
+     "summary": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]"
+    },
+    {
+     "ref": "the_verge#3",
+     "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+     "published": "2026-12-11T17:49:08+00:00",
+     "summary": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5 billion and $4 billion,\" Bloomberg says, while the New York Post reports a deal price between $3.75 billion and $4 billion - whatever the […]"
+    },
+    {
+     "ref": "the_verge#4",
      "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
      "published": "2026-12-11T17:23:51+00:00",
      "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign Intelligence Surveillance Act (FISA) before the holiday recess. But the fight for FISA isn't over yet - the House Rules Committee will reportedly revisit […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#5",
      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
      "published": "2026-12-11T16:40:45+00:00",
      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#6",
      "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
      "published": "2026-12-11T15:42:37+00:00",
      "summary": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the digital photo frame in black at Amazon, Best Buy, and Target for $114.99 ($85 off), which matches its […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#7",
      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
      "published": "2026-12-11T15:03:52+00:00",
      "summary": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black Friday, another $15 off that sale price is a nice holiday deal. The price will go back up at […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#8",
      "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
      "published": "2026-12-11T15:00:00+00:00",
      "summary": "I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo Kojima shipped in his Boktai vampire hunting games into a solar-powered analog button for my PC. […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#9",
      "title": "The minimalist phones are starting to figure it out",
      "published": "2026-12-11T15:00:00+00:00",
      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]"
-    },
-    {
-     "ref": "the_verge#6",
-     "title": "Android Auto’s big redesign is starting to roll out",
-     "published": "2026-12-11T14:52:05+00:00",
-     "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's infotainment system, featuring Google's Material 3 Expressive design, full-screen navigation, and a media player that you can […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "Everything looks like GTA VI now",
-     "published": "2026-12-11T14:00:00+00:00",
-     "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the police that seem to be lurking around every corner. Or maybe you find yourself parked outside of a […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Meta’s Muse Charm is a little too cute",
-     "published": "2026-12-11T13:00:00+00:00",
-     "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-     "published": "2026-12-11T13:00:00+00:00",
-     "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]"
     }
    ]
   }

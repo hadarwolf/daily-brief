@@ -18,87 +18,87 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Where to Eat in London When the Christmas Crowds Get Too Much",
+     "published": "2026-12-11T18:11:07+00:00",
+     "summary": "Where to Eat in London When the Christmas Crowds Get Too Much Here are five top restaurants and pubs, from a hidden Tower Bridge Cantonese spot to Soho’s famed The Devonshire, that deliver when the city gets overwhelming. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "Quantum Space CEO on the Next Space Race",
      "published": "2026-12-11T17:48:32+00:00",
      "summary": "The space race has a new entrant. Newly public Quantum Space is developing the next generation of spacecraft — designed to maneuver and refuel in orbit — with a demonstration mission targeted for next year. Quantum Space CEO and former NASA Administrator Jim Bridenstine joins Bloomberg Open Interest. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
      "published": "2026-12-11T17:23:57+00:00",
      "summary": "Goldman Sachs Group Inc. is contemplating significant cuts to the number of young bankers it hires in what’s set to be a bellwether for how firms on Wall Street and beyond respond to AI-driven productivity gains. Bloomberg's Todd Gillespie reports. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
+     "title": "Stocks Halt AI-Led Rout",
+     "published": "2026-12-11T16:40:29+00:00",
+     "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#4",
      "title": "Higher Ed Needs to Restore Trust of American People, Says Dartmouth President",
      "published": "2026-12-11T16:37:56+00:00",
      "summary": "Dartmouth College President Sian Leah Beilock discusses the state of higher education, and the risks and opportunities of artificial intelligence in the classroom. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#5",
      "title": "The Big Problem with the Next Leg of AI funding",
      "published": "2026-12-11T16:33:07+00:00",
      "summary": "‘Private credit 2.0’ may not be enough."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#6",
      "title": "Four Takeaways From 23/5 Overnight Stock Trading’s First Week",
      "published": "2026-12-11T16:29:45+00:00",
      "summary": "The launch of overnight trading by major US stock exchanges proceeded without any fireworks or frenzied trading — and market experts say that’s just fine."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#7",
      "title": "Speed Bumps to Slow AI Buildout, Make Growth 'More Rational,' Says Ed Yardeni",
      "published": "2026-12-11T16:26:27+00:00",
      "summary": "Wall Street is ending a turbulent week on a quieter note, with stocks finding some respite as a drop in oil prices offset concerns about the outlook for the artificial-intelligence trade. Following an AI-led selloff, the Nasdaq 100 outperformed major benchmarks. Most companies in the S&P 500 rose. Still, Nvidia Corp. erased the rally since Jensen Huang’s return to the helm of the giant chipmaker. "
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#8",
      "title": "Historian On “Dangerous” Collapse Of Postwar Order",
      "published": "2026-12-11T16:18:32+00:00",
      "summary": "“It’s dangerous.” Historian Margaret MacMillan tells Mishal Husain that the post-WWII order is breaking down before our eyes. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#9",
      "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
      "published": "2026-12-11T15:57:13+00:00",
      "summary": "The US House of Representatives passed a new version of the farm bill, which includes allowing year-round, nationwide sales of higher-ethanol E15 gasoline, handing a win to farm groups eager to boost demand for swelling corn supplies."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#10",
      "title": "Le Pen Drops Threat to Topple Premier, Easing France Budget Path",
      "published": "2026-12-11T15:51:31+00:00",
      "summary": "France is set to secure a 2027 budget as Marine Le Pen’s far-right party said it won’t seek to topple Prime Minister Sébastien Lecornu."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#11",
      "title": "Fed’s Goolsbee Says Inflation Is ‘At Best Stalled Out’",
      "published": "2026-12-11T15:20:33+00:00",
      "summary": "Federal Reserve Bank of Chicago President Austan Goolsbee explains why he supported this week’s interest rate increase by the central bank and says that ‘it’s definitely possible” that the Fed was late on raising interest rates. He speaks in a moderated Q&A at the Chicago Fed’s 40th Annual Economic Outlook Symposium. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
-     "title": "Perú prepara una nueva revolución en su sistema de pagos",
-     "published": "2026-12-11T15:11:27+00:00",
-     "summary": "Yape logró que millones de peruanos dejaran de depender del efectivo. Pero ahora, la billetera digital más popular del país enfrenta un nuevo desafío: la competencia impulsada por el banco central. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
      "published": "2026-12-11T13:14:19+00:00",
      "summary": "A slide in oil prices Friday set off a rally in airline stocks and cruise line operators on hopes that they’ll see lower fuel bills, while energy producers retreated."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "US Stocks Gain After Thursday’s Selloff as Oil Falls",
      "published": "2026-12-11T09:11:18+00:00",
      "summary": "US stocks rose on Friday after a punishing day for equities Thursday. While lower oil prices offer some relief, investors continue to parse more artificial intelligence news from Nvidia Corp. and Texas."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
-     "published": "2026-12-11T08:25:50+00:00",
-     "summary": "European natural gas is set for a fourth weekly decline as LNG imports approach an all-time high and milder weather is seen returning to the region."
     },
     {
      "ref": "bloomberg_markets#14",
@@ -144,75 +144,81 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+     "published": "2026-12-11T17:56:22+00:00",
+     "summary": "Funding provided by Arkansas-based lender to help begin work on a housing development in Florida"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "Trump says Putin agreed to holiday ceasefire in Ukraine",
      "published": "2026-12-11T17:19:01+00:00",
      "summary": "US president claims Russia’s leader agreed to pause fighting after a ‘productive’ phone call"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
+     "title": "US stocks rebound after sharp sell-off",
+     "published": "2026-12-11T17:18:38+00:00",
+     "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "In the rough: small vendors burned by collapse of LIV golf league",
+     "published": "2026-12-11T17:10:32+00:00",
+     "summary": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+     "published": "2026-12-11T16:58:04+00:00",
+     "summary": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan"
+    },
+    {
+     "ref": "ft_home#5",
      "title": "US officials optimistic about post-Netanyahu Israel",
      "published": "2026-12-11T16:23:09+00:00",
      "summary": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens"
     },
     {
-     "ref": "ft_home#2",
-     "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
-     "published": "2026-12-11T16:01:42+00:00",
-     "summary": "Funding provided by Arkansas-based lender to help begin work on a housing development in West Palm Beach"
-    },
-    {
-     "ref": "ft_home#3",
+     "ref": "ft_home#6",
      "title": "Dude, where’s my Santa rally?",
      "published": "2026-12-11T15:52:09+00:00",
      "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed"
     },
     {
-     "ref": "ft_home#4",
+     "ref": "ft_home#7",
      "title": "Car bomb kills three senior military officers in Kyiv",
      "published": "2026-12-11T14:05:10+00:00",
      "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman"
     },
     {
-     "ref": "ft_home#5",
+     "ref": "ft_home#8",
      "title": "Oil tumbles to four-month low over Iran peace hopes",
      "published": "2026-12-11T13:33:22+00:00",
      "summary": "Brent crude falls as much as 7% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement"
     },
     {
-     "ref": "ft_home#6",
+     "ref": "ft_home#9",
      "title": "What are your top investment tips for 2027?",
      "published": "2026-12-11T12:00:02+00:00",
      "summary": "You flooded my inbox with great ideas — here are my favourites"
     },
     {
-     "ref": "ft_home#7",
-     "title": "Emerging markets aren’t what you think",
-     "published": "2026-12-11T10:33:49+00:00",
-     "summary": "Just three chip stocks account for the entire return in the benchmark index this year"
-    },
-    {
-     "ref": "ft_home#8",
+     "ref": "ft_home#10",
      "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
      "published": "2026-12-11T09:45:00+00:00",
      "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries"
     },
     {
-     "ref": "ft_home#9",
-     "title": "Majority of proposed data centres in Texas do not have customers",
-     "published": "2026-12-11T05:01:59+00:00",
-     "summary": "Revelation by state grid operator casts doubt over financial viability of projects at heart of AI boom"
-    },
-    {
-     "ref": "ft_home#10",
+     "ref": "ft_home#11",
      "title": "Can Netanyahu make a comeback?",
      "published": "2026-12-11T05:00:20+00:00",
      "summary": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career"
     },
     {
-     "ref": "ft_home#11",
-     "title": "China takes aim at Europe’s last shipbuilding stronghold",
-     "published": "2026-12-11T05:00:11+00:00",
-     "summary": "Large cruise liners risk becoming the ‘automotive industry 2.0’, says MSC executive"
+     "ref": "ft_home#12",
+     "title": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+     "published": "2026-12-11T05:00:20+00:00",
+     "summary": "Berlin in talks with Polish and Romanian authorities about stationing equipment capable of detecting Russian ballistic missiles"
     }
    ]
   },
@@ -222,8 +228,8 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "עליות בוול סטריט; נאסד\"ק עולה ב-1.3%; הנפט נופל ב-6%",
-     "published": "2026-12-11T17:08:00+00:00",
+     "title": "עליות בוול סטריט; נאסד\"ק עולה ב-1.4%; הנפט נופל ב-6%",
+     "published": "2026-12-11T18:02:00+00:00",
      "summary": "הביטקוין נסחר בפחות מ–47 אלף דולר ■ בורסות אירופה ננעלו בירידות"
     },
     {
@@ -376,153 +382,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
+     "published": "2026-12-11T18:12:00+00:00",
+     "summary": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "Health Care Roundup: Market Talk",
      "published": "2026-12-11T17:29:00+00:00",
      "summary": "Find insight on Abbott Labs, Hanmi Pharmaceutical, GNI Group and more in the latest Market Talks covering health care."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-11T17:27:00+00:00",
      "summary": "Find insight on oil futures, BP and more in the latest Market Talks covering Energy and Utilities."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Basic Materials Roundup: Market Talk",
      "published": "2026-12-11T17:27:00+00:00",
      "summary": "Find insight on palm oil prices, nickel stockpiles, Rio Tinto and more in the latest Market Talks covering Basic Materials."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Tech, Media & Telecom Roundup: Market Talk",
      "published": "2026-12-11T17:23:00+00:00",
      "summary": "Find insight on AI risks, Meta, Amazon and more in the latest Market Talks covering Technology, Media and Telecom."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
      "published": "2026-12-11T15:41:00+00:00",
      "summary": "Numerous sessions discussed the partnership between the crypto industry and traditional finance during Abu Dhabi Finance Week."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Sterling Could Fall if BOE Refrains From Rate Hike",
      "published": "2026-12-11T15:19:00+00:00",
      "summary": "Sterling weakened as markets broadly expect that the Bank of England is unlikely to raise interest rates on Thursday."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Natural Gas Pushes Over $4/mmBtu Ahead of January",
      "published": "2026-12-11T15:13:00+00:00",
      "summary": "Natural gas futures were up over $4, with traders continuing to look toward cold weather in January as supportive for higher prices."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
      "published": "2026-12-11T14:00:00+00:00",
      "summary": "Investment scams often rely on the trust salespeople build up with their neighbors."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "IBM Offers Investors a Business Case for Quantum Computing",
      "published": "2026-12-11T12:00:00+00:00",
      "summary": "Company expects at least $30 billion in annual revenue potential within a decade."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#10",
      "title": "The CEO Is a Total Dork. That’s Good.",
      "published": "2026-12-11T11:35:00+00:00",
      "summary": "Plus, investors had nowhere to hide"
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#11",
      "title": "Alarm Bells are Ringing in the AI Ecosystem",
      "published": "2026-12-11T11:33:00+00:00",
      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#12",
      "title": "What Past CEO Scandals Say About Nvidia’s Future",
      "published": "2026-12-11T10:30:00+00:00",
      "summary": "History suggests that corporate governance changes are paramount to successful recovery."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "Stock Market Today: Stocks Rise After Thursday’s Freakout",
      "published": "2026-12-11T10:06:26+00:00",
      "summary": "Oil slumps on weak demand"
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Gold Headed for Weekly Loss on Hawkish Interest-Rate Outlook",
      "published": "2026-12-11T09:03:00+00:00",
      "summary": "Gold prices fell as a hawkish Federal Reserve rate outlook and a sticky inflation print weighed on precious metals."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
      "published": "2026-12-11T08:22:00+00:00",
      "summary": "European stock indexes fell sharply with all sectors opening in the red, as the continent caught up with Thursday’s selloff in U.S. stocks."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
      "published": "2026-12-11T08:16:00+00:00",
      "summary": "Bitcoin fell further on Friday after the Federal Reserve’s interest-rate hike sent risk assets tumbling."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
      "published": "2026-12-11T06:10:00+00:00",
      "summary": "Investors trimmed technology holdings amid anxieties over AI financing, compounded by ongoing scrutiny surrounding Nvidia."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
      "published": "2026-12-11T00:03:00+00:00",
      "summary": "The company could seek a valuation of around $15 billion or more."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "The WSJ Dollar Index Rises 0.80% to 100.12",
      "published": "2026-12-10T22:52:00+00:00",
      "summary": "The WSJ Dollar Index rose to its highest closing value since March 2025."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
      "published": "2026-12-10T22:45:00+00:00",
      "summary": "U.S. stocks slid as stubborn consumer inflation and the continuing Nvidia crisis exacerbated worries about the debt-fueled artificial-intelligence boom."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
      "published": "2026-12-10T21:58:00+00:00",
      "summary": "Thursday’s inflation report reinforced bets that the central bank will keep fighting inflation through a series of interest-rate hikes, possibly overdoing it."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "Auto & Transport Roundup: Market Talk",
      "published": "2026-12-10T21:57:00+00:00",
      "summary": "Gain insight on European airlines and more in the latest Market Talks covering the auto and transport sector."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Basic Materials Roundup: Market Talk",
      "published": "2026-12-10T21:52:00+00:00",
      "summary": "Find insight on Rio Tinto, DS Smith, Genesis Minerals and more in the latest Market Talks covering Basic Materials."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
      "published": "2026-12-10T21:21:00+00:00",
      "summary": "Plus, inflation eases and stocks fall."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Focus on January Weather Lifts Natural Gas",
-     "published": "2026-12-10T20:37:00+00:00",
-     "summary": "Natural gas futures posted a gain of 8.9%, closing higher for three straight days with traders choosing to pin their hopes to a cold snap in January."
     }
    ]
   }
@@ -537,30 +543,30 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7106.8599,
+   "last": 7104.7998,
    "prev_close": 7046.5698,
-   "change_pct": 0.86,
+   "change_pct": 0.83,
    "as_of": "2026-12-11"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.314,
+   "last": 3.3143,
    "prev_close": 3.2728,
-   "change_pct": 1.26,
+   "change_pct": 1.27,
    "as_of": "2026-12-11"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 83.26,
+   "last": 83.38,
    "prev_close": 90.18,
-   "change_pct": -7.67,
+   "change_pct": -7.54,
    "as_of": "2026-12-11"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46963.8789,
+   "last": 46820.6406,
    "prev_close": 46876.6289,
-   "change_pct": 0.19,
+   "change_pct": -0.12,
    "as_of": "2026-12-11"
   }
  },
