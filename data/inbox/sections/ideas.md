@@ -28,89 +28,89 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "aeon#0",
-     "title": "Ani",
-     "published": "2026-12-10T11:01:00+00:00",
-     "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
+     "title": "The vindication of Ernst Mach?",
+     "published": "2026-12-11T11:00:00+00:00",
+     "summary": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
      "full_text_file": "essays/aeon_0.txt"
     },
     {
      "ref": "aeon#1",
-     "title": "Our vital systems",
-     "published": "2026-12-10T11:00:00+00:00",
-     "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+     "title": "Ani",
+     "published": "2026-12-10T11:01:00+00:00",
+     "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
      "full_text_file": "essays/aeon_1.txt"
     },
     {
      "ref": "aeon#2",
+     "title": "Our vital systems",
+     "published": "2026-12-10T11:00:00+00:00",
+     "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon"
+    },
+    {
+     "ref": "aeon#3",
      "title": "The mystery of ‘Green Arabia’",
      "published": "2026-12-09T11:01:00+00:00",
      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#3",
+     "ref": "aeon#4",
      "title": "The whole of capitalism",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon"
     },
     {
-     "ref": "aeon#4",
+     "ref": "aeon#5",
      "title": "The roots weaver",
      "published": "2026-12-07T11:01:00+00:00",
      "summary": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#5",
+     "ref": "aeon#6",
      "title": "Permission to belong",
      "published": "2026-12-07T11:00:00+00:00",
      "summary": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon"
     },
     {
-     "ref": "aeon#6",
+     "ref": "aeon#7",
      "title": "When I vanished",
      "published": "2026-12-04T11:00:00+00:00",
      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon"
     },
     {
-     "ref": "aeon#7",
+     "ref": "aeon#8",
      "title": "A people’s history of cement",
      "published": "2026-12-03T11:01:00+00:00",
      "summary": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#8",
+     "ref": "aeon#9",
      "title": "Should women be kings?",
      "published": "2026-12-03T11:00:00+00:00",
      "summary": "The throne was built for men who rule by force. But women have led differently – and now we need them to meet today’s crises - by Zachary H Garfield Read on Aeon"
     },
     {
-     "ref": "aeon#9",
+     "ref": "aeon#10",
      "title": "Gold man",
      "published": "2026-12-02T11:01:00+00:00",
      "summary": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#10",
+     "ref": "aeon#11",
      "title": "What was coding?",
      "published": "2026-12-01T11:00:00+00:00",
      "summary": "AI now writes much of our software. Some developers mourn; others rejoice. But coding was just one season of programming - by Samuel Arbesman Read on Aeon"
     },
     {
-     "ref": "aeon#11",
+     "ref": "aeon#12",
      "title": "Cricket, grasshopper and beetle jumps",
      "published": "2026-11-30T11:01:00+00:00",
      "summary": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#12",
+     "ref": "aeon#13",
      "title": "Striving blind and raw",
      "published": "2026-11-30T11:00:00+00:00",
      "summary": "At the heart of all things, Arthur Schopenhauer saw a ceaseless will to exist. It took the world decades to see it too - by David Bather Woods Read on Aeon"
-    },
-    {
-     "ref": "aeon#13",
-     "title": "The energy of thought",
-     "published": "2026-11-27T11:00:00+00:00",
-     "summary": "We have an astonishing number of models of how the mind works. All of them neglect something essential - by David Colaço & Philipp Haueis Read on Aeon"
     }
    ]
   },
@@ -145,95 +145,84 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Friday assorted links",
+     "published": "2026-12-11T16:35:27+00:00",
+     "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones […] The post Friday assorted links appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "What Do We Learn From the Thiel Fellows?",
+     "published": "2026-12-11T12:18:39+00:00",
+     "summary": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of going to college. Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from […] The post What Do We Learn From the Thiel Fellows? appeared first on ",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "Types of AI-driven disempowerment, good and bad",
+     "published": "2026-12-11T05:54:16+00:00",
+     "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma",
+     "full_text_file": "essays/marginal_revolution_2.txt"
+    },
+    {
+     "ref": "marginal_revolution#3",
      "title": "The day the music died…Don McLean, RIP",
      "published": "2026-12-10T22:19:43+00:00",
      "summary": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#4",
      "title": "Thursday assorted links",
      "published": "2026-12-10T17:00:52+00:00",
      "summary": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The young woman seems charmed, as if she had been taken to a very scary horror movie, circa the 1980s. 4. “An […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#5",
      "title": "Berger on Kidneys",
      "published": "2026-12-10T12:15:29+00:00",
      "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#6",
      "title": "Department of Uh Oh",
      "published": "2026-12-10T09:34:46+00:00",
      "summary": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks. During the experiment, the average experimental elasticity is-0.31, whereas the average observational elasticity is-2.02. The gap is even wider in the difference-in-differences, and repl"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#7",
      "title": "My excellent Conversation with Kevin Roose",
      "published": "2026-12-10T05:55:02+00:00",
-     "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […] The post My excellent Conversation with Kevin Roose appeared fi",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […] The post My excellent Conversation with Kevin Roose appeared fi"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#8",
      "title": "What should I ask Karl Ove Knausgaard?",
      "published": "2026-12-09T19:35:25+00:00",
      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#9",
      "title": "Wednesday assorted links",
      "published": "2026-12-09T16:55:56+00:00",
      "summary": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The lost Gram Parsons tapes […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#10",
      "title": "The Inferiority of Non-Inferiority Drug Approval",
      "published": "2026-12-09T12:15:42+00:00",
      "summary": "Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field competitive and prices low; doctors hold new antibiotics in reserve, shrinking the market; and finally, the FDA. I’ll focus on the FDA, but […] The post The Inferiority of Non-Inferior"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#11",
      "title": "How consistent is the body of U.S. law anyway?",
      "published": "2026-12-09T08:38:06+00:00",
      "summary": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch […] The post How consistent is the body of U.S. law anyway? appeared "
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#12",
      "title": "Adversarial Hiring",
      "published": "2026-12-09T06:07:16+00:00",
      "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption […] The post Adversarial Hiring appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "Tuesday assorted links",
-     "published": "2026-12-08T17:04:29+00:00",
-     "summary": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps […] The post Tuesday assorted links appeared first "
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Not the worst news",
-     "published": "2026-12-08T15:04:27+00:00",
-     "summary": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the Bureau of Labor Statistics. Here is the link. The post Not the worst news appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "GMU assistant professor of economics advertisement",
-     "published": "2026-12-08T13:57:47+00:00",
-     "summary": "Two tenure-track slots, here is the ad. The post GMU assistant professor of economics advertisement appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Questions that are rarely asked",
-     "published": "2026-12-08T07:54:13+00:00",
-     "summary": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results. Obviously you should press the button, as positive and negative utilities do not in […] The post Questions that are rarely asked appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "Classical music listening in 2026",
-     "published": "2026-12-08T05:37:21+00:00",
-     "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not […] The post Classical music listening in 2026 appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -243,94 +232,94 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "psyche#0",
-     "title": "How to find your way through a cancer diagnosis",
-     "published": "2026-12-10T11:00:00+00:00",
-     "summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche",
-     "full_text_file": "essays/psyche_0.txt"
+     "title": "Matrescence",
+     "published": "2026-12-11T11:01:00+00:00",
+     "summary": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche"
     },
     {
      "ref": "psyche#1",
+     "title": "The ride of his life",
+     "published": "2026-12-11T11:00:00+00:00",
+     "summary": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen Read on Psyche",
+     "full_text_file": "essays/psyche_1.txt"
+    },
+    {
+     "ref": "psyche#2",
+     "title": "How to find your way through a cancer diagnosis",
+     "published": "2026-12-10T11:00:00+00:00",
+     "summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche"
+    },
+    {
+     "ref": "psyche#3",
      "title": "Karl Ove Knausgård: writing for myself",
      "published": "2026-12-09T11:01:00+00:00",
      "summary": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche"
     },
     {
-     "ref": "psyche#2",
+     "ref": "psyche#4",
      "title": "What an ancient Chinese parable tells us about caring well",
      "published": "2026-12-09T11:00:00+00:00",
      "summary": "From infants to animals, many of those we care for can’t tell us what they need. So we need a ‘know-how of not-knowing’ - by Lucas Tse Read on Psyche"
     },
     {
-     "ref": "psyche#3",
+     "ref": "psyche#5",
      "title": "Someone else’s war",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
     },
     {
-     "ref": "psyche#4",
+     "ref": "psyche#6",
      "title": "Your daydreams are stranger than you think",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
     },
     {
-     "ref": "psyche#5",
+     "ref": "psyche#7",
      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
      "published": "2026-12-07T11:00:00+00:00",
      "summary": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche"
     },
     {
-     "ref": "psyche#6",
+     "ref": "psyche#8",
      "title": "How the ‘surreal’ was drained of its radical potential",
      "published": "2026-12-04T11:00:00+00:00",
      "summary": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche"
     },
     {
-     "ref": "psyche#7",
+     "ref": "psyche#9",
      "title": "Anatomy of a fall",
      "published": "2026-12-03T11:00:00+00:00",
      "summary": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche"
     },
     {
-     "ref": "psyche#8",
+     "ref": "psyche#10",
      "title": "The ‘tiny awesome things’ journal",
      "published": "2026-12-02T11:01:00+00:00",
      "summary": "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche"
     },
     {
-     "ref": "psyche#9",
+     "ref": "psyche#11",
      "title": "In praise of online gossip",
      "published": "2026-12-02T11:00:00+00:00",
      "summary": "I used to judge online gossip. Then a move abroad showed me how celebrity rumours and literary scandals can ease stress - by Anandi Mishra Read on Psyche"
     },
     {
-     "ref": "psyche#10",
+     "ref": "psyche#12",
      "title": "How to appreciate the night sky",
      "published": "2026-12-01T11:00:00+00:00",
      "summary": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan Read on Psyche"
     },
     {
-     "ref": "psyche#11",
+     "ref": "psyche#13",
      "title": "Paper trail",
      "published": "2026-11-30T11:01:00+00:00",
      "summary": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche"
     },
     {
-     "ref": "psyche#12",
+     "ref": "psyche#14",
      "title": "Schizophrenia was never just a brain disease",
      "published": "2026-11-30T11:00:00+00:00",
      "summary": "Psychiatry has long sought the roots of schizophrenia in biology. Its history shows we must also look to our social worlds - by Orna Ophir Read on Psyche"
-    },
-    {
-     "ref": "psyche#13",
-     "title": "Liminal",
-     "published": "2026-11-27T11:01:00+00:00",
-     "summary": "Far from home, injured Ukrainians soldiers learn how to be in their bodies once again, and how to inhabit the world - Directed by Brennan Vance Watch on Psyche"
-    },
-    {
-     "ref": "psyche#14",
-     "title": "Fairuz in the morning and Umm Kulthum at night",
-     "published": "2026-11-27T11:00:00+00:00",
-     "summary": "Back home in Palestine, my grandparents’ music drove me mad. Now I’m in the US, I’m the one singing along - by Elissa Odeh Read on Psyche"
     }
    ]
   },
@@ -340,34 +329,34 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "quanta#0",
-     "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-     "published": "2026-12-09T17:05:25+00:00",
-     "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+     "title": "The AI Avalanche Continues to Sweep Over Math",
+     "published": "2026-12-11T16:15:03+00:00",
+     "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
      "full_text_file": "essays/quanta_0.txt"
     },
     {
      "ref": "quanta#1",
+     "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+     "published": "2026-12-09T17:05:25+00:00",
+     "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine"
+    },
+    {
+     "ref": "quanta#2",
      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
      "published": "2026-12-07T15:30:54+00:00",
      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine"
     },
     {
-     "ref": "quanta#2",
+     "ref": "quanta#3",
      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
      "published": "2026-12-04T15:16:26+00:00",
      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine"
     },
     {
-     "ref": "quanta#3",
+     "ref": "quanta#4",
      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
      "published": "2026-12-02T14:55:39+00:00",
      "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine"
-    },
-    {
-     "ref": "quanta#4",
-     "title": "Does Behavior Emerge From Beyond the Physical World?",
-     "published": "2026-11-30T15:14:15+00:00",
-     "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine"
     }
    ]
   }
