@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+     "published": "2026-12-12T16:51:04+00:00",
+     "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co"
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "Anduril CEO Says US Must Scale Up Weapons Production",
      "published": "2026-12-12T15:50:16+00:00",
      "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion defense budget, Anduril’s revenue growth to about $4.5 billion this year and why the company is in no r"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
      "published": "2026-12-12T15:42:56+00:00",
      "summary": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning themselves ahead of the 2028 presidential election. Mason also examines their differing approaches to"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
      "published": "2026-12-12T15:38:32+00:00",
      "summary": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Parker also examines diplomatic tensions over Russia’s participation and prospects for US trade agreemen"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
      "published": "2026-12-12T15:36:46+00:00",
      "summary": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also examines AI-related cybersecurity threats to Bitcoin and how AI adoption on Wall Street could reduc"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "AI Boom Spurs ‘Revenge of the Physical World’",
      "published": "2026-12-12T14:48:12+00:00",
      "summary": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and the growing demand for power, data centers and physical infrastructure. Wahba explains why his firm favors smaller data center projects, how investors are becoming more selective and why he remains confident in AI’s long-"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
      "published": "2026-12-12T14:33:47+00:00",
      "summary": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming for Netflix, the show’s impact on tourism in Greece and his plans to develop an English-language feat"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
      "published": "2026-12-12T14:30:00+00:00",
      "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
      "published": "2026-12-12T14:28:42+00:00",
      "summary": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial crime, calling for a national fraud strategy that could expand globally. Friedman also discusses corporate governance, the importance of CEO accountability and why succession planning should be a priority for company bo"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
      "published": "2026-12-12T14:07:47+00:00",
      "summary": "Bloomberg News congressional reporter Erik Wasson and Justice Department reporter Chris Strohm join Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the Senate’s passage of a short-term funding bill avoiding a shut down and the legislative battles facing Congress before year-end. They also examine the investigation into alleged smuggling of Nvidia chips to China, Commerce Secretar"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
      "published": "2026-12-12T14:00:00+00:00",
      "summary": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "By The Way: Headlines You May Have Missed",
      "published": "2026-12-12T13:35:42+00:00",
      "summary": "Pet hospice, the loss of spare tires, the nanny vs lobster salad question, and the 65 most stylist people in 2026: Join Alexis Christoforous, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "The Companies Poised to Stand Out in 2027",
      "published": "2026-12-12T13:30:41+00:00",
      "summary": "Tim Craighead, global chief content officer for Bloomberg Intelligence, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the 50 companies to watch in 2027 and how AI adoption, competition and shifting consumer demand could shape their financial performance. Craighead highlights growth opportunities for Accenture, BYD and Porsche while outlining potential challenges facing Me"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Why America's Biggest Law Firms Keep Collapsing",
      "published": "2026-12-12T13:03:21+00:00",
      "summary": "Weil Gotshal & Manges, a storied law firm with 1,200 lawyers, voted to dissolve in late October after key partners walked out and took their clients with them. It's the latest in a growing string of prestigious firms that have collapsed in recent years, even as Big Law posts record revenue and profits. Yale Law School professor John Morley and former Dewey LeBoeuf partner Martin Bienenstock explai"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
      "published": "2026-12-12T11:30:00+00:00",
      "summary": "At the Formula 1 season finale, in private gatherings on the sidelines of Abu Dhabi Finance Week and at an exclusive preview of the city’s new Guggenheim museum, global finance executives found themselves in unusually close proximity to the emirate’s most powerful leaders."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
      "published": "2026-12-12T09:00:00+00:00",
      "summary": "Europe’s role as a hedge against the AI volatility that’s roiling global markets helped regional stocks outperform this year. Some of the world’s biggest asset managers are skeptical of a repeat in 2027."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
      "published": "2026-12-12T07:48:29+00:00",
      "summary": "Egypt unlocked about $2.3 billion in International Monetary Fund financing after clearing the final review of a program that formed the cornerstone of a global economic bailout almost three years ago."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
      "published": "2026-12-12T07:40:31+00:00",
      "summary": "China arrested 26 suspects in four cases connected to the illegal trade of sensitive chemicals, including one involving two companies that advertised fentanyl precursors, Xinhua News Agency reported Saturday, citing the Ministry of Public Security."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
      "published": "2026-12-12T07:04:45+00:00",
      "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
     },
     {
-     "ref": "bloomberg_markets#18",
+     "ref": "bloomberg_markets#19",
      "title": "China Orders State Firms to Back Property, Push Reforms",
      "published": "2026-12-12T03:33:19+00:00",
      "summary": "China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-     "published": "2026-12-12T00:48:35+00:00",
-     "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge."
     }
    ]
   },
@@ -144,27 +144,27 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+     "published": "2026-12-12T17:11:14+00:00",
+     "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
      "published": "2026-12-12T16:32:56+00:00",
      "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
      "title": "Iran expands attacks to throttle Gulf oil exports",
      "published": "2026-12-12T14:00:06+00:00",
      "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman"
     },
     {
-     "ref": "ft_home#2",
+     "ref": "ft_home#3",
      "title": "Meloni scuppers extension of EU carbon trading system",
      "published": "2026-12-12T11:14:31+00:00",
      "summary": "Italian prime minister among opponents of extending the cap-and-trade system"
-    },
-    {
-     "ref": "ft_home#3",
-     "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-     "published": "2026-12-12T11:00:08+00:00",
-     "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages"
     },
     {
      "ref": "ft_home#4",
@@ -189,18 +189,6 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "title": "The booming business of being alone",
      "published": "2026-12-12T05:00:09+00:00",
      "summary": "Companies have discovered a lucrative market for solo leisure and living"
-    },
-    {
-     "ref": "ft_home#8",
-     "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-     "published": "2026-12-11T23:30:33+00:00",
-     "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call"
-    },
-    {
-     "ref": "ft_home#9",
-     "title": "Cyber security stocks soar as AI fears mount",
-     "published": "2026-12-11T21:00:06+00:00",
-     "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats"
     }
    ]
   },
@@ -546,9 +534,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47834.7617,
+   "last": 47887.3516,
    "prev_close": 46930.4453,
-   "change_pct": 1.93,
+   "change_pct": 2.04,
    "as_of": "2026-12-12"
   }
  },

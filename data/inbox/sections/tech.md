@@ -202,79 +202,67 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
      "published": "2026-12-12T10:14:16+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 305 # Comments: 140"
+     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 360 # Comments: 175"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Search smuggling: AI rigs its research to prove its point",
      "published": "2026-12-12T06:09:21+00:00",
-     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 494 # Comments: 140"
+     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 534 # Comments: 150"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Notes on the TRACE Act",
      "published": "2026-12-12T05:16:54+00:00",
-     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 254 # Comments: 95"
+     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 269 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "How Diplomats See the World",
      "published": "2026-12-12T01:09:04+00:00",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 472 # Comments: 117"
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 502 # Comments: 128"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "What's new in TensorFlow 2.22",
-     "published": "2026-12-11T23:26:07+00:00",
-     "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 164 # Comments: 45"
+     "title": "Cosmopolitan v5.0",
+     "published": "2026-12-11T23:10:41+00:00",
+     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 376 # Comments: 99"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Cosmopolitan v5.0",
-     "published": "2026-12-11T23:10:41+00:00",
-     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 368 # Comments: 96"
+     "title": "Detecting unreported random number generation in scientific papers",
+     "published": "2026-12-11T21:40:53+00:00",
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 445 # Comments: 127"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Detecting unreported random number generation in scientific papers",
-     "published": "2026-12-11T21:40:53+00:00",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 427 # Comments: 117"
+     "title": "Portable Markdown – A PDF Alternative",
+     "published": "2026-12-11T21:32:56+00:00",
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 517 # Comments: 237"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Portable Markdown – A PDF Alternative",
-     "published": "2026-12-11T21:32:56+00:00",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 511 # Comments: 235"
+     "title": "GPT-6.3 Astra",
+     "published": "2026-12-11T18:57:48+00:00",
+     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1661 # Comments: 930"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "A kind thing more people should do",
-     "published": "2026-12-11T21:23:24+00:00",
-     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 238 # Comments: 68"
+     "title": "Jank is being renamed to ClojureNative",
+     "published": "2026-12-11T18:53:40+00:00",
+     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 437 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "GPT-6.3 Astra",
-     "published": "2026-12-11T18:57:48+00:00",
-     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1633 # Comments: 914"
+     "title": "Ask HN: Technical books for learning AI?",
+     "published": "2026-12-11T15:57:15+00:00",
+     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 310 # Comments: 130"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Jank is being renamed to ClojureNative",
-     "published": "2026-12-11T18:53:40+00:00",
-     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 430 # Comments: 79"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "Ask HN: Technical books for learning AI?",
-     "published": "2026-12-11T15:57:15+00:00",
-     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 300 # Comments: 126"
-    },
-    {
-     "ref": "hn_frontpage#12",
      "title": "A Statement from Cryptography Researchers",
      "published": "2026-12-11T13:13:34+00:00",
-     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 506 # Comments: 156"
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 517 # Comments: 157"
     }
    ]
   },
@@ -440,63 +428,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "published": "2026-12-12T17:24:57+00:00",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "Ledger tells Taproot users to move funds",
+     "published": "2026-12-12T17:20:14+00:00",
+     "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]"
+    },
+    {
+     "ref": "the_verge#2",
      "title": "Boys Noize on his tech obsessions and investing in yourself",
      "published": "2026-12-12T16:00:00+00:00",
      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#3",
      "title": "Why the SpaceX-Tesla merger fell apart",
      "published": "2026-12-12T15:00:00+00:00",
      "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#4",
      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
      "published": "2026-12-12T14:00:00+00:00",
      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#5",
      "title": "Time to get back into Fortnite",
      "published": "2026-12-12T13:00:00+00:00",
      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#6",
      "title": "AI fan films have none of their low-budget predecessors’ human charm",
      "published": "2026-12-12T12:00:00+00:00",
      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#7",
      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
      "published": "2026-12-11T23:13:05+00:00",
      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#8",
      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
      "published": "2026-12-11T21:30:00+00:00",
      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#9",
      "title": "Matic is making a robot with arms",
      "published": "2026-12-11T20:46:00+00:00",
      "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "The Verge’s 2026 holiday gift guide",
-     "published": "2026-12-11T20:00:00+00:00",
-     "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-     "published": "2026-12-11T20:00:00+00:00",
-     "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]"
     }
    ]
   }

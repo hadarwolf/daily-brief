@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
+     "published": "2026-12-12T17:46:00+00:00",
+     "summary": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770 AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly - AP News",
+     "published": "2026-12-12T17:24:00+00:00",
+     "summary": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Tunnel vision: Life on New York City’s subways in photos - AP News",
+     "published": "2026-12-12T16:59:00+00:00",
+     "summary": "Tunnel vision: Life on New York City’s subways in photos AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias - AP News",
      "published": "2026-12-12T16:33:00+00:00",
      "summary": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#4",
      "title": "How to tell if what you are feeling is normal or if there’s something really wrong - AP News",
      "published": "2026-12-12T16:23:00+00:00",
      "summary": "How to tell if what you are feeling is normal or if there’s something really wrong AP News"
     },
     {
-     "ref": "ap_world#2",
-     "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700 - AP News",
-     "published": "2026-12-12T16:19:00+00:00",
-     "summary": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700 AP News"
-    },
-    {
-     "ref": "ap_world#3",
+     "ref": "ap_world#5",
      "title": "Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt - AP News",
      "published": "2026-12-12T16:16:00+00:00",
      "summary": "Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#6",
+     "title": "Latest news - AP News",
+     "published": "2026-12-12T16:01:49+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship - AP News",
      "published": "2026-12-12T15:58:25+00:00",
      "summary": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#8",
+     "title": "Wake Forest Demon Deacons football - AP News",
+     "published": "2026-12-12T15:50:03+00:00",
+     "summary": "Wake Forest Demon Deacons football AP News"
+    },
+    {
+     "ref": "ap_world#9",
      "title": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news - AP News",
      "published": "2026-12-12T15:47:00+00:00",
      "summary": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#10",
+     "title": "My Fan Picks - AP News",
+     "published": "2026-12-12T15:43:26+00:00",
+     "summary": "My Fan Picks AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Belgium’s prime minister resigns after failing to break budget deadlock - AP News",
+     "published": "2026-12-12T15:20:00+00:00",
+     "summary": "Belgium’s prime minister resigns after failing to break budget deadlock AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration - AP News",
      "published": "2026-12-12T15:04:00+00:00",
      "summary": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#13",
      "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay - AP News",
      "published": "2026-12-12T15:00:00+00:00",
      "summary": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#14",
      "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza - AP News",
      "published": "2026-12-12T14:37:00+00:00",
      "summary": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza AP News"
     },
     {
-     "ref": "ap_world#9",
-     "title": "Latest news - AP News",
-     "published": "2026-12-12T14:27:22+00:00",
-     "summary": "Latest news AP News"
+     "ref": "ap_world#15",
+     "title": "G20 Summit - AP News",
+     "published": "2026-12-12T14:31:59+00:00",
+     "summary": "G20 Summit AP News"
     },
     {
-     "ref": "ap_world#10",
-     "title": "Belgium’s prime minister resigns after failing to break budget deadlock - AP News",
-     "published": "2026-12-12T14:21:00+00:00",
-     "summary": "Belgium’s prime minister resigns after failing to break budget deadlock AP News"
-    },
-    {
-     "ref": "ap_world#11",
+     "ref": "ap_world#16",
      "title": "Carney, Modi eye trade deal as Canada shifts from Trudeau’s ‘preachy’ diplomacy, ex-aide says - AP News",
      "published": "2026-12-12T13:33:00+00:00",
      "summary": "Carney, Modi eye trade deal as Canada shifts from Trudeau’s ‘preachy’ diplomacy, ex-aide says AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly - AP News",
-     "published": "2026-12-12T13:27:00+00:00",
-     "summary": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly AP News"
-    },
-    {
-     "ref": "ap_world#13",
+     "ref": "ap_world#17",
      "title": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - AP News",
      "published": "2026-12-12T13:11:00+00:00",
      "summary": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#18",
      "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts - AP News",
      "published": "2026-12-12T12:53:00+00:00",
      "summary": "Maasai warriors trade hunting lions for sports medals in new conservation efforts AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#19",
      "title": "Inter Milan’s Yann Bisseck escapes high-speed Lamborghini crash with bruises, report says - AP News",
      "published": "2026-12-12T12:16:00+00:00",
      "summary": "Inter Milan’s Yann Bisseck escapes high-speed Lamborghini crash with bruises, report says AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#20",
      "title": "Ohio State receiver Jeremiah Smith the prohibitive favorite to win the Heisman Trophy - AP News",
      "published": "2026-12-12T12:10:00+00:00",
      "summary": "Ohio State receiver Jeremiah Smith the prohibitive favorite to win the Heisman Trophy AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#21",
      "title": "Airlines say data from over half a million customers has been compromised - AP News",
      "published": "2026-12-12T12:07:00+00:00",
      "summary": "Airlines say data from over half a million customers has been compromised AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#22",
      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - AP News",
      "published": "2026-12-12T11:17:00+00:00",
      "summary": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#23",
      "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American - AP News",
      "published": "2026-12-12T11:04:40+00:00",
      "summary": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#24",
      "title": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link - AP News",
      "published": "2026-12-12T09:02:00+00:00",
      "summary": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Inflation and retail sales in focus this week as the holiday shopping season heats up - AP News",
-     "published": "2026-12-12T09:00:00+00:00",
-     "summary": "Inflation and retail sales in focus this week as the holiday shopping season heats up AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "What our grief over Punch the monkey tells us about ourselves - AP News",
-     "published": "2026-12-12T08:47:00+00:00",
-     "summary": "What our grief over Punch the monkey tells us about ourselves AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set - AP News",
-     "published": "2026-12-12T08:26:00+00:00",
-     "summary": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism - AP News",
-     "published": "2026-12-12T07:56:43+00:00",
-     "summary": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism AP News"
     }
    ]
   },
@@ -432,153 +432,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Mexico moves to freeze accounts of governors in corruption probe - Reuters",
+     "published": "2026-12-12T17:46:08+00:00",
+     "summary": "Mexico moves to freeze accounts of governors in corruption probe Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Rome police use water cannon to disperse protesters near the Colosseum - Reuters",
      "published": "2026-12-12T16:56:32+00:00",
      "summary": "Rome police use water cannon to disperse protesters near the Colosseum Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
      "published": "2026-12-12T16:50:49+00:00",
      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
      "published": "2026-12-12T16:44:31+00:00",
      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "Houthi-run media says 55 killed in Saudi strikes on Yemen's Saada - Reuters",
      "published": "2026-12-12T16:43:52+00:00",
      "summary": "Houthi-run media says 55 killed in Saudi strikes on Yemen's Saada Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "Antonsen, Farhan reach men's final, all-Chinese women's title match - Reuters",
      "published": "2026-12-12T16:35:44+00:00",
      "summary": "Antonsen, Farhan reach men's final, all-Chinese women's title match Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Rage Against the Machine's Tom Morello to perform at Lula's inauguration in Brazil - Reuters",
      "published": "2026-12-12T16:32:00+00:00",
      "summary": "Rage Against the Machine's Tom Morello to perform at Lula's inauguration in Brazil Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Trump to host Xi for dinner at end of G20 summit - Reuters",
      "published": "2026-12-12T16:23:57+00:00",
      "summary": "Trump to host Xi for dinner at end of G20 summit Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast - Reuters",
      "published": "2026-12-12T16:13:02+00:00",
      "summary": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "Belgian government collapses amid months-long budget spat - Reuters",
      "published": "2026-12-12T16:09:51+00:00",
      "summary": "Belgian government collapses amid months-long budget spat Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
      "published": "2026-12-12T15:26:16+00:00",
      "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters",
      "published": "2026-12-12T15:22:56+00:00",
      "summary": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
      "published": "2026-12-12T15:18:24+00:00",
      "summary": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
      "published": "2026-12-12T15:01:34+00:00",
      "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
      "published": "2026-12-12T14:53:43+00:00",
      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Blasts at Serbian defence facility kill 11, injure more than 1,600 - Reuters",
      "published": "2026-12-12T14:50:17+00:00",
      "summary": "Blasts at Serbian defence facility kill 11, injure more than 1,600 Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Shimada leads Japanese podium sweep at Grand Prix Final - Reuters",
      "published": "2026-12-12T14:33:34+00:00",
      "summary": "Shimada leads Japanese podium sweep at Grand Prix Final Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
      "published": "2026-12-12T14:31:38+00:00",
      "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
      "published": "2026-12-12T14:03:49+00:00",
      "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
      "published": "2026-12-12T13:55:21+00:00",
      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
      "published": "2026-12-12T13:54:24+00:00",
      "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
      "published": "2026-12-12T12:54:06+00:00",
      "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
      "published": "2026-12-12T12:33:20+00:00",
      "summary": "Nvidia trades chip sales for rentals, taking on risks of aging hardware Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
      "published": "2026-12-12T12:31:14+00:00",
      "summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Eastern German state premier nominated to lead struggling centre-left SPD - Reuters",
      "published": "2026-12-12T12:05:43+00:00",
      "summary": "Eastern German state premier nominated to lead struggling centre-left SPD Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Louisiana runoffs to settle final balance in US House - Reuters",
-     "published": "2026-12-12T12:05:09+00:00",
-     "summary": "Louisiana runoffs to settle final balance in US House Reuters"
     }
    ]
   }

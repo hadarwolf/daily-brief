@@ -126,6 +126,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-12T14:30:00Z",
+     "home": "SC Paderborn",
+     "away": "Elversberg",
+     "status": "FINISHED",
+     "score": "1-4"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-12T14:30:00Z",
      "home": "Dortmund",
      "away": "Augsburg",
      "status": "FINISHED",
@@ -142,34 +150,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-12T14:30:00Z",
-     "home": "SC Paderborn",
-     "away": "Elversberg",
-     "status": "FINISHED",
-     "score": "1-4"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-12T14:30:00Z",
      "home": "Stuttgart",
      "away": "Union Berlin",
      "status": "FINISHED",
      "score": "2-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Portsmouth",
-     "away": "Birmingham",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Millwall",
-     "status": "FINISHED",
-     "score": "1-1"
     },
     {
      "competition": "Premier League",
@@ -190,18 +174,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Sheffield Utd",
-     "away": "Burnley",
+     "home": "Portsmouth",
+     "away": "Birmingham",
      "status": "FINISHED",
-     "score": "3-0"
+     "score": "0-1"
     },
     {
-     "competition": "Premier League",
+     "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Liverpool",
-     "away": "Leeds United",
+     "home": "Wolverhampton",
+     "away": "Millwall",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "1-1"
     },
     {
      "competition": "Championship",
@@ -236,6 +220,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-3"
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-12T15:00:00Z",
+     "home": "Sheffield Utd",
+     "away": "Burnley",
+     "status": "FINISHED",
+     "score": "3-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-12T15:00:00Z",
+     "home": "Liverpool",
+     "away": "Leeds United",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-12T15:15:00Z",
      "home": "Villarreal",
@@ -248,7 +248,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:30:00Z",
      "home": "Utrecht",
      "away": "Sittard",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "score": "1-0"
     },
     {
@@ -256,8 +256,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:30:00Z",
      "home": "Estoril Praia",
      "away": "Santa Clara",
-     "status": "IN_PLAY",
-     "score": "1-0"
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Ligue 1",
@@ -273,45 +273,53 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Lecce",
      "away": "Sassuolo",
      "status": "IN_PLAY",
-     "score": "0-0"
+     "score": "0-2"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-12T17:30:00Z",
      "home": "Man City",
      "away": "Chelsea",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-12T17:30:00Z",
      "home": "Málaga",
      "away": "Barça",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-12T17:30:00Z",
      "home": "M'gladbach",
      "away": "Frankfurt",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "1-0"
     },
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-12T17:45:00Z",
      "home": "Heerenveen",
      "away": "Go Ahead",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-12T18:00:00Z",
      "home": "Marítimo",
      "away": "Rio Ave",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-12T19:45:00Z",
+     "home": "Como 1907",
+     "away": "Bologna",
      "status": "TIMED",
      "score": null
     },
@@ -324,10 +332,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Serie A",
+     "competition": "Ligue 1",
      "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Como 1907",
-     "away": "Bologna",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
      "status": "TIMED",
      "score": null
     },
@@ -348,10 +356,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Angers SCO",
-     "away": "Strasbourg",
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-12T20:00:00Z",
+     "home": "Zwolle",
+     "away": "Excelsior",
      "status": "TIMED",
      "score": null
     },
@@ -360,14 +368,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T20:00:00Z",
      "home": "Real Betis",
      "away": "Santander",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-12T20:00:00Z",
-     "home": "Zwolle",
-     "away": "Excelsior",
      "status": "TIMED",
      "score": null
     },
@@ -394,8 +394,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "pos": 2,
      "team": "Man City",
-     "played": 14,
-     "pts": 27,
+     "played": 15,
+     "pts": 28,
      "gd": 10
     },
     {
@@ -431,9 +431,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "pos": 1,
      "team": "Barça",
-     "played": 16,
-     "pts": 45,
-     "gd": 44
+     "played": 17,
+     "pts": 48,
+     "gd": 45
     },
     {
      "pos": 2,
@@ -684,8 +684,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
       "kickoff_utc": "2026-12-12T17:30:00Z",
       "home": "Málaga",
       "away": "Barça",
-      "status": "TIMED",
-      "score": null
+      "status": "IN_PLAY",
+      "score": "0-1"
      },
      {
       "competition": "Primera Division",
@@ -843,123 +843,81 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#4",
-     "title": "Celtic keep eye on striker Chiakha - gossip",
-     "published": "2026-12-12T09:19:38+00:00",
-     "summary": "Celtic linked with January moves for forwards in Norway and Israel..."
-    },
-    {
-     "ref": "bbc_football#5",
      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
      "published": "2026-12-12T08:31:45+00:00",
      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#5",
      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
      "published": "2026-12-12T08:06:20+00:00",
      "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
     },
     {
-     "ref": "bbc_football#7",
-     "title": "Maresca faces Chelsea reunion after bitter separation",
-     "published": "2026-12-12T07:54:23+00:00",
-     "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday."
-    },
-    {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#6",
      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
      "published": "2026-12-12T07:33:23+00:00",
      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#7",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-12T07:01:02+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#8",
      "title": "Tottenham boost European hopes with narrow win over Charlton",
      "published": "2026-12-12T06:21:26+00:00",
      "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#9",
      "title": "Arsenal hit four in win over Everton",
      "published": "2026-12-12T06:18:26+00:00",
      "summary": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at Everton."
     },
     {
-     "ref": "bbc_football#12",
-     "title": "Parkinson criticises referee in Wrexham defeat by Bolton",
-     "published": "2026-12-11T23:08:22+00:00",
-     "summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium."
-    },
-    {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#10",
      "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
      "published": "2026-12-11T22:11:22+00:00",
      "summary": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#11",
      "title": "BBC Women's Football Weekly",
      "published": "2026-12-11T22:08:00+00:00",
      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!"
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#12",
      "title": "Former France and Spurs keeper Lloris retires at 39",
      "published": "2026-12-11T22:03:32+00:00",
      "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39."
     },
     {
-     "ref": "bbc_football#16",
-     "title": "Malta fail in request to switch Scotland date",
-     "published": "2026-12-11T19:27:27+00:00",
-     "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday."
-    },
-    {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#13",
      "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
      "published": "2026-12-11T17:44:45+00:00",
      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#14",
      "title": "England drawn with Colombia for 2027 Women's World Cup",
      "published": "2026-12-11T17:44:45+00:00",
      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#15",
      "title": "Rosenior, a Paris derby and the Ligue 1 title race",
      "published": "2026-12-11T16:57:15+00:00",
      "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both teams having eyes on the Ligue 1 title."
     },
     {
-     "ref": "bbc_football#20",
-     "title": "Hibs & Rangers investigated over pyro incidents",
-     "published": "2026-12-11T16:02:01+00:00",
-     "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters."
-    },
-    {
-     "ref": "bbc_football#21",
-     "title": "Coventry to file report over Man Utd delay",
-     "published": "2026-12-11T15:59:58+00:00",
-     "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United."
-    },
-    {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#16",
      "title": "207? 77? 42? Calculating how many points Man City could be deducted",
      "published": "2026-12-11T09:48:36+00:00",
      "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?"
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
-     "published": "2026-12-10T17:35:20+00:00",
-     "summary": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
     }
    ]
   },
@@ -969,153 +927,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
+     "published": "2026-12-12T16:17:22+00:00",
+     "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "USAvsJAM 12-13-2026 | MLS Match Recap - MLSsoccer.com",
      "published": "2026-12-12T12:50:44+00:00",
      "summary": "USAvsJAM 12-13-2026 | MLS Match Recap MLSsoccer.com"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Inter Miami Still Negotiating New Deal With Luis Suarez After Contract Expiry - Wisevoter",
      "published": "2026-12-12T11:08:00+00:00",
      "summary": "Inter Miami Still Negotiating New Deal With Luis Suarez After Contract Expiry Wisevoter"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "2027 Inter Miami CF Roster Decisions & Offseason Guide - Spotrac",
      "published": "2026-12-12T10:45:25+00:00",
      "summary": "2027 Inter Miami CF Roster Decisions & Offseason Guide Spotrac"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami remain in talks with Luis Suarez over new deal for 2027 - reports - Tribuna.com",
      "published": "2026-12-12T10:43:00+00:00",
      "summary": "Inter Miami remain in talks with Luis Suarez over new deal for 2027 - reports Tribuna.com"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi earns more than double an entire MLS team's payroll as new salary figures are revealed - Lente Desportiva",
      "published": "2026-12-12T08:00:00+00:00",
      "summary": "Lionel Messi earns more than double an entire MLS team's payroll as new salary figures are revealed Lente Desportiva"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "Miami vs. Tijuana (4 Aug, 2027) Live Score - ESPN",
      "published": "2026-12-12T05:45:06+00:00",
      "summary": "Miami vs. Tijuana (4 Aug, 2027) Live Score ESPN"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (AGENT) v Whitecaps FC (FORCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T05:28:12+00:00",
      "summary": "Inter Miami CF (AGENT) v Whitecaps FC (FORCE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "LA Galaxy (INFERNO) v Inter Miami CF (AGENT) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T05:28:10+00:00",
      "summary": "LA Galaxy (INFERNO) v Inter Miami CF (AGENT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
+     "title": "Miami vs. Tijuana (5 Aug, 2027) Live Score - ESPN",
+     "published": "2026-12-12T05:22:34+00:00",
+     "summary": "Miami vs. Tijuana (5 Aug, 2027) Live Score ESPN"
+    },
+    {
+     "ref": "gnews_inter_miami#10",
      "title": "Ex-USMNT Star Brek Shea Delivers Brutally Honest Take on CONCACAF Champions Cup - Yahoo Sports",
      "published": "2026-12-12T04:24:00+00:00",
      "summary": "Ex-USMNT Star Brek Shea Delivers Brutally Honest Take on CONCACAF Champions Cup Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#11",
      "title": "Whitecaps FC (FORCE) v Inter Miami CF (AGENT) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T04:17:55+00:00",
      "summary": "Whitecaps FC (FORCE) v Inter Miami CF (AGENT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#12",
      "title": "Atlanta United (HOLLYWOOD) v Inter Miami CF (AGENT) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T04:17:52+00:00",
      "summary": "Atlanta United (HOLLYWOOD) v Inter Miami CF (AGENT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#13",
      "title": "Messi says father Jorge's death stopped him playing at his best for Inter Miami - 懂球帝",
      "published": "2026-12-12T04:04:00+00:00",
      "summary": "Messi says father Jorge's death stopped him playing at his best for Inter Miami 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (AGENT) v LA Galaxy (INFERNO) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T03:31:49+00:00",
      "summary": "Inter Miami CF (AGENT) v LA Galaxy (INFERNO) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#15",
      "title": "A Barrier That Even Son Heung-min and Messi Couldn't Overcome... MLS Favored the 'Team'... LAFC and Inter Miami, Both Boasting Stars, Eliminated from Playoffs - 재경일보",
      "published": "2026-12-12T03:25:04+00:00",
      "summary": "A Barrier That Even Son Heung-min and Messi Couldn't Overcome... MLS Favored the 'Team'... LAFC and Inter Miami, Both Boasting Stars, Eliminated from Playoffs 재경일보"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (ASHE) v LA Galaxy (TEMPEST) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T03:19:48+00:00",
      "summary": "Inter Miami CF (ASHE) v LA Galaxy (TEMPEST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "New York City FC (GRIMACE) v Inter Miami CF (ASHE) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T02:21:42+00:00",
      "summary": "New York City FC (GRIMACE) v Inter Miami CF (ASHE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF (ASHE) v Whitecaps FC (KINGSLAYER) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T02:21:42+00:00",
      "summary": "Inter Miami CF (ASHE) v Whitecaps FC (KINGSLAYER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "LA Galaxy (TEMPEST) v Inter Miami CF (ASHE) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T01:35:34+00:00",
      "summary": "LA Galaxy (TEMPEST) v Inter Miami CF (ASHE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF (DIRECTOR) v Whitecaps FC (CHASER) Odds - FanDuel Sportsbook",
      "published": "2026-12-12T00:25:26+00:00",
      "summary": "Inter Miami CF (DIRECTOR) v Whitecaps FC (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami buy Palmeiras defender Micael permanently after loan spell - 懂球帝",
      "published": "2026-12-11T23:02:00+00:00",
      "summary": "Inter Miami buy Palmeiras defender Micael permanently after loan spell 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Whitecaps FC (CHASER) v Inter Miami CF (DIRECTOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-11T22:57:00+00:00",
      "summary": "Whitecaps FC (CHASER) v Inter Miami CF (DIRECTOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#23",
      "title": "Whitecaps out to turn experience into advantage vs. St. Louis City - Miami Herald",
      "published": "2026-12-11T22:28:05+00:00",
      "summary": "Whitecaps out to turn experience into advantage vs. St. Louis City Miami Herald"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#24",
      "title": "Trump honors Lionel Messi and MLS Cup champion Inter Miami teammates - www.standardmedia.co.ke",
      "published": "2026-12-11T22:11:37+00:00",
      "summary": "Trump honors Lionel Messi and MLS Cup champion Inter Miami teammates www.standardmedia.co.ke"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Atlanta United (BOUNTY) v Inter Miami CF (DIRECTOR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-11T21:30:38+00:00",
-     "summary": "Atlanta United (BOUNTY) v Inter Miami CF (DIRECTOR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami in talks to re-sign Luis Suárez after 2026 contract expiry - 懂球帝",
-     "published": "2026-12-11T21:21:00+00:00",
-     "summary": "Inter Miami in talks to re-sign Luis Suárez after 2026 contract expiry 懂球帝"
     }
    ]
   },
@@ -1125,153 +1083,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
+     "published": "2026-12-12T15:44:21+00:00",
+     "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12 - Sports Illustrated",
      "published": "2026-12-12T15:30:00+00:00",
      "summary": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12 Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "Atlanta Hawks @ Portland Trail Blazers Odds - FanDuel Sportsbook",
      "published": "2026-12-12T09:07:58+00:00",
      "summary": "Atlanta Hawks @ Portland Trail Blazers Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
+     "title": "905 122-111 Nets (12 Dec, 2026) Play-by-Play - ESPN Philippines",
+     "published": "2026-12-12T04:23:10+00:00",
+     "summary": "905 122-111 Nets (12 Dec, 2026) Play-by-Play ESPN Philippines"
+    },
+    {
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings - Haaretz",
      "published": "2026-12-12T01:11:00+00:00",
      "summary": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings Haaretz"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#5",
      "title": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player - Wisevoter",
      "published": "2026-12-11T16:06:00+00:00",
      "summary": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player Wisevoter"
     },
     {
-     "ref": "gnews_israeli_nba#4",
-     "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
-     "published": "2026-12-11T11:16:17+00:00",
-     "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija scores 27 in blowout loss to Mavs - NBC Sports",
      "published": "2026-12-11T10:26:57+00:00",
      "summary": "Deni Avdija scores 27 in blowout loss to Mavs NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - NBA.com",
      "published": "2026-12-11T10:07:59+00:00",
      "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - BVM Sports",
      "published": "2026-12-11T04:41:45+00:00",
      "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers BVM Sports"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Trail Blazers fall flat in Dallas - KATU",
      "published": "2026-12-11T04:23:07+00:00",
      "summary": "Trail Blazers fall flat in Dallas KATU"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Trail Blazers' Deni Avdija: Plagued by turnovers - CBS Sports",
      "published": "2026-12-11T04:06:06+00:00",
      "summary": "Trail Blazers' Deni Avdija: Plagued by turnovers CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija News: Plagued by turnovers - RotoWire",
      "published": "2026-12-11T04:06:06+00:00",
      "summary": "Deni Avdija News: Plagued by turnovers RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Mavericks 129-95 Trail Blazers (11 Dec, 2026) Play-by-Play - ESPN",
      "published": "2026-12-11T03:53:57+00:00",
      "summary": "Mavericks 129-95 Trail Blazers (11 Dec, 2026) Play-by-Play ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija finishes through contact, 12/10/2026 - Yahoo Sports",
      "published": "2026-12-11T03:47:33+00:00",
      "summary": "Deni Avdija finishes through contact, 12/10/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-11T02:08:04+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Mavericks’ Dusty May Compares Deni Avdija To Franz Wagner - Dallas Hoops Journal",
      "published": "2026-12-11T00:12:23+00:00",
      "summary": "Mavericks’ Dusty May Compares Deni Avdija To Franz Wagner Dallas Hoops Journal"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Trail Blazers Have Something to Lose Against Mavericks Even Without Damian Lillard - roundtable.io",
      "published": "2026-12-10T20:44:18+00:00",
      "summary": "Trail Blazers Have Something to Lose Against Mavericks Even Without Damian Lillard roundtable.io"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Will Ben Saraf make his way back to the NBA? 'Fighting for minutes' - The Jerusalem Post",
      "published": "2026-12-10T20:00:00+00:00",
      "summary": "Will Ben Saraf make his way back to the NBA? 'Fighting for minutes' The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Draymond Green picks Alperen Sengun over Deni Avdija for All-NBA First Team - 懂球帝",
      "published": "2026-12-10T17:48:00+00:00",
      "summary": "Draymond Green picks Alperen Sengun over Deni Avdija for All-NBA First Team 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#18",
-     "title": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija - Dallas Hoops Journal",
-     "published": "2026-12-10T16:53:55+00:00",
-     "summary": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija Dallas Hoops Journal"
+     "ref": "gnews_israeli_nba#19",
+     "title": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers - Yardbarker",
+     "published": "2026-12-10T16:55:40+00:00",
+     "summary": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers Yardbarker"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' - The Jerusalem Post",
      "published": "2026-12-10T15:05:00+00:00",
      "summary": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction - Fadeaway World",
      "published": "2026-12-10T14:59:33+00:00",
      "summary": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score - ESPN",
      "published": "2026-12-10T08:00:00+00:00",
      "summary": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks - WLTX",
      "published": "2026-12-10T05:06:00+00:00",
      "summary": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks WLTX"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Wizards continue to find out Blazers were right about Deni Avdija - Rip City Project",
      "published": "2026-12-10T04:06:00+00:00",
      "summary": "Wizards continue to find out Blazers were right about Deni Avdija Rip City Project"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn - NetsDaily",
-     "published": "2026-12-09T19:41:29+00:00",
-     "summary": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn NetsDaily"
     }
    ]
   }
