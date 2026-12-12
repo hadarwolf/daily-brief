@@ -1,0 +1,124 @@
+{
+  "section": "learn",
+  "date": "2026-12-12",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-12T03:55:03+00:00",
+  "stories": [
+    {
+      "id": "word-switching-costs",
+      "kind": "word",
+      "en": {
+        "headline": "Switching costs (עלויות מעבר)",
+        "scroll": "What it costs a customer — in money, time or hassle — to leave your product for a competitor's.",
+        "coffee": "Switching costs are everything that makes a customer stay even when a rival offers a better deal: retraining staff on new software, migrating data, losing loyalty points, breaking a contract. The higher they are, the more pricing power a company has over its existing customers. Example: \"Enterprise software vendors deliberately build in high switching costs — once your whole workflow runs on their platform, ripping it out is a multi-year project.\"",
+        "deep": "Use \"switching costs\" whenever you're explaining why customers stay loyal to a product that isn't obviously the best one on the market — it's usually not love, it's friction. Switching costs can be financial (cancellation fees, new hardware), operational (retraining, data migration), or psychological (learned habits, fear of something going wrong).\n\nA common confusion: switching costs are not the same as a moat (חפיר כלכלי), though they create one. A moat is any durable advantage that protects profits from competitors; switching costs are one specific source of that advantage, alongside things like network effects or brand.\n\nMore examples: \"Banks rely heavily on switching costs — closing one account and reopening another elsewhere is annoying enough that most people never bother, even for a better interest rate.\" \"Apple's ecosystem creates switching costs: once your photos, messages and apps all live in Apple's world, moving to Android means giving some of that up.\" \"Low switching costs are why commodity businesses compete mainly on price.\"\n\nIn Hebrew: עלויות מעבר."
+      },
+      "he": {
+        "headline": "Switching costs (עלויות מעבר)",
+        "scroll": "המחיר שלקוח משלם - בכסף, בזמן או בטרחה - כדי לעזוב מוצר ולעבור למתחרה.",
+        "coffee": "עלויות מעבר הן כל מה שגורם ללקוח להישאר גם כשמתחרה מציע עסקה טובה יותר: הכשרת עובדים על תוכנה חדשה, העברת נתונים, אובדן נקודות נאמנות, פירוק חוזה. ככל שהן גבוהות יותר, לחברה יש יותר כוח תמחור על הלקוחות הקיימים שלה. לדוגמה: \"Enterprise software vendors deliberately build in high switching costs — once your whole workflow runs on their platform, ripping it out is a multi-year project.\"",
+        "deep": "השתמשו ב\"switching costs\" כשאתם מסבירים למה לקוחות נשארים נאמנים למוצר שאינו באופן ברור הטוב ביותר בשוק - בדרך כלל זו לא אהבה, אלא חיכוך. עלויות מעבר יכולות להיות פיננסיות (קנסות ביטול, חומרה חדשה), תפעוליות (הכשרה, העברת נתונים), או פסיכולוגיות (הרגלים נלמדים, פחד שמשהו ישתבש).\n\nבלבול נפוץ: עלויות מעבר אינן זהות לחפיר כלכלי (economic moat), אף שהן יוצרות אחד. חפיר הוא כל יתרון עמיד שמגן על הרווחים מפני תחרות; עלויות מעבר הן מקור אחד ספציפי ליתרון הזה, לצד דברים כמו אפקט רשת או מותג.\n\nעוד דוגמאות: \"Banks rely heavily on switching costs — closing one account and reopening another elsewhere is annoying enough that most people never bother, even for a better interest rate.\" \"Apple's ecosystem creates switching costs: once your photos, messages and apps all live in Apple's world, moving to Android means giving some of that up.\" \"Low switching costs are why commodity businesses compete mainly on price.\"\n\nבעברית: עלויות מעבר."
+      },
+      "tags": [
+        "business-terms",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "phrase-bend-the-cost-curve",
+      "kind": "word",
+      "en": {
+        "headline": "Bend the cost curve (לשנות את מגמת העלייה בעלויות)",
+        "scroll": "To slow the rate at which costs are rising — not cut them outright, just make the upward slope less steep.",
+        "coffee": "\"Bending the cost curve\" means changing the trend line of spending so it rises more slowly over time, rather than cutting the budget today. It's a phrase borrowed from healthcare-cost debates but now used across any industry with runaway spending. Example: \"The hospital's new scheduling software didn't cut costs this quarter, but it should bend the cost curve over the next five years.\"",
+        "deep": "Use this phrase when a fix is about long-term trajectory, not an immediate cut — it signals patience and a focus on the slope of a graph, not a single data point. It's common in healthcare, cloud-computing spend, and climate policy (\"bending the emissions curve\").\n\nA common confusion: bending the cost curve doesn't mean costs go down — it usually just means they go up more slowly than they would have otherwise. A company can \"successfully bend the cost curve\" while its total spending still rises every year.\n\nMore examples: \"AI-assisted coding tools are pitched as a way to bend engineering-cost curves, not eliminate engineering budgets.\" \"Preventive care is often framed as the best way to bend the cost curve in a national health system.\" \"Management hoped the new chip design would bend the cost curve on cloud compute, even if prices wouldn't actually fall.\"\n\nIn Hebrew: לשנות את מגמת העלייה בעלויות."
+      },
+      "he": {
+        "headline": "Bend the cost curve (לשנות את מגמת העלייה בעלויות)",
+        "scroll": "להאט את הקצב שבו עלויות עולות - לא לקצץ אותן בבת אחת, אלא להפוך את שיפוע העלייה למתון יותר.",
+        "coffee": "\"Bending the cost curve\" פירושו לשנות את מגמת העלייה בהוצאה כך שתעלה לאט יותר עם הזמן, במקום לקצץ בתקציב כאן ועכשיו. הביטוי שאול מדיוני עלויות הבריאות, אבל היום משתמשים בו בכל תעשייה עם הוצאות שמתפרעות. לדוגמה: \"The hospital's new scheduling software didn't cut costs this quarter, but it should bend the cost curve over the next five years.\"",
+        "deep": "השתמשו בביטוי הזה כשהתיקון נוגע למגמה ארוכת טווח ולא לקיצוץ מיידי - הוא מסמן סבלנות והתמקדות בשיפוע הגרף, לא בנקודת מידע בודדת. נפוץ בתחום הבריאות, בהוצאות מחשוב עננים ובמדיניות אקלים (\"bending the emissions curve\").\n\nבלבול נפוץ: \"bending the cost curve\" לא אומר שהעלויות יורדות - בדרך כלל זה אומר רק שהן עולות לאט יותר מכפי שהיו עולות אחרת. חברה יכולה \"להצליח לשנות את מגמת העלייה בעלויות\" כשסך ההוצאה שלה עדיין עולה בכל שנה.\n\nעוד דוגמאות: \"AI-assisted coding tools are pitched as a way to bend engineering-cost curves, not eliminate engineering budgets.\" \"Preventive care is often framed as the best way to bend the cost curve in a national health system.\" \"Management hoped the new chip design would bend the cost curve on cloud compute, even if prices wouldn't actually fall.\"\n\nבעברית: לשנות את מגמת העלייה בעלויות."
+      },
+      "tags": [
+        "business-terms",
+        "economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "idiom-dont-fight-the-fed",
+      "kind": "word",
+      "en": {
+        "headline": "Don't fight the Fed (אל תתעקש מול הפד)",
+        "scroll": "A Wall Street rule of thumb: don't bet against the market direction the central bank's policy is pushing.",
+        "coffee": "\"Don't fight the Fed\" means that when the Federal Reserve is clearly cutting rates (pumping money into markets) or raising them (tightening), it's dangerous to invest as if that trend doesn't matter — the Fed's policy usually overwhelms almost everything else driving asset prices. Example: \"Everyone who stayed bullish through this rate-hiking cycle learned the hard way not to fight the Fed.\"",
+        "deep": "Use this idiom to explain why investors watch central-bank decisions so closely — it's shorthand for \"macro policy beats stock-picking skill.\" It applies beyond the literal Fed too; traders say \"don't fight the ECB\" or \"don't fight the central bank\" for the same idea elsewhere.\n\nA common confusion: this isn't a claim that the Fed is always right, just that its policy moves enough money that opposing it is a bad bet regardless of whether you think it's correct. You can believe a rate hike is a mistake and still agree you shouldn't short the market purely on that belief.\n\nMore examples: \"The hedge fund lost money shorting tech stocks for a year — a classic case of fighting the Fed while it was still cutting rates.\" \"Analysts kept repeating 'don't fight the Fed' as the rally extended far past what fundamentals seemed to justify.\" \"Once the Fed signaled more hikes were coming, even the bulls admitted it was time to stop fighting the Fed.\"\n\nIn Hebrew: אל תתעקש מול הפד."
+      },
+      "he": {
+        "headline": "Don't fight the Fed (אל תתעקש מול הפד)",
+        "scroll": "כלל אצבע מוול סטריט: אל תמר נגד הכיוון שהבנק המרכזי דוחף את השוק אליו.",
+        "coffee": "\"Don't fight the Fed\" פירושו שכשהבנק הפדרלי מוריד ריבית בבירור (ומזרים כסף לשווקים) או מעלה אותה (ומצמצם), מסוכן להשקיע כאילו המגמה הזו לא משנה - מדיניות הפד בדרך כלל גוברת על כל גורם אחר שמשפיע על מחירי נכסים. לדוגמה: \"Everyone who stayed bullish through this rate-hiking cycle learned the hard way not to fight the Fed.\"",
+        "deep": "השתמשו בביטוי הזה כדי להסביר למה משקיעים עוקבים כך מקרוב אחרי החלטות הבנק המרכזי - זה קיצור דרך ל\"מדיניות מאקרו גוברת על כישרון בבחירת מניות\". הביטוי חל גם מעבר לפד הממשי; סוחרים אומרים \"don't fight the ECB\" או \"don't fight the central bank\" לאותו רעיון במקומות אחרים.\n\nבלבול נפוץ: זו לא טענה שהפד תמיד צודק, אלא רק שהמדיניות שלו מזיזה כל כך הרבה כסף שלהתעקש נגדה זה הימור גרוע, בלי קשר לשאלה אם חושבים שהיא נכונה. אפשר להאמין שהעלאת ריבית היא טעות ועדיין להסכים שלא כדאי לשחרר (short) את השוק רק בגלל האמונה הזו.\n\nעוד דוגמאות: \"The hedge fund lost money shorting tech stocks for a year — a classic case of fighting the Fed while it was still cutting rates.\" \"Analysts kept repeating 'don't fight the Fed' as the rally extended far past what fundamentals seemed to justify.\" \"Once the Fed signaled more hikes were coming, even the bulls admitted it was time to stop fighting the Fed.\"\n\nבעברית: אל תתעקש מול הפד."
+      },
+      "tags": [
+        "business-terms",
+        "markets",
+        "federal-reserve"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-monetary-policy-transmission",
+      "kind": "concept",
+      "en": {
+        "headline": "Concept of the day: Monetary-policy transmission",
+        "scroll": "How a single interest-rate decision by a central bank ripples out into borrowing costs, asset prices, and eventually real spending across the whole economy.",
+        "coffee": "Monetary-policy transmission is the chain of cause and effect between a central bank moving its policy rate and the real economy actually changing. It's not instant or direct — the Fed can't order a company to spend less — but the effects spread through several channels at once.",
+        "deep": "A central bank like the US Federal Reserve controls directly only one thing: the short-term interest rate at which banks lend to each other overnight. Monetary-policy transmission is the name for everything that happens after that single number changes, as the effect spreads outward through the economy in layered steps.\n\n**Channel one: borrowing costs.** Government bond yields, corporate debt, bank loans and mortgage rates are all priced relative to that short-term rate. When the Fed raises it, every other interest rate in the economy tends to rise too, directly raising the cost of borrowing for households and companies.\n\n**Channel two: asset prices.** Financial assets — stocks, real estate, long-dated bonds — are valued based on the cash flows they're expected to produce in the future, discounted back to today's money. Higher rates mean a dollar received in ten years is worth less in today's terms, so asset prices tend to fall when rates rise, even before anything in the real economy has changed.\n\n**Channel three: real decisions.** Eventually, higher borrowing costs and lower asset values feed into actual behavior: companies delay expansion plans or capital projects that no longer clear the higher bar for profitability; households feel poorer (because their stock portfolios or home values fell) and spend less; banks tighten lending standards because their own funding got more expensive.\n\nWorked example: suppose a data-center developer plans to spend $10 billion building AI infrastructure, financed mostly with debt, expecting it to generate profits starting in year three and continuing for a decade. At a 4% borrowing cost, the project's projected future profits, discounted back to today, might clear the bar for being worth doing. Raise the borrowing cost to 6%, and those same future profits are worth noticeably less in today's money — the project might now fail to clear the bar, even though nothing about the AI technology or the expected demand has changed at all. That is transmission in miniature: a two-point rate move, with zero change in the underlying business, can make or break whether a long-duration, debt-financed project gets built.\n\nThe reason economists watch transmission so closely is the lag: these effects don't show up in official economic data (jobs, GDP, inflation) for months, sometimes over a year, which is why central banks are often accused of either moving too fast (overcorrecting before earlier moves have even been felt) or too slow (waiting for proof that's inherently delayed)."
+      },
+      "he": {
+        "headline": "מושג היום: תמסורת המדיניות המונטרית",
+        "scroll": "איך החלטת ריבית בודדת של בנק מרכזי מתגלגלת לעלויות אשראי, למחירי נכסים ובסוף להוצאה האמיתית בכל המשק.",
+        "coffee": "תמסורת המדיניות המונטרית (monetary-policy transmission) היא שרשרת הסיבה-תוצאה שבין הזזת ריבית המדיניות של בנק מרכזי לבין שינוי בפועל בכלכלה הריאלית. זה לא מיידי או ישיר - הפד לא יכול להורות לחברה להוציא פחות - אבל האפקט מתפשט בכמה ערוצים במקביל.",
+        "deep": "בנק מרכזי כמו הפדרל ריזרב האמריקאי שולט ישירות רק בדבר אחד: הריבית לטווח קצר שבה בנקים מלווים זה לזה בן-לילה. תמסורת המדיניות המונטרית היא השם לכל מה שקורה אחרי שהמספר הבודד הזה משתנה, כשהאפקט מתפשט החוצה לכלכלה בשלבים שכבתיים.\n\n**ערוץ ראשון: עלויות אשראי.** תשואות אג\"ח ממשלתיות, חוב קונצרני, הלוואות בנקאיות וריביות משכנתא - כולם מתומחרים ביחס לריבית לטווח קצר הזו. כשהפד מעלה אותה, גם כל ריבית אחרת במשק נוטה לעלות, מה שמייקר ישירות את עלות האשראי למשקי בית ולחברות.\n\n**ערוץ שני: מחירי נכסים.** נכסים פיננסיים - מניות, נדל\"ן, אג\"ח ארוכות טווח - מוערכים על בסיס תזרימי המזומנים שהם צפויים להניב בעתיד, מהוונים לכסף של היום. ריבית גבוהה יותר אומרת שדולר שיתקבל בעוד עשר שנים שווה פחות במונחי היום, ולכן מחירי נכסים נוטים לרדת כשהריבית עולה, אפילו לפני שמשהו בכלכלה הריאלית השתנה בפועל.\n\n**ערוץ שלישי: החלטות אמיתיות.** בסופו של דבר, עלויות אשראי גבוהות יותר וערכי נכסים נמוכים יותר מזינים התנהגות ממשית: חברות דוחות תוכניות התרחבות או פרויקטי הון שכבר לא עוברים את רף הרווחיות המוגבר; משקי בית מרגישים עניים יותר (כי תיק המניות או שווי הבית שלהם ירד) ומוציאים פחות; בנקים מחמירים תנאי אשראי כי המימון שלהם עצמו התייקר.\n\nדוגמה מספרית: נניח שחברה שמפתחת מרכז נתונים מתכננת להוציא 10 מיליארד דולר על תשתיות AI, ברובן ממומנות בחוב, בציפייה שהפרויקט יניב רווחים מהשנה השלישית ואילך, במשך עשור. בעלות מימון של 4%, הרווחים העתידיים הצפויים של הפרויקט, מהוונים להיום, עוברים את הרף של השקעה משתלמת. העלו את עלות המימון ל-6%, ואותם רווחים עתידיים ממש שווים הרבה פחות במונחי כסף של היום - הפרויקט עכשיו עשוי לא לעבור את הרף, אף שבפועל שום דבר בטכנולוגיית ה-AI או בביקוש הצפוי לא השתנה. זו תמסורת בזעיר אנפין: תזוזת ריבית של שתי נקודות, בלי שום שינוי בעסק עצמו, יכולה להכריע אם פרויקט ארוך-טווח וממומן-חוב ייבנה בפועל.\n\nהסיבה שכלכלנים עוקבים אחרי התמסורת כך מקרוב היא הפיגור בזמן: האפקטים האלה לא מופיעים בנתונים כלכליים רשמיים (תעסוקה, תמ\"ג, אינפלציה) במשך חודשים, ולעיתים מעל שנה - ולכן בנקים מרכזיים מואשמים פעמים רבות בפעולה מהירה מדי (תיקון יתר לפני שהצעדים הקודמים אפילו הורגשו) או איטית מדי (המתנה להוכחה שמטבעה מתעכבת)."
+      },
+      "tags": [
+        "economics",
+        "monetary-policy",
+        "concept"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-xian-incident",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1936: Chiang Kai-shek Is Kidnapped by His Own General — and China's Civil War Pauses to Fight Japan",
+        "scroll": "On this day in 1936, Nationalist China's leader Chiang Kai-shek was kidnapped by one of his own generals, in an act that forced him into an alliance with his Communist enemies against invading Japan.",
+        "coffee": "On December 12, 1936, Chiang Kai-shek — the leader of China's Nationalist government — was kidnapped in Xi'an by Zhang Xueliang, a former warlord of Manchuria who was supposed to be fighting the Chinese Communists on Chiang's behalf. Instead, Zhang's troops seized Chiang and held him for nearly two weeks, demanding that he stop the civil war against the Communists and fight Japan, which had already invaded and occupied Manchuria.\n\nIt worked. Chiang was released, and the two bitter rivals — the Nationalists and the Communists, led by Mao Zedong — formed a united front against Japan that held, in uneasy form, through the rest of World War II in Asia. It bought the Communists time and legitimacy they used to rebuild their strength, which proved decisive when the civil war resumed after Japan's defeat in 1945 and ended in 1949 with Chiang's Nationalists fleeing to Taiwan.\n\nThe episode, known as the Xi'an Incident, is one of history's clearest cases of a single kidnapping reshaping a country's entire trajectory: without it, China might have fought Japan divided, or the Communists might never have survived long enough to win the civil war that followed.",
+        "deep": "## Background\n\nBy 1936, China was fractured three ways. Chiang Kai-shek's Nationalist government (the Kuomintang, or KMT) controlled much of the country after reunifying it in 1928, but faced two enemies at once: Mao Zedong's Communist Party, which Chiang had been trying to annihilate since 1927, and Japan, which had invaded and occupied Manchuria in 1931 and was pushing further into northern China. Chiang's strategy was \"internal pacification first\": crush the Communists, then deal with Japan. Many of his own generals and much of the Chinese public disagreed, wanting to resist the foreign invader first.\n\n## The Kidnapping\n\nZhang Xueliang, the \"Young Marshal\" who had lost his home region of Manchuria to Japan, was ordered by Chiang to lead the campaign against the Communists from his new headquarters in Xi'an. Instead, Zhang's own troops had grown sympathetic to a united anti-Japanese front — partly influenced by Communist overtures. On December 12, 1936, when Chiang arrived in Xi'an to personally push the anti-Communist campaign, Zhang's soldiers stormed his quarters. Chiang fled in his nightclothes and was found hiding, reportedly having injured himself jumping from a window, before being taken into custody.\n\nFor 13 tense days, Chiang's fate was unknown to the outside world. Zhang did not demand Chiang's death, but a reversal of policy: end the civil war, and form a united front against Japan. Negotiations, reportedly involving the Communists themselves (who had every incentive to see the civil war paused), secured Chiang's release on December 25 without him being killed or permanently deposed — on the condition that he shift strategy.\n\n## Second-Order Effects\n\nThe Xi'an Incident didn't end the Nationalist-Communist rivalry, but it froze active civil war for the duration of the Japanese invasion that followed in 1937. That pause mattered enormously: it gave the Communists, who were in a much weaker military position in 1936, years to rebuild their forces, expand their territory in rural base areas, and build political legitimacy as patriotic resisters against Japan — all while the Nationalists bore the brunt of conventional fighting against a far stronger Japanese army.\n\nWhen Japan surrendered in 1945, the uneasy truce collapsed and the civil war resumed in earnest. By 1949, the Communists — strengthened by those nine intervening years — won decisively, and Chiang's Nationalist government retreated to Taiwan, where a separate Chinese state persists to this day, a central fact of East Asian geopolitics ever since.\n\n## What to Watch Next (Historical Footnote)\n\nZhang Xueliang himself paid a steep personal price: Chiang had him arrested upon release and kept him under house arrest for decades, first in mainland China and then in Taiwan, only freeing him in 1990 — more than 50 years after the kidnapping that arguably determined the outcome of the Chinese Civil War."
+      },
+      "he": {
+        "headline": "1936: צ'יאנג קאי-שק נחטף על ידי גנרל משלו - ומלחמת האזרחים הסינית נעצרת כדי להילחם ביפן",
+        "scroll": "בתאריך הזה ב-1936, מנהיג סין הלאומנית צ'יאנג קאי-שק נחטף על ידי אחד הגנרלים שלו, במעשה שאלץ אותו לכרות ברית עם אויביו הקומוניסטים נגד יפן הפולשת.",
+        "coffee": "ב-12 בדצמבר 1936 נחטף צ'יאנג קאי-שק - מנהיג הממשלה הלאומנית של סין - בעיר שי-אן בידי צ'אנג שואה-ליאנג, מנהיג צבאי לשעבר של מנצ'וריה שהיה אמור להילחם בקומוניסטים הסינים בשם צ'יאנג. במקום זאת, חייליו של צ'אנג תפסו את צ'יאנג והחזיקו אותו כשבועיים, בדרישה שיפסיק את מלחמת האזרחים נגד הקומוניסטים ויילחם ביפן, שכבר פלשה לכבשה את מנצ'וריה.\n\nזה עבד. צ'יאנג שוחרר, ושני היריבים המושבעים - הלאומנים והקומוניסטים בראשות מאו דזה-דונג - הקימו חזית משותפת נגד יפן, שהתקיימה, בצורה רעועה, במשך שארית מלחמת העולם השנייה באסיה. זה קנה לקומוניסטים זמן ולגיטימציה שהם ניצלו כדי לבנות מחדש את כוחם - מה שהתגלה כמכריע כשמלחמת האזרחים התחדשה אחרי תבוסת יפן ב-1945, והסתיימה ב-1949 בבריחת הלאומנים של צ'יאנג לטייוואן.\n\nהאירוע, המכונה \"תקרית שי-אן\", הוא אחד המקרים הבהירים ביותר בהיסטוריה שבהם חטיפה בודדת שינתה את כל מסלולה של מדינה: בלעדיה, סין הייתה עשויה להילחם ביפן באופן מפולג, או שהקומוניסטים לא היו שורדים מספיק זמן כדי לנצח במלחמת האזרחים שבאה אחריה.",
+        "deep": "## רקע\n\nב-1936 סין הייתה שבורה לשלושה. הממשלה הלאומנית של צ'יאנג קאי-שק (הקומינטנג) שלטה בחלק גדול מהמדינה אחרי שאיחדה אותה מחדש ב-1928, אך עמדה בפני שני אויבים בבת אחת: המפלגה הקומוניסטית של מאו דזה-דונג, שצ'יאנג ניסה להכחיד מאז 1927, ויפן, שפלשה וכבשה את מנצ'וריה ב-1931 והמשיכה לחדור לצפון סין. האסטרטגיה של צ'יאנג הייתה \"השלטת סדר פנימי לפני הכול\": לנפץ את הקומוניסטים, ואז להתמודד עם יפן. רבים מהגנרלים שלו וחלק גדול מהציבור הסיני התנגדו לכך, ורצו להתנגד קודם לפולש הזר.\n\n## החטיפה\n\nצ'אנג שואה-ליאנג, \"המרשל הצעיר\" שאיבד את אזור הבית שלו, מנצ'וריה, ליפן, נצטווה על ידי צ'יאנג להוביל את המערכה נגד הקומוניסטים ממטה החדש שלו בשי-אן. אבל חייליו של צ'אנג עצמם הפכו אוהדים לחזית אנטי-יפנית משותפת - בהשפעה חלקית של גישושים קומוניסטיים. ב-12 בדצמבר 1936, כשצ'יאנג הגיע לשי-אן כדי לדחוף אישית את המערכה האנטי-קומוניסטית, חייליו של צ'אנג סערו לתוך מגוריו. צ'יאנג נמלט בבגדי הלילה שלו ונמצא מתחבא, ככל הנראה לאחר שנפצע בקפיצה מחלון, לפני שנלקח למעצר.\n\nבמשך 13 ימים מותחים, גורלו של צ'יאנג היה לא ידוע לעולם החיצון. צ'אנג לא דרש את מותו, אלא שינוי מדיניות: סיום מלחמת האזרחים והקמת חזית משותפת נגד יפן. משא ומתן, שכלל כפי הנראה גם את הקומוניסטים עצמם (שהיה להם כל אינטרס לראות את מלחמת האזרחים מוקפאת), הביא לשחרורו של צ'יאנג ב-25 בדצמבר בלי שנהרג או הודח לצמיתות - בתנאי שישנה אסטרטגיה.\n\n## השפעות מסדר שני\n\nתקרית שי-אן לא סיימה את היריבות בין הלאומנים לקומוניסטים, אבל היא הקפיאה את מלחמת האזרחים הפעילה למשך הפלישה היפנית שבאה ב-1937. ההפסקה הזו היתה משמעותית ביותר: היא נתנה לקומוניסטים, שהיו במצב צבאי חלש בהרבה ב-1936, שנים לבנות מחדש את כוחותיהם, להרחיב את שטחי הבסיס הכפריים שלהם, ולבנות לגיטימציה פוליטית כלוחמים פטריוטים נגד יפן - כל זאת בזמן שהלאומנים נשאו בעיקר הנטל של הלחימה הקונבנציונלית נגד צבא יפני חזק בהרבה.\n\nכשיפן נכנעה ב-1945, שריר הברית הרעוע קרס ומלחמת האזרחים התחדשה במלוא עוזה. ב-1949, הקומוניסטים - שהתחזקו בתשע השנים שחלפו בינתיים - ניצחו בבירור, והממשלה הלאומנית של צ'יאנג נסוגה לטייוואן, שם קיימת עד היום מדינה סינית נפרדת - עובדה מרכזית בגיאופוליטיקה של מזרח אסיה מאז.\n\n## הערת שוליים היסטורית\n\nצ'אנג שואה-ליאנג עצמו שילם מחיר אישי כבד: צ'יאנג עצר אותו לאחר שחרורו והחזיקו במעצר בית במשך עשרות שנים, תחילה בסין היבשתית ולאחר מכן בטייוואן, ושחרר אותו רק ב-1990 - יותר מ-50 שנה אחרי החטיפה שכפי הנראה קבעה את תוצאת מלחמת האזרחים הסינית."
+      },
+      "tags": [
+        "history",
+        "china",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1936: Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+          "url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+        }
+      ]
+    }
+  ]
+}

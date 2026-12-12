@@ -1,0 +1,106 @@
+{
+  "section": "business",
+  "date": "2026-12-12",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-12T03:55:03+00:00",
+  "stories": [
+    {
+      "id": "fed-hike-ai-debt",
+      "kind": "analysis",
+      "en": {
+        "headline": "The Fed Raised Rates — and the Debt-Fueled AI Boom Is the First Thing Cracking",
+        "scroll": "The Federal Reserve's latest rate hike hit markets hard this week because it landed on a specific weak point: the trillions in debt that hyperscalers have borrowed to build AI data centers.",
+        "coffee": "US stocks had their worst week in months after the Federal Reserve raised interest rates again. Economist Claudia Sahm argued the move was right — inflation isn't beaten yet, and the Fed may need to hike further — but this hike bit harder than usual, because it landed on a specific vulnerability: the enormous, often debt-financed spending spree building out AI data centers.\n\nThat's monetary-policy transmission at work. A central bank doesn't set the price of AI chips or server farms directly, but by raising the rate at which money itself is borrowed, it raises the bar every long-term, debt-financed bet has to clear to be worth doing. AI infrastructure is exactly that kind of bet: enormous upfront capital expenditure, with revenue arriving only years later. When debt gets pricier, the math on those projects gets worse — and the strain shows up first in credit markets and in the stocks most levered to the buildout, before it shows up anywhere else.\n\nThe selloff spread from Wall Street to Asian markets, compounded by ongoing scrutiny of Nvidia. A separate, unrelated plunge in oil prices gave some relief to consumer-facing stocks like airlines, but the Financial Times' verdict on the week was blunt: despite all the AI headlines, \"the real damage to markets now is coming from a more prosaic source — the Fed.\"",
+        "deep": "## The Mechanism: What a Rate Hike Actually Does\n\nWhen the Federal Reserve raises its policy rate, it isn't just making credit cards and mortgages marginally more expensive. It is resetting the baseline cost of money for the entire economy — the rate at which every other borrower, from governments to households to corporations, has to compete for capital. This filters through in two main ways. First, directly: corporate bonds, bank loans and leases all get priced off government yields, so when the Fed moves, the cost of debt moves with it. Second, and more subtly, through valuation: a dollar of profit expected five or ten years from now is worth less today when interest rates are higher, because investors could instead earn more by parking their money in safer assets in the meantime. Economists call this whole chain — a policy rate change rippling out into borrowing costs, asset prices and eventually spending and investment decisions — monetary-policy transmission.\n\nThat transmission mechanism explains why the same-sized rate hike can feel routine in one cycle and seismic in another. What matters isn't just the size of the move, but which parts of the economy are most exposed to it at the time.\n\n## Why AI Is the Pressure Point This Time\n\nRight now, that exposed part of the economy is the AI buildout. Hyperscalers and data-center developers have financed an enormous share of their AI infrastructure spending with debt rather than purely with cash flow — a shift that analysts and the Wall Street Journal have flagged as a \"debt-fueled artificial-intelligence boom.\" That financing structure makes AI infrastructure unusually sensitive to the cost of money, for the same reason a highly leveraged homebuyer is more sensitive to mortgage rates than someone paying cash: a data center is a bet with enormous upfront capital expenditure and revenue that only materializes years into the future, so its viability depends heavily on how cheaply that upfront money can be borrowed.\n\nWhen the Fed raises rates, that bet gets harder to justify on paper, even before a single AI project changes its actual plans. Investors start pricing in the possibility that some of the buildout gets scaled back, and the stocks and bonds most tied to that buildout move first and hardest — which is exactly what the WSJ described as \"alarm bells ringing in the AI ecosystem.\" The effect compounded with separate, ongoing scrutiny of Nvidia's governance, giving investors an additional reason to trim AI-adjacent holdings rather than wait and see.\n\n## What Happened, and What Didn't\n\nThe result was a rough week for US equities, with major indexes sliding and the selloff spreading to Asian markets as investors there marked down tech holdings on the same AI-financing anxieties. Notably, a second and unrelated story was unfolding at the same time: oil prices tumbled roughly 7-8% on fading geopolitical risk, which lifted airline and cruise-line stocks (lower fuel costs) even as energy producers fell. It would be easy to read the week as \"markets are worried about AI\" — and AI anxieties were real — but the Financial Times' sharper read was that the Fed, not AI sentiment, did the heavier lifting: a garden-variety rate hike, landing on a capital structure that had quietly become unusually leveraged, did most of the damage.\n\n## What to Watch Next\n\nThree things will show whether this was a one-week wobble or the start of something bigger. First, whether the Fed signals more hikes are coming — Sahm's camp argues inflation isn't resolved, which would keep the pressure on. Second, whether credit spreads on AI-linked corporate debt widen further, which is usually the earliest and most reliable sign of real financing stress, ahead of equity markets. Third, whether hyperscalers actually trim capital-expenditure guidance in upcoming earnings calls, which would confirm the market's bet that higher rates are changing real investment decisions, not just repricing stocks on sentiment."
+      },
+      "he": {
+        "headline": "הפד העלה את הריבית - והבועה הממומנת בחוב של ה-AI היא הראשונה שנסדקת",
+        "scroll": "העלאת הריבית האחרונה של הפד הכתה השבוע בשווקים בחוזקה, כי היא פגעה בדיוק בנקודת התורפה: טריליוני הדולרים שחברות הטכנולוגיה הגדולות גייסו בחוב כדי לבנות מרכזי נתונים ל-AI.",
+        "coffee": "למניות האמריקאיות היה השבוע הגרוע ביותר זה חודשים, בעקבות העלאת ריבית נוספת מצד הבנק הפדרלי. הכלכלנית קלודיה סאהם (Claudia Sahm) טענה שהצעד היה נכון - האינפלציה עדיין לא הוכרעה, ואולי יהיה צורך בהעלאות נוספות - אבל הפעם ההעלאה פגעה חזק יותר מהרגיל, כי היא נחתה על נקודת תורפה ספציפית: גל ההשקעות העצום, הממומן לעיתים קרובות בחוב, בבניית מרכזי נתונים ל-AI.\n\nזו תמסורת המדיניות המונטרית (monetary-policy transmission) בפעולה. בנק מרכזי לא קובע את מחיר השבבים או חוות השרתים של ה-AI באופן ישיר, אבל כשהוא מעלה את הריבית שבה כסף עצמו מגויס בחוב, הוא מעלה את רף התשואה שכל השקעה ארוכת טווח ומבוססת-חוב צריכה לעבור כדי להיות משתלמת. תשתיות AI הן בדיוק סוג כזה של התחייבות: הוצאת הון (capex) עצומה מראש, עם הכנסות שמגיעות רק שנים אחר כך. כשהחוב מתייקר, החשבון על פרויקטים כאלה מתדרדר - והמתח הזה מתגלה ראשון בשוקי האשראי ובמניות החשופות ביותר לגל ההשקעות, לפני שהוא מתגלה בכל מקום אחר.\n\nגל המכירות התפשט מוול סטריט לשווקים האסייתיים, והחריף עוד יותר בגלל בחינה מתמשכת של ממשל תאגידי בנבידיה (Nvidia). בנפרד, ירידה חדה ולא-קשורה במחירי הנפט הקלה על מניות צרכניות כמו חברות תעופה, אבל הפסיקה של פייננשל טיימס על השבוע הייתה חדה: על אף כל הכותרות על AI, \"הנזק האמיתי לשווקים כרגע מגיע ממקור פרוזאי יותר - הפד\".",
+        "deep": "## המנגנון: מה העלאת ריבית עושה בפועל\n\nכשהבנק הפדרלי מעלה את ריבית היעד שלו, הוא לא רק מייקר קצת כרטיסי אשראי ומשכנתאות. הוא מאפס מחדש את עלות הבסיס של הכסף לכל המשק - הריבית שבה כל לווה אחר, ממשלות, משקי בית ותאגידים, צריך להתחרות על הון. זה מסתנן לכלכלה בשתי דרכים מרכזיות. ראשית, באופן ישיר: אג\"ח קונצרניות, הלוואות בנקאיות וליסינג כולם נקבעים ביחס לתשואות אג\"ח ממשלתיות, כך שכשהפד נע, עלות החוב נעה איתו. שנית, ובאופן עדין יותר, דרך תמחור שווי: דולר של רווח צפוי בעוד חמש או עשר שנים שווה פחות היום כשהריבית גבוהה יותר, כי המשקיעים יכולים בינתיים להרוויח יותר על ידי השקעת הכסף בנכסים בטוחים. כלכלנים מכנים את כל השרשרת הזו - שינוי בריבית המדיניות שמתגלגל לעלויות אשראי, למחירי נכסים ובסוף להחלטות השקעה והוצאה - תמסורת המדיניות המונטרית (monetary-policy transmission).\n\nמנגנון התמסורת הזה מסביר למה העלאת ריבית בגודל זהה יכולה להיראות שגרתית במחזור אחד ולטלטל שווקים במחזור אחר. מה שקובע הוא לא רק גודל הצעד, אלא אילו חלקים במשק חשופים לו יותר באותו רגע.\n\n## למה ה-AI הוא נקודת הלחץ הפעם\n\nכרגע, החלק החשוף הזה הוא גל ההשקעות ב-AI. חברות הטכנולוגיה הגדולות ומפתחי מרכזי הנתונים מימנו חלק עצום מהוצאות תשתיות ה-AI שלהם בחוב ולא רק מתזרים מזומנים - מעבר שה-Wall Street Journal מכנה \"בועת AI ממומנת בחוב\". מבנה מימון כזה הופך את תשתיות ה-AI לרגישות באופן יוצא דופן למחיר הכסף, מאותה סיבה שקונה דירה ממונף רגיש יותר לשינויי ריבית מאשר קונה שמשלם מזומן: מרכז נתונים הוא התחייבות עם הוצאת הון עצומה מראש והכנסות שמתממשות רק שנים לתוך העתיד, כך שהכדאיות שלו תלויה מאוד בעלות גיוס הכסף מראש.\n\nכשהפד מעלה את הריבית, קשה יותר להצדיק את ההתחייבות הזו על הנייר, עוד לפני שאפילו פרויקט AI אחד משנה בפועל את התוכניות שלו. משקיעים מתחילים לתמחר אפשרות שחלק מגל ההשקעות יקטן, והמניות והאג\"ח הקשורות ביותר לגל הזה נעות ראשונות וחזק ביותר - וזה בדיוק מה שה-WSJ כינה \"פעמוני אזעקה מצלצלים באקוסיסטם ה-AI\". האפקט התחזק עוד יותר בגלל בחינה נפרדת ומתמשכת של ממשל תאגידי בנבידיה, שנתנה למשקיעים עוד סיבה לקצץ באחזקות הקשורות ל-AI במקום להמתין ולראות.\n\n## מה קרה, ומה לא\n\nהתוצאה הייתה שבוע קשה למניות האמריקאיות, עם מדדים מרכזיים שנסחפו למטה וגל מכירות שהתפשט לשווקים אסייתיים, כשמשקיעים שם הורידו אחזקות טכנולוגיה מאותן חששות מימון AI. באופן מעניין, סיפור שני ולא-קשור התרחש במקביל: מחירי הנפט צנחו בכ-7 עד 8 אחוזים על רקע דעיכת סיכון גיאופוליטי, מה שהרים מניות של חברות תעופה ושייט (הודות לעלויות דלק נמוכות יותר) גם כשמניות אנרגיה נפלו. קל לקרוא את השבוע כ\"השווקים מודאגים מ-AI\" - והחששות מ-AI היו אמיתיים - אבל הפרשנות המדויקת יותר של פייננשל טיימס היא שהפד, לא הסנטימנט סביב AI, עשה את העבודה הכבדה: העלאת ריבית רגילה לכאורה, שנחתה על מבנה הון שהפך בשקט למנוף יתר במיוחד, חוללה את רוב הנזק.\n\n## מה לעקוב אחריו\n\nשלושה דברים יראו אם זו הייתה טלטלה של שבוע בודד או התחלה של משהו גדול יותר. ראשית, אם הפד יאותת שעוד העלאות ריבית בדרך - המחנה של סאהם טוען שהאינפלציה לא נפתרה, מה שישמור על הלחץ. שנית, אם מרווחי האשראי על חוב קונצרני הקשור ל-AI יתרחבו עוד, מה שבדרך כלל הסימן המוקדם והאמין ביותר למצוקת מימון ממשית, לפני שוקי המניות. שלישית, אם חברות הטכנולוגיה הגדולות באמת יקצצו בתחזיות הוצאות ההון שלהן בדוחות הרבעוניים הקרובים, מה שיאשר את ההתערבות של השוק שריבית גבוהה יותר משנה החלטות השקעה אמיתיות, ולא רק מתמחרת מחדש מניות על בסיס סנטימנט."
+      },
+      "tags": [
+        "monetary-policy",
+        "ai",
+        "credit-markets",
+        "federal-reserve"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Alarm Bells are Ringing in the AI Ecosystem",
+          "url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+          "url": "https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+          "url": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Dude, where’s my Santa rally?",
+          "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4149.3901,
+      "prev_close": 4113.9302,
+      "change_pct": 0.86,
+      "as_of": "2026-12-11"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7066.1699,
+      "prev_close": 7046.5698,
+      "change_pct": 0.28,
+      "as_of": "2026-12-11"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3043,
+      "prev_close": 3.2728,
+      "change_pct": 0.96,
+      "as_of": "2026-12-11"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 82.74,
+      "prev_close": 90.18,
+      "change_pct": -8.25,
+      "as_of": "2026-12-11"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 47416.1406,
+      "prev_close": 46876.6289,
+      "change_pct": 1.15,
+      "as_of": "2026-12-12"
+    }
+  }
+}
