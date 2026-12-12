@@ -221,12 +221,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "What should I ask Karl Ove Knausgaard?",
      "published": "2026-12-09T19:35:25+00:00",
      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Wednesday assorted links",
-     "published": "2026-12-09T16:55:56+00:00",
-     "summary": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The lost Gram Parsons tapes […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },

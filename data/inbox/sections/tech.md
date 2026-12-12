@@ -146,51 +146,51 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "רוצים ללמוד משהו חדש שבאמת תשתמשו בו ביומיום? אלה ההמלצות שלנו",
+     "published": "2026-12-12T16:52:52+00:00",
+     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. After Ignite IL מתי? 14 בדצמבר (17:20-20:30) איפה? Microsoft Reactor, […] The post רוצים ללמוד משהו חדש שבאמת תשתמש"
+    },
+    {
+     "ref": "geektime#1",
      "title": "גמד-ענק גרסת ה-AI: עכשיו האייג'נט שלכם קונה לכם מתנה לחג",
      "published": "2026-12-12T13:58:03+00:00",
      "summary": "חנוכה אמנם מסתיים, אבל עבור אחרים – עונת החגים רק מגיעה לשיאה. אם אתם לא מספיק הדוניסטים כדי לפנק את עצמכם במשהו שרציתם, ואין לכם את הפרצוף לבקש מתנה סתם ככה ממישהו אחר, למה שלא תיתנו את המשימה הזאת ל-LLM האהוב עליכם, ותיתנו לו פשוט למצוא לכם את המתנה המושלמת? אתם משלמים, אבל לא יודעים […] The post גמד-ענק גרסת ה-AI: עכשיו האייג'נט שלכם קונה לכם מתנה לחג appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "בישראל, אפילו ה-Spotify Wrapped הוא מנגנון התמודדות",
      "published": "2026-12-12T11:13:56+00:00",
      "summary": "אם לאחרונה אתם מרגישים נמלולים באצבעות, עקצוצים בעיניים ותחושת עליונות בלתי מוסברת, אל תיבהלו. אין צורך להתפנות למיון, זאת רק תופעת לוואי מוכרת של סיכומי השנה. סוף השנה הוא 15 דקות התהילה של ה-Year wrapped: הפיד ברשתות החברתיות שלנו מוצף בצילומי מסך צבעוניים (בעיקר מספוטיפיי, איכשהו), שמציגים נתוני חתך של הטעם האישי שלנו, של הישגים […] The post בישראל, אפילו ה-Spotify Wrapped הוא מנגנון התמודדות a"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "נמאס לה שהחבר ב-GTA, אז היא הפכה את מטלות הבית למשחק",
      "published": "2026-12-12T08:12:24+00:00",
      "summary": "לא יודעים אם שמתם לב, אבל בחודש האחרון נעלמו עשרות מיליוני אנשים ברחבי העולם שמנצלים כל דקה פנויה כדי לשחק ב-GTA 6. כתוצאה מכך, בני ובנות הזוג גילו שהפרטנרים שלהם מעדיפים לשפץ בתים ולעשות קניות עבור לוסיה, במקום להשתתף במטלות הבית האמיתיות. זה בדיוק מה שקרה לג'ס יין, מפתחת ויוצרת תוכן, שטוענת כי בן זוגה […] The post נמאס לה שהחבר ב-GTA, אז היא הפכה את מטלות הבית למשחק appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "על חודו של תא: כך נראה הגמר הדרמטי של אליפות העולם באקסל",
      "published": "2026-12-11T14:23:40+00:00",
      "summary": "לאס וגאס מארחת לא מעט אירועים גדולים. מתחרויות של פורמולה 1, לסופרבול, רסלמניה, קרבות אגרוף ו-UFC אגדיים וכמובן כנסים טכנולוגיים כמו CES ו-AWS re:Invent. אבל אם תשאלו אותנו, יש אירוע אחד שמתקיים מדי שנה בלאס וגאס והוא לא פחות מותח, מורט עצבים ומרשים מהאחרים: אליפות העולם באקסל. כל הנוסחאות מובילות לווגאס קודם כל, ונזכיר את […] The post על חודו של תא: כך נראה הגמר הדרמטי של אליפות העולם באקסל appea"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI",
      "published": "2026-12-11T12:14:28+00:00",
      "summary": "בעידן שבו סוכני AI כבר כותבים את כל הקוד במקומנו, עבודת הפיתוח הופכת בהדרגה לסדרה של פרומפטים ואישורים בעיקר – כשחלק מהעבודה אפילו לא דורש מקלדת אלא פקודות קוליות. בשוק אמנם צצים כבר גאדג'טים ייעודיים בדיוק למטרה הזו, אבל CTO ישראלי אחד החליט לשלב את העתיד וההווה דווקא עם העבר שלנו עם פתרון נוסטלגי במיוחד: […] The post המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "בזמן שבישראל עושים הכל כדי שלא נקנה אותם, הרכבים החשמליים עוקפים את הבנזין באירופה",
      "published": "2026-12-11T08:45:08+00:00",
      "summary": "אין יותר מדי ספק שהרומן של מדינת ישראל עם רכבים חשמליים הסתיים. השנים שבהן רכבים חשמליים הפכו לרכבים הנמכרים ביותר בישראל נראות רחוקות, ומסירות הרכבים החשמליים בישראל ירדו בכ-27% בינואר-נובמבר לעומת התקופה המקבילה אשתקד – דווקא בזמן שמחירי הדלק מזנקים. אבל הנתון הזה מעצבן עוד יותר כשמסתכלים מה קורה בינתיים במדינות האיחוד האירופי – שם […] The post בזמן שבישראל עושים הכל כדי שלא נקנה אותם, הרכבים הח"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "בלי שקל לתוקפים: מפתח ישראלי הציל 130 גיגה-בייט ממתקפת כופר בעזרת קלוד",
      "published": "2026-12-11T07:35:45+00:00",
      "summary": "מתקפות כופר עלולות להיות מכה נוראית לקורבנות, שצריכים להחליט אם לפתוח את הארנק כדי אולי לקבל בחזרה מידע חשוב או לסרב לשלם ולדעת שהמידע שלהם יוצפן לנצח. אבל במקרה של מפתח ישראלי, שיתוף פעולה שלו ושל קלוד הצליח להחזיר לו מידע, שהוא חשב שלא יראה שוב לעולם. \"להחזיק טרה-בייט של זבל מוצפן זה בזבוז מקום\" […] The post בלי שקל לתוקפים: מפתח ישראלי הציל 130 גיגה-בייט ממתקפת כופר בעזרת קלוד appeared first on"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "\"רוצה לעלות אליי לראות מה בניתי בקלוד?\"",
-     "published": "2026-12-10T16:55:40+00:00",
-     "summary": "כולנו מכירים את הבוקר הזה. אתם עוד לפני השלוק הראשון של הקפה, ומישהו כבר אורב לכם ליד העמדה עם ניצוץ מטורף בעיניים. הוא לא ישן הלילה. הוא ישב עד ארבע בבוקר ובנה כלי שמסתנכרן עם סלאק, ג'ירה, היומן ועוד שלוש מערכות שאף אחד בארגון לא ידע בכלל שיש להן API. \"בוא שנייה\", הוא אומר, \"אני […] The post \"רוצה לעלות אליי לראות מה בניתי בקלוד?\" appeared first on גיקטיים ."
     }
    ]
   },
@@ -202,73 +202,73 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
      "published": "2026-12-12T10:14:16+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 272 # Comments: 121"
+     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 286 # Comments: 126"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Search smuggling: AI rigs its research to prove its point",
      "published": "2026-12-12T06:09:21+00:00",
-     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 469 # Comments: 135"
+     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 482 # Comments: 139"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Notes on the TRACE Act",
      "published": "2026-12-12T05:16:54+00:00",
-     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 242 # Comments: 83"
+     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 249 # Comments: 88"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "How Diplomats See the World",
      "published": "2026-12-12T01:09:04+00:00",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 450 # Comments: 107"
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 459 # Comments: 113"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "What's new in TensorFlow 2.22",
      "published": "2026-12-11T23:26:07+00:00",
-     "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 163 # Comments: 44"
+     "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 163 # Comments: 45"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Cosmopolitan v5.0",
      "published": "2026-12-11T23:10:41+00:00",
-     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 365 # Comments: 95"
+     "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 368 # Comments: 96"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Detecting unreported random number generation in scientific papers",
      "published": "2026-12-11T21:40:53+00:00",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 418 # Comments: 115"
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 420 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Portable Markdown – A PDF Alternative",
      "published": "2026-12-11T21:32:56+00:00",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 506 # Comments: 231"
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 506 # Comments: 235"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "GPT-6.3 Astra",
      "published": "2026-12-11T18:57:48+00:00",
-     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1623 # Comments: 898"
+     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1629 # Comments: 906"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Jank is being renamed to ClojureNative",
      "published": "2026-12-11T18:53:40+00:00",
-     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 429 # Comments: 79"
+     "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 430 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Ask HN: Technical books for learning AI?",
      "published": "2026-12-11T15:57:15+00:00",
-     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 292 # Comments: 126"
+     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 294 # Comments: 126"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "A Statement from Cryptography Researchers",
      "published": "2026-12-11T13:13:34+00:00",
-     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 499 # Comments: 153"
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 502 # Comments: 154"
     }
    ]
   },

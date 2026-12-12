@@ -120,7 +120,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#17",
-     "title": "Serbia Declares Mourning After Deadly Blasts at Defense Plant",
+     "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
      "published": "2026-12-12T07:04:45+00:00",
      "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
     },
@@ -546,9 +546,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48090.9688,
+   "last": 47988.6016,
    "prev_close": 46930.4453,
-   "change_pct": 2.47,
+   "change_pct": 2.25,
    "as_of": "2026-12-12"
   }
  },

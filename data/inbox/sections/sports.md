@@ -58,19 +58,19 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-11T20:00:00Z",
-     "home": "Bolton",
-     "away": "Wrexham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-11T20:00:00Z",
      "home": "Elche",
      "away": "Sevilla FC",
      "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-11T20:00:00Z",
+     "home": "Bolton",
+     "away": "Wrexham",
+     "status": "SCHEDULED",
      "score": null
     },
     {
@@ -156,6 +156,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-4"
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-12T15:00:00Z",
+     "home": "Blackburn",
+     "away": "Derby County",
+     "status": "IN_PLAY",
+     "score": "0-1"
+    },
+    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Ipswich Town",
@@ -168,7 +176,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Sheffield Utd",
      "away": "Burnley",
-     "status": "LIVE",
+     "status": "FINISHED",
      "score": "3-0"
     },
     {
@@ -184,7 +192,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Charlton",
      "away": "Swansea",
-     "status": "LIVE",
+     "status": "FINISHED",
      "score": "1-1"
     },
     {
@@ -192,31 +200,31 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Cardiff",
      "away": "Southampton",
-     "status": "LIVE",
-     "score": "3-1"
+     "status": "IN_PLAY",
+     "score": "4-1"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Blackburn",
-     "away": "Derby County",
-     "status": "LIVE",
-     "score": "0-1"
+     "home": "West Ham",
+     "away": "Bristol City",
+     "status": "IN_PLAY",
+     "score": "2-0"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Portsmouth",
      "away": "Birmingham",
-     "status": "LIVE",
-     "score": "0-0"
+     "status": "IN_PLAY",
+     "score": "0-1"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Wolverhampton",
      "away": "Millwall",
-     "status": "LIVE",
+     "status": "IN_PLAY",
      "score": "1-1"
     },
     {
@@ -226,14 +234,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Brentford",
      "status": "IN_PLAY",
      "score": "0-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "West Ham",
-     "away": "Bristol City",
-     "status": "LIVE",
-     "score": "2-0"
     },
     {
      "competition": "Primera Division",
@@ -248,7 +248,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:30:00Z",
      "home": "Utrecht",
      "away": "Sittard",
-     "status": "PAUSED",
+     "status": "IN_PLAY",
      "score": "1-0"
     },
     {
@@ -318,6 +318,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-12T19:45:00Z",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-12T19:45:00Z",
      "home": "Le Havre",
      "away": "Le Mans",
      "status": "TIMED",
@@ -328,14 +336,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T19:45:00Z",
      "home": "Nice",
      "away": "RC Lens",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Angers SCO",
-     "away": "Strasbourg",
      "status": "TIMED",
      "score": null
     },
@@ -356,18 +356,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-12-12T20:00:00Z",
-     "home": "Real Betis",
-     "away": "Santander",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-12T20:00:00Z",
      "home": "Zwolle",
      "away": "Excelsior",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-12-12T20:00:00Z",
+     "home": "Real Betis",
+     "away": "Santander",
      "status": "TIMED",
      "score": null
     },
@@ -1113,15 +1113,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Tomás Avilés Returns to Inter Miami With a Key Role in Kily González’s Plans for 2027 - Pasión Fútbol",
-     "published": "2026-12-11T22:00:21+00:00",
-     "summary": "Tomás Avilés Returns to Inter Miami With a Key Role in Kily González’s Plans for 2027 Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
      "title": "Atlanta United (BOUNTY) v Inter Miami CF (DIRECTOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-11T21:30:38+00:00",
      "summary": "Atlanta United (BOUNTY) v Inter Miami CF (DIRECTOR) Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Inter Miami in talks to re-sign Luis Suárez after 2026 contract expiry - 懂球帝",
+     "published": "2026-12-11T21:21:00+00:00",
+     "summary": "Inter Miami in talks to re-sign Luis Suárez after 2026 contract expiry 懂球帝"
     }
    ]
   },
@@ -1137,147 +1137,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
+     "title": "905 122-111 Nets (12 Dec, 2026) Play-by-Play - ESPN Philippines",
+     "published": "2026-12-12T04:23:10+00:00",
+     "summary": "905 122-111 Nets (12 Dec, 2026) Play-by-Play ESPN Philippines"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings - Haaretz",
      "published": "2026-12-12T01:11:00+00:00",
      "summary": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings Haaretz"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player - Wisevoter",
      "published": "2026-12-11T16:06:00+00:00",
      "summary": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player Wisevoter"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
      "published": "2026-12-11T11:16:17+00:00",
      "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija scores 27 in blowout loss to Mavs - NBC Sports",
      "published": "2026-12-11T10:26:57+00:00",
      "summary": "Deni Avdija scores 27 in blowout loss to Mavs NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - NBA.com",
      "published": "2026-12-11T10:07:59+00:00",
      "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - BVM Sports",
      "published": "2026-12-11T04:41:45+00:00",
      "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers BVM Sports"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Trail Blazers fall flat in Dallas - KATU",
      "published": "2026-12-11T04:23:07+00:00",
      "summary": "Trail Blazers fall flat in Dallas KATU"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Trail Blazers' Deni Avdija: Plagued by turnovers - CBS Sports",
      "published": "2026-12-11T04:06:06+00:00",
      "summary": "Trail Blazers' Deni Avdija: Plagued by turnovers CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija News: Plagued by turnovers - RotoWire",
      "published": "2026-12-11T04:06:06+00:00",
      "summary": "Deni Avdija News: Plagued by turnovers RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Mavericks 129-95 Trail Blazers (11 Dec, 2026) Play-by-Play - ESPN",
      "published": "2026-12-11T03:53:57+00:00",
      "summary": "Mavericks 129-95 Trail Blazers (11 Dec, 2026) Play-by-Play ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija finishes through contact, 12/10/2026 - Yahoo Sports",
      "published": "2026-12-11T03:47:33+00:00",
      "summary": "Deni Avdija finishes through contact, 12/10/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-11T02:08:04+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Mavericks’ Dusty May Compares Deni Avdija To Franz Wagner - Dallas Hoops Journal",
      "published": "2026-12-11T00:12:23+00:00",
      "summary": "Mavericks’ Dusty May Compares Deni Avdija To Franz Wagner Dallas Hoops Journal"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Trail Blazers Have Something to Lose Against Mavericks Even Without Damian Lillard - roundtable.io",
      "published": "2026-12-10T20:44:18+00:00",
      "summary": "Trail Blazers Have Something to Lose Against Mavericks Even Without Damian Lillard roundtable.io"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Will Ben Saraf make his way back to the NBA? 'Fighting for minutes' - The Jerusalem Post",
      "published": "2026-12-10T20:00:00+00:00",
      "summary": "Will Ben Saraf make his way back to the NBA? 'Fighting for minutes' The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Draymond Green picks Alperen Sengun over Deni Avdija for All-NBA First Team - 懂球帝",
      "published": "2026-12-10T17:48:00+00:00",
      "summary": "Draymond Green picks Alperen Sengun over Deni Avdija for All-NBA First Team 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#17",
-     "title": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija - Dallas Hoops Journal",
-     "published": "2026-12-10T16:53:55+00:00",
-     "summary": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija Dallas Hoops Journal"
+     "ref": "gnews_israeli_nba#18",
+     "title": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers - Yardbarker",
+     "published": "2026-12-10T16:55:40+00:00",
+     "summary": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers Yardbarker"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' - The Jerusalem Post",
      "published": "2026-12-10T15:05:00+00:00",
      "summary": "NBA star praises Deni Avdija: 'Playing at an MVP level right now' The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction - Fadeaway World",
      "published": "2026-12-10T14:59:33+00:00",
      "summary": "Cooper Flagg And Deni Avdija Headline Mavericks vs. Trail Blazers: Injury Report, X-Factors, And Prediction Fadeaway World"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score - ESPN",
      "published": "2026-12-10T08:00:00+00:00",
      "summary": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Final Score ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks - WLTX",
      "published": "2026-12-10T05:06:00+00:00",
      "summary": "Analysis: Fit and Impact of the Ja Morant & Deni Avdija Duo | Damian Lillard Still Out vs. Mavericks WLTX"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Wizards continue to find out Blazers were right about Deni Avdija - Rip City Project",
      "published": "2026-12-10T04:06:00+00:00",
      "summary": "Wizards continue to find out Blazers were right about Deni Avdija Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn - NetsDaily",
      "published": "2026-12-09T19:41:29+00:00",
      "summary": "Playing well in G League, Ben Saraf hopes to bring it to Brooklyn NetsDaily"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Improved free-throw shooting is the final piece of Deni Avdija’s superstar puzzle - Rip City Project",
-     "published": "2026-12-09T19:32:29+00:00",
-     "summary": "Improved free-throw shooting is the final piece of Deni Avdija’s superstar puzzle Rip City Project"
     }
    ]
   }
