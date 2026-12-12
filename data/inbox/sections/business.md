@@ -212,7 +212,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "ref": "themarker#0",
      "title": "ממשלת איזנקוט היא בין הפחות מנוסות שהיו. בלי מנכ\"לים מקצועיים היא תתקשה להצליח",
      "published": "2026-12-12T15:00:00+00:00",
-     "summary": "מתוך 23 שרים, רק לשבעה יש ניסיון קודם בתפקיד שר ■ מרבית המנכ\"לים שנבחרו עד כה הם אנשי מקצוע מרשימים, אך יש גם דוגמאות שליליות כמו המינויים במשרד התיירות"
+     "summary": "מתוך 23 שרים, רק לשבעה יש ניסיון קודם בתפקיד שר ■ מרבית המנכ\"לים שנבחרו עד כה הם אנשי מקצוע מרשימים, אבל לא כולם"
     },
     {
      "ref": "themarker#1",
@@ -546,9 +546,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47988.6016,
+   "last": 47834.7617,
    "prev_close": 46930.4453,
-   "change_pct": 2.25,
+   "change_pct": 1.93,
    "as_of": "2026-12-12"
   }
  },

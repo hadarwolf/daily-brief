@@ -202,31 +202,31 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
      "published": "2026-12-12T10:14:16+00:00",
-     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 286 # Comments: 126"
+     "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 305 # Comments: 140"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Search smuggling: AI rigs its research to prove its point",
      "published": "2026-12-12T06:09:21+00:00",
-     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 482 # Comments: 139"
+     "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 494 # Comments: 140"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Notes on the TRACE Act",
      "published": "2026-12-12T05:16:54+00:00",
-     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 249 # Comments: 88"
+     "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 254 # Comments: 95"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "How Diplomats See the World",
      "published": "2026-12-12T01:09:04+00:00",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 459 # Comments: 113"
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 472 # Comments: 117"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "What's new in TensorFlow 2.22",
      "published": "2026-12-11T23:26:07+00:00",
-     "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 163 # Comments: 45"
+     "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 164 # Comments: 45"
     },
     {
      "ref": "hn_frontpage#5",
@@ -238,37 +238,43 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#6",
      "title": "Detecting unreported random number generation in scientific papers",
      "published": "2026-12-11T21:40:53+00:00",
-     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 420 # Comments: 115"
+     "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 427 # Comments: 117"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Portable Markdown – A PDF Alternative",
      "published": "2026-12-11T21:32:56+00:00",
-     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 506 # Comments: 235"
+     "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 511 # Comments: 235"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "GPT-6.3 Astra",
-     "published": "2026-12-11T18:57:48+00:00",
-     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1629 # Comments: 906"
+     "title": "A kind thing more people should do",
+     "published": "2026-12-11T21:23:24+00:00",
+     "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 238 # Comments: 68"
     },
     {
      "ref": "hn_frontpage#9",
+     "title": "GPT-6.3 Astra",
+     "published": "2026-12-11T18:57:48+00:00",
+     "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1633 # Comments: 914"
+    },
+    {
+     "ref": "hn_frontpage#10",
      "title": "Jank is being renamed to ClojureNative",
      "published": "2026-12-11T18:53:40+00:00",
      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 430 # Comments: 79"
     },
     {
-     "ref": "hn_frontpage#10",
+     "ref": "hn_frontpage#11",
      "title": "Ask HN: Technical books for learning AI?",
      "published": "2026-12-11T15:57:15+00:00",
-     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 294 # Comments: 126"
+     "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 300 # Comments: 126"
     },
     {
-     "ref": "hn_frontpage#11",
+     "ref": "hn_frontpage#12",
      "title": "A Statement from Cryptography Researchers",
      "published": "2026-12-11T13:13:34+00:00",
-     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 502 # Comments: 154"
+     "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 506 # Comments: 156"
     }
    ]
   },

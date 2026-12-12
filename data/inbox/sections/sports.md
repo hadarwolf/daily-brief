@@ -42,14 +42,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-11T19:45:00Z",
-     "home": "Udinese",
-     "away": "Frosinone",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-11T19:45:00Z",
      "home": "Auxerre",
@@ -58,10 +50,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-12-11T20:00:00Z",
-     "home": "Elche",
-     "away": "Sevilla FC",
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-11T19:45:00Z",
+     "home": "Udinese",
+     "away": "Frosinone",
      "status": "TIMED",
      "score": null
     },
@@ -74,6 +66,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-12-11T20:00:00Z",
+     "home": "Elche",
+     "away": "Sevilla FC",
+     "status": "TIMED",
+     "score": null
+    },
+    {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-11T20:15:00Z",
      "home": "Acad. Viseu",
@@ -83,6 +83,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     }
    ],
    "today": [
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-12T12:30:00Z",
+     "home": "QPR",
+     "away": "Watford",
+     "status": "FINISHED",
+     "score": "3-2"
+    },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T12:30:00Z",
@@ -100,14 +108,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-0"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T12:30:00Z",
-     "home": "QPR",
-     "away": "Watford",
-     "status": "FINISHED",
-     "score": "3-2"
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-12T13:00:00Z",
      "home": "Levante",
@@ -122,14 +122,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Venezia FC",
      "status": "FINISHED",
      "score": "0-0"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-12T14:30:00Z",
-     "home": "Stuttgart",
-     "away": "Union Berlin",
-     "status": "FINISHED",
-     "score": "2-1"
     },
     {
      "competition": "Bundesliga",
@@ -156,20 +148,44 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-4"
     },
     {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-12T14:30:00Z",
+     "home": "Stuttgart",
+     "away": "Union Berlin",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Blackburn",
-     "away": "Derby County",
-     "status": "IN_PLAY",
+     "home": "Portsmouth",
+     "away": "Birmingham",
+     "status": "FINISHED",
      "score": "0-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-12T15:00:00Z",
+     "home": "Wolverhampton",
+     "away": "Millwall",
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Ipswich Town",
-     "away": "Newcastle",
-     "status": "IN_PLAY",
-     "score": "0-3"
+     "home": "Fulham",
+     "away": "Brentford",
+     "status": "FINISHED",
+     "score": "0-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-12T15:00:00Z",
+     "home": "West Ham",
+     "away": "Bristol City",
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Championship",
@@ -184,7 +200,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Liverpool",
      "away": "Leeds United",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "score": "0-0"
     },
     {
@@ -200,48 +216,32 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T15:00:00Z",
      "home": "Cardiff",
      "away": "Southampton",
-     "status": "IN_PLAY",
+     "status": "FINISHED",
      "score": "4-1"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "West Ham",
-     "away": "Bristol City",
-     "status": "IN_PLAY",
-     "score": "2-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Portsmouth",
-     "away": "Birmingham",
-     "status": "IN_PLAY",
+     "home": "Blackburn",
+     "away": "Derby County",
+     "status": "FINISHED",
      "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Millwall",
-     "status": "IN_PLAY",
-     "score": "1-1"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-12T15:00:00Z",
-     "home": "Fulham",
-     "away": "Brentford",
-     "status": "IN_PLAY",
-     "score": "0-2"
+     "home": "Ipswich Town",
+     "away": "Newcastle",
+     "status": "FINISHED",
+     "score": "0-3"
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-12T15:15:00Z",
      "home": "Villarreal",
      "away": "Rayo Vallecano",
-     "status": "IN_PLAY",
-     "score": "1-0"
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Eredivisie",
@@ -265,23 +265,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "PSG",
      "away": "Paris FC",
      "status": "IN_PLAY",
-     "score": "1-0"
+     "score": "2-0"
     },
     {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-12T17:00:00Z",
      "home": "Lecce",
      "away": "Sassuolo",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-12T17:30:00Z",
-     "home": "M'gladbach",
-     "away": "Frankfurt",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Premier League",
@@ -296,6 +288,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T17:30:00Z",
      "home": "Málaga",
      "away": "Barça",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-12T17:30:00Z",
+     "home": "M'gladbach",
+     "away": "Frankfurt",
      "status": "TIMED",
      "score": null
     },
@@ -318,8 +318,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Angers SCO",
-     "away": "Strasbourg",
+     "home": "Brest",
+     "away": "Troyes",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-12T19:45:00Z",
+     "home": "Como 1907",
+     "away": "Bologna",
      "status": "TIMED",
      "score": null
     },
@@ -342,24 +350,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Brest",
-     "away": "Troyes",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-12T19:45:00Z",
-     "home": "Como 1907",
-     "away": "Bologna",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-12T20:00:00Z",
-     "home": "Zwolle",
-     "away": "Excelsior",
+     "home": "Angers SCO",
+     "away": "Strasbourg",
      "status": "TIMED",
      "score": null
     },
@@ -368,6 +360,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-12T20:00:00Z",
      "home": "Real Betis",
      "away": "Santander",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-12T20:00:00Z",
+     "home": "Zwolle",
+     "away": "Excelsior",
      "status": "TIMED",
      "score": null
     },
@@ -468,7 +468,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "team": "Villarreal",
      "played": 16,
      "pts": 24,
-     "gd": 5
+     "gd": 6
     }
    ],
    "Bundesliga": [
@@ -565,7 +565,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "team": "PSG",
      "played": 14,
      "pts": 35,
-     "gd": 18
+     "gd": 19
     },
     {
      "pos": 2,
@@ -579,7 +579,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "team": "Paris FC",
      "played": 14,
      "pts": 24,
-     "gd": 9
+     "gd": 8
     },
     {
      "pos": 4,
@@ -909,63 +909,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#15",
-     "title": "BBC Women's Football Weekly",
-     "published": "2026-12-11T22:08:00+00:00",
-     "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!"
-    },
-    {
-     "ref": "bbc_football#16",
      "title": "Former France and Spurs keeper Lloris retires at 39",
      "published": "2026-12-11T22:03:32+00:00",
      "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39."
     },
     {
-     "ref": "bbc_football#17",
-     "title": "Fox loses World Cup rights amid Netflix deal reports",
-     "published": "2026-12-11T21:20:47+00:00",
-     "summary": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix."
-    },
-    {
-     "ref": "bbc_football#18",
-     "title": "Man City auditor investigated by finance regulator",
-     "published": "2026-12-11T20:17:01+00:00",
-     "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
-    },
-    {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#16",
      "title": "Malta fail in request to switch Scotland date",
      "published": "2026-12-11T19:27:27+00:00",
      "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#17",
      "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
      "published": "2026-12-11T17:44:45+00:00",
      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#18",
      "title": "England drawn with Colombia for 2027 Women's World Cup",
      "published": "2026-12-11T17:44:45+00:00",
      "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
     },
     {
-     "ref": "bbc_football#22",
-     "title": "Clubs reminded kicking spare balls will be punished",
-     "published": "2026-12-11T17:42:04+00:00",
-     "summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones."
-    },
-    {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#19",
      "title": "Rosenior, a Paris derby and the Ligue 1 title race",
      "published": "2026-12-11T16:57:15+00:00",
      "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both teams having eyes on the Ligue 1 title."
     },
     {
-     "ref": "bbc_football#24",
-     "title": "Man Utd in 'a race to believe' - Pochettino",
-     "published": "2026-12-11T16:19:28+00:00",
-     "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods."
+     "ref": "bbc_football#20",
+     "title": "Hibs & Rangers investigated over pyro incidents",
+     "published": "2026-12-11T16:02:01+00:00",
+     "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters."
+    },
+    {
+     "ref": "bbc_football#21",
+     "title": "Coventry to file report over Man Utd delay",
+     "published": "2026-12-11T15:59:58+00:00",
+     "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United."
+    },
+    {
+     "ref": "bbc_football#22",
+     "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+     "published": "2026-12-11T09:48:36+00:00",
+     "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?"
+    },
+    {
+     "ref": "bbc_football#23",
+     "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
+     "published": "2026-12-10T17:35:20+00:00",
+     "summary": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
     }
    ]
   },
@@ -1131,15 +1125,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
-     "title": "Atlanta Hawks @ Portland Trail Blazers Odds - FanDuel Sportsbook",
-     "published": "2026-12-12T09:07:58+00:00",
-     "summary": "Atlanta Hawks @ Portland Trail Blazers Odds FanDuel Sportsbook"
+     "title": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12 - Sports Illustrated",
+     "published": "2026-12-12T15:30:00+00:00",
+     "summary": "Hawks vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12 Sports Illustrated"
     },
     {
      "ref": "gnews_israeli_nba#1",
-     "title": "905 122-111 Nets (12 Dec, 2026) Play-by-Play - ESPN Philippines",
-     "published": "2026-12-12T04:23:10+00:00",
-     "summary": "905 122-111 Nets (12 Dec, 2026) Play-by-Play ESPN Philippines"
+     "title": "Atlanta Hawks @ Portland Trail Blazers Odds - FanDuel Sportsbook",
+     "published": "2026-12-12T09:07:58+00:00",
+     "summary": "Atlanta Hawks @ Portland Trail Blazers Odds FanDuel Sportsbook"
     },
     {
      "ref": "gnews_israeli_nba#2",
@@ -1239,9 +1233,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#18",
-     "title": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers - Yardbarker",
-     "published": "2026-12-10T16:55:40+00:00",
-     "summary": "Mavericks Must Slow Deni Avdija's Drives Against Trail Blazers Yardbarker"
+     "title": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija - Dallas Hoops Journal",
+     "published": "2026-12-10T16:53:55+00:00",
+     "summary": "Mavericks’ First Job vs. Blazers Is Stopping Deni Avdija Dallas Hoops Journal"
     },
     {
      "ref": "gnews_israeli_nba#19",
