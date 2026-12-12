@@ -84,12 +84,6 @@ Not really; that's one of the cases I considered, and it's in an appendix.
 
 Car charging ramps up linearly, maxes out at ~half the island, and only runs 6 hours a day.
 
-This is exactly the sort of tech gov assessment I encourage technical-minded folks to work on if they want to help, and now I have a new favorite example outside MIRI to point them at. Great work and thank you!
-
-Thanks! I'm also doing some work on the game-theory, trying to extend the "arms control for AI" analogy by porting over the cold-war inspection work. In my case I was looking for things that required no external budget, since I had no funding. This was just one that tickled my "huh, that seems weird" sense, and the deeper I dug, the more convinced I became that we'd find something.
-
-I encourage other folks to find problems where they have an edge, and have put together a list, based on review of the existing work discussing problems in compute verification; the current version is a draft, but I have something cleaner in the pipeline: https://canaryinstitute.ai/research/open-problems/
-
 Interesting! What about off grid electricity usage?
 
 In the paper I treated it as out-of-scope, but having made some informal estimates, I'd sum it up as "possible, but difficult". e.g. the best sites in the USA would probably be at oilfields, where natural gas is often burned off as a byproduct. There are only a few thousand of those, with well-known locations, so it becomes tractable via drones or similar.
@@ -114,6 +108,12 @@ Believe more advancements in robotics, might enable others to pursue this route 
 
 Yes, I think these are potentially feasible, but haven't dug deeply; thanks for the link!
 
+This is exactly the sort of tech gov assessment I encourage technical-minded folks to work on if they want to help, and now I have a new favorite example outside MIRI to point them at. Great work and thank you!
+
+Thanks! I'm also doing some work on the game-theory, trying to extend the "arms control for AI" analogy by porting over the cold-war inspection work. In my case I was looking for things that required no external budget, since I had no funding. This was just one that tickled my "huh, that seems weird" sense, and the deeper I dug, the more convinced I became that we'd find something.
+
+I encourage other folks to find problems where they have an edge, and have put together a list, based on review of the existing work discussing problems in compute verification; the current version is a draft, but I have something cleaner in the pipeline: https://canaryinstitute.ai/research/open-problems/
+
 Second, most businesses are open during the day and closed at night, so they typically have a load factor (average divided by peak usage) around 0.5, whereas AI training would be running 24/7.
 
 Costs matters, but why does a rogue effort need to run 24/7? If running only in plausible business hours gives enormously more space to hide in, would there not be strong incentive to do that?
@@ -125,6 +125,8 @@ Just to reiterate, this isn't "silver bullet that means no covert training is po
 Dan, thanks for the post. I wrote up part of this comment last night but didn’t have time to get it to you. I see some of the points I want to make might be noted by other people, sorry for any redundancy. Overall, I think it is great you are thinking about this very important question. I tried to think of ways this would not work by putting myself in the shoes of a state who was motivated to defect on the treaty. I think you would agree that the crux of the issue is getting China to trust the US is keeping its agreement and vice versa. The main issue I see is that it doesn't focus on state actors. I think you said that this was out of scope but to me this is the critical area of focus. If either state is the defector it makes the situation more complicated and that is what would be needed for an agreement. Would the US give China information of all its meters across the whole county, would China? Would either side trust that data?
 
 Another concern would be a breakout instead of trying to sneakout, a state can stay compliant, prepare for a massive training run, and then withdraw. That points to a policy question more than a technical question but worth considering. It would be great to see a similar research article focused on state actors, global monitoring, and off grid energy.
+
+I did some light research into this for thinking about international agreements, and came away with similar facts but a different takeaway: it looks like it would be quite possible to run a distributed covert training project across multiple industrial sites if you had government endorsement or assistance. This generally made me more scared of distributed training, not less! It would slow down training, probably by 4-8x, but during a pause this is still a major threat.
 
 Depends on your definition of distributed. Microsoft patented harvesting micro amounts of training off ordinary PCs with ordinary gaming GPUs and paying small fees in return recently; Folding@Home is proof of concept that it is possible to get nontrivial amounts of compute from a large enough number of edge devices.
 
@@ -143,6 +145,8 @@ Thanks, and thanks for the feedback on the draft! I'm also much more optimistic 
 Curated. This was a nice short practical writeup exploring some potential limits of governing AI compute. I'm not sure if we actually get to "trust the reporting from the smart meters" (one of the assumptions here, as I understand it?), but getting more clarity on what assumptions we need to make seems quite valuable.
 
 I'm continuing to think about the adversarial case, e.g. where we'd like to convince China that we don't have any dark compute, but that's much trickier. It's honestly kinda awesome living in a high-trust society, where we can count on our third-party reporting being reliable!
+
+I agree with the adversarial case too. It's not just about the reliability of the third-party reporting data; it is also the state's capacity and willingness to implement energy monitoring and thermal sensing. Unless all countries involved, namely China and the US, are willing and able to deploy accurate verification methods and share their reports openly, with established international legal sanctions in cases where they fail to do so, an international treaty will be just theoretical and symbolic.
 
 Reminds me of this old paper: https://scienceandglobalsecurity.org/archive/2007/05/estimation_of_the_electromagne.html Perhaps there've been developments in this field since, for example in the context of Iranian nuclear program, but I haven't followed them
 
@@ -165,7 +169,5 @@ And whenever an evader starts a run, they have locked in today's algorithmic pro
 So for islands of 1 kW to become dangerous, it will take ~2.5 years until they can start that run, and then another 2 years to complete it.
 
 Given the recent "almost-to-RSI" announcements, I think in 2.5 years we're going to have a treaty, or we will have already lost control (albeit possibly ignorant of the fact).
-
-I did some light research into this for thinking about international agreements, and came away with similar facts but a different takeaway: it looks like it would be quite possible to run a distributed covert training project across multiple industrial sites if you had government endorsement or assistance. This generally made me more scared of distributed training, not less! It would slow down training, probably by 4-8x, but during a pause this is still a major threat.
 
 I would think there would be some open-source collaborative frontier training project, for example Folding@home but for LLMs -- this is probably the least imaginative way some type of distributed training is possible and we should design policy around it.Edit: just realized another commenter addressed this, my bad.

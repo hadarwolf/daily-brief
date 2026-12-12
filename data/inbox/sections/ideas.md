@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -367,6 +367,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "Catching a Secret AI Training Run: Watch the Power Grid, Not the Heat",
   "An Ancient Daoist Parable on the Difference Between Caring and Imposing",
   "An Economist Explains Why No One Should Go to War Over a New Gas Field",
   "The Boltzmann Brain Problem: Why Physics Keeps Predicting You're Not Real",
@@ -395,8 +396,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "Why Regimes Fear People Who Can Imagine a Different Life",
   "A Mathematician's Log of What AI Actually Changes About Doing Math",
   "Why Smart People Fall for Psychics: A Case for Empathy Over Contempt",
-  "The Hidden Cost of 'Patient Influencers': How Watching Others' Symptoms Online Can Give You Them",
-  "Before DNA, Life May Have Needed a Bubble"
+  "The Hidden Cost of 'Patient Influencers': How Watching Others' Symptoms Online Can Give You Them"
  ]
 }
 </input>
