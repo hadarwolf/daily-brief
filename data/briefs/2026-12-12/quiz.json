@@ -2,81 +2,81 @@
   "date": "2026-12-12",
   "questions": [
     {
-      "id": "q1-israeli-politics",
-      "section": "israeli_politics",
-      "story_id": "eisenkot-government-sworn-in",
-      "answer_index": 2,
-      "en": {
-        "question": "What kind of government did the Knesset approve this week, making Gadi Eisenkot prime minister?",
-        "options": [
-          "A supermajority coalition with over 90 Knesset seats",
-          "A unity government that includes Netanyahu's party",
-          "A minority coalition relying on outside support, including from Ra'am and the Joint List",
-          "A caretaker government pending new elections"
-        ],
-        "explanation": "The coalition passed 58-50, with Ra'am voting yes and the Joint List abstaining, so it governs as a minority relying on outside support from United Torah Judaism."
-      },
-      "he": {
-        "question": "איזה סוג ממשלה אישרה הכנסת השבוע, ובכך הפכה את גדי איזנקוט לראש הממשלה?",
-        "options": [
-          "קואליציה של רוב גדול מאוד, מעל 90 חברי כנסת",
-          "ממשלת אחדות שכוללת גם את מפלגת נתניהו",
-          "ממשלת מיעוט שנשענת על תמיכה מבחוץ, כולל מרע\"ם והרשימה המשותפת",
-          "ממשלת מעבר עד לבחירות חדשות"
-        ],
-        "explanation": "הממשלה אושרה ברוב של 58 מול 50, כשרע\"ם הצביעה בעד והרשימה המשותפת נמנעה, כך שהיא פועלת כממשלת מיעוט שנשענת מבחוץ על תמיכת יהדות התורה."
-      }
-    },
-    {
-      "id": "q2-business",
+      "id": "q1",
       "section": "business",
       "story_id": "fed-hike-ai-debt",
       "answer_index": 0,
       "en": {
-        "question": "Why did this week's Fed rate hike hit AI-related stocks especially hard?",
+        "question": "Why did this week's Federal Reserve rate hike hit markets harder than a typical hike?",
         "options": [
-          "It raised the bar that long-term, debt-financed bets like AI data centers have to clear to be worth doing",
-          "It forced AI companies to pay higher corporate tax rates",
-          "It triggered new export controls on AI hardware",
-          "It directly raised the price of AI chips and GPUs"
+          "It exposed how much of the AI data-center buildout is financed with debt",
+          "It coincided with a sharp drop in oil prices that hurt energy stocks",
+          "The Fed signaled it would start cutting rates sharply next year",
+          "Nvidia's governance scandal forced a market-wide selloff on its own"
         ],
-        "explanation": "Higher rates make borrowing pricier, and AI data-center buildouts rely heavily on debt-financed spending with revenue arriving only years later, so the math on them worsens first."
+        "explanation": "Higher rates raise the bar for long-payoff, debt-financed bets like AI data centers, so the strain showed up first in the stocks and credit most tied to that buildout."
       },
       "he": {
-        "question": "מדוע העלאת הריבית של הפד השבוע פגעה במיוחד במניות הקשורות ל-AI?",
+        "question": "למה העלאת הריבית של הבנק הפדרלי השבוע הכתה בשווקים חזק יותר מהעלאה טיפוסית?",
         "options": [
-          "היא העלתה את הרף שהשקעות ארוכות טווח ומבוססות-חוב, כמו מרכזי נתונים ל-AI, צריכות לעבור כדי להיות משתלמות",
-          "היא חייבה חברות AI לשלם שיעורי מס חברות גבוהים יותר",
-          "היא הובילה להטלת פיקוח יצוא חדש על חומרת AI",
-          "היא העלתה באופן ישיר את מחיר השבבים והמעבדים הגרפיים (GPU) לבינה מלאכותית"
+          "היא חשפה כמה מגל ההשקעות במרכזי נתונים ל-AI ממומן בחוב",
+          "היא חפפה לירידה חדה במחירי הנפט שפגעה במניות אנרגיה",
+          "הפד איתת שיתחיל להוריד ריבית בחדות בשנה הקרובה",
+          "שערוריית הממשל התאגידי בנבידיה הובילה בעצמה למכירות גורפות בשוק"
         ],
-        "explanation": "ריבית גבוהה יותר מייקרת את ההלוואות, ובניית מרכזי נתונים ל-AI נשענת במידה רבה על מימון בחוב עם הכנסות שמגיעות רק שנים אחר כך, כך שהחשבון על פרויקטים כאלה מתדרדר ראשון."
+        "explanation": "ריבית גבוהה יותר מעלה את רף הכדאיות של התחייבויות ארוכות-טווח וממומנות-חוב כמו מרכזי נתונים ל-AI, כך שהמתח התגלה ראשון במניות ובאשראי הקשורים ביותר לגל ההשקעות הזה."
       }
     },
     {
-      "id": "q3-tech",
+      "id": "q2",
+      "section": "geopolitics",
+      "story_id": "mideast-de-escalation-markets",
+      "answer_index": 0,
+      "en": {
+        "question": "What did oil markets read this week as a sign that the Iran conflict might be winding down?",
+        "options": [
+          "A US House vote to limit further American military involvement, plus Netanyahu's removal as Israeli PM",
+          "A ceasefire agreement signed directly between Israel and Iran",
+          "Saudi Arabia's decision to normalize relations with Iran",
+          "OPEC's decision to cut oil production"
+        ],
+        "explanation": "Reuters and the Financial Times both pointed to the US House's war-powers vote and Netanyahu's ouster as the two developments that drove Brent crude to a four-month low."
+      },
+      "he": {
+        "question": "מה שוקי הנפט קראו השבוע כסימן לכך שהעימות עם איראן אולי נרגע?",
+        "options": [
+          "הצבעה בבית הנבחרים האמריקאי להגביל מעורבות צבאית אמריקאית נוספת, לצד הדחתו של נתניהו מתפקיד ראש ממשלת ישראל",
+          "הסכם הפסקת אש שנחתם ישירות בין ישראל לאיראן",
+          "החלטת סעודיה לכונן יחסים דיפלומטיים עם איראן",
+          "החלטת OPEC לקצץ בתפוקת הנפט"
+        ],
+        "explanation": "רויטרס ופייננשל טיימס הצביעו שניהם על ההצבעה בבית הנבחרים האמריקאי על סמכויות מלחמה ועל הדחת נתניהו כשתי ההתפתחויות שהורידו את מחיר הנפט מסוג ברנט לשפל של ארבעה חודשים."
+      }
+    },
+    {
+      "id": "q3",
       "section": "tech",
       "story_id": "gpt-6-3-astra-launch",
       "answer_index": 3,
       "en": {
-        "question": "What is the key architectural change in OpenAI's new GPT-6.3 Astra model compared to earlier systems?",
+        "question": "What made OpenAI's new GPT-6.3 Astra model notable beyond its benchmark ranking?",
         "options": [
-          "It runs entirely on-device instead of in the cloud",
-          "It replaced its text tokenizer with an image-only tokenizer",
-          "It uses a completely different programming language for training",
-          "It processes raw audio and video streams directly, instead of first converting video to still frames and speech to a separate transcript"
+          "It dropped coding ability in favor of pure conversational skill",
+          "It is the first major AI model released as fully open-source",
+          "It was trained entirely without any human feedback",
+          "It processes audio and video directly rather than converting them to text first, at a fraction of rivals' cost per task"
         ],
-        "explanation": "Earlier models broke video into still frames and ran speech through separate transcription before feeding the model; Astra instead perceives the raw audio and video streams natively, preserving timing, tone, and motion."
+        "explanation": "Astra's native handling of audio and video, combined with roughly a quarter of Claude Fable 5.2's cost per task, mattered more to engineers than its narrow one-point gap on the aggregate benchmark."
       },
       "he": {
-        "question": "מה השינוי הארכיטקטוני המרכזי בדגם GPT-6.3 Astra החדש של OpenAI בהשוואה לדגמים קודמים?",
+        "question": "מה הפך את המודל החדש של OpenAI, GPT-6.3 Astra, לבולט מעבר לדירוג הבנצ'מרק שלו?",
         "options": [
-          "הוא רץ באופן מלא על המכשיר עצמו ולא בענן",
-          "הוא החליף את מנתח הטקסט (tokenizer) שלו במנתח המתאים רק לתמונות",
-          "הוא משתמש בשפת תכנות שונה לחלוטין לאימון",
-          "הוא מעבד זרמי שמע וידאו גולמיים ישירות, במקום להמיר קודם וידאו לתמונות סטילס ודיבור לתמלול נפרד"
+          "הוא הוריד את יכולת הכתיבה בקוד לטובת יכולת שיחה טהורה",
+          "הוא המודל הגדול הראשון שמשוחרר כקוד פתוח במלואו",
+          "הוא אומן כליל בלי שום משוב אנושי",
+          "הוא מעבד אודיו ווידאו ישירות במקום להמיר אותם לטקסט קודם, בשבריר מהעלות למשימה של המתחרים"
         ],
-        "explanation": "דגמים קודמים פירקו וידאו לתמונות סטילס והריצו את הדיבור בתמלול נפרד לפני העברתו לדגם; Astra לעומת זאת תופס את זרמי השמע והווידאו הגולמיים באופן טבעי, ושומר על תזמון, טון ותנועה."
+        "explanation": "הטיפול הטבעי של Astra באודיו ובווידאו, בשילוב עלות של בערך רבע מהעלות למשימה של Claude Fable 5.2, היה חשוב למפתחים יותר מהפער הצר של נקודה אחת בבנצ'מרק המצרפי."
       }
     }
   ]
