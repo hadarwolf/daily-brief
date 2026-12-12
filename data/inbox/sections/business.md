@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
-     "published": "2026-12-12T01:21:50+00:00",
-     "summary": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation’s finances as it grapples with the economic fallout from the Middle East conflict."
+     "title": "Anduril CEO Says US Must Scale Up Weapons Production",
+     "published": "2026-12-12T15:50:16+00:00",
+     "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion defense budget, Anduril’s revenue growth to about $4.5 billion this year and why the company is in no r"
     },
     {
      "ref": "bloomberg_markets#1",
-     "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
-     "published": "2026-12-12T01:00:00+00:00",
-     "summary": "Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties."
+     "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
+     "published": "2026-12-12T15:42:56+00:00",
+     "summary": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning themselves ahead of the 2028 presidential election. Mason also examines their differing approaches to"
     },
     {
      "ref": "bloomberg_markets#2",
-     "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-     "published": "2026-12-12T00:48:35+00:00",
-     "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge."
+     "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
+     "published": "2026-12-12T15:38:32+00:00",
+     "summary": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Parker also examines diplomatic tensions over Russia’s participation and prospects for US trade agreemen"
     },
     {
      "ref": "bloomberg_markets#3",
-     "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
-     "published": "2026-12-12T00:12:49+00:00",
-     "summary": "This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability, but Steven Rattner warns that the problems that got them elected are deeper, older, and harder to fix than most voters realize. Plus, if beef prices are at re"
+     "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
+     "published": "2026-12-12T15:36:46+00:00",
+     "summary": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also examines AI-related cybersecurity threats to Bitcoin and how AI adoption on Wall Street could reduc"
     },
     {
      "ref": "bloomberg_markets#4",
-     "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
-     "published": "2026-12-11T23:36:40+00:00",
-     "summary": "Buyers of a commercial mortgage backed security tied to New York’s largest mall suffered a 100% loss on their investment, marking an unprecedented blow for the asset class."
+     "title": "AI Boom Spurs ‘Revenge of the Physical World’",
+     "published": "2026-12-12T14:48:12+00:00",
+     "summary": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and the growing demand for power, data centers and physical infrastructure. Wahba explains why his firm favors smaller data center projects, how investors are becoming more selective and why he remains confident in AI’s long-"
     },
     {
      "ref": "bloomberg_markets#5",
-     "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
-     "published": "2026-12-11T22:24:33+00:00",
-     "summary": "Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while investing billions in craftsmanship, creative talent and boutiques to enhance the client experience. Nair also says Chanel will remain a privately owned, independ"
+     "title": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
+     "published": "2026-12-12T14:33:47+00:00",
+     "summary": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming for Netflix, the show’s impact on tourism in Greece and his plans to develop an English-language feat"
     },
     {
      "ref": "bloomberg_markets#6",
-     "title": "Inside Nike’s Basketball Strategy With Karie Conner",
-     "published": "2026-12-11T22:12:24+00:00",
-     "summary": "Karie Conner, VP and GM of Global Basketball at Nike, sat down with Bloomberg’s Romaine Bostick to discuss the company’s strategy around the sport, its China market and how it plans to stay ahead. (Source: Bloomberg)"
+     "title": "Plunging US Bank Stocks a Dangerous Sign for Market and Economy",
+     "published": "2026-12-12T14:30:00+00:00",
+     "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy."
     },
     {
      "ref": "bloomberg_markets#7",
-     "title": "Inside Trump’s White House as Covid-19 Took Hold",
-     "published": "2026-12-11T22:01:59+00:00",
-     "summary": "Newly released presidential records obtained by FOIA Files show photos of President Donald Trump meeting cabinet officials the day Covid-19 was declared a global pandemic, and images from his 2017 Saudi Arabia visit. Jason Leopold, Bloomberg News Senior Investigative Reporter and author of the FOIA Files newsletter, joins with a closer look. (Source: Bloomberg)"
+     "title": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
+     "published": "2026-12-12T14:28:42+00:00",
+     "summary": "Nasdaq Chair and CEO Adena Friedman tells Bloomberg This Weekend host Christina Ruffini how artificial intelligence and data sharing across 2,800 banks are helping combat financial crime, calling for a national fraud strategy that could expand globally. Friedman also discusses corporate governance, the importance of CEO accountability and why succession planning should be a priority for company bo"
     },
     {
      "ref": "bloomberg_markets#8",
-     "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
-     "published": "2026-12-11T21:58:25+00:00",
-     "summary": "The Securities and Exchange Commission proposed overhauling reporting rules for short sellers and related lending, taking another step to ease regulatory requirements under Chairman Paul Atkins."
+     "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
+     "published": "2026-12-12T14:07:47+00:00",
+     "summary": "Bloomberg News congressional reporter Erik Wasson and Justice Department reporter Chris Strohm join Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the Senate’s passage of a short-term funding bill avoiding a shut down and the legislative battles facing Congress before year-end. They also examine the investigation into alleged smuggling of Nvidia chips to China, Commerce Secretar"
     },
     {
      "ref": "bloomberg_markets#9",
-     "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
-     "published": "2026-12-11T21:25:41+00:00",
-     "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Vonnie Quinn, Hema Parmar, Carol Massar and Tim Stenovec. (Source: Bloomberg)"
+     "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
+     "published": "2026-12-12T14:00:00+00:00",
+     "summary": "Alex Boast figured selling his Bitcoin would feel like betraying a close friend."
     },
     {
      "ref": "bloomberg_markets#10",
-     "title": "Must-Read Coffee Table Books",
-     "published": "2026-12-11T21:21:12+00:00",
-     "summary": "Scarlet Fu and Tom Keene discuss their must-read book on this week’s edition of “Bloomberg Money.” They discuss “Richard Avedon: The Harper’s Bazaar Years” by Richard Avedon and “The Man Behind The Maps” by Jason Niehues. (Source: Bloomberg)"
+     "title": "By The Way: Headlines You May Have Missed",
+     "published": "2026-12-12T13:35:42+00:00",
+     "summary": "Pet hospice, the loss of spare tires, the nanny vs lobster salad question, and the 65 most stylist people in 2026: Join Alexis Christoforous, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#11",
-     "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
-     "published": "2026-12-11T21:16:22+00:00",
-     "summary": "The Federal Reserve made the right decision to raise interest rates, but its fight against inflation isn't over, according to Claudia Sahm, Chief Economist at New Century Advisors. Sahm explains why she welcomes the unanimous Fed decision, and why policymakers should be prepared to raise rates further if inflation remains elevated. Sahm speaks with Bloomberg Businessweek Daily hosts Carol Massar a"
+     "title": "The Companies Poised to Stand Out in 2027",
+     "published": "2026-12-12T13:30:41+00:00",
+     "summary": "Tim Craighead, global chief content officer for Bloomberg Intelligence, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the 50 companies to watch in 2027 and how AI adoption, competition and shifting consumer demand could shape their financial performance. Craighead highlights growth opportunities for Accenture, BYD and Porsche while outlining potential challenges facing Me"
     },
     {
      "ref": "bloomberg_markets#12",
-     "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws",
-     "published": "2026-12-11T21:12:01+00:00",
-     "summary": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker."
+     "title": "Why America's Biggest Law Firms Keep Collapsing",
+     "published": "2026-12-12T13:03:21+00:00",
+     "summary": "Weil Gotshal & Manges, a storied law firm with 1,200 lawyers, voted to dissolve in late October after key partners walked out and took their clients with them. It's the latest in a growing string of prestigious firms that have collapsed in recent years, even as Big Law posts record revenue and profits. Yale Law School professor John Morley and former Dewey LeBoeuf partner Martin Bienenstock explai"
     },
     {
      "ref": "bloomberg_markets#13",
-     "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-     "published": "2026-12-11T21:08:53+00:00",
-     "summary": "Jim Chanos, president and founder of Chanos & Company, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the failed merger talks between Tesla and SpaceX. (Source: Bloomberg)"
+     "title": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
+     "published": "2026-12-12T11:30:00+00:00",
+     "summary": "At the Formula 1 season finale, in private gatherings on the sidelines of Abu Dhabi Finance Week and at an exclusive preview of the city’s new Guggenheim museum, global finance executives found themselves in unusually close proximity to the emirate’s most powerful leaders."
     },
     {
      "ref": "bloomberg_markets#14",
-     "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
-     "published": "2026-12-11T21:06:16+00:00",
-     "summary": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. (Source: Bloomberg)"
+     "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+     "published": "2026-12-12T09:00:00+00:00",
+     "summary": "Europe’s role as a hedge against the AI volatility that’s roiling global markets helped regional stocks outperform this year. Some of the world’s biggest asset managers are skeptical of a repeat in 2027."
     },
     {
      "ref": "bloomberg_markets#15",
-     "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
-     "published": "2026-12-11T20:57:33+00:00",
-     "summary": "Distressed-debt investors who bet on Merlin Entertainments just a few months ago are already reaping a sizable windfall."
+     "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
+     "published": "2026-12-12T07:48:29+00:00",
+     "summary": "Egypt unlocked about $2.3 billion in International Monetary Fund financing after clearing the final review of a program that formed the cornerstone of a global economic bailout almost three years ago."
     },
     {
      "ref": "bloomberg_markets#16",
-     "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
-     "published": "2026-12-11T13:14:19+00:00",
-     "summary": "A slide in oil prices Friday set off a rally in airline stocks and cruise line operators on hopes that they’ll see lower fuel bills, while energy producers retreated."
+     "title": "China Details Fentanyl-Linked Crackdown Before Xi’s US Visit",
+     "published": "2026-12-12T07:40:31+00:00",
+     "summary": "China arrested 26 suspects in four cases connected to the illegal trade of sensitive chemicals, including one involving two companies that advertised fentanyl precursors, Xinhua News Agency reported Saturday, citing the Ministry of Public Security."
     },
     {
      "ref": "bloomberg_markets#17",
-     "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
-     "published": "2026-12-11T09:11:18+00:00",
-     "summary": "US stocks rose on Friday after a punishing day for equities Thursday. Lower oil prices offered some relief, while tech stocks charged back."
+     "title": "Serbia Declares Mourning After Deadly Blasts at Defense Plant",
+     "published": "2026-12-12T07:04:45+00:00",
+     "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
     },
     {
      "ref": "bloomberg_markets#18",
-     "title": "Latin American Currencies, South African Rand Lead EMFX Rebound",
-     "published": "2026-12-11T03:31:14+00:00",
-     "summary": "Emerging-market currencies recovered some ground as the dollar weakened Friday after surging earlier on the expectation that interest rates will rise in the US."
+     "title": "China Orders State Firms to Back Property, Push Reforms",
+     "published": "2026-12-12T03:33:19+00:00",
+     "summary": "China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry."
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
-     "published": "2026-12-10T22:22:23+00:00",
-     "summary": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged."
+     "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+     "published": "2026-12-12T00:48:35+00:00",
+     "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge."
     }
    ]
   },
@@ -144,69 +144,63 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "US Senate averts shutdown by passing short-term funding bill",
-     "published": "2026-12-12T02:26:58+00:00",
-     "summary": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed"
+     "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+     "published": "2026-12-12T16:32:56+00:00",
+     "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade"
     },
     {
      "ref": "ft_home#1",
-     "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
-     "published": "2026-12-12T00:28:21+00:00",
-     "summary": "At least 575,000 customers affected by incidents at three European airlines"
+     "title": "Iran expands attacks to throttle Gulf oil exports",
+     "published": "2026-12-12T14:00:06+00:00",
+     "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman"
     },
     {
      "ref": "ft_home#2",
+     "title": "Meloni scuppers extension of EU carbon trading system",
+     "published": "2026-12-12T11:14:31+00:00",
+     "summary": "Italian prime minister among opponents of extending the cap-and-trade system"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+     "published": "2026-12-12T11:00:08+00:00",
+     "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "How to tell whether AI is safe",
+     "published": "2026-12-12T05:00:37+00:00",
+     "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths"
+    },
+    {
+     "ref": "ft_home#5",
+     "title": "Britain’s fatal laughter",
+     "published": "2026-12-12T05:00:27+00:00",
+     "summary": "How the nation’s sense of humour has contributed to its malaise"
+    },
+    {
+     "ref": "ft_home#6",
+     "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+     "published": "2026-12-12T05:00:27+00:00",
+     "summary": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety"
+    },
+    {
+     "ref": "ft_home#7",
+     "title": "The booming business of being alone",
+     "published": "2026-12-12T05:00:09+00:00",
+     "summary": "Companies have discovered a lucrative market for solo leisure and living"
+    },
+    {
+     "ref": "ft_home#8",
      "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
      "published": "2026-12-11T23:30:33+00:00",
      "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call"
     },
     {
-     "ref": "ft_home#3",
-     "title": "Oil tumbles to four-month low over Iran peace hopes",
-     "published": "2026-12-11T21:04:24+00:00",
-     "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement"
-    },
-    {
-     "ref": "ft_home#4",
-     "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
-     "published": "2026-12-11T18:20:58+00:00",
-     "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries"
-    },
-    {
-     "ref": "ft_home#5",
-     "title": "In the rough: small vendors burned by collapse of LIV golf league",
-     "published": "2026-12-11T17:10:32+00:00",
-     "summary": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers"
-    },
-    {
-     "ref": "ft_home#6",
-     "title": "US officials optimistic about post-Netanyahu Israel",
-     "published": "2026-12-11T16:23:09+00:00",
-     "summary": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens"
-    },
-    {
-     "ref": "ft_home#7",
-     "title": "Dude, where’s my Santa rally?",
-     "published": "2026-12-11T15:52:09+00:00",
-     "summary": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed"
-    },
-    {
-     "ref": "ft_home#8",
-     "title": "Car bomb kills three senior military officers in Kyiv",
-     "published": "2026-12-11T14:05:10+00:00",
-     "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman"
-    },
-    {
      "ref": "ft_home#9",
-     "title": "What are your top investment tips for 2027?",
-     "published": "2026-12-11T12:00:02+00:00",
-     "summary": "You flooded my inbox with great ideas — here are my favourites"
-    },
-    {
-     "ref": "ft_home#10",
-     "title": "Can Netanyahu make a comeback?",
-     "published": "2026-12-11T05:00:20+00:00",
-     "summary": "Few expect the veteran right-winger’s ousting on Thursday to mark the end of his 30-year political career"
+     "title": "Cyber security stocks soar as AI fears mount",
+     "published": "2026-12-11T21:00:06+00:00",
+     "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats"
     }
    ]
   },
@@ -216,151 +210,151 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "ממשלת איזנקוט היא בין הפחות מנוסות שהיו. בלי מנכ\"לים מקצועיים היא תתקשה להצליח",
+     "published": "2026-12-12T15:00:00+00:00",
+     "summary": "מתוך 23 שרים, רק לשבעה יש ניסיון קודם בתפקיד שר ■ מרבית המנכ\"לים שנבחרו עד כה הם אנשי מקצוע מרשימים, אך יש גם דוגמאות שליליות כמו המינויים במשרד התיירות"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "שלושת הפחדים הכי הגדולים של ביל גייטס בעידן הבינה המלאכותית",
+     "published": "2026-12-12T13:49:14+00:00",
+     "summary": "ריאיון עם מייסד מיקרוסופט על תקופת המעבר, השפע שהוא מעריך כי יגיע בסופה, החששות מפני כאוס - ו\"השקר המזעזע\" של אילון מאסק על סגירת סוכנות הסיוע USAID"
+    },
+    {
+     "ref": "themarker#2",
+     "title": "מת האדריכל אבנר ישר, שתיכנן כמה מהמגדלים הבולטים בישראל",
+     "published": "2026-12-12T13:13:32+00:00",
+     "summary": "ישר השתתף בתכנונם של כמה מהמגדלים הבולטים בקו הרקיע של גוש דן — ובהם מתחמי ToHa ו-ToHa2, מגדלי Landmark TLV, מגדלי דה וינצ'י, מגדל רוטשילד 1"
+    },
+    {
+     "ref": "themarker#3",
+     "title": "חג מולד כשר: הלהיט המפתיע שסוחף את שוק המזון האמריקאי",
+     "published": "2026-12-12T09:05:50+00:00",
+     "summary": "השנה 38% מהמזון והמשקאות שהוצגו לראשונה בארה\"ב היו כשרים, לפני מוצרים ללא גלוטן או מוצרים ללא תוספים וחומרים משמרים ■ \"כשרות היא כבר לא רק ליהודים\""
+    },
+    {
+     "ref": "themarker#4",
+     "title": "דיווח: OpenAI פספסה את יעד ההכנסות שלה לחלק ממוצריה ב-42%",
+     "published": "2026-12-12T06:29:49+00:00",
+     "summary": "מכירות חברת הבינה המלאכותית ללקוחות מרכזיים נפלו בנובמבר, והיא התקשתה להגדיל את הכנסותיה מפרסום, כך לפי דיווח בוול סטריט ג'ורנל ■ על רקע ביקורות פושרות למודל האחרון שלה, OpenAI מתכננת סבב גיוס חדש, לאחר שהורידה את תחזיות הגיוס והשווי שלה"
+    },
+    {
+     "ref": "themarker#5",
      "title": "וול סטריט נסגרה בעליות; נאסד\"ק עלה ב–1.1%",
      "published": "2026-12-11T21:02:00+00:00",
      "summary": "הנפט ירד בקרוב ל–6% ■ הביטקוין נסחר בפחות מ–47 אלף דולר ■ בורסות אירופה ננעלו בירידות"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#6",
      "title": "נטפליקס תשלם יותר מ–3.5 מיליארד דולר עבור זכויות המונדיאל בארה\"ב",
      "published": "2026-12-11T18:56:23+00:00",
      "summary": "ענקית הסטרימינג הבטיחה את זכויות השידור לטורנירי המונדיאל ב–2030 וב–2034 בארה\"ב, לאחר שגברה על פוקס ויוניוויז'ן"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#7",
      "title": "דיווח: וולוו במצב \"קריטי\"; העובדים זומנו לאסיפת חירום ביום שני",
      "published": "2026-12-11T16:16:07+00:00",
      "summary": "הדיווח בשוודיה הפיל את מניית יצרנית הרכב ב–14% במהלך יום המסחר אך מאז היא התאוששה ■ וולוו מסרה בתגובה כי היא נוקטת צעדים מתמשכים לריסון הוצאות וארגון מחדש"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#8",
      "title": "מביל גייטס ועד הארי ומייגן: פרצת ענק חשפה דרכונים של מיליונים",
      "published": "2026-12-11T15:44:01+00:00",
      "summary": "חוקר אבטחה עצמאי מצא פרצות אבטחה במערכות הגירה בשש מדינות, שדרכן משתמשים לא מורשים יכולים היו לגשת לרישומי דרכונים, אשרות ונסיעות"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#9",
      "title": "אנתרופיק מזהירה: הסיכון לאסון מכלי AI עצמאיים הולך ומתגבר",
      "published": "2026-12-11T13:10:11+00:00",
      "summary": "חברת הבינה המלאכותית אנתרופיק העלתה את הערכת הסיכון שהיא צופה כתוצאה ממודלים המשפרים את עצמם, מ\"נמוכה\" ל\"לא ודאית\" ומוסיפה להזהיר מיכולתם לפעול בניגוד לכוונת המשתמשים ■ המנכ\"ל: \"ראשי ענף הטכנולוגיה אינם מבינים לאשורה את המורכבות של בינה מלאכותית ואת הסיכונים הנשקפים ממנה\""
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#10",
      "title": "600 דולר בחודש?! בכלכלה מהגדולות בעולם ממש לא כדאי לצאת לפנסיה",
      "published": "2026-12-11T11:56:08+00:00",
      "summary": "מיטב הסיפורים החשובים והמעניינים בכלכלה העולמית השבוע"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#11",
      "title": "איזנקוט מינה את קובי הבר למנכ\"ל משרד ראש הממשלה",
      "published": "2026-12-11T11:29:47+00:00",
      "summary": "ראש הממשלה הנכנס והיוצא ערכו פגישת חפיפה, השרים החלו בפגישות עם הכפופים להם ומודיעים על מינויים לניהול משרדיהם"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#12",
      "title": "אחרי פחות משנתיים: מנכ\"ל משרד הביטחון אמיר ברעם יסיים את תפקידו",
      "published": "2026-12-11T10:57:46+00:00",
      "summary": "אמיר ברעם, האיש ששאף להיות רמטכ\"ל, זוהה במהלך כהונתו עם המהלכים הפוליטיים של ישראל כ\"ץ ■ ברעם קידם את ייצור מערכת החץ בישראל, אך הוא משאיר משרד עם כאוס תקציבי, חובות עתק לתעשיות הביטחוניות ועיכוב במינוי בכירים"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#13",
      "title": "בזק הגיעה להסכמות: ההפרדה מ-yes תבוטל, בזק תיפרד לשתי חברות",
      "published": "2026-12-11T09:42:45+00:00"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#14",
      "title": "שעון רולקס אבד בים. מנורה: המבוטח רמאי וחברת רולקס רשלנית",
      "published": "2026-12-11T08:52:44+00:00",
      "summary": "מבוטח נכנס לים באילת עם שעון ויצא בלעדיו ■ במנורה טענו כי הוא \"מאבד שעונים סדרתי\" משום שהפעיל בעבר את הביטוח כשאיבד שעון, ואף עירבו את חברת רולקס בטענה כי אם השעון אכן אבד, מנגנון הסגירה היה פגום והשעון אינו מקורי ■ השופט דחה את כל קווי ההגנה של מנורה"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#15",
      "title": "משרדו של איתי בן חורין מודיע: ניפרד משטראוס, מזרחי טפחות ואיגוד לשכות המסחר",
      "published": "2026-12-11T08:06:19+00:00",
      "summary": "בן זוגה של שרת האוצר הנכנסת ושותפתו למשרד יחסי הציבור הודיעו על פרידה מכמה לקוחות - כדי להימנע מניגוד עניינים: \"צעד זה נעשה באופן וולונטרי עוד לפני הסדר ניגוד העניינים. כאשר יושלם ההסדר כנהוג, אנו כמובן נפעל על פיו ונקפיד על קוצו של יוד\""
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#16",
      "title": "מינוי ראשון של שרת התקשורת רייטן: יעל מזוז הרפז למנכ\"לית המשרד",
      "published": "2026-12-11T07:49:14+00:00",
      "summary": "מזוז הרפז, שכיהנה כסמנכ\"לית ברשות החדשנות, תחליף את המנכ\"ל אלעד מקדסי שמונה על ידי קרעי לפני שנתיים ■ רייטן: \"יחד נפעל לתקן את הנזקים שנגרמו לשוק התקשורת בשנים האחרונות\""
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#17",
      "title": "לאיטלקים יש פיאט 500, אז איך זה שהם מעדיפים סינית חשמלית קטנה?",
      "published": "2026-12-11T07:43:57+00:00",
      "summary": "מאז שנכנסה לאיטליה בשיתוף פיאט, ליפמוטור נהפכה להצלחה אדירה בזכות דגם T03 החשמלי והזול ■ דווקא האיטלקים, שמתעכבים באימוץ מכוניות חשמליות, עלולים להנחיל לתעשייה המקומית שלהם תבוסה"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#18",
      "title": "הבנק הפדרלי אישר את הפחתת דרישות ההון מהבנקים בארה\"ב",
      "published": "2026-12-11T07:38:34+00:00",
      "summary": "ההקלה הרגולטורית צפויה להפחית את ההון המוחזק במערכת הבנקאית ב-82 מיליארד דולר - ולשחרר יותר כסף להלוואות והשקעות ■ התקנות החדשות אושרו בהצבעה מפולגת של ארבעה מול שלושה במועצת הנגידים של הבנק הפדרלי ■ המתנגדים כולם היו מי שמונו בידי נשיאים דמוקרטיים"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#19",
      "title": "המסחר בבורסה בת\"א ננעל בעליות; בזק זינקה ב-5.5% בעקבות חשיפת TheMarker",
      "published": "2026-12-11T06:36:47+00:00"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#20",
      "title": "ערבים, חרדים וליברלים: ברית הדפוקים החדשה הקימה ממשלה",
      "published": "2026-12-11T04:31:22+00:00",
      "summary": "נהוג לראות בקואליציית השינוי חיבור בין קבוצות שהמשותף להן הוא הרצון להחליף את בנימין נתניהו, אבל יש להן מכנה משותף נוסף: המחיר ששילמו בשנות שלטונו ■ הערבים חששו לחייהם, החרדים לאורח חייהם והציבור הליברלי לאיכות חייו ■ כך נולדה \"ברית דפוקים\" מסוג חדש, שגם העשירונים העליונים נמנים עם חבריה"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#21",
      "title": "שרית אמיתי: \"הוא העביר לה חלק מהשכר שלו, והיא ניהלה את הבית, אבל הוא מתפוצץ כשהיא קונה לילדים אוכל בחוץ\"",
      "published": "2026-12-11T04:29:08+00:00",
      "summary": "שרית אמיתי, מאמנת עסקית שכתבה ספר על אינטימיות פיננסית, מסבירה למה זוגות מסתירים זה מזה חובות, למה הם רבים על הוצאות גם כשיש מספיק כסף ואיך ירושה יכולה לסכסך בין אחים"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#22",
      "title": "דירת 5 חדרים בנהריה, או פנטהאוז בחיפה עם 5 חדרים — מה עלה יותר?",
      "published": "2026-12-11T04:27:47+00:00",
      "summary": "וגם: בתל אביב נמכרה דירת גן בת 2.5 חדרים תמורת 3.1 מיליון שקל ■ ודירת 6.5 חדרים באשקלון, 128 מ\"ר, עם שני מקומות חניה, נמכרה בפחות מ-2 מיליון שקל"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#23",
      "title": "עלו על הגריל: הדיירים שקנו דירה חדשה — וגרים בתוך ענן עשן",
      "published": "2026-12-11T04:23:23+00:00",
      "summary": "עם העלייה בבנייה בעירוב שימושים, מתחילים להצטבר חיכוכים בין דיירים לבין מסעדות הפועלות בקומת המסחר ■ \"אי־אפשר לפתוח חלונות, יש ריחות לא נעימים, והכי גרוע זה ההשפעה על הבריאות\", אומרים דיירים בתל אביב, שבה נרשמות רוב התלונות ■ העירייה: \"כאשר מתקבלות תלונות או מתגלים ליקויים, ננקטים אמצעי פיקוח ואכיפה\""
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#24",
      "title": "שלוש המלחמות של גדי — שהן מלחמה אחת",
      "published": "2026-12-11T04:22:29+00:00",
      "summary": "גם אם גדי איזנקוט יצליח לשקם את הכלכלה, את מערכת הביטחון ואת השירות הציבורי, שלושת מפעלי הדגל של הימין הקיצוני — ההתנחלויות, מכונת הרעל וההשפעה על מערכת החינוך — עלולים להמשיך לשגשג ■ המבחן האמיתי של ממשלתו יהיה לא רק בתיקון נזקי ממשלת נתניהו, אלא ביכולתה לשנות את התנאים שאיפשרו את עלייתה לשלטון"
-    },
-    {
-     "ref": "themarker#20",
-     "title": "מלכת הבופה: איך היאט נהפכה למעצמת מלונות \"הכל כלול\"",
-     "published": "2026-12-11T04:21:39+00:00",
-     "summary": "היאט, שהיתה במשך שנים רשת המלונות השלישית בגודלה בארצות הברית, זינקה למקום הראשון בזכות אתרי נופש \"הכל כלול\". האם הררי המגבות והמנהרות הסודיות יצליחו לשמר את מעמדה?"
-    },
-    {
-     "ref": "themarker#21",
-     "title": "\"הבית בשכונת עיר גנים בירושלים נהדר, אבל אני חולם לעבור לגור קרוב לים\"",
-     "published": "2026-12-11T04:20:34+00:00",
-     "summary": "משה אלוני עזב בית גדול בהר אדר, עבר לשכונת עיר גנים א' בירושלים, ו\"הבנתי שבית גדול לא עושה אדם מאושר\". לצד הנוף הנהדר הנשקף מהשכונה והנגישות לתחבורה ציבורית, הוא מוטרד מהמחסור בפעילויות תרבות ומהרעש שמביאה איתה הבנייה הנרחבת"
-    },
-    {
-     "ref": "themarker#22",
-     "title": "המעצבת דנית פלג: \"לא היה לי מה ללבוש. נזכרתי בזה ממש ביום האחרון, והדפסתי לעצמי בגד\"",
-     "published": "2026-12-11T04:18:44+00:00",
-     "summary": "מה שהתחיל כפרויקט סיום בשנקר, הפך את דנית פלג לאחת המומחיות בתחום עיצוב האופנה במדפסות תלת־ממד, ומהמעבדה שלה בליסבון היא משתפת פעולה עם מותגים מובילים ומצליחה להכניס שפיות לתעשייה הבזבזנית בעולם. \"היום, עם AI, אני יכולה לעצב כל סוג של בגד תוך שניות, ולהדפיס אותו בהתאמה אישית\""
-    },
-    {
-     "ref": "themarker#23",
-     "title": "\"חוף בת ים הולך להיות פנינה, חמש דקות הליכה מהים — והכל פה חדש\"",
-     "published": "2026-12-11T04:12:35+00:00",
-     "summary": "רות אוריצקי נולדה בפולין, גדלה בדרום ארה\"ב ועלתה לבדה לישראל. אחרי עשרות שנים בגבעת זאב, היא עברה לבניין חדש על חוף בת ים, כדי להיות קרובה יותר לילדיה. \"קראתי על הפרויקטים כאן, באתי לראות — ואמרתי 'אני באה לפה'. בת\"א הדירות עולות פי שניים והייתי מקבלת שם קופסת גפרורים\""
-    },
-    {
-     "ref": "themarker#24",
-     "title": "איזנקוט, אסור לך לחזור על השגיאה ההיסטורית של רבין",
-     "published": "2026-12-11T04:10:47+00:00",
-     "summary": "לצד הישגיה ההיסטוריים של ממשלת רבין בשנות ה-90, היא הותירה אחריה גם ירושה בעייתית: תקצוב חריג של רשתות החינוך החרדיות, שהפכו לכלי השליטה המרכזי של ההנהגה החרדית בציבור שלה ■ יותר משלושה עשורים אחרי, איזנקוט ניצב בפני אותה דילמה קואליציונית — אלא שבניגוד לרבין, הוא כבר יודע מה עלול להיות המחיר ■ ויש לו גם חלופה"
     }
    ]
   },
@@ -545,16 +539,16 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 82.74,
+   "last": 84.77,
    "prev_close": 90.18,
-   "change_pct": -8.25,
+   "change_pct": -6.0,
    "as_of": "2026-12-11"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47416.1406,
-   "prev_close": 46876.6289,
-   "change_pct": 1.15,
+   "last": 48090.9688,
+   "prev_close": 46930.4453,
+   "change_pct": 2.47,
    "as_of": "2026-12-12"
   }
  },

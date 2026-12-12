@@ -144,90 +144,89 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Saturday assorted links",
+     "published": "2026-12-12T16:10:00+00:00",
+     "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy, […] The post Saturday assorted links appeared first on Mar"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "The internal OpenAI model has studied economics",
+     "published": "2026-12-12T08:11:14+00:00",
+     "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading […] The post The internal OpenAI model has"
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "Are multi-agent systems excessively bureaucratic?",
+     "published": "2026-12-12T06:05:23+00:00",
+     "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges draw"
+    },
+    {
+     "ref": "marginal_revolution#3",
      "title": "AI review of local laws (from my email)",
      "published": "2026-12-11T18:24:05+00:00",
      "summary": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problems, meaning the […] The post AI review of local laws (from my email) appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#4",
      "title": "Friday assorted links",
      "published": "2026-12-11T16:35:27+00:00",
      "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones […] The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#5",
      "title": "What Do We Learn From the Thiel Fellows?",
      "published": "2026-12-11T12:18:39+00:00",
      "summary": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of going to college. Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from […] The post What Do We Learn From the Thiel Fellows? appeared first on ",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#6",
      "title": "Types of AI-driven disempowerment, good and bad",
      "published": "2026-12-11T05:54:16+00:00",
      "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#7",
      "title": "The day the music died…Don McLean, RIP",
      "published": "2026-12-10T22:19:43+00:00",
      "summary": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#8",
      "title": "Thursday assorted links",
      "published": "2026-12-10T17:00:52+00:00",
      "summary": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The young woman seems charmed, as if she had been taken to a very scary horror movie, circa the 1980s. 4. “An […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#9",
      "title": "Berger on Kidneys",
      "published": "2026-12-10T12:15:29+00:00",
-     "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_6.txt"
+     "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#10",
      "title": "Department of Uh Oh",
      "published": "2026-12-10T09:34:46+00:00",
      "summary": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks. During the experiment, the average experimental elasticity is-0.31, whereas the average observational elasticity is-2.02. The gap is even wider in the difference-in-differences, and repl"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#11",
      "title": "My excellent Conversation with Kevin Roose",
      "published": "2026-12-10T05:55:02+00:00",
      "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […] The post My excellent Conversation with Kevin Roose appeared fi"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#12",
      "title": "What should I ask Karl Ove Knausgaard?",
      "published": "2026-12-09T19:35:25+00:00",
      "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#13",
      "title": "Wednesday assorted links",
      "published": "2026-12-09T16:55:56+00:00",
      "summary": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The lost Gram Parsons tapes […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "The Inferiority of Non-Inferiority Drug Approval",
-     "published": "2026-12-09T12:15:42+00:00",
-     "summary": "Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field competitive and prices low; doctors hold new antibiotics in reserve, shrinking the market; and finally, the FDA. I’ll focus on the FDA, but […] The post The Inferiority of Non-Inferior"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "How consistent is the body of U.S. law anyway?",
-     "published": "2026-12-09T08:38:06+00:00",
-     "summary": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch […] The post How consistent is the body of U.S. law anyway? appeared "
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Adversarial Hiring",
-     "published": "2026-12-09T06:07:16+00:00",
-     "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption […] The post Adversarial Hiring appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -268,15 +267,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "Someone else’s war",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "Your daydreams are stranger than you think",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "Someone else’s war",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
     },
     {
      "ref": "psyche#7",
