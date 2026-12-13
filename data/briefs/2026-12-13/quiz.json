@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-13",
+  "questions": [
+    {
+      "id": "quiz-eisenkot-first",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-sworn-in-pm",
+      "answer_index": 3,
+      "en": {
+        "question": "What historic first does Gadi Eisenkot's swearing-in as prime minister mark?",
+        "options": [
+          "He is Israel's first female prime minister",
+          "He is the first prime minister sworn in without Knesset approval",
+          "He is the first prime minister from the Likud party",
+          "He is Israel's first prime minister of Mizrahi, Moroccan descent"
+        ],
+        "explanation": "Eisenkot, a former IDF chief of staff who rose through the Golani Brigade, is Israel's first prime minister of Mizrahi, Moroccan descent."
+      },
+      "he": {
+        "question": "איזה 'ראשון' היסטורי מסמנת השבעתו של גדי איזנקוט לראש הממשלה?",
+        "options": [
+          "הוא ראשת הממשלה הראשונה בישראל",
+          "הוא ראש הממשלה הראשון שהושבע בלי אישור הכנסת",
+          "הוא ראש הממשלה הראשון מסיעת הליכוד",
+          "הוא ראש הממשלה הראשון בישראל מוצא מזרחי, מרוקאי"
+        ],
+        "explanation": "איזנקוט, רמטכ\"ל לשעבר שעלה בשורות חטיבת גולני, הוא ראש הממשלה הראשון בישראל מוצא מזרחי, מרוקאי."
+      }
+    },
+    {
+      "id": "quiz-ai-math-proofs",
+      "section": "tech",
+      "story_id": "ai-math-proofs",
+      "answer_index": 3,
+      "en": {
+        "question": "Which two long-standing math problems did AI models produce proofs for this week, according to posts on OpenAI's public math repository?",
+        "options": [
+          "The Riemann Hypothesis and the Poincaré conjecture",
+          "The Yang-Mills existence problem and the Collatz conjecture",
+          "The Goldbach conjecture and the Twin Prime conjecture",
+          "The Extended Riemann Hypothesis and the abc conjecture"
+        ],
+        "explanation": "Both proofs were posted to OpenAI's math repository this week and passed formal checks in the proof assistant Lean."
+      },
+      "he": {
+        "question": "לאיזה שתי השערות מתמטיות ותיקות הציגו מערכות AI הוכחות השבוע, לפי הפוסטים במאגר המתמטיקה הציבורי של OpenAI?",
+        "options": [
+          "השערת רימן והשערת פואנקרה",
+          "בעיית הקיום של יאנג-מילס והשערת קולאץ'",
+          "השערת גולדבך והשערת התאומים הראשוניים",
+          "השערת רימן המורחבת והשערת ה-abc"
+        ],
+        "explanation": "שתי ההוכחות פורסמו במאגר המתמטיקה של OpenAI השבוע ועברו בדיקה פורמלית בכלי ההוכחה Lean."
+      }
+    },
+    {
+      "id": "quiz-leveraged-etf",
+      "section": "business",
+      "story_id": "leveraged-ai-etf-crash",
+      "answer_index": 1,
+      "en": {
+        "question": "Why can a leveraged ETF lose money over time even if the stock it tracks ends up right back where it started?",
+        "options": [
+          "It charges a fixed management fee regardless of how the stock performs",
+          "Its leverage resets daily, so a sharp reversal erases gains far faster than they built up",
+          "It must redeem all its shares at the start of every trading day",
+          "Its dividends get automatically reinvested into unrelated assets"
+        ],
+        "explanation": "Because the leverage resets every trading day, a stock that whipsaws up and then down can leave holders with losses even if the stock itself ends up flat."
+      },
+      "he": {
+        "question": "מדוע תעודת סל ממונפת (leveraged ETF) יכולה להפסיד כסף בטווח הזמן, גם אם המניה שעליה היא עוקבת מסתיימת בדיוק באותה נקודה שבה התחילה?",
+        "options": [
+          "היא גובה עמלת ניהול קבועה ללא קשר לתשואת המניה",
+          "המינוף שלה מתאפס מדי יום מסחר, כך שתפנית חדה מוחקת רווחים מהר יותר משנצברו",
+          "עליה לפדות את כל מניותיה בתחילת כל יום מסחר",
+          "הדיבידנדים שלה מושקעים מחדש באופן אוטומטי בנכסים לא קשורים"
+        ],
+        "explanation": "מכיוון שהמינוף מתאפס בכל יום מסחר, מניה שעולה בחדות ואז צונחת יכולה להשאיר את בעלי התעודה בהפסד גם אם המניה עצמה מסתיימת ללא שינוי."
+      }
+    }
+  ]
+}

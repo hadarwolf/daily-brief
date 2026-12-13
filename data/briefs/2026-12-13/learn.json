@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-13",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-13T03:48:42+00:00",
+  "stories": [
+    {
+      "id": "word-headwinds",
+      "kind": "word",
+      "en": {
+        "headline": "Headwinds (רוחות נגד)",
+        "scroll": "Headwinds are forces working against a company's growth or profits — the opposite of tailwinds.",
+        "coffee": "Headwinds are the external forces working against a company — rising costs, a strong dollar, soft consumer demand, new regulation — the opposite of tailwinds, which push growth along. The image comes from aviation: a headwind blows against a plane, forcing it to burn more fuel to cover the same ground. Example: \"The airline cited fuel-price headwinds as the main reason its margins narrowed this quarter.\"",
+        "deep": "Use \"headwinds\" when describing forces outside a company's control that make growth or profitability harder — currency swings, input costs, regulation, weak demand, competition. Don't use it for a company's own mistakes; a botched product launch isn't a headwind, it's a self-inflicted problem. The common confusion is mixing it up with \"tailwinds,\" the favorable version: a tailwind is something helping you along, like a growing market. A sector can face \"headwinds\" in one market and enjoy \"tailwinds\" in another at the same time. More examples: \"Rising interest rates are a headwind for highly leveraged companies.\" \"Despite macro headwinds, the company still grew revenue 12%.\" \"Analysts expect currency headwinds to ease once the dollar weakens.\" In Hebrew, the term is רוחות נגד — literally \"opposing winds,\" the mirror image of רוחות גב (tailwinds, literally \"back winds\")."
+      },
+      "he": {
+        "headline": "רוחות נגד (Headwinds)",
+        "scroll": "רוחות נגד הם כוחות חוץ שפועלים נגד הצמיחה או הרווחיות של חברה — ההפך מרוחות גב.",
+        "coffee": "רוחות נגד (headwinds) הם הכוחות החיצוניים שפועלים נגד חברה — עלייה בעלויות, דולר חזק, ביקוש חלש של צרכנים, רגולציה חדשה — ההפך מרוחות גב (tailwinds), שמניעות את הצמיחה קדימה. הדימוי מגיע מעולם התעופה: רוח נגד נושבת נגד מטוס ומכריחה אותו לשרוף יותר דלק כדי לעבור את אותו מרחק. לדוגמה באנגלית: \"The airline cited fuel-price headwinds as the main reason its margins narrowed this quarter.\"",
+        "deep": "משתמשים במונח \"רוחות נגד\" כשמתארים כוחות שמחוץ לשליטת החברה שמקשים על הצמיחה או הרווחיות – תנודות מטבע, עליית עלויות תשומות, רגולציה, ביקוש חלש, תחרות. לא משתמשים בו לטעויות של החברה עצמה; השקה כושלת של מוצר היא לא \"רוח נגד\", היא בעיה שהחברה יצרה לעצמה. הבלבול הנפוץ הוא עם \"רוחות גב\" (tailwinds), הגרסה החיובית: רוח גב היא דבר שמסייע לחברה, כמו שוק שצומח. מגזר שלם יכול לחוות \"רוחות נגד\" בשוק אחד ו\"רוחות גב\" בשוק אחר בו-זמנית. עוד דוגמאות: \"Rising interest rates are a headwind for highly leveraged companies.\" \"Despite macro headwinds, the company still grew revenue 12%.\" \"Analysts expect currency headwinds to ease once the dollar weakens.\" המונח העברי: רוחות נגד, ובמקביל רוחות גב (tailwinds)."
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "headwinds"
+      ],
+      "sources": []
+    },
+    {
+      "id": "phrase-keep-the-lights-on",
+      "kind": "word",
+      "en": {
+        "headline": "Keep the lights on (לשמור על האורות דלוקים)",
+        "scroll": "To \"keep the lights on\" means funding the bare minimum needed to keep a business or project operating, nothing more.",
+        "coffee": "\"Keep the lights on\" describes spending just enough to maintain basic operations — payroll, servers, rent — without funding growth, new projects or strategic bets. It signals survival mode, not ambition. Example: \"After the funding round fell through, the startup laid off half the team just to keep the lights on.\"",
+        "deep": "The phrase is used almost always in a slightly resigned or critical tone — it implies a company has stopped trying to grow and is simply trying to survive. A board might ask, \"Is this budget for growth, or just to keep the lights on?\" to force a conscious choice between ambition and bare survival. It's commonly confused with \"maintenance mode,\" which is similar but refers more narrowly to a product or system (not funding growth or new features, just fixing bugs) rather than a whole company's finances. More examples: \"The division isn't growing, it's barely keeping the lights on.\" \"We cut marketing entirely — this quarter's budget is pure keep-the-lights-on spending.\" \"Investors won't fund a company that's only keeping the lights on; they want a growth story.\" In Hebrew: לשמור על האורות דלוקים — תחזוקה בסיסית בלבד, בלי צמיחה."
+      },
+      "he": {
+        "headline": "לשמור על האורות דלוקים (Keep the lights on)",
+        "scroll": "\"לשמור על האורות דלוקים\" פירושו לממן רק את המינימום הנדרש להפעלת עסק או פרויקט, ולא יותר מכך.",
+        "coffee": "הביטוי \"keep the lights on\" מתאר הוצאה שמספיקה בדיוק לתחזוקת הפעילות הבסיסית – שכר, שרתים, שכר דירה – בלי מימון צמיחה, פרויקטים חדשים או מהלכים אסטרטגיים. הוא מסמן מצב של שרידה, לא של שאיפה. לדוגמה באנגלית: \"After the funding round fell through, the startup laid off half the team just to keep the lights on.\"",
+        "deep": "הביטוי נאמר כמעט תמיד בטון מעט מוותר או ביקורתי – הוא מרמז שחברה הפסיקה לנסות לצמוח ופשוט מנסה לשרוד. דירקטוריון עשוי לשאול, \"התקציב הזה בשביל צמיחה, או רק לשמור על האורות דלוקים?\" כדי להכריח בחירה מודעת בין שאיפה לשרידה גרידא. יש לזה בלבול נפוץ עם \"maintenance mode\" (מצב תחזוקה), שדומה אך מתייחס בצורה ממוקדת יותר למוצר או מערכת (לא מימון צמיחה או פיצ'רים חדשים, רק תיקון תקלות) ולא לכל הכספים של החברה. עוד דוגמאות: \"The division isn't growing, it's barely keeping the lights on.\" \"We cut marketing entirely — this quarter's budget is pure keep-the-lights-on spending.\" \"Investors won't fund a company that's only keeping the lights on; they want a growth story.\" בעברית: לשמור על האורות דלוקים – תחזוקה בסיסית בלבד, בלי צמיחה."
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "phrase"
+      ],
+      "sources": []
+    },
+    {
+      "id": "idiom-lipstick-on-a-pig",
+      "kind": "word",
+      "en": {
+        "headline": "Lipstick on a pig (ליפסטיק על חזיר)",
+        "scroll": "\"Putting lipstick on a pig\" means dressing up a fundamentally bad product, deal or business with cosmetic fixes that don't change the underlying problem.",
+        "coffee": "The idiom describes superficial improvements meant to make something unattractive look better, without fixing what's actually wrong. In business, it's often used cynically about a struggling company rebranding, a weak quarter dressed up with favorable framing, or a bad acquisition target given a new coat of marketing paint. Example: \"Renaming the failing product line and redesigning the logo is just lipstick on a pig if the core technology still doesn't work.\"",
+        "deep": "The phrase works because everyone immediately understands the image: no matter how much lipstick you apply, the animal underneath hasn't changed. It's typically used by a skeptic — an analyst, a journalist, a rival — pointing out that a company's PR or packaging effort doesn't address its real weakness. It is distinct from \"spin,\" which is broader and refers to any favorable framing of information, true or not; lipstick on a pig specifically implies the underlying thing is bad and the dressing-up is cosmetic only. More examples: \"Investors weren't fooled — they could see it was lipstick on a pig.\" \"The turnaround plan reads well, but without new revenue it's lipstick on a pig.\" \"Hiring a star CEO won't fix a broken business model; that's lipstick on a pig.\" In Hebrew: ליפסטיק על חזיר — שיפור קוסמטי שאינו פותר בעיה מהותית."
+      },
+      "he": {
+        "headline": "ליפסטיק על חזיר (Lipstick on a pig)",
+        "scroll": "\"לשים ליפסטיק על חזיר\" פירושו לקשט מוצר, עסקה או עסק פגומים מהותית בתיקונים קוסמטיים שלא פותרים את הבעיה האמיתית.",
+        "coffee": "הניב מתאר שיפורים שטחיים שנועדו לגרום לדבר לא אטרקטיבי להיראות טוב יותר, מבלי לתקן את מה שבאמת שבור. בעולם העסקים משתמשים בו בציניות על מיתוג מחדש של חברה מתקשה, רבעון חלש שמוצג באור חיובי, או מטרת רכישה גרועה שמקבלת שכבת שיווק חדשה. לדוגמה באנגלית: \"Renaming the failing product line and redesigning the logo is just lipstick on a pig if the core technology still doesn't work.\"",
+        "deep": "הביטוי עובד כי כולם מבינים מיד את התמונה: כמה שתשימו ליפסטיק, החיה שמתחת לא השתנתה. משתמשים בו בדרך כלל ספקן – אנליסט, עיתונאי, מתחרה – שמצביע על כך שמאמץ היחסי-ציבור או האריזה של חברה לא פותר את החולשה האמיתית שלה. הוא שונה מ\"ספין\" (spin), שהוא רחב יותר ומתייחס לכל מסגור חיובי של מידע, נכון או לא; \"ליפסטיק על חזיר\" מרמז באופן ספציפי שהדבר שמתחת גרוע ושהקישוט הוא קוסמטי בלבד. עוד דוגמאות: \"Investors weren't fooled — they could see it was lipstick on a pig.\" \"The turnaround plan reads well, but without new revenue it's lipstick on a pig.\" \"Hiring a star CEO won't fix a broken business model; that's lipstick on a pig.\" בעברית: ליפסטיק על חזיר – שיפור קוסמטי שאינו פותר בעיה מהותית."
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-price-elasticity",
+      "kind": "concept",
+      "en": {
+        "headline": "Price Elasticity of Demand",
+        "scroll": "Price elasticity of demand measures how much the quantity people buy changes when the price changes — some goods barely react, others collapse.",
+        "coffee": "Price elasticity of demand measures how sensitive buyers are to a price change. If a small price increase causes people to buy a lot less, demand is \"elastic\" — true for luxury goods, specific brands, or anything with easy substitutes. If demand barely moves even when the price rises a lot, it's \"inelastic\" — true for necessities like insulin, gasoline in the short run, or addictive goods. Companies use this constantly to decide whether raising prices will grow revenue or just drive customers away.",
+        "deep": "## The Basic Idea\n\nPrice elasticity of demand asks: if a product's price rises by 1%, by what percentage does the quantity sold fall? Economists express it as a number — elasticity above 1 (in absolute value) means demand is elastic (sensitive to price); below 1 means inelastic (not very sensitive).\n\n## A Worked Example\n\nSay a coffee shop sells 1,000 lattes a week at $5. It raises the price to $5.50 — a 10% increase — and weekly sales drop to 900, a 10% decrease. The elasticity is 10% ÷ 10% = 1: exactly proportional. Now compare a hospital raising the price of a life-saving drug by 10%; if sales barely drop because patients have no alternative, elasticity might be 0.1 — almost totally inelastic. Patients will pay nearly whatever is charged because the alternative (not getting the drug) is far worse than the price increase.\n\n## Why It Matters for Revenue\n\nThe practical payoff is simple: if demand is inelastic, raising prices increases total revenue, because the small drop in volume is outweighed by the higher price per unit. If demand is elastic, raising prices can actually shrink revenue, because the volume collapse outweighs the price gain. This is why airlines charge business travelers (whose employers are paying, and who need to be on a specific flight — inelastic) far more than leisure travelers booking months ahead (who will shop around — elastic).\n\n## Second-Order Effects\n\nElasticity isn't fixed — it changes with context. The same good can be elastic in the long run (people eventually switch to alternatives or change habits) but inelastic in the short run (switching takes time). It also depends on how necessary a good is, how many substitutes exist, and what share of a budget it takes up. A $2 increase in the price of salt barely registers; the same $2 increase on a $10 item is a 20% jump that buyers will notice.\n\n## What to Watch\n\nWhen a company you follow raises prices, ask which kind of good it's selling. A streaming service raising prices on a near-monopoly catalog behaves differently than a budget airline raising fares in a competitive market with easy substitutes."
+      },
+      "he": {
+        "headline": "אלסטיות ביקוש (Price Elasticity of Demand)",
+        "scroll": "אלסטיות ביקוש מודדת כמה הכמות שאנשים קונים משתנה כשהמחיר משתנה – חלק מהמוצרים כמעט לא מגיבים, אחרים קורסים.",
+        "coffee": "אלסטיות ביקוש (price elasticity of demand) מודדת כמה רגישים הקונים לשינוי במחיר. אם עלייה קטנה במחיר גורמת לאנשים לקנות הרבה פחות, הביקוש \"אלסטי\" – כך לגבי מוצרי יוקרה, מותגים מסוימים, או כל דבר עם תחליפים זמינים. אם הביקוש כמעט לא זז גם כשהמחיר עולה משמעותית, הוא \"לא אלסטי\" (inelastic) – כך לגבי מוצרי יסוד כמו אינסולין, בנזין בטווח הקצר, או מוצרים מכורים. חברות משתמשות בזה כל הזמן כדי להחליט אם העלאת מחירים תגדיל הכנסות או רק תבריח לקוחות.",
+        "deep": "## הרעיון הבסיסי\n\nאלסטיות ביקוש שואלת: אם מחיר המוצר עולה ב-1%, באיזה אחוז הכמות הנמכרת יורדת? כלכלנים מבטאים את זה כמספר – אלסטיות מעל 1 (בערך מוחלט) אומרת שהביקוש אלסטי (רגיש למחיר); מתחת ל-1 אומרת שהוא לא אלסטי.\n\n## דוגמה מספרית\n\nנניח שבית קפה מוכר 1,000 קפה-לאטה בשבוע ב-5 דולר. הוא מעלה את המחיר ל-5.50 דולר – עלייה של 10% – והמכירות השבועיות יורדות ל-900, ירידה של 10%. האלסטיות היא 10% חלקי 10% = 1: בדיוק פרופורציונלי. כעת השוו לבית חולים שמעלה את מחיר התרופה מצילת החיים ב-10%; אם המכירות כמעט לא יורדות כי לחולים אין חלופה, האלסטיות עשויה להיות 0.1 – כמעט לא אלסטית בכלל. חולים ישלמו כמעט כל מחיר שיידרש כי החלופה (לא לקבל את התרופה) גרועה בהרבה מהעלייה במחיר.\n\n## למה זה חשוב להכנסות\n\nהמסקנה המעשית פשוטה: אם הביקוש לא אלסטי, העלאת מחירים מגדילה את ההכנסה הכוללת, כי הירידה הקטנה בכמות קטנה בהשוואה למחיר הגבוה יותר ליחידה. אם הביקוש אלסטי, העלאת מחירים יכולה בפועל לכווץ את ההכנסה, כי קריסת הכמות גוברת על הרווח במחיר. זו הסיבה שחברות תעופה גובות מנוסעי עסקים (שהמעסיק שלהם משלם, וצריכים טיסה מסוימת – לא אלסטי) הרבה יותר מנוסעי פנאי שמזמינים חודשים מראש (ומשווים מחירים – אלסטי).\n\n## אפקטים מסדר שני\n\nהאלסטיות אינה קבועה – היא משתנה לפי הקשר. אותו מוצר יכול להיות אלסטי בטווח הארוך (אנשים בסוף עוברים לתחליפים או משנים הרגלים) אך לא אלסטי בטווח הקצר (המעבר דורש זמן). היא תלויה גם בכמה המוצר הכרחי, כמה תחליפים קיימים, ואיזה חלק מהתקציב הוא תופס. עלייה של 2 דולר במחיר המלח כמעט לא מורגשת; אותה עלייה של 2 דולר במוצר שעולה 10 דולר היא קפיצה של 20% שהקונים ישימו לב אליה.\n\n## למה לשים לב\n\nכשחברה שאתם עוקבים אחריה מעלה מחירים, שאלו איזה סוג מוצר היא מוכרת. שירות סטרימינג שמעלה מחיר על קטלוג קרוב-למונופול מתנהג אחרת מחברת תעופה בתקציב נמוך שמעלה מחירי טיסות בשוק תחרותי עם תחליפים זמינים."
+      },
+      "tags": [
+        "economics",
+        "pricing",
+        "concept"
+      ],
+      "sources": []
+    },
+    {
+      "id": "2013-beyonce-surprise-album",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "2013: Beyoncé Releases a Surprise Album With Zero Warning, and the Music Industry Takes Notice",
+        "scroll": "On this day in 2013, Beyoncé released her fifth album with no announcement or promotion, selling 2.3 million copies by year's end and popularizing the surprise-drop strategy.",
+        "coffee": "On December 13, 2013, Beyoncé put out her self-titled fifth studio album on iTunes with no advance single, no marketing campaign and no warning — a release model almost unheard of for an artist of her stature. The album sold 2.3 million copies before the end of the year despite the complete absence of traditional promotion.\n\nThe move mattered because it inverted decades of music-industry logic, which held that big albums needed months of radio singles and press before release day to build demand. Beyoncé's team bet that surprise itself — plus her existing fame — could generate more attention than a conventional rollout, and the sales proved it. Other major artists, including Drake, Rihanna and Kanye West, later used similar \"surprise drop\" tactics, and it became a recognized strategy rather than a one-off stunt.",
+        "deep": "## Background\n\nBy 2013, the standard album release playbook was decades old: announce the record, release a lead single months in advance, build buzz through interviews and performances, then drop the full album on release day. Record labels treated this sequence as close to mandatory for a major pop release.\n\n## The Release\n\nBeyoncé broke that playbook entirely. Her team recorded the album, including 17 accompanying music videos, in secret over more than a year, with collaborators reportedly signing non-disclosure agreements. On the night of December 13, 2013, the self-titled album appeared on iTunes with no prior announcement — fans and media found out only when it was already available to buy. It included a full visual-album component, with a video for every track, released simultaneously.\n\n## Why It Worked\n\nThe surprise itself became the marketing. News of the release spread through social media and press coverage of the stunt rather than paid promotion, and the novelty generated more organic attention than a conventional single-and-press-tour rollout would have. The album sold 828,000 copies in its first three days on iTunes alone — a record for the platform at the time — and reached 2.3 million copies by the end of 2013, all without a single traditional single released beforehand.\n\n## Second-Order Effects\n\nThe strategy only works for an artist whose existing fame guarantees attention without any priming; it would likely flop for an unknown act with no built-in audience. It also shifted leverage within the industry: an artist big enough to pull this off needs the label less for the promotional function labels traditionally provided, since the surprise itself does that job. Several major artists followed with their own surprise or near-surprise releases in subsequent years, turning what began as one artist's gamble into a recognized, if still risky, release strategy.\n\n## What to Watch\n\nSurprise releases have become harder to pull off as leaks and social media make genuine secrecy harder to maintain, and some artists have returned to more conventional rollouts after experimenting with the format — a reminder that a strategy's power often comes from its novelty, which erodes once everyone copies it."
+      },
+      "he": {
+        "headline": "2013: ביונסה משיקה אלבום הפתעה בלי שום אזהרה, ותעשיית המוזיקה שמה לב",
+        "scroll": "בתאריך הזה ב-2013 ביונסה הוציאה את אלבומה החמישי בלי הכרזה או קידום מוקדם, מכרה 2.3 מיליון עותקים עד סוף השנה, והפכה את אסטרטגיית שיגור ההפתעה לפופולרית.",
+        "coffee": "ב-13 בדצמבר 2013 הוציאה ביונסה את אלבום האולפן החמישי שלה, הנקרא על שמה, ב-iTunes בלי סינגל מקדים, בלי קמפיין שיווקי ובלי כל אזהרה – מודל השקה שכמעט ולא נראה לאמנית בדרגתה. האלבום מכר 2.3 מיליון עותקים עד סוף השנה, חרף היעדר מוחלט של קידום מסורתי.\n\nהמהלך היה משמעותי כי הוא הפך על פיו היגיון של עשרות שנים בתעשיית המוזיקה, שקבע שאלבומים גדולים צריכים חודשים של סינגלים ברדיו ותקשורת לפני יום ההשקה כדי לבנות ביקוש. הצוות של ביונסה הימר שההפתעה עצמה – בתוספת התהילה הקיימת שלה – תיצור יותר תשומת לב מהשקה רגילה, והמכירות הוכיחו את זה. אמנים גדולים נוספים, כולל דרייק, ריהאנה וקניה ווסט, אימצו בהמשך טקטיקות \"שיגור הפתעה\" דומות, וזה הפך לאסטרטגיה מוכרת ולא לתעלול חד-פעמי.",
+        "deep": "## רקע\n\nעד 2013, תסריט ההשקה הסטנדרטי לאלבום היה בן עשרות שנים: להכריז על התקליט, להוציא סינגל מוביל חודשים מראש, לבנות התרגשות באמצעות ראיונות והופעות, ואז להשיק את האלבום המלא ביום ההשקה. חברות התקליטים התייחסו לרצף הזה כמעט כהכרחי להשקה גדולה בפופ.\n\n## ההשקה\n\nביונסה שברה את התסריט הזה לחלוטין. הצוות שלה הקליט את האלבום, כולל 17 קליפים נלווים, בסוד במשך יותר משנה, וככל הידוע משתפי הפעולה חתמו על הסכמי סודיות. בליל 13 בדצמבר 2013, האלבום שנקרא על שמה הופיע ב-iTunes בלי כל הכרזה מוקדמת – מעריצים ועיתונאים גילו רק כשהוא היה כבר זמין לרכישה. הוא כלל רכיב מלא של \"אלבום חזותי\", עם קליפ לכל שיר, שהושק בו-זמנית.\n\n## למה זה הצליח\n\nההפתעה עצמה הפכה לשיווק. החדשות על ההשקה התפשטו ברשתות החברתיות ובסיקור התקשורתי של התעלול ולא בקידום ממומן, והחדשנות יצרה יותר תשומת לב אורגנית מהשקה רגילה עם סינגל וסיבוב תקשורת. האלבום מכר 828,000 עותקים בשלושת הימים הראשונים ב-iTunes בלבד – שיא לפלטפורמה באותה עת – והגיע ל-2.3 מיליון עותקים עד סוף 2013, הכל בלי סינגל מסורתי אחד שיצא קודם.\n\n## אפקטים מסדר שני\n\nהאסטרטגיה עובדת רק לאמן שהתהילה הקיימת שלו מבטיחה תשומת לב בלי כל הכנה מוקדמת; היא כנראה תיכשל לאמן לא מוכר בלי קהל קיים. היא גם שינתה את מאזן הכוחות בתעשייה: אמן גדול מספיק כדי לבצע את זה צריך את חברת התקליטים פחות לצורך הקידום שחברות תקליטים נתנו באופן מסורתי, כי ההפתעה עצמה עושה את העבודה הזו. כמה אמנים גדולים הלכו בעקבותיה עם השקות הפתעה או קרובות-להפתעה משל עצמם בשנים שאחרי, והפכו מה שהתחיל כהימור של אמנית אחת לאסטרטגיית השקה מוכרת, גם אם עדיין מסוכנת.\n\n## למה לשים לב\n\nהשקות הפתעה נהיו קשות יותר לביצוע כשדליפות ורשתות חברתיות מקשות על שמירת סודיות אמיתית, וחלק מהאמנים חזרו להשקות מסורתיות יותר אחרי שניסו את הפורמט – תזכורת שהכוח של אסטרטגיה מגיע לעיתים קרובות מהחדשנות שלה, שנשחקת כשכולם מתחילים לחקות אותה."
+      },
+      "tags": [
+        "music-business",
+        "marketing",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "2013: Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+          "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+        }
+      ]
+    }
+  ]
+}

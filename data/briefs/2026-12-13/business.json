@@ -1,0 +1,96 @@
+{
+  "section": "business",
+  "date": "2026-12-13",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-13T03:48:42+00:00",
+  "stories": [
+    {
+      "id": "leveraged-ai-etf-crash",
+      "kind": "analysis",
+      "en": {
+        "headline": "A Leveraged Bet on the AI Chip Boom Blew Up — Now Regulators Are Rewriting the Rules for Risky ETFs",
+        "scroll": "A leveraged ETF riding South Korean chipmaker SK Hynix's AI rally boomed and then crashed, and the fallout is now reshaping rules for the market's riskiest leveraged products.",
+        "coffee": "Few trades captured this year's AI boom and bust as cleanly as a leveraged ETF built around SK Hynix, the South Korean chipmaker that supplies the high-bandwidth memory Nvidia and other AI hardware makers need. The fund rode the chip rally up, then collapsed as the trade reversed — a textbook case of what Bloomberg calls \"the perils of chasing outsize returns,\" and one that is now reshaping the rules for some of the market's riskiest products.\n\nThe mechanics explain why the swing was so violent. A leveraged ETF doesn't just hold a stock — it uses derivatives to multiply its daily move, often 2x or 3x. Because that leverage resets every single day, a stock that whipsaws up and down can leave leveraged-ETF holders with losses even if the underlying stock ends up flat; a sharp reversal after a big rally erases gains far faster than they built up. Betting on SK Hynix through a leveraged wrapper was effectively a doubled-down bet on the AI trade itself.\n\nThat trade is showing cracks elsewhere too. Value stocks are now outperforming high-growth names by the widest margin since 2000 as investors rotate out of the AI trade and into old-economy stalwarts, while a plunge in US bank stocks — often read as an early-warning signal for the broader financial system — has added to the unease.",
+        "deep": "## What Happened\n\nA leveraged exchange-traded fund (ETF) tracking SK Hynix — the South Korean memory-chip maker whose high-bandwidth memory chips are essential inputs for Nvidia's AI accelerators and other AI hardware — became, in Bloomberg's words, the biggest leveraged bet on this year's AI boom. It rode the chip rally to spectacular gains, then came apart just as fast when the trade reversed. The episode is now described as a cautionary tale about chasing outsize returns, and it's prompting changes to the rules governing some of the market's riskiest leveraged products.\n\n## How a Leveraged ETF Works (and Why It's Riskier Than It Looks)\n\nAn ordinary ETF simply holds a basket of assets and tracks their value one-to-one. A leveraged ETF instead uses swaps, futures and other derivatives to deliver a multiple — typically 2x or 3x — of a stock or index's return on any given day.\n\nThe critical word is \"day.\" Leverage in these funds resets daily, which means returns compound day by day rather than over the whole holding period. In a market that trends smoothly in one direction, that compounding can work in the investor's favor. But in a volatile, choppy market — exactly the kind an AI-driven stock like SK Hynix has been living through — the math turns against holders. A stock that rises 10% one day and falls 10% the next is not back where it started; a 2x leveraged version of that stock, reset daily, ends up lower than the stock itself. This effect, sometimes called volatility decay, means leveraged ETFs can lose money even when the underlying asset is roughly flat over time, and it means a sharp reversal after a big run-up destroys value far faster than the climb created it.\n\n## Why SK Hynix Specifically\n\nSK Hynix sits near the center of the AI buildout: it is one of a small number of companies capable of producing the high-bandwidth memory (HBM) that AI accelerator chips need to move data fast enough to train and run large models. That made it one of the most direct, liquid ways for investors to express a bullish view on AI hardware demand — and made a leveraged bet on it a concentrated, amplified bet on the AI trade continuing to run hot. When sentiment on AI spending turned, SK Hynix's stock and the leveraged product tracking it had further to fall, and faster, than a diversified fund would have.\n\n## Second-Order Effects: Regulators and the Broader AI Trade\n\nThe blowup is already reshaping how leveraged and other high-risk ETF products are governed — regulators and exchanges are revisiting disclosure and risk rules for products built on this kind of daily-reset leverage, particularly when they concentrate exposure in a single volatile stock rather than a diversified index.\n\nIt also fits into a wider pattern of the AI trade cooling. Value stocks — shares of established, often lower-growth companies that trade cheaply relative to their earnings — are now outperforming high-growth names (companies, often in tech, priced for rapid future growth) by the widest margin since 2000, as investors rotate out of AI-linked growth bets and into old-economy stalwarts. At the same time, US bank stocks have been plunging, a move markets watchers take seriously because banks sit at the intersection of consumers, businesses and the Washington policy apparatus; when their stocks fall hard, it has historically been an early warning sign for the broader economy. None of this means the AI investment cycle is over, but it suggests the easy, one-directional version of the AI trade — in which nearly anything touching chips or AI infrastructure went up — is giving way to a more selective, more volatile one.\n\n## What to Watch\n\nWatch for: (1) how regulators and exchanges change the rules for leveraged and single-stock ETF products in the coming weeks; (2) whether the value-over-growth rotation extends into the new year or proves temporary; and (3) whether bank-stock weakness is a one-off wobble or the start of something that spreads into broader financial conditions and, from there, back into the AI infrastructure spending that has been propping up chipmakers like SK Hynix."
+      },
+      "he": {
+        "headline": "תעודת סל ממונפת שרכבה על בועת שבבי ה-AI התפוצצה — והרגולטורים כותבים מחדש את הכללים למוצרים מסוכנים",
+        "scroll": "תעודת סל ממונפת (leveraged ETF) שעקבה אחרי יצרנית השבבים הדרום קוריאנית SK Hynix טסה ואז קרסה, והרגולטורים כעת מחמירים את הכללים למוצרי המינוף המסוכנים בשוק.",
+        "coffee": "מעט עסקאות תיארו את העלייה והקריסה של שוק ה-AI השנה כמו תעודת סל ממונפת (leveraged ETF) שנבנתה על יצרנית השבבים הדרום קוריאנית SK Hynix, שמייצרת את שבבי הזיכרון ברוחב פס גבוה שמזינים את מאיצי ה-AI של אנבידיה ויצרניות אחרות. הקרן טסה עם עליית שבבי ה-AI, ואז קרסה כשהמגמה התהפכה - מקרה קלאסי של מה שבלומברג מכנה \"הסכנות שבמרדף אחר תשואות חריגות\", ומקרה שכבר מוביל לשינוי כללים למוצרי המינוף המסוכנים ביותר בשוק.\n\nהמכניקה מסבירה למה התנודה הייתה כך אלימה. תעודת סל ממונפת לא רק מחזיקה מניה - היא משתמשת בנגזרים כדי להכפיל את התנועה היומית שלה, בדרך כלל פי 2 או פי 3. מכיוון שהמינוף הזה מתאפס מדי יום, מניה שמטלטלת מעלה ומטה יכולה להשאיר את מחזיקי התעודה בהפסד גם אם המניה הבסיסית מסתיימת בערך שווה לנקודת ההתחלה; היפוך חד אחרי עלייה גדולה מוחק רווחים הרבה יותר מהר משנבנו. השקעה ב-SK Hynix דרך מעטפת ממונפת הייתה בפועל הכפלה של ההתערבות על מגמת ה-AI עצמה.\n\nהמגמה הזו מראה סדקים גם במקומות אחרים. מניות ערך (value stocks) מניבות כעת תשואת יתר על חברות צמיחה גבוהה (high-growth) בפער הגדול ביותר מאז 2000, כשמשקיעים עוברים ממגמת ה-AI לחברות \"כלכלה ישנה\" מבוססות, ובמקביל נפילה במניות הבנקים האמריקאיים - שנחשבת לעיתים לאיתות התרעה מוקדם למערכת הפיננסית הרחבה - מוסיפה לחשש.",
+        "deep": "## מה קרה\n\nתעודת סל ממונפת (leveraged ETF) שעקבה אחרי SK Hynix - יצרנית שבבי הזיכרון הדרום קוריאנית, שבבי הזיכרון ברוחב פס גבוה (HBM) שלה הם מרכיב חיוני במאיצי ה-AI של אנבידיה וחברות חומרה אחרות - הפכה, לפי בלומברג, להתערבות הממונפת הגדולה ביותר על בועת ה-AI השנה. היא טסה עם עליית שבבי ה-AI לרווחים דרמטיים, ואז קרסה באותה מהירות כשהמגמה התהפכה. האירוע מתואר כעת כאזהרה על הסכנות שבמרדף אחר תשואות חריגות, והוא כבר מוביל לשינויים בכללים שחולשים על חלק ממוצרי המינוף המסוכנים בשוק.\n\n## איך עובדת תעודת סל ממונפת, ולמה היא מסוכנת יותר ממה שנראה\n\nתעודת סל רגילה פשוט מחזיקה סל נכסים ועוקבת אחרי שווים אחד לאחד. תעודת סל ממונפת, לעומת זאת, משתמשת בסוופים, חוזים עתידיים ונגזרים אחרים כדי לייצר מכפלה - בדרך כלל פי 2 או פי 3 - של התשואה היומית של מניה או מדד.\n\nהמילה הקריטית היא \"יומית\". המינוף בקרנות האלה מתאפס מדי יום, כך שהתשואות מצטברות (compound) יום אחר יום ולא על פני כל תקופת ההשקעה. בשוק שנוטה בעקביות לכיוון אחד, הצטברות הזו יכולה לעבוד לטובת המשקיע. אבל בשוק תנודתי ומטולטל - בדיוק כזה שמניה מונעת-AI כמו SK Hynix חוותה - המתמטיקה מתהפכת נגד המחזיקים. מניה שעולה 10% ביום אחד ונופלת 10% ביום שלמחרת לא חוזרת לנקודת ההתחלה; גרסה ממונפת פי 2 של אותה מניה, עם איפוס יומי, מסתיימת נמוך יותר מהמניה עצמה. האפקט הזה, המכונה לעיתים \"התפוגגות תנודתיות\" (volatility decay), גורם לתעודות ממונפות להפסיד כסף גם כשהנכס הבסיסי שלהן נייח בקירוב לאורך זמן, והוא גם הסיבה שהיפוך חד אחרי עלייה גדולה מוחק ערך הרבה יותר מהר מכפי שהעלייה יצרה אותו.\n\n## למה דווקא SK Hynix\n\nSK Hynix נמצאת במרכז בניית תשתיות ה-AI: היא אחת מכמה חברות בודדות שמייצרות שבבי זיכרון ברוחב פס גבוה (HBM) שמאיצי AI צריכים כדי להעביר מידע מהר מספיק לאימון והרצה של מודלים גדולים. זה הפך אותה לאחת הדרכים הישירות והנזילות ביותר להימור על ביקוש לחומרת AI - והפך הימור ממונף עליה להימור מרוכז ומוגבר על המשך הרתיחה של מגמת ה-AI. כשהסנטימנט על השקעות ה-AI התהפך, המניה והתעודה הממונפת שעקבה אחריה היו עם מרחק נפילה גדול ומהיר יותר ממה שקרן מגוונת הייתה חווה.\n\n## אפקטים מסדר שני: רגולטורים ומגמת ה-AI הרחבה\n\nההתפוצצות כבר משנה את הרגולציה על תעודות ממונפות ומוצרי ETF מסוכנים אחרים - רגולטורים ובורסות בוחנים מחדש כללי גילוי וסיכון למוצרים מסוג זה שמבוססים על מינוף עם איפוס יומי, בייחוד כשהם מרכזים חשיפה למניה בודדת ותנודתית במקום למדד מגוון.\n\nזה גם מתלכד עם מגמה רחבה יותר של היתקררות מגמת ה-AI. מניות ערך (value stocks) - מניות של חברות מבוססות, לרוב עם צמיחה נמוכה יותר, שנסחרות במחיר נמוך יחסית לרווחיהן - מניבות כעת תשואת יתר על מניות צמיחה גבוהה (high-growth, בעיקר בטכנולוגיה, שתומחרו לפי צמיחה עתידית מהירה) בפער הגדול ביותר מאז שנת 2000, כשמשקיעים עוברים מהימורי צמיחה מבוססי-AI לחברות \"כלכלה ישנה\" מבוססות. במקביל, מניות הבנקים האמריקאיים נפלו בחדות - תנועה שנחשבת לרבים בשוק משמעותית, כיוון שבנקים נמצאים בצומת שבין הצרכנים, העסקים ומנגנון המדיניות בוושינגטון; כשהמניות שלהם נופלות בחדות, זה היה היסטורית איתות התרעה מוקדם למצב הכלכלה הרחבה. כל זה לא אומר שמחזור ההשקעות ב-AI הסתיים, אבל זה מצביע על כך שהגרסה הקלה וחד-כיוונית של מגמת ה-AI - שבה כל דבר שנגע בשבבים או בתשתיות AI עלה - מתחילה לפנות מקום לגרסה סלקטיבית ותנודתית יותר.\n\n## מה לעקוב אחריו\n\nשווה לעקוב אחרי: (1) איך רגולטורים ובורסות ישנו את הכללים לתעודות סל ממונפות ולתעודות על מניה בודדת בשבועות הקרובים; (2) האם מגמת העדפת מניות הערך על חברות הצמיחה תימשך לשנה החדשה או תתגלה כזמנית; וכן (3) האם החולשה במניות הבנקים היא תנודה חד-פעמית או תחילתה של מגמה שתתפשט לתנאים פיננסיים רחבים יותר, ומשם תחזור ותפגע בהשקעות בתשתיות ה-AI שתמכו עד כה ביצרניות שבבים כמו SK Hynix."
+      },
+      "tags": [
+        "etf",
+        "ai-trade",
+        "leveraged-funds",
+        "markets"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+          "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Alarm Bells are Ringing in the AI Ecosystem",
+          "url": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4149.3901,
+      "prev_close": 4113.9302,
+      "change_pct": 0.86,
+      "as_of": "2026-12-11"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7066.1699,
+      "prev_close": 7046.5698,
+      "change_pct": 0.28,
+      "as_of": "2026-12-11"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3043,
+      "prev_close": 3.2728,
+      "change_pct": 0.96,
+      "as_of": "2026-12-11"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 84.77,
+      "prev_close": 90.18,
+      "change_pct": -6.0,
+      "as_of": "2026-12-11"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 48079.25,
+      "prev_close": 46930.4453,
+      "change_pct": 2.45,
+      "as_of": "2026-12-13"
+    }
+  }
+}
