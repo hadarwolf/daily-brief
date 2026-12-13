@@ -172,91 +172,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Apple's password reset is offline with error 503",
      "published": "2026-12-13T12:37:27+00:00",
-     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 164 # Comments: 78"
+     "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 195 # Comments: 98"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Disappearing White Christmas",
      "published": "2026-12-13T10:33:27+00:00",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 206 # Comments: 110"
+     "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 226 # Comments: 119"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Memory safe C and C++, checked at compile time",
      "published": "2026-12-13T05:21:47+00:00",
-     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 274 # Comments: 170"
+     "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 279 # Comments: 182"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
      "published": "2026-12-13T04:34:55+00:00",
-     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 158 # Comments: 23"
+     "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 160 # Comments: 23"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Ask HN: What are you optimistic about?",
      "published": "2026-12-13T04:16:47+00:00",
-     "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 382 # Comments: 769"
+     "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 404 # Comments: 812"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Installing PWA just became way easier",
      "published": "2026-12-13T00:21:40+00:00",
-     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 256 # Comments: 128"
+     "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 262 # Comments: 133"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "The extended Riemann hypothesis",
      "published": "2026-12-12T22:48:46+00:00",
-     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 437 # Comments: 236"
+     "summary": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 439 # Comments: 246"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "I found re-used images in Alzheimer's papers",
      "published": "2026-12-12T21:44:48+00:00",
-     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 629 # Comments: 279"
+     "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 637 # Comments: 288"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Cat Petting Simulator",
      "published": "2026-12-12T20:19:27+00:00",
-     "summary": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 408 # Comments: 131"
+     "summary": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 416 # Comments: 132"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "The abc conjecture [pdf]",
      "published": "2026-12-12T18:11:14+00:00",
-     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 590 # Comments: 556"
+     "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 594 # Comments: 558"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
      "published": "2026-12-12T17:42:47+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 378 # Comments: 115"
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 382 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Critical security update in Home Assistant 2026.12.2",
      "published": "2026-12-12T17:04:55+00:00",
-     "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 256 # Comments: 168"
+     "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 260 # Comments: 170"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
      "published": "2026-12-12T17:02:50+00:00",
-     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 370 # Comments: 77"
+     "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 374 # Comments: 77"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
      "published": "2026-12-12T01:44:48+00:00",
-     "summary": "Article URL: https://www.bbc.co.uk/news/articles/cw62p1pevy79o Comments URL: https://news.ycombinator.com/item?id=50861722 Points: 263 # Comments: 61"
+     "summary": "Article URL: https://www.bbc.co.uk/news/articles/cw62p1pevy79o Comments URL: https://news.ycombinator.com/item?id=50861722 Points: 266 # Comments: 64"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "How Diplomats See the World",
      "published": "2026-12-12T01:09:04+00:00",
-     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 824 # Comments: 195"
+     "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 828 # Comments: 197"
     }
    ]
   },
