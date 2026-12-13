@@ -24,117 +24,117 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#1",
+     "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+     "published": "2026-12-13T16:00:00+00:00",
+     "summary": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
      "published": "2026-12-13T15:54:55+00:00",
      "summary": "Politico reporter and New York Playbook co-author Madison Fernandez tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how New York City Mayor Zohran Mamdani and Governor Kathy Hochul differ in their proposals to raise taxes on wealthy residents. Fernandez discusses how the plans would fund affordable housing, public transportation and universal child care, as well as potential business "
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
      "published": "2026-12-13T15:40:17+00:00",
      "summary": "Bloomberg News reporters Eric Martin and Alex Vásquez join Bloomberg This Weekend host Christina Ruffini in Miami to discuss Vice President JD Vance’s remarks on globalization, diminishing expectations for US trade deals with Mexico and Canada and shifting global economic alliances ahead of the G20 summit. They also examine the Trump administration’s strategy toward Venezuela and Cuba, including u"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
      "published": "2026-12-13T15:00:00+00:00",
      "summary": "The tension between fear of missing out on the latest AI developments and concern about profitability is set to persist into 2027, keeping broader equity markets relatively calm even as individual stocks swing wildly."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
      "published": "2026-12-13T14:05:23+00:00",
      "summary": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten US-China relations ahead of the G20 summit. Burns also discusses prospects for extending the trade truce, the risk of Chinese retaliation and what he sees as a need for stronger US lea"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Israel’s New Government Faces Netanyahu Protests",
      "published": "2026-12-13T13:34:01+00:00",
      "summary": "Bloomberg News Middle East correspondent Dan Williams tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how former Israeli Prime Minister Benjamin Netanyahu is mobilizing opposition to Gadi Eisenkot’s new government following protests in Tel Aviv. Williams examines the challenges facing Eisenkot’s coalition, Israel’s political divisions and the new prime minister’s prospects for buildin"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
      "published": "2026-12-13T13:23:25+00:00",
      "summary": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and consumers remain resilient. Meyer also discusses the likelihood of another Federal Reserve interest rate hike, AI’s expanding role in economic growth and the cybersecurity risks accompanying"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "San Francisco Rents Surge 22% Amid AI Boom",
      "published": "2026-12-13T13:22:03+00:00",
      "summary": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents rise 22% from a year earlier. Holder discusses how tenants are navigating steep rent increases, landlord buyouts and rising housing costs across the Bay Area. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "G20 Summit Faces Low Expectations for Progress",
      "published": "2026-12-13T13:06:38+00:00",
      "summary": "Dan Tannebaum, Partner at Oliver Wyman and Senior Fellow at the Atlantic Council, joins Bloomberg This Weekend host Christina Ruffini to discuss expectations for the G20 summit and how proposed US chip export restrictions could complicate President Donald Trump’s relationship with Chinese President Xi Jinping. The conversation also examines the potential for Chinese retaliation, persistent instabi"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
      "published": "2026-12-13T13:00:00+00:00",
      "summary": "Emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year, and some of Wall Street’s biggest banks forecast double-digit returns from the local-currency segment in 2027."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
      "published": "2026-12-13T12:15:00+00:00",
      "summary": "The world’s largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as the strategy proves resilient to the broader market turmoil triggered by anxiety over investments in artificial intelligence."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
      "published": "2026-12-13T09:38:39+00:00",
      "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
      "published": "2026-12-13T08:00:00+00:00",
      "summary": "On the trading floor Monday morning, Bo Palmgren stared at numbers that didn’t seem right: Wind and solar generation was diverging sharply from forecasts."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
      "published": "2026-12-13T05:46:45+00:00",
      "summary": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
      "published": "2026-12-13T02:46:00+00:00",
      "summary": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
      "published": "2026-12-13T02:00:00+00:00",
      "summary": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
      "published": "2026-12-13T01:30:07+00:00",
      "summary": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
      "published": "2026-12-13T00:00:00+00:00",
      "summary": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now reshaping the rules for some of the market’s riskiest products."
     },
     {
-     "ref": "bloomberg_markets#18",
+     "ref": "bloomberg_markets#19",
      "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
      "published": "2026-12-12T20:45:47+00:00",
      "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
-     "published": "2026-12-12T20:00:00+00:00",
-     "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others."
     }
    ]
   },
@@ -210,151 +210,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "יום טוב סמיה מועמד לתפקיד מנכ\"ל משרד הביטחון",
+     "published": "2026-12-13T16:24:18+00:00",
+     "summary": "סמיה היה אלוף פיקוד הדרום בסוף שנות ה-90, ושימש יו\"ר חברת האנרגיה הסולארית אפולו פאוור ■ שרון שלום, מקורבו של ליברמן, קיבל הצעה להתמודד לתפקיד וסירב"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "לחבק את החרדים — או לחשוף את הבלוף: המשימה המורכבת של אליעזר שקדי",
+     "published": "2026-12-13T16:02:30+00:00",
+     "summary": "הוועדה שבראשה יעמוד מפקד חיל האוויר לשעבר תצטרך להכריע בשאלה מיהו לומד תורה ■ רבים חוששים שההסדר המתגבש יהפוך את הישיבות לערי מקלט — אבל הוא יכול להבהיר על מה החרדים באמת רוצים להגן"
+    },
+    {
+     "ref": "themarker#2",
      "title": "רשות התחרות אישרה את עסקת אלטשולר־ווישור",
      "published": "2026-12-13T14:38:26+00:00",
      "summary": "במסגרת העסקה תרכוש ווישור 45% ממניות אלטשולר תמורת כ–820 מיליון שקל ■ מנכ\"ל אלטשולר יאיר לוינשטיין יעלה להחזקה של 25% בחברה בהשקעה של 180 מיליון שקל נוספים ■ העסקה ממתינה לאישור רשות שוק ההון"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#3",
      "title": "מעולם לא היה טוב יותר? שיא בתחזית גיוסי כ\"א במשק ברבעון ראשון 2027",
      "published": "2026-12-13T13:24:15+00:00"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#4",
      "title": "שש השאלות שצריך לשאול לפני שצה\"ל רץ לרכוש מיליון רחפני נפץ ב–2 מיליארד שקל",
      "published": "2026-12-13T12:08:12+00:00",
      "summary": "רכש בהיקפים כאלה יבוא על חשבון הצטיידות אחרת — מטוסים, חיל טילים או מערכות הגנה נגד רחפני תקיפה של האויב ■ צה\"ל חייב להבין שהוא לא יכול להמשיך במדיניות שלפיה הוא רוצה לרכוש \"הכי טוב — מהכל\" ■ ומהיכן הגיע המספר מיליון רחפנים?"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#5",
      "title": "שרת האוצר אבישר בן חורין: \"יוצאים לדרך מנותקת מחזון ספרטה: מכלכלת מעקפי ביטקוין - לצומת בינלאומי\"",
      "published": "2026-12-13T11:50:22+00:00",
      "summary": "בטקס כניסתה לתפקיד אמרה עוד אבישר בן חורין כי \"אנחנו צריכים לקדם רפורמות מבניות שיאפשרו לישראל להיות המקום הטוב ביותר בעולם לגדל את ילדינו\""
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#6",
      "title": "נכס פיזי וחסין להאקרים: בהלת ההצפנה הזניקה את הביקוש למטילי זהב",
      "published": "2026-12-13T11:17:17+00:00",
      "summary": "החשש הגובר משדרוג מתקפות סייבר בעזרת בינה מלאכותית מאיים על נכסים דיגיטליים - ממניות ואג\"ח ועד לביטקוין ■ ברחבי העולם גובר הביקוש למטילי זהב שאפשר להחזיק בידיים"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#7",
      "title": "כוכבים בחשיכה: המניות הלוהטות — ועוד שלושה דברים שלמדנו בשבוע הראשון למסחר הלילי",
      "published": "2026-12-13T10:54:23+00:00",
      "summary": "מי הסוחרים הפעילים ביותר בלילות ומה הם קונים ומוכרים, מי המשקיעים שנשארו מחוץ למשחק ולמה הם מחכים — ומי איבד רבע מנתח השוק שלו בלילה אחד?"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#8",
      "title": "איליה כץ צפוי להתמנות למנכ\"ל משרד האנרגיה",
      "published": "2026-12-13T10:48:06+00:00",
      "summary": "בתפקידו האחרון כיהן כץ כסגן הממונה על התקציבים במשרד האוצר, שם היה אחראי על תחום התשתיות ■ את התפקיד עזב במרץ 2025 לאחר העברת התקציב"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#9",
      "title": "סינדרלה מהמפרץ: כך נהפכה נווה דוד משכונת עולים מרופטת למרכז של התחדשות עירונית",
      "published": "2026-12-13T10:25:31+00:00",
      "summary": "אחרי שנים שבהן נחשבה לאחת השכונות המוזנחות בחיפה, מבססת נווה דוד מעמד של מוקד התחדשות עירונית גדול במיוחד. 1,960 דירות ישנות צפויות להתחלף ביותר מ–8,400 דירות חדשות, שמחיריהן כבר חצו את רף ה–2 מיליון שקל. אלא שמאחורי המגדלים מסתתר סיפור של קהילה ותיקה שמתפזרת, מסחר שכונתי שנעלם ותושבים מבוגרים שתוהים אם יזכו ליהנות מהשינוי"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#10",
      "title": "הטייקון אלחנדרו בטנקור סייע לארה\"ב להפיל את מדורו — וזכה בתמורה בעסקת נפט ענקית",
      "published": "2026-12-13T10:06:59+00:00",
      "summary": "בטנקור, מיליארדר שצבר את הונו בעבודה עם ממשלת ונצואלה ואז פנה נגדה, העניק לארה\"ב גישה לאוצרות המדינה במסגרת עסקה חדשה"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#11",
      "title": "מלחמה גרעינית: האם ההחלטה על תעריף הפריקה בנמלים תביא להתייקרות הבשר, החלב והביצים?",
      "published": "2026-12-13T09:57:39+00:00",
      "summary": "ועדת המחירים של משרדי האוצר והתחבורה מבקשת לקבוע תעריף ארצי אחיד לפריקת תבואות בנמלים — כדי להוריד את יוקר המחיה ■ יבואני התבואות זועמים וטוענים ששינוי התעריפים יעלה לציבור 15 מיליון שקל בשנה ■ נמל אשדוד מזהיר מפגיעה בהכנסותיו"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#12",
      "title": "גיוס החרדים הוא לא ההבטחה היחידה שאיזנקוט הפר לציבור החילוני",
      "published": "2026-12-13T09:50:37+00:00",
      "summary": "ההבטחה להפעיל תחבורה ציבורית בשבת הייתה משותפת לכל מפלגות גוש השינוי, אך ההסכמים הקואליציוניים מונעים את מימושה ■ האם שרת התחבורה הנכנסת קרן טרנר תבצע לפחות צעדים מדודים לחידוש פעילותם של קווי שבת שבוטלו בתקופת רגב?"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#13",
      "title": "שאול מרידור מינה את קרן לוי לתפקיד מנכ\"לית משרד הכלכלה",
      "published": "2026-12-13T09:29:46+00:00",
      "summary": "לוי היא מנהלת בכירה בתחומי הטכנולוגיה והפיננסים, שכיהנה בתפקידי ניהול בכירים בחברות Payoneer, MAX וחברת הסייבר סאיוטה"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#14",
      "title": "המתנה של אלי כהן לשרה הנכנסת: עלייה של כ-6% בתעריף המים",
      "published": "2026-12-13T08:54:50+00:00",
      "summary": "זו עלייה גבוהה מההצעה המקורית של מועצת רשות המים להעלות את התעריף ב-2.3% בלבד ■ התעריף לכמות המוכרת (התעריף הנמוך) יהיה 9 שקלים למ\"ק במקום 8.51 שקלים ■ \"כהן מנע עליית תעריף הכרחית, וזה התהפך לו על הראש דקה לפני שעזב\", אמר גורם במשק המים"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#15",
      "title": "רשות התחרות רוצה למנוע את חסימת עוזר ה–AI הפופולרי אינסטיקנט בוואטסאפ בישראל",
      "published": "2026-12-13T08:35:50+00:00",
      "summary": "בימים האחרונים משתמשים קיבלו הודעה שפעילותו של אינסטיקנט בוואטסאפ צפויה להיפסק ביום שני ■ הממונה על התחרות הגישה בקשה דחופה לבית הדין לתחרות בנושא ■ הביקורת כלפי מטא מתייחסת לכך שהיא מנצלת את מעמדה הדומיננטי בשוק אפליקציות המסרים המיידיים כדי לדחוק מתחרים משוק סוכני ה-AI"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#16",
      "title": "מה מפתיע מנכ\"לים זרים כשהם עושים עסקים בסין?",
      "published": "2026-12-13T08:10:12+00:00",
      "summary": "עבור חלקם, ההלם הגדול ביותר הוא לנוכח הנורמות התרבותיות אולם מה שבולט עבורם יותר מכל הוא הקצב המסחרר של החדשנות והביצוע בסין. \"הקצב שם הוא אקספוננציאלי\". אלה התשובות של מנהלי התאגידים הגדולים בעולם"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#17",
      "title": "ה-AI שלחה למשקיעים מייל שגרם למניה לזנק. בסוף זה עלה להם לא מעט כסף",
      "published": "2026-12-13T06:36:34+00:00",
      "summary": "המהפכה שבזק צפויה לעבור, ההפתעה של הדרגים המקצועיים מהסיכום על תקציב הביטחון העצום, התנודתיות שמציג מדד S&P 500 לאחרונה — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#18",
      "title": "אנתרופיק וארבע חברות נוספות ייכנסו למדד נאסד\"ק 100; קורוויב תצא ממנו",
      "published": "2026-12-13T06:24:00+00:00",
      "summary": "דיווח: OpenAI פספסה את יעד ההכנסות שלה לחלק ממוצריה ב-42% ■ מצרים עמדה בדרישות של קרן המטבע - ותקבל מימון בסך של 2.3 מיליארד דולר"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#19",
      "title": "יזמי הטכנולוגיה של אירופה וסין עוזבים, ועוברים ליעדים המובילים למיטב המוחות",
      "published": "2026-12-13T04:21:37+00:00",
      "summary": "למרות ההגבלות שמטילה סין על גיוס הון מערבי ועל יצוא טכנולוגיות AI, ואולי דווקא בגללן, יזמים סינים ממשיכים לעזוב ■ שוקי ההון של ארה\"ב מושכים יזמים מסין ומאירופה כאחד, בין היתר בזכות האפשרות לגייס יותר כסף ולזכות בהערכות שווי גבוהות יותר"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#20",
      "title": "קרעי השאיר אדמה חרוכה בענף התקשורת. כך תנסה רייטן לשקם אותו",
      "published": "2026-12-13T04:16:23+00:00",
      "summary": "שר התקשורת היוצא אמנם לא הצליח לסגור את גופי השידור הציבוריים וחוק השידורים שלו צפוי להתבטל, אך הוא הותיר אחריו ענף מוחלש וכאוס רגולטורי ■ רייטן תפעל להחליף את הרשות השנייה ומועצת הכבלים ברגולטור מאוחד ותקדם חקיקה שתעשה סדר בפלטפורמות הדיגיטליות"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#21",
      "title": "חברות ההייטק שמות מיליארדים על המניות של עצמן — ומפסידות",
      "published": "2026-12-13T04:15:03+00:00",
      "summary": "חברות ההייטק הישראליות בוול סטריט הוציאו בעשור האחרון 30 מיליארד דולר על רכישה עצמית של מניותיהן ■ צ'ק פוינט אחראית לקרוב למחצית מהסכום, אך מחיר המניה הנוכחי שלה גבוה ביחס לרוב הרכישות ■ רוב החברות האחרות העריכו שמחיר המניה שלהן נמוך, ושילמו ביוקר — כמו וויקס ומאנדיי ■ אז למה 2026 הייתה שנת שיא?"
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#22",
      "title": "המהפכה של בזק: תמזג את yes ותתפצל לשתי חברות — ומה יקרה אם התחרות תיפגע?",
      "published": "2026-12-13T04:14:20+00:00",
      "summary": "המתווה החדש יאסור על בזק להעדיף את החברה הבת שלה על פני המתחרות ויחייב אותה למכור חבילות אינטרנט וטלוויזיה ללא הנחת באנדל ■ ב–HOT וב–FreeTV חוששים מדחיקה מהשוק, אך הרגולטורים סבורים: \"אם בזק תעקוף את החומות הסיניות — נוכל לכפות עליה מכירה\" ■ מניית בזק זינקה ביום שישי בעקבות חשיפת TheMarker על השינוי המבני הדרמטי"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#23",
      "title": "שוק הבנייה העולמי הופך למכרה זהב עבור חברות הביטוח",
      "published": "2026-12-13T04:11:11+00:00",
      "summary": "ההשקעות בתשתיות ובמרכזי נתונים מזניקות את ענף הבנייה העולמי, שצפוי לצמוח ל-22 טריליון דולר עד 2030 ■ לצד זאת, דו\"ח של ברוקר הביטוח הבינלאומי Aon מזהיר מפני על התייקרות חומרי הגלם והעבודה, והתגברות החשיפה לאסונות טבע ולסיכונים גיאופוליטיים"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#24",
      "title": "קראתי את הדו\"ח של AMD ולא האמנתי: כך \"נעלמו\" הוצאות של מיליארדים",
      "published": "2026-12-13T04:10:22+00:00",
      "summary": "מנייתה של ענקית השבבים AMD זינקה, שווי האופציות שחילקה בחינם ל–OpenAI ולמטא תפח, והפער בין הרווח האמיתי למנוטרל נהפך לתהום ■ והשוק? הוא כבר חונך לבלוע את הנתון המנופח"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "למה הבנקים ויתרו על המשקיעים הקטנים?",
-     "published": "2026-12-13T04:08:36+00:00"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "הלכו רחוק: הצעירים שאמרו לא לעיר הגדולה",
-     "published": "2026-12-13T04:07:32+00:00",
-     "summary": "יואב מתנדב בקיבוץ ולא מכניס שקל כבר יותר מחצי שנה, מיה הצליחה לחסוך בערבה 70% מהמשכורת במשך שנתיים, ומאיה חזרה למרכז אחרי ניסיון כושל בצפון אבל כבר מתכננת לצאת לאחד חדש. שלושה צעירים שבחרו לשחות נגד הזרם ומצאו אלטרנטיבה לדירות שותפים במחיר מופקע ומלצרות בתל אביב"
     }
    ]
   },
@@ -516,9 +517,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47776.4492,
+   "last": 47637.1914,
    "prev_close": 47602.0625,
-   "change_pct": 0.37,
+   "change_pct": 0.07,
    "as_of": "2026-12-13"
   }
  },

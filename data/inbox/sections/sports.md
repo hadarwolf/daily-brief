@@ -76,18 +76,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-12T14:30:00Z",
-     "home": "SC Paderborn",
-     "away": "Elversberg",
-     "status": "FINISHED",
-     "score": "1-4"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-12T14:30:00Z",
      "home": "Stuttgart",
      "away": "Union Berlin",
      "status": "FINISHED",
      "score": "2-1"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-12T14:30:00Z",
+     "home": "SC Paderborn",
+     "away": "Elversberg",
+     "status": "FINISHED",
+     "score": "1-4"
     },
     {
      "competition": "Bundesliga",
@@ -380,6 +380,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-1"
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-13T14:00:00Z",
+     "home": "Sunderland",
+     "away": "Nottingham",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-13T14:00:00Z",
      "home": "Lincoln City",
@@ -412,20 +420,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "2-0"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Sunderland",
-     "away": "Nottingham",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-13T14:30:00Z",
      "home": "Mainz",
      "away": "Freiburg",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "1-4"
     },
     {
      "competition": "Primera Division",
@@ -441,7 +441,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Moreirense",
      "away": "Famalicão",
      "status": "IN_PLAY",
-     "score": "1-1"
+     "score": "2-1"
     },
     {
      "competition": "Primeira Liga",
@@ -449,7 +449,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Casa Pia",
      "away": "CD Nacional",
      "status": "IN_PLAY",
-     "score": "0-0"
+     "score": "0-1"
     },
     {
      "competition": "Eredivisie",
@@ -457,31 +457,31 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "AZ",
      "away": "NEC",
      "status": "IN_PLAY",
-     "score": "0-0"
+     "score": "0-1"
     },
     {
      "competition": "Ligue 1",
      "kickoff_utc": "2026-12-13T16:15:00Z",
      "home": "Stade Rennais",
      "away": "Monaco",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-13T16:30:00Z",
      "home": "Hoffenheim",
      "away": "Bayern",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-13T16:30:00Z",
      "home": "Coventry City",
      "away": "Aston Villa",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Serie A",
@@ -665,17 +665,17 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "pos": 2,
-     "team": "Freiburg",
+     "team": "Bayern",
      "played": 13,
      "pts": 27,
-     "gd": 12
+     "gd": 21
     },
     {
      "pos": 3,
-     "team": "Bayern",
-     "played": 12,
-     "pts": 26,
-     "gd": 21
+     "team": "Freiburg",
+     "played": 13,
+     "pts": 27,
+     "gd": 14
     },
     {
      "pos": 4,
@@ -767,17 +767,17 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "pos": 4,
+     "team": "Monaco",
+     "played": 14,
+     "pts": 24,
+     "gd": 5
+    },
+    {
+     "pos": 5,
      "team": "Olympique Lyon",
      "played": 13,
      "pts": 23,
      "gd": 6
-    },
-    {
-     "pos": 5,
-     "team": "Monaco",
-     "played": 13,
-     "pts": 23,
-     "gd": 5
     },
     {
      "pos": 6,
@@ -1172,318 +1172,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "title": "Chelsea ensure London remains royal blue",
      "published": "2026-12-12T16:36:17+00:00",
      "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
-    }
-   ]
-  },
-  {
-   "outlet": "Google News — Inter Miami",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "gnews_inter_miami#0",
-     "title": "Vancouver Whitecaps 2-0 St. Louis City SC: White double seals MLS Cup return - beIN SPORTS",
-     "published": "2026-12-13T10:41:48+00:00",
-     "summary": "Vancouver Whitecaps 2-0 St. Louis City SC: White double seals MLS Cup return beIN SPORTS"
-    },
-    {
-     "ref": "gnews_inter_miami#1",
-     "title": "Wayne Rooney’s Prediction About Lionel Messi and Major League Soccer Looks Interesting Now - GiveMeSport",
-     "published": "2026-12-13T10:40:58+00:00",
-     "summary": "Wayne Rooney’s Prediction About Lionel Messi and Major League Soccer Looks Interesting Now GiveMeSport"
-    },
-    {
-     "ref": "gnews_inter_miami#2",
-     "title": "How Many MLS Cups Have the Vancouver Whitecaps Won? - PopTV Culture",
-     "published": "2026-12-13T10:25:06+00:00",
-     "summary": "How Many MLS Cups Have the Vancouver Whitecaps Won? PopTV Culture"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
-     "title": "The Whitecaps and the Revolution advance to the MLS final - voz.us",
-     "published": "2026-12-13T09:08:13+00:00",
-     "summary": "The Whitecaps and the Revolution advance to the MLS final voz.us"
-    },
-    {
-     "ref": "gnews_inter_miami#4",
-     "title": "Promise kept! How German legend Thomas Muller predicted Vancouver Whitecaps' return to MLS Cup glory - LiveScore",
-     "published": "2026-12-13T09:01:17+00:00",
-     "summary": "Promise kept! How German legend Thomas Muller predicted Vancouver Whitecaps' return to MLS Cup glory LiveScore"
-    },
-    {
-     "ref": "gnews_inter_miami#5",
-     "title": "Promise kept! How German legend Thomas Muller predicted Vancouver Whitecaps' return to MLS Cup glory - Goal.com",
-     "published": "2026-12-13T08:44:55+00:00",
-     "summary": "Promise kept! How German legend Thomas Muller predicted Vancouver Whitecaps' return to MLS Cup glory Goal.com"
-    },
-    {
-     "ref": "gnews_inter_miami#6",
-     "title": "Luis Suarez offered Inter Miami contract extension after 2026 deal expires - 懂球帝",
-     "published": "2026-12-13T07:05:00+00:00",
-     "summary": "Luis Suarez offered Inter Miami contract extension after 2026 deal expires 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#7",
-     "title": "Jamaica to Face United States in Friendly at Inter Miami CF Stadium on December 13 - Wisevoter",
-     "published": "2026-12-13T06:30:00+00:00",
-     "summary": "Jamaica to Face United States in Friendly at Inter Miami CF Stadium on December 13 Wisevoter"
-    },
-    {
-     "ref": "gnews_inter_miami#8",
-     "title": "Lionel Messi poised to make history in MLS with a third consecutive MVP award - Tribuna.com",
-     "published": "2026-12-13T06:14:00+00:00",
-     "summary": "Lionel Messi poised to make history in MLS with a third consecutive MVP award Tribuna.com"
-    },
-    {
-     "ref": "gnews_inter_miami#9",
-     "title": "LA Galaxy (ZEUS) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T05:34:32+00:00",
-     "summary": "LA Galaxy (ZEUS) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#10",
-     "title": "Lionel Messi admits motivation struggle, will take career year by year - 懂球帝",
-     "published": "2026-12-13T05:19:00+00:00",
-     "summary": "Lionel Messi admits motivation struggle, will take career year by year 懂球帝"
-    },
-    {
-     "ref": "gnews_inter_miami#11",
-     "title": "Brian White's brace lifts Whitecaps to second straight MLS Cup final - Miami Herald",
-     "published": "2026-12-13T05:04:04+00:00",
-     "summary": "Brian White's brace lifts Whitecaps to second straight MLS Cup final Miami Herald"
-    },
-    {
-     "ref": "gnews_inter_miami#12",
-     "title": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England - ESPN Philippines",
-     "published": "2026-12-13T04:19:57+00:00",
-     "summary": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England ESPN Philippines"
-    },
-    {
-     "ref": "gnews_inter_miami#13",
-     "title": "White scores 2 goals, Takaoka has 3 saves; Whitecaps beat St. Louis, advance to MLS Cup - FOX Sports",
-     "published": "2026-12-13T04:15:07+00:00",
-     "summary": "White scores 2 goals, Takaoka has 3 saves; Whitecaps beat St. Louis, advance to MLS Cup FOX Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#14",
-     "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
-     "published": "2026-12-13T04:13:55+00:00",
-     "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
-    },
-    {
-     "ref": "gnews_inter_miami#15",
-     "title": "New York City FC (TEMPEST) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T04:08:16+00:00",
-     "summary": "New York City FC (TEMPEST) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#16",
-     "title": "Inter Miami CF (DECIMATOR) v LA Galaxy (ZEUS) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T04:08:16+00:00",
-     "summary": "Inter Miami CF (DECIMATOR) v LA Galaxy (ZEUS) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
-     "title": "Inter Miami CF (KINGSLAYER) v LA Galaxy (DIRECTOR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T02:50:47+00:00",
-     "summary": "Inter Miami CF (KINGSLAYER) v LA Galaxy (DIRECTOR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
-     "title": "New York City FC (PILLAR) v Inter Miami CF (KINGSLAYER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T01:52:36+00:00",
-     "summary": "New York City FC (PILLAR) v Inter Miami CF (KINGSLAYER) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#19",
-     "title": "LA Galaxy (DIRECTOR) v Inter Miami CF (KINGSLAYER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T01:37:54+00:00",
-     "summary": "LA Galaxy (DIRECTOR) v Inter Miami CF (KINGSLAYER) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
-     "title": "Inter Miami CF (KINGSLAYER) v Whitecaps FC (ASHE) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T01:37:54+00:00",
-     "summary": "Inter Miami CF (KINGSLAYER) v Whitecaps FC (ASHE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "MLS Transfer news LIVE: Suárez to stay in Miami? Enso González wants Atlanta move - https://www.transfermarkt.us/",
-     "published": "2026-12-13T01:35:21+00:00",
-     "summary": "MLS Transfer news LIVE: Suárez to stay in Miami? Enso González wants Atlanta move https://www.transfermarkt.us/"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
-     "title": "Inter Miami CF (KINGSLAYER) v New York City FC (PILLAR) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T00:54:21+00:00",
-     "summary": "Inter Miami CF (KINGSLAYER) v New York City FC (PILLAR) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Inter Miami Begins 2027 Roster Reset With Key Negotiations and Contract Options Exercised - Yahoo Sports",
-     "published": "2026-12-13T00:20:00+00:00",
-     "summary": "Inter Miami Begins 2027 Roster Reset With Key Negotiations and Contract Options Exercised Yahoo Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Whitecaps FC (ASHE) v Inter Miami CF (KINGSLAYER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-12T23:56:11+00:00",
-     "summary": "Whitecaps FC (ASHE) v Inter Miami CF (KINGSLAYER) Odds FanDuel Sportsbook"
-    }
-   ]
-  },
-  {
-   "outlet": "Google News — Deni Avdija / Ben Saraf",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "gnews_israeli_nba#0",
-     "title": "Deni Avdija approaches triple-double in Saturday's loss - FantasyPros",
-     "published": "2026-12-13T13:40:58+00:00",
-     "summary": "Deni Avdija approaches triple-double in Saturday's loss FantasyPros"
-    },
-    {
-     "ref": "gnews_israeli_nba#1",
-     "title": "The NBA's biggest bargains: LeBron James, Deni Avdija, Cam Spencer and more - HoopsHype",
-     "published": "2026-12-13T13:32:00+00:00",
-     "summary": "The NBA's biggest bargains: LeBron James, Deni Avdija, Cam Spencer and more HoopsHype"
-    },
-    {
-     "ref": "gnews_israeli_nba#2",
-     "title": "Deni Avdija posts 25-11-8 as Trail Blazers fall 121-114 to Hawks - 懂球帝",
-     "published": "2026-12-13T10:19:00+00:00",
-     "summary": "Deni Avdija posts 25-11-8 as Trail Blazers fall 121-114 to Hawks 懂球帝"
-    },
-    {
-     "ref": "gnews_israeli_nba#3",
-     "title": "Deni Avdija with the 3-pointer - NBA.com",
-     "published": "2026-12-13T09:29:16+00:00",
-     "summary": "Deni Avdija with the 3-pointer NBA.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#4",
-     "title": "Deni Avdija posts 25 points, 11 assists as Trail Blazers fall 121-114 to Hawks - 懂球帝",
-     "published": "2026-12-13T06:49:00+00:00",
-     "summary": "Deni Avdija posts 25 points, 11 assists as Trail Blazers fall 121-114 to Hawks 懂球帝"
-    },
-    {
-     "ref": "gnews_israeli_nba#5",
-     "title": "Ex-star grabs attention with Blazers’ Deni Avdija-Cooper Flagg claim - ClutchPoints",
-     "published": "2026-12-13T06:21:45+00:00",
-     "summary": "Ex-star grabs attention with Blazers’ Deni Avdija-Cooper Flagg claim ClutchPoints"
-    },
-    {
-     "ref": "gnews_israeli_nba#6",
-     "title": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114 - New Haven Register",
-     "published": "2026-12-13T05:53:19+00:00",
-     "summary": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114 New Haven Register"
-    },
-    {
-     "ref": "gnews_israeli_nba#7",
-     "title": "Trail Blazers' Deni Avdija: Collects seventh double-double of season - CBS Sports",
-     "published": "2026-12-13T05:53:11+00:00",
-     "summary": "Trail Blazers' Deni Avdija: Collects seventh double-double of season CBS Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#8",
-     "title": "Deni Avdija News: Collects seventh double-double of season - RotoWire",
-     "published": "2026-12-13T05:53:11+00:00",
-     "summary": "Deni Avdija News: Collects seventh double-double of season RotoWire"
-    },
-    {
-     "ref": "gnews_israeli_nba#9",
-     "title": "Deni Avdija nails it from behind the arc, 12/12/2026 - Yahoo Sports",
-     "published": "2026-12-13T05:42:53+00:00",
-     "summary": "Deni Avdija nails it from behind the arc, 12/12/2026 Yahoo Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#10",
-     "title": "Deni Avdija elevates for the big-time block - ESPN",
-     "published": "2026-12-13T05:27:28+00:00",
-     "summary": "Deni Avdija elevates for the big-time block ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#11",
-     "title": "Deni Avdija gets the hoop and the harm - ESPN",
-     "published": "2026-12-13T04:15:35+00:00",
-     "summary": "Deni Avdija gets the hoop and the harm ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#12",
-     "title": "Deni Avdija nails the triple vs. Atlanta Hawks - ESPN",
-     "published": "2026-12-13T03:45:55+00:00",
-     "summary": "Deni Avdija nails the triple vs. Atlanta Hawks ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#13",
-     "title": "Deni Avdija Named to Emirates NBA Cup 2026 All-Tournament Team - 懂球帝",
-     "published": "2026-12-12T20:47:00+00:00",
-     "summary": "Deni Avdija Named to Emirates NBA Cup 2026 All-Tournament Team 懂球帝"
-    },
-    {
-     "ref": "gnews_israeli_nba#14",
-     "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
-     "published": "2026-12-12T15:44:21+00:00",
-     "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#15",
-     "title": "December 12, 2026: Portland vs Atlanta: Total Blocks Prediction Market - Robinhood",
-     "published": "2026-12-12T14:05:15+00:00",
-     "summary": "December 12, 2026: Portland vs Atlanta: Total Blocks Prediction Market Robinhood"
-    },
-    {
-     "ref": "gnews_israeli_nba#16",
-     "title": "Atlanta vs Portland: Points - Coinbase",
-     "published": "2026-12-12T04:50:00+00:00",
-     "summary": "Atlanta vs Portland: Points Coinbase"
-    },
-    {
-     "ref": "gnews_israeli_nba#17",
-     "title": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings - Haaretz",
-     "published": "2026-12-12T01:11:00+00:00",
-     "summary": "Deni Avdija Climbs to Eighth Place in NBA's Weekly MVP Rankings Haaretz"
-    },
-    {
-     "ref": "gnews_israeli_nba#18",
-     "title": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player - Wisevoter",
-     "published": "2026-12-11T16:06:00+00:00",
-     "summary": "Social Media Stat Says Kyrie Irving Has Blocked Deni Avdija More Than Any Other Player Wisevoter"
-    },
-    {
-     "ref": "gnews_israeli_nba#19",
-     "title": "Deni Avdija scores 27 in blowout loss to Mavs - NBC Sports",
-     "published": "2026-12-11T10:26:57+00:00",
-     "summary": "Deni Avdija scores 27 in blowout loss to Mavs NBC Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#20",
-     "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - NBA.com",
-     "published": "2026-12-11T10:07:59+00:00",
-     "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers NBA.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#21",
-     "title": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers - BVM Sports",
-     "published": "2026-12-11T04:41:45+00:00",
-     "summary": "Deni Avdija Highlights (27 Points, 9 Rebounds) | Dec. 10, 2026 | Portland Trail Blazers BVM Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#22",
-     "title": "Trail Blazers' Deni Avdija: Plagued by turnovers - CBS Sports",
-     "published": "2026-12-11T04:06:06+00:00",
-     "summary": "Trail Blazers' Deni Avdija: Plagued by turnovers CBS Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
-     "title": "Deni Avdija News: Plagued by turnovers - RotoWire",
-     "published": "2026-12-11T04:06:06+00:00",
-     "summary": "Deni Avdija News: Plagued by turnovers RotoWire"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Deni Avdija finishes through contact, 12/10/2026 - Yahoo Sports",
-     "published": "2026-12-11T03:47:33+00:00",
-     "summary": "Deni Avdija finishes through contact, 12/10/2026 Yahoo Sports"
     }
    ]
   }
