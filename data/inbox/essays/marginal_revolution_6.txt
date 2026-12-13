@@ -1,29 +1,13 @@
-When I ponder the notion of disempowerment in this context, various ideas pop into my mind:
+In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of going to college.
 
-1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent toward us.
+Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from 2011 through 2026. More than 200—roughly two-thirds—started or co-founded a business, even with 59 current careers unresolved, and at least ten were estimated billionaires in 2026! Of the 86 fellows in the first four classes (2011–2014), four became billionaires—Dylan Field of Figma, Chris Olah of Anthropic, Lucy Guo of Scale AI, and Ritesh Agarwal of OYO—and those same cohorts included Ethereum co-founder Vitalik Buterin. The 2024 class includes the co-founders of Mercor, Etched, and Cognition AI—each reported at valuations of $10 billion or more—while other cohorts launched billion-dollar firms including Varda Space Industries, Freenome, Owner.com, Mach Industries, Slash, and Neros.
 
-2. Many politicians turn to the AIs for advice. Sometimes they override the AIs for reasons of “human values,” or because of electoral considerations. Nonetheless AI advice shapes a lot of our policy. We have this partially already, are likely to get more of it, and overall I think this is good and in any case not really possible to avoid.
+All told, fifteen years of grants cost roughly $30 million. Hard to imagine a higher ROI!
 
-3. We turn certain bureaucratic functions over to the AIs, such as our central banks. We do retain final human control, but in practice the humans virtually always defer to the AI. The AI has better judgment, and perhaps there is Fed atrophy at the level of human staffing, so reasserting control is not so easy or even prudent to do. Generally I am fine with this one, at least along some margins. In any case I suspect we will do too little of it, not too much of it.
+To his credit, Summers has changed his mind. In an interview with Auren Hoffman, he still questions paying people to leave college, but on his original verdict he concedes: “I think I was wrong.”
 
-4. The AI so shapes and reconfigures the world that humans, while they maintain nominal control over many things, lose a lot of de facto control. Imagine for instance if “we have to do everything just right” for the world to avoid disaster. Things might even go swimmingly. And nominally, humans will be “fully in control.” They just will have very limited options.
+How much did the grants actually matter? We don’t know. Most of these founders would have done well without the fellowship. Even if the program mostly selected talent, however, it’s a remarkable record fully justifying Tyler’s statement that Thiel is “America’s very best talent spotter, maybe of all time.”
 
-A non-AI version of this version happens already with some small, open economies. They have de jure control over their macro policies, but their actual practical options often are pretty limited, due to capital flows, exchange rate issues, and so on.
+The deeper lesson goes beyond Thiel as talent spotter. I see four points:
 
-Such is life! Do I mind this much more if it is an AI reconfiguring our world? If the final outcome comes out well, I think I am on board, but still will give this more thought.
-
-5. The AIs can always tell us the right thing to do, including what to say on a date in real time. No one makes you listen to the AI, but it is hard not to. After all, why not optimize? But then what is left of your autonomy?
-
-At what margin does this become problematic? Obviously people already use both “advice” and “book knowledge” all the time. This one requires further thought, but it is not obviously bad?
-
-6. The AIs are so good at everything that humans, while they are wealthy and comfortable, find it hard to develop options that have a real public presence. No one or no thing is stopping you from writing a song, but it is very hard to get human attention for it.
-
-This sounds terrible, but is it so different from the world of say poetry today? But maybe that is bad! The world of music seems better, because more humans “make it.” But how much better is it exactly? Does empowerment mean “some humans can make it to the top slots, or “many many humans have a chance at the top slots,” or something else? What exactly?
-
-And if you do fewer things “for other people,” and more things “just to please yourself,” is that “disempowerment” or perhaps is it “empowerment”? The Marxists used to call that empowerment, and it was their final dream state.
-
-Ideally we want the right mix of ease and empowerment here, and so far that has defied systematic analysis. Keep in mind that AI may help relieve people of many other disempowering conditions, such as various diseases and mental ailments. And the wealth from AI will finance various new competitions. Ultimate verdict unclear.
-
-Personally I am fine with this outcome (can improve my understanding of classical music! travel more!), but I could see it being socially problematic. It also might induce too many people to let their minds turn to mush. In any case it requires more thought.
-
-When you see people writing about AI-driven disempowerment, it is worth wondering, and asking them, exactly which bundles of these options (or other ones) they mean.
+We won’t get more Thiel Fellows without Thiel. Still, I’d like to see far more bets following Thiel principles.

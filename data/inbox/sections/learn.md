@@ -24,118 +24,145 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2012,
-   "text": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.",
+   "year": 2019,
+   "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
    "context": [
-    "Kwangmyŏngsŏng-3 Unit 2 was the first satellite successfully launched from North Korea, an Earth observation spacecraft that was launched on 12 December 2012, 00:49 UTC, in order to replace the original Kwangmyŏngsŏng-3, which failed to reach orbit on 13 April 2012. The United Nations Security Council condemned the satellite launch, regarding it as a violation of the ban on North Korean ballistic missile tests, as the rocket technology is the same."
+    "Joanne Kate Swinson is a Scottish former politician who was Leader of the Liberal Democrats from July to December 2019. Swinson was Member of Parliament (MP) for East Dunbartonshire from 2005 to 2015 and 2017 to 2019. In September 2020, Swinson became Director of Partners for a New Economy (P4NE)."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2000,
-   "text": "The U.S. Supreme Court halted the recount of ballots cast in Florida for the presidential election, effectively making George W. Bush the winner against Al Gore.",
+   "year": 2013,
+   "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
    "context": [
-    "The Supreme Court of the United States (SCOTUS) is the highest court in the federal judiciary of the United States. It has ultimate appellate jurisdiction over all U.S. federal court cases, and over state court cases that turn on questions of U.S. constitutional or federal law. It also has original jurisdiction over a narrow range of cases, specifically \"all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party\". In 1803, the court asserted the power of judicial review, the ability to invalidate a statute for violating a provision of the Constitution. It is also able to strike down presidential directives for violating either the Constitution or statutory law."
+    "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1988,
-   "text": "Three trains collided near Clapham Junction railway station in London, killing 35 people and injuring 484 others.",
+   "year": 2011,
+   "text": "A man threw grenades and fired a rifle at crowds in Liège, Belgium, causing 6 deaths and injuring more than 120 others, before killing himself.",
    "context": [
-    "The Clapham Junction rail crash occurred on the morning of 12 December 1988, when a crowded British Rail passenger train crashed into the rear of another train that had stopped at a signal just south of Clapham Junction railway station in London, England, and subsequently sideswiped an empty train travelling in the opposite direction. A total of 35 people died in the collision, while 484 were injured in what is Britain's seventh worst rail disaster in terms of death toll."
+    "On 13 December 2011, a murder–suicide attack took place in the city of Liège in the Wallonia region of Belgium."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1979,
-   "text": "A magnitude-8.2 earthquake struck just off the shore of Tumaco, Colombia, causing at least 300 deaths, mostly by the resulting tsunami.",
+   "year": 2001,
+   "text": "Armed militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old Parliament House in New Delhi, India.",
    "context": [
-    "An earthquake occurred at 02:59 local time on 12 December 1979, with the epicenter just offshore from the border between Ecuador and Colombia, near the port city of Tumaco. With a moment magnitude of 8.2 and a maximum Mercalli intensity of IX (Violent), it triggered a major tsunami, which was responsible for most of the estimated 300–600 deaths. The hardest hit area was Colombia's Nariño Department."
+    "Lashkar-e-Taiba (LeT) is a Pakistani Islamist Jihadist militant organisation driven by a Salafi jihadist ideology. The organisation's primary stated objective is to merge the whole of Kashmir with Pakistan. It also seeks the destruction of India, Hinduism, and Judaism through jihad. It was founded in 1985–1986 by Hafiz Saeed, Zafar Iqbal Shehbaz, Abdullah Azzam and several other Islamist mujahideen with funding from Osama bin Laden during the Soviet–Afghan War. It has been designated as a terrorist group by the United Nations and numerous other countries and been responsible for terrorist attacks on civilians in India, such as the 2000 Red Fort attack, 2005 Delhi bombings, 2006 Mumbai train bombings, 2008 Mumbai attacks, 2025 Pahalgam attack and the 2026 Kulgam attack."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1969,
-   "text": "The Greek junta announced its withdrawal from the Council of Europe after the junta was found guilty of torture and other human-rights violations by the European Commission of Human Rights.",
+   "year": 1991,
+   "text": "Croatian War of Independence: The Croatian Army retreated after the failure of Operation Whirlwind, destroying their tanks to avoid their capture.",
    "context": [
-    "The Greek junta or Regime of the Colonels was a right-wing military junta that ruled Greece from 1967 to 1974. On 21 April 1967, a group of colonels overthrew a caretaker government a month before scheduled elections which Georgios Papandreou's Centre Union was favoured to win."
+    "The Croatian War of Independence was an armed conflict fought in Croatia from 1991 to 1995 between Croat forces loyal to the Government of Croatia—which had declared independence from the Socialist Federal Republic of Yugoslavia (SFRY)—and the Serb-controlled Yugoslav People's Army (JNA) and local Serb forces, with the JNA ending its combat operations by 1992."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1964,
-   "text": "Jomo Kenyatta became the first president of the Republic of Kenya.",
+   "year": 1989,
+   "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
    "context": [
-    "Jomo Kenyatta was a Kenyan anti-colonial activist and politician who governed Kenya as its Prime Minister from 1963 to 1964 and then as its first President from 1964 to his death in 1978. He played a significant role in the transformation of Kenya from a colony of the British Empire into an independent republic. Ideologically an African nationalist and a conservative, he led the Kenya African National Union (KANU) party from 1961 until his death."
+    "The Troubles were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1942,
-   "text": "World War II: German troops began Operation Winter Storm, an attempt to relieve encircled Axis forces during the Battle of Stalingrad.",
+   "year": 1981,
+   "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, Japan and Korea were occupied, and German and Japanese leaders were tried for war crimes."
+    "Wojciech Witold Jaruzelski was a Polish military general, politician and de facto leader of the Polish People's Republic from 1981 until 1989, serving as a military dictator from 13 December 1981 until 22 July 1983. He was the First Secretary of the Polish United Workers' Party between 1981 and 1989, making him the last leader of the Polish People's Republic. Jaruzelski served as Prime Minister from 1981 to 1985, the Chairman of the Council of State from 1985 to 1989 and briefly as President of Poland from 1989 to 1990, when the office of President was restored after 37 years. He was also the last commander-in-chief of the Polish People's Army, which in 1990 became the Polish Armed Forces."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1941,
-   "text": "The Holocaust: At a Nazi Party meeting in the Reich Chancellery, Adolf Hitler declared the imminent destruction of the Jewish people.",
+   "year": 1960,
+   "text": "With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne.",
    "context": [
-    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs."
+    "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1939,
-   "text": "The Royal Navy destroyer HMS Duchess (pictured) collided with HMS Barham, the battleship she was escorting, and Duchess sank with heavy loss of life.",
+   "year": 1957,
+   "text": "A 6.5 magnitude earthquake struck the Iranian Hamadan province, killing at least 1,130 people.",
    "context": [
-    "The Royal Navy (RN) is the naval warfare force of the United Kingdom, responsible for defending the country, the Crown Dependencies, and the Overseas Territories from naval attack or invasion. It is a component of His Majesty's Naval Service, and its officers hold their commissions from the King. Although warships were used by English and Scottish kings from the early medieval period, the first major maritime engagements were fought in the Hundred Years' War against France. The modern Royal Navy traces its origins to the English Navy of the early 16th century, making it the oldest of the United Kingdom's armed services. It is consequently known as the Senior Service."
+    "An earthquake struck Hamadan province, Iran on 13 December 1957 at 05:15. The moment magnitude 6.8 earthquake struck at a depth of 15 km (9.3 mi). The epicenter of the earthquake was located in the seismically active Zagros Mountains. The mountain range was also the location for several historic earthquakes. The earthquake occurred near two segments of the active strike-slip Main Recent Fault. At least 1,130 people died, including over 700 in the village of Farsinaj. Additional deaths also occurred in Dehasiyab, Sarab, and other villages. The earthquake left an estimated 15,000 homeless; poor weather conditions including a winter storm on 21 December killed another 20 people. Several deadly and damaging aftershocks in that month killed a total of 38 people."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1936,
-   "text": "Republic of China leader Chiang Kai-shek (pictured) was kidnapped by Marshal Chang Hsueh-liang, a former warlord of Manchuria.",
+   "year": 1937,
+   "text": "Second Sino-Japanese War: Japanese forces, capturing the Chinese city of Nanjing, began committing numerous atrocities over the next several weeks, including looting, rape and the execution of prisoners of war and civilians.",
    "context": [
-    "The Republic of China established its governance over mainland China on 1 January 1912 following the Xinhai Revolution, which overthrew the Manchu-led Qing dynasty and ended China's imperial history. The Beiyang government in Beijing was the internationally recognized government of the ROC from 1912 to 1928, with regional warlords occupying parts of the country after the death of Beiyang leader Yuan Shikai in 1916. In 1926, the Kuomintang (KMT) launched the Northern Expedition, which eventually reunified the country in 1928. The KMT established the Nationalist government and governed the ROC as a one-party state with Nanjing as the capital. In 1949, the KMT was defeated in the Chinese Civil War by the Chinese Communist Party (CCP) and the ROC government retreated to Taiwan, where it remains to date. The ROC is recorded as a founding member of both the League of Nations and the United Nations. It claimed 11.4 million km2 (4.4 million sq mi) of territory, and its population of 541 million in 1949 made it the most populous country in the world."
+    "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931. It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States. It was the largest Asian war in the 20th century."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1911,
-   "text": "The final Delhi Durbar, a mass assembly at Coronation Park to mark the succession of an emperor or empress of India, was held.",
+   "year": 1928,
+   "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
    "context": [
-    "The Delhi Durbar was the imperial mass assembly organized by the British Raj at Coronation Park, Delhi, India, to mark the accession of an emperor or empress of India. The ceremonial name was derived from the Persian term, durbar. Also known as the Imperial Durbar, it was held three times, in 1877, 1903, and 1911, at the height of the British Empire. The 1911 Durbar was the only one that a sovereign, George V, attended; at the earlier Durbars, the monarch was represented by their viceroy. A Durbar was contemplated in 1937 or 1938 for George VI, the last emperor, but was deferred, primarily on account of the burgeoning independence movement growing in the British Raj. The Durbar was rendered obsolete by the emergence of India and Pakistan as independent nations following World War II."
+    "An American in Paris is a jazz-influenced symphonic poem for orchestra by American composer George Gershwin first performed in 1928. It was inspired by the time that Gershwin had spent in Paris and evokes the sights and energy of the French capital during the Années folles."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1866,
-   "text": "A series of explosions caused by flammable gases ripped through a coal mine in South Yorkshire, killing 361 people in England's worst mining disaster.",
+   "year": 1862,
+   "text": "American Civil War: Union forces under Ambrose Burnside suffered severe casualties against entrenched Confederate defenders at the Battle of Fredericksburg in Virginia.",
    "context": [
-    "The Oaks explosion, which happened at a coal mine in South Yorkshire on 12 December 1866, remains the worst mining disaster in England. A series of explosions caused by firedamp ripped through the underground workings at the Oaks Colliery at Hoyle Mill near Stairfoot in Barnsley killing 361 miners and rescuers. It was the worst mining disaster in the United Kingdom until the 1913 Senghenydd explosion in Wales."
+    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1388,
-   "text": "Unable to defend her possessions, Maria of Enghien sold the lordship of Argos and Nauplia to the Republic of Venice.",
+   "year": 1809,
+   "text": "Napoleonic Wars: A French naval squadron, en route to the Caribbean to deliver supplies to Guadeloupe, captured the British frigate HMS Junon.",
    "context": [
-    "Mary of Enghien, also known as Maria d'Enghien, was ruling Countess of Lecce from 1384 to 1446 and Queen of Naples and titular Queen of Sicily, Jerusalem and Hungary from 1406 to 1414 by marriage to Ladislaus of Naples."
+    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 627,
-   "text": "At the Battle of Nineveh, the Byzantine army under Emperor Heraclius defeated the forces of Sasanian emperor Khosrow II, commanded by Rhahzadh, near present-day Mosul, Iraq.",
+   "year": 1769,
+   "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
    "context": [
-    "The Battle of Nineveh was the climactic battle of the Byzantine–Sasanian War of 602–628."
+    "Dartmouth College is a private Ivy League research university in Hanover, New Hampshire, United States. Established in 1769 by Eleazar Wheelock and Samson Occom to train Native American Christian missionaries, Dartmouth is one of the nine colonial colleges chartered before the American Revolution."
+   ]
+  },
+  {
+   "ref": "wikipedia#14",
+   "year": 1643,
+   "text": "First English Civil War: Roundhead forces under Sir William Waller led a successful surprise attack in Hampshire on a winter garrison of Cavalier infantry and cavalry.",
+   "context": [
+    "The First English Civil War took place in England and Wales from 1642 to 1646, and forms part of the 1639 to 1653 Wars of the Three Kingdoms. An estimated 15% to 20% of adult males in England and Wales served in the military at some point between 1639 and 1653, while around 4% of the total population died from war-related causes. These figures illustrate the widespread impact of the conflict on society, and the bitterness it engendered as a result."
+   ]
+  },
+  {
+   "ref": "wikipedia#15",
+   "year": 1577,
+   "text": "Francis Drake set sail from Plymouth, England, on his round-the-world voyage.",
+   "context": [
+    "Sir Francis Drake was an English explorer and privateer known for making the second circumnavigation of the world in a single expedition between 1577 and 1580. He is also known for participating in the early English slaving voyages of his cousin, John Hawkins, and John Lovell. Having started as a simple seaman, in 1588 he was part of the fight against the Spanish Armada as a vice admiral."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1294,
+   "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
+   "context": [
+    "Pope Celestine V, born Pietro Angelerio, also known as Pietro da Morrone, Peter of Morrone, and Peter Celestine, was head of the Catholic Church and ruler of the Papal States for five months from 5 July to 13 December 1294, when he abdicated. He was also a monk and hermit who founded the order of the Celestines as a branch of the Benedictine order."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Switching costs (עלויות מעבר)",
+  "Bend the cost curve (לשנות את מגמת העלייה בעלויות)",
+  "Don't fight the Fed (אל תתעקש מול הפד)",
   "Rule of 40 (כלל ה-40)",
   "Back-of-the-envelope calculation (חישוב גס)",
   "Not worth the candle (לא שווה את הנר)",
@@ -222,10 +249,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Boil the frog (לבשל את הצפרדע)",
   "Loss leader (מוצר מכירת הפסד)",
   "Earnout (תשלום מותנה בתוצאות)",
-  "Move the goalposts (להזיז את קווי השער)",
-  "Blended rate (שיעור ממוצע משוקלל)",
-  "Growing into your valuation (לצמוח לתוך השווי)",
-  "When the music stops (כשהמוזיקה נפסקת)"
+  "Move the goalposts (להזיז את קווי השער)"
  ]
 }
 </input>

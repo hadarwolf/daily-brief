@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -121,8 +121,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "lesswrong_curated#0",
      "title": "Distributed AI training is less scary than I thought",
      "published": "2026-12-10T22:22:28+00:00",
-     "summary": "Existing power-grid infrastructure can tell us what we need to know Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how AI is used, so we could pace the frontier, or even pause it . Each server rack keeps part of the model in memory [1] , ",
-     "full_text_file": "essays/lesswrong_curated_0.txt"
+     "summary": "Existing power-grid infrastructure can tell us what we need to know Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how AI is used, so we could pace the frontier, or even pause it . Each server rack keeps part of the model in memory [1] , "
     },
     {
      "ref": "lesswrong_curated#1",
@@ -144,83 +143,83 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Glumlot is really pretty good",
+     "published": "2026-12-12T22:36:43+00:00",
+     "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Saturday assorted links",
      "published": "2026-12-12T16:10:00+00:00",
      "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy, […] The post Saturday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "The internal OpenAI model has studied economics",
      "published": "2026-12-12T08:11:14+00:00",
      "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading […] The post The internal OpenAI model has"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "Are multi-agent systems excessively bureaucratic?",
      "published": "2026-12-12T06:05:23+00:00",
      "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges draw"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "AI review of local laws (from my email)",
      "published": "2026-12-11T18:24:05+00:00",
      "summary": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problems, meaning the […] The post AI review of local laws (from my email) appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Friday assorted links",
      "published": "2026-12-11T16:35:27+00:00",
      "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones […] The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "What Do We Learn From the Thiel Fellows?",
      "published": "2026-12-11T12:18:39+00:00",
      "summary": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of going to college. Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from […] The post What Do We Learn From the Thiel Fellows? appeared first on ",
-     "full_text_file": "essays/marginal_revolution_5.txt"
-    },
-    {
-     "ref": "marginal_revolution#6",
-     "title": "Types of AI-driven disempowerment, good and bad",
-     "published": "2026-12-11T05:54:16+00:00",
-     "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma",
      "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
      "ref": "marginal_revolution#7",
+     "title": "Types of AI-driven disempowerment, good and bad",
+     "published": "2026-12-11T05:54:16+00:00",
+     "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma",
+     "full_text_file": "essays/marginal_revolution_7.txt"
+    },
+    {
+     "ref": "marginal_revolution#8",
      "title": "The day the music died…Don McLean, RIP",
      "published": "2026-12-10T22:19:43+00:00",
      "summary": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Thursday assorted links",
      "published": "2026-12-10T17:00:52+00:00",
      "summary": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The young woman seems charmed, as if she had been taken to a very scary horror movie, circa the 1980s. 4. “An […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Berger on Kidneys",
      "published": "2026-12-10T12:15:29+00:00",
      "summary": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving lives. Fifteen years ago today, I donated a kidney to a stranger. Two years ago I wrote […] The post Berger on Kidneys appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "Department of Uh Oh",
      "published": "2026-12-10T09:34:46+00:00",
      "summary": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks. During the experiment, the average experimental elasticity is-0.31, whereas the average observational elasticity is-2.02. The gap is even wider in the difference-in-differences, and repl"
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#12",
      "title": "My excellent Conversation with Kevin Roose",
      "published": "2026-12-10T05:55:02+00:00",
      "summary": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s real accelerationists, why only […] The post My excellent Conversation with Kevin Roose appeared fi"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "What should I ask Karl Ove Knausgaard?",
-     "published": "2026-12-09T19:35:25+00:00",
-     "summary": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at #5). Here is my 2019 Conversation with Karl Ove. So what should I ask him? The post What should I ask Karl Ove Knausgaard? appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -360,6 +359,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "The Vindication of Ernst Mach: How Quantum Mechanics Settled a Century-Old Feud",
   "Catching a Secret AI Training Run: Watch the Power Grid, Not the Heat",
   "An Ancient Daoist Parable on the Difference Between Caring and Imposing",
   "An Economist Explains Why No One Should Go to War Over a New Gas Field",
@@ -388,8 +388,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "A New Answer to Why Anything Exists At All",
   "Why Regimes Fear People Who Can Imagine a Different Life",
   "A Mathematician's Log of What AI Actually Changes About Doing Math",
-  "Why Smart People Fall for Psychics: A Case for Empathy Over Contempt",
-  "The Hidden Cost of 'Patient Influencers': How Watching Others' Symptoms Online Can Give You Them"
+  "Why Smart People Fall for Psychics: A Case for Empathy Over Contempt"
  ]
 }
 </input>

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "prepared_at": "2026-12-12T17:53:28+00:00",
+ "date": "2026-12-13",
+ "prepared_at": "2026-12-13T03:33:38+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -25,17 +25,17 @@
   "events": [
    {
     "sport": "soccer",
-    "competition": "Primera Division",
-    "home": "Málaga",
-    "away": "Barça",
-    "kickoff_utc": "2026-12-12T17:30:00Z"
+    "competition": "Premier League",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "kickoff_utc": "2026-12-13T14:00:00Z"
    },
    {
     "sport": "nba",
     "competition": "NBA",
-    "home": "Portland Trail Blazers",
-    "away": "Atlanta Hawks",
-    "kickoff_utc": "2026-12-13T03:00:00.000Z"
+    "home": "Brooklyn Nets",
+    "away": "Boston Celtics",
+    "kickoff_utc": "2026-12-13T20:00:00.000Z"
    }
   ]
  },
@@ -70,11 +70,11 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47887.3516,
+   "last": 48079.25,
    "prev_close": 46930.4453,
-   "change_pct": 2.04,
-   "as_of": "2026-12-12"
+   "change_pct": 2.45,
+   "as_of": "2026-12-13"
   }
  },
- "essays_fetched": 6
+ "essays_fetched": 5
 }

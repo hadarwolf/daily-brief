@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
-     "published": "2026-12-12T17:46:00+00:00",
-     "summary": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770 AP News"
+     "title": "Hezbollah supporters clash with Lebanese security forces in Beirut - AP News",
+     "published": "2026-12-13T03:26:00+00:00",
+     "summary": "Hezbollah supporters clash with Lebanese security forces in Beirut AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly - AP News",
-     "published": "2026-12-12T17:24:00+00:00",
-     "summary": "Tearful fans pray at a Japanese zoo after Punch the orphaned monkey dies suddenly AP News"
+     "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+     "published": "2026-12-13T02:43:29+00:00",
+     "summary": "Associated Press News: Breaking News | Latest News Today AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "Tunnel vision: Life on New York City’s subways in photos - AP News",
-     "published": "2026-12-12T16:59:00+00:00",
-     "summary": "Tunnel vision: Life on New York City’s subways in photos AP News"
+     "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
+     "published": "2026-12-13T02:40:42+00:00",
+     "summary": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias - AP News",
-     "published": "2026-12-12T16:33:00+00:00",
-     "summary": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias AP News"
+     "title": "STEPHEN WHYNO - AP News",
+     "published": "2026-12-13T02:25:53+00:00",
+     "summary": "STEPHEN WHYNO AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "How to tell if what you are feeling is normal or if there’s something really wrong - AP News",
-     "published": "2026-12-12T16:23:00+00:00",
-     "summary": "How to tell if what you are feeling is normal or if there’s something really wrong AP News"
+     "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack - AP News",
+     "published": "2026-12-13T02:18:00+00:00",
+     "summary": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt - AP News",
-     "published": "2026-12-12T16:16:00+00:00",
-     "summary": "Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt AP News"
-    },
-    {
-     "ref": "ap_world#6",
-     "title": "Latest news - AP News",
-     "published": "2026-12-12T16:01:49+00:00",
-     "summary": "Latest news AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship - AP News",
-     "published": "2026-12-12T15:58:25+00:00",
-     "summary": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship AP News"
-    },
-    {
-     "ref": "ap_world#8",
-     "title": "Wake Forest Demon Deacons football - AP News",
-     "published": "2026-12-12T15:50:03+00:00",
-     "summary": "Wake Forest Demon Deacons football AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news - AP News",
-     "published": "2026-12-12T15:47:00+00:00",
-     "summary": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news AP News"
-    },
-    {
-     "ref": "ap_world#10",
      "title": "My Fan Picks - AP News",
-     "published": "2026-12-12T15:43:26+00:00",
+     "published": "2026-12-13T02:08:30+00:00",
      "summary": "My Fan Picks AP News"
     },
     {
+     "ref": "ap_world#6",
+     "title": "AP News Search - AP News",
+     "published": "2026-12-13T01:41:44+00:00",
+     "summary": "AP News Search AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives - AP News",
+     "published": "2026-12-13T01:25:00+00:00",
+     "summary": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs - AP News",
+     "published": "2026-12-13T01:13:00+00:00",
+     "summary": "Photos show evacuated families arriving in Haiti’s capital as international forces battle gangs AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
+     "published": "2026-12-13T01:03:00+00:00",
+     "summary": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest - AP News",
+     "published": "2026-12-13T01:00:00+00:00",
+     "summary": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest AP News"
+    },
+    {
      "ref": "ap_world#11",
-     "title": "Belgium’s prime minister resigns after failing to break budget deadlock - AP News",
-     "published": "2026-12-12T15:20:00+00:00",
-     "summary": "Belgium’s prime minister resigns after failing to break budget deadlock AP News"
+     "title": "World News: Top & Breaking World News Today - AP News",
+     "published": "2026-12-13T00:48:10+00:00",
+     "summary": "World News: Top & Breaking World News Today AP News"
     },
     {
      "ref": "ap_world#12",
-     "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration - AP News",
-     "published": "2026-12-12T15:04:00+00:00",
-     "summary": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration AP News"
+     "title": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs - AP News",
+     "published": "2026-12-13T00:48:00+00:00",
+     "summary": "Thousands evacuated from a city near Haiti's capital as international forces battle local gangs AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay - AP News",
-     "published": "2026-12-12T15:00:00+00:00",
-     "summary": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay AP News"
+     "title": "Immigration - AP News",
+     "published": "2026-12-13T00:41:49+00:00",
+     "summary": "Immigration AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza - AP News",
-     "published": "2026-12-12T14:37:00+00:00",
-     "summary": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza AP News"
+     "title": "Jury sees crime scene photos from Buffalo market where 10 Black people were killed in 2022 - AP News",
+     "published": "2026-12-13T00:32:00+00:00",
+     "summary": "Jury sees crime scene photos from Buffalo market where 10 Black people were killed in 2022 AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "G20 Summit - AP News",
-     "published": "2026-12-12T14:31:59+00:00",
-     "summary": "G20 Summit AP News"
+     "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration - AP News",
+     "published": "2026-12-13T00:15:00+00:00",
+     "summary": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "Carney, Modi eye trade deal as Canada shifts from Trudeau’s ‘preachy’ diplomacy, ex-aide says - AP News",
-     "published": "2026-12-12T13:33:00+00:00",
-     "summary": "Carney, Modi eye trade deal as Canada shifts from Trudeau’s ‘preachy’ diplomacy, ex-aide says AP News"
+     "title": "Elliot Cadeau, Trey McKenney lead Michigan over Northwestern 90-74 in Big Ten play - AP News",
+     "published": "2026-12-13T00:14:00+00:00",
+     "summary": "Elliot Cadeau, Trey McKenney lead Michigan over Northwestern 90-74 in Big Ten play AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums - AP News",
-     "published": "2026-12-12T13:11:00+00:00",
-     "summary": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums AP News"
+     "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message - AP News",
+     "published": "2026-12-12T23:53:00+00:00",
+     "summary": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Maasai warriors trade hunting lions for sports medals in new conservation efforts - AP News",
-     "published": "2026-12-12T12:53:00+00:00",
-     "summary": "Maasai warriors trade hunting lions for sports medals in new conservation efforts AP News"
+     "title": "Kohler has 20 points and 15 rebounds as No. 19 BYU beats Cal State Fullerton 98-57 - AP News",
+     "published": "2026-12-12T23:47:00+00:00",
+     "summary": "Kohler has 20 points and 15 rebounds as No. 19 BYU beats Cal State Fullerton 98-57 AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "Inter Milan’s Yann Bisseck escapes high-speed Lamborghini crash with bruises, report says - AP News",
-     "published": "2026-12-12T12:16:00+00:00",
-     "summary": "Inter Milan’s Yann Bisseck escapes high-speed Lamborghini crash with bruises, report says AP News"
+     "title": "Strothers’ 23 help Hampton defeat Norfolk State 86-73 - AP News",
+     "published": "2026-12-12T23:47:00+00:00",
+     "summary": "Strothers’ 23 help Hampton defeat Norfolk State 86-73 AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "Ohio State receiver Jeremiah Smith the prohibitive favorite to win the Heisman Trophy - AP News",
-     "published": "2026-12-12T12:10:00+00:00",
-     "summary": "Ohio State receiver Jeremiah Smith the prohibitive favorite to win the Heisman Trophy AP News"
+     "title": "Kell scores 28 as Furman beats N.C. A&T 91-76 - AP News",
+     "published": "2026-12-12T23:47:00+00:00",
+     "summary": "Kell scores 28 as Furman beats N.C. A&T 91-76 AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Airlines say data from over half a million customers has been compromised - AP News",
-     "published": "2026-12-12T12:07:00+00:00",
-     "summary": "Airlines say data from over half a million customers has been compromised AP News"
+     "title": "Penguins beat the Lightning 2-1 as Crosby scores in regulation and the shootout - AP News",
+     "published": "2026-12-12T23:36:00+00:00",
+     "summary": "Penguins beat the Lightning 2-1 as Crosby scores in regulation and the shootout AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - AP News",
-     "published": "2026-12-12T11:17:00+00:00",
-     "summary": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile AP News"
+     "title": "Ewin scores 24 points with 15 rebounds, leads Oregon over Indiana State 79-65 - AP News",
+     "published": "2026-12-12T23:31:00+00:00",
+     "summary": "Ewin scores 24 points with 15 rebounds, leads Oregon over Indiana State 79-65 AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American - AP News",
-     "published": "2026-12-12T11:04:40+00:00",
-     "summary": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American AP News"
+     "title": "US rallies and vigils honor Chinese immigrant killed in New York subway attack, in photos - AP News",
+     "published": "2026-12-12T23:28:00+00:00",
+     "summary": "US rallies and vigils honor Chinese immigrant killed in New York subway attack, in photos AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link - AP News",
-     "published": "2026-12-12T09:02:00+00:00",
-     "summary": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link AP News"
+     "title": "Aftermath of a deadly shooting at a Milwaukee mosque, in photos - AP News",
+     "published": "2026-12-12T23:04:00+00:00",
+     "summary": "Aftermath of a deadly shooting at a Milwaukee mosque, in photos AP News"
     }
    ]
   },
@@ -174,153 +174,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "published": "2026-12-12T17:15:24+00:00",
-     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget."
+     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "published": "2026-12-13T02:09:38+00:00",
+     "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
     },
     {
      "ref": "bbc_world#1",
-     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "published": "2026-12-12T16:46:40+00:00",
-     "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said."
+     "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+     "published": "2026-12-13T00:33:20+00:00",
+     "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary."
     },
     {
      "ref": "bbc_world#2",
+     "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+     "published": "2026-12-13T00:13:23+00:00",
+     "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+    },
+    {
+     "ref": "bbc_world#3",
+     "title": "500 applications and no luck: A top student's battle to find a job in China",
+     "published": "2026-12-12T22:59:55+00:00",
+     "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+    },
+    {
+     "ref": "bbc_world#4",
+     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "published": "2026-12-12T19:36:43+00:00",
+     "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Belgium's prime minister resigns after failed budget negotiations",
+     "published": "2026-12-12T19:03:04+00:00",
+     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget."
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "published": "2026-12-12T18:35:31+00:00",
+     "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
+    },
+    {
+     "ref": "bbc_world#7",
+     "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+     "published": "2026-12-12T17:59:21+00:00",
+     "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
+    },
+    {
+     "ref": "bbc_world#8",
      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
      "published": "2026-12-12T14:21:38+00:00",
      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#9",
      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
      "published": "2026-12-12T13:56:31+00:00",
      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#10",
      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
      "published": "2026-12-12T12:44:39+00:00",
      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#11",
      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
      "published": "2026-12-12T11:33:13+00:00",
      "summary": "A number of people are dead and hundreds injured, local officials say."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#12",
      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
      "published": "2026-12-12T11:14:55+00:00",
      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#13",
      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
      "published": "2026-12-12T07:42:08+00:00",
      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#14",
      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
      "published": "2026-12-12T06:02:14+00:00",
      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
     },
     {
-     "ref": "bbc_world#9",
-     "title": "Senate passes funding bill to avert US government shutdown",
-     "published": "2026-12-12T03:54:14+00:00",
-     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
-    },
-    {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#15",
      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
      "published": "2026-12-12T03:26:49+00:00",
      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#16",
      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
      "published": "2026-12-12T00:32:35+00:00",
      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#17",
      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
      "published": "2026-12-11T23:37:14+00:00",
      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#18",
      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
      "published": "2026-12-11T23:09:01+00:00",
      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
     },
     {
-     "ref": "bbc_world#14",
-     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-     "published": "2026-12-11T20:56:01+00:00",
-     "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
-    },
-    {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#19",
      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
      "published": "2026-12-11T19:32:10+00:00",
      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#20",
      "title": "Eritreans flee to the mountains as military call-up intensifies",
      "published": "2026-12-11T18:56:18+00:00",
      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#21",
      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
      "published": "2026-12-11T17:48:41+00:00",
      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#22",
      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
      "published": "2026-12-11T17:03:26+00:00",
      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#23",
      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
      "published": "2026-12-11T16:43:48+00:00",
      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#24",
      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
      "published": "2026-12-11T15:11:21+00:00",
      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
-    },
-    {
-     "ref": "bbc_world#21",
-     "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-     "published": "2026-12-11T13:18:53+00:00",
-     "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-     "published": "2026-12-11T12:32:25+00:00",
-     "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-     "published": "2026-12-11T09:45:23+00:00",
-     "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-     "published": "2026-12-11T08:58:59+00:00",
-     "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion."
     }
    ]
   },
@@ -432,153 +432,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Mexico moves to freeze accounts of governors in corruption probe - Reuters",
-     "published": "2026-12-12T17:46:08+00:00",
-     "summary": "Mexico moves to freeze accounts of governors in corruption probe Reuters"
+     "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal - Reuters",
+     "published": "2026-12-13T03:10:58+00:00",
+     "summary": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters"
     },
     {
      "ref": "reuters_world#1",
+     "title": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly shooting - Reuters",
+     "published": "2026-12-13T03:08:09+00:00",
+     "summary": "Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly shooting Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
+     "published": "2026-12-13T02:42:51+00:00",
+     "summary": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says - Reuters",
+     "published": "2026-12-13T01:58:28+00:00",
+     "summary": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+     "published": "2026-12-13T01:28:14+00:00",
+     "summary": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
+     "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
+     "published": "2026-12-13T01:27:14+00:00",
+     "summary": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
+     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
+     "published": "2026-12-13T01:17:25+00:00",
+     "summary": "Canada clinches India trade deal with farm tariff concessions, investment pledges Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "Louisiana runoffs to settle final balance in US House - Reuters",
+     "published": "2026-12-13T00:42:36+00:00",
+     "summary": "Louisiana runoffs to settle final balance in US House Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
+     "title": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands - Reuters",
+     "published": "2026-12-13T00:08:32+00:00",
+     "summary": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
+     "title": "Britain's Burnham heads to G20 with ambitious AI aims - Reuters",
+     "published": "2026-12-13T00:05:55+00:00",
+     "summary": "Britain's Burnham heads to G20 with ambitious AI aims Reuters"
+    },
+    {
+     "ref": "reuters_world#10",
+     "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
+     "published": "2026-12-12T21:39:46+00:00",
+     "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters"
+    },
+    {
+     "ref": "reuters_world#11",
+     "title": "Peruvian Senate votes to end informal mining scheme despite protests - Reuters",
+     "published": "2026-12-12T21:15:45+00:00",
+     "summary": "Peruvian Senate votes to end informal mining scheme despite protests Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
+     "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+     "published": "2026-12-12T20:54:19+00:00",
+     "summary": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
+     "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
+     "published": "2026-12-12T20:00:32+00:00",
+     "summary": "Trump to sign trade deal with Vietnam during G20 summit, White House says Reuters"
+    },
+    {
+     "ref": "reuters_world#14",
+     "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
+     "published": "2026-12-12T19:18:44+00:00",
+     "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
+     "title": "Mexico moves to freeze accounts of governors in corruption probe - Reuters",
+     "published": "2026-12-12T19:18:09+00:00",
+     "summary": "Mexico moves to freeze accounts of governors in corruption probe Reuters"
+    },
+    {
+     "ref": "reuters_world#16",
+     "title": "Ukrainian drone kills man in Russia's Belgorod region - Reuters",
+     "published": "2026-12-12T19:12:09+00:00",
+     "summary": "Ukrainian drone kills man in Russia's Belgorod region Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
+     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
+     "published": "2026-12-12T18:34:20+00:00",
+     "summary": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters"
+    },
+    {
+     "ref": "reuters_world#18",
+     "title": "Belgium in crisis as government collapses amid months-long budget spat - Reuters",
+     "published": "2026-12-12T18:18:37+00:00",
+     "summary": "Belgium in crisis as government collapses amid months-long budget spat Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
+     "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - Reuters",
+     "published": "2026-12-12T18:08:11+00:00",
+     "summary": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 Reuters"
+    },
+    {
+     "ref": "reuters_world#20",
+     "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
+     "published": "2026-12-12T18:06:48+00:00",
+     "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters"
+    },
+    {
+     "ref": "reuters_world#21",
+     "title": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast - Reuters",
+     "published": "2026-12-12T18:04:54+00:00",
+     "summary": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast Reuters"
+    },
+    {
+     "ref": "reuters_world#22",
      "title": "Rome police use water cannon to disperse protesters near the Colosseum - Reuters",
      "published": "2026-12-12T16:56:32+00:00",
      "summary": "Rome police use water cannon to disperse protesters near the Colosseum Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#23",
      "title": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
      "published": "2026-12-12T16:50:49+00:00",
      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#24",
      "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
      "published": "2026-12-12T16:44:31+00:00",
      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
-     "title": "Houthi-run media says 55 killed in Saudi strikes on Yemen's Saada - Reuters",
-     "published": "2026-12-12T16:43:52+00:00",
-     "summary": "Houthi-run media says 55 killed in Saudi strikes on Yemen's Saada Reuters"
-    },
-    {
-     "ref": "reuters_world#5",
-     "title": "Antonsen, Farhan reach men's final, all-Chinese women's title match - Reuters",
-     "published": "2026-12-12T16:35:44+00:00",
-     "summary": "Antonsen, Farhan reach men's final, all-Chinese women's title match Reuters"
-    },
-    {
-     "ref": "reuters_world#6",
-     "title": "Rage Against the Machine's Tom Morello to perform at Lula's inauguration in Brazil - Reuters",
-     "published": "2026-12-12T16:32:00+00:00",
-     "summary": "Rage Against the Machine's Tom Morello to perform at Lula's inauguration in Brazil Reuters"
-    },
-    {
-     "ref": "reuters_world#7",
-     "title": "Trump to host Xi for dinner at end of G20 summit - Reuters",
-     "published": "2026-12-12T16:23:57+00:00",
-     "summary": "Trump to host Xi for dinner at end of G20 summit Reuters"
-    },
-    {
-     "ref": "reuters_world#8",
-     "title": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast - Reuters",
-     "published": "2026-12-12T16:13:02+00:00",
-     "summary": "\"Reduced to zero\": Belgrade suburb in ruins after deadly explosives factory blast Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
-     "title": "Belgian government collapses amid months-long budget spat - Reuters",
-     "published": "2026-12-12T16:09:51+00:00",
-     "summary": "Belgian government collapses amid months-long budget spat Reuters"
-    },
-    {
-     "ref": "reuters_world#10",
-     "title": "Egypt gains access to $2.3 billion after IMF completes final reviews - Reuters",
-     "published": "2026-12-12T15:26:16+00:00",
-     "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
-     "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan - Reuters",
-     "published": "2026-12-12T15:22:56+00:00",
-     "summary": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
-     "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
-     "published": "2026-12-12T15:18:24+00:00",
-     "summary": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
-     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-     "published": "2026-12-12T15:01:34+00:00",
-     "summary": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters"
-    },
-    {
-     "ref": "reuters_world#14",
-     "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-     "published": "2026-12-12T14:53:43+00:00",
-     "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
-     "title": "Blasts at Serbian defence facility kill 11, injure more than 1,600 - Reuters",
-     "published": "2026-12-12T14:50:17+00:00",
-     "summary": "Blasts at Serbian defence facility kill 11, injure more than 1,600 Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
-     "title": "Shimada leads Japanese podium sweep at Grand Prix Final - Reuters",
-     "published": "2026-12-12T14:33:34+00:00",
-     "summary": "Shimada leads Japanese podium sweep at Grand Prix Final Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
-     "published": "2026-12-12T14:31:38+00:00",
-     "summary": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
-     "published": "2026-12-12T14:03:49+00:00",
-     "summary": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
-     "published": "2026-12-12T13:55:21+00:00",
-     "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
-     "published": "2026-12-12T13:54:24+00:00",
-     "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
-     "published": "2026-12-12T12:54:06+00:00",
-     "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
-     "published": "2026-12-12T12:33:20+00:00",
-     "summary": "Nvidia trades chip sales for rentals, taking on risks of aging hardware Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-     "published": "2026-12-12T12:31:14+00:00",
-     "summary": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Eastern German state premier nominated to lead struggling centre-left SPD - Reuters",
-     "published": "2026-12-12T12:05:43+00:00",
-     "summary": "Eastern German state premier nominated to lead struggling centre-left SPD Reuters"
     }
    ]
   }
