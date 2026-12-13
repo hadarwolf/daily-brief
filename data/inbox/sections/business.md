@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Bookmarked: News Stories On Our Reading List",
+     "published": "2026-12-13T16:00:11+00:00",
+     "summary": "Join hosts David Gura, Lisa Mateo and Alexis Christoforous on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+     "published": "2026-12-13T15:54:55+00:00",
+     "summary": "Politico reporter and New York Playbook co-author Madison Fernandez tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how New York City Mayor Zohran Mamdani and Governor Kathy Hochul differ in their proposals to raise taxes on wealthy residents. Fernandez discusses how the plans would fund affordable housing, public transportation and universal child care, as well as potential business "
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+     "published": "2026-12-13T15:40:17+00:00",
+     "summary": "Bloomberg News reporters Eric Martin and Alex Vásquez join Bloomberg This Weekend host Christina Ruffini in Miami to discuss Vice President JD Vance’s remarks on globalization, diminishing expectations for US trade deals with Mexico and Canada and shifting global economic alliances ahead of the G20 summit. They also examine the Trump administration’s strategy toward Venezuela and Cuba, including u"
+    },
+    {
+     "ref": "bloomberg_markets#3",
      "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
      "published": "2026-12-13T15:00:00+00:00",
      "summary": "The tension between fear of missing out on the latest AI developments and concern about profitability is set to persist into 2027, keeping broader equity markets relatively calm even as individual stocks swing wildly."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#4",
      "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
      "published": "2026-12-13T14:05:23+00:00",
      "summary": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten US-China relations ahead of the G20 summit. Burns also discusses prospects for extending the trade truce, the risk of Chinese retaliation and what he sees as a need for stronger US lea"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#5",
      "title": "Israel’s New Government Faces Netanyahu Protests",
      "published": "2026-12-13T13:34:01+00:00",
      "summary": "Bloomberg News Middle East correspondent Dan Williams tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how former Israeli Prime Minister Benjamin Netanyahu is mobilizing opposition to Gadi Eisenkot’s new government following protests in Tel Aviv. Williams examines the challenges facing Eisenkot’s coalition, Israel’s political divisions and the new prime minister’s prospects for buildin"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#6",
      "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
      "published": "2026-12-13T13:23:25+00:00",
      "summary": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and consumers remain resilient. Meyer also discusses the likelihood of another Federal Reserve interest rate hike, AI’s expanding role in economic growth and the cybersecurity risks accompanying"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#7",
      "title": "San Francisco Rents Surge 22% Amid AI Boom",
      "published": "2026-12-13T13:22:03+00:00",
      "summary": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents rise 22% from a year earlier. Holder discusses how tenants are navigating steep rent increases, landlord buyouts and rising housing costs across the Bay Area. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#8",
      "title": "G20 Summit Faces Low Expectations for Progress",
      "published": "2026-12-13T13:06:38+00:00",
      "summary": "Dan Tannebaum, Partner at Oliver Wyman and Senior Fellow at the Atlantic Council, joins Bloomberg This Weekend host Christina Ruffini to discuss expectations for the G20 summit and how proposed US chip export restrictions could complicate President Donald Trump’s relationship with Chinese President Xi Jinping. The conversation also examines the potential for Chinese retaliation, persistent instabi"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#9",
      "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
      "published": "2026-12-13T13:00:00+00:00",
      "summary": "Emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year, and some of Wall Street’s biggest banks forecast double-digit returns from the local-currency segment in 2027."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#10",
      "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
      "published": "2026-12-13T12:15:00+00:00",
      "summary": "The world’s largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as the strategy proves resilient to the broader market turmoil triggered by anxiety over investments in artificial intelligence."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#11",
      "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
      "published": "2026-12-13T09:38:39+00:00",
      "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#12",
      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
      "published": "2026-12-13T08:00:00+00:00",
      "summary": "On the trading floor Monday morning, Bo Palmgren stared at numbers that didn’t seem right: Wind and solar generation was diverging sharply from forecasts."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#13",
      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
      "published": "2026-12-13T05:46:45+00:00",
      "summary": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#14",
      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
      "published": "2026-12-13T02:46:00+00:00",
      "summary": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#15",
      "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
      "published": "2026-12-13T02:00:00+00:00",
      "summary": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#16",
      "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
      "published": "2026-12-13T01:30:07+00:00",
      "summary": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#17",
      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
      "published": "2026-12-13T00:00:00+00:00",
      "summary": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now reshaping the rules for some of the market’s riskiest products."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#18",
      "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
      "published": "2026-12-12T20:45:47+00:00",
      "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#19",
      "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
      "published": "2026-12-12T20:00:00+00:00",
      "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others."
-    },
-    {
-     "ref": "bloomberg_markets#17",
-     "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
-     "published": "2026-12-12T16:51:04+00:00",
-     "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wahba, I Squared Capital, Chairman and Managing Partner, Barry Ritholtz, Ritholtz Wealth Management, Co"
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
-     "published": "2026-12-12T14:30:00+00:00",
-     "summary": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy."
-    },
-    {
-     "ref": "bloomberg_markets#19",
-     "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
-     "published": "2026-12-12T07:04:45+00:00",
-     "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
     }
    ]
   },
@@ -516,9 +516,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47878.8398,
+   "last": 47776.4492,
    "prev_close": 47602.0625,
-   "change_pct": 0.58,
+   "change_pct": 0.37,
    "as_of": "2026-12-13"
   }
  },

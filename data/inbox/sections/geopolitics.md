@@ -18,51 +18,51 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 - AP News",
-     "published": "2026-12-13T15:00:00+00:00",
-     "summary": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 AP News"
+     "title": "Serbia increases security at military facilities following deadly blasts, acting president says - AP News",
+     "published": "2026-12-13T15:36:00+00:00",
+     "summary": "Serbia increases security at military facilities following deadly blasts, acting president says AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 - AP News",
+     "published": "2026-12-13T15:09:00+00:00",
+     "summary": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites - AP News",
+     "published": "2026-12-13T15:02:00+00:00",
+     "summary": "The deadly blast in Serbia follows fires and other incidents at European defense sites AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa - AP News",
      "published": "2026-12-13T14:55:00+00:00",
      "summary": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#4",
      "title": "World News: Top & Breaking World News Today - AP News",
      "published": "2026-12-13T14:35:01+00:00",
      "summary": "World News: Top & Breaking World News Today AP News"
     },
     {
-     "ref": "ap_world#3",
-     "title": "Central America - AP News",
-     "published": "2026-12-13T14:23:03+00:00",
-     "summary": "Central America AP News"
-    },
-    {
-     "ref": "ap_world#4",
+     "ref": "ap_world#5",
      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' - AP News",
      "published": "2026-12-13T14:14:00+00:00",
      "summary": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal' AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#6",
      "title": "Off-duty border patrol officer fatally shot driver in San Francisco, police say - AP News",
      "published": "2026-12-13T14:13:59+00:00",
      "summary": "Off-duty border patrol officer fatally shot driver in San Francisco, police say AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#7",
      "title": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news - AP News",
      "published": "2026-12-13T14:04:00+00:00",
      "summary": "Eisenkot announces Israeli inquiry into Oct. 7 security failures, and other Mideast news AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "Women’s college basketball - AP News",
-     "published": "2026-12-13T13:34:05+00:00",
-     "summary": "Women’s college basketball AP News"
     },
     {
      "ref": "ap_world#8",
@@ -96,75 +96,75 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#13",
-     "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13 - AP News",
-     "published": "2026-12-13T12:50:00+00:00",
-     "summary": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13 AP News"
-    },
-    {
-     "ref": "ap_world#14",
      "title": "Survivors recount flying debris as blasts level Serbian explosives factory - AP News",
      "published": "2026-12-13T12:50:00+00:00",
      "summary": "Survivors recount flying debris as blasts level Serbian explosives factory AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#14",
      "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp - AP News",
      "published": "2026-12-13T12:43:00+00:00",
      "summary": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#15",
      "title": "Russia - AP News",
      "published": "2026-12-13T12:12:59+00:00",
      "summary": "Russia AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#16",
      "title": "2 Sierra Leone schools educate deaf and blind students despite limited funding, in photos - AP News",
      "published": "2026-12-13T11:43:00+00:00",
      "summary": "2 Sierra Leone schools educate deaf and blind students despite limited funding, in photos AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#17",
      "title": "Women’s soccer - AP News",
      "published": "2026-12-13T11:39:01+00:00",
      "summary": "Women’s soccer AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#18",
      "title": "Associated Press News: Breaking News | Latest News Today - AP News",
      "published": "2026-12-13T11:30:01+00:00",
      "summary": "Associated Press News: Breaking News | Latest News Today AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#19",
      "title": "France’s Greens back Mélenchon in coalition deal for next presidential election - AP News",
      "published": "2026-12-13T11:24:50+00:00",
      "summary": "France’s Greens back Mélenchon in coalition deal for next presidential election AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#20",
      "title": "Here’s what to know about the deadly blasts at a Serbian explosives factory - AP News",
      "published": "2026-12-13T11:03:00+00:00",
      "summary": "Here’s what to know about the deadly blasts at a Serbian explosives factory AP News"
     },
     {
-     "ref": "ap_world#22",
-     "title": "Mexico - AP News",
-     "published": "2026-12-13T10:32:42+00:00",
-     "summary": "Mexico AP News"
-    },
-    {
-     "ref": "ap_world#23",
+     "ref": "ap_world#21",
      "title": "Olympic champion Meillard leads Pinheiro Braathen in first run of World Cup slalom at Val d'Isere - AP News",
      "published": "2026-12-13T10:19:00+00:00",
      "summary": "Olympic champion Meillard leads Pinheiro Braathen in first run of World Cup slalom at Val d'Isere AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#22",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-12-13T10:05:08+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#23",
+     "title": "The farm animal veterinarian shortage is becoming so dire some vets feel they can’t retire - AP News",
+     "published": "2026-12-13T10:04:00+00:00",
+     "summary": "The farm animal veterinarian shortage is becoming so dire some vets feel they can’t retire AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Farm animal veterinarian shortage in U.S. is becoming so dire some vets feel they can’t retire - AP News",
+     "published": "2026-12-13T10:03:00+00:00",
+     "summary": "Farm animal veterinarian shortage in U.S. is becoming so dire some vets feel they can’t retire AP News"
     }
    ]
   },
@@ -432,153 +432,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Iran says five tankers hit naval mines in Strait of Hormuz - Reuters",
+     "published": "2026-12-13T15:40:59+00:00",
+     "summary": "Iran says five tankers hit naval mines in Strait of Hormuz Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
+     "published": "2026-12-13T15:04:03+00:00",
+     "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Explainer: What to expect from this week's G20 summit - Reuters",
      "published": "2026-12-13T14:53:02+00:00",
      "summary": "Explainer: What to expect from this week's G20 summit Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#3",
      "title": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties - Reuters",
      "published": "2026-12-13T14:45:45+00:00",
      "summary": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "Syrian security force member killed in operation against Islamic State in Aleppo - Reuters",
      "published": "2026-12-13T14:34:33+00:00",
      "summary": "Syrian security force member killed in operation against Islamic State in Aleppo Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
      "published": "2026-12-13T14:24:07+00:00",
      "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
      "published": "2026-12-13T14:20:45+00:00",
      "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh - Reuters",
      "published": "2026-12-13T13:40:31+00:00",
      "summary": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#8",
      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
      "published": "2026-12-13T13:17:24+00:00",
      "summary": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
      "published": "2026-12-13T13:17:03+00:00",
      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says - Reuters",
      "published": "2026-12-13T13:12:55+00:00",
      "summary": "Armed men fired on Nigerian opposition leader Atiku's convoy, campaign says Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
      "published": "2026-12-13T12:59:49+00:00",
      "summary": "Canada, India clinch trade deal with farm tariff concessions, investment pledges Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Britain's Burnham heads to G20 with ambitious AI aims - Reuters",
      "published": "2026-12-13T12:52:44+00:00",
      "summary": "Britain's Burnham heads to G20 with ambitious AI aims Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "Republicans win Louisiana runoffs to settle final balance in US House - Reuters",
      "published": "2026-12-13T11:59:48+00:00",
      "summary": "Republicans win Louisiana runoffs to settle final balance in US House Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "China's Wang beats Chen to claim World Tour Finals title - Reuters",
      "published": "2026-12-13T11:35:06+00:00",
      "summary": "China's Wang beats Chen to claim World Tour Finals title Reuters"
     },
     {
-     "ref": "reuters_world#13",
-     "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
-     "published": "2026-12-13T11:33:13+00:00",
-     "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters"
-    },
-    {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
      "published": "2026-12-13T11:28:32+00:00",
      "summary": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "For angry Gen Z, only one thing seems certain: more trouble ahead - Reuters",
      "published": "2026-12-13T11:24:27+00:00",
      "summary": "For angry Gen Z, only one thing seems certain: more trouble ahead Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
      "published": "2026-12-13T11:19:53+00:00",
      "summary": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "French Green party backs hard-left Melenchon's presidential candidacy - Reuters",
      "published": "2026-12-13T10:55:48+00:00",
      "summary": "French Green party backs hard-left Melenchon's presidential candidacy Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Separatist Moldovan region voting for new leader - Reuters",
      "published": "2026-12-13T09:52:56+00:00",
      "summary": "Separatist Moldovan region voting for new leader Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "India's Maruti Suzuki warns of output disruption after fire at a supplier's facility - Reuters",
      "published": "2026-12-13T09:13:19+00:00",
      "summary": "India's Maruti Suzuki warns of output disruption after fire at a supplier's facility Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Dubai ruler says he approved record $110 billion budget for 2027-2029 - Reuters",
      "published": "2026-12-13T09:01:28+00:00",
      "summary": "Dubai ruler says he approved record $110 billion budget for 2027-2029 Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - Reuters",
      "published": "2026-12-13T08:50:25+00:00",
      "summary": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal - Reuters",
      "published": "2026-12-13T06:43:13+00:00",
      "summary": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Saudi firm Kingdom Holding plans to buy 17% stake in Riyad Bank for $3.8 billion - Reuters",
      "published": "2026-12-13T06:38:59+00:00",
      "summary": "Saudi firm Kingdom Holding plans to buy 17% stake in Riyad Bank for $3.8 billion Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Republican Blake Miguez wins Louisiana's 6th Congressional District, US media projects - Reuters",
-     "published": "2026-12-13T03:32:12+00:00",
-     "summary": "Republican Blake Miguez wins Louisiana's 6th Congressional District, US media projects Reuters"
     }
    ]
   }
