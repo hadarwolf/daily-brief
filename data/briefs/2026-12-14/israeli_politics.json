@@ -1,0 +1,172 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-14",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-14T03:42:03+00:00",
+  "stories": [
+    {
+      "id": "oct7-inquiry-commission",
+      "kind": "news",
+      "en": {
+        "headline": "Cabinet to approve state inquiry into October 7 massacre",
+        "scroll": "Israel's cabinet is set to approve a state commission of inquiry into October 7, with Supreme Court President Yitzhak Amit choosing its chair and members.",
+        "coffee": "Prime Minister Gadi Eisenkot's government is expected to approve setting up a state commission of inquiry into the October 7 massacre at Monday's cabinet meeting. Eisenkot called Supreme Court President Yitzhak Amit on Sunday morning to update him; under the draft decision, Amit himself will choose the commission's chair and four other members. The panel gets a roughly NIS 25 million budget and a mandate covering both the failures that led to the massacre and the conduct of the three-year war that followed — intelligence, decision-making, the hostages and the home front.\n\nFor families of victims and hostages, the move caps what they call three exhausting years of campaigning for an inquiry with real investigative powers. Ayal Eshel, father of fallen lookout Roni Eshel, said Eisenkot promised him on October 7 itself that this day would come. Former hostage Yocheved Lifshitz said she still wants to know whether her husband Oded, who died in captivity, could have been brought home alive — and whether ministers did everything they could.\n\nGiven the mandate's scope, officials expect the commission to take years to finish, with final conclusions possibly not arriving until after 2031.",
+        "deep": "## Background\n\nA state commission of inquiry is the strongest investigative tool available in Israeli law: it has subpoena power, can compel testimony under oath, and can assign personal responsibility to named officials, civilian or military, up to and including a sitting or former prime minister. For three years after the October 7, 2023 massacre, in which Hamas-led gunmen killed and abducted Israelis in communities near the Gaza border, families of victims and hostages, backed by much of the opposition, pushed for exactly this kind of inquiry. Benjamin Netanyahu's government resisted, favoring narrower, army-run or ministry-run probes instead — an approach critics said was designed to protect Netanyahu personally from a body empowered to find him responsible.\n\n## The story\n\nGadi Eisenkot — the former IDF chief of staff who was sworn in last Thursday as prime minister at the head of a new coalition — moved on the issue within days of taking office, after committing to it in his government presentation speech to the Knesset. On Sunday morning he phoned Supreme Court President Yitzhak Amit to update him that the cabinet would approve the commission's establishment on Monday; the two agreed to meet again in the coming weeks. Crucially, the decision hands the choice of chair and members to Amit himself — not to the government or the Knesset — with a recommendation that he consult the deputy Supreme Court president, the state president and the Knesset speaker first.\n\nAccording to a draft of the decision obtained by Ynet, the commission will have five members and a budget of roughly NIS 25 million. Its mandate splits in two: first, the facts, circumstances and failures that led to the massacre itself; second, the conduct of the war that followed, including security doctrine, intelligence and preparedness, how the fighting and the hostage crisis were managed, and the state's handling of the home front.\n\n## Second-order effects\n\nHanding the appointment power to the judiciary, rather than the elected government, is itself significant: it insulates the panel's composition from the political horse-trading that sank previous attempts to launch one, but it also means the government has surrendered control over who gets to judge it. Because the commission can reach the political echelon, Netanyahu — who remains opposition and Likud leader — is a plausible subject of its inquiry, even as he already faces separate legal exposure: this past week, a court again postponed hearings in his corruption trial, at the prosecution's request, so judges could consider revisiting some of the charges against him; hearings are due to resume next Sunday.\n\nFor the bereaved and former hostages, the cabinet vote is being described as an emotional turning point rather than a resolution — a signal that the inquiry will happen, after years of uncertainty, even though its findings remain years away. That gap between decision and conclusions means October 7 is likely to stay at the center of Israeli political life well beyond this government's term, as hearings surface new testimony in real time.\n\n## What to watch\n\n- **Who Amit picks to chair the commission.** One widely discussed name is former Supreme Court president Esther Hayut; one commentary argued she is well qualified but that her appointment could itself become a public flashpoint, given her history of friction with segments of the Israeli right.\n- **How public the hearings will be.** Reporting suggests this is still unresolved, and it will determine whether Israelis learn what went wrong in real time or only once a final report lands.\n- **When senior officials are called to testify**, and how that schedule interacts with Netanyahu's separate criminal trial.\n- **The timeline itself.** Given the mandate's breadth — covering both the failures of October 7 and three years of wartime decisions — officials privately expect conclusions may not arrive until after 2031, raising the question of whether the commission will need to narrow its scope, or split interim findings from a final report, to stay politically relevant."
+      },
+      "he": {
+        "headline": "הממשלה תאשר ועדת חקירה ממלכתית לטבח 7 באוקטובר",
+        "scroll": "הממשלה צפויה לאשר מחר הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר; נשיא העליון יצחק עמית הוא שיבחר את חבריה.",
+        "coffee": "ממשלתו של ראש הממשלה גדי איזנקוט צפויה לאשר מחר, בישיבת הממשלה, את הקמתה של ועדת חקירה ממלכתית לטבח 7 באוקטובר. איזנקוט שוחח הבוקר (ראשון) עם נשיא בית המשפט העליון יצחק עמית ועדכן אותו על הכוונה; לפי טיוטת ההחלטה, עמית עצמו הוא שיבחר את יושב ראש הוועדה ואת ארבעת חבריה הנוספים. לוועדה יוקצה תקציב של כ-25 מיליון שקל, והיא תחקור הן את הכשלים שהובילו לטבח והן את ניהול המלחמה בת שלוש השנים שבאה אחריו - מודיעין, קבלת החלטות, החטופים והעורף.\n\nעבור משפחות הנרצחים והחטופים, מדובר בסיום של מה שהן מתארות כשלוש שנים מתישות של מאבק לקבלת ועדה עם סמכויות חקירה אמיתיות. איל אשל, אביה של התצפיתנית שנפלה רוני אשל, סיפר שאיזנקוט הבטיח לו בעצם יום השבעה באוקטובר שהרגע הזה יגיע. שורדת השבי יוכבד ליפשיץ אמרה שהיא עדיין רוצה לדעת אם בעלה עודד, שנהרג בשבי, היה יכול לחזור הביתה בחיים - ואם השרים עשו את כל מה שיכלו.\n\nלנוכח היקף המנדט, בכירים מעריכים שעבודת הוועדה תימשך שנים, וייתכן שהמסקנות הסופיות יתפרסמו רק אחרי 2031.",
+        "deep": "## רקע\n\nועדת חקירה ממלכתית היא כלי החקירה החזק ביותר הקיים בחוק הישראלי: יש לה סמכות לזמן עדים תחת אזהרה, לחייב מסירת עדות, ולייחס אחריות אישית לבעלי תפקידים מוזכרים בשם, אזרחיים וצבאיים כאחד - ועד ראש ממשלה מכהן או לשעבר. בשלוש השנים שחלפו מאז טבח 7 באוקטובר 2023, שבו חמושים בראשות חמאס רצחו וחטפו ישראלים ביישובי עוטף עזה, דחפו משפחות הנרצחים והחטופים, בגיבוי חלק ניכר מהאופוזיציה, להקמת ועדה כזו בדיוק. ממשלת בנימין נתניהו התנגדה, והעדיפה בדיקות צרות יותר שמבוצעות על ידי הצבא או המשרדים עצמם - גישה שמבקרים טענו שנועדה להגן על נתניהו באופן אישי מפני גוף שמוסמך למצוא אותו אחראי.\n\n## הסיפור\n\nגדי איזנקוט, הרמטכ\"ל לשעבר שהושבע ביום חמישי שעבר כראש ממשלה בראש קואליציה חדשה, פעל בנושא תוך ימים ספורים מכניסתו לתפקיד, לאחר שהתחייב לכך בנאום הצגת הממשלה בכנסת. בבוקר יום ראשון הוא שוחח עם נשיא העליון יצחק עמית ועדכן אותו כי הממשלה תאשר מחר את הקמת הוועדה; השניים סיכמו להיפגש שוב בשבועות הקרובים. מרכיב מרכזי בהחלטה הוא שבחירת היושב ראש והחברים נתונה בידי עמית עצמו - לא בידי הממשלה או הכנסת - עם המלצה שיתייעץ קודם עם המשנה לנשיא העליון, נשיא המדינה ויושב ראש הכנסת.\n\nלפי טיוטת ההחלטה שהגיעה לידי ynet, לוועדה יהיו חמישה חברים ותקציב של כ-25 מיליון שקל. המנדט שלה מתפצל לשניים: ראשית, העובדות, הנסיבות והכשלים שהובילו לטבח עצמו; שנית, ניהול המלחמה שבאה בעקבותיו - תפיסת הביטחון, המודיעין וההיערכות, ניהול הלחימה ומשבר החטופים, והתנהלות העורף.\n\n## השפעות מדרגה שנייה\n\nהעברת סמכות המינוי לרשות השופטת, ולא לממשלה הנבחרת, היא כשלעצמה משמעותית: היא מבודדת את הרכב הוועדה מהמיקוח הפוליטי שטירפד ניסיונות קודמים להקים אותה, אך פירושה גם שהממשלה ויתרה על שליטה במי שישפוט אותה. מכיוון שלוועדה סמכות להגיע גם לדרג המדיני, נתניהו - שנותר יו\"ר האופוזיציה והליכוד - הוא יעד סביר לבדיקתה, במקביל לחשיפה משפטית נפרדת שהוא כבר מתמודד איתה: השבוע שוב נדחו הדיונים במשפטו הפלילי, לבקשת הפרקליטות, כדי לאפשר לבית המשפט לשקול מחדש חלק מהאישומים; הדיונים אמורים להתחדש ביום ראשון הבא.\n\nעבור השכולים ושורדי השבי, אישור הממשלה מתואר כרגע רגשי ולא כסגירת מעגל - סימן לכך שהוועדה אכן תוקם, אחרי שנים של חוסר ודאות, גם אם מסקנותיה עדיין רחוקות שנים. הפער הזה בין ההחלטה למסקנות מרמז שטבח 7 באוקטובר יישאר במרכז החיים הפוליטיים בישראל הרבה מעבר לכהונת הממשלה הנוכחית, ככל שהדיונים יחשפו עדויות חדשות בזמן אמת.\n\n## למה לשים לב\n\n- **את מי יבחר עמית לעמוד בראש הוועדה.** שם שעולה בדיונים הוא נשיאת העליון לשעבר אסתר חיות; טור דעה אחד טען שהיא ראויה לתפקיד אך שמינויה עלול להפוך בעצמו לנקודת מחלוקת ציבורית, לנוכח היסטוריה של חיכוכים בינה לבין חלקים בימין הישראלי.\n- **עד כמה הדיונים יהיו פומביים.** לפי הדיווחים זו עדיין שאלה פתוחה, וההכרעה בה תקבע אם הציבור בישראל ילמד על הכשלים בזמן אמת או רק עם פרסום הדוח הסופי.\n- **מתי יוזמנו בכירים להעיד**, ואיך לוח הזמנים הזה יתכתב עם משפטו הפלילי הנפרד של נתניהו.\n- **לוח הזמנים עצמו.** לנוכח רוחב המנדט - שמשלב גם את כשלי 7 באוקטובר וגם שלוש שנות החלטות מלחמה - בכירים מעריכים בשיחות פרטיות שהמסקנות עשויות שלא להגיע לפני 2031, מה שמעלה את השאלה אם הוועדה תצטרך לצמצם את היקפה, או להפריד ממצאי ביניים מהדוח הסופי, כדי להישאר רלוונטית פוליטית."
+      },
+      "tags": [
+        "october-7",
+        "inquiry-commission",
+        "eisenkot",
+        "judiciary"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט לנשיא העליון עמית: אאשר מחר בישיבת הממשלה את הקמת ועדת החקירה הממלכתית",
+          "url": "https://www.walla.co.il/news/politics/383965742"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"נלחמנו 3 שנים מסויטות על ועדת חקירה. מתחילים לנשום קצת, זה הרגע שחיכינו לו\"",
+          "url": "https://www.ynet.co.il/news/article/yokra14988713"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "שנים עד למסקנות: כך ייחקר מחדל 7/10 בוועדה הגדולה בתולדות המדינה",
+          "url": "https://www.ynet.co.il/news/article/s1qvtx2x7x"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "זו טיוטת ההצעה להקמת ועדת חקירה ממלכתית לטבח 7/10 | פרסום ראשון",
+          "url": "https://www.ynet.co.il/news/article/skp0kuhxxl"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "אסתר חיות ראויה, אך מינויה לראש ועדת החקירה עלול לעורר קושי ציבורי",
+          "url": "https://www.haaretz.co.il/opinions/2026-12-13/ty-article-opinion/.premium/000001a2-6fe9-de6e-a7a2-ffefbe290000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "לבקשת הפרקליטות, בית המשפט ביטל גם השבוע את הדיונים במשפט נתניהו",
+          "url": "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-13/ty-article/000001a2-70ab-daf6-a1ab-72abd3cc0000"
+        }
+      ]
+    },
+    {
+      "id": "haredi-draft-law-liberman",
+      "kind": "news",
+      "en": {
+        "headline": "Liberman gives panel 60 days to draft a Haredi conscription law",
+        "scroll": "Defense Minister Avigdor Liberman wants an agreed military draft law within 60 days, as the first ultra-Orthodox draft evader since the new government took office was arrested.",
+        "coffee": "New Defense Minister Avigdor Liberman held his first meeting with IDF Chief of Staff Eyal Zamir and retired general Eliezer Shkedi, who will chair the committee tasked with drafting a conscription law for ultra-Orthodox men. Liberman asked Shkedi to produce an agreed framework within roughly 60 days, one that meets the military's 'operational and evolving needs' — a formulation meant to signal the law can't simply formalize blanket exemptions.\n\nThe issue is the most sensitive fault line inside the coalition: United Torah Judaism made legislating a conscription law, and ending the prosecution of yeshiva students who skip the draft, a central condition for joining the government. That truce was tested almost immediately. On Sunday, a yeshiva student was arrested at the Eshel HaNasi junction in southern Israel and handed to military police — the first such arrest since the new government was sworn in. Housing Minister Yitzhak Goldknopf, head of United Torah Judaism, called the arrest 'a disgrace in a Jewish state,' while dozens of ultra-Orthodox protesters briefly blocked the junction before police dispersed them. Separately, senior Lithuanian ultra-Orthodox rabbis publicly backed their party's MKs for joining the coalition, after criticism from right-wing circles who called the alliance 'self-interested.'",
+        "deep": "## Background\n\nExempting full-time yeshiva students from military service has been a fixture — and a flashpoint — of Israeli politics for decades. The arrangement was repeatedly struck down by the Supreme Court as discriminatory, most recently forcing the Netanyahu government to begin issuing call-up notices to yeshiva students, which triggered mass protests in ultra-Orthodox communities and a sharp rise in draft evasion. Passing a law that legalizes a new, sustainable exemption and enlistment framework — one that can survive judicial review — has eluded successive governments, including Netanyahu's.\n\n## The story\n\nThe new government under Gadi Eisenkot inherits the problem immediately. Avigdor Liberman, the new defense minister, held his first meeting with IDF Chief of Staff Eyal Zamir and with Eliezer Shkedi — a retired general who will head the committee charged with hammering out a conscription law. Liberman's instruction was explicit: produce an agreed framework within about 60 days that answers the military's 'operational and evolving needs,' language chosen to rule out a law that simply exempts ultra-Orthodox men en masse without regard to the army's actual manpower needs. Shkedi is now expected to assemble the committee's membership in the coming days.\n\nThe stakes are immediate because United Torah Judaism (UTJ), one of the ultra-Orthodox parties in Eisenkot's coalition, made exactly this legislation — and a halt to arrests of yeshiva students — a central condition of joining the government. UTJ chairman MK Yaakov Asher said his party is 'examining the new government's conduct' and signaled it could deploy 'clear enforcement mechanisms' — political sanctions — if it judges the coalition agreements are being deliberately violated, while also leaving the door open to renewed cooperation with opposition leader Netanyahu.\n\nThat tension surfaced almost immediately: on Sunday, a yeshiva student, identified as Yitzhak A., was arrested at the Eshel HaNasi junction in southern Israel and handed to military police — the first such arrest since the government was sworn in last Thursday. Dozens of ultra-Orthodox protesters briefly blocked the junction before police dispersed them. Housing and Construction Minister Yitzhak Goldknopf, who leads UTJ, called the arrest 'a disgrace' and said ending the 'persecution of Torah scholars' was precisely why his party joined the government.\n\n## Second-order effects\n\nThe episode illustrates the structural bind facing Eisenkot's coalition: it needs UTJ and other ultra-Orthodox parties to govern, but any law seen as granting a blanket exemption risks being struck down by the courts again, as happened to previous attempts, and risks public backlash from Israelis who serve or whose children serve. Liberman, historically a hawk on this issue who built part of his political career opposing blanket ultra-Orthodox exemptions, is now the minister who must reconcile the military's staffing needs with his coalition partners' redlines — a role that will test how much latitude Eisenkot is prepared to give him. Meanwhile, public backing from senior Lithuanian ultra-Orthodox rabbis for UTJ's decision to join the coalition, despite criticism from parts of the political right that felt betrayed by the move, suggests the ultra-Orthodox leadership is for now prioritizing influence over the draft law's content over ideological alignment with the right.\n\n## What to watch\n\n- Whether Shkedi's committee meets the roughly 60-day deadline, and what membership Shkedi assembles.\n- Whether enforcement against draft evaders continues, or is quietly scaled back, while the law is being negotiated — a question UTJ is watching closely.\n- Whether UTJ follows through on its threat of 'enforcement mechanisms' against the coalition if it concludes the agreement is being violated.\n- Whether any resulting law can withstand Supreme Court review, given the history of previous exemption arrangements being struck down."
+      },
+      "he": {
+        "headline": "ליברמן נתן לוועדה 60 יום לגבש חוק גיוס לחרדים",
+        "scroll": "שר הביטחון אביגדור ליברמן דורש מתווה גיוס מוסכם תוך 60 יום, בעוד נעצר לראשונה מאז השבעת הממשלה עריק חרדי.",
+        "coffee": "שר הביטחון החדש אביגדור ליברמן קיים את פגישתו הראשונה עם הרמטכ\"ל רב-אלוף אייל זמיר ועם אלוף (מיל') אליעזר שקדי, שיעמוד בראש הוועדה שתגבש חוק גיוס לבני ישיבות חרדים. ליברמן ביקש משקדי לגבש בתוך כ-60 יום מתווה מוסכם שיענה על 'הצרכים המבצעיים והמתפתחים' של הצבא - ניסוח שנועד לאותת שהחוק לא יוכל פשוט להנציח פטור גורף.\n\nהנושא הוא קו השבר הרגיש ביותר בתוך הקואליציה: יהדות התורה הציבה את חקיקת חוק הגיוס, ואת הפסקת האכיפה הפלילית נגד בני ישיבות שאינם מתגייסים, כתנאי מרכזי להצטרפותה לממשלה. ההסכמה הזו נבחנה כמעט מיד: ביום ראשון נעצר בן ישיבה בצומת אשל הנשיא בדרום והועבר למשטרה הצבאית - המעצר הראשון מסוגו מאז השבעת הממשלה. שר הבינוי והשיכון יצחק גולדקנופף, יו\"ר יהדות התורה, כינה את המעצר 'חרפה במדינה יהודית', בעוד עשרות מפגינים חרדים חסמו לזמן קצר את הצומת עד שפוזרו על ידי המשטרה. במקביל, רבנים חרדים-ליטאים בכירים נתנו גיבוי פומבי לחברי הכנסת של מפלגתם על הצטרפותם לקואליציה, לאחר ביקורת מצד גורמים בימין שכינו את הברית 'אינטרסנטית'.",
+        "deep": "## רקע\n\nפטור משירות צבאי לתלמידי ישיבות במשרה מלאה הוא נושא קבוע - ומוקד מתח - בפוליטיקה הישראלית כבר עשרות שנים. ההסדר נפסל שוב ושוב על ידי בג\"ץ כמפלה, וההפסילה האחרונה אילצה את ממשלת נתניהו להתחיל לשלוח צווי גיוס לתלמידי ישיבות, מה שעורר מחאות המוניות בקרב הציבור החרדי ועלייה חדה במספר העריקים. חקיקת חוק שמעגן הסדר פטור וגיוס חדש וברשות - כזה שיעמוד במבחן בג\"ץ - חמקה מידי ממשלות רצופות, כולל ממשלת נתניהו.\n\n## הסיפור\n\nהממשלה החדשה בראשות גדי איזנקוט יורשת את הבעיה באופן מיידי. אביגדור ליברמן, שר הביטחון החדש, קיים את פגישתו הראשונה עם הרמטכ\"ל אייל זמיר ועם אלוף (מיל') אליעזר שקדי, שיעמוד בראש הוועדה שתגבש את חוק הגיוס. ההנחיה של ליברמן הייתה חד-משמעית: לגבש בתוך כ-60 יום מתווה מוסכם שעונה על 'הצרכים המבצעיים והמתפתחים' של צה\"ל - ניסוח שנבחר כדי לשלול מראש חוק שפוטר באופן גורף בני ישיבות בלי קשר לצורכי כוח האדם האמיתיים של הצבא. שקדי צפוי לגבש את הרכב חברי הוועדה בימים הקרובים.\n\nהדחיפות ברורה משום שיהדות התורה, אחת המפלגות החרדיות בקואליציה של איזנקוט, הציבה בדיוק את החקיקה הזו - ואת הפסקת מעצרי בני ישיבות - כתנאי מרכזי להצטרפותה לממשלה. יו\"ר הסיעה, חה\"כ יעקב אשר, אמר שמפלגתו 'בוחנת את התנהלות הממשלה החדשה' ורמז שהיא עשויה להפעיל 'מנגנוני אכיפה ברורים' - סנקציות פוליטיות - אם תמצא שההסכמים מופרים במכוון, אך השאיר גם פתח לחידוש שיתוף הפעולה עם יו\"ר האופוזיציה נתניהו.\n\nהמתח הזה עלה על פני השטח כמעט מיד: ביום ראשון נעצר בן ישיבה, המזוהה כיצחק א', בצומת אשל הנשיא בדרום, והועבר למשטרה הצבאית - המעצר הראשון מסוגו מאז הושבעה הממשלה ביום חמישי שעבר. עשרות מפגינים חרדים חסמו לזמן קצר את הצומת עד שפוזרו. שר הבינוי והשיכון יצחק גולדקנופף, העומד בראש יהדות התורה, כינה את המעצר 'חרפה', ואמר שהפסקת 'רדיפת לומדי התורה' היא בדיוק הסיבה שמפלגתו הצטרפה לממשלה.\n\n## השפעות מדרגה שנייה\n\nהפרשה ממחישה את המלכוד המבני שבו נמצאת קואליציית איזנקוט: היא זקוקה ליהדות התורה ולמפלגות החרדיות האחרות כדי לשלוט, אך כל חוק שייתפס כפטור גורף עלול להיפסל שוב בבג\"ץ, כפי שקרה לניסיונות קודמים, ולעורר תגובת נגד ציבורית מצד ישראלים שמשרתים או שילדיהם משרתים. ליברמן, שבנה חלק ניכר מהקריירה הפוליטית שלו על התנגדות לפטור גורף לחרדים, הוא כעת השר שצריך ליישב בין צורכי כוח האדם של הצבא לבין הקווים האדומים של שותפיו הקואליציוניים - תפקיד שיבחן עד כמה איזנקוט מוכן לתת לו יד חופשית. במקביל, הגיבוי הפומבי שנתנו רבנים חרדים-ליטאים בכירים להחלטת יהדות התורה להצטרף לקואליציה, חרף הביקורת מחלקים בימין הפוליטי שחשו נבגדים, מרמז שההנהגה החרדית מעדיפה כרגע השפעה על תוכן חוק הגיוס על פני יישור קו אידיאולוגי עם הימין.\n\n## למה לשים לב\n\n- האם ועדת שקדי תעמוד בלוח הזמנים של כ-60 יום, ואיזה הרכב חברים יגבש שקדי.\n- האם האכיפה נגד עריקים תימשך, או תצומצם בשקט, בזמן שהחוק מצוי במשא ומתן - שאלה שיהדות התורה עוקבת אחריה מקרוב.\n- האם יהדות התורה תממש את איום 'מנגנוני האכיפה' נגד הקואליציה אם תגיע למסקנה שההסכם מופר.\n- האם החוק שייצא בסופו של דבר יעמוד במבחן בג\"ץ, לנוכח ההיסטוריה של פסילת הסדרי פטור קודמים."
+      },
+      "tags": [
+        "haredim",
+        "conscription-law",
+        "liberman",
+        "coalition"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שר הביטחון ליברמן ביקש מאליעזר שקדי לגבש מתווה מוסכם לחוק הגיוס בתוך כ-60 יום",
+          "url": "https://www.walla.co.il/news/politics/383965800"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מבחן ראשון לקואליציה: בן ישיבה נעצר בדרום; גולדקנופף: \"חרפה במדינה יהודית\"",
+          "url": "https://www.walla.co.il/news/politics/383965810"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הרבנים החרדים נגד הימין: \"הידידות הייתה אינטרסנטית\"",
+          "url": "https://www.walla.co.il/news/politics/383965698"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "ליברמן מבקש מתווה פטור מגיוס בתוך 60 יום; עריק חרדי נעצר לראשונה מאז השבעת הממשלה",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-7022-de6e-a7a2-ff6eb02f0000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "לראשונה בממשלת איזנקוט נעצר עריק חרדי, גולדקנופף תקף: \"זו חרפה\"",
+          "url": "https://www.ynet.co.il/news/article/bjz02rhg7g"
+        }
+      ]
+    },
+    {
+      "id": "right-wing-protest-fallout",
+      "kind": "news",
+      "en": {
+        "headline": "Netanyahu declines to condemn 'death to Arabs' chants at right-wing protest",
+        "scroll": "After thousands of right-wing protesters tried to block Tel Aviv's Ayalon highway and chanted 'death to Arabs,' opposition leader Netanyahu praised the demonstrators without condemning the chants.",
+        "coffee": "Thousands of right-wing demonstrators opposed to the new government of Gadi Eisenkot gathered in Tel Aviv on Saturday evening, with some blocking the Ayalon highway for roughly five hours; five police officers were injured and 30 people were arrested before the road reopened. Among the chants reported at the protest were 'death to Arabs' and threats against Arab communities and Knesset member Ahmad Tibi. On Sunday, right-wing activists again tried to block Ayalon, leading to 16 more arrests.\n\nOpposition and Likud leader Benjamin Netanyahu addressed the Saturday protesters from Likud's Tel Aviv headquarters, saying he would 'continue to lead' them against what he called the 'fraud government,' but did not condemn the violence or the racist chants. Arab political parties reacted with anger: Joint List chairman Yousef Jabareen accused Netanyahu of turning incitement against Arab citizens 'into a method,' turning 'racism into policy and hatred into a political weapon.' Within the coalition, new Public Security Minister Yair Golan said he would act 'resolutely' against anyone attacking police officers or journalists, while Minister Merav Ben Ari called the unrest a 'violent, brutal, racist and disgusting display.'",
+        "deep": "## Background\n\nKaplan Street and the Ayalon highway in Tel Aviv have been the epicenter of Israeli street protest politics for years: pro-democracy demonstrators used the same stretch of road to protest Netanyahu's government and its judicial overhaul plans before and during the war. With Eisenkot now installed as prime minister at the head of a different coalition, the roles have reversed — it is now the political right, loyal to Netanyahu, that is using mass protest and road blockages to contest a change of government it did not choose at the ballot box.\n\n## The story\n\nOn Saturday evening, thousands of right-wing protesters gathered in Tel Aviv against the Eisenkot government, with some blocking the Ayalon highway for about five hours before police cleared it; five officers were hurt and roughly 30 demonstrators were arrested, later released under restrictive conditions, with two more brought before a court for a remand hearing. Police said they had been prepared for the protest but not for violence of that intensity. Among the chants reported were 'death to Arabs,' a threat to burn an Arab village, and calls referencing Knesset member Ahmad Tibi. A group of protesters and off-duty reservists also traveled to the village of Mrar and confronted activists from the Islamic Movement near the home of Ra'am party chairman MK Mansour Abbas. The unrest continued into Sunday, when right-wing activists again tried to block Ayalon; 16 people were arrested in that second attempt.\n\nNetanyahu, who remains Likud chairman and opposition leader after his government fell, addressed Saturday's protesters by phone from Likud's Metzudat Ze'ev headquarters. He attacked the new government and told demonstrators: 'I am with you, and I will continue to lead you.' He did not condemn the violence at the protest or the 'death to Arabs' chants. Separately, Netanyahu commented on an incident in which a group of Arab residents from Taibe said they were attacked by the crowd near Ayalon — their car wrecked, its windows smashed, stickers reading 'Arabs' stuck to it, and pepper spray used against them — calling the episode an attempted lynching; Netanyahu said only that he was fighting the 'fraud government' forcefully but without violence.\n\n## Second-order effects\n\nThe episode put the new coalition's ministers in the position of condemning violence carried out by supporters of the party they just replaced in government, and gave an early signal of how Israel's new public security minister intends to position himself. Yair Golan, the incoming minister, said he would act 'resolutely against attackers of police officers and journalists' and address nationalist-motivated crime in the West Bank, invoking 'a constitutional crisis, a security crisis, a foreign relations crisis, an economic crisis, and above all a national crisis and unprecedented polarization' that he said needed to end. Minister Merav Ben Ari called the Ayalon unrest a 'violent, brutal, racist and disgusting display.' Arab political parties and their representatives in the Knesset said the episode showed incitement against Arab citizens continuing under the new political order just as it had before, holding Netanyahu responsible for failing to condemn it even from outside government.\n\n## What to watch\n\n- Whether police treat the follow-on Sunday protest attempt, and any future ones, differently after acknowledging they underestimated Saturday's violence.\n- Whether Netanyahu, as opposition leader, faces further pressure to explicitly condemn the chants and violence, and whether he does so.\n- How the new Public Security Minister Yair Golan's enforcement posture toward both anti-government protesters and West Bank nationalist crime plays out in coming weeks.\n- Whether Arab political leaders' demands for government action against incitement translate into any concrete coalition response."
+      },
+      "he": {
+        "headline": "נתניהו לא גינה קריאות 'מוות לערבים' בהפגנת הימין באיילון",
+        "scroll": "אחרי שאלפי מפגיני ימין ניסו לחסום את איילון וקראו 'מוות לערבים', יו\"ר האופוזיציה נתניהו שיבח את המפגינים בלי לגנות את הקריאות.",
+        "coffee": "אלפי מפגיני ימין המתנגדים לממשלתו החדשה של גדי איזנקוט התכנסו בתל אביב מוצאי שבת, כשחלקם חסמו את נתיבי איילון במשך כחמש שעות; חמישה שוטרים נפצעו ו-30 בני אדם נעצרו עד שהכביש נפתח מחדש. בין הקריאות שדווחו בהפגנה היו 'מוות לערבים' ואיומים כלפי יישובים ערביים וכלפי חה\"כ אחמד טיבי. ביום ראשון שוב ניסו פעילי ימין לחסום את איילון, ובניסיון השני נעצרו 16 נוספים.\n\nיו\"ר האופוזיציה והליכוד בנימין נתניהו פנה למפגינים ממצודת זאב, מטה הליכוד בתל אביב, ואמר שימשיך 'להנהיג' אותם נגד מה שכינה 'ממשלת ההונאה', אך לא גינה את האלימות או את הקריאות הגזעניות. במפלגות הערביות הגיבו בזעם: יו\"ר הרשימה המשותפת פרופ' יוסף ג'בארין האשים את נתניהו בכך שהפך את ההסתה נגד האזרחים הערבים ל'שיטה', ואת 'הגזענות למדיניות ואת השנאה לנשק פוליטי'. בתוך הקואליציה, השר לביטחון פנים החדש יאיר גולן אמר שיפעל 'בנחישות' נגד תוקפי שוטרים ועיתונאים, והשרה מירב בן ארי כינתה את המהומות 'מפגן אלים, ברוטלי, גזעני ומגעיל'.",
+        "deep": "## רקע\n\nרחוב קפלן ונתיבי איילון בתל אביב היו במשך שנים מוקד מחאת הרחוב הישראלית: מפגינים פרו-דמוקרטיים השתמשו באותו קטע כביש כדי למחות נגד ממשלת נתניהו ותוכניות ההפיכה המשפטית, לפני המלחמה ובמהלכה. עכשיו, כשאיזנקוט מכהן כראש ממשלה בראש קואליציה אחרת, התפקידים התחלפו - הימין הפוליטי, הנאמן לנתניהו, הוא שמשתמש במחאת המונים ובחסימות כבישים כדי להתנגד לחילופי שלטון שלא נבחרו בקלפי.\n\n## הסיפור\n\nבמוצאי שבת התכנסו בתל אביב אלפי מפגיני ימין נגד ממשלת איזנקוט, כשחלקם חסמו את נתיבי איילון במשך כחמש שעות עד שהמשטרה פינתה אותם; חמישה שוטרים נפצעו וכ-30 מפגינים נעצרו, שוחררו מאוחר יותר בתנאים מגבילים, ושניים נוספים הובאו לדיון בהארכת מעצרם. במשטרה נמסר שהיו ערוכים להפגנה אך לא לעוצמת האלימות שנרשמה. בין הקריאות שדווחו: 'מוות לערבים', איום לשרוף כפר ערבי, וקריאות שהזכירו את חה\"כ אחמד טיבי. קבוצת מפגינים ומשרתי מילואים גם הגיעו לכפר מראר והתעמתו עם פעילי התנועה האסלאמית סמוך לביתו של יו\"ר רע\"ם, חה\"כ מנסור עבאס. המהומות נמשכו גם ביום ראשון, כשפעילי ימין שוב ניסו לחסום את איילון; בניסיון הזה נעצרו 16 בני אדם.\n\nנתניהו, שנותר יו\"ר הליכוד והאופוזיציה לאחר נפילת ממשלתו, פנה למפגיני מוצאי השבת בטלפון ממצודת זאב. הוא תקף את הממשלה החדשה ואמר למפגינים: 'אני אתכם, ואני אמשיך להיות אתכם, ואמשיך להנהיג אתכם'. הוא לא גינה את האלימות בהפגנה ולא את קריאות 'מוות לערבים'. בנפרד, נתניהו התייחס לאירוע שבו תושבים ערבים מטייבה טענו שהותקפו על ידי ההמון סמוך לאיילון - רכבם נהרס ושמשותיו נופצו, הודבקו עליו מדבקות 'ערבים' והופעל נגדם גז פלפל - ותיאורם את האירוע כניסיון לינץ'; נתניהו אמר רק שהוא נאבק ב'ממשלת ההונאה' בעוצמה אך ללא אלימות.\n\n## השפעות מדרגה שנייה\n\nהפרשה הציבה את שרי הקואליציה החדשה במצב של גינוי אלימות שביצעו תומכי המפלגה שהם עצמם החליפו בשלטון, ונתנה אות מוקדם לאופן שבו שר הביטחון הפנים החדש של ישראל מתכוון למצב את עצמו. יאיר גולן, השר הנכנס, אמר שיפעל 'בנחישות נגד תוקפי שוטרים ועיתונאים' ויטפל גם בפשיעה הלאומנית ביהודה ושומרון, תוך שהוא מזכיר 'משבר חוקתי, משבר ביטחוני, משבר ביחסי חוץ, משבר כלכלי, ומעל הכל משבר לאומי וקיטוב פוליטי חסר תקדים' שלדבריו צריך להסתיים. השרה מירב בן ארי כינתה את המהומות באיילון 'מפגן אלים, ברוטלי, גזעני ומגעיל'. מפלגות ונציגים ערבים בכנסת אמרו שהפרשה מוכיחה שההסתה נגד האזרחים הערבים נמשכת גם תחת הסדר הפוליטי החדש כפי שהייתה קודם, והטילו על נתניהו אחריות על כך שלא גינה אותה גם מחוץ לממשלה.\n\n## למה לשים לב\n\n- האם המשטרה תתייחס אחרת לניסיון החסימה הנוסף ביום ראשון, ולכל ניסיון עתידי, לאחר שהודתה שהעריכה בחסר את עוצמת האלימות במוצאי שבת.\n- האם נתניהו, כיו\"ר האופוזיציה, יעמוד בפני לחץ נוסף לגנות במפורש את הקריאות והאלימות, והאם יעשה זאת.\n- כיצד תתפתח בשבועות הקרובים המדיניות האכיפתית של שר הביטחון הפנים החדש יאיר גולן, הן כלפי מפגיני האנטי-ממשלה והן כלפי הפשיעה הלאומנית ביהודה ושומרון.\n- האם דרישות מנהיגים ערבים לפעולת ממשלה נגד ההסתה יתורגמו לתגובה קואליציונית קונקרטית."
+      },
+      "tags": [
+        "protests",
+        "netanyahu",
+        "right-wing",
+        "arab-society"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "קריאות \"מוות לערבים\" בהפגנה: זעם במפלגות הערביות",
+          "url": "https://www.walla.co.il/news/politics/383965697"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "השרה מירב בן ארי על הפגנת הימין והכאוס באיילון: \"מפגן אלים, ברוטלי גזעני ומגעיל\"",
+          "url": "https://www.walla.co.il/news/politics/383965709"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי הכאוס בת\"א: נתניהו וסמוטריץ' במסר תקיף, ביהדות התורה תקפו את המשטרה",
+          "url": "https://www.walla.co.il/news/politics/383965713"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"אמשיך להנהיג אתכם\": נתניהו הודה למפגינים בקפלן - ושיבח את ה\"מורדים\" מגוש השינוי",
+          "url": "https://www.walla.co.il/news/politics/383965691"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי 5 שעות: איילון נפתח לתנועה, 30 נעצרו בהפגנת הימין",
+          "url": "https://www.walla.co.il/news/politics/383965681"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המותקפים שחזרו: \"צעקו 'מוות לערבים' וזרקו ברזלים\" | בלי גינוי - זו תגובת נתניהו",
+          "url": "https://www.ynet.co.il/news/article/r1ep00z2g7l"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "אחרי המהומות: פעילי ימין ניסו לחסום את איילון, 16 נעצרו | תיעוד",
+          "url": "https://www.ynet.co.il/news/article/syi8sunexg"
+        }
+      ]
+    }
+  ]
+}

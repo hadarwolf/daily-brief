@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-14",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-14T03:42:03+00:00",
+  "stories": [
+    {
+      "id": "word-vesting-cliff",
+      "kind": "word",
+      "en": {
+        "headline": "Vesting cliff (תקופת הבשלה ראשונית)",
+        "scroll": "The delay before any of an employee's stock grant actually becomes theirs.",
+        "coffee": "A vesting cliff is the waiting period, usually a year, before an employee owns any of the equity they were promised. Nothing vests during the cliff; then a chunk vests all at once, and the rest trickles in monthly or quarterly after that. Example: \"She left two weeks before her cliff and walked away with zero equity.\"",
+        "deep": "Startups use vesting cliffs to filter out hires who don't work out quickly, and to stop someone from grabbing a large equity stake and leaving almost immediately. The standard structure in tech is \"four-year vesting, one-year cliff\": you get nothing for twelve months, then 25% vests at once, and the remaining 75% vests monthly over the next three years.\n\nThe common confusion is mixing up vesting with ownership of the underlying company stock versus options to buy it later at a fixed price — vesting just determines when you're allowed to exercise or keep either one. Another is assuming the cliff resets if you get promoted or re-granted; usually a new grant gets its own, separate cliff.\n\nMore examples: \"The offer looked generous until I noticed the one-year cliff.\" \"After the cliff, 1/48th of my options vest every month.\" In Hebrew, the term is תקופת הבשלה ראשונית, or informally \"הקליף.\""
+      },
+      "he": {
+        "headline": "Vesting cliff (תקופת הבשלה ראשונית)",
+        "scroll": "פרק הזמן שבו עובד לא מקבל בפועל שום חלק מהאופציות שהובטחו לו.",
+        "coffee": "תקופת הבשלה ראשונית (vesting cliff) היא זמן ההמתנה, בדרך כלל שנה, שבו העובד לא בעל שום חלק מהאקוויטי שהובטח לו. בתום התקופה מבשיל בבת אחת נתח גדול, ואחריו השאר מבשיל בהדרגה, חודש-חודש או רבעון-רבעון. למשל: \"She left two weeks before her cliff and walked away with zero equity\" - היא עזבה שבועיים לפני תום הקליף ויצאה בלי כלום.",
+        "deep": "חברות הזנק משתמשות בקליף כדי לסנן מהר עובדים שלא מסתדרים, ולמנוע ממישהו לקבל נתח אקוויטי משמעותי ולעזוב כמעט מיד. המבנה המקובל בהייטק הוא \"ארבע שנות הבשלה, קליף של שנה\": שום דבר לא מבשיל בשנה הראשונה, ואז 25% מבשילים בבת אחת, והיתרה - 75% - מבשילה בהדרגה מדי חודש במשך שלוש השנים הנוספות.\n\nהבלבול הנפוץ הוא בין הבשלה של המניה עצמה לבין הבשלה של אופציה לרכוש אותה בעתיד במחיר קבוע - הקליף רק קובע מתי מותר לממש או להחזיק בכל אחת מהן. בלבול נוסף הוא ההנחה שהקליף מתאפס בעת קידום או הענקה נוספת; בדרך כלל הענקה חדשה מקבלת קליף נפרד משלה.\n\nעוד דוגמאות: \"The offer looked generous until I noticed the one-year cliff\" - ההצעה נראתה נדיבה עד שראיתי את הקליף של שנה. \"After the cliff, 1/48th of my options vest every month\" - אחרי הקליף, חלק אחד מתוך 48 מהאופציות שלי מבשיל כל חודש. באנגלית העסקית המונח הוא vesting cliff."
+      },
+      "tags": [
+        "vocabulary",
+        "equity",
+        "startups"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-seat-at-the-table",
+      "kind": "word",
+      "en": {
+        "headline": "A seat at the table (מקום ליד השולחן)",
+        "scroll": "Having real influence over a decision, not just being informed about it.",
+        "coffee": "To have \"a seat at the table\" means you're included in the room where a decision actually gets made, with a say in the outcome, rather than hearing about it afterward. The opposite is being consulted for show or briefed after the fact. Example: \"Engineering finally got a seat at the table when pricing decisions are made.\"",
+        "deep": "The phrase is used constantly in corporate and policy contexts to distinguish genuine participation from token consultation. \"Earning a seat at the table\" implies you had to prove your relevance first; \"not even in the room\" is the blunter way to say someone was shut out entirely.\n\nA common confusion is treating it as just \"being invited to the meeting.\" Attending isn't the same as having a seat at the table — you need actual input into the decision, which is why people sometimes say \"I was in the room but didn't have a seat at the table,\" meaning they were present but ignored.\n\nMore examples: \"Without a board seat, the founders lost their seat at the table.\" \"The new CFO made sure finance had a seat at the table on the product roadmap.\" In Hebrew: מקום ליד השולחן, או \"מושב בשולחן ההחלטות\"."
+      },
+      "he": {
+        "headline": "A seat at the table (מקום ליד השולחן)",
+        "scroll": "להיות מי שבאמת משפיע על החלטה, ולא רק מי שמעדכנים אותו עליה.",
+        "coffee": "\"A seat at the table\" פירושו להיות בחדר שבו מתקבלת ההחלטה בפועל, עם השפעה אמיתית על התוצאה, ולא לשמוע עליה רק אחרי מעשה. ההפך הוא להיות מתייעצים איתך למראית עין או לעדכן אותך בדיעבד. למשל: \"Engineering finally got a seat at the table when pricing decisions are made\" - צוות ההנדסה סוף סוף קיבל מקום ליד השולחן כשמתקבלות החלטות תמחור.",
+        "deep": "הביטוי נפוץ מאוד בהקשרים תאגידיים ומדיניים כדי להבחין בין השתתפות אמיתית להתייעצות סמלית. \"Earning a seat at the table\" מרמז שהיה צריך קודם להוכיח רלוונטיות; \"not even in the room\" היא הדרך הבוטה יותר לומר שמישהו הודר לגמרי.\n\nבלבול נפוץ הוא לחשוב שמדובר רק ב\"להיות מוזמן לפגישה\". נוכחות אינה זהה למקום ליד השולחן - צריך השפעה אמיתית על ההחלטה, ולכן לפעמים אומרים \"I was in the room but didn't have a seat at the table\", כלומר נכחתי אך לא נלקחתי בחשבון.\n\nעוד דוגמאות: \"Without a board seat, the founders lost their seat at the table\" - בלי מקום בדירקטוריון, המייסדים איבדו את מקומם ליד השולחן. \"The new CFO made sure finance had a seat at the table on the product roadmap\" - סמנכ\"ל הכספים החדש דאג שלכספים יהיה מקום ליד השולחן בנוגע למפת הדרכים של המוצר. בעברית: מקום ליד השולחן."
+      },
+      "tags": [
+        "vocabulary",
+        "corporate-culture",
+        "decision-making"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-pyrrhic-victory",
+      "kind": "word",
+      "en": {
+        "headline": "Pyrrhic victory (ניצחון פירוס)",
+        "scroll": "A win so costly that it's barely distinguishable from a loss.",
+        "coffee": "A Pyrrhic victory is a win that costs the winner so much that it isn't worth having — named after King Pyrrhus of Epirus, who defeated the Romans but lost so many soldiers that he reportedly said another such victory would ruin him. In business, it describes beating a rival at a price that wipes out the gain. Example: \"They won the bidding war, but at that price it was a Pyrrhic victory.\"",
+        "deep": "The idiom is used whenever a nominal win conceals a real loss: a company that wins a lawsuit but spends more on legal fees than the judgment was worth, or a startup that outlasts a competitor in a price war and inherits a market too damaged to be profitable.\n\nThe common confusion is using it for any narrow or ugly win — a Pyrrhic victory specifically requires that the cost of winning undermines the value of having won, not just that the win was close or inelegant. A team that barely wins a game isn't a Pyrrhic victory; a company that wins a hostile takeover but takes on debt that cripples it for a decade is.\n\nMore examples: \"Cutting the price to beat the competitor was a Pyrrhic victory — they kept the customer but destroyed the margin.\" \"The merger closed, but integration costs made it a Pyrrhic victory for the acquirer.\" In Hebrew: ניצחון פירוס."
+      },
+      "he": {
+        "headline": "Pyrrhic victory (ניצחון פירוס)",
+        "scroll": "ניצחון שעלותו כה גבוהה עד שהוא כמעט שווה להפסד.",
+        "coffee": "ניצחון פירוס הוא ניצחון שעולה למנצח כל כך הרבה שהוא לא שווה את המחיר - על שם המלך פירוס מאפירוס, שניצח את הרומאים אך איבד כל כך הרבה חיילים שלפי המסורת אמר שניצחון נוסף כזה יחסל אותו. בעסקים משתמשים בביטוי כשמנצחים מתחרה אך במחיר שמוחק את הרווח. למשל: \"They won the bidding war, but at that price it was a Pyrrhic victory\" - הם ניצחו במלחמת ההצעות, אבל במחיר הזה זה היה ניצחון פירוס.",
+        "deep": "משתמשים בביטוי בכל פעם שניצחון כביכול מסתיר הפסד אמיתי: חברה שמנצחת בתביעה משפטית אך מוציאה על עורכי דין יותר משווה הפיצוי, או סטארט-אפ ששורד מלחמת מחירים מול מתחרה ויורש שוק פגוע מדי כדי להיות רווחי.\n\nהבלבול הנפוץ הוא להשתמש בביטוי לכל ניצחון צר או לא אלגנטי - ניצחון פירוס דורש ספציפית שעלות הניצחון תערער את הערך שבו, לא רק שהניצחון היה צמוד או מכוער. קבוצה שמנצחת במשחק בקושי היא לא ניצחון פירוס; חברה שמנצחת בהשתלטות עוינת אבל לוקחת חוב שמשתק אותה לעשור היא כן.\n\nעוד דוגמאות: \"Cutting the price to beat the competitor was a Pyrrhic victory\" - הורדת המחיר כדי לנצח את המתחרה הייתה ניצחון פירוס, כי שמרו על הלקוח אך חיסלו את המרווח. \"The merger closed, but integration costs made it a Pyrrhic victory for the acquirer\" - המיזוג נסגר, אבל עלויות המיזוג הפכו אותו לניצחון פירוס עבור הרוכשת. בעברית: ניצחון פירוס."
+      },
+      "tags": [
+        "vocabulary",
+        "idiom",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-price-elasticity",
+      "kind": "concept",
+      "en": {
+        "headline": "Price elasticity of demand",
+        "scroll": "How much demand drops when price rises — the single number that tells you whether raising prices makes or loses money.",
+        "coffee": "Price elasticity of demand measures how sensitive buyers are to a price change: if a 10% price increase causes a 20% drop in units sold, demand is \"elastic\" and that price hike loses revenue. If the same increase only costs you 2% of sales, demand is \"inelastic\" and the hike makes money.\n\nElasticity depends mainly on substitutes. Insulin is inelastic — diabetics need it regardless of price. A specific brand of soda is elastic — shoppers switch easily if it gets pricier. This is why utilities and patented drugs can raise prices with little volume loss, while commodity goods can't.",
+        "deep": "## The idea\n\nPrice elasticity of demand is the percentage change in quantity demanded divided by the percentage change in price. An elasticity of -2 means a 1% price rise causes a 2% drop in units sold. Anything with a magnitude above 1 is \"elastic\" (demand is sensitive to price); below 1 is \"inelastic\" (demand barely moves).\n\n## Why it matters for revenue\n\nRevenue is price times quantity, so the effect of a price change depends entirely on elasticity:\n- If demand is elastic, raising price *reduces* total revenue, because the drop in units sold outweighs the higher price per unit.\n- If demand is inelastic, raising price *increases* total revenue, because you keep almost all your customers while charging them more.\n\nThis is the whole logic behind why airlines, cable companies and drugmakers behave so differently from grocery chains when setting prices.\n\n## A worked example\n\nSay a SaaS company sells 1,000 seats a month at $50 each — $50,000 in monthly revenue. It considers raising the price to $55 (a 10% increase).\n\n- If elasticity is -0.5 (inelastic — switching tools is painful, so churn is low): quantity falls by about 5%, to 950 seats. New revenue: 950 × $55 = $52,250. The price increase paid off.\n- If elasticity is -2.5 (elastic — competitors offer a similar product with easy migration): quantity falls by about 25%, to 750 seats. New revenue: 750 × $55 = $41,250. The price increase lost nearly $9,000 a month.\n\nSame price change, opposite outcome, purely because of how substitutable the product is.\n\n## What drives elasticity\n\n- **Substitutes**: more close substitutes means more elastic demand.\n- **Necessity vs. luxury**: necessities (insulin, electricity) are inelastic; discretionary goods (vacations, a second car) are elastic.\n- **Switching costs**: enterprise software with painful migrations behaves inelastically even though, in principle, substitutes exist.\n- **Share of budget**: cheap items people barely notice (a $0.10 price bump on gum) are more inelastic than big-ticket items.\n\n## What to watch for\n\nCompanies often discover their actual elasticity the hard way, through an A/B-tested price change or a failed price hike that triggers a wave of cancellations. Pricing teams that run small, measured price tests are effectively estimating elasticity in real time before committing to a full rollout."
+      },
+      "he": {
+        "headline": "Price elasticity of demand (אלסטיות הביקוש למחיר)",
+        "scroll": "כמה הביקוש נופל כשהמחיר עולה - המספר שקובע אם העלאת מחיר תרוויח או תפסיד כסף.",
+        "coffee": "אלסטיות הביקוש למחיר (price elasticity of demand) מודדת עד כמה הקונים רגישים לשינוי במחיר: אם העלאת מחיר של 10% גורמת לירידה של 20% בכמות הנמכרת, הביקוש \"אלסטי\" (elastic) והעלאת המחיר ההיא מפסידה הכנסות. אם אותה העלאה עולה רק 2% מהמכירות, הביקוש \"לא-אלסטי\" (inelastic) וההעלאה מרוויחה.\n\nהאלסטיות תלויה בעיקר בקיום תחליפים. אינסולין הוא לא-אלסטי - חולי סוכרת זקוקים לו בכל מחיר. מותג ספציפי של משקה מוגז הוא אלסטי - קונים עוברים בקלות למותג אחר אם הוא מתייקר. זו הסיבה שחברות תשתית ותרופות בפטנט יכולות להעלות מחירים כמעט בלי לאבד נפח מכירות, בעוד מוצרי מדף רגילים לא יכולים.",
+        "deep": "## הרעיון\n\nאלסטיות הביקוש למחיר היא האחוז שבו משתנה הכמות המבוקשת, חלקי האחוז שבו משתנה המחיר. אלסטיות של 2- פירושה שעלייה של 1% במחיר גוררת ירידה של 2% בכמות הנמכרת. כל ערך שהגודל המוחלט שלו גדול מ-1 נחשב \"אלסטי\" (הביקוש רגיש למחיר); מתחת ל-1 נחשב \"לא-אלסטי\" (הביקוש כמעט לא זז).\n\n## למה זה חשוב להכנסות\n\nהכנסה היא מחיר כפול כמות, כך שההשפעה של שינוי מחיר תלויה כולה באלסטיות:\n- אם הביקוש אלסטי, העלאת מחיר *מקטינה* את ההכנסה הכוללת, כי הירידה בכמות הנמכרת גוברת על המחיר הגבוה יותר ליחידה.\n- אם הביקוש לא-אלסטי, העלאת מחיר *מגדילה* את ההכנסה הכוללת, כי כמעט כל הלקוחות נשארים, אבל משלמים יותר.\n\nזה כל ההיגיון שמסביר למה חברות תעופה, חברות כבלים וחברות תרופות מתנהגות אחרת לגמרי מרשתות מכולת כשהן קובעות מחירים.\n\n## דוגמה מספרית\n\nנניח שחברת SaaS מוכרת 1,000 מנויים בחודש במחיר של 50$ כל אחד - 50,000$ הכנסה חודשית. היא שוקלת להעלות את המחיר ל-55$ (עלייה של 10%).\n\n- אם האלסטיות היא 0.5- (לא-אלסטי - מעבר לכלי מתחרה כואב, כך שהנטישה נמוכה): הכמות יורדת בכ-5%, ל-950 מנויים. הכנסה חדשה: 950 × 55$ = 52,250$. העלאת המחיר השתלמה.\n- אם האלסטיות היא 2.5- (אלסטי - מתחרים מציעים מוצר דומה עם מעבר קל): הכמות יורדת בכ-25%, ל-750 מנויים. הכנסה חדשה: 750 × 55$ = 41,250$. העלאת המחיר הפסידה כמעט 9,000$ בחודש.\n\nאותו שינוי מחיר, תוצאה הפוכה, אך ורק בגלל מידת יכולת ההחלפה של המוצר.\n\n## מה קובע את האלסטיות\n\n- **תחליפים**: ככל שיש יותר תחליפים קרובים, הביקוש אלסטי יותר.\n- **צורך מול מותרות**: מוצרי צורך (אינסולין, חשמל) הם לא-אלסטיים; מוצרים לא הכרחיים (חופשות, רכב שני) הם אלסטיים.\n- **עלויות מעבר**: תוכנה ארגונית עם מעבר כואב מתנהגת כלא-אלסטית גם אם, עקרונית, קיימים תחליפים.\n- **נתח מהתקציב**: פריטים זולים שכמעט לא שמים לב אליהם (ייקור של 10 סנט במסטיק) לא-אלסטיים יותר מפריטים יקרים.\n\n## למה לשים לב\n\nחברות רבות מגלות את האלסטיות האמיתית שלהן בדרך הקשה, דרך שינוי מחיר שנבדק ב-A/B או דרך העלאת מחיר כושלת שמעוררת גל ביטולים. צוותי תמחור שמריצים בדיקות מחיר קטנות ומדודות בפועל אומדים את האלסטיות בזמן אמת לפני שהם מתחייבים להשקה מלאה."
+      },
+      "tags": [
+        "concept",
+        "pricing",
+        "economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-apollo-17",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1972: Gene Cernan becomes the last person to walk on the Moon",
+        "scroll": "On this day in 1972, Apollo 17 astronaut Gene Cernan finished the mission's third moonwalk and became the last human to stand on the lunar surface — still true 54 years later.",
+        "coffee": "On 14 December 1972, NASA astronaut Gene Cernan climbed back into the Apollo 17 lunar module after completing the mission's third and final moonwalk, or EVA (extravehicular activity) — any activity an astronaut performs outside a spacecraft. As he did, he became the most recent person to walk on the Moon, a record that still stands today.\n\nApollo 17 was the sixth and last crewed Moon landing of the Apollo program. Budget cuts and shifting priorities ended the program afterward, and no human has returned to the lunar surface since — making an event that seemed like a routine milestone at the time into a 54-year-old record with no end date yet.",
+        "deep": "## The event\n\nOn 14 December 1972, astronaut Eugene \"Gene\" Cernan completed the third and final moonwalk of the Apollo 17 mission, climbed the ladder back into the lunar module Challenger, and left the Moon's surface. His crewmate Harrison Schmitt — the only professional geologist to walk on the Moon — had gone up just before him. Since that moment, no human being has set foot on the Moon again.\n\n## Background\n\nApollo 17 was NASA's sixth and final crewed lunar landing, launched on 7 December 1972 and landing in the Taurus-Littrow valley, chosen for its geological diversity. Over three moonwalks totaling about 22 hours, Cernan and Schmitt collected 110 kilograms of lunar samples, including the famous \"orange soil\" that turned out to be ancient volcanic glass beads — evidence of explosive volcanic activity billions of years ago.\n\nThe mission capped the Apollo program, which had cost roughly $25 billion (well over $150 billion in today's dollars) and put twelve astronauts on the Moon between 1969 and 1972. By 1972, public and congressional enthusiasm had faded: the Moon race against the Soviet Union had already been won, the Vietnam War and domestic priorities were competing for federal budget, and three planned later missions (Apollo 18, 19 and 20) had already been cancelled.\n\n## Second-order effects\n\nCernan's last steps turned out to mark the end of an era rather than a pause in one. NASA's human spaceflight program pivoted to low Earth orbit — Skylab, the Space Shuttle, and the International Space Station — none of which left Earth orbit, let alone reached the Moon. For over five decades, all crewed lunar exploration has existed only in historical record and in planning documents for future missions.\n\n## What to watch next\n\nNASA's Artemis program aims to return humans to the Moon, with Artemis III intended to land astronauts near the lunar south pole. The mission has faced repeated delays due to spacecraft and spacesuit development timelines; current target dates sit in the later 2020s, though the program has a history of slipping. Until a crewed landing actually succeeds, Gene Cernan's record — now extending past half a century — continues to hold, a reminder that progress in space exploration has not been a straight line."
+      },
+      "he": {
+        "headline": "1972: ג'ין סרנן הופך לאדם האחרון שהלך על הירח",
+        "scroll": "ב-14 בדצמבר 1972 סיים האסטרונאוט ג'ין סרנן ממשימת אפולו 17 את הליכת הירח השלישית של המשימה, והפך לבן האדם האחרון שעמד על פני הירח - וזה עדיין נכון 54 שנה אחר כך.",
+        "coffee": "ב-14 בדצמבר 1972 טיפס האסטרונאוט של נאס\"א ג'ין סרנן בחזרה למודול הנחיתה של אפולו 17 לאחר שהשלים את הליכת הירח השלישית והאחרונה של המשימה - EVA (extravehicular activity), כל פעילות שאסטרונאוט מבצע מחוץ לחללית. ברגע הזה הוא הפך לאדם האחרון, עד היום, שהלך על הירח - שיא שעדיין עומד בעינו.\n\nאפולו 17 הייתה הנחיתה המאוישת השישית והאחרונה על הירח בתוכנית אפולו. קיצוצי תקציב ושינוי סדרי עדיפויות הביאו לסיום התוכנית מיד אחריה, ומאז לא חזר אף אדם לפני הירח - כך שאירוע שנראה באותו זמן כאבן דרך שגרתית הפך לשיא בן 54 שנה שטרם נשבר.",
+        "deep": "## האירוע\n\nב-14 בדצמבר 1972 השלים האסטרונאוט יוג'ין (ג'ין) סרנן את הליכת הירח השלישית והאחרונה של משימת אפולו 17, טיפס בסולם בחזרה למודול הנחיתה צ'לנג'ר, ועזב את פני הירח. חברו לצוות הריסון שמיט - הגיאולוג המקצועי היחיד שהלך אי פעם על הירח - עלה רגע לפניו. מאז אותו רגע, אף בן אדם לא דרך שוב על הירח.\n\n## רקע\n\nאפולו 17 הייתה הנחיתה המאוישת השישית והאחרונה של נאס\"א על הירח, שהשוגרה ב-7 בדצמבר 1972 ונחתה בעמק טאורוס-ליטרו, שנבחר בשל מגוונו הגיאולוגי. בשלוש הליכות ירח שנמשכו בסך הכול כ-22 שעות, אספו סרנן ושמיט 110 ק\"ג של דגימות ירח, ובהן \"האדמה הכתומה\" המפורסמת, שהתבררה ככדוריות זכוכית געשית עתיקות - עדות לפעילות געשית נפיצה שהתרחשה לפני מיליארדי שנים.\n\nהמשימה חתמה את תוכנית אפולו, שעלתה כ-25 מיליארד דולר (הרבה מעל 150 מיליארד דולר בערכי היום) והביאה שנים עשר אסטרונאוטים לירח בין 1969 ל-1972. עד 1972 התלהבות הציבור והקונגרס דעכה: מרוץ הירח מול ברית המועצות כבר הוכרע, מלחמת וייטנאם ועדיפויות פנימיות התחרו על התקציב הפדרלי, ושלוש משימות מתוכננות נוספות (אפולו 18, 19 ו-20) כבר בוטלו.\n\n## השפעות מדרגה שנייה\n\nהצעדים האחרונים של סרנן התבררו כסיום של עידן, לא כהפסקה זמנית בו. תוכנית הטיסות המאוישות של נאס\"א פנתה למסלול נמוך סביב כדור הארץ - סקיילאב, מעבורת החלל ותחנת החלל הבינלאומית - אף אחת מהן לא יצאה ממסלול כדור הארץ, קל וחומר הגיעה לירח. במשך למעלה מחמישה עשורים, חקר ירח מאויש קיים רק בתיעוד היסטורי ובמסמכי תכנון למשימות עתידיות.\n\n## למה לצפות הלאה\n\nתוכנית ארטמיס של נאס\"א שואפת להחזיר בני אדם לירח, כאשר ארטמיס 3 אמורה להנחית אסטרונאוטים ליד הקוטב הדרומי של הירח. המשימה ספגה עיכובים חוזרים עקב לוחות הזמנים של פיתוח החללית וחליפות החלל; יעדי התאריך הנוכחיים נמצאים בשנות ה-20 המאוחרות, אם כי לתוכנית יש היסטוריה של דחיות. עד שנחיתה מאוישת תצליח בפועל, השיא של ג'ין סרנן - שמתמשך כעת מעבר לחצי מאה - ממשיך לעמוד, תזכורת לכך שההתקדמות בחקר החלל לא הייתה קו ישר."
+      },
+      "tags": [
+        "space",
+        "history",
+        "nasa"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+          "url": "https://en.wikipedia.org/wiki/Extravehicular_activity"
+        }
+      ]
+    }
+  ]
+}

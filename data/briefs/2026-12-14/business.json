@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-14",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-14T03:42:03+00:00",
+  "stories": [
+    {
+      "id": "ai-chip-backed-debt",
+      "kind": "analysis",
+      "en": {
+        "headline": "AI Chip-Backed Debt Tops $200 Billion — Built on an Asset That Ages Fast",
+        "scroll": "Lenders have packaged over $200 billion in loans backed by AI chips into a new, fast-growing debt market — but unlike the planes and buildings that typically secure such deals, chips lose most of their value within a few years.",
+        "coffee": "A new corner of the credit markets has quietly passed $200 billion: loans where the collateral isn't a company's revenue but the Nvidia chips and servers inside AI data centers. Lenders — banks and, increasingly, private credit funds — are structuring these deals the same way they've long financed mortgages, car loans, and aircraft leases: bundle predictable cash flows, back them with a physical asset, and sell claims on the result. Bankers expect this chip-backed market to grow faster than the debt raised to build the data centers themselves.\n\nThe twist is the collateral. A house or a jet holds much of its value for decades, giving lenders confidence they can recover their money even if a borrower defaults. A GPU doesn't: each new generation from Nvidia can make the previous one's resale value fall sharply within two or three years, long before a typical loan matures. That mismatch between how fast the debt is repaid and how fast the underlying hardware loses value is the risk nobody has fully priced yet.\n\nWorth watching: how rating agencies model that depreciation, and whether non-bank lenders — who hold more of this risk than regulated banks — are stress-testing for a sharper AI capex slowdown than today's bullish assumptions allow for.",
+        "deep": "## Background\nAsset-backed securitization is a decades-old technique: a lender (or group of lenders) packages loans backed by a physical or financial asset — mortgages, car loans, credit-card receivables, aircraft leases — into a security, then sells pieces of the resulting cash flows to investors. It works because investors can price the deal using two things: how reliably borrowers pay, and how much the underlying collateral would fetch if they don't. A 30-year mortgage is backed by a house that, on average over decades, holds or gains value. A jet lease is backed by an aircraft with a well-understood multi-decade depreciation curve. Lenders who have done this for mortgages and planes are now doing it for one of the newest and most capital-intensive assets in the economy: the chips and servers inside AI data centers.\n\n## The story\nFinancial Times reporting puts the volume of chip-backed AI debt deals above $200 billion, with bankers expecting this new asset class to outpace debt raised directly against data centers in the years ahead. The structure is straightforward: a company — often a \"neocloud\" or AI infrastructure operator — borrows against a pool of GPUs and servers, using the hardware itself, and the long-term compute contracts tied to it, as collateral. Lenders like it because it lets fast-growing AI infrastructure firms raise debt without diluting equity, and because demand for compute currently looks insatiable, making the underlying cash flows look safe.\n\n## Second-order effects\nThe risk is depreciation speed, not borrower credit quality. Nvidia's product cycle moves in roughly 18-24 month steps; each new chip generation can make the prior one dramatically less valuable on the resale market, both because performance-per-dollar jumps and because operators prefer running the newest silicon for cost and power efficiency. A loan structured to be repaid over 5-7 years, backed by hardware that may be worth a fraction of its original price in 3 years, has a timing mismatch between debt amortization and collateral value that doesn't exist in a mortgage or an aircraft lease.\n\nThis is structurally similar to a concern that preceded the 2008 financial crisis: securitized debt priced on the assumption that collateral values were stable, when in fact they were cyclical and correlated. If AI capex growth slows — because of a pause in enterprise AI adoption, a shift to more efficient chips that need fewer of them, or oversupply of compute — multiple risks hit at once: resale values of older chips fall further, lenders who modeled recovery rates based on today's tight chip supply get a worse outcome than expected, and because much of this lending sits with private credit funds rather than regulated banks, losses could surface with less transparency and less regulatory buffer than in a traditional banking crisis.\n\n## What to watch next\nThree signals worth tracking: first, whether credit rating agencies publish depreciation assumptions for chip-backed deals that are more conservative than the data-center operators' own accounting, which has in some cases assumed useful lives of five years or more for GPUs that functionally age out in half that time. Second, whether spreads on this debt widen as a leading indicator of market concern, even before any actual defaults. Third, who ends up holding the risk — banks, who are more regulated and face stricter capital rules, or private credit funds, who have expanded aggressively into this space and whose losses would be harder to see coming. If the AI capex boom continues uninterrupted, the mismatch never gets tested. If it slows even moderately, this market is the first place to look for stress."
+      },
+      "he": {
+        "headline": "חוב מגובה שבבי AI חוצה 200 מיליארד דולר — על נכס שמתיישן מהר",
+        "scroll": "גופי אשראי איגחו (securitized) הלוואות בהיקף של למעלה מ-200 מיליארד דולר המגובות בשבבי AI — אך בניגוד למטוסים ולבניינים שבדרך כלל משמשים כבטוחה בעסקאות כאלה, שבבים מאבדים את רוב ערכם תוך שנים ספורות.",
+        "coffee": "פינה חדשה בשוק האשראי חצתה בשקט את רף ה-200 מיליארד דולר: הלוואות שבהן הבטוחה (collateral) אינה ההכנסות של חברה, אלא שבבי ה-Nvidia והשרתים שבתוך מרכזי נתוני ה-AI. גופי אשראי — בנקים, ובמידה גוברת קרנות אשראי פרטי (private credit) — בונים עסקאות כאלה באותה שיטה שבה מממנים כבר עשרות שנים משכנתאות, הלוואות רכב וחכירות מטוסים: אוגדים תזרימי מזומנים צפויים, מגבים אותם בנכס פיזי, ומוכרים למשקיעים זכויות על התוצאה. איגוח (securitization) כזה הוא טכניקה ותיקה, אך עכשיו היא מיושמת על אחד הנכסים העתירי-ההון והחדשים ביותר במשק.\n\nהעוקץ הוא הבטוחה עצמה. בית או מטוס שומרים על רוב ערכם לאורך עשרות שנים, מה שמעניק לגופי האשראי ביטחון שיוכלו להיפרע גם אם הלווה יחדל פירעון. שבב גרפי (GPU) אינו כזה: כל דור חדש של Nvidia יכול להפיל את ערך המכירה החוזרת של הדור הקודם בחדות תוך שנתיים-שלוש, הרבה לפני שההלוואה הטיפוסית מגיעה לפירעון מלא. הפער הזה בין קצב החזר החוב לקצב ירידת הערך של הציוד הוא הסיכון שאף אחד עוד לא תמחר במלואו.\n\nכדאי לעקוב אחרי: האם סוכנויות הדירוג מתמחרות נכון את הפחת (depreciation) בעסקאות הללו, והאם גופי אשראי לא-בנקאיים — המחזיקים בחלק גדול מהסיכון הזה — בודקים את עמידותם מול האטה חדה יותר בהשקעות ה-AI ממה שההנחות האופטימיות של היום מניחות.",
+        "deep": "## רקע\nאיגוח נכסים (asset-backed securitization) הוא טכניקה פיננסית בת עשרות שנים: גוף מלווה (או קבוצת מלווים) אוגד הלוואות המגובות בנכס פיזי או פיננסי — משכנתאות, הלוואות רכב, חובות כרטיסי אשראי, חכירות מטוסים — לכדי נייר ערך, ואז מוכר למשקיעים פלחים מתזרים המזומנים שנוצר. השיטה עובדת כי משקיעים יכולים לתמחר את העסקה לפי שני פרמטרים: עד כמה אמינים הלווים בהחזר התשלומים, וכמה שווה הבטוחה אם הם לא יחזירו. משכנתא ל-30 שנה מגובה בבית ש(בממוצע, לאורך עשורים) שומר או מעלה את ערכו. חכירת מטוס מגובה בכלי טיס שעקומת הפחת שלו לאורך עשורים מובנת וידועה היטב. גופי אשראי שעשו זאת במשכנתאות ובמטוסים עושים זאת כעת לאחד הנכסים העתירי-ההון והחדשים ביותר במשק: השבבים והשרתים שבתוך מרכזי נתוני ה-AI.\n\n## הסיפור\nעל פי דיווח של ה-Financial Times, היקף עסקאות החוב המגובות בשבבי AI חצה את ה-200 מיליארד דולר, ובנקאים מעריכים שמעמד הנכסים החדש הזה יצמח מהר יותר מהחוב שגויס ישירות כנגד מרכזי נתונים. המבנה פשוט: חברה — לרוב מפעילת תשתיות AI (לעיתים מכונה \"ענן חדש\", neocloud) — לווה כנגד מאגר של שבבי GPU ושרתים, כשהציוד עצמו, יחד עם חוזי כוח המחשוב ארוכי הטווח הקשורים אליו, משמש כבטוחה. גופי האשראי אוהבים את המבנה הזה כי הוא מאפשר לחברות תשתית AI צומחות לגייס חוב בלי לדלל את בעלי המניות, ומכיוון שהביקוש לכוח מחשוב נראה כיום בלתי נדלה — מה שגורם לתזרים המזומנים להיראות בטוח.\n\n## השלכות מסדר שני\nהסיכון כאן הוא קצב הפחת, לא איכות האשראי של הלווה. מחזור המוצרים של Nvidia נע בקפיצות של כ-18-24 חודשים; כל דור חדש של שבבים יכול להפיל דרמטית את ערך השבבים הקודמים בשוק היד השנייה, הן בגלל קפיצה ביחס ביצועים-לדולר והן משום שמפעילים מעדיפים להריץ את הסיליקון העדכני ביותר מטעמי עלות ויעילות אנרגטית. הלוואה שנבנתה להחזר לאורך 5-7 שנים, המגובה בציוד ששוויו עלול לרדת לשבריר משוויו המקורי תוך 3 שנים, יוצרת פער תזמון בין החזר החוב לערך הבטוחה — פער שלא קיים במשכנתא או בחכירת מטוס.\n\nמבנית, זה מזכיר חשש שקדם למשבר הפיננסי של 2008: חוב מאוגח שתומחר לפי הנחה שערכי הבטוחות יציבים, כשבפועל הם היו מחזוריים ומתואמים זה לזה. אם קצב הגידול בהשקעות ה-AI (capex) יואט — בשל הפסקה באימוץ AI ארגוני, מעבר לשבבים יעילים יותר שדורשים פחות מהם, או עודף היצע בכוח מחשוב — כמה סיכונים יתממשו בו-זמנית: ערכי המכירה החוזרת של שבבים ישנים ירדו עוד יותר, גופי אשראי שתמחרו שיעורי השבה (recovery rates) לפי מחסור נוכחי בשבבים יקבלו תוצאה גרועה מהצפוי, ומכיוון שחלק גדול מהאשראי הזה מוחזק בידי קרנות אשראי פרטי ולא בנקים מפוקחים, הפסדים עלולים לצוץ עם פחות שקיפות ופחות כריות רגולטוריות מאשר במשבר בנקאי מסורתי.\n\n## מה לעקוב אחריו הלאה\nשלושה אותות כדאי לעקוב אחריהם: ראשית, האם סוכנויות הדירוג מפרסמות הנחות פחת לעסקאות המגובות בשבבים שמחמירות יותר מהחשבונאות של מפעילי מרכזי הנתונים עצמם, שבמקרים מסוימים הניחה אורך חיים שימושי של חמש שנים ומעלה עבור GPU-ים שמתיישנים פונקציונלית בתוך מחצית מהזמן הזה. שנית, האם המרווחים (spreads) על החוב הזה מתרחבים כאינדיקטור מקדים לדאגה בשוק, עוד לפני חדלויות פירעון בפועל. שלישית, מי בסוף מחזיק בסיכון — בנקים, המפוקחים יותר וכפופים לכללי הון מחמירים, או קרנות אשראי פרטי, שהתרחבו באגרסיביות לתחום הזה וקשה יותר לצפות מראש את הפסדיהן. אם הבום בהשקעות ה-AI יימשך ללא הפרעה, הפער הזה לעולם לא ייבחן. אם הוא יואט ולו במתינות, השוק הזה יהיה המקום הראשון שבו כדאי לחפש סימני לחץ."
+      },
+      "tags": [
+        "ai",
+        "securitization",
+        "credit-markets",
+        "nvidia"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Chip-backed AI debt deals surpass $200bn",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4149.3901,
+      "prev_close": 4113.9302,
+      "change_pct": 0.86,
+      "as_of": "2026-12-11"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7066.1699,
+      "prev_close": 7046.5698,
+      "change_pct": 0.28,
+      "as_of": "2026-12-11"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3182,
+      "prev_close": 3.3043,
+      "change_pct": 0.42,
+      "as_of": "2026-12-14"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 83.7,
+      "prev_close": 84.77,
+      "change_pct": -1.26,
+      "as_of": "2026-12-13"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 47356.9219,
+      "prev_close": 47602.0625,
+      "change_pct": -0.51,
+      "as_of": "2026-12-14"
+    }
+  }
+}

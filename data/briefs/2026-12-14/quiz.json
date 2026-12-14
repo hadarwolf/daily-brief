@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "id": "quiz-ai-chip-debt",
+      "section": "business",
+      "story_id": "ai-chip-backed-debt",
+      "answer_index": 0,
+      "en": {
+        "question": "Why is the new $200 billion market in AI-chip-backed loans considered riskier than traditional asset-backed loans like mortgages or aircraft leases?",
+        "options": [
+          "The collateral (GPUs) loses most of its resale value within two or three years, much faster than the loan is repaid",
+          "The loans carry much higher interest rates than mortgages",
+          "Nvidia refuses to let lenders use its chips as collateral",
+          "Private credit funds are legally barred from holding this kind of debt"
+        ],
+        "explanation": "Unlike a house or a jet, a GPU's resale value can collapse within two or three years as new chip generations arrive, well before a typical loan matures."
+      },
+      "he": {
+        "question": "מדוע השוק החדש של 200 מיליארד דולר בהלוואות המגובות בשבבי AI נחשב מסוכן יותר מהלוואות מגובות-נכס מסורתיות כמו משכנתאות או חכירות מטוסים?",
+        "options": [
+          "הבטוחה (שבבי ה-GPU) מאבדת את רוב ערך המכירה החוזרת שלה תוך שנתיים-שלוש, הרבה יותר מהר מקצב החזר ההלוואה",
+          "ההלוואות נושאות ריבית גבוהה בהרבה ממשכנתאות",
+          "Nvidia מסרבת לאפשר לגופי אשראי להשתמש בשבבים שלה כבטוחה",
+          "לקרנות אשראי פרטי אסור על פי חוק להחזיק בחוב מסוג זה"
+        ],
+        "explanation": "בניגוד לבית או למטוס, ערך המכירה החוזרת של GPU יכול לקרוס תוך שנתיים-שלוש עם הגעת דורות שבבים חדשים, הרבה לפני שההלוואה הטיפוסית מגיעה לפירעון מלא."
+      }
+    },
+    {
+      "id": "quiz-hdcp-ai-crack",
+      "section": "tech",
+      "story_id": "hdcp-ai-agent-crack",
+      "answer_index": 0,
+      "en": {
+        "question": "What made the HDCP key-extraction story notable, given that HDCP cracks themselves aren't new?",
+        "options": [
+          "An AI agent did the large-scale key extraction across 303 monitor models, a task that would be slow and tedious for a human to do by hand",
+          "It was the first time HDCP had ever been broken",
+          "It proved that 4K streaming piracy is now technically impossible to stop",
+          "The monitor manufacturers admitted they had never encrypted their keys"
+        ],
+        "explanation": "The story drew attention because an AI agent, not a human researcher, carried out the large-scale extraction of keys from 303 monitor models."
+      },
+      "he": {
+        "question": "מה הפך את סיפור חילוץ מפתחות ה-HDCP לבולט, בהתחשב בכך שפריצות HDCP עצמן אינן חדשות?",
+        "options": [
+          "סוכן AI ביצע את חילוץ המפתחות בקנה מידה גדול על פני 303 דגמי צגים, משימה שהייתה איטית ומייגעת לביצוע ידני על ידי בן אדם",
+          "זו הייתה הפעם הראשונה ש-HDCP נפרץ אי פעם",
+          "הוכח שפיראטיות של סטרימינג 4K בלתי אפשרית מבחינה טכנית לעצירה כעת",
+          "יצרני הצגים הודו שמעולם לא הצפינו את המפתחות שלהם"
+        ],
+        "explanation": "הסיפור משך תשומת לב כי סוכן AI, ולא חוקר אנושי, ביצע את חילוץ המפתחות בקנה מידה גדול מ-303 דגמי צגים."
+      }
+    },
+    {
+      "id": "quiz-price-elasticity",
+      "section": "learn",
+      "story_id": "concept-price-elasticity",
+      "answer_index": 3,
+      "en": {
+        "question": "Why can a company like a utility or a patented-drug maker raise prices with little loss in sales volume, while a soda brand usually can't?",
+        "options": [
+          "Soda drinkers are on average wealthier than utility customers",
+          "Patented drugs and utilities are exempt from supply and demand",
+          "Utilities and drug makers are legally required to raise prices every year",
+          "Demand for the utility or drug is inelastic because buyers have few or no substitutes, while the soda has close substitutes buyers can switch to"
+        ],
+        "explanation": "Elasticity depends mainly on the availability of substitutes: buyers with few alternatives (inelastic demand) keep buying despite a price hike, while buyers who can easily switch brands (elastic demand) do not."
+      },
+      "he": {
+        "question": "מדוע חברה כמו חברת תשתית או יצרנית תרופה בפטנט יכולה להעלות מחירים כמעט בלי לאבד נפח מכירות, בעוד מותג משקה מוגז בדרך כלל לא יכול?",
+        "options": [
+          "שותי משקאות מוגזים עשירים בממוצע יותר מלקוחות חברות תשתית",
+          "תרופות בפטנט וחברות תשתית פטורות מחוקי היצע וביקוש",
+          "חברות תשתית ויצרניות תרופות מחויבות על פי חוק להעלות מחירים כל שנה",
+          "הביקוש לתשתית או לתרופה לא-אלסטי כי לקונים יש מעט או אין תחליפים, בעוד למשקה המוגז יש תחליפים קרובים שהקונים יכולים לעבור אליהם"
+        ],
+        "explanation": "האלסטיות תלויה בעיקר בקיום תחליפים: קונים עם מעט חלופות (ביקוש לא-אלסטי) ממשיכים לקנות למרות העלאת מחיר, בעוד קונים שיכולים לעבור בקלות למותג אחר (ביקוש אלסטי) לא."
+      }
+    }
+  ]
+}
