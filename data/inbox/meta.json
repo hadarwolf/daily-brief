@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "prepared_at": "2026-12-13T17:13:26+00:00",
+ "date": "2026-12-14",
+ "prepared_at": "2026-12-14T03:33:54+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -24,18 +24,11 @@
   "is_match_day": true,
   "events": [
    {
-    "sport": "soccer",
-    "competition": "Premier League",
-    "home": "Arsenal",
-    "away": "Bournemouth",
-    "kickoff_utc": "2026-12-13T14:00:00Z"
-   },
-   {
     "sport": "nba",
     "competition": "NBA",
-    "home": "Brooklyn Nets",
-    "away": "Boston Celtics",
-    "kickoff_utc": "2026-12-13T20:00:00.000Z"
+    "home": "Detroit Pistons",
+    "away": "Brooklyn Nets",
+    "kickoff_utc": "2026-12-15T00:00:00.000Z"
    }
   ]
  },
@@ -56,25 +49,25 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3043,
-   "prev_close": 3.2728,
-   "change_pct": 0.96,
-   "as_of": "2026-12-11"
+   "last": 3.3182,
+   "prev_close": 3.3043,
+   "change_pct": 0.42,
+   "as_of": "2026-12-14"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 83.04,
-   "prev_close": 90.18,
-   "change_pct": -7.92,
-   "as_of": "2026-12-11"
+   "last": 83.7,
+   "prev_close": 84.77,
+   "change_pct": -1.26,
+   "as_of": "2026-12-13"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47656.0898,
+   "last": 47356.9219,
    "prev_close": 47602.0625,
-   "change_pct": 0.11,
-   "as_of": "2026-12-13"
+   "change_pct": -0.51,
+   "as_of": "2026-12-14"
   }
  },
- "essays_fetched": 4
+ "essays_fetched": 5
 }

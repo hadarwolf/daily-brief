@@ -1,11 +1,13 @@
-1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may be continuing in unexpected and welcome directions.
+By Joshua Saxe, read the whole piece. Excerpt:
 
-2. Hermione Lee, Anita Brookner: Art and Life. I saw this book on so many “best of the year” lists, I felt I had to try it, even while having only minimal interest in Brookner per se. It deserves its place on those lists, being immaculately written, full of information, and basically having no flaws.
+Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans.
 
-3. Rahel Jaeggi, Progress and Regression. I read the author to be a left-wing Hegelian of sorts? Most of this book is quite good, defending progress as a coherent notion for political philosophy. But why is she so allergic to the concepts of “gdp” and also “happiness”? Or “what people would choose?” They do not have to be the whole story. Somehow everything has to be set up so everyone is convinced, from the get-go, that her approach will not yield anything other than a left-leaning world view. She has placed a sad intellectual restriction on herself.
+I have not seen a convincing rebuttal, though there is plenty of “just wait” talk. But note this:
 
-4. Mark Alznauer, Hegel’s Sole Idea: The Last Great Metaphysical System. If you are curious about Hegel, this is a good place to start: “…Hegel defines philosophy as the attempt to transform our representations and thoughts into concepts, and that this project is motivated by a view of metaphysical reality as captured by a complex system of concrete concepts or objective kinds, all derivable from reason itself or, to be more precise, from “the concept.” Glad we got more precise on that one! But do not blame Alznauer, he is moving us in the direction of greater understanding.
+There’s a clear mechanism: the toolbox of agent control techniques we’ve already invented works at the population level when we use it, and we’ve barely begun to use and improve it (most agents are under-secured!). So agent control doesn’t hinge on an earth-shattering scientific breakthrough. For now, it’s an engineering problem: keep improving these techniques incrementally, and make sure they’re deployed where the stakes are highest, in critical infrastructure, medical systems and the like.
 
-5. Christopher Marlowe, Doctor Faustus, always a worthy reread:
+Between March and November the software and IT work done by agents rose tenfold, to 85m human-equivalent hours a week, the work of 2.1 million full-time staff (see below).
 
-There is Yascha Mounk, The Dispensable Human: Artificial Intelligence and the Collapse of the Middle Class. More balanced in its conclusions than the title alone might indicate.
+Much of the work is only loosely monitored by human overseers. By my modeling, 38m hours a week in November, 46% of all agent hours worked, were unsupervised. Where people do watch, they wave things through, approving 97% of permission requests (anyone doing software engineering with agents knows exactly what I’m talking about!).
+
+Overall, the data and trendlines show that misalignment is a real risk, but it’s been miscategorized as today’s top AI safety risk. The damage from AI comes from humans who use it to commit crimes, concentrate power or, say, surveil and oppress populations, not from agents going rogue.

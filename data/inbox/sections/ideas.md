@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -142,78 +142,79 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Dealing with robots and existential risk (from the comments)",
+     "published": "2026-12-13T19:51:51+00:00",
+     "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g. […] The post Dealing with robots and existential risk (from the comments) appeared first on Marginal R",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Sunday assorted links",
      "published": "2026-12-13T16:56:34+00:00",
      "summary": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite liked that show, and surely it is on the verge of becoming more […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "Questions that are increasingly asked",
      "published": "2026-12-13T13:09:34+00:00",
      "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen […] The post Questions that are increasingly asked appeared f",
-     "full_text_file": "essays/marginal_revolution_1.txt"
-    },
-    {
-     "ref": "marginal_revolution#2",
-     "title": "What I’ve been reading",
-     "published": "2026-12-13T06:08:53+00:00",
-     "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […] The post What I’ve been reading appeared first on Marginal REVOLUTION .",
      "full_text_file": "essays/marginal_revolution_2.txt"
     },
     {
      "ref": "marginal_revolution#3",
+     "title": "What I’ve been reading",
+     "published": "2026-12-13T06:08:53+00:00",
+     "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […] The post What I’ve been reading appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_3.txt"
+    },
+    {
+     "ref": "marginal_revolution#4",
      "title": "Glumlot is really pretty good",
      "published": "2026-12-12T22:36:43+00:00",
      "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Saturday assorted links",
      "published": "2026-12-12T16:10:00+00:00",
      "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy, […] The post Saturday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "The internal OpenAI model has studied economics",
      "published": "2026-12-12T08:11:14+00:00",
      "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading […] The post The internal OpenAI model has"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "Are multi-agent systems excessively bureaucratic?",
      "published": "2026-12-12T06:05:23+00:00",
      "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges draw"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "AI review of local laws (from my email)",
      "published": "2026-12-11T18:24:05+00:00",
      "summary": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problems, meaning the […] The post AI review of local laws (from my email) appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Friday assorted links",
      "published": "2026-12-11T16:35:27+00:00",
      "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones […] The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "What Do We Learn From the Thiel Fellows?",
      "published": "2026-12-11T12:18:39+00:00",
      "summary": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of going to college. Thirteen years on, let’s mark to market. I gathered the records of 316 Thiel Fellows from […] The post What Do We Learn From the Thiel Fellows? appeared first on ",
-     "full_text_file": "essays/marginal_revolution_9.txt"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "Types of AI-driven disempowerment, good and bad",
-     "published": "2026-12-11T05:54:16+00:00",
-     "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma"
+     "full_text_file": "essays/marginal_revolution_10.txt"
     },
     {
      "ref": "marginal_revolution#11",
-     "title": "The day the music died…Don McLean, RIP",
-     "published": "2026-12-10T22:19:43+00:00",
-     "summary": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION ."
+     "title": "Types of AI-driven disempowerment, good and bad",
+     "published": "2026-12-11T05:54:16+00:00",
+     "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent […] The post Types of AI-driven disempowerment, good and bad appeared first on Ma"
     }
    ]
   },
@@ -352,6 +353,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "Tyler Cowen's Six Kinds of 'AI Disempowerment' — and Why Most Aren't Obviously Bad",
   "The Vindication of Ernst Mach: How Quantum Mechanics Settled a Century-Old Feud",
   "Catching a Secret AI Training Run: Watch the Power Grid, Not the Heat",
   "An Ancient Daoist Parable on the Difference Between Caring and Imposing",
@@ -380,8 +382,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "Grain Didn't Build States — Horses, Boats and Conquest Did, a Historian Argues",
   "A New Answer to Why Anything Exists At All",
   "Why Regimes Fear People Who Can Imagine a Different Life",
-  "A Mathematician's Log of What AI Actually Changes About Doing Math",
-  "Why Smart People Fall for Psychics: A Case for Empathy Over Contempt"
+  "A Mathematician's Log of What AI Actually Changes About Doing Math"
  ]
 }
 </input>

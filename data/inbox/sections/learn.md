@@ -24,142 +24,153 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2019,
-   "text": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.",
+   "year": 2025,
+   "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
    "context": [
-    "Joanne Kate Swinson is a Scottish former politician who was Leader of the Liberal Democrats from July to December 2019. Swinson was Member of Parliament (MP) for East Dunbartonshire from 2005 to 2015 and 2017 to 2019. In September 2020, Swinson became Director of Partners for a New Economy (P4NE)."
+    "Robert Reiner was an American filmmaker, actor, and political activist. He directed a series of acclaimed studio films in a career that spanned comedy, drama, romance, and documentary. Throughout his 6 decade career, Reiner received numerous accolades, including winning three Primetime Emmy Awards and a Hugo Award, as well as nominations for an Academy Award, a BAFTA Award, and nine Golden Globe Awards. He was honored with a star on the Hollywood Walk of Fame in 1999 and received the Chaplin Gala Tribute at the Film at Lincoln Center in 2014. Four of his films have been inducted into the National Film Registry."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2013,
-   "text": "Beyoncé (pictured) released her fifth studio album without any prior announcement or promotion; it sold 2.3 million copies before the end of the year.",
+   "year": 2012,
+   "text": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
    "context": [
-    "Beyoncé Giselle Knowles-Carter is an American singer, songwriter, actress, and businesswoman. Known for her vocal ability, artistic reinventions, and live performances, she is widely regarded as one of the most culturally significant figures of the 21st century. Credited with shaping popular music, Beyoncé is often deemed one of the greatest entertainers of all time."
+    "On December 14, 2012, a mass shooting occurred at Sandy Hook Elementary School in Newtown, Connecticut, in which 20-year-old Adam Lanza killed 26 people—20 first-grade children and six staff members—before killing himself. Lanza had earlier fatally shot his mother at their home before driving to the school, where he forced entry by shooting out a window near the locked front entrance. He was armed with a semi-automatic rifle and two handguns and killed the victims within about five minutes before shooting himself as police arrived. It remains the deadliest mass shooting at a K–12 school in U.S. history, and the fourth-deadliest mass shooting by a single perpetrator in the nation."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2011,
-   "text": "A man threw grenades and fired a rifle at crowds in Liège, Belgium, causing 6 deaths and injuring more than 120 others, before killing himself.",
+   "year": 2008,
+   "text": "Iraq War: Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.",
    "context": [
-    "On 13 December 2011, a murder–suicide attack took place in the city of Liège in the Wallonia region of Belgium."
+    "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2001,
-   "text": "Armed militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old Parliament House in New Delhi, India.",
+   "year": 1999,
+   "text": "Torrential rains caused flash floods in the Venezuelan state of Vargas, resulting in tens of thousands of deaths, the destruction of thousands of homes, and the complete collapse of the state's infrastructure.",
    "context": [
-    "Lashkar-e-Taiba (LeT) is a Pakistani Islamist Jihadist militant organisation driven by a Salafi jihadist ideology. The organisation's primary stated objective is to merge the whole of Kashmir with Pakistan. It also seeks the destruction of India, Hinduism, and Judaism through jihad. It was founded in 1985–1986 by Hafiz Saeed, Zafar Iqbal Shehbaz, Abdullah Azzam and several other Islamist mujahideen with funding from Osama bin Laden during the Soviet–Afghan War. It has been designated as a terrorist group by the United Nations and numerous other countries and been responsible for terrorist attacks on civilians in India, such as the 2000 Red Fort attack, 2005 Delhi bombings, 2006 Mumbai train bombings, 2008 Mumbai attacks, 2025 Pahalgam attack and the 2026 Kulgam attack."
+    "The Vargas tragedy was a natural disaster that occurred in Vargas State, Venezuela, on 15 December 1999, when torrential rains caused flash floods and debris flows that killed tens of thousands of people, destroyed thousands of homes, and led to the complete collapse of the state's infrastructure. According to relief workers, the neighborhood of Los Corales was buried under 3 meters (9.8 ft) of mud and a high percentage of homes were simply swept into the ocean. Entire towns including Cerro Grande and Carmen de Uria completely disappeared. As much as 10% of the population of Vargas died during the event. A deadlier natural disaster would not occur until the 2003 Bam earthquake. According to Guinness World Records, it is the deadliest mudslide ever recorded."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1991,
-   "text": "Croatian War of Independence: The Croatian Army retreated after the failure of Operation Whirlwind, destroying their tanks to avoid their capture.",
+   "year": 1998,
+   "text": "Kosovo War: Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.",
    "context": [
-    "The Croatian War of Independence was an armed conflict fought in Croatia from 1991 to 1995 between Croat forces loyal to the Government of Croatia—which had declared independence from the Socialist Federal Republic of Yugoslavia (SFRY)—and the Serb-controlled Yugoslav People's Army (JNA) and local Serb forces, with the JNA ending its combat operations by 1992."
+    "The Kosovo War was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Kosovo before the war, and the Kosovo Albanian separatist militia known as the Kosovo Liberation Army (KLA). The conflict ended when the North Atlantic Treaty Organization (NATO) intervened by beginning air strikes in March 1999, which resulted in Yugoslav forces withdrawing from Kosovo."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1989,
-   "text": "The Troubles: The Provisional Irish Republican Army engaged in a fierce firefight with the King's Own Scottish Borderers at a vehicle checkpoint complex in County Fermanagh, Northern Ireland.",
+   "year": 1992,
+   "text": "War in Abkhazia: A helicopter carrying evacuees was shot down during the siege of Tkvarcheli, resulting in at least 52 deaths and catalysing more concerted Russian military intervention on behalf of Abkhazia.",
    "context": [
-    "The Troubles were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war."
+    "The War in Abkhazia was fought between Georgian government and paramilitary forces, and a coalition of Abkhaz separatist forces and North Caucasian militants between 1992 and 1993. Ethnic Georgians who lived in Abkhazia fought largely on the side of Georgian government forces. Ethnic Armenians, who formed the Bagramyan Battalion and Russians within Abkhazia's population largely supported the Abkhazians and many fought on their side. The separatists received support from thousands of North Caucasian and Cossack militants and from the Russian military forces stationed in and near Abkhazia. Ukrainian volunteers fought on the Georgian side. The conflict coincided with the civil war within Georgia proper, where supporters of the ousted president Zviad Gamsakhurdia clashed with the post-coup government led by Eduard Shevardnadze."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1981,
-   "text": "Polish prime minister Wojciech Jaruzelski (pictured) declared martial law.",
+   "year": 1972,
+   "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
    "context": [
-    "Wojciech Witold Jaruzelski was a Polish military general, politician and de facto leader of the Polish People's Republic from 1981 until 1989, serving as a military dictator from 13 December 1981 until 22 July 1983. He was the First Secretary of the Polish United Workers' Party between 1981 and 1989, making him the last leader of the Polish People's Republic. Jaruzelski served as Prime Minister from 1981 to 1985, the Chairman of the Council of State from 1985 to 1989 and briefly as President of Poland from 1989 to 1990, when the office of President was restored after 37 years. He was also the last commander-in-chief of the Polish People's Army, which in 1990 became the Polish Armed Forces."
+    "Extravehicular activity (EVA) is any activity performed by an astronaut in outer space outside of a spacecraft. This includes spacewalks, lunar or planetary surface exploration, and stand-up EVAs (SEVAs) where astronauts stand through an open hatch without fully leaving the spacecraft. EVAs have been conducted by the Soviet Union/Russia, the United States, and China, with astronauts from Canada, Japan, the United Arab Emirates, and the European Space Agency also participating in EVAs conducted by those nations. Since there is no atmosphere in space, the astronaut is completely dependent on the space suit for environmental support."
    ]
   },
   {
    "ref": "wikipedia#7",
    "year": 1960,
-   "text": "With Haile Selassie (pictured), Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne.",
+   "text": "Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in cricket history.",
    "context": [
-    "Haile Selassie I was Emperor of Ethiopia from 1930 to 1974. He rose to power as the Regent Plenipotentiary of Ethiopia under Empress Zewditu between 1916 and 1930."
+    "Ian Meckiff is an Australian former cricketer who represented Australia in 18 Test matches between 1957 and 1963. A left-arm fast bowler, he is best known for two matters that were unrelated to his skill as a player: he was the batsman run out by Joe Solomon in 1960, causing the first Tied Test in cricket history; and in December 1963, his career was sensationally ended when he was called for throwing in the First Test against South Africa by Australian umpire Col Egar. During the late 1950s and early 1960s, there had been a media frenzy about the perceived prevalence of illegal bowling actions in world cricket. The controversy and speculation that dogged Meckiff in the years preceding his final match caused sections of the cricket community to believe that he had been made a scapegoat by the Australian cricket authorities to prove their intent to stamp out throwing."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1957,
-   "text": "A 6.5 magnitude earthquake struck the Iranian Hamadan province, killing at least 1,130 people.",
+   "year": 1948,
+   "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
    "context": [
-    "An earthquake struck Hamadan province, Iran on 13 December 1957 at 05:15. The moment magnitude 6.8 earthquake struck at a depth of 15 km (9.3 mi). The epicenter of the earthquake was located in the seismically active Zagros Mountains. The mountain range was also the location for several historic earthquakes. The earthquake occurred near two segments of the active strike-slip Main Recent Fault. At least 1,130 people died, including over 700 in the village of Farsinaj. Additional deaths also occurred in Dehasiyab, Sarab, and other villages. The earthquake left an estimated 15,000 homeless; poor weather conditions including a winter storm on 21 December killed another 20 people. Several deadly and damaging aftershocks in that month killed a total of 38 people."
+    "Thomas Toliver Goldsmith Jr. was an American television pioneer, the co-inventor of the cathode-ray tube amusement device, and a professor of physics at Furman University."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1937,
-   "text": "Second Sino-Japanese War: Japanese forces, capturing the Chinese city of Nanjing, began committing numerous atrocities over the next several weeks, including looting, rape and the execution of prisoners of war and civilians.",
+   "year": 1925,
+   "text": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
    "context": [
-    "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet states between 1937 and 1945, following a period of conflict that started in 1931. It is often regarded as the beginning of World War II in Asia, as the wars became heavily intertwined after Japan attacked the United States. It was the largest Asian war in the 20th century."
+    "Wozzeck is the first opera by Austrian composer Alban Berg, created between 1914 and 1922 and premiered on 14 December 1925 at the Berlin State Opera. Based on Georg Büchner's play Woyzeck (1836), it depicts a soldier's tragic slide into madness and murder amid militarism and social oppression."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1928,
-   "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+   "year": 1918,
+   "text": "Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
    "context": [
-    "An American in Paris is a jazz-influenced symphonic poem for orchestra by American composer George Gershwin first performed in 1928. It was inspired by the time that Gershwin had spent in Paris and evokes the sights and energy of the French capital during the Années folles."
+    "Giacomo Antonio Domenico Michele Secondo Maria Puccini was an Italian composer known primarily for his operas. Widely regarded as the greatest and most successful proponent of Italian opera after Verdi, he was descended from a long line of composers, stemming from the late Baroque era. Though his early work was firmly rooted in traditional late-nineteenth-century Romantic Italian opera, it later developed in the realistic verismo style, of which he became one of the leading exponents."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1862,
-   "text": "American Civil War: Union forces under Ambrose Burnside suffered severe casualties against entrenched Confederate defenders at the Battle of Fredericksburg in Virginia.",
+   "year": 1913,
+   "text": "Haruna (pictured), the fourth and last Japanese battlecruiser of the Kongō class, was launched and went on to serve in both world wars.",
+   "context": [
+    "Haruna  was a warship of the Imperial Japanese Navy during World War I and World War II. Designed by the British naval engineer George Thurston, she was the fourth and last battlecruiser of the Kongō class, amongst the most heavily armed ships of their type in any navy when built. Laid down in 1912 at the Kawasaki Shipyards in Kobe, Haruna was formally commissioned in 1915 on the same day as her sister ship, Kirishima."
+   ]
+  },
+  {
+   "ref": "wikipedia#12",
+   "year": 1911,
+   "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
+   "context": [
+    "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration."
+   ]
+  },
+  {
+   "ref": "wikipedia#13",
+   "year": 1863,
+   "text": "American Civil War: The Battle of Bean's Station, the final battle of the Knoxville campaign, was fought in Grainger County, Tennessee.",
    "context": [
     "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
    ]
   },
   {
-   "ref": "wikipedia#12",
-   "year": 1809,
-   "text": "Napoleonic Wars: A French naval squadron, en route to the Caribbean to deliver supplies to Guadeloupe, captured the British frigate HMS Junon.",
-   "context": [
-    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
-   ]
-  },
-  {
-   "ref": "wikipedia#13",
-   "year": 1769,
-   "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
-   "context": [
-    "Dartmouth College is a private Ivy League research university in Hanover, New Hampshire, United States. Established in 1769 by Eleazar Wheelock and Samson Occom to train Native American Christian missionaries, Dartmouth is one of the nine colonial colleges chartered before the American Revolution."
-   ]
-  },
-  {
    "ref": "wikipedia#14",
-   "year": 1643,
-   "text": "First English Civil War: Roundhead forces under Sir William Waller led a successful surprise attack in Hampshire on a winter garrison of Cavalier infantry and cavalry.",
+   "year": 1836,
+   "text": "The Toledo War, a mostly bloodless territorial dispute between Ohio and the Michigan Territory, was unofficially ended with a resolution passed by the controversial \"Frostbitten Convention\".",
    "context": [
-    "The First English Civil War took place in England and Wales from 1642 to 1646, and forms part of the 1639 to 1653 Wars of the Three Kingdoms. An estimated 15% to 20% of adult males in England and Wales served in the military at some point between 1639 and 1653, while around 4% of the total population died from war-related causes. These figures illustrate the widespread impact of the conflict on society, and the bitterness it engendered as a result."
+    "The Toledo War (1835–1836), also known as the Michigan–Ohio War or Ohio–Michigan War, was a boundary dispute between the state of Ohio and the adjoining Michigan Territory over the Toledo Strip. Control of the Maumee River's mouth was seen by both parties as a valuable economic asset, due to the inland shipping opportunities that it offered and the good farmland to the west."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1577,
-   "text": "Francis Drake set sail from Plymouth, England, on his round-the-world voyage.",
+   "year": 1814,
+   "text": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
    "context": [
-    "Sir Francis Drake was an English explorer and privateer known for making the second circumnavigation of the world in a single expedition between 1577 and 1580. He is also known for participating in the early English slaving voyages of his cousin, John Hawkins, and John Lovell. Having started as a simple seaman, in 1588 he was part of the fight against the Spanish Armada as a vice admiral."
+    "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1294,
-   "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
+   "year": 1650,
+   "text": "English domestic servant Anne Greene survived being hanged for infanticide.",
    "context": [
-    "Pope Celestine V, born Pietro Angelerio, also known as Pietro da Morrone, Peter of Morrone, and Peter Celestine, was head of the Catholic Church and ruler of the Papal States for five months from 5 July to 13 December 1294, when he abdicated. He was also a monk and hermit who founded the order of the Celestines as a branch of the Benedictine order."
+    "Anne Greene was an English domestic servant who was accused of committing infanticide in 1650. She is known for surviving her attempted execution by hanging, being revived by physicians from the University of Oxford."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 835,
+   "text": "In the Sweet Dew incident, Emperor Wenzong of the Tang dynasty conspired to kill the powerful eunuchs of the Tang court, but the plot was foiled.",
+   "context": [
+    "The Sweet Dew incident or Ganlu incident was a failed coup on 14 December 835 by Emperor Wenzong of the Chinese Tang dynasty to seize power from the eunuchs. The emperor planned to kill the eunuchs with the aid of the chancellor Li Xun and the general Zheng Zhu. The eunuchs learned of the plot and solidified their control with a counter-coup; Li, Zheng, many of their followers, and other officials were killed."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Headwinds (רוחות נגד)",
+  "Keep the lights on (לשמור על האורות דלוקים)",
+  "Lipstick on a pig (ליפסטיק על חזיר)",
   "Switching costs (עלויות מעבר)",
   "Bend the cost curve (לשנות את מגמת העלייה בעלויות)",
   "Don't fight the Fed (אל תתעקש מול הפד)",
@@ -246,10 +257,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Low-Hanging Fruit (פרי בשל בהישג יד)",
   "Economic moat (חפיר כלכלי)",
   "First-mover advantage (יתרון הנע הראשון)",
-  "Boil the frog (לבשל את הצפרדע)",
-  "Loss leader (מוצר מכירת הפסד)",
-  "Earnout (תשלום מותנה בתוצאות)",
-  "Move the goalposts (להזיז את קווי השער)"
+  "Boil the frog (לבשל את הצפרדע)"
  ]
 }
 </input>
