@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Serbia increases security at military facilities following deadly blasts, acting president says - AP News",
-     "published": "2026-12-14T03:24:00+00:00",
-     "summary": "Serbia increases security at military facilities following deadly blasts, acting president says AP News"
+     "title": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus - AP News",
+     "published": "2026-12-14T16:56:00+00:00",
+     "summary": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Strong earthquake in northwest China kills at least 39 - AP News",
-     "published": "2026-12-14T02:47:00+00:00",
-     "summary": "Strong earthquake in northwest China kills at least 39 AP News"
+     "title": "Belgrade - AP News",
+     "published": "2026-12-14T15:54:20+00:00",
+     "summary": "Belgrade AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "Lindsey Vonn announces in social media post she has cancer cells removed from under her eyelid - AP News",
-     "published": "2026-12-14T01:55:41+00:00",
-     "summary": "Lindsey Vonn announces in social media post she has cancer cells removed from under her eyelid AP News"
+     "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools - AP News",
+     "published": "2026-12-14T15:51:00+00:00",
+     "summary": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor - AP News",
-     "published": "2026-12-14T01:45:00+00:00",
-     "summary": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor AP News"
+     "title": "Colombia seeks to extradite suspects to US over alleged plot to kill president - AP News",
+     "published": "2026-12-14T15:37:00+00:00",
+     "summary": "Colombia seeks to extradite suspects to US over alleged plot to kill president AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "AP News Search - AP News",
-     "published": "2026-12-14T01:27:55+00:00",
-     "summary": "AP News Search AP News"
+     "title": "Wall Street claws back more of last week’s sell-off as AI-related stocks climb - AP News",
+     "published": "2026-12-14T15:33:00+00:00",
+     "summary": "Wall Street claws back more of last week’s sell-off as AI-related stocks climb AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown - AP News",
-     "published": "2026-12-14T00:54:00+00:00",
-     "summary": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown AP News"
+     "title": "The top photos of the day by AP’s photojournalists - AP News",
+     "published": "2026-12-14T15:31:00+00:00",
+     "summary": "The top photos of the day by AP’s photojournalists AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "Latest news - AP News",
-     "published": "2026-12-14T00:25:44+00:00",
-     "summary": "Latest news AP News"
+     "title": "Donors pull $100M from billion-dollar charitable funds that froze Southern Poverty Law Center gifts - AP News",
+     "published": "2026-12-14T15:28:00+00:00",
+     "summary": "Donors pull $100M from billion-dollar charitable funds that froze Southern Poverty Law Center gifts AP News"
     },
     {
      "ref": "ap_world#7",
-     "title": "Puig and Penge among 11 players added to 2027 Masters through world ranking - AP News",
-     "published": "2026-12-14T00:21:00+00:00",
-     "summary": "Puig and Penge among 11 players added to 2027 Masters through world ranking AP News"
+     "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack - AP News",
+     "published": "2026-12-14T15:20:00+00:00",
+     "summary": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews - AP News",
-     "published": "2026-12-13T23:38:00+00:00",
-     "summary": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews AP News"
+     "title": "Ohio reports first measles death in decades, in Wayne County - AP News",
+     "published": "2026-12-14T15:01:00+00:00",
+     "summary": "Ohio reports first measles death in decades, in Wayne County AP News"
     },
     {
      "ref": "ap_world#9",
-     "title": "TIM REYNOLDS - AP News",
-     "published": "2026-12-13T23:20:54+00:00",
-     "summary": "TIM REYNOLDS AP News"
+     "title": "Willie Johnston, Scotland winger sent home from 1978 World Cup in doping case, dies aged 79 - AP News",
+     "published": "2026-12-14T14:49:00+00:00",
+     "summary": "Willie Johnston, Scotland winger sent home from 1978 World Cup in doping case, dies aged 79 AP News"
     },
     {
      "ref": "ap_world#10",
-     "title": "Top photos from Week 14 of the NFL season as the 49ers aim to clinch the NFC West - AP News",
-     "published": "2026-12-13T23:18:00+00:00",
-     "summary": "Top photos from Week 14 of the NFL season as the 49ers aim to clinch the NFC West AP News"
+     "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on - AP News",
+     "published": "2026-12-14T14:31:00+00:00",
+     "summary": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on AP News"
     },
     {
      "ref": "ap_world#11",
-     "title": "Democrats choose Philadelphia to host the party’s 2028 national convention - AP News",
-     "published": "2026-12-13T23:13:00+00:00",
-     "summary": "Democrats choose Philadelphia to host the party’s 2028 national convention AP News"
+     "title": "Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year - AP News",
+     "published": "2026-12-14T14:31:00+00:00",
+     "summary": "Olympic figure skating champion Alysa Liu is voted AP Female Athlete of the Year AP News"
     },
     {
      "ref": "ap_world#12",
-     "title": "Minnesota - AP News",
-     "published": "2026-12-13T22:32:46+00:00",
-     "summary": "Minnesota AP News"
+     "title": "Residents venture into homes as small detonations hinder access to Serbia factory blast site - AP News",
+     "published": "2026-12-14T14:09:00+00:00",
+     "summary": "Residents venture into homes as small detonations hinder access to Serbia factory blast site AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "Former Canadian Prime Minister Paul Martin dies at 88, his sons say - AP News",
-     "published": "2026-12-13T22:31:24+00:00",
-     "summary": "Former Canadian Prime Minister Paul Martin dies at 88, his sons say AP News"
+     "title": "Afghanistan's Taliban authorities ban women health workers from the polio vaccination campaign - AP News",
+     "published": "2026-12-14T14:09:00+00:00",
+     "summary": "Afghanistan's Taliban authorities ban women health workers from the polio vaccination campaign AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Sofia Goggia wins season-opening World Cup super-G at Birds of Prey, Mikaela Shiffrin ties for 10th - AP News",
-     "published": "2026-12-13T22:11:00+00:00",
-     "summary": "Sofia Goggia wins season-opening World Cup super-G at Birds of Prey, Mikaela Shiffrin ties for 10th AP News"
+     "title": "White House says there is no criminal investigation of the Fed’s Cook before hearing - AP News",
+     "published": "2026-12-14T14:05:00+00:00",
+     "summary": "White House says there is no criminal investigation of the Fed’s Cook before hearing AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "Nightmarish debut for Fred Krueger at world darts championship as American loses in first round - AP News",
-     "published": "2026-12-13T22:02:00+00:00",
-     "summary": "Nightmarish debut for Fred Krueger at world darts championship as American loses in first round AP News"
+     "title": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting - AP News",
+     "published": "2026-12-14T13:44:00+00:00",
+     "summary": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "For 120 runners, a spin through an IKEA store in London becomes a real marathon - AP News",
-     "published": "2026-12-13T21:31:00+00:00",
-     "summary": "For 120 runners, a spin through an IKEA store in London becomes a real marathon AP News"
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search - AP News",
+     "published": "2026-12-14T13:42:00+00:00",
+     "summary": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20 - AP News",
-     "published": "2026-12-13T21:13:00+00:00",
-     "summary": "Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20 AP News"
+     "title": "British MPs ask home secretary to review Prince Harry’s police protection denial - AP News",
+     "published": "2026-12-14T13:37:00+00:00",
+     "summary": "British MPs ask home secretary to review Prince Harry’s police protection denial AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news - AP News",
-     "published": "2026-12-13T20:58:00+00:00",
-     "summary": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news AP News"
+     "title": "These are Americans’ top priorities for the government in 2027, according to a new AP-NORC poll - AP News",
+     "published": "2026-12-14T13:35:00+00:00",
+     "summary": "These are Americans’ top priorities for the government in 2027, according to a new AP-NORC poll AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say - AP News",
-     "published": "2026-12-13T20:58:00+00:00",
-     "summary": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say AP News"
+     "title": "A damaged Frank Lloyd Wright home to debut publicly after major restorations - AP News",
+     "published": "2026-12-14T13:33:00+00:00",
+     "summary": "A damaged Frank Lloyd Wright home to debut publicly after major restorations AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp - AP News",
-     "published": "2026-12-13T20:46:00+00:00",
-     "summary": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp AP News"
+     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi - AP News",
+     "published": "2026-12-14T13:32:00+00:00",
+     "summary": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa - AP News",
-     "published": "2026-12-13T20:45:00+00:00",
-     "summary": "Pope Leo XIV names his first 7 cardinals, including the archbishops of New York, Paris, Addis Ababa AP News"
+     "title": "24 young men die in South Africa’s initiation activities including botched circumcisions - AP News",
+     "published": "2026-12-14T13:30:00+00:00",
+     "summary": "24 young men die in South Africa’s initiation activities including botched circumcisions AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Accidents - AP News",
-     "published": "2026-12-13T20:43:48+00:00",
-     "summary": "Accidents AP News"
+     "title": "Ferrari team principal Fred Vasseur quits after season with tension between Hamilton and Leclerc - AP News",
+     "published": "2026-12-14T13:26:00+00:00",
+     "summary": "Ferrari team principal Fred Vasseur quits after season with tension between Hamilton and Leclerc AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia - AP News",
-     "published": "2026-12-13T20:32:00+00:00",
-     "summary": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia AP News"
+     "title": "Departing UN chief to AP: Deepening division of major powers is the greatest obstacle to peace - AP News",
+     "published": "2026-12-14T13:17:00+00:00",
+     "summary": "Departing UN chief to AP: Deepening division of major powers is the greatest obstacle to peace AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 - AP News",
-     "published": "2026-12-13T19:37:00+00:00",
-     "summary": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87 AP News"
+     "title": "Latest news - AP News",
+     "published": "2026-12-14T13:11:08+00:00",
+     "summary": "Latest news AP News"
     }
    ]
   },
@@ -174,153 +174,135 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "published": "2026-12-14T16:23:19+00:00",
+     "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "published": "2026-12-14T16:03:02+00:00",
+     "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
+    },
+    {
+     "ref": "bbc_world#2",
+     "title": "At least 13 killed in armed attack in Colombia, president says",
+     "published": "2026-12-14T15:59:13+00:00",
+     "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country."
+    },
+    {
+     "ref": "bbc_world#3",
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "published": "2026-12-14T15:03:43+00:00",
+     "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes."
+    },
+    {
+     "ref": "bbc_world#4",
+     "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+     "published": "2026-12-14T14:56:59+00:00",
+     "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+     "published": "2026-12-14T14:11:36+00:00",
+     "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+     "published": "2026-12-14T12:36:25+00:00",
+     "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year."
+    },
+    {
+     "ref": "bbc_world#7",
+     "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+     "published": "2026-12-14T10:55:44+00:00",
+     "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis."
+    },
+    {
+     "ref": "bbc_world#8",
+     "title": "Scores killed as earthquake strikes mountainous Chinese region",
+     "published": "2026-12-14T09:19:52+00:00",
+     "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west."
+    },
+    {
+     "ref": "bbc_world#9",
+     "title": "Burnham says he will call out Putin if he joins G20 via video",
+     "published": "2026-12-14T09:15:49+00:00",
+     "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+    },
+    {
+     "ref": "bbc_world#10",
+     "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "published": "2026-12-14T07:54:07+00:00",
+     "summary": "IndiGo said its systems had been restored and operations were returning to normal."
+    },
+    {
+     "ref": "bbc_world#11",
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "published": "2026-12-14T06:57:45+00:00",
+     "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal."
+    },
+    {
+     "ref": "bbc_world#12",
+     "title": "Trump to host new Israeli PM in Florida next week",
+     "published": "2026-12-14T05:17:58+00:00",
+     "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
+    },
+    {
+     "ref": "bbc_world#13",
+     "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
      "published": "2026-12-14T01:45:17+00:00",
      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month."
     },
     {
-     "ref": "bbc_world#1",
-     "title": "Burnham will call out Putin if he joins G20 via video",
-     "published": "2026-12-14T01:18:38+00:00",
-     "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
+     "ref": "bbc_world#14",
+     "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+     "published": "2026-12-14T00:28:12+00:00",
+     "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future."
     },
     {
-     "ref": "bbc_world#2",
-     "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-     "published": "2026-12-14T01:08:02+00:00",
-     "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\"."
-    },
-    {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#15",
      "title": "Should India's bank customers be worried about their money?",
      "published": "2026-12-13T23:34:11+00:00",
      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#16",
      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
      "published": "2026-12-13T20:59:41+00:00",
      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-     "ref": "bbc_world#5",
-     "title": "Journey drummer Deen Castronovo dies aged 62",
-     "published": "2026-12-13T20:10:42+00:00",
-     "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona."
-    },
-    {
-     "ref": "bbc_world#6",
-     "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-     "published": "2026-12-13T19:22:18+00:00",
-     "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky."
-    },
-    {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#17",
      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
      "published": "2026-12-13T19:02:42+00:00",
      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#18",
      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
      "published": "2026-12-13T18:45:13+00:00",
      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
     },
     {
-     "ref": "bbc_world#9",
-     "title": "TV actor Lee Majors dies aged 87",
-     "published": "2026-12-13T16:43:12+00:00",
-     "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
-    },
-    {
-     "ref": "bbc_world#10",
-     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-     "published": "2026-12-13T11:33:40+00:00",
-     "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections."
-    },
-    {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#19",
      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
      "published": "2026-12-13T10:38:08+00:00",
      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes."
     },
     {
-     "ref": "bbc_world#12",
-     "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-     "published": "2026-12-13T04:13:21+00:00",
-     "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
-    },
-    {
-     "ref": "bbc_world#13",
-     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-     "published": "2026-12-13T03:36:30+00:00",
-     "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal."
-    },
-    {
-     "ref": "bbc_world#14",
-     "title": "Escaped tiger recaptured alive in India after a week on loose",
-     "published": "2026-12-13T02:25:54+00:00",
-     "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats."
-    },
-    {
-     "ref": "bbc_world#15",
-     "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-     "published": "2026-12-13T00:33:20+00:00",
-     "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary."
-    },
-    {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#20",
      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
      "published": "2026-12-13T00:27:57+00:00",
      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?"
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#21",
      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
      "published": "2026-12-13T00:02:27+00:00",
      "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
-    },
-    {
-     "ref": "bbc_world#18",
-     "title": "500 applications and no luck: A top student's battle to find a job in China",
-     "published": "2026-12-12T22:59:55+00:00",
-     "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
-    },
-    {
-     "ref": "bbc_world#19",
-     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "published": "2026-12-12T19:36:43+00:00",
-     "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
-    },
-    {
-     "ref": "bbc_world#20",
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "published": "2026-12-12T19:03:04+00:00",
-     "summary": "Bart De Wever quits after months of failed negotiations over the country's budget."
-    },
-    {
-     "ref": "bbc_world#21",
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "published": "2026-12-12T14:21:38+00:00",
-     "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-     "published": "2026-12-12T13:56:31+00:00",
-     "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "published": "2026-12-12T12:44:39+00:00",
-     "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "published": "2026-12-12T11:33:13+00:00",
-     "summary": "A number of people are dead and hundreds injured, local officials say."
     }
    ]
   },
@@ -330,18 +312,24 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "economist_intl#0",
+     "title": "The War Room newsletter: Songs of war",
+     "published": "2026-12-14T17:02:45+00:00",
+     "summary": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks"
+    },
+    {
+     "ref": "economist_intl#1",
      "title": "Space: the final frontier of war",
      "published": "2026-12-10T14:07:35+00:00",
      "summary": "Countries are taking up arms in the cosmos"
     },
     {
-     "ref": "economist_intl#1",
+     "ref": "economist_intl#2",
      "title": "Gulf allies are angry with Donald Trump and Democrats alike",
      "published": "2026-12-08T21:39:45+00:00",
      "summary": "They are furious with America, but also fear abandonment"
     },
     {
-     "ref": "economist_intl#2",
+     "ref": "economist_intl#3",
      "title": "The War Room newsletter: Encode the laws of war into killer robots",
      "published": "2026-12-08T11:07:29+00:00",
      "summary": "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons"
@@ -354,69 +342,69 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "foreign_affairs#0",
+     "title": "Trump’s Hollow Sphere of Influence",
+     "published": "2026-12-14T09:00:00+00:00",
+     "summary": "Why his Latin American allies won’t cohere into a bloc."
+    },
+    {
+     "ref": "foreign_affairs#1",
+     "title": "The Real Purpose of Russia Sanctions",
+     "published": "2026-12-14T09:00:00+00:00",
+     "summary": "Sanctions won’t stop the war in Ukraine, but they will erode the Kremlin’s power."
+    },
+    {
+     "ref": "foreign_affairs#2",
      "title": "Israel’s New Foreign Policy Should Start in Syria",
      "published": "2026-12-11T09:00:00+00:00",
      "summary": "How Eisenkot can make a deal with Damascus."
     },
     {
-     "ref": "foreign_affairs#1",
+     "ref": "foreign_affairs#3",
      "title": "What’s Really Wrong With Europe’s Economy",
      "published": "2026-12-11T09:00:00+00:00",
      "summary": "Why panic about the continent’s economic decline is unwarranted."
     },
     {
-     "ref": "foreign_affairs#2",
+     "ref": "foreign_affairs#4",
      "title": "How Ukraine Gained the Advantage",
      "published": "2026-12-11T09:00:00+00:00",
      "summary": "Will Kyiv’s advances push Moscow to negotiate?"
     },
     {
-     "ref": "foreign_affairs#3",
+     "ref": "foreign_affairs#5",
      "title": "A U.S. Foreign Policy for a Multipolar World",
      "published": "2026-12-10T09:00:00+00:00",
      "summary": "How Democrats can move past a failed consensus."
     },
     {
-     "ref": "foreign_affairs#4",
+     "ref": "foreign_affairs#6",
      "title": "America’s Vanishing Diplomats",
      "published": "2026-12-10T09:00:00+00:00",
      "summary": "The costs of a hollowed-out State Department."
     },
     {
-     "ref": "foreign_affairs#5",
+     "ref": "foreign_affairs#7",
      "title": "China’s Hidden Cyber Risk",
      "published": "2026-12-09T09:00:00+00:00",
      "summary": "Beijing’s hackers for hire complicate AI cooperation with America."
     },
     {
-     "ref": "foreign_affairs#6",
+     "ref": "foreign_affairs#8",
      "title": "The New MAD",
      "published": "2026-12-09T09:00:00+00:00",
      "summary": "Technology is making war less effective—and less likely."
     },
     {
-     "ref": "foreign_affairs#7",
+     "ref": "foreign_affairs#9",
      "title": "The Right Way to Wield American Power",
      "published": "2026-12-08T09:00:00+00:00",
      "summary": "How Democrats can craft a post-Trump foreign policy."
     },
     {
-     "ref": "foreign_affairs#8",
+     "ref": "foreign_affairs#10",
      "title": "The Rise of the Alt-West",
      "published": "2026-12-08T09:00:00+00:00",
      "summary": "America, Europe, and the bid for Western order without Western democracy."
-    },
-    {
-     "ref": "foreign_affairs#9",
-     "title": "The Myth of the New Nuclear Age",
-     "published": "2026-12-07T09:00:00+00:00",
-     "summary": "Novel technologies comes with familiar risks."
-    },
-    {
-     "ref": "foreign_affairs#10",
-     "title": "The Paranoid Style in Chinese Politics",
-     "published": "2026-12-07T09:00:00+00:00",
-     "summary": "Why Xi Jinping purges."
     }
    ]
   },
@@ -426,153 +414,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Indian shares set for positive start; focus on crude oil prices, inflation data - Reuters",
-     "published": "2026-12-14T03:19:12+00:00",
-     "summary": "Indian shares set for positive start; focus on crude oil prices, inflation data Reuters"
+     "title": "Belgian police hunt partner of fugitive who escaped jail in daughter's clothes - Reuters",
+     "published": "2026-12-14T16:53:37+00:00",
+     "summary": "Belgian police hunt partner of fugitive who escaped jail in daughter's clothes Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "India mobilises air force, rescue teams after mine blast traps 40 workers - Reuters",
-     "published": "2026-12-14T03:17:49+00:00",
-     "summary": "India mobilises air force, rescue teams after mine blast traps 40 workers Reuters"
+     "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market - Reuters",
+     "published": "2026-12-14T16:38:50+00:00",
+     "summary": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "Oil to support rupee's underlying trend, dollar strength a headwind - Reuters",
-     "published": "2026-12-14T03:17:39+00:00",
-     "summary": "Oil to support rupee's underlying trend, dollar strength a headwind Reuters"
+     "title": "EXCLUSIVE: Barclays reviewing return to office policy after staff backlash, memo shows - Reuters",
+     "published": "2026-12-14T16:34:27+00:00",
+     "summary": "EXCLUSIVE: Barclays reviewing return to office policy after staff backlash, memo shows Reuters"
     },
     {
      "ref": "reuters_world#3",
-     "title": "India allows unrestricted duty-free raw sugar imports until July 2027 - Reuters",
-     "published": "2026-12-14T03:16:34+00:00",
-     "summary": "India allows unrestricted duty-free raw sugar imports until July 2027 Reuters"
+     "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+     "published": "2026-12-14T16:30:59+00:00",
+     "summary": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines Reuters"
     },
     {
      "ref": "reuters_world#4",
-     "title": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 billion - Reuters",
-     "published": "2026-12-14T03:14:40+00:00",
-     "summary": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 billion Reuters"
+     "title": "Stellantis to cut production at nine North American plants in early 2027 - Reuters",
+     "published": "2026-12-14T16:12:10+00:00",
+     "summary": "Stellantis to cut production at nine North American plants in early 2027 Reuters"
     },
     {
      "ref": "reuters_world#5",
-     "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-     "published": "2026-12-14T02:16:45+00:00",
-     "summary": "Trump says he may veto defense spending bill if it restricts military action in Iran Reuters"
+     "title": "Two leading Belarus dissidents renounce EU human rights prize, laying bare opposition split - Reuters",
+     "published": "2026-12-14T16:00:11+00:00",
+     "summary": "Two leading Belarus dissidents renounce EU human rights prize, laying bare opposition split Reuters"
     },
     {
      "ref": "reuters_world#6",
-     "title": "India's IndiGo says systems back up after Microsoft outage disrupts flights - Reuters",
-     "published": "2026-12-14T02:04:50+00:00",
-     "summary": "India's IndiGo says systems back up after Microsoft outage disrupts flights Reuters"
+     "title": "India's Kotak Mahindra Bank restores services after 'suspicious activity' in cloud infra - Reuters",
+     "published": "2026-12-14T15:57:58+00:00",
+     "summary": "India's Kotak Mahindra Bank restores services after 'suspicious activity' in cloud infra Reuters"
     },
     {
      "ref": "reuters_world#7",
-     "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
-     "published": "2026-12-14T01:55:15+00:00",
-     "summary": "Weakened Trump goes to G20 in Florida in search of win Reuters"
+     "title": "India markets regulator proposes tighter safeguards for dormant demat accounts - Reuters",
+     "published": "2026-12-14T15:55:36+00:00",
+     "summary": "India markets regulator proposes tighter safeguards for dormant demat accounts Reuters"
     },
     {
      "ref": "reuters_world#8",
-     "title": "Gold holds steady with inflation data in focus - Reuters",
-     "published": "2026-12-14T01:39:03+00:00",
-     "summary": "Gold holds steady with inflation data in focus Reuters"
+     "title": "Stocks rise, euro extends decline as G20 summit gets under way - Reuters",
+     "published": "2026-12-14T15:52:33+00:00",
+     "summary": "Stocks rise, euro extends decline as G20 summit gets under way Reuters"
     },
     {
      "ref": "reuters_world#9",
-     "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity - Reuters",
-     "published": "2026-12-14T01:37:30+00:00",
-     "summary": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity Reuters"
+     "title": "US Supreme Court turns down Apple Watch import ban case - Reuters",
+     "published": "2026-12-14T15:37:44+00:00",
+     "summary": "US Supreme Court turns down Apple Watch import ban case Reuters"
     },
     {
      "ref": "reuters_world#10",
-     "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
-     "published": "2026-12-14T01:32:02+00:00",
-     "summary": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say Reuters"
+     "title": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place - Reuters",
+     "published": "2026-12-14T15:13:45+00:00",
+     "summary": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place Reuters"
     },
     {
      "ref": "reuters_world#11",
-     "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
-     "published": "2026-12-14T01:31:32+00:00",
-     "summary": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters"
+     "title": "Saudi Arabia cuts oil production sharply in November - Reuters",
+     "published": "2026-12-14T15:06:52+00:00",
+     "summary": "Saudi Arabia cuts oil production sharply in November Reuters"
     },
     {
      "ref": "reuters_world#12",
-     "title": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
-     "published": "2026-12-14T01:31:18+00:00",
-     "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters"
+     "title": "Trump sees trade, war and peace on agenda at G20 summit in Florida - Reuters",
+     "published": "2026-12-14T15:01:17+00:00",
+     "summary": "Trump sees trade, war and peace on agenda at G20 summit in Florida Reuters"
     },
     {
      "ref": "reuters_world#13",
-     "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-     "published": "2026-12-14T01:27:21+00:00",
-     "summary": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters"
+     "title": "UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI - Reuters",
+     "published": "2026-12-14T14:43:04+00:00",
+     "summary": "UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI Reuters"
     },
     {
      "ref": "reuters_world#14",
-     "title": "Dollar firms as traders await slew of key central bank decisions - Reuters",
-     "published": "2026-12-14T01:27:06+00:00",
-     "summary": "Dollar firms as traders await slew of key central bank decisions Reuters"
+     "title": "Rescuers race to reach at least 50 miners after blast at mine in eastern India - Reuters",
+     "published": "2026-12-14T14:41:24+00:00",
+     "summary": "Rescuers race to reach at least 50 miners after blast at mine in eastern India Reuters"
     },
     {
      "ref": "reuters_world#15",
-     "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
-     "published": "2026-12-14T01:18:41+00:00",
-     "summary": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says Reuters"
+     "title": "India's UltraTech Cement to invest $1.49 billion to boost capacity - Reuters",
+     "published": "2026-12-14T14:28:19+00:00",
+     "summary": "India's UltraTech Cement to invest $1.49 billion to boost capacity Reuters"
     },
     {
      "ref": "reuters_world#16",
-     "title": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges - Reuters",
-     "published": "2026-12-14T01:17:42+00:00",
-     "summary": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges Reuters"
+     "title": "France seeks UN vote this week on reduced Lebanon peacekeeper role, diplomats say - Reuters",
+     "published": "2026-12-14T14:09:59+00:00",
+     "summary": "France seeks UN vote this week on reduced Lebanon peacekeeper role, diplomats say Reuters"
     },
     {
      "ref": "reuters_world#17",
-     "title": "Democrats pick Philadelphia for 2028 national convention - Reuters",
-     "published": "2026-12-14T01:11:51+00:00",
-     "summary": "Democrats pick Philadelphia for 2028 national convention Reuters"
+     "title": "Colombia starts process to extradite four suspects in attack on president to US - Reuters",
+     "published": "2026-12-14T14:01:05+00:00",
+     "summary": "Colombia starts process to extradite four suspects in attack on president to US Reuters"
     },
     {
      "ref": "reuters_world#18",
-     "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC - Reuters",
-     "published": "2026-12-14T01:11:15+00:00",
-     "summary": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC Reuters"
+     "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+     "published": "2026-12-14T13:56:23+00:00",
+     "summary": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people Reuters"
     },
     {
      "ref": "reuters_world#19",
-     "title": "Australian prime minister urges human control of AI amid wave of cyberattacks - Reuters",
-     "published": "2026-12-14T01:06:08+00:00",
-     "summary": "Australian prime minister urges human control of AI amid wave of cyberattacks Reuters"
+     "title": "Macron's government survives 4 more no-confidence votes over budget - Reuters",
+     "published": "2026-12-14T13:52:32+00:00",
+     "summary": "Macron's government survives 4 more no-confidence votes over budget Reuters"
     },
     {
      "ref": "reuters_world#20",
-     "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash - Reuters",
-     "published": "2026-12-14T01:00:47+00:00",
-     "summary": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash Reuters"
+     "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+     "published": "2026-12-14T13:51:42+00:00",
+     "summary": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 Reuters"
     },
     {
      "ref": "reuters_world#21",
-     "title": "Asia stocks bounce, eyes on central banks and Nvidia - Reuters",
-     "published": "2026-12-14T00:53:22+00:00",
-     "summary": "Asia stocks bounce, eyes on central banks and Nvidia Reuters"
+     "title": "Canada's annual inflation rate falls sharply to 2.4% in November - Reuters",
+     "published": "2026-12-14T13:48:34+00:00",
+     "summary": "Canada's annual inflation rate falls sharply to 2.4% in November Reuters"
     },
     {
      "ref": "reuters_world#22",
-     "title": "Former Canadian Prime Minister Paul Martin dies at 88 - Reuters",
-     "published": "2026-12-14T00:48:44+00:00",
-     "summary": "Former Canadian Prime Minister Paul Martin dies at 88 Reuters"
+     "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast - Reuters",
+     "published": "2026-12-14T13:33:10+00:00",
+     "summary": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast Reuters"
     },
     {
      "ref": "reuters_world#23",
-     "title": "UK's Burnham vows to call out Putin over Ukraine at G20 - Reuters",
-     "published": "2026-12-14T00:46:14+00:00",
-     "summary": "UK's Burnham vows to call out Putin over Ukraine at G20 Reuters"
+     "title": "Israel's new government launches inquiry into October 7 security lapses - Reuters",
+     "published": "2026-12-14T13:20:08+00:00",
+     "summary": "Israel's new government launches inquiry into October 7 security lapses Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "China's Xi meets EU's Costa and von der Leyen in Miami - Reuters",
-     "published": "2026-12-13T23:57:43+00:00",
-     "summary": "China's Xi meets EU's Costa and von der Leyen in Miami Reuters"
+     "title": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
+     "published": "2026-12-14T13:19:17+00:00",
+     "summary": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread Reuters"
     }
    ]
   }

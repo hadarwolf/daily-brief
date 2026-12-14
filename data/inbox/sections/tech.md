@@ -20,21 +20,27 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
-     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-     "published": "2026-12-13T12:05:14+00:00",
-     "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
+     "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+     "published": "2026-12-14T15:38:29+00:00",
+     "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life."
     },
     {
      "ref": "ars_technica#1",
-     "title": "For sale: Custom space program, ready to launch",
-     "published": "2026-12-12T12:11:14+00:00",
-     "summary": "Countries no longer need a national space program. What does that mean for geopolitics?"
+     "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+     "published": "2026-12-14T14:59:03+00:00",
+     "summary": "\"We look forward to working with NASA.\""
     },
     {
      "ref": "ars_technica#2",
-     "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-     "published": "2026-12-12T11:00:57+00:00",
-     "summary": "95,000 pages: A transcription odyssey."
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "published": "2026-12-14T12:00:59+00:00",
+     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+    },
+    {
+     "ref": "ars_technica#3",
+     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+     "published": "2026-12-13T12:05:14+00:00",
+     "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
     }
    ]
   },
@@ -44,63 +50,81 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "לגוגל יש דרך חדשה להריץ אפליקציות אנדרואיד על מק",
+     "published": "2026-12-14T16:30:28+00:00",
+     "summary": "גוגל בונה כלי חדש בשם apksim (או droidsim), שאותו החביאה ב-Android CLI, ממשק שורת הפקודה שלה למפתחי אנדרואיד, ומאפשר להריץ אפליקציות אנדרואיד ישירות על המק – בלי שימוש באמולטור כלשהו ובלי שימוש במכונה וירטואלית. איך זה עובד? בדרך כלל, כדי להריץ אפליקציית אנדרואיד על מק, אתם צריכים להרים מכונת אנדרואיד וירטואלית ורק עליה להריץ את […] The post לגוגל יש דרך חדשה להריץ אפליקציות אנדרואיד על מק appeare"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "התוכנית הזו תסדר לכם פיילוטים אצל לקוחות גלובליים",
+     "published": "2026-12-14T12:33:52+00:00",
+     "summary": "יזמים יכולים לבנות היום מוצר בתוך כמה שבועות בעזרת מודלי AI. אבל למצוא לו לקוחות בחו\"ל זה כבר סיפור אחר. גם אם יש לסטארטאפ כלים שחוסכים שעות עבודה לצוותי השיווק, לפעמים עוברים חודשים עד שהוא מצליח לקבוע פגישה עם מנהלת שיווק ברשת קמעונאית בארה\"ב. הפגישות האלה קריטיות – הן עשויות להוביל לפיילוט, ובהמשך גם לעסקה. […] The post התוכנית הזו תסדר לכם פיילוטים אצל לקוחות גלובליים appeared first on גיקטיים"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש",
+     "published": "2026-12-14T12:00:01+00:00",
+     "summary": "הפידים שלכם כנראה היו מלאים במילה \"קוונטי\" בשבועיים האחרונים, בעיקר סביב הצפנה פוסט-קוונטית – על רקע הגילויים של מעבדות ה-AI והחשש משבירת שיטות הצפנה קריטיות. סטארטאפ ישראלי בתחום הקוונטים, שרוצה להכניס מחשבים קוונטיים קטנים למקרר, חושף היום סבב גיוס וכבר מגלה שוויתר על הצעות רכישה. איך מכניסים מיליון קיוביטים למקרר אחד? כדי שמחשב קוונטי יפתור […] The post אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישרא"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "אילת רוצה את הסטארטאפ שלכם, ויש לה הצעה בשווי מיליון שקל בשנה",
+     "published": "2026-12-14T09:23:22+00:00",
+     "summary": "כמה חודשים הסטארטאפ שלכם יכול לשרוד לפני שנגמר הכסף בקופה? זאת כנראה השאלה שהכי מלחיצה מייסדים ובכירים בהייטק, במיוחד בישראל. משך ה-Runway מושפע מגורמים רבים: חברות מגייסות בדולרים אבל משלמות שכר והוצאות מקומיות בשקלים, מה שמגדיל את ה-Burn Rate בפועל; מודלים ותשתיות AI מגדילים את ההוצאה התפעולית; מחזורי מכירה ארוכים ואישורים משפטיים עלולים לדחות את […] The post אילת רוצה את הסטארטאפ שלכם, ויש לה ה"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "אנת'רופיק חשפה \"חנות אפליקציות\" לקלוד",
+     "published": "2026-12-14T08:32:39+00:00",
+     "summary": "בעידן ה-Vibe Coding קל מתמיד לבנות לעצמכם אפליקציות קטנות לעבודה, אבל מה אם הקולגה שלכם כבר בנה בדיוק את אותו כלי או אפילו יותר טוב? אנת'רופיק משיקה בבטא פיצ'ר חדש לקלוד שהופך את ה-Artifacts למעין \"חנות אפליקציות\" או גלריה משותפת – כזו שמאפשרת לא רק להשתמש בתוצרים של אחרים, אלא גם לשכפל ולשנות אותם לצרכים […] The post אנת'רופיק חשפה \"חנות אפליקציות\" לקלוד appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "מיקרוסופט חסמה משתמשים בגלל משימה ב-GTA 6",
+     "published": "2026-12-14T07:18:58+00:00",
+     "summary": "כן. אם אתם קוראים את הכתבה הזאת עכשיו ולא מבינים למה אתם לא משחקים כרגע ב-GTA 6 במקום – אני איתכם. אבל יכול להיות שאם אתם משחקים ב-Xbox, כדאי לכם לקחת הפסקה קלה מהמשחק, כי בשעות האחרונות משתמשים רבים מדווחים שהם נחסמו מהחשבון שלהם, וזאת לאחר שהשלימו משימה מאוד ספציפית. הפרס שמקבלים על השלמת משימה […] The post מיקרוסופט חסמה משתמשים בגלל משימה ב-GTA 6 appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#6",
+     "title": "לא, זה לא רק אצלכם: קריסות בכל העולם של וואטסאפ, אינסטגרם ופייסבוק",
+     "published": "2026-12-14T05:58:04+00:00",
+     "summary": "זה לא רק אצלכם ולא יעזור אם תוציאו מהשקע ותחברו שוב. דיווחים בכל העולם על קריסה בשירותים שונים בהם אינסטגרם, וואטסאפ, פייסבוק ו-Threads. סתם, אף אחד לא באמת התלונן על Threads, אבל מה שברור הוא שמדובר בתקלה בשרתים של מטא, חברת האם של השירותים הפופולריים. על פי האתר הישראלי של שירות הניטור DownDetector, התקלות החלו […] The post לא, זה לא רק אצלכם: קריסות בכל העולם של וואטסאפ, אינסטגרם ופייסבוק appea"
+    },
+    {
+     "ref": "geektime#7",
      "title": "שוב שרפתם את תקציב ה-AI? וובינר חדש ימנע את זה",
      "published": "2026-12-13T12:00:28+00:00",
      "summary": "יום ראשון בבוקר. ה-VP R&D מגלה שסוכן AI, שכל תפקידו היה לסכם טיקטים, נכנס ללולאה ובמהלך סוף השבוע שרף יותר טוקנים ממה שכל הצוות צורך בחודש. אף אחד לא קיבל התראה, ואף אחד לא יודע מי הפעיל אותו ולמה. זה לא באג, אלא פשוט אחד מתוצרי הלוואי של המרוץ להטמעת AI בארגונים: מחזורי הפיתוח התקצרו […] The post שוב שרפתם את תקציב ה-AI? וובינר חדש ימנע את זה appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#8",
      "title": "רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיגמר בכלא",
      "published": "2026-12-13T10:00:42+00:00",
      "summary": "אם תכננתם להתחדש בזוג משקפיים חכמים כמו Ray Ban Meta, שרק לאחרונה הושקו רשמית בישראל, שימו לב: הרשות להגנת הפרטיות במשרד המשפטים פרסמה עמדה רשמית וחריפה, ומזהירה שהגאדג'ט עלול להפוך לכלי מעקב חשאי אחרי אנשים תמימים ומזהירה מעבירות שדינן מאסר. הנורה הקטנה לא מספיקה על פי הרשות להגנת הפרטיות, הבעיה המרכזית היא שהמשקפיים החכמים האלו […] The post רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיג"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#9",
      "title": "כנס ה-AI Agent Security הראשון בישראל מזמין אתכם לעלות על הבמה",
      "published": "2026-12-13T09:33:38+00:00",
      "summary": "גיקטיים גאה להציג את CONTROL: כנס ה-AI Agent Security הראשון בישראל, שיענה על השאלה: איך מעניקים לסוכנים אוטונומיה לבצע משימות במקומנו – מבלי לאבד עליהם שליטה? צוותי פיתוח מטמיעים סוכני AI ארגוניים שמתחברים למערכות אמיתיות, מקבלים החלטות ומבצעים פעולות באופן עצמאי. הם כותבים ומריצים קוד, ניגשים למאגרי מידע רגישים, מתחברים לכלי פיתוח ומפעילים תהליכים עסקיים […] The post כנס ה-AI Agent Security הראש"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#10",
      "title": "הזוכה קרא על הבמה להחרים את מיקרוסופט בגלל ישראל. ואז הגיעה הכבשה שהיא כולנו",
      "published": "2026-12-13T09:01:51+00:00",
      "summary": "בסוף השבוע האחרון התקיים טקס פרסי המשחקים לשנת 2026. זה היה, כצפוי, הלילה של GTA 6, שזכה כמעט בכל קטגוריה שבה היה מועמד. אבל הוא לא יכול היה לנצח בקטגוריית Games for Impact, כי מסיבה לא ברורה משחק על מקרי שוד, רציחות וסמים לא נכנס לקטגוריית המשחקים שמעודדים התנהגות חברתית חיובית. אבל מי שכן נכלל […] The post הזוכה קרא על הבמה להחרים את מיקרוסופט בגלל ישראל. ואז הגיעה הכבשה שהיא כולנו appeared firs"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#11",
      "title": "רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בישראל",
      "published": "2026-12-13T08:44:36+00:00",
      "summary": "רשות התחרות הודיעה הבוקר (א') כי תפעל להגשת צו מניעה בהול, כדי למנוע ממטא לחסום בישראל את Instinct בוואטסאפ. נזכיר שהבוקר קיבלו משתמשים בישראל הודעה על כך שהתמיכה בוואטסאפ בחשבון שלהם תסתיים מחר, 14 בדצמבר, והציעה להם מעבר לערוצים אחרים כמו טלגרם, סיגנל, iMessage והאפליקציה החדשה של אינסטינקט. לקראת החסימה של מטא, השיקה אינסטינקט בימים […] The post רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בי"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#12",
      "title": "קיבלתם הבוקר הודעה מ-Instinct? יש לכם כמה אופציות עכשיו",
      "published": "2026-12-13T07:45:33+00:00",
      "summary": "אם אתם כמוני והתרגלתם לנהל את החיים שלכם דרך הודעות וואטסאפ לסוכן ה-AI של Instinct, למטא יש תוכניות אחרות בשבילכם. החל ממחר (ב') השאלטר יורד, אבל נראה שהמייסד הצעיר של הסטארטאפ לא ממש מתרגש מהצעד הדורסני של מטא – והוא כבר הכין למשתמשים כמה חלופות. המנכ\"ל לא מפחד \"הודעת שירות לגבי חשבון ה-Instinct שלכם: התמיכה […] The post קיבלתם הבוקר הודעה מ-Instinct? יש לכם כמה אופציות עכשיו appeared first on גי"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "רוצים ללמוד משהו חדש שבאמת תשתמשו בו ביומיום? אלה ההמלצות שלנו",
-     "published": "2026-12-12T16:52:52+00:00",
-     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. After Ignite IL מתי? 14 בדצמבר (17:20-20:30) איפה? Microsoft Reactor, […] The post רוצים ללמוד משהו חדש שבאמת תשתמש"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "גמד-ענק גרסת ה-AI: עכשיו האייג'נט שלכם קונה לכם מתנה לחג",
-     "published": "2026-12-12T13:58:03+00:00",
-     "summary": "חנוכה אמנם מסתיים, אבל עבור אחרים – עונת החגים רק מגיעה לשיאה. אם אתם לא מספיק הדוניסטים כדי לפנק את עצמכם במשהו שרציתם, ואין לכם את הפרצוף לבקש מתנה סתם ככה ממישהו אחר, למה שלא תיתנו את המשימה הזאת ל-LLM האהוב עליכם, ותיתנו לו פשוט למצוא לכם את המתנה המושלמת? אתם משלמים, אבל לא יודעים […] The post גמד-ענק גרסת ה-AI: עכשיו האייג'נט שלכם קונה לכם מתנה לחג appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#8",
-     "title": "בישראל, אפילו ה-Spotify Wrapped הוא מנגנון התמודדות",
-     "published": "2026-12-12T11:13:56+00:00",
-     "summary": "אם לאחרונה אתם מרגישים נמלולים באצבעות, עקצוצים בעיניים ותחושת עליונות בלתי מוסברת, אל תיבהלו. אין צורך להתפנות למיון, זאת רק תופעת לוואי מוכרת של סיכומי השנה. סוף השנה הוא 15 דקות התהילה של ה-Year wrapped: הפיד ברשתות החברתיות שלנו מוצף בצילומי מסך צבעוניים (בעיקר מספוטיפיי, איכשהו), שמציגים נתוני חתך של הטעם האישי שלנו, של הישגים […] The post בישראל, אפילו ה-Spotify Wrapped הוא מנגנון התמודדות a"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "נמאס לה שהחבר ב-GTA, אז היא הפכה את מטלות הבית למשחק",
-     "published": "2026-12-12T08:12:24+00:00",
-     "summary": "לא יודעים אם שמתם לב, אבל בחודש האחרון נעלמו עשרות מיליוני אנשים ברחבי העולם שמנצלים כל דקה פנויה כדי לשחק ב-GTA 6. כתוצאה מכך, בני ובנות הזוג גילו שהפרטנרים שלהם מעדיפים לשפץ בתים ולעשות קניות עבור לוסיה, במקום להשתתף במטלות הבית האמיתיות. זה בדיוק מה שקרה לג'ס יין, מפתחת ויוצרת תוכן, שטוענת כי בן זוגה […] The post נמאס לה שהחבר ב-GTA, אז היא הפכה את מטלות הבית למשחק appeared first on גיקטיים ."
     }
    ]
   },
@@ -110,81 +134,33 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-     "published": "2026-12-13T23:31:19+00:00",
-     "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 187 # Comments: 41"
+     "title": "Ask HN: How do you deal with AI anxiety?",
+     "published": "2026-12-14T14:50:12+00:00",
+     "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Ask HN: What are you working on? (December 2026)",
-     "published": "2026-12-13T19:58:37+00:00",
-     "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 182 # Comments: 610"
+     "title": "HashiCorp HCP Terraform is still down after the weekend",
+     "published": "2026-12-14T12:58:59+00:00",
+     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 237 # Comments: 144"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-     "published": "2026-12-13T19:39:58+00:00",
-     "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 395 # Comments: 185"
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "published": "2026-12-14T12:40:17+00:00",
+     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1085 # Comments: 517"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "AI is writing the equivalent of the public internet every 15 days",
-     "published": "2026-12-13T19:06:06+00:00",
-     "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 364 # Comments: 243"
+     "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+     "published": "2026-12-14T11:52:31+00:00",
+     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1227 # Comments: 180"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Google Fi adds Verizon as a second 5G network",
-     "published": "2026-12-13T18:56:23+00:00",
-     "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 204 # Comments: 148"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "Rust Needs to Decentralize",
-     "published": "2026-12-13T15:46:35+00:00",
-     "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 189 # Comments: 114"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "First steps on a new server",
-     "published": "2026-12-13T14:28:14+00:00",
-     "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 436 # Comments: 203"
-    },
-    {
-     "ref": "hn_frontpage#7",
-     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-     "published": "2026-12-13T14:26:20+00:00",
-     "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 267 # Comments: 41"
-    },
-    {
-     "ref": "hn_frontpage#8",
-     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-     "published": "2026-12-13T14:14:38+00:00",
-     "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 314 # Comments: 147"
-    },
-    {
-     "ref": "hn_frontpage#9",
-     "title": "Ask HN: Best podcasts of 2026?",
-     "published": "2026-12-13T13:22:22+00:00",
-     "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 228 # Comments: 305"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-     "published": "2026-12-13T11:30:43+00:00",
-     "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 265 # Comments: 121"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "Disappearing White Christmas",
-     "published": "2026-12-13T10:33:27+00:00",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 399 # Comments: 227"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-     "published": "2026-12-12T21:18:38+00:00",
-     "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 462 # Comments: 160"
+     "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+     "published": "2026-12-14T10:40:24+00:00",
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 307 # Comments: 141"
     }
    ]
   },
@@ -230,27 +206,21 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
-     "title": "Why dim software factories are the way forward",
-     "published": "2026-12-11T18:23:07+00:00",
-     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
+     "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+     "published": "2026-12-14T13:10:00+00:00",
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…"
     },
     {
      "ref": "mit_tech_review#1",
-     "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-     "published": "2026-12-11T13:10:00+00:00",
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…"
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "published": "2026-12-14T10:00:00+00:00",
+     "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
     },
     {
      "ref": "mit_tech_review#2",
-     "title": "Four not-quite-breakthroughs that will shape 2027",
-     "published": "2026-12-11T10:00:00+00:00",
-     "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…"
-    },
-    {
-     "ref": "mit_tech_review#3",
-     "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-     "published": "2026-12-11T10:00:00+00:00",
-     "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…"
+     "title": "Why dim software factories are the way forward",
+     "published": "2026-12-11T18:23:07+00:00",
+     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
     }
    ]
   },
@@ -299,12 +269,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "datasette-graphql 3.2a0",
      "published": "2026-12-11T21:16:05+00:00",
      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
-    },
-    {
-     "ref": "simon_willison#7",
-     "title": "Unpatched critical vulnerabilities in orjson",
-     "published": "2026-12-11T08:30:19+00:00",
-     "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. "
     }
    ]
   },
@@ -314,63 +278,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "published": "2026-12-14T17:00:00+00:00",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
+     "published": "2026-12-14T15:59:39+00:00",
+     "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]"
+    },
+    {
+     "ref": "the_verge#2",
+     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "published": "2026-12-14T15:27:04+00:00",
+     "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]"
+    },
+    {
+     "ref": "the_verge#3",
+     "title": "Stack Overflow’s boss insists it isn’t dying",
+     "published": "2026-12-14T15:00:00+00:00",
+     "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
+    },
+    {
+     "ref": "the_verge#4",
+     "title": "First Love is the most charming synth I’ve played in a long time",
+     "published": "2026-12-14T15:00:00+00:00",
+     "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for […]"
+    },
+    {
+     "ref": "the_verge#5",
+     "title": "The best games of 2026",
+     "published": "2026-12-14T12:00:00+00:00",
+     "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]"
+    },
+    {
+     "ref": "the_verge#6",
+     "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+     "published": "2026-12-14T10:36:50+00:00",
+     "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox […]"
+    },
+    {
+     "ref": "the_verge#7",
      "title": "Justice made more music for GTA VI than the rest of their albums combined",
      "published": "2026-12-13T19:43:13+00:00",
      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#8",
      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
      "published": "2026-12-13T15:34:23+00:00",
      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#9",
      "title": "My favorite albums of 2026",
      "published": "2026-12-13T15:30:00+00:00",
      "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]"
-    },
-    {
-     "ref": "the_verge#3",
-     "title": "Sega wants players to vote on what franchise to bring back in 2027",
-     "published": "2026-12-13T15:28:44+00:00",
-     "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their favorites. The page reads: SEGA has created countless titles in its storied history. SEGA Universe brings these games […]"
-    },
-    {
-     "ref": "the_verge#4",
-     "title": "Boox’s Picco takes the tiny e-reader crown",
-     "published": "2026-12-13T15:00:00+00:00",
-     "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of trying to replicate everything a phone […]"
-    },
-    {
-     "ref": "the_verge#5",
-     "title": "Why I’m returning the hottest cameras of the year",
-     "published": "2026-12-13T14:00:00+00:00",
-     "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since […]"
-    },
-    {
-     "ref": "the_verge#6",
-     "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-     "published": "2026-12-13T13:00:00+00:00",
-     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "Researchers derailed AI cyberattacks with video games",
-     "published": "2026-12-12T19:13:02+00:00",
-     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-     "published": "2026-12-12T18:00:00+00:00",
-     "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "OpenAI’s new water and power numbers are missing the big picture",
-     "published": "2026-12-12T17:24:57+00:00",
-     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
     }
    ]
   }
