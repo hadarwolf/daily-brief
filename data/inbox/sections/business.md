@@ -18,99 +18,99 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "IMF Says Zimbabwe’s Performance Under Program Has Been Strong",
+     "published": "2026-12-14T17:45:58+00:00",
+     "summary": "The International Monetary Fund said it had reached agreement with Zimbabwe on the third review of the southern African country’s staff-monitored program, noting its performance “has been strong.”"
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Venezuela Oil Production Hits a Multi-Year High, Rodríguez Says",
+     "published": "2026-12-14T17:42:40+00:00",
+     "summary": "Venezuela’s oil production has climbed steadily since the US ousted former President Nicolás Maduro earlier this year, reaching a level not seen since 2019, the country’s acting leader said."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Mexico Probes Suspected Deceptive Recruitment for Ukraine War",
+     "published": "2026-12-14T17:39:03+00:00",
+     "summary": "Mexico is stepping up efforts to locate its citizens recruited to fight in Ukraine and determine whether they were misled into joining the war, after families appealed to President Claudia Sheinbaum for help."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
+     "published": "2026-12-14T17:34:31+00:00",
+     "summary": "Treasuries rose as US stocks and oil prices failed to hold early gains, reviving demand for bonds as a risk-hedge."
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPO",
+     "published": "2026-12-14T17:24:15+00:00",
+     "summary": "Broker-dealers that help small foreign companies debut on US stock exchanges need to ensure proper supervision, beef up due diligence, and tighten anti-money laundering controls, the industry’s self-regulator said in a report."
+    },
+    {
+     "ref": "bloomberg_markets#5",
      "title": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
      "published": "2026-12-14T17:17:02+00:00",
      "summary": "Nigeria is the world’s deadliest country after war-torn Ukraine, according to new analysis. David Malingha explains how security became a central issue ahead of January’s election. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#6",
      "title": "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
      "published": "2026-12-14T17:15:23+00:00",
      "summary": "Economists at one of the country’s largest lenders said the Bank of Canada will likely raise its estimate of the neutral rate of interest — the level that neither stimulates nor restricts economic growth."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#7",
      "title": "World Leaders Are in Florida for the G20 Summit",
      "published": "2026-12-14T17:09:00+00:00",
      "summary": "Leaders including Donald Trump, Xi Jinping, Sanae Takaichi and Narendra Modi have gathered for the G20 in Florida. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#8",
      "title": "Polymarket Fines Congressional Candidate Over Alleged $75 Bet",
      "published": "2026-12-14T17:08:32+00:00",
      "summary": "Polymarket fined and suspended an Arizona congressional candidate over an alleged $75 bet on her own race in November, in a rare public disclosure of election-related misconduct by the prediction market operator."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#9",
      "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
      "published": "2026-12-14T17:05:25+00:00",
      "summary": "Giorgio Armani SpA is working on a plan to restructure its European business ahead of an imminent deal to sell a 15% stake in the company, according to a person familiar with the matter."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#10",
      "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
      "published": "2026-12-14T17:04:47+00:00",
      "summary": "A British-Indian conglomerate is in talks with Venezuela to gain access to some of the country’s most coveted gold deposits, as the government accelerates efforts to reopen mining to foreign investment."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#11",
      "title": "Liberty Media’s Future After John Malone",
      "published": "2026-12-14T16:58:59+00:00",
      "summary": "Liberty Media CEO Derek Chang discusses life after John Malone, responds to TKO takeover speculation and reveals when MotoGP could deliver commercial success. He also explains how Kim Kardashian, celebrity culture and major consumer brands are helping F1 reach a new generation of fans. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#12",
      "title": "Trump Says US Working on Deal to Send Oil to China for Refining",
      "published": "2026-12-14T16:54:56+00:00",
      "summary": "President Donald Trump said that a deal is being worked on with China to send US oil there for refinement. Trump spoke Monday during the opening session of the Group of 20 leaders summit in Doral, Florida. China has not confirmed those talks. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#13",
      "title": "Why Aluminum’s Tightness May Persist",
      "published": "2026-12-14T16:52:56+00:00",
      "summary": "Aluminum supply is expected to grow, but new metal hasn’t reached the market fast enough to ease today’s squeeze. Morgan Stanley’s Amy Gower joins Bloomberg Open Interest to explain how Russian aluminum in LME warehouses and strong regional premiums are adding pressure, and why copper could still see some upside. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#14",
      "title": "European Gas Drops Below €70 for First Time This Heating Season",
      "published": "2026-12-14T16:34:06+00:00",
      "summary": "European natural gas slumped below €70 a megawatt-hour for the first time this heating season, a sharp turnaround for a market that’s been gripped by fears of a fresh energy crisis."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#15",
      "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
      "published": "2026-12-14T16:31:07+00:00",
      "summary": "The Chinese yuan fell to its weakest level in more than three weeks as a broad rally in the US dollar weighed on emerging-market currencies."
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "A Sense of Unease in the Financial System",
-     "published": "2026-12-14T16:23:47+00:00",
-     "summary": "Trouble is bubbling in the plumbing."
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Lula’s Budget Fight Is Early Warning for New Finance Chief",
-     "published": "2026-12-14T16:19:11+00:00",
-     "summary": "The struggle to push Brazil’s latest fiscal package through Congress offers an early warning for incoming Finance Minister Luiz Carlos Trabuco: Winning investors’ confidence may prove easier than persuading President Luiz Inácio Lula da Silva and lawmakers to embrace the measures needed to stabilize the country’s public debt."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "KKR’s McVey Shares Three Structural Investment Drivers for 2027",
-     "published": "2026-12-14T16:04:54+00:00",
-     "summary": "Henry McVey, head of global macro and asset allocation at KKR, discusses the firm’s outlook for 2027 on \"Bloomberg Open Interest.” (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "California Targets Brokers in Fight Against Secret Home Listings",
-     "published": "2026-12-14T16:00:00+00:00",
-     "summary": "California warned real estate agents that they could lose their licenses if they steer homeowners toward private listings so their brokerages can collect more in commissions."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Lawmakers to Turn Up Pressure on Commerce Department Over AI Chip Exports",
-     "published": "2026-12-14T15:59:56+00:00",
-     "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#16",
@@ -134,7 +134,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "ref": "bloomberg_markets#19",
      "title": "Stocks Drop Ahead of Oracle Results; Dollar Gains: Markets Wrap",
      "published": "2026-12-13T22:06:20+00:00",
-     "summary": "US stocks declined as investors braced for Oracle Corp.’s earnings after the close and more inflation data this week."
+     "summary": "US stocks pushed lower while investors braced for Oracle Corp.’s earnings after the close and more inflation data this week."
     }
    ]
   },
@@ -144,15 +144,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "Trump pitches deal to refine US oil in China as G20 opens",
-     "published": "2026-12-14T15:34:53+00:00",
+     "title": "Putin takes aim at sanctions and Ukraine’s leadership in G20 address",
+     "published": "2026-12-14T17:20:19+00:00",
      "summary": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort"
     },
     {
      "ref": "ft_home#1",
-     "title": "AI-powered hacking tools behind recent surge in attacks",
-     "published": "2026-12-14T13:15:53+00:00",
-     "summary": "Senior executives warn wave of incidents beginning in November is ‘just the prelude’"
+     "title": "Nscale executive accused of stealing trade secrets from rival",
+     "published": "2026-12-14T16:45:47+00:00",
+     "summary": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor"
     },
     {
      "ref": "ft_home#2",
@@ -174,42 +174,36 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#5",
-     "title": "Russian spies attacked UK energy sector this summer, says Burnham",
-     "published": "2026-12-14T10:32:51+00:00",
-     "summary": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain"
-    },
-    {
-     "ref": "ft_home#6",
      "title": "Chip-backed AI debt deals surpass $200bn",
      "published": "2026-12-14T09:24:54+00:00",
      "summary": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation"
     },
     {
-     "ref": "ft_home#7",
+     "ref": "ft_home#6",
      "title": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
      "published": "2026-12-14T09:10:31+00:00",
      "summary": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc"
     },
     {
-     "ref": "ft_home#8",
+     "ref": "ft_home#7",
      "title": "Markets are not scared enough",
      "published": "2026-12-14T06:30:09+00:00",
      "summary": "Fear is spreading but capitulation is a ways off"
     },
     {
-     "ref": "ft_home#9",
+     "ref": "ft_home#8",
      "title": "Hyperscaler valuations are not OK",
      "published": "2026-12-14T06:00:10+00:00",
      "summary": "The depreciation illusion that suppresses big-tech’s PE ratios"
     },
     {
-     "ref": "ft_home#10",
+     "ref": "ft_home#9",
      "title": "China keeps disappointing even the pessimists",
      "published": "2026-12-14T05:00:19+00:00",
      "summary": "The world’s worst-performing major stock market reveals a lot about the country’s problems"
     },
     {
-     "ref": "ft_home#11",
+     "ref": "ft_home#10",
      "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
      "published": "2026-12-14T05:00:10+00:00",
      "summary": "Big lenders bet that tech sell-off has run its course with bullish forecasts"
@@ -537,9 +531,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7016.5,
+   "last": 7017.2202,
    "prev_close": 7066.1699,
-   "change_pct": -0.7,
+   "change_pct": -0.69,
    "as_of": "2026-12-14"
   },
   "USDILS": {
@@ -551,16 +545,16 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 85.17,
+   "last": 85.2,
    "prev_close": 84.77,
-   "change_pct": 0.47,
+   "change_pct": 0.51,
    "as_of": "2026-12-14"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46732.1211,
+   "last": 46539.1719,
    "prev_close": 47585.7734,
-   "change_pct": -1.79,
+   "change_pct": -2.2,
    "as_of": "2026-12-14"
   }
  },

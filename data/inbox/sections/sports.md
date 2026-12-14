@@ -53,26 +53,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-13T13:30:00Z",
-     "home": "Groningen",
-     "away": "Feyenoord",
-     "status": "FINISHED",
-     "score": "6-5"
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-13T13:30:00Z",
      "home": "Willem II",
      "away": "Den Haag",
      "status": "FINISHED",
      "score": "0-0"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Lincoln City",
-     "away": "Norwich",
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-13T13:30:00Z",
+     "home": "Groningen",
+     "away": "Feyenoord",
      "status": "FINISHED",
-     "score": "2-2"
+     "score": "6-5"
     },
     {
      "competition": "Premier League",
@@ -99,12 +91,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-1"
     },
     {
-     "competition": "Ligue 1",
+     "competition": "Championship",
      "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Lorient",
-     "away": "Lille",
+     "home": "Lincoln City",
+     "away": "Norwich",
      "status": "FINISHED",
-     "score": "2-0"
+     "score": "2-2"
     },
     {
      "competition": "Premier League",
@@ -113,6 +105,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Nottingham",
      "status": "FINISHED",
      "score": "2-2"
+    },
+    {
+     "competition": "Ligue 1",
+     "kickoff_utc": "2026-12-13T14:00:00Z",
+     "home": "Lorient",
+     "away": "Lille",
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Bundesliga",
@@ -211,18 +211,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-3"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-13T19:00:00Z",
-     "home": "Crystal Palace",
-     "away": "Man United",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-13T19:00:00Z",
      "home": "Ajax",
      "away": "Cambuur",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-13T19:00:00Z",
+     "home": "Crystal Palace",
+     "away": "Man United",
      "status": "FINISHED",
      "score": "2-1"
     },
@@ -265,8 +265,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-14T17:30:00Z",
      "home": "Atalanta",
      "away": "Genoa",
-     "status": "TIMED",
-     "score": null
+     "status": "IN_PLAY",
+     "score": "0-0"
     },
     {
      "competition": "Serie A",
@@ -936,153 +936,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - nwitimes.com",
+     "published": "2026-12-14T17:53:12+00:00",
+     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro nwitimes.com"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
+     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - Arizona Daily Star",
+     "published": "2026-12-14T17:49:24+00:00",
+     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro Arizona Daily Star"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "Lionel Messi, the only man who could beat Cruz Azul - Diario AS",
      "published": "2026-12-14T17:13:19+00:00",
      "summary": "Lionel Messi, the only man who could beat Cruz Azul Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#3",
      "title": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league - The Mirror US",
      "published": "2026-12-14T16:52:00+00:00",
      "summary": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league The Mirror US"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#4",
      "title": "2026 USMNT Attendance - Beyond The 90",
      "published": "2026-12-14T16:47:40+00:00",
      "summary": "2026 USMNT Attendance Beyond The 90"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#5",
      "title": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs - Goal.com",
      "published": "2026-12-14T16:44:19+00:00",
      "summary": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#6",
      "title": "Messi's first club plans to revive its legend - tembah.net",
      "published": "2026-12-14T16:08:56+00:00",
      "summary": "Messi's first club plans to revive its legend tembah.net"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#7",
      "title": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation - ESPN",
      "published": "2026-12-14T15:15:27+00:00",
      "summary": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation ESPN"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#8",
+     "title": "Don Garber’s exit interview: MLS’s outgoing commissioner ‘ready to move on’ after 27 years - The New York Times",
+     "published": "2026-12-14T14:15:14+00:00",
+     "summary": "Don Garber’s exit interview: MLS’s outgoing commissioner ‘ready to move on’ after 27 years The New York Times"
+    },
+    {
+     "ref": "gnews_inter_miami#9",
      "title": "40 years of world conquest - www.riverplate.com",
      "published": "2026-12-14T14:05:19+00:00",
      "summary": "40 years of world conquest www.riverplate.com"
     },
     {
-     "ref": "gnews_inter_miami#7",
-     "title": "Inter Miami 27-28 Away Kit Leaked - 6 New Images - Howl.Link",
-     "published": "2026-12-14T13:41:00+00:00",
-     "summary": "Inter Miami 27-28 Away Kit Leaked - 6 New Images Howl.Link"
-    },
-    {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami 27-28 Away Kit Leaked - 6 New Images - Footy Headlines",
      "published": "2026-12-14T13:41:00+00:00",
      "summary": "Inter Miami 27-28 Away Kit Leaked - 6 New Images Footy Headlines"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#11",
      "title": "Newell's Old Boys plot surprise Lionel Messi return - reports - Tribuna.com",
      "published": "2026-12-14T10:43:13+00:00",
      "summary": "Newell's Old Boys plot surprise Lionel Messi return - reports Tribuna.com"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#12",
      "title": "Lautaro Martinez Rescues Point For Inter In 3–3 Draw With Torino - Arise News",
      "published": "2026-12-14T09:49:08+00:00",
      "summary": "Lautaro Martinez Rescues Point For Inter In 3–3 Draw With Torino Arise News"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#13",
      "title": "Newell’s Old Boys working on deal to sign Lionel Messi - Get French Football News",
      "published": "2026-12-14T09:47:42+00:00",
      "summary": "Newell’s Old Boys working on deal to sign Lionel Messi Get French Football News"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF Names American Airlines Official Airline Partner - https://safariindia.com/",
      "published": "2026-12-14T09:26:42+00:00",
      "summary": "Inter Miami CF Names American Airlines Official Airline Partner https://safariindia.com/"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#15",
      "title": "New twist in the relationship between Barcelona legends: Messi and Piqué on opposite sides in a special clash - Goal.com",
      "published": "2026-12-14T08:32:52+00:00",
      "summary": "New twist in the relationship between Barcelona legends: Messi and Piqué on opposite sides in a special clash Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "IS TELASCO SEGOVIA LEAVING INTER MIAMI? Vasco da Gama wants him! - Howl.Link",
      "published": "2026-12-14T04:32:00+00:00",
      "summary": "IS TELASCO SEGOVIA LEAVING INTER MIAMI? Vasco da Gama wants him! Howl.Link"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
      "published": "2026-12-14T02:58:08+00:00",
      "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "Atlanta United (PILLAR) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Atlanta United (PILLAR) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "Whitecaps FC (HAYMAKER) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Whitecaps FC (HAYMAKER) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF (DECIMATOR) v Whitecaps FC (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Inter Miami CF (DECIMATOR) v Whitecaps FC (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter vs Torino Serie A: How to watch and live stream for FREE and without cable - Goal.com",
      "published": "2026-12-14T01:12:28+00:00",
      "summary": "Inter vs Torino Serie A: How to watch and live stream for FREE and without cable Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami CF (DECIMATOR) v Atlanta United (PILLAR) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T01:01:35+00:00",
      "summary": "Inter Miami CF (DECIMATOR) v Atlanta United (PILLAR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#23",
      "title": "Speid backs homegrown firepower to give USA a Miami fight - Caribbean National Weekly",
      "published": "2026-12-14T00:18:57+00:00",
      "summary": "Speid backs homegrown firepower to give USA a Miami fight Caribbean National Weekly"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#24",
      "title": "Inter Miami CF (VIBE) v Atlanta United (ZOMBIE) Odds - FanDuel Sportsbook",
      "published": "2026-12-13T23:25:19+00:00",
      "summary": "Inter Miami CF (VIBE) v Atlanta United (ZOMBIE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "New York City FC (SILENCE) v Inter Miami CF (VIBE) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T23:05:15+00:00",
-     "summary": "New York City FC (SILENCE) v Inter Miami CF (VIBE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami CF (VIBE) v Whitecaps FC (NAVY) Odds - FanDuel Sportsbook",
-     "published": "2026-12-13T23:05:14+00:00",
-     "summary": "Inter Miami CF (VIBE) v Whitecaps FC (NAVY) Odds FanDuel Sportsbook"
     }
    ]
   },

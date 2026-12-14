@@ -20,7 +20,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
-     "title": "Thought regular cars were extinct? The Nissan Sentra says otherwise.",
+     "title": "The Nissan Sentra review: Someone remembered how to make a good car",
      "published": "2026-12-14T17:20:58+00:00",
      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent."
     },
@@ -160,25 +160,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "HashiCorp HCP Terraform is still down after the weekend",
      "published": "2026-12-14T12:58:59+00:00",
-     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 278 # Comments: 168"
+     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 292 # Comments: 173"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "DeepSeek-v4.1-Flash-1214",
      "published": "2026-12-14T12:40:17+00:00",
-     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1196 # Comments: 556"
+     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1239 # Comments: 572"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
      "published": "2026-12-14T11:52:31+00:00",
-     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1306 # Comments: 198"
+     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1342 # Comments: 202"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
      "published": "2026-12-14T10:40:24+00:00",
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 335 # Comments: 147"
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 344 # Comments: 155"
     }
    ]
   },
@@ -296,63 +296,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "published": "2026-12-14T17:37:01+00:00",
+     "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "Gemini AI is getting a Muse-like agentic makeover",
      "published": "2026-12-14T17:00:00+00:00",
      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
      "published": "2026-12-14T15:59:39+00:00",
      "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
      "published": "2026-12-14T15:27:04+00:00",
      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "Stack Overflow’s boss insists it isn’t dying",
      "published": "2026-12-14T15:00:00+00:00",
      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "First Love is the most charming synth I’ve played in a long time",
      "published": "2026-12-14T15:00:00+00:00",
      "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "The best games of 2026",
      "published": "2026-12-14T12:00:00+00:00",
      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
      "published": "2026-12-14T10:36:50+00:00",
      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "Justice made more music for GTA VI than the rest of their albums combined",
      "published": "2026-12-13T19:43:13+00:00",
      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
      "published": "2026-12-13T15:34:23+00:00",
      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "My favorite albums of 2026",
-     "published": "2026-12-13T15:30:00+00:00",
-     "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely […]"
     }
    ]
   }
