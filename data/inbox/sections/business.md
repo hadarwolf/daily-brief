@@ -18,117 +18,117 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
+     "published": "2026-12-14T17:17:02+00:00",
+     "summary": "Nigeria is the world’s deadliest country after war-torn Ukraine, according to new analysis. David Malingha explains how security became a central issue ahead of January’s election. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
+     "published": "2026-12-14T17:15:23+00:00",
+     "summary": "Economists at one of the country’s largest lenders said the Bank of Canada will likely raise its estimate of the neutral rate of interest — the level that neither stimulates nor restricts economic growth."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "World Leaders Are in Florida for the G20 Summit",
+     "published": "2026-12-14T17:09:00+00:00",
+     "summary": "Leaders including Donald Trump, Xi Jinping, Sanae Takaichi and Narendra Modi have gathered for the G20 in Florida. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Polymarket Fines Congressional Candidate Over Alleged $75 Bet",
+     "published": "2026-12-14T17:08:32+00:00",
+     "summary": "Polymarket fined and suspended an Arizona congressional candidate over an alleged $75 bet on her own race in November, in a rare public disclosure of election-related misconduct by the prediction market operator."
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
+     "published": "2026-12-14T17:05:25+00:00",
+     "summary": "Giorgio Armani SpA is working on a plan to restructure its European business ahead of an imminent deal to sell a 15% stake in the company, according to a person familiar with the matter."
+    },
+    {
+     "ref": "bloomberg_markets#5",
+     "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
+     "published": "2026-12-14T17:04:47+00:00",
+     "summary": "A British-Indian conglomerate is in talks with Venezuela to gain access to some of the country’s most coveted gold deposits, as the government accelerates efforts to reopen mining to foreign investment."
+    },
+    {
+     "ref": "bloomberg_markets#6",
+     "title": "Liberty Media’s Future After John Malone",
+     "published": "2026-12-14T16:58:59+00:00",
+     "summary": "Liberty Media CEO Derek Chang discusses life after John Malone, responds to TKO takeover speculation and reveals when MotoGP could deliver commercial success. He also explains how Kim Kardashian, celebrity culture and major consumer brands are helping F1 reach a new generation of fans. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#7",
      "title": "Trump Says US Working on Deal to Send Oil to China for Refining",
      "published": "2026-12-14T16:54:56+00:00",
      "summary": "President Donald Trump said that a deal is being worked on with China to send US oil there for refinement. Trump spoke Monday during the opening session of the Group of 20 leaders summit in Doral, Florida. China has not confirmed those talks. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#8",
      "title": "Why Aluminum’s Tightness May Persist",
      "published": "2026-12-14T16:52:56+00:00",
      "summary": "Aluminum supply is expected to grow, but new metal hasn’t reached the market fast enough to ease today’s squeeze. Morgan Stanley’s Amy Gower joins Bloomberg Open Interest to explain how Russian aluminum in LME warehouses and strong regional premiums are adding pressure, and why copper could still see some upside. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#2",
-     "title": "European Gas Drops Below €70 for First Time Since September",
+     "ref": "bloomberg_markets#9",
+     "title": "European Gas Drops Below €70 for First Time This Heating Season",
      "published": "2026-12-14T16:34:06+00:00",
-     "summary": "European natural gas fell below €70 a megawatt-hour for the first time this heating season, a sharp turnaround for a market that’s been gripped by fears of a fresh energy crisis."
+     "summary": "European natural gas slumped below €70 a megawatt-hour for the first time this heating season, a sharp turnaround for a market that’s been gripped by fears of a fresh energy crisis."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#10",
      "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
      "published": "2026-12-14T16:31:07+00:00",
      "summary": "The Chinese yuan fell to its weakest level in more than three weeks as a broad rally in the US dollar weighed on emerging-market currencies."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#11",
      "title": "A Sense of Unease in the Financial System",
      "published": "2026-12-14T16:23:47+00:00",
      "summary": "Trouble is bubbling in the plumbing."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#12",
      "title": "Lula’s Budget Fight Is Early Warning for New Finance Chief",
      "published": "2026-12-14T16:19:11+00:00",
      "summary": "The struggle to push Brazil’s latest fiscal package through Congress offers an early warning for incoming Finance Minister Luiz Carlos Trabuco: Winning investors’ confidence may prove easier than persuading President Luiz Inácio Lula da Silva and lawmakers to embrace the measures needed to stabilize the country’s public debt."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#13",
      "title": "KKR’s McVey Shares Three Structural Investment Drivers for 2027",
      "published": "2026-12-14T16:04:54+00:00",
      "summary": "Henry McVey, head of global macro and asset allocation at KKR, discusses the firm’s outlook for 2027 on \"Bloomberg Open Interest.” (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#14",
      "title": "California Targets Brokers in Fight Against Secret Home Listings",
      "published": "2026-12-14T16:00:00+00:00",
      "summary": "California warned real estate agents that they could lose their licenses if they steer homeowners toward private listings so their brokerages can collect more in commissions."
     },
     {
-     "ref": "bloomberg_markets#8",
-     "title": "Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
-     "published": "2026-12-14T15:53:29+00:00",
-     "summary": "Saudi Arabia and the US have agreed on the kingdom’s purchase of up to 48 F-35 jets and to begin talks with Lockheed Martin Corp for a signed contract worth as much as $24.3 billion for the first-time sale, according to three people familiar with the situation."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
-     "published": "2026-12-14T15:48:14+00:00",
-     "summary": "Zimbabwe paid foreign governments a $20 million installment in farm seizure compensation last month, said Finance Minister Mthuli Ncube, taking the total paid out so far to $60 million."
-    },
-    {
-     "ref": "bloomberg_markets#10",
-     "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
-     "published": "2026-12-14T15:47:54+00:00",
-     "summary": "The Canadian dollar weakened to its lowest level in 21 months against the US dollar after the country’s inflation decelerated, adding more pressure on the currency."
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Jane Street Emerges as Force to Be Reckoned With in Retail Options Trading",
-     "published": "2026-12-14T15:47:16+00:00",
-     "summary": "Jane Street has emerged as a major force in the world of retail options trading in less than two years. It's already the third-biggest market maker behind Ken Griffin's Citadel Securities and an alliance between IMC and Dash Financial Technologies. Bloomberg's Denitsa Tsekova reports on Bloomberg Open Interest. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Tech Propels Stocks Higher to Kick Off Busy Week",
-     "published": "2026-12-14T15:36:49+00:00",
-     "summary": "Tech stocks pushed US equity indexes higher as investors gear up for Oracle Corp.’s earnings after the close and more inflation data this week. Steve Chiavarone, CIO: Global Equities at Federated Hermes, gives his market outlook for the rest of the year and into 2027. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "India Food Regulator Seeks Recall of Basmati Rice Brand Batch",
-     "published": "2026-12-14T15:34:35+00:00",
-     "summary": "India’s central food regulator is seeking a recall of a batch of popular rice brand India Gate after it found a sample unsafe and is looking to prosecute its maker KRBL Ltd."
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
-     "published": "2026-12-14T15:29:59+00:00",
-     "summary": "Wall Street’s push to carve out a place for Bitcoin in conventional investment portfolios is looking increasingly ill-timed."
-    },
-    {
      "ref": "bloomberg_markets#15",
-     "title": "Hungary Passes 2027 Budget, Targets Sharply Lower Debt Need",
-     "published": "2026-12-14T08:24:45+00:00",
-     "summary": "Hungary’s parliament approved next year’s budget, with the need for debt financing dropping sharply as fiscal consolidation begins on the road toward euro adoption."
+     "title": "Lawmakers to Turn Up Pressure on Commerce Department Over AI Chip Exports",
+     "published": "2026-12-14T15:59:56+00:00",
+     "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#16",
+     "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+     "published": "2026-12-14T13:48:23+00:00",
+     "summary": "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third intervention in a bid to maintain orderly trading."
+    },
+    {
+     "ref": "bloomberg_markets#17",
      "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
      "published": "2026-12-14T05:52:56+00:00",
      "summary": "Most emerging-market currencies weakened against the dollar as expectations the Federal Reserve will continue to hike rates weighed on risk assets."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
      "published": "2026-12-14T05:03:38+00:00",
      "summary": "Soy futures declined as traders wait to see if the Group of 20 summit in Miami produces any clarity around agricultural trade between the US and China, the largest buyer of the oilseed."
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "Latest Oil Market News and Analysis for Dec. 14",
-     "published": "2026-12-13T23:02:04+00:00",
-     "summary": "Oil edged up from a four-month low as traders step back from the market ahead of year-end, while continued attacks in the Strait of Hormuz add to uncertainty over the size of a projected oversupply."
     },
     {
      "ref": "bloomberg_markets#19",
@@ -222,27 +222,27 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "מדדי וול סטריט עברו לירידות; דאו ג'ונס נסוג ב–0.7%",
+     "published": "2026-12-14T17:17:00+00:00",
+     "summary": "תקלה במיקרוסופט גרמה לשיבושי מאות טיסות ■ הבורסה בטוקיו עלתה בכמעט 2% בסיום יום המסחר באסיה ■ הנפט נסחר במעט יותר מ–85 דולר לחבית; הביטקוין נמוך מ–48 אלף דולר"
+    },
+    {
+     "ref": "themarker#1",
      "title": "כוונות טובות לא יספיקו: נתניהו כבר אורב לסדק בממשלת איזנקוט",
      "published": "2026-12-14T15:52:13+00:00",
      "summary": "כמה בתים צריך ראש אופוזיציה, כמה עולה נסיעה במונית בפריז, וכמה ישלם בסופו של דבר יאיר לוינשטיין על מניות אלטשולר שחם? ■ כל מה שצריך לדעת על היום שהיה בכלכלה"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "לשנות את תפיסת ההצלחה: אם סיימת 12 שנות לימוד, מה תוכל להתחיל לעשות?",
      "published": "2026-12-14T15:34:43+00:00",
      "summary": "בעוד שהממשלה החדשה מגבשת את תוכניותיה לשנים הקרובות, מי מסייע לצעירים שלנו לגבש את תוכניותיהם לעתיד?"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "הממשלה הקימה ארבע ועדות חקירה בגוף אחד. מה הסיכוי לתשובות בתוך שנתיים?",
      "published": "2026-12-14T15:32:35+00:00",
      "summary": "ועדת החקירה הממלכתית לאירועי 7 באוקטובר צפויה להיות הוועדה היקרה ביותר בתולדות ישראל ■ חמשת חבריה יידרשו לחקור יותר מ–11 שנים של מדיניות הממשלה ושל פעילותה בעזה ■ עוד לפני שהם מונו, היא נאלצת להתמודד עם ערעור פוליטי על הלגיטימיות שלה"
-    },
-    {
-     "ref": "themarker#3",
-     "title": "מתחזקות העליות בוול סטריט; נאסד\"ק מוסיף כ-1%",
-     "published": "2026-12-14T15:26:00+00:00",
-     "summary": "תקלה במיקרוסופט גרמה לשיבושי מאות טיסות ■ הבורסה בטוקיו עלתה בכמעט 2% בסיום יום המסחר באסיה ■ הנפט נסחר מעט מעל ל-85 דולר לחבית; הביטקוין מתחת ל-48 אלף דולר"
     },
     {
      "ref": "themarker#4",
@@ -376,93 +376,93 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Financial Services Roundup: Market Talk",
+     "published": "2026-12-14T17:24:00+00:00",
+     "summary": "Find insight on Ebitcoin, European insurance stocks and more in the latest Market Talks covering Financial Services."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Basic Materials Roundup: Market Talk",
+     "published": "2026-12-14T17:24:00+00:00",
+     "summary": "Find insight on gold’s selloff, Whitehaven Coal’s mine-stake acquisition and more in the latest Market Talks covering Basic Materials."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "published": "2026-12-14T17:23:00+00:00",
+     "summary": "Find insight on Enghouse Systems, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "published": "2026-12-14T17:23:00+00:00",
+     "summary": "Find insight on Serica Energy, BP, Bangchak Corp. and more in the latest Market Talks covering Energy and Utilities."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Health Care Roundup: Market Talk",
+     "published": "2026-12-14T17:23:00+00:00",
+     "summary": "Find insight on AstraZeneca, Novo Nordisk, Bausch Health and more in the latest Market Talks covering Health Care."
+    },
+    {
+     "ref": "wsj_markets#5",
+     "title": "Dow Leads U.S. Stocks Lower",
+     "published": "2026-12-14T17:15:00+00:00",
+     "summary": "U.S. stocks slipped as sentiment remained fragile, with investors questioning the sustainability of AI demand and the impact of the Federal Reserve’s hawkish shift on the economy."
+    },
+    {
+     "ref": "wsj_markets#6",
      "title": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
      "published": "2026-12-14T15:49:00+00:00",
      "summary": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#7",
      "title": "Gold Extends Retreat as Rate Expectations, Dollar Weigh",
      "published": "2026-12-14T15:49:00+00:00",
      "summary": "Gold futures extended early losses amid expectations of further Fed interest-rate increases."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#8",
      "title": "Euro Could Remain Weak Versus Dollar Due to Political Uncertainty",
      "published": "2026-12-14T15:24:00+00:00",
      "summary": "The dollar strengthened and the euro could struggle against it due to high political uncertainty in the eurozone, Societe Generale said."
     },
     {
-     "ref": "wsj_markets#3",
-     "title": "Stocks Extend Tentative Rebound",
-     "published": "2026-12-14T15:11:00+00:00",
-     "summary": "Stocks kicked off the last full trading week of the year with gains, on track to build on Friday’s rebound."
-    },
-    {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#9",
      "title": "U.S. Treasury Yields Lower to Start Week of Key Inflation Data",
      "published": "2026-12-14T14:24:00+00:00",
      "summary": "Treasury yields were lower to kick off a week that includes key inflation data and a speech from New York Fed President John Williams."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#10",
      "title": "Oil Futures Pick Up on Lingering Geopolitical Risk",
      "published": "2026-12-14T14:20:00+00:00",
      "summary": "Oil futures picked up moderately from last week’s losses with Houthi attacks on Saudi Arabia and shipping risks in the Strait of Hormuz keeping some risk premium in the price."
     },
     {
-     "ref": "wsj_markets#6",
-     "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-     "published": "2026-12-14T14:06:00+00:00",
-     "summary": "Treasury yields turned lower in European midday trade, while the two- to 10-year yield spread remained near the two-year low reached earlier in the session."
-    },
-    {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#11",
      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
      "published": "2026-12-14T14:06:00+00:00",
      "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#12",
      "title": "U.S. Natural Gas Futures Give Back Gains",
      "published": "2026-12-14T14:03:00+00:00",
      "summary": "U.S. natural gas futures extended their pullback from Friday’s intraday move above $4."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#13",
      "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
      "published": "2026-12-14T12:00:00+00:00",
      "summary": "Antares has raised nearly $1 billion this year in an effort to deliver reactors to the U.S. military beginning in 2028."
     },
     {
-     "ref": "wsj_markets#10",
-     "title": "Health Care Roundup: Market Talk",
-     "published": "2026-12-14T11:58:00+00:00",
-     "summary": "Find insight on AstraZeneca, Integral Diagnostics and more in the latest Market Talks covering Health Care."
-    },
-    {
-     "ref": "wsj_markets#11",
-     "title": "Basic Materials Roundup: Market Talk",
-     "published": "2026-12-14T11:55:00+00:00",
-     "summary": "Find insight on Press Metal Aluminium, Whitehaven Coal and more in the latest Market Talks covering Basic Materials."
-    },
-    {
-     "ref": "wsj_markets#12",
-     "title": "Energy & Utilities Roundup: Market Talk",
-     "published": "2026-12-14T11:49:00+00:00",
-     "summary": "Find insight on BP, YYY, Bangchak Corp., AGL Energy and more in the latest Market Talks covering Energy and Utilities."
-    },
-    {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
      "published": "2026-12-14T11:41:00+00:00",
      "summary": "Hapag-Lloyd hopes the new terms will ease the Israeli government’s national-security concerns and pave the way for it to agree to the deal."
-    },
-    {
-     "ref": "wsj_markets#14",
-     "title": "Financial Services Roundup: Market Talk",
-     "published": "2026-12-14T11:41:00+00:00",
-     "summary": "Find insight on European Central Bank, Bank Tabungan Negara, Singapore Exchange and more in the latest Market Talks covering Financial Services."
     },
     {
      "ref": "wsj_markets#15",
@@ -537,30 +537,30 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7049.6401,
+   "last": 7016.5,
    "prev_close": 7066.1699,
-   "change_pct": -0.23,
+   "change_pct": -0.7,
    "as_of": "2026-12-14"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3403,
-   "prev_close": 3.3043,
-   "change_pct": 1.09,
-   "as_of": "2026-12-14"
+   "last": 3.3043,
+   "prev_close": 3.2728,
+   "change_pct": 0.96,
+   "as_of": "2026-12-11"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 84.85,
+   "last": 85.17,
    "prev_close": 84.77,
-   "change_pct": 0.09,
+   "change_pct": 0.47,
    "as_of": "2026-12-14"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46786.2617,
+   "last": 46732.1211,
    "prev_close": 47585.7734,
-   "change_pct": -1.68,
+   "change_pct": -1.79,
    "as_of": "2026-12-14"
   }
  },

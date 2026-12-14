@@ -53,18 +53,26 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-13T13:30:00Z",
+     "home": "Groningen",
+     "away": "Feyenoord",
+     "status": "FINISHED",
+     "score": "6-5"
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-13T13:30:00Z",
      "home": "Willem II",
      "away": "Den Haag",
      "status": "FINISHED",
      "score": "0-0"
     },
     {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-13T13:30:00Z",
-     "home": "Groningen",
-     "away": "Feyenoord",
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-13T14:00:00Z",
+     "home": "Lincoln City",
+     "away": "Norwich",
      "status": "FINISHED",
-     "score": "6-5"
+     "score": "2-2"
     },
     {
      "competition": "Premier League",
@@ -91,12 +99,12 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "4-1"
     },
     {
-     "competition": "Championship",
+     "competition": "Ligue 1",
      "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Lincoln City",
-     "away": "Norwich",
+     "home": "Lorient",
+     "away": "Lille",
      "status": "FINISHED",
-     "score": "2-2"
+     "score": "2-0"
     },
     {
      "competition": "Premier League",
@@ -105,14 +113,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Nottingham",
      "status": "FINISHED",
      "score": "2-2"
-    },
-    {
-     "competition": "Ligue 1",
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Lorient",
-     "away": "Lille",
-     "status": "FINISHED",
-     "score": "2-0"
     },
     {
      "competition": "Bundesliga",
@@ -211,18 +211,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-3"
     },
     {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-13T19:00:00Z",
-     "home": "Ajax",
-     "away": "Cambuur",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-13T19:00:00Z",
      "home": "Crystal Palace",
      "away": "Man United",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-13T19:00:00Z",
+     "home": "Ajax",
+     "away": "Cambuur",
      "status": "FINISHED",
      "score": "2-1"
     },
@@ -936,57 +936,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Lionel Messi, the only man who could beat Cruz Azul - Diario AS",
+     "published": "2026-12-14T17:13:19+00:00",
+     "summary": "Lionel Messi, the only man who could beat Cruz Azul Diario AS"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league - The Mirror US",
      "published": "2026-12-14T16:52:00+00:00",
      "summary": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league The Mirror US"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "2026 USMNT Attendance - Beyond The 90",
      "published": "2026-12-14T16:47:40+00:00",
      "summary": "2026 USMNT Attendance Beyond The 90"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs - Goal.com",
      "published": "2026-12-14T16:44:19+00:00",
      "summary": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Messi's first club plans to revive its legend - tembah.net",
      "published": "2026-12-14T16:08:56+00:00",
      "summary": "Messi's first club plans to revive its legend tembah.net"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation - ESPN",
      "published": "2026-12-14T15:15:27+00:00",
      "summary": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation ESPN"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "40 years of world conquest - www.riverplate.com",
      "published": "2026-12-14T14:05:19+00:00",
      "summary": "40 years of world conquest www.riverplate.com"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami 27-28 Away Kit Leaked - 6 New Images - Howl.Link",
      "published": "2026-12-14T13:41:00+00:00",
      "summary": "Inter Miami 27-28 Away Kit Leaked - 6 New Images Howl.Link"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Inter Miami 27-28 Away Kit Leaked - 6 New Images - Footy Headlines",
      "published": "2026-12-14T13:41:00+00:00",
      "summary": "Inter Miami 27-28 Away Kit Leaked - 6 New Images Footy Headlines"
-    },
-    {
-     "ref": "gnews_inter_miami#8",
-     "title": "David Beckham breaks silence on Manchester United takeover - This Is Oxfordshire",
-     "published": "2026-12-14T12:30:00+00:00",
-     "summary": "David Beckham breaks silence on Manchester United takeover This Is Oxfordshire"
     },
     {
      "ref": "gnews_inter_miami#9",
@@ -1111,7 +1111,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "ref": "gnews_israeli_nba#3",
      "title": "Avdija Makes NBA Cup All-Tournament Team - Blazer's Edge",
-     "published": "2026-12-14T01:03:00+00:00",
+     "published": "2026-12-14T01:03:13+00:00",
      "summary": "Avdija Makes NBA Cup All-Tournament Team Blazer's Edge"
     },
     {

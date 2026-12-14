@@ -20,24 +20,42 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Thought regular cars were extinct? The Nissan Sentra says otherwise.",
+     "published": "2026-12-14T17:20:58+00:00",
+     "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent."
+    },
+    {
+     "ref": "ars_technica#1",
+     "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+     "published": "2026-12-14T17:10:12+00:00",
+     "summary": "Evidence suggests they identify an upper bounds on the best possible result."
+    },
+    {
+     "ref": "ars_technica#2",
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "published": "2026-12-14T17:00:04+00:00",
+     "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+    },
+    {
+     "ref": "ars_technica#3",
      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
      "published": "2026-12-14T15:38:29+00:00",
      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#4",
      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
      "published": "2026-12-14T14:59:03+00:00",
      "summary": "\"We look forward to working with NASA.\""
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#5",
      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
      "published": "2026-12-14T12:00:59+00:00",
      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#6",
      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
      "published": "2026-12-13T12:05:14+00:00",
      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
@@ -142,25 +160,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "HashiCorp HCP Terraform is still down after the weekend",
      "published": "2026-12-14T12:58:59+00:00",
-     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 237 # Comments: 144"
+     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 278 # Comments: 168"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "DeepSeek-v4.1-Flash-1214",
      "published": "2026-12-14T12:40:17+00:00",
-     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1085 # Comments: 517"
+     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1196 # Comments: 556"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
      "published": "2026-12-14T11:52:31+00:00",
-     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1227 # Comments: 180"
+     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1306 # Comments: 198"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
      "published": "2026-12-14T10:40:24+00:00",
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 307 # Comments: 141"
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 335 # Comments: 147"
     }
    ]
   },
