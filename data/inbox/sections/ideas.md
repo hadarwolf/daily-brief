@@ -211,12 +211,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Are multi-agent systems excessively bureaucratic?",
      "published": "2026-12-12T06:05:23+00:00",
      "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges draw"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "AI review of local laws (from my email)",
-     "published": "2026-12-11T18:24:05+00:00",
-     "summary": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problems, meaning the […] The post AI review of local laws (from my email) appeared first on Marginal REVOL"
     }
    ]
   },
@@ -263,15 +257,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#6",
-     "title": "Your daydreams are stranger than you think",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
-    },
-    {
-     "ref": "psyche#7",
      "title": "Someone else’s war",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
+    },
+    {
+     "ref": "psyche#7",
+     "title": "Your daydreams are stranger than you think",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
     },
     {
      "ref": "psyche#8",

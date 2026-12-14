@@ -20,42 +20,48 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+     "published": "2026-12-14T17:55:56+00:00",
+     "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players."
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "The Nissan Sentra review: Someone remembered how to make a good car",
      "published": "2026-12-14T17:20:58+00:00",
      "summary": "The sub-$30,000 sedan still exists, and this one is actually rather decent."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
      "published": "2026-12-14T17:10:12+00:00",
      "summary": "Evidence suggests they identify an upper bounds on the best possible result."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "The free Gemini Agent begins rolling out in Gemini app today",
      "published": "2026-12-14T17:00:04+00:00",
      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#4",
      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
      "published": "2026-12-14T15:38:29+00:00",
      "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life."
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#5",
      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
      "published": "2026-12-14T14:59:03+00:00",
      "summary": "\"We look forward to working with NASA.\""
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#6",
      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
      "published": "2026-12-14T12:00:59+00:00",
      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#7",
      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
      "published": "2026-12-13T12:05:14+00:00",
      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
@@ -152,33 +158,39 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
+     "title": "Service Degradation on Microsoft 365",
+     "published": "2026-12-14T15:21:29+00:00",
+     "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 176 # Comments: 72"
+    },
+    {
+     "ref": "hn_frontpage#1",
      "title": "Ask HN: How do you deal with AI anxiety?",
      "published": "2026-12-14T14:50:12+00:00",
      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be"
     },
     {
-     "ref": "hn_frontpage#1",
+     "ref": "hn_frontpage#2",
      "title": "HashiCorp HCP Terraform is still down after the weekend",
      "published": "2026-12-14T12:58:59+00:00",
-     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 292 # Comments: 173"
-    },
-    {
-     "ref": "hn_frontpage#2",
-     "title": "DeepSeek-v4.1-Flash-1214",
-     "published": "2026-12-14T12:40:17+00:00",
-     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1239 # Comments: 572"
+     "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 361 # Comments: 212"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-     "published": "2026-12-14T11:52:31+00:00",
-     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1342 # Comments: 202"
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "published": "2026-12-14T12:40:17+00:00",
+     "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1382 # Comments: 622"
     },
     {
      "ref": "hn_frontpage#4",
+     "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+     "published": "2026-12-14T11:52:31+00:00",
+     "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1424 # Comments: 222"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
      "published": "2026-12-14T10:40:24+00:00",
-     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 344 # Comments: 155"
+     "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 383 # Comments: 164"
     }
    ]
   },
@@ -224,21 +236,21 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
+     "title": "The AI clone economy",
+     "published": "2026-12-14T18:07:49+00:00",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+    },
+    {
+     "ref": "mit_tech_review#1",
      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
      "published": "2026-12-14T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…"
     },
     {
-     "ref": "mit_tech_review#1",
+     "ref": "mit_tech_review#2",
      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
      "published": "2026-12-14T10:00:00+00:00",
      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "Why dim software factories are the way forward",
-     "published": "2026-12-11T18:23:07+00:00",
-     "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
     }
    ]
   },
@@ -296,63 +308,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "published": "2026-12-14T18:32:19+00:00",
+     "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]"
+    },
+    {
+     "ref": "the_verge#1",
+     "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+     "published": "2026-12-14T18:17:55+00:00",
+     "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or […]"
+    },
+    {
+     "ref": "the_verge#2",
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "published": "2026-12-14T18:16:12+00:00",
+     "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]"
+    },
+    {
+     "ref": "the_verge#3",
      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
      "published": "2026-12-14T17:37:01+00:00",
      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#4",
      "title": "Gemini AI is getting a Muse-like agentic makeover",
      "published": "2026-12-14T17:00:00+00:00",
      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#5",
      "title": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
      "published": "2026-12-14T15:59:39+00:00",
      "summary": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#6",
      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
      "published": "2026-12-14T15:27:04+00:00",
      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#7",
      "title": "Stack Overflow’s boss insists it isn’t dying",
      "published": "2026-12-14T15:00:00+00:00",
      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#8",
      "title": "First Love is the most charming synth I’ve played in a long time",
      "published": "2026-12-14T15:00:00+00:00",
      "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#9",
      "title": "The best games of 2026",
      "published": "2026-12-14T12:00:00+00:00",
      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent […]"
-    },
-    {
-     "ref": "the_verge#7",
-     "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-     "published": "2026-12-14T10:36:50+00:00",
-     "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox […]"
-    },
-    {
-     "ref": "the_verge#8",
-     "title": "Justice made more music for GTA VI than the rest of their albums combined",
-     "published": "2026-12-13T19:43:13+00:00",
-     "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-     "published": "2026-12-13T15:34:23+00:00",
-     "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]"
     }
    ]
   }

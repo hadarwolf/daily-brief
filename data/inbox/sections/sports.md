@@ -67,6 +67,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "6-5"
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-13T14:00:00Z",
+     "home": "Lincoln City",
+     "away": "Norwich",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-13T14:00:00Z",
      "home": "Brighton Hove",
@@ -89,14 +97,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Bournemouth",
      "status": "FINISHED",
      "score": "4-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-13T14:00:00Z",
-     "home": "Lincoln City",
-     "away": "Norwich",
-     "status": "FINISHED",
-     "score": "2-2"
     },
     {
      "competition": "Premier League",
@@ -266,7 +266,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Atalanta",
      "away": "Genoa",
      "status": "IN_PLAY",
-     "score": "0-0"
+     "score": "1-0"
     },
     {
      "competition": "Serie A",
@@ -780,21 +780,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Charity renews calls for temporary concussion subs",
+     "published": "2026-12-14T18:33:28+00:00",
+     "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Rangers and Hibs face sanctions over use of flares",
      "published": "2026-12-14T15:02:39+00:00",
      "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants",
      "published": "2026-12-14T15:02:39+00:00",
      "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden."
-    },
-    {
-     "ref": "bbc_football#2",
-     "title": "Rangers lose £14.7m despite profit on player sales",
-     "published": "2026-12-14T13:55:11+00:00",
-     "summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
     },
     {
      "ref": "bbc_football#3",
@@ -804,45 +804,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#4",
+     "title": "Rangers lose £14.7m despite profit on player sales",
+     "published": "2026-12-14T13:55:11+00:00",
+     "summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
+    },
+    {
+     "ref": "bbc_football#5",
      "title": "Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
      "published": "2026-12-14T13:07:47+00:00",
      "summary": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "'A force of nature' - Rangers & Scotland winger Johnston dies",
      "published": "2026-12-14T13:07:47+00:00",
      "summary": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "How Man Utd defence has got worse - and a dilemma for January",
      "published": "2026-12-14T13:07:01+00:00",
      "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Man City lawyer Pannick 'confident' as appeal begins",
      "published": "2026-12-14T12:46:18+00:00",
      "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Ipswich rue 'harsh' red card after Women's FA Cup exit",
      "published": "2026-12-14T11:12:28+00:00",
      "summary": "Ipswich boss David Wright believes the \"special bond\" among his squad will enable them to bounce back quickly from a heartbreaking Women's FA Cup loss."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Is Johansson already in danger at Motherwell?",
      "published": "2026-12-14T09:15:36+00:00",
      "summary": "Problems at both ends of the pitch are making life difficult for Motherwell, with manager Alfred Johansson under increasing scrutiny, writes Amy Canavan."
-    },
-    {
-     "ref": "bbc_football#10",
-     "title": "The English coaches set to battle the Lionesses in Brazil",
-     "published": "2026-12-14T08:00:26+00:00",
-     "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title."
     },
     {
      "ref": "bbc_football#11",
@@ -852,57 +852,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#12",
+     "title": "The English coaches set to battle the Lionesses in Brazil",
+     "published": "2026-12-14T08:00:26+00:00",
+     "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title."
+    },
+    {
+     "ref": "bbc_football#13",
      "title": "Scottish Football Podcast",
      "published": "2026-12-14T08:00:00+00:00",
      "summary": "Scott Allan and John Walker analyse Rangers' 3-1 League Cup final win over Hibernian"
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-14T07:03:40+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "'Brain team & the professor' - how Hull City are defying the odds",
      "published": "2026-12-14T06:41:16+00:00",
      "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
      "published": "2026-12-13T23:42:53+00:00",
      "summary": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\"."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
      "published": "2026-12-13T23:19:04+00:00",
      "summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
      "published": "2026-12-13T23:12:07+00:00",
      "summary": "Bayern Munich drop to fourth in German Bundesliga as they lose in the league for the first time this season, beaten 3-1 at Hoffenheim."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
      "published": "2026-12-13T22:16:16+00:00",
      "summary": "Head coach Mauricio Pochettino says he is not surprised by what he has seen at Manchester United and insists they will keep working to improve after a 2-1 defeat at Crystal Palace in the Premier League."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "You can't beat winning feeling - Palace boss Frank",
      "published": "2026-12-13T22:07:59+00:00",
      "summary": "Thomas Frank shows his relief after getting his first win as Crystal Palace manager with a 2-1 victory over Manchester United."
-    },
-    {
-     "ref": "bbc_football#20",
-     "title": "Premiership progress the priority after cup glory eludes Hibs",
-     "published": "2026-12-13T21:58:25+00:00",
-     "summary": "After Sunday's 3-1 defeat by Rangers in the Premier Sports Cup final, Hibernian must shake off their disappointment quickly if they are to avoid a Scottish Premiership relegation battle."
     },
     {
      "ref": "bbc_football#21",
@@ -912,21 +912,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#22",
+     "title": "Premiership progress the priority after cup glory eludes Hibs",
+     "published": "2026-12-13T21:58:25+00:00",
+     "summary": "After Sunday's 3-1 defeat by Rangers in the Premier Sports Cup final, Hibernian must shake off their disappointment quickly if they are to avoid a Scottish Premiership relegation battle."
+    },
+    {
+     "ref": "bbc_football#23",
      "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
      "published": "2026-12-13T21:37:00+00:00",
      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Arsenal thrash Bournemouth to extend lead at top of table",
      "published": "2026-12-13T21:29:13+00:00",
      "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-     "published": "2026-12-13T21:28:12+00:00",
-     "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years."
     }
    ]
   },
@@ -936,135 +936,135 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
-     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - nwitimes.com",
-     "published": "2026-12-14T17:53:12+00:00",
-     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro nwitimes.com"
+     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - Press of Atlantic City",
+     "published": "2026-12-14T18:25:34+00:00",
+     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro Press of Atlantic City"
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - Arizona Daily Star",
-     "published": "2026-12-14T17:49:24+00:00",
-     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro Arizona Daily Star"
+     "title": "Lionel Messi gets clear path to Inter Miami all-time record in 2027 after Noah Allen’s Chicago Fire move - World Soccer Talk",
+     "published": "2026-12-14T18:06:45+00:00",
+     "summary": "Lionel Messi gets clear path to Inter Miami all-time record in 2027 after Noah Allen’s Chicago Fire move World Soccer Talk"
     },
     {
      "ref": "gnews_inter_miami#2",
+     "title": "EA Sports FC Team of the Year voting now open: Vote for Messi, Rodman and more - Yahoo",
+     "published": "2026-12-14T17:50:17+00:00",
+     "summary": "EA Sports FC Team of the Year voting now open: Vote for Messi, Rodman and more Yahoo"
+    },
+    {
+     "ref": "gnews_inter_miami#3",
+     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - Roanoke Times",
+     "published": "2026-12-14T17:49:22+00:00",
+     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro Roanoke Times"
+    },
+    {
+     "ref": "gnews_inter_miami#4",
+     "title": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro - Channel 3000",
+     "published": "2026-12-14T17:32:00+00:00",
+     "summary": "Inter Miami CF forward Leo Messi (10) takes the field prior to the MLS match against the Columbus Crew at ScottsMiracle-Gro Channel 3000"
+    },
+    {
+     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi, the only man who could beat Cruz Azul - Diario AS",
      "published": "2026-12-14T17:13:19+00:00",
      "summary": "Lionel Messi, the only man who could beat Cruz Azul Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#6",
      "title": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league - The Mirror US",
      "published": "2026-12-14T16:52:00+00:00",
      "summary": "Bradley Wright-Phillips says Miami, Nashville MLS Cup playoff upsets good for league The Mirror US"
     },
     {
-     "ref": "gnews_inter_miami#4",
-     "title": "2026 USMNT Attendance - Beyond The 90",
-     "published": "2026-12-14T16:47:40+00:00",
-     "summary": "2026 USMNT Attendance Beyond The 90"
-    },
-    {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#7",
      "title": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs - Goal.com",
-     "published": "2026-12-14T16:44:19+00:00",
+     "published": "2026-12-14T16:46:56+00:00",
      "summary": "The Rondo, MLS Cup edition: Thomas Muller's date with destiny, New England Revolution's curse and why a final without Lionel Messi might be what MLS needs Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#8",
      "title": "Messi's first club plans to revive its legend - tembah.net",
      "published": "2026-12-14T16:08:56+00:00",
      "summary": "Messi's first club plans to revive its legend tembah.net"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#9",
      "title": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation - ESPN",
      "published": "2026-12-14T15:15:27+00:00",
      "summary": "MLS commissioner Don Garber Q&A: World Cup bump, state of the league, promotion/relegation ESPN"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#10",
      "title": "Don Garber’s exit interview: MLS’s outgoing commissioner ‘ready to move on’ after 27 years - The New York Times",
      "published": "2026-12-14T14:15:14+00:00",
      "summary": "Don Garber’s exit interview: MLS’s outgoing commissioner ‘ready to move on’ after 27 years The New York Times"
     },
     {
-     "ref": "gnews_inter_miami#9",
-     "title": "40 years of world conquest - www.riverplate.com",
-     "published": "2026-12-14T14:05:19+00:00",
-     "summary": "40 years of world conquest www.riverplate.com"
-    },
-    {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami 27-28 Away Kit Leaked - 6 New Images - Footy Headlines",
      "published": "2026-12-14T13:41:00+00:00",
      "summary": "Inter Miami 27-28 Away Kit Leaked - 6 New Images Footy Headlines"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Newell's Old Boys plot surprise Lionel Messi return - reports - Tribuna.com",
-     "published": "2026-12-14T10:43:13+00:00",
+     "published": "2026-12-14T10:55:45+00:00",
      "summary": "Newell's Old Boys plot surprise Lionel Messi return - reports Tribuna.com"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Lautaro Martinez Rescues Point For Inter In 3–3 Draw With Torino - Arise News",
      "published": "2026-12-14T09:49:08+00:00",
      "summary": "Lautaro Martinez Rescues Point For Inter In 3–3 Draw With Torino Arise News"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Newell’s Old Boys working on deal to sign Lionel Messi - Get French Football News",
      "published": "2026-12-14T09:47:42+00:00",
      "summary": "Newell’s Old Boys working on deal to sign Lionel Messi Get French Football News"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF Names American Airlines Official Airline Partner - https://safariindia.com/",
      "published": "2026-12-14T09:26:42+00:00",
      "summary": "Inter Miami CF Names American Airlines Official Airline Partner https://safariindia.com/"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "New twist in the relationship between Barcelona legends: Messi and Piqué on opposite sides in a special clash - Goal.com",
      "published": "2026-12-14T08:32:52+00:00",
      "summary": "New twist in the relationship between Barcelona legends: Messi and Piqué on opposite sides in a special clash Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "IS TELASCO SEGOVIA LEAVING INTER MIAMI? Vasco da Gama wants him! - Howl.Link",
      "published": "2026-12-14T04:32:00+00:00",
      "summary": "IS TELASCO SEGOVIA LEAVING INTER MIAMI? Vasco da Gama wants him! Howl.Link"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times - Goal.com",
      "published": "2026-12-14T02:58:08+00:00",
      "summary": "Major League Soccer (MLS) TV Schedule: Upcoming games, dates and kick-off times Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Atlanta United (PILLAR) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Atlanta United (PILLAR) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Whitecaps FC (HAYMAKER) v Inter Miami CF (DECIMATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Whitecaps FC (HAYMAKER) v Inter Miami CF (DECIMATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (DECIMATOR) v Whitecaps FC (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-14T02:57:48+00:00",
      "summary": "Inter Miami CF (DECIMATOR) v Whitecaps FC (HAYMAKER) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "Inter vs Torino Serie A: How to watch and live stream for FREE and without cable - Goal.com",
-     "published": "2026-12-14T01:12:28+00:00",
-     "summary": "Inter vs Torino Serie A: How to watch and live stream for FREE and without cable Goal.com"
     },
     {
      "ref": "gnews_inter_miami#22",
@@ -1236,9 +1236,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#24",
-     "title": "Atlanta vs Portland: Points - Coinbase",
-     "published": "2026-12-12T04:50:00+00:00",
-     "summary": "Atlanta vs Portland: Points Coinbase"
+     "title": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114 - SFGATE",
+     "published": "2026-12-12T08:00:00+00:00",
+     "summary": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114 SFGATE"
     }
    ]
   }
