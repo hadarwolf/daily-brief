@@ -679,147 +679,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Lionel Messi’s Inter Miami teammate voted MLS’ most underrated player, as European interest reportedly grows - World Soccer Talk",
+     "published": "2026-12-15T21:40:51+00:00",
+     "summary": "Lionel Messi’s Inter Miami teammate voted MLS’ most underrated player, as European interest reportedly grows World Soccer Talk"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "New York City FC (THREAT) v Inter Miami CF (SAINT) Odds - FanDuel Sportsbook",
      "published": "2026-12-15T20:49:39+00:00",
      "summary": "New York City FC (THREAT) v Inter Miami CF (SAINT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Lionel Messi makes MLS history with third consecutive MVP award - Olympics",
      "published": "2026-12-15T20:39:00+00:00",
      "summary": "Lionel Messi makes MLS history with third consecutive MVP award Olympics"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Lionel Messi named MLS Most Valuable Player for third time - The Straits Times",
      "published": "2026-12-15T20:28:00+00:00",
      "summary": "Lionel Messi named MLS Most Valuable Player for third time The Straits Times"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Lionel Messi makes history: Named MLS MVP for the third year running - https://www.transfermarkt.us/",
      "published": "2026-12-15T20:07:56+00:00",
      "summary": "Lionel Messi makes history: Named MLS MVP for the third year running https://www.transfermarkt.us/"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Inter Miami CF (SAINT) v Whitecaps FC (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-15T20:03:23+00:00",
      "summary": "Inter Miami CF (SAINT) v Whitecaps FC (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "SOCCER-MLS/ - Tulsa World",
      "published": "2026-12-15T19:51:58+00:00",
      "summary": "SOCCER-MLS/ Tulsa World"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Atlanta United (STORM) v Inter Miami CF (SAINT) Odds - FanDuel Sportsbook",
      "published": "2026-12-15T19:51:22+00:00",
      "summary": "Atlanta United (STORM) v Inter Miami CF (SAINT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "The Rondo: Lionel Messi makes history with third straight MVP - but has the Inter Miami star done enough to be crowned MLS's GOAT? - Goal.com",
      "published": "2026-12-15T19:28:35+00:00",
      "summary": "The Rondo: Lionel Messi makes history with third straight MVP - but has the Inter Miami star done enough to be crowned MLS's GOAT? Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Bittersweet joy and a defiant message: what did Messi say after winning MLS MVP? - شبكة تواصل الإخبارية",
      "published": "2026-12-15T19:22:57+00:00",
      "summary": "Bittersweet joy and a defiant message: what did Messi say after winning MLS MVP? شبكة تواصل الإخبارية"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Messi wins 2026 MLS MVP, first player to claim award three times - 懂球帝",
      "published": "2026-12-15T19:18:00+00:00",
      "summary": "Messi wins 2026 MLS MVP, first player to claim award three times 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "SOCCER-MLS/ - Press of Atlantic City",
      "published": "2026-12-15T19:14:59+00:00",
      "summary": "SOCCER-MLS/ Press of Atlantic City"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "SOCCER-MLS/ - The Missoulian",
      "published": "2026-12-15T18:58:31+00:00",
      "summary": "SOCCER-MLS/ The Missoulian"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Whitecaps FC (RIVAL) v Inter Miami CF (SAINT) Odds - FanDuel Sportsbook",
      "published": "2026-12-15T18:52:48+00:00",
      "summary": "Whitecaps FC (RIVAL) v Inter Miami CF (SAINT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (SAINT) v New York City FC (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-15T18:52:45+00:00",
      "summary": "Inter Miami CF (SAINT) v New York City FC (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "SOCCER-MLS/ - Winston-Salem Journal",
      "published": "2026-12-15T18:48:08+00:00",
      "summary": "SOCCER-MLS/ Winston-Salem Journal"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Messi named MLS Most Valuable Player for third time - Yahoo Sports",
      "published": "2026-12-15T18:41:41+00:00",
      "summary": "Messi named MLS Most Valuable Player for third time Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi Named 2026 MLS MVP - beIN SPORTS",
      "published": "2026-12-15T18:14:47+00:00",
      "summary": "Lionel Messi Named 2026 MLS MVP beIN SPORTS"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - Oskaloosa Herald",
      "published": "2026-12-15T18:11:15+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off Oskaloosa Herald"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Another record for Messi! Inter Miami star wins historic third MLS MVP - Diario AS",
      "published": "2026-12-15T17:57:24+00:00",
      "summary": "Another record for Messi! Inter Miami star wins historic third MLS MVP Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
+     "title": "Messi Wins Third Straight MLS MVP Award With Inter Miami - Peradaban.id",
+     "published": "2026-12-15T17:47:00+00:00",
+     "summary": "Messi Wins Third Straight MLS MVP Award With Inter Miami Peradaban.id"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
      "title": "Lionel Messi shows fierce mentality in MLS award speech as Argentine calls out 'inconsistency' - Yahoo Sports",
      "published": "2026-12-15T17:41:48+00:00",
      "summary": "Lionel Messi shows fierce mentality in MLS award speech as Argentine calls out 'inconsistency' Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
-     "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - WDBO",
-     "published": "2026-12-15T17:40:26+00:00",
-     "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off WDBO"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - Spectrum News",
      "published": "2026-12-15T17:40:00+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off Spectrum News"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami CF Forward Lionel Messi Voted 2026 Landon Donovan MLS MVP - MLSsoccer.com",
      "published": "2026-12-15T17:25:01+00:00",
      "summary": "Inter Miami CF Forward Lionel Messi Voted 2026 Landon Donovan MLS MVP MLSsoccer.com"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Messi wins MLS MVP, targets silverware in 2027 - SportyTV",
-     "published": "2026-12-15T17:21:00+00:00",
-     "summary": "Messi wins MLS MVP, targets silverware in 2027 SportyTV"
     },
     {
      "ref": "gnews_inter_miami#24",

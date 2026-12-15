@@ -262,31 +262,37 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "OpenPilot 1.0",
      "published": "2026-12-15T19:14:36+00:00",
-     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 208 # Comments: 56"
+     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 316 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "published": "2026-12-15T16:03:32+00:00",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1229 # Comments: 572"
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1382 # Comments: 663"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "published": "2026-12-15T15:31:05+00:00",
+     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 156 # Comments: 28"
+    },
+    {
+     "ref": "hn_frontpage#3",
      "title": "Ask HN: How do I stop getting dumber",
      "published": "2026-12-15T15:26:14+00:00",
      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yco"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#4",
      "title": "Go Contributions in the LLM Era",
      "published": "2026-12-15T14:53:47+00:00",
-     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 205 # Comments: 43"
+     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 239 # Comments: 65"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#5",
      "title": "Principles of Loop Engineering",
      "published": "2026-12-15T11:35:41+00:00",
-     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 461 # Comments: 308"
+     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 474 # Comments: 317"
     }
    ]
   },
