@@ -1,0 +1,146 @@
+{
+  "section": "business",
+  "date": "2026-12-15",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-15T03:50:05+00:00",
+  "stories": [
+    {
+      "id": "ai-capex-vs-fed",
+      "kind": "analysis",
+      "en": {
+        "headline": "Big Tech's AI Spending Spree Collides With a Hawkish Fed",
+        "scroll": "A second Fed rate hike this year and doubts about AI profitability dragged down tech stocks, copper and gold worldwide — though big banks bet the selloff won't last.",
+        "coffee": "Monday was rough for anything priced on optimism about artificial intelligence. The Federal Reserve's second rate hike of the year, paired with renewed doubts about whether Big Tech's AI spending will ever pay for itself, pulled the Nasdaq down 1.2% and dragged Asian markets lower into Tuesday — the Nikkei fell 0.6% to 58,308.28. Copper slid to a one-year low as investors questioned AI-driven demand for data-center buildout, gold extended a third straight losing session against a stronger dollar, and a selloff in financials added to the pressure even as Oracle reported cloud revenue more than doubling.\n\nThis is monetary-policy transmission in action: a single Fed rate decision raises the discount rate used to value future profits, which hits richly valued, cash-burning AI stocks hardest; strengthens the dollar, which hits gold and emerging-market assets; and tightens credit just as the AI buildout needs enormous financing. Analysts now expect hikes to continue through the first half of 2027 — bad timing for a sector still trying to prove its return on capital expenditure.\n\nNot everyone is selling: Wall Street banks are forecasting double-digit S&P gains for 2027, betting this selloff burns out like past ones, and Anthropic kept rising even as the broader AI trade fell. Watch whether investors keep punishing \"AI exposure\" broadly while still rewarding the names they think will actually win.",
+        "deep": "## Background: why a rate hike slams AI stocks\n\nOver the past two years, a handful of hyperscale tech companies committed to one of the largest capital-expenditure (capex) cycles in corporate history: building data centers, buying GPUs and locking up power supply to train and run AI models. Capex is money spent now on assets meant to generate revenue over years, so investors value it the way they value any long-dated bet — by discounting future cash flows back to a present value. The discount rate they use is anchored to the Federal Reserve's benchmark interest rate. Raise that rate, and the present value of profits still years away falls, which is why growth and AI stocks tend to fall harder than the rest of the market whenever the Fed signals it will keep hiking.\n\nThat sensitivity is compounded by operating leverage: a lot of this AI capex is fixed cost, committed years in advance regardless of whether demand for AI services shows up on schedule. If revenue disappoints even slightly, profits can swing by a lot more, in either direction — the same mechanical reason an airline's profits move more than its passenger count does. Fixed costs amplify the swings.\n\n## The story: a hawkish Fed meets AI doubts\n\nThe Fed's rate hike last week — its second of 2026 — came at an awkward moment, just as investors were already second-guessing the profitability of the AI spending boom. On Monday the combination hit US equities broadly, led by tech, with the Nasdaq closing down 1.2%. The pressure carried into Tuesday's Asian session, where the Nikkei fell 0.6% to 58,308.28 and broader regional stocks slid even after Oracle reported cloud revenue had more than doubled — a reminder that strong results from one AI-infrastructure supplier aren't enough to offset macro anxiety about the whole trade.\n\nThe selloff wasn't confined to tech. Copper, an industrial metal closely tied to data-center and grid buildout, fell to its lowest level in a year as traders priced in weaker AI-driven demand. Gold, usually a safe haven, extended a third straight losing session instead, because its main competition — the dollar — strengthened on rate-hike expectations (the WSJ Dollar Index rose to 100.30). And the Treasury yield spread narrowed to a two-year low, a sign bond investors are bracing for slower growth ahead.\n\n## Second-order effects\n\nA few things are worth unpacking. First, financials sold off alongside tech — the market wraps didn't specify why, but a financials selloff often shows up when investors start pricing credit risk into banks that have lent heavily against AI-infrastructure projects; whether that's what's happening here is something to watch rather than assume.\n\nSecond, the market isn't selling AI indiscriminately: Anthropic kept rising even as the broader \"AI trade\" fell. That split matters — it suggests investors are trying to separate companies they think will capture durable value from the capex spending overall, rather than giving up on AI as a theme.\n\nThird, for an Israeli reader this isn't only a Wall Street story. Economists at Leader Capital Markets note that in Israel's own equity and real-estate markets, capital has been rotating toward the same AI-infrastructure theme — billions flowing into server-farm construction at the expense of new office space, alongside continued strength in defense names like Elbit and NextVision. A global AI-capex wobble and a local AI-capex boom are, in a sense, two sides of the same cycle.\n\n## What to watch next\n\nThree things will tell you how this resolves. One: whether the Fed actually delivers the further hikes analysts expect through the first half of 2027, or backs off if growth data weakens. Two: whether Wall Street's own bullish call — several big banks expect double-digit S&P gains in 2027 on the view this selloff \"runs its course\" — turns out right, which would mean today's moves were a buying opportunity rather than the start of something worse. Three: whether capital keeps flowing into the physical infrastructure behind AI regardless of how the stocks trade — note that Antares, a startup building small nuclear reactors for military bases and space, raised close to $1 billion this year to start delivering reactors by 2028. If money keeps flowing into power and infrastructure for AI even as the stocks wobble, that's a sign the builders of this cycle see it as structural, not a bubble about to pop."
+      },
+      "he": {
+        "headline": "גל ההוצאות על בינה מלאכותית של ענקיות הטכנולוגיה מתנגש בפד הניצי",
+        "scroll": "העלאת ריבית שנייה של הפד השנה וספקות לגבי הרווחיות של תחום הבינה המלאכותית הכו במניות הטכנולוגיה, בנחושת ובזהב ברחבי העולם — אף שהבנקים הגדולים מהמרים שהירידות הן זמניות.",
+        "coffee": "יום שני היה יום קשה לכל מה שמתומחר על בסיס אופטימיות סביב בינה מלאכותית (AI). העלאת הריבית השנייה של הפד השנה, יחד עם ספקות מתחדשים לגבי השאלה אם ההוצאות העצומות של ענקיות הטכנולוגיה על AI אי פעם יניבו תשואה, משכו את מדד הנאסד\\\"ק למטה ב-1.2% וגררו את השווקים באסיה מטה ביום שלישי - מדד הניקיי בטוקיו צנח ב-0.6% ל-58,308.28 נקודות. הנחושת צנחה לשפל של שנה בשל חששות מהיחלשות הביקוש הקשור לבניית מרכזי נתונים, הזהב רשם ירידה שלישית ברציפות מול דולר מתחזק, ומכירה במניות הפיננסים הוסיפה ללחץ - גם אחרי שאורקל דיווחה שהכנסות הענן שלה יותר מהכפילו עצמן.\n\nזו דוגמה חיה לתמסורת של המדיניות המוניטרית (monetary policy transmission): החלטת ריבית בודדת של הפד מעלה את שיעור ההיוון (discount rate) שמשמש להערכת רווחים עתידיים - מה שפוגע קודם כול במניות AI יקרות עם הפסדים שוטפים; מחזקת את הדולר, מה שפוגע בזהב ובנכסי שווקים מתעוררים; ומצמצמת את זמינות האשראי בדיוק כשתחום ה-AI זקוק למימון עתק. אנליסטים כעת מצפים שהעלאות הריבית יימשכו גם במחצית הראשונה של 2027 - תזמון לא נוח לתעשייה שעדיין מנסה להוכיח תשואה על הוצאות ההון (capex) האדירות שלה.\n\nלא כולם מוכרים: בנקים גדולים בוול סטריט חוזים עליות דו-ספרתיות למדד S&P 500 ב-2027, מתוך הנחה שהירידה הנוכחית תתפוגג כמו קודמותיה, ומניית אנתרופיק (Anthropic) המשיכה לעלות גם כשרוב סחר ה-AI ירד. כדאי לעקוב אם המשקיעים ימשיכו להעניש \\\"חשיפה ל-AI\\\" באופן גורף, בעוד שהם ממשיכים לתגמל את השחקניות שלדעתם באמת ינצחו.",
+        "deep": "## רקע: למה העלאת ריבית פוגעת דווקא במניות ה-AI\n\nבשנתיים האחרונות התחייבו כמה מענקיות הטכנולוגיה הגדולות למחזור הוצאות הון (capex) מהגדולים בתולדות העסקים: בניית מרכזי נתונים, רכישת שבבי GPU ואבטחת אספקת חשמל לאימון והרצה של מודלים של בינה מלאכותית. הוצאות הון הן כסף שמושקע היום בנכסים שאמורים להניב הכנסה על פני שנים, ולכן משקיעים מתמחרים אותן כמו כל הימור ארוך טווח: על ידי היוון (discounting) של תזרימי המזומנים העתידיים לערך נוכחי (present value). שיעור ההיוון שבו משתמשים מעוגן לריבית הבסיס של הפד. כשהריבית עולה, הערך הנוכחי של רווחים שעדיין רחוקים בשנים קדימה יורד - וזו הסיבה שמניות צמיחה ומניות AI נוטות ליפול חזק יותר משאר השוק בכל פעם שהפד מאותת שהוא ימשיך להעלות ריבית.\n\nהרגישות הזו מועצמת בגלל מינוף תפעולי (operating leverage): חלק ניכר מהוצאות ההון על AI הוא עלות קבועה, שמחויבים לה שנים מראש בלי קשר לשאלה אם הביקוש לשירותי AI אכן יגיע בזמן. אם ההכנסות מאכזבות ולו מעט, הרווחים יכולים להיטלטל הרבה יותר, לשני הכיוונים - אותו היגיון שגורם לרווחי חברת תעופה להיטלטל יותר ממספר הנוסעים שלה: עלויות קבועות מגבירות את התנודתיות.\n\n## הסיפור: פד ניצי פוגש ספקות לגבי AI\n\nהעלאת הריבית של הפד בשבוע שעבר - השנייה שלו ב-2026 - הגיעה ברגע לא נוח: בדיוק כשמשקיעים כבר החלו לפקפק ברווחיות של גל ההשקעות ב-AI. ביום שני השילוב הזה פגע במניות האמריקאיות בכלל, ובטכנולוגיה בפרט, כשהנאסד\\\"ק נסגר בירידה של 1.2%. הלחץ נמשך גם במסחר באסיה ביום שלישי, שם מדד הניקיי צנח ב-0.6% ל-58,308.28 נקודות, ומניות אזוריות רבות נוספות ירדו - גם אחרי שאורקל דיווחה שהכנסות הענן שלה יותר מהכפילו עצמן, תזכורת לכך שתוצאות חזקות מספק תשתית AI בודד לא מספיקות כדי לקזז את החרדה המאקרו-כלכלית סביב כל הסחר.\n\nהירידות לא הצטמצמו לטכנולוגיה. הנחושת, מתכת תעשייתית שקשורה הדוקה לבניית מרכזי נתונים ולרשתות החשמל, צנחה לשפל של שנה כששחקני השוק מתמחרים ביקוש חלש יותר מצד תחום ה-AI. הזהב, שבדרך כלל משמש נכס מקלט (safe haven), רשם במקום זאת ירידה שלישית ברציפות, כי המתחרה העיקרי שלו - הדולר - התחזק על רקע ציפיות להעלאות ריבית נוספות (מדד הדולר של ה-WSJ עלה ל-100.30 נקודות). ומרווח התשואות (yield spread) באג\\\"ח האמריקאי הצטמצם לשפל של שנתיים - סימן שמשקיעי אג\\\"ח מתכוננים לצמיחה איטית יותר קדימה.\n\n## אפקטים מסדר שני\n\nכמה דברים ראויים להתעכבות. ראשית, מניות הפיננסים נמכרו יחד עם הטכנולוגיה - סיכומי השוק לא פירטו למה, אבל מכירה במניות פיננסים מופיעה לעיתים קרובות כשמשקיעים מתחילים לתמחר סיכון אשראי (credit risk) בבנקים שהלוו בכבדות למימון פרויקטי תשתית AI; האם זה מה שקורה כאן זה משהו שכדאי לעקוב אחריו ולא להניח כעובדה.\n\nשנית, השוק לא מוכר AI בצורה גורפת: מניית אנתרופיק המשיכה לעלות גם כש'סחר ה-AI' הרחב יותר ירד. הפיצול הזה חשוב - הוא מרמז שמשקיעים מנסים להפריד בין חברות שלדעתם ילכדו ערך בר-קיימא לבין ההוצאה הכוללת על capex, במקום לוותר על AI כתמה השקעתית.\n\nשלישית, לקורא הישראלי זה לא רק סיפור של וול סטריט. כלכלני ליידר שוקי הון מציינים שגם בשוק ההון ובנדל\\\"ן בישראל יש תזוזה דומה לכיוון תמת תשתיות ה-AI - מיליארדי שקלים זורמים לבניית חוות שרתים על חשבון שטחי משרדים חדשים, לצד המשך חוזק במניות ביטחוניות כמו אלביט ונקסט ויז'ן. תנודתיות גלובלית בהוצאות ההון על AI וגאות מקומית בתחום - הן, במובן מסוים, שני צדדים של אותו מחזור.\n\n## מה לעקוב אחריו הלאה\n\nשלושה דברים יגידו לנו איך זה יתפתח. אחד: האם הפד אכן יבצע את העלאות הריבית הנוספות שאנליסטים צופים במחצית הראשונה של 2027, או ירכך את העמדה אם נתוני הצמיחה ייחלשו. שניים: האם התחזית האופטימית של וול סטריט עצמה - כמה מהבנקים הגדולים צופים עליות דו-ספרתיות ב-S&P 500 ב-2027 בהנחה שהירידה הנוכחית 'תתפוגג' - תתברר כנכונה, מה שיהפוך את התנודות של היום להזדמנות קנייה ולא לתחילתו של משהו גרוע יותר. שלושה: האם הכסף ימשיך לזרום לתשתית הפיזית שמאחורי ה-AI בלי קשר לאופן שבו המניות נסחרות - שימו לב ש-Antares, חברת סטארט-אפ שמפתחת כורים גרעיניים זעירים (small modular reactors) לבסיסים צבאיים ולחלל, גייסה השנה כמעט מיליארד דולר כדי להתחיל לספק כורים עד 2028. אם הכסף ימשיך לזרום לתשתיות חשמל ואנרגיה עבור AI גם כשהמניות מתנדנדות, זה סימן שהבונים של המחזור הזה רואים בו משהו מבני, ולא בועה שעומדת להתפוצץ."
+      },
+      "tags": [
+        "ai",
+        "federal-reserve",
+        "monetary-policy",
+        "capex"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Copper Falls to One-Year Low on AI Spending Doubts, Fed Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+          "url": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Asian Stocks Slide as AI Worries Persist, Oil Dips: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nikkei Falls 0.6%, Tracking Wall Street’s Losses",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The WSJ Dollar Index Rises 0.34% to 100.30",
+          "url": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Tech Leads Stocks Lower",
+          "url": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Slip to Start the Week",
+          "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+          "url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "בורסות וול סטריט נסגרו בירידות; נאסד\"ק נסוג ב-1.2%",
+          "url": "https://www.themarker.com/wallstreet/2026-12-14/ty-article-live/000001a2-68e1-d54c-aff7-eff16a400000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "אחרי העליות בשנים האחרונות: האם הבורסה בת\"א עדיין זולה, ולאן יזרום הכסף ב–2027",
+          "url": "https://www.themarker.com/markets/2026-12-14/ty-article/.premium/000001a2-744f-df23-afba-7efff6e70000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "הבנק הפדרלי הגביר את הלחץ — ומכונת הכסף של וול סטריט מתחילה להיסדק",
+          "url": "https://www.themarker.com/wallstreet/2026-12-14/ty-article/.premium/000001a2-7409-d28b-abf3-76d9441f0000"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+          "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4229.2998,
+      "prev_close": 4149.3901,
+      "change_pct": 1.93,
+      "as_of": "2026-12-14"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 6984.5801,
+      "prev_close": 7066.1699,
+      "change_pct": -1.15,
+      "as_of": "2026-12-14"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3418,
+      "prev_close": 3.3216,
+      "change_pct": 0.61,
+      "as_of": "2026-12-15"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 84.56,
+      "prev_close": 84.77,
+      "change_pct": -0.25,
+      "as_of": "2026-12-14"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 45177.4219,
+      "prev_close": 47585.7734,
+      "change_pct": -5.06,
+      "as_of": "2026-12-15"
+    }
+  }
+}

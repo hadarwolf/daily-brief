@@ -1,0 +1,182 @@
+{
+  "section": "sports",
+  "date": "2026-12-15",
+  "title_en": "Sports",
+  "title_he": "ספורט",
+  "default_lang": "en",
+  "generated_at": "2026-12-15T03:50:05+00:00",
+  "stories": [
+    {
+      "id": "nba-blazers-nuggets-preview",
+      "kind": "news",
+      "en": {
+        "headline": "Avdija and the Blazers Try to Snap a Three-Game Skid Against Denver",
+        "scroll": "Deni Avdija and Portland, losers of three straight, host Denver tonight as Avdija looks to build on a near triple-double and an NBA Cup All-Tournament nod.",
+        "coffee": "Portland hosts Denver tonight (04:00 UTC) in the Trail Blazers' only tracked game today, and it comes at an awkward moment: Portland has dropped three straight, most recently a 121-114 defeat to Atlanta on Saturday. Deni Avdija was the one bright spot in that loss, finishing with 25 points, 11 assists and 8 rebounds — a near triple-double — and he has emerged as Portland's offensive engine this season, even as turnovers remain a recurring issue in his game.\n\nThe skid hasn't dented the recognition: Avdija was named to the NBA Cup All-Tournament Team this week, a reflection of how central he has become to Portland's identity since arriving from Washington. Tonight's matchup won't be easy — stopping a third straight loss against a Denver team that has historically been one of the West's tougher outs — but another big performance from Avdija would keep the Blazers' plan on track even if the losing continues in the standings.\n\nWhat to watch: whether Portland's offense flows through Avdija again, and whether he can pair his scoring with cleaner ball control against a Denver defense that will be looking to force him into mistakes.",
+        "deep": "## Background\n\nDeni Avdija, drafted by Washington in 2020, was traded to Portland ahead of the 2024-25 season and has since become the Trail Blazers' most important two-way player — a forward who can create for others, defend multiple positions and score in volume. Portland has been in a rebuilding phase for several years, leaning on young talent while it figures out its timeline back to contention.\n\n## The story\n\nPortland arrives at tonight's game against Denver (04:00 UTC) on a three-game losing streak. The most recent defeat came Saturday, a 121-114 loss to Atlanta in which the Trail Blazers blew a 16-point lead. Individually, though, Avdija had one of his better nights of the season: 25 points, 11 assists and 8 rebounds, narrowly missing a triple-double — his seventh double-double of the season by one count in the input data. It's the latest data point in a pattern that's defined his year: Avdija has become Portland's offensive hub, initiating possessions and setting up teammates at a rate well beyond his usual forward duties, but the added ball-handling load has come with a turnover problem that analysts have flagged repeatedly.\n\nThe league took notice regardless. Avdija was named to the NBA Cup All-Tournament Team this week, a midseason honor recognizing standout performances in the NBA's in-season tournament — a notable credential for a player on a team that is currently losing more than it's winning.\n\nTonight's opponent, Denver, isn't covered in detail in the available data, so there's no reliable read on their current form to pass along here. What is clear is the stakes for Portland: a fourth straight loss would deepen a trend that's become hard to ignore, while a win — likely built around another big Avdija performance — would be a meaningful answer to the last week of basketball.\n\n## Second-order effects\n\nFor a rebuilding team, individual performances like Avdija's matter as much as the win-loss column. His NBA Cup recognition and his statistical surge are the kind of evidence that shapes trade-value perception, All-Star conversations, and Portland's own sense of how close its timeline really is. If the turnover issues get resolved as his playmaking role grows, Avdija's profile as a lead ball-handler — not just a complementary forward — gets a lot more credible around the league.\n\n## What to watch next\n\nWhether Portland can turn individual brilliance into a result tonight, and whether Avdija's assist numbers keep climbing without the turnovers climbing alongside them. Beyond tonight, his usage trend is worth tracking as a signal of how Portland's front office wants to build around him going forward."
+      },
+      "he": {
+        "headline": "אבדיה והבלייזרס מנסים לעצור רצף של שלושה הפסדים מול דנוור",
+        "scroll": "דני אבדיה ופורטלנד, שהפסידו בשלושה משחקים ברציפות, מארחים הלילה את דנוור, כשאבדיה מגיע אחרי כמעט-טריפל-דאבל ובחירה לחמישיית העל של גביע ה-NBA.",
+        "coffee": "פורטלנד מארחת הלילה (04:00 UTC) את דנוור במשחק היחיד של הבלייזרס שמופיע בנתונים היום, וזה מגיע ברגע לא נוח: פורטלנד הפסידה בשלושה משחקים ברציפות, לאחרונה הפסד 121-114 לאטלנטה בשבת. דני אבדיה היה נקודת האור בהפסד ההוא, עם 25 נקודות, 11 אסיסטים ו-8 ריבאונדים — כמעט טריפל-דאבל — והוא הפך למנוע ההתקפי של פורטלנד השנה, גם אם איבודי כדור נשארים בעיה חוזרת במשחקו.\n\nרצף ההפסדים לא פגע בהכרה בו: אבדיה נבחר השבוע לחמישיית העל של גביע ה-NBA, עדות לכך עד כמה הוא הפך למרכזי בזהות של פורטלנד מאז שהגיע מוושינגטון. המשחק הערב לא יהיה קל — לעצור הפסד שלישי ברציפות מול קבוצת דנוור, שמבחינה היסטורית נחשבת ליריבה קשה במערב — אבל עוד הופעה גדולה של אבדיה תשמור על התוכנית של הבלייזרס על המסלול גם אם ההפסדים בטבלה ימשיכו.\n\nמה לשים לב אליו: האם ההתקפה של פורטלנד תמשיך לעבור דרך אבדיה, והאם הוא יצליח לשלב את הקליעה שלו עם שליטה נקייה יותר בכדור מול הגנה של דנוור שתנסה לדחוק אותו לטעויות.",
+        "deep": "## רקע\n\nדני אבדיה, שנבחר על ידי וושינגטון בדראפט 2020, הועבר לפורטלנד לקראת עונת 2024-25 והפך מאז לשחקן ה-two-way (הגנה והתקפה) המרכזי ביותר של הבלייזרס — חלוץ-כנף שיכול ליצור לחברים לקבוצה, להגן על כמה עמדות ולקלוע בנפח גבוה. פורטלנד נמצאת כבר כמה שנים בתהליך בנייה מחדש, תוך הישענות על כישרונות צעירים בזמן שהיא מגבשת את לוח הזמנים שלה בחזרה לאליפות.\n\n## הסיפור\n\nפורטלנד מגיעה למשחק הלילה מול דנוור (04:00 UTC) אחרי רצף של שלושה הפסדים. ההפסד האחרון היה בשבת, 121-114 לאטלנטה, במשחק שבו הבלייזרס איבדו יתרון של 16 נקודות. מבחינה אישית, לאבדיה היה אחד הלילות הטובים שלו העונה: 25 נקודות, 11 אסיסטים ו-8 ריבאונדים, פספוס צר של טריפל-דאבל — הדאבל-דאבל השביעי שלו העונה לפי הנתונים. זו עוד נקודת מידע בדפוס שמאפיין את עונתו: אבדיה הפך לציר ההתקפי של פורטלנד, יוזם תקיפות ומגיש לחברים בקצב שחורג משמעותית מתפקיד חלוץ-כנף רגיל, אבל עומס הנשיאה הנוסף הביא איתו בעיית איבודי כדור שאנליסטים מציינים שוב ושוב.\n\nהליגה שמה לב בכל זאת. אבדיה נבחר השבוע לחמישיית העל של גביע ה-NBA, הכרה באמצע העונה שמוענקת להופעות בולטות בטורניר הפנים-עונתי של הליגה — תעודת הערכה משמעותית לשחקן בקבוצה שכרגע מפסידה יותר משהיא מנצחת.\n\nעל היריבה הערב, דנוור, אין מידע מפורט בנתונים הזמינים, כך שאין קריאה אמינה על הכושר הנוכחי שלה שאפשר להעביר כאן. מה שברור הן ההימורים עבור פורטלנד: הפסד רביעי ברציפות יעמיק מגמה שקשה כבר להתעלם ממנה, בעוד ניצחון — ככל הנראה סביב עוד הופעה גדולה של אבדיה — יהיה תשובה משמעותית לשבוע האחרון.\n\n## השפעות מסדר שני\n\nעבור קבוצה בבנייה מחדש, הופעות אישיות כמו זו של אבדיה חשובות כמו טור הניצחונות-הפסדים. ההכרה בגביע ה-NBA והזינוק הסטטיסטי שלו הם בדיוק סוג העדות שמעצבת תפיסת שווי בשוק ההעברות, שיחות על נבחרת הכוכבים, ותחושתה של פורטלנד עצמה לגבי מידת הקרבה שלה לאליפות. אם בעיות איבודי הכדור ייפתרו ככל שתפקיד היצירה שלו גדל, הפרופיל של אבדיה כמוביל כדור ראשי — ולא רק חלוץ-כנף משלים — יהפוך הרבה יותר אמין בכל הליגה.\n\n## מה לעקוב אחריו הלאה\n\nהאם פורטלנד תצליח להפוך זוהר אישי לתוצאה הערב, והאם מספרי האסיסטים של אבדיה ימשיכו לטפס בלי שאיבודי הכדור יטפסו יחד איתם. מעבר להערב, כדאי לעקוב אחרי מגמת השימוש בו כאינדיקציה לאופן שבו ההנהלה של פורטלנד רוצה לבנות סביבו קדימה."
+      },
+      "tags": [
+        "nba",
+        "deni-avdija",
+        "trail-blazers"
+      ],
+      "sources": [
+        {
+          "outlet": "balldontlie.io",
+          "title": "NBA games",
+          "url": null
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Deni Avdija posts 25-11-8 as Trail Blazers fall 121-114 to Hawks - 懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTMEl3cTh6QUo0bkw2Njd5cGNUWnhjbFV0QzJoLVloclhkWFQ4RGVxVjZidFd2MmJTbV8weFNPSFlyVGYxOXhpc1ZKa2dhZVE?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Deni Avdija named to NBA Cup All-Tournament Team - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04dXE3dmEzTGNYRDJtMnRtWnpnaWhZWGZsWWdpUXJlMmtGSUN3X2MzdS1Rd1B1cjhWbkN6eTh1RmJpb1UxUjZrUUlOUXV4U2MtWEdHS3RB?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Hawks overcome a 16-point deficit to beat the Trail Blazers 121-114 - Oregon Public Broadcasting - OPB",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0U5NXRUamdsaTVNSVdUaEluSW9nY3VxVEctU1pjQ3o1ME16dDlTTmxTWU1NclV3LVZWLU0xc2lvRkVIN2gxRmxSTWpvUk55SWpLU2ZsalNNbC1idVk3ejA5cURsLVpFT1dIanFlVTdzVlJxRUp0RGdndXVfUG9ybzhENFVVaDA1ZVJGaVJnVUtudHJWOUhaYVEtdEhXbUJYdnRfZTJwRU5aWFU?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "arsenal-top-nusa-transfer-target",
+      "kind": "news",
+      "en": {
+        "headline": "Arsenal Sit Top of the Table — and Now Have Competition for Their Next Signing",
+        "scroll": "Arsenal remain clear at the top of the Premier League after beating Bournemouth 4-1, but PSG have entered the race for transfer target Antonio Nusa.",
+        "coffee": "Arsenal lead the Premier League with 34 points from 15 games, six clear of Manchester City, after beating Bournemouth 4-1 on Saturday. That result followed a bruising 4-2 Champions League defeat to Real Madrid and a 1-1 draw at Tottenham the week before, suggesting a team that remains dominant domestically even while hitting turbulence in Europe and in occasional away fixtures.\n\nOff the pitch, Arsenal's reported interest in RB Leipzig winger Antonio Nusa now has a rival: Paris Saint-Germain have entered the race for the same player, according to Tuesday's transfer gossip. Arsenal's dominant position at the top of a league being described by pundits as unusually unpredictable this season gives them leverage, but a direct fight with PSG for a January target is a different kind of contest.\n\nWhat to watch: how Arsenal respond in their next league fixture at home to Manchester United on 20 December, and whether the Nusa chase develops further as the January window approaches.",
+        "deep": "## Background\n\nArsenal have spent much of this season as the Premier League's most consistent team, built around a settled core and a run of form that has largely insulated them from the inconsistency affecting several of their rivals. Antonio Nusa, a Norwegian winger at RB Leipzig, has been a recurring name in Arsenal's transfer reporting as a squad-depth and attacking reinforcement target.\n\n## The story\n\nArsenal's 4-1 win over Bournemouth on 13 December kept them top of the Premier League on 34 points from 15 games, with a goal difference of +13 — six points clear of second-placed Manchester City. It came sandwiched between two less comfortable results: a 1-1 draw away at Tottenham on 6 December and a 4-2 Champions League loss at home to Real Madrid on 9 December. The pattern suggests a team still capable of putting results together domestically even while showing some cracks against the Premier League's best in combined form.\n\nThe bigger story heading into the next transfer window broke on Tuesday: Paris Saint-Germain have joined Arsenal in pursuit of RB Leipzig's Antonio Nusa, turning what looked like a straightforward Arsenal target into a competitive chase against one of Europe's wealthiest clubs. Separately, Manchester United target Victor Osimhen has also been linked elsewhere in the same gossip roundup, though that move doesn't directly involve Arsenal.\n\nPundits have also been discussing the broader shape of this Premier League season — BBC Sport's analysis argues the division has rarely been more unpredictable once Arsenal's results are set aside, underlining just how much of an outlier Arsenal's consistency has been compared to the chaos further down the table.\n\n## Second-order effects\n\nIf PSG win the race for Nusa, Arsenal will need to look elsewhere for the attacking depth they're reportedly seeking, likely in January. A head-to-head negotiation against PSG's financial muscle is a real test of how much Arsenal's current position of strength — top of the table, Champions League regulars — actually translates into transfer market pulling power.\n\n## What to watch next\n\nArsenal's next league test comes at home to Manchester United on 20 December, followed by a trip to Crystal Palace on 27 December. Any further movement in the Nusa chase, and whether Arsenal pivot to an alternative target, will likely surface as January approaches."
+      },
+      "he": {
+        "headline": "ארסנל בפסגת הטבלה — ועכשיו עם תחרות על החיזוק הבא",
+        "scroll": "ארסנל נותרת בראש הפרמייר ליג אחרי ניצחון 4-1 על בורנמות', אבל פריז סן ז'רמן הצטרפה למרוץ אחרי יעד ההעברות אנטוניו נוסה.",
+        "coffee": "ארסנל מובילה את הפרמייר ליג עם 34 נקודות מ-15 משחקים, שש נקודות לפני מנצ'סטר סיטי, אחרי ניצחון 4-1 על בורנמות' בשבת. התוצאה הגיעה אחרי הפסד כואב 4-2 בליגת האלופות למדריד ותיקו 1-1 בחוץ מול טוטנהאם שבוע קודם לכן — דפוס שמרמז על קבוצה ששומרת על שליטה במישור המקומי גם כשהיא נתקלת בטלטלות באירופה ובמשחקי חוץ מסוימים.\n\nמחוץ למגרש, העניין המדווח של ארסנל בכנף של לייפציג, אנטוניו נוסה, מקבל עכשיו יריבה: פריז סן ז'רמן הצטרפה למרוץ אחרי אותו שחקן, לפי רכילות ההעברות של יום שלישי. המיקום הדומיננטי של ארסנל בראש ליגה שהפרשנים מתארים אותה כבלתי צפויה במיוחד השנה נותן לה מינוף, אבל קרב ישיר מול פריז סן ז'רמן על יעד של ינואר הוא סיפור אחר.\n\nמה לשים לב אליו: איך ארסנל תגיב במשחק הליגה הבא שלה בבית מול מנצ'סטר יונייטד ב-20 בדצמבר, והאם המרדף אחרי נוסה יתפתח ככל שחלון ינואר מתקרב.",
+        "deep": "## רקע\n\nארסנל בילתה את רוב העונה כקבוצה העקבית ביותר בפרמייר ליג, בנויה סביב גרעין יציב ורצף תוצאות ששמר אותה במידה רבה מחוץ לחוסר העקביות שפוגע בכמה מהיריבות שלה. אנטוניו נוסה, כנף נורווגי של לייפציג, הוא שם שחוזר שוב ושוב בדיווחי ההעברות של ארסנל כיעד לחיזוק מעמקי הסגל וההתקפה.\n\n## הסיפור\n\nניצחון 4-1 של ארסנל על בורנמות' ב-13 בדצמבר שמר אותה בראש הפרמייר ליג עם 34 נקודות מ-15 משחקים, והפרש שערים של פלוס 13 — שש נקודות לפני מנצ'סטר סיטי במקום השני. זה הגיע בין שתי תוצאות פחות נוחות: תיקו 1-1 בחוץ מול טוטנהאם ב-6 בדצמבר, והפסד 4-2 בליגת האלופות בבית מול ריאל מדריד ב-9 בדצמבר. הדפוס מרמז על קבוצה שעדיין מסוגלת לצבור תוצאות במישור המקומי גם כשהיא מראה כמה סדקים מול הקבוצות הטובות באירופה.\n\nהסיפור הגדול יותר לקראת חלון ההעברות הבא התפרסם ביום שלישי: פריז סן ז'רמן הצטרפה לארסנל במרדף אחרי אנטוניו נוסה מלייפציג, והפכה מה שנראה כיעד פשוט של ארסנל למרדף תחרותי מול אחת הקבוצות העשירות באירופה. בנפרד, גם ויקטור אוסימן, יעד של מנצ'סטר יונייטד, הוזכר באותו סבב רכילות, אך זה לא נוגע ישירות לארסנל.\n\nפרשנים גם דנו בצורה הרחבה יותר של עונת הפרמייר ליג הזו — ניתוח של BBC Sport טוען שהליגה כמעט ולא הייתה בלתי צפויה יותר ברגע שמורידים מהתמונה את התוצאות של ארסנל, מה שמדגיש עד כמה העקביות של ארסנל היא חריגה בהשוואה לכאוס שמתחתיה בטבלה.\n\n## השפעות מסדר שני\n\nאם פריז סן ז'רמן תנצח במרדף אחרי נוסה, ארסנל תצטרך לחפש במקום אחר את העומק ההתקפי שהיא מדווחת שהיא מחפשת, ככל הנראה בינואר. משא ומתן ישיר מול הכוח הפיננסי של פריז סן ז'רמן הוא מבחן אמיתי לשאלה עד כמה המעמד הנוכחי של ארסנל — ראש הטבלה, קבועה בליגת האלופות — באמת מתורגם לכוח משיכה בשוק ההעברות.\n\n## מה לעקוב אחריו הלאה\n\nהמבחן הבא של ארסנל בליגה הוא בבית מול מנצ'סטר יונייטד ב-20 בדצמבר, ולאחר מכן יציאה לקריסטל פאלאס ב-27 בדצמבר. כל התפתחות נוספת במרדף אחרי נוסה, והאם ארסנל תפנה ליעד חלופי, צפויות לצוץ ככל שינואר מתקרב."
+      },
+      "tags": [
+        "arsenal",
+        "premier-league",
+        "transfers"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-rout-malaga-stay-top",
+      "kind": "news",
+      "en": {
+        "headline": "Barcelona's Goal Difference Keeps Growing After a 6-0 Rout at Málaga",
+        "scroll": "Barcelona thrashed Málaga 6-0 on the road and lead La Liga by eight points, with a +50 goal difference built on a run of lopsided wins.",
+        "coffee": "Barcelona lead La Liga with 48 points from 17 games, eight clear of Real Madrid, after a 6-0 demolition of Málaga away from home on 12 December. It's the latest in a run of dominant results: Barça also beat Celta 4-1 at home and edged Manchester City 2-1 in the Champions League earlier this month. The common thread is scoring, not just winning — their league-leading +50 goal difference is nearly double Real Madrid's +30.\n\nThe gap at the top of La Liga is now wide enough that Barcelona's title position looks comfortable barring a major slump, though a league with this much scoring volume on both sides tends to stay competitive on pure entertainment value even when the table looks settled.\n\nWhat to watch: Barcelona host Real Sociedad on 19 December, a chance to extend the run before the winter schedule gets congested.",
+        "deep": "## Background\n\nBarcelona have built their La Liga campaign on an attacking identity rather than just defensive solidity — this is a team scoring heavily and often, which shows up starkly in the underlying numbers even when the league table alone doesn't capture it.\n\n## The story\n\nThe headline result is the 6-0 win at Málaga on 12 December, a complete performance away from home against a team Barcelona would have been expected to beat, but rarely by that margin. It followed a 2-1 Champions League win over Manchester City on 8 December and a 4-1 home win over Celta on 5 December — three fixtures, thirteen goals scored, two conceded. That run has pushed Barcelona's goal difference to +50 across 17 league games, the best mark in La Liga by a wide margin and nearly 70% higher than Real Madrid's +30 in the same number of games.\n\nOn points, Barcelona sit at 48 after 17 matches, eight clear of Real Madrid in second (40 points) and thirteen ahead of Atlético Madrid in third (35). Real Betis and Sevilla round out the current top six, both well off the pace set by the top two.\n\nThe scale of Barcelona's scoring is the real story here: a title race decided by points alone would already look comfortable, but the goal-difference gap suggests a team operating at a different level entirely from the rest of the division this season, at least on current form.\n\n## Second-order effects\n\nA growing points and goal-difference cushion this early in the season changes how the rest of La Liga approaches fixtures against Barcelona — teams may sit deeper and prioritize damage limitation over competing directly, which could in turn make Barcelona's underlying numbers look even more extreme as the season progresses.\n\n## What to watch next\n\nBarcelona host Real Sociedad, currently sixth in the table, on 19 December. A result in keeping with their recent form would extend both the points gap and the goal-difference record further before the winter fixture congestion sets in."
+      },
+      "he": {
+        "headline": "הפרש השערים של ברצלונה ממשיך לתפוח אחרי 6-0 במאלגה",
+        "scroll": "ברצלונה גרפה 6-0 בחוץ מול מאלגה ומובילה את לה ליגה בפער של שמונה נקודות, עם הפרש שערים של פלוס 50 שנבנה על רצף ניצחונות מוחצים.",
+        "coffee": "ברצלונה מובילה את לה ליגה עם 48 נקודות מ-17 משחקים, שמונה נקודות לפני ריאל מדריד, אחרי הריסה 6-0 של מאלגה בחוץ ב-12 בדצמבר. זו עוד תוצאה ברצף דומיננטי: ברצה גם ניצחה 4-1 את סלטה בבית, וגברה 2-1 על מנצ'סטר סיטי בליגת האלופות מוקדם יותר החודש. החוט המשותף הוא קליעה, לא רק ניצחון — הפרש השערים המוביל שלה בליגה, פלוס 50, כמעט כפול מזה של ריאל מדריד, פלוס 30.\n\nהפער בראש לה ליגה כבר רחב מספיק שמעמד האליפות של ברצלונה נראה נוח, אלא אם תגיע נפילה משמעותית, אם כי ליגה עם כמות קליעה כזו בשני הצדדים נוטה להישאר תחרותית מבחינת ערך הבידור הטהור גם כשהטבלה נראית מוכרעת.\n\nמה לשים לב אליו: ברצלונה מארחת את ריאל סוסיאדד ב-19 בדצמבר, הזדמנות להאריך את הרצף לפני שהלוח החורפי נהיה עמוס.",
+        "deep": "## רקע\n\nברצלונה בנתה את עונת לה ליגה שלה על זהות התקפית ולא רק על יציבות הגנתית — זו קבוצה שקולעת הרבה ולעיתים קרובות, מה שבא לידי ביטוי בבירור במספרים העומדים מאחורי הטבלה, גם כשהטבלה עצמה לא לוכדת זאת.\n\n## הסיפור\n\nהתוצאה הבולטת היא הניצחון 6-0 במאלגה ב-12 בדצמבר, הופעה שלמה בחוץ מול קבוצה שברצלונה הייתה צפויה לנצח, אך לא בדרך כלל בפער כזה. זה הגיע אחרי ניצחון 2-1 בליגת האלופות על מנצ'סטר סיטי ב-8 בדצמבר וניצחון 4-1 בבית על סלטה ב-5 בדצמבר — שלושה משחקים, שלושה עשר שערים שנכבשו, שניים שספגו. הרצף הזה דחף את הפרש השערים של ברצלונה לפלוס 50 ב-17 משחקי ליגה, השיא הטוב ביותר בלה ליגה בפער גדול, וגבוה בכמעט 70 אחוז מהפרש השערים של ריאל מדריד, פלוס 30, באותו מספר משחקים.\n\nבנקודות, ברצלונה נמצאת עם 48 נקודות אחרי 17 משחקים, שמונה נקודות לפני ריאל מדריד במקום השני (40 נקודות) ושלוש עשרה לפני אתלטיקו מדריד במקום השלישי (35). ריאל בטיס וסביליה משלימות את השישייה העליונה הנוכחית, שתיהן רחוקות מהקצב שקבעו שתי המובילות.\n\nההיקף של הקליעה של ברצלונה הוא הסיפור האמיתי כאן: מרוץ אליפות שמוכרע רק לפי נקודות כבר היה נראה נוח, אבל הפער בהפרש השערים מרמז על קבוצה שפועלת ברמה אחרת לגמרי משאר הליגה השנה, לפחות לפי הכושר הנוכחי.\n\n## השפעות מסדר שני\n\nכרית נקודות והפרש שערים שהולכת וגדלה כל כך מוקדם בעונה משנה את האופן שבו שאר קבוצות לה ליגה ניגשות למשחקים מול ברצלונה — קבוצות עשויות לשבת עמוק יותר ולתת עדיפות לצמצום הנזק על פני תחרות ישירה, מה שעלול בתורו לגרום למספרים העומדים מאחורי ברצלונה להיראות קיצוניים עוד יותר ככל שהעונה מתקדמת.\n\n## מה לעקוב אחריו הלאה\n\nברצלונה מארחת את ריאל סוסיאדד, הנמצאת כרגע במקום השישי בטבלה, ב-19 בדצמבר. תוצאה בקנה אחד עם הכושר האחרון שלה תאריך גם את פער הנקודות וגם את שיא הפרש השערים לפני שהלוח החורפי העמוס מתחיל."
+      },
+      "tags": [
+        "barcelona",
+        "la-liga"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hull-city-sixth-place-surprise",
+      "kind": "news",
+      "en": {
+        "headline": "Hull City's Unlikely Rise to Sixth Keeps Defying the Odds",
+        "scroll": "Promoted Hull City beat Tottenham 2-0 to climb to sixth in the Premier League, extending an unbeaten run to five matches.",
+        "coffee": "Hull City climbed to sixth in the Premier League after beating Tottenham 2-0 on Sunday, extending their unbeaten run to five matches. The win came courtesy of two first-half Tottenham errors — an own goal from goalkeeper Antonin Kinsky and a penalty converted after a Mohammed Kudus handball — and has prompted BBC Sport to profile how a newly promoted side is defying expectations this season.\n\nTottenham manager Roberto De Zerbi described the game as decided by \"two big mistakes,\" and the result leaves his side facing renewed questions about a leaky defense and, with the January window approaching, a possible move for a striker.\n\nWhat to watch: whether Hull can sustain a top-half push through a congested festive schedule, and how Tottenham respond to mounting pressure on their back line.",
+        "deep": "## Background\n\nHull City returned to the Premier League this season after promotion, the kind of newly-promoted side that's typically expected to spend the campaign fighting to avoid relegation rather than challenging for a top-half finish.\n\n## The story\n\nHull's 2-0 win over Tottenham on Sunday pushed them up to sixth place in the Premier League table and extended their unbeaten run to five matches — a genuinely unusual trajectory for a side that came up from the Championship. The win itself was built on Tottenham mistakes as much as Hull's own quality: goalkeeper Antonin Kinsky turned the ball into his own net in the 10th minute, and Hull doubled their lead from the penalty spot after Mohammed Kudus handled the ball in the box. Tottenham manager Roberto De Zerbi was blunt afterward, saying \"two big mistakes\" had cost his side the game.\n\nBBC Sport's coverage framed Hull's run as a wider story about a club defying the odds since promotion, nicknaming the setup around the squad \"brain team & the professor\" in reference to the tactical approach behind the results. For Tottenham, the defeat adds to a difficult pattern: their defense has been a recurring problem this season, and De Zerbi now faces growing calls from supporters to strengthen the forward line in January — concerns that predate this specific result but were sharpened by it.\n\n## Second-order effects\n\nA genuine top-six promoted side changes the calculus for the clubs around them. Hull's rise puts pressure on bigger-spending mid-table clubs who would have expected to finish above a newly promoted team, and it adds to the narrative — echoed in BBC Sport's own analysis — that this Premier League season has been unusually unpredictable once Arsenal's results are excluded.\n\n## What to watch next\n\nWhether Hull's defensive discipline and tactical setup hold up as the fixture list gets tougher through the festive period, and whether Tottenham's injury and transfer situation forces De Zerbi's hand in January."
+      },
+      "he": {
+        "headline": "העלייה הבלתי צפויה של האל סיטי למקום השישי ממשיכה להפתיע",
+        "scroll": "האל סיטי, שעלתה לליגה העונה, ניצחה 2-0 את טוטנהאם וטיפסה למקום השישי בפרמייר ליג, והאריכה רצף ללא הפסד לחמישה משחקים.",
+        "coffee": "האל סיטי טיפסה למקום השישי בפרמייר ליג אחרי ניצחון 2-0 על טוטנהאם ביום ראשון, והאריכה את הרצף שלה ללא הפסד לחמישה משחקים. הניצחון הגיע בזכות שתי טעויות של טוטנהאם במחצית הראשונה — שער עצמי של השוער אנטונין קינסקי ופנדל שהומר אחרי נגיעת יד של מוחמד קודוס — והוביל את BBC Sport לכתוב כתבה על איך קבוצה שעלתה לליגה מפתיעה את הציפיות השנה.\n\nהמאמן של טוטנהאם, רוברטו דה זרבי, תיאר את המשחק כמוכרע על ידי \"שתי טעויות גדולות\", והתוצאה משאירה את הקבוצה שלו מול שאלות מתחדשות על הגנה דלוחה, ועם חלון ינואר מתקרב, אפשרות למהלך לחיזוק החלוץ.\n\nמה לשים לב אליו: האם האל תצליח לשמור על מרדף למחצית העליונה דרך לוח משחקים עמוס בחגים, ואיך טוטנהאם תגיב ללחץ ההולך וגובר על קו ההגנה שלה.",
+        "deep": "## רקע\n\nהאל סיטי חזרה לפרמייר ליג העונה אחרי עלייה, מהסוג של קבוצה שעלתה זה עתה שבדרך כלל מצפים ממנה להילחם כל העונה נגד ירידה ולא להתמודד על סיום במחצית העליונה.\n\n## הסיפור\n\nהניצחון 2-0 של האל על טוטנהאם ביום ראשון דחף אותה למקום השישי בטבלת הפרמייר ליג והאריך את רצף אי-ההפסדים שלה לחמישה משחקים — מסלול חריג באמת לקבוצה שעלתה מהצ'מפיונשיפ. הניצחון עצמו נבנה על טעויות של טוטנהאם לא פחות מאיכות עצמאית של האל: השוער אנטונין קינסקי הכניס את הכדור לשער שלו בדקה ה-10, והאל הכפילה את היתרון מנקודת הפנדל אחרי נגיעת יד של מוחמד קודוס בתוך הרחבה. המאמן של טוטנהאם, רוברטו דה זרבי, היה ישיר אחר כך ואמר ש\"שתי טעויות גדולות\" עלו לקבוצה שלו במשחק.\n\nהסיקור של BBC Sport מיסגר את הרצף של האל כסיפור רחב יותר על מועדון שמפתיע את הציפיות מאז העלייה, וכינה את ההתנהלות סביב הסגל \"צוות המוחות והפרופסור\", בהתייחסות לגישה הטקטית שמאחורי התוצאות. עבור טוטנהאם, ההפסד מצטרף לדפוס קשה: ההגנה שלה הייתה בעיה חוזרת השנה, ודה זרבי ניצב כעת מול קריאות הולכות וגוברות מצד האוהדים לחזק את קו ההתקפה בינואר — חששות שקדמו לתוצאה הספציפית הזו אך הוחדדו בעקבותיה.\n\n## השפעות מסדר שני\n\nקבוצה שעלתה ונמצאת באמת בשישייה העליונה משנה את החשבון עבור הקבוצות סביבה. העלייה של האל מפעילה לחץ על קבוצות אמצע טבלה עם תקציבים גבוהים יותר שציפו לסיים מעליה, ומצטרפת לנרטיב — שגם הניתוח של BBC Sport עצמו משקף — שהעונה הזו בפרמייר ליג הייתה בלתי צפויה באופן חריג ברגע שמוציאים מהתמונה את התוצאות של ארסנל.\n\n## מה לעקוב אחריו הלאה\n\nהאם המשמעת ההגנתית וההתנהלות הטקטית של האל יחזיקו מעמד ככל שלוח המשחקים מקשה דרך תקופת החגים, והאם מצב הפציעות וההעברות של טוטנהאם יכריח את ידו של דה זרבי בינואר."
+      },
+      "tags": [
+        "premier-league",
+        "tottenham",
+        "hull-city"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Hull punish Spurs' early errors to extend unbeaten run",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "'Brain team & the professor' - how Hull City are defying the odds",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "israeli_players": [
+    {
+      "name": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "en": "Avdija posted 25 points, 11 assists and 8 rebounds — a near triple-double — in Saturday's 121-114 loss to Atlanta and was named to the NBA Cup All-Tournament Team this week, even as Portland dropped its third straight game.",
+      "he": "אבדיה רשם 25 נקודות, 11 אסיסטים ו-8 ריבאונדים — כמעט טריפל-דאבל — בהפסד 121-114 לאטלנטה בשבת, ונבחר השבוע לחמישיית העל של גביע ה-NBA, גם כשפורטלנד ספגה את ההפסד השלישי ברציפות שלה."
+    },
+    {
+      "name": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "en": "The Nets beat the Pistons 108-106 on the road last night, but no individual box score was available for Saraf from that game.",
+      "he": "הנטס ניצחו 108-106 את פיסטונס כאורחים הלילה, אך לא היה זמין דוח סטטיסטי אישי לסראף מהמשחק הזה."
+    }
+  ],
+  "match_day": {
+    "is_match_day": true,
+    "events": [
+      {
+        "sport": "nba",
+        "competition": "NBA",
+        "home": "Portland Trail Blazers",
+        "away": "Denver Nuggets",
+        "kickoff_utc": "2026-12-16T04:00:00.000Z"
+      }
+    ]
+  }
+}

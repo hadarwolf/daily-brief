@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-15",
+  "questions": [
+    {
+      "id": "quiz-oct7-commission",
+      "section": "israeli_politics",
+      "story_id": "oct7-state-commission-of-inquiry",
+      "answer_index": 2,
+      "en": {
+        "question": "What major step did Israel's government take on October 7, more than three years after the attack?",
+        "options": [
+          "It voted to dissolve the IDF's internal investigation into October 7.",
+          "It appointed a new IDF chief of staff to review the Gaza border failures.",
+          "It voted unanimously to establish a state commission of inquiry into the October 7 attack.",
+          "It postponed any inquiry into October 7 until after the next election."
+        ],
+        "explanation": "The government voted unanimously to set up a state commission of inquiry into October 7, a long-delayed step welcomed by some bereaved families and contested by others over how its members were appointed."
+      },
+      "he": {
+        "question": "איזה צעד משמעותי נקטה ממשלת ישראל ביחס לאירועי ה-7 באוקטובר, יותר משלוש שנים אחרי הפיגוע?",
+        "options": [
+          "היא הצביעה לפרק את חקירת הצבא הפנימית על ה-7 באוקטובר.",
+          "היא מינתה רמטכ\"ל חדש כדי לבחון את הכשלים בגבול עזה.",
+          "היא הצביעה פה אחד להקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר.",
+          "היא דחתה כל חקירה של ה-7 באוקטובר עד אחרי הבחירות הבאות."
+        ],
+        "explanation": "הממשלה הצביעה פה אחד להקים ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר, צעד שבא באיחור רב ושזכה לברכה מצד חלק מהמשפחות השכולות ולמחאה מצד אחרות בשל אופן מינוי חבריה."
+      }
+    },
+    {
+      "id": "quiz-fed-ai-selloff",
+      "section": "business",
+      "story_id": "ai-capex-vs-fed",
+      "answer_index": 2,
+      "en": {
+        "question": "What triggered Monday's broad sell-off across AI-linked stocks and Asian markets?",
+        "options": [
+          "A global semiconductor shortage that halted AI chip production.",
+          "A major cyberattack that knocked several cloud data centers offline.",
+          "A second Federal Reserve rate hike this year combined with renewed doubts about whether Big Tech's AI spending will pay off.",
+          "A surprise interest-rate cut that spooked currency markets."
+        ],
+        "explanation": "The Fed's second rate hike of the year, paired with skepticism about whether AI spending will ever pay for itself, dragged down the Nasdaq and Asian markets including the Nikkei."
+      },
+      "he": {
+        "question": "מה הצית את המכירה הרחבה במניות הקשורות ל-AI ובשווקים אסייתיים ביום שני?",
+        "options": [
+          "מחסור עולמי בשבבים שעצר את ייצור שבבי ה-AI.",
+          "מתקפת סייבר גדולה שהשביתה כמה ממרכזי הענן.",
+          "העלאת ריבית שנייה של הפד השנה, לצד חשש מחודש לגבי השאלה האם ההשקעות העצומות של ענקיות הטכנולוגיה ב-AI אי פעם יחזירו את עצמן.",
+          "הפחתת ריבית מפתיעה שהבהילה את שוקי המטבעות."
+        ],
+        "explanation": "העלאת הריבית השנייה של הפד השנה, יחד עם ספקנות לגבי רווחיות ההשקעות ב-AI, משכה מטה את הנאסד\"ק ואת השווקים האסייתיים, כולל הניקיי."
+      }
+    },
+    {
+      "id": "quiz-hartz-liberal-consensus",
+      "section": "ideas",
+      "story_id": "liberal-absolutism-hartz",
+      "answer_index": 1,
+      "en": {
+        "question": "According to Louis Hartz's thesis, as revived in today's essay, why did American society develop almost no serious socialist alternative?",
+        "options": [
+          "Because American labor unions were historically stronger than their European counterparts and absorbed working-class discontent.",
+          "Because without a feudal past to overthrow, Lockean liberalism became an unquestioned \"natural\" starting point rather than a hard-won ideological victory.",
+          "Because mass immigration diluted class consciousness faster in the US than in any European country.",
+          "Because the US constitution explicitly barred political parties that advocated socialism."
+        ],
+        "explanation": "Hartz argued that America's lack of a feudal order to rebel against left Lockean liberalism unchallenged from the start, producing a near-total consensus with little class consciousness."
+      },
+      "he": {
+        "question": "לפי התזה של לואיס הרץ, כפי שהיא מוחייאת במאמר של היום, מדוע כמעט ולא התפתחה בחברה האמריקאית אלטרנטיבה סוציאליסטית רצינית?",
+        "options": [
+          "כי איגודי העובדים בארצות הברית היו מבחינה היסטורית חזקים יותר מעמיתיהם באירופה וספגו את אי השביעות הרצון המעמדית.",
+          "כי בהיעדר עבר פאודלי להפיל, הליברליזם הלוקיאני (Lockean liberalism) הפך לנקודת פתיחה \"טבעית\" שאינה מוטלת בספק, ולא לניצחון אידאולוגי שנאבקו עליו.",
+          "כי הגירת המונים דללה את התודעה המעמדית (class consciousness) בארצות הברית מהר יותר מכל מדינה אירופית.",
+          "כי חוקת ארצות הברית אסרה במפורש על מפלגות פוליטיות שתומכות בסוציאליזם."
+        ],
+        "explanation": "הרץ טען שהיעדר סדר פאודלי למרוד בו השאיר את הליברליזם הלוקיאני ללא אתגר כבר מההתחלה, ויצר קונצנזוס כמעט מוחלט עם מעט מאוד תודעה מעמדית."
+      }
+    }
+  ]
+}

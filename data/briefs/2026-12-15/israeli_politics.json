@@ -1,0 +1,197 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-15",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-15T03:50:05+00:00",
+  "stories": [
+    {
+      "id": "attorney-general-law-repeal",
+      "kind": "news",
+      "en": {
+        "headline": "Knesset repeals law that curbed the attorney general's powers",
+        "scroll": "The Knesset voted 59-40 to repeal a law that stripped the attorney general's binding authority over the government, part of a wider rollback of the prior government's judicial overhaul.",
+        "coffee": "The Knesset gave final approval on Monday to repealing the law that curtailed the authority of Israel's attorney general, passing 59 to 40. The law, part of the previous government's 2023 judicial overhaul, had sought to make the attorney general's legal opinions non-binding on the government and to split the office's advisory and prosecutorial roles.\n\nThe repeal is the latest step in a systematic rollback by the new government. In the same Knesset sitting, lawmakers also reversed changes to the makeup of the committee that selects judges, and voted to repeal a separate communications-sector law from the Netanyahu era. MK Merav Cohen said after the vote: \"We will go back to the starting point and advance new legislation with dignity.\"\n\nAttorney General Gali Baharav-Miara, who clashed repeatedly with the outgoing government over its legal changes, remains in office. What to watch: whether the coalition continues unwinding other overhaul-era laws, and how the opposition, now led by former PM Benjamin Netanyahu, responds.",
+        "deep": "## Background\n\nIn 2023, then-justice minister Yariv Levin launched a sweeping judicial overhaul (often called a \"legal revolution\" in Israeli coverage) that became one of the most contentious political fights in Israel's history, triggering months of mass protests. Among its goals was curbing the power of the attorney general (היועץ המשפטי לממשלה) — an office that, unlike in many other democracies, combines the government's chief legal counsel with the head of the state prosecution, and whose legal opinions had long been treated as binding on the government unless a court ruled otherwise. Levin's package also included changing the makeup of the committee that appoints judges, limiting judicial review of Knesset legislation, and the law repealed this week, which would have made the attorney general's opinions merely advisory and split the office's two functions between different officials. Gali Baharav-Miara, attorney general since 2022, repeatedly clashed with the Netanyahu government over the overhaul and other legal disputes, becoming a central figure in the fight between the government and the courts.\n\n## The vote\n\nOn Monday, the Knesset voted 59-40 to finally repeal the law curbing the attorney general's authority. According to the reporting, this followed an earlier reversal, in the same legislative push, of the change made to the judicial selection committee's composition, and came alongside a repeal of a separate communications-sector law from the previous government. MK Merav Cohen, marking the moment, said the Knesset would \"go back to the starting point and advance new legislation with dignity\" — phrasing that suggests the new coalition sees itself correcting, not merely reversing, how such changes were made.\n\n## Second-order effects\n\nThe repeal removes, for now, one of the clearest legal flashpoints of the Levin era: a government legally bound by the attorney general's opinions cannot simply declare her advice non-binding when it disagrees, which matters directly for how far any future cabinet can go on moves her office has historically blocked or slowed. The move also signals how the government formed by PM Gadi Eisenkot — in office barely two weeks — intends to govern: dismantling, piece by piece, the architecture Levin built, at least on the attorney general and judicial-selection fronts. That carries political as well as legal weight. Framing the repeal as a return to \"the starting point\" invites the opposition, now led by Benjamin Netanyahu, to describe the vote as undoing achievements his camp considered central, while supporters will describe it as restoring checks that should never have been removed. Either way, the attorney general's office returns, at least on paper, to the institutional standing it held before 2023, with Baharav-Miara still in the post.\n\n## What to watch next\n\nWatch whether the coalition moves next against other pieces of the 2023 package still on the books, and how quickly — the parallel repeal of the communications law in the same sitting suggests the government is working through a list rather than a single symbolic vote. Watch the opposition's response too: whether Netanyahu's bloc treats this as a pure legislative loss or turns it into a rallying point ahead of the fight over the state commission of inquiry into October 7, where similar disputes over who appoints and controls institutions are already surfacing. And watch the attorney general's own posture now that her office's formal powers are restored — whether it changes how she engages with the new government on separate, contested files such as the Haredi conscription law or the inquiry commission's mandate."
+      },
+      "he": {
+        "headline": "הכנסת ביטלה סופית את החוק להחלשת היועץ המשפטי לממשלה",
+        "scroll": "הכנסת אישרה ברוב של 59 מול 40 את ביטול החוק שביקש לשלול מהיועץ המשפטי לממשלה את הסמכות המחייבת שלו, בהמשך לפירוק ההדרגתי של הרפורמה המשפטית של הממשלה הקודמת.",
+        "coffee": "הכנסת אישרה ביום שני בקריאה שנייה ושלישית, ברוב של 59 מול 40, את ביטול החוק שהחליש את מעמד היועץ המשפטי לממשלה. החוק, שהיה חלק מהרפורמה המשפטית (judicial overhaul) שקידם שר המשפטים לשעבר יריב לוין ב־2023, ביקש לקבוע שחוות הדעת של היועץ המשפטי לא יחייבו את הממשלה, ולפצל בין תפקידו כיועץ משפטי לבין תפקידו כראש התביעה הכללית.\n\nהביטול הוא עוד שלב בפירוק השיטתי שמבצעת הממשלה החדשה למורשת הרפורמה. באותה ישיבת מליאה ביטלה הכנסת גם שינוי בהרכב הוועדה לבחירת שופטים, ובנוסף אישרה ביטול של חוק נפרד בתחום התקשורת מתקופת ממשלת נתניהו. ח\"כ מירב כהן אמרה לאחר ההצבעה: \"נחזור לראשית הצירים ונקדם חקיקה חדשה בכבוד\".\n\nהיועצת המשפטית לממשלה, גלי בהרב מיארה, שהתעמתה לא פעם עם הממשלה היוצאת סביב השינויים המשפטיים, נותרה בתפקידה. מה לעקוב אחריו: האם הקואליציה תמשיך לפרק סעיפים נוספים מהרפורמה, וכיצד תגיב האופוזיציה בראשות בנימין נתניהו.",
+        "deep": "## רקע\n\nב־2023 הוביל שר המשפטים דאז יריב לוין רפורמה משפטית מקיפה (judicial overhaul), שהפכה לאחד המאבקים הפוליטיים הסוערים בתולדות המדינה ועוררה חודשים של מחאה המונית ברחבי הארץ. בין מטרותיה היה צמצום סמכויותיו של היועץ המשפטי לממשלה - תפקיד שבישראל, בשונה ממדינות רבות אחרות, מאחד את תפקיד היועץ המשפטי הראשי של הממשלה עם תפקיד ראש התביעה הכללית, וחוות דעתו נחשבו באופן מסורתי מחייבות את הממשלה כל עוד לא נהפכו בבית משפט. חבילת לוין כללה גם שינוי בהרכב הוועדה לבחירת שופטים, הגבלת ביקורת שיפוטית על חקיקת הכנסת, וחוק שביקש להפוך את חוות דעת היועץ המשפטי לייעוץ בלבד שאינו מחייב, ולפצל את התפקיד בין שני בעלי תפקידים. גלי בהרב מיארה, המכהנת בתפקיד מאז 2022, התעמתה שוב ושוב עם ממשלת נתניהו סביב הרפורמה וסוגיות משפטיות נוספות, והפכה לאחד הסמלים המרכזיים של העימות בין הממשלה למערכת המשפט.\n\n## ההצבעה\n\nביום שני אישרה הכנסת, ברוב של 59 מול 40, את ביטולו הסופי של החוק שצמצם את סמכויות היועץ המשפטי לממשלה. לפי הדיווחים, הביטול הגיע בהמשך לביטול קודם, באותו גל חקיקה, של השינוי בהרכב הוועדה לבחירת שופטים, ולצד ביטול חוק נפרד בתחום התקשורת מתקופת הממשלה הקודמת. ח\"כ מירב כהן ציינה לאחר ההצבעה: \"נחזור לראשית הצירים ונקדם חקיקה חדשה בכבוד\" - ניסוח שמרמז שהקואליציה החדשה תופסת את עצמה כמתקנת, ולא רק כמבטלת, את האופן שבו שונתה המערכת.\n\n## השלכות מדרגה שנייה\n\nהביטול מסיר, לפחות לעת עתה, אחד מנקודות החיכוך המשפטיות הבולטות של תקופת לוין: ממשלה שחוות דעתו של היועץ המשפטי מחייבות אותה שוב, היא ממשלה שלא יכולה להכריז על עמדתו כלא-מחייבת כשהיא חולקת עליה, והדבר נוגע ישירות למידת החופש שתהיה לכל ממשלה עתידית לפעול בניגוד לעמדות שהיועץ המשפטי חסם או עיכב בעבר. הצעד גם משדר כיצד מתכוונת הממשלה שהקים ראש הממשלה גדי איזנקוט, שטרם מלאו לה שבועיים בתפקיד, לפעול: פירוק שיטתי, חלק אחר חלק, של הארכיטקטורה שבנה לוין - לפחות בחזית היועץ המשפטי והוועדה לבחירת שופטים. לצד ההשלכה המשפטית יש גם סיכון פוליטי: התיאור של הביטול כ\"חזרה לראשית הצירים\" מזמין את האופוזיציה, בראשות בנימין נתניהו, להציג את ההצבעה כביטול הישגים שמחנהו ראה בהם מרכזיים, בעוד תומכי המהלך יתארו אותו כהשבת בלמים שמעולם לא היה צריך להסיר. כך או כך, משרד היועץ המשפטי לממשלה חוזר - לפחות על הנייר - למעמד המוסדי שהיה לו לפני 2023, כשבהרב מיארה עדיין בתפקיד.\n\n## מה לעקוב אחריו\n\nכדאי לעקוב אחרי השאלה האם הקואליציה תמשיך לפרק גם סעיפים נוספים מחבילת 2023 שעדיין בתוקף, ובאיזה קצב - ביטול מקביל של חוק התקשורת באותה ישיבה מרמז שהממשלה עובדת לפי רשימה מסודרת ולא מסתפקת במהלך סמלי בודד. כדאי גם לעקוב אחרי תגובת האופוזיציה: האם מחנהו של נתניהו יתייחס לכך כהפסד חקיקתי גרידא או ינסה להפוך אותו לנקודת התארגנות לקראת העימות על ועדת החקירה הממלכתית לטבח 7 באוקטובר, שבו כבר עולים ויכוחים דומים על מי ממנה ושולט במוסדות המדינה. ולבסוף, שווה לשים לב להתנהלות היועצת המשפטית עצמה עכשיו כשסמכויותיה הפורמליות הושבו לה - האם זה ישנה את אופן ההתנהלות שלה מול הממשלה החדשה בתיקים שנויים במחלוקת אחרים, כמו חוק הגיוס לחרדים או מנדט ועדת החקירה."
+      },
+      "tags": [
+        "knesset",
+        "judicial-reform",
+        "attorney-general",
+        "legislation"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "הכנסת אישרה סופית את ביטול החוק להחלשת היועץ המשפטי לממשלה",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74fa-df23-afba-7efec6ae0000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGdoQlgwWkppMXMzUGdBVWljTzMzMGVpcnh3RmQ4S015VHBOSFdmMEw2cDJXY2stUzByQkN6M0l6NHY3RmVYRV9kNmpWbk9xSklzMGJFNXoyTVM2VzVXcnI2M0xQSmRjRTVnbktiSE9fZldpbkZRUWEwc1E1Z1ZDSHpn?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRnRqbUMyaW5qbERUcTlNRHB1WC1FRjJUOFNFSzYxMU94ZHhIbFNZOFd5NWxsV3QtY0s2bDZIWjZfa2pRbTY1Y1RqZFRDdTdldFpoMVBCLUQ0Q0JVb2MxU3o0SVNORi1mZF9MR253?oc=5"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המהפכה של לוין נמחקת: בוטל סופית גם החוק להחלשת היועמ\"ש",
+          "url": "https://www.ynet.co.il/news/article/hjedrq0xmg"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי ישיבות הסיעה: הכנסת תצביע היום על ביטול חוק היועמ\"שית וחוק התקשורת בקריאה שנייה ושלישית",
+          "url": "https://www.walla.co.il/news/politics/383965915"
+        }
+      ]
+    },
+    {
+      "id": "oct7-state-commission-of-inquiry",
+      "kind": "news",
+      "en": {
+        "headline": "Government approves state commission of inquiry into October 7, as mandate fights begin",
+        "scroll": "Israel's government unanimously approved a state commission of inquiry into the October 7 Hamas attack, three years on, as ministers narrow its mandate and the opposition weighs a boycott.",
+        "coffee": "The Israeli government voted unanimously on Monday to establish a state commission of inquiry into the October 7 Hamas-led massacre, more than three years after the attack and fulfilling a coalition commitment made by PM Gadi Eisenkot's government. Bereaved families from Gaza-border communities welcomed the move: a statement from Kfar Aza called it \"a vital and necessary step\" that came \"unconscionably late,\" while other families protested outside the cabinet meeting as attorney general Gali Baharav-Miara took part in the session.\n\nMinisters are already narrowing the commission's scope. At the meeting, officials said the investigation period and topics need limits so the public gets answers \"within a reasonable time,\" and reporting says the mandate leaves out the pre-war buildup of Hezbollah and the security situation on the Lebanese border. Eisenkot separately met victims' families and said failures would be examined \"personally,\" while IDF chief of staff Eyal Zamir said the military is staying \"outside\" the political storm around the commission.\n\nWhat to watch: reports say former PM Netanyahu is weighing a joint opposition boycott of the commission over how its panel was appointed by the Supreme Court president — non-appearance carries a potential two-year prison term — and how far the final mandate reaches.",
+        "deep": "## Background\n\nThe October 7 massacre, in which Hamas-led gunmen attacked southern Israel in the deadliest single day in the country's history and triggered the war that followed, prompted calls for a state commission of inquiry almost immediately — the most authoritative form of investigation under Israeli law, with subpoena power and a panel traditionally appointed by the Supreme Court president. The Netanyahu government resisted establishing one through the war, preferring other forms of inquiry such as internal army probes. Bereaved families, reservists and opposition figures argued for over three years that only a state commission could compel testimony from political and military leaders alike and produce findings the public would trust.\n\n## The decision and its limits\n\nOn Monday, the government of PM Gadi Eisenkot — in office less than two weeks — voted unanimously to establish the commission, a step families in the Gaza-border communities called overdue \"by more than three years.\" Attorney General Gali Baharav-Miara attended the cabinet session, while other bereaved families demonstrated outside, reflecting a divide not over whether to investigate but over how. Behind the scenes, ministers were already working to bound the inquiry: officials at the meeting stressed the need to limit both the time period and the topics under review so conclusions arrive \"within a reasonable time\" rather than dragging on for years, and reports say the mandate as set leaves out the pre-war military buildup of Hezbollah and the security situation on Israel's northern border — prompting criticism from a Kiryat Shmona reservist that disaster in the north \"was avoided not thanks to our readiness, but largely thanks to luck.\" Separately, Eisenkot met with victims' families and said he felt no joy at the commission's approval, only \"deep obligation,\" and that failures would be examined down to personal responsibility. IDF chief of staff Eyal Zamir told senior officers the military would stay \"outside\" the political fight over the commission, as the army begins its own internal after-action reviews of the war.\n\n## Reactions and second-order effects\n\nThe split reactions point to a structural tension: a commission's credibility depends on both its independence and the breadth of what it is allowed to examine, and narrowing its scope to deliver timely answers risks leaving out exactly the material — such as the years of Hezbollah buildup in the north — that some reservists and families consider essential to understanding the full failure. The process also carries personal stakes for former PM Benjamin Netanyahu, now opposition leader, since any commission is expected to scrutinize decisions made under his government before and during the war. Reports say Netanyahu is discussing a coordinated opposition boycott of the commission, objecting to how its panel was appointed by the Supreme Court president — objecting, in effect, to the same kind of institutional authority whose powers the Knesset was simultaneously restoring in the attorney general's case. Non-appearance before a state commission is a criminal offense carrying up to two years in prison, so a boycott would be a significant and legally risky escalation. Legal commentators also note that those likely to be questioned could try to delay the commission's work through petitions to the High Court of Justice, given the sweeping mandate and volume of material it must cover, even as the government hopes for conclusions within about two years. Separately, a deputy minister said Qatar's role should also be examined as part of the inquiry.\n\n## What to watch next\n\nWatch whether the government's push for a tighter timeline and mandate survives the finalized terms of reference, and how bereaved families who feel excluded respond. Watch for Netanyahu's next move on a possible boycott — a largely symbolic act of defiance given the criminal exposure, but one that would deepen the rift between the former and the new government over how to settle accounts for October 7. And watch the IDF's own parallel inquiries, which Zamir says will proceed on the military's own terms alongside the political process, and whether the Qatar question and the northern border's pre-war buildup end up folded into the commission's work after all, through later mandate amendments or separate proceedings."
+      },
+      "he": {
+        "headline": "הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר, ומיד עלו מחלוקות על המנדט",
+        "scroll": "הממשלה אישרה פה אחד הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר, יותר משלוש שנים אחרי הטבח, בעוד השרים מצמצמים את מנדט הוועדה והאופוזיציה שוקלת להחרים אותה.",
+        "coffee": "הממשלה אישרה פה אחד ביום שני את הקמתה של ועדת חקירה ממלכתית לטבח 7 באוקטובר, יותר משלוש שנים אחרי הטבח ובהתאם להתחייבות קואליציונית של ממשלת גדי איזנקוט. משפחות שכולות מיישובי עוטף עזה בירכו על ההחלטה - בהודעת קיבוץ כפר עזה היא כונתה \"צעד חיוני ומתבקש\" שהגיע \"באיחור בלתי נתפס\" של יותר משלוש שנים - בעוד משפחות אחרות הפגינו מחוץ לישיבת הממשלה, שבה השתתפה גם היועצת המשפטית לממשלה, גלי בהרב מיארה.\n\nמאחורי הקלעים כבר פועלים שרים לצמצם את מנדט הוועדה: בישיבה נאמר כי יש לצמצם את תקופת החקירה ואת הנושאים שבהם תעסוק כדי לתת לציבור תשובות \"בזמן סביר\", ולפי הדיווחים המנדט משאיר בחוץ את התעצמות חיזבאללה ואת המצב הביטחוני בגבול הצפון לפני המלחמה. בנפרד, איזנקוט נפגש עם משפחות הנפגעים ואמר שהכישלונות ייבדקו \"באופן אישי\", בעוד הרמטכ\"ל רב-אלוף אייל זמיר אמר שצה\"ל נשאר \"מחוץ\" לסערה הפוליטית סביב הוועדה.\n\nמה לעקוב אחריו: לפי פרסום ראשון, נתניהו שוקל להוביל החרמה אופוזיציונית משותפת של הוועדה בטענה שהרכבה מונה בידי נשיא העליון - אי-התייצבות חושפת לעונש של עד שנתיים מאסר - וגם עד כמה ייקבע בסופו של דבר מנדט רחב יותר.",
+        "deep": "## רקע\n\nטבח 7 באוקטובר, שבו פשטו חמושי חמאס על יישובי עוטף עזה ביום הקטלני ביותר בתולדות המדינה והצית את המלחמה שבאה בעקבותיו, עורר כבר מהימים הראשונים קריאות להקמת ועדת חקירה ממלכתית - הכלי החקירתי הסמכותי ביותר הקיים בחוק הישראלי, עם סמכויות זימון עדים וראש בהרכב שממונה באופן מסורתי בידי נשיא בית המשפט העליון. ממשלת נתניהו נמנעה מהקמת ועדה כזו לאורך כל תקופת המלחמה, והעדיפה כלים חלופיים כמו תחקירים פנימיים של הצבא. משפחות שכולות, לוחמי מילואים וגורמים באופוזיציה טענו במשך יותר משלוש שנים שרק ועדת חקירה ממלכתית יכולה לכפות עדות על בכירים מדיניים וצבאיים כאחד, ולהפיק מסקנות שהציבור יוכל לסמוך עליהן.\n\n## ההחלטה ומגבלותיה\n\nביום שני אישרה ממשלת גדי איזנקוט, שטרם מלאו לה שבועיים בתפקיד, פה אחד את הקמת הוועדה - צעד שמשפחות מיישובי העוטף כינו מאחר \"ביותר משלוש שנים\". היועצת המשפטית לממשלה, גלי בהרב מיארה, השתתפה בישיבה, בעוד משפחות שכולות אחרות הפגינו בחוץ - עדות לכך שהמחלוקת אינה סביב השאלה האם לחקור, אלא איך. מאחורי הקלעים כבר עבדו השרים על תיחום החקירה: בישיבה הודגש הצורך לצמצם הן את תקופת הזמן והן את הנושאים הנבדקים כדי שהמסקנות יגיעו \"בזמן סביר\" ולא יימשכו שנים, ולפי הדיווחים המנדט כפי שנקבע משאיר בחוץ את התעצמות חיזבאללה לפני המלחמה ואת המצב הביטחוני בגבול הצפון - מה שעורר ביקורת של לוחם מילואים מקריית שמונה, שלפיה האסון בצפון \"נמנע לא בזכות ההיערכות שלנו, אלא במידה רבה בזכות המזל\". בנפרד, איזנקוט נפגש עם משפחות הנפגעים ואמר שלא הרגיש שמחה על אישור הוועדה, אלא \"מחויבות עמוקה\", וכי הכישלונות ייבדקו עד לרמת האחריות האישית. הרמטכ\"ל רב-אלוף אייל זמיר אמר לבכירי צה\"ל שהצבא יישאר \"מחוץ\" למאבק הפוליטי סביב הוועדה, במקביל לתחקירים הפנימיים שהצבא עצמו מתחיל לערוך על המלחמה.\n\n## השלכות מדרגה שנייה\n\nהפיצול בתגובות משקף מתח מובנה: אמינותה של ועדת חקירה תלויה גם בעצמאותה וגם ברוחב הנושאים שהיא רשאית לבדוק, וצמצום המנדט כדי להגיע למסקנות בזמן סביר מסתכן בהשארת בחוץ בדיוק את החומר - כמו שנות התעצמותו של חיזבאללה בצפון - שחלק מהלוחמים והמשפחות רואים כהכרחי להבנת מלוא הכשל. לתהליך יש גם משמעות אישית עבור ראש הממשלה לשעבר בנימין נתניהו, כיום יו\"ר האופוזיציה, שכן כל ועדה צפויה לבחון החלטות שהתקבלו תחת ממשלתו לפני המלחמה ובמהלכה. לפי פרסום ראשון, נתניהו דן באפשרות להוביל החרמה אופוזיציונית מתואמת של הוועדה, בטענה שהרכבה מונה בידי נשיא העליון - התנגדות שמופנית, הלכה למעשה, כלפי אותו סוג של סמכות מוסדית שאת כוחה החזירה הכנסת במקביל במקרה של היועץ המשפטי לממשלה. אי-התייצבות בפני ועדת חקירה ממלכתית היא עבירה פלילית שעונשה עד שנתיים מאסר, כך שהחרמה תהיה הסלמה משמעותית ומסוכנת מבחינה משפטית. פרשנים משפטיים מציינים גם שהגורמים העלולים להיחקר עשויים לנסות לעכב את עבודת הוועדה בעתירות לבג\"ץ, נוכח המנדט הרחב וכמות החומרים העצומה שעליה לכסות, בעוד הממשלה מקווה להגיע למסקנות בתוך כשנתיים. בנפרד, נותרו פתוחות שאלות על נושאים שנויים נוספים, ובהם תפקידה של קטאר, שלדברי סגן ראש הממשלה יורם כהן יש לבדוק כחלק מהחקירה.\n\n## מה לעקוב אחריו\n\nכדאי לעקוב אחרי השאלה האם המנדט המצומצם שהשרים מבקשים לקבוע ישרוד את כתב המינוי הסופי, וכיצד יגיבו המשפחות השכולות שחשות מודרות מהתהליך. כדאי לעקוב אחרי הצעד הבא של נתניהו בנוגע להחרמה אפשרית - מהלך שהוא בעיקרו הצהרתי נוכח החשיפה הפלילית הכרוכה בו, אך כזה שיעמיק את הפער בין הממשלה הקודמת לחדשה סביב אופן ההתחשבנות עם כשלי 7 באוקטובר. ולבסוף, כדאי לעקוב אחרי התחקירים המקבילים של צה\"ל עצמו, שהרמטכ\"ל זמיר הצהיר שימשיכו בתנאי הצבא, ואחרי השאלה האם \"סוגיית קטאר\" והתעצמות חיזבאללה בצפון לפני המלחמה ייכנסו בסופו של דבר לעבודת הוועדה - בין אם דרך תיקוני מנדט מאוחרים ובין אם בהליכים נפרדים."
+      },
+      "tags": [
+        "october-7",
+        "commission-of-inquiry",
+        "netanyahu",
+        "coalition"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "פה אחד: הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר",
+          "url": "https://www.walla.co.il/news/politics/383965854"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בעוטף בירכו על אישור ועדת החקירה הממלכתית: \"הייתה צריכה לקום מזמן, יותר משלוש שנים חיכינו\"",
+          "url": "https://www.walla.co.il/news/politics/383965918"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי ישיבות הסיעה: הכנסת תצביע היום על ביטול חוק היועמ\"שית וחוק התקשורת בקריאה שנייה ושלישית",
+          "url": "https://www.walla.co.il/news/politics/383965915"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט למשפחות נפגעי 7 באוקטובר: \"אם אנו חפצי חיים - חייבים להבין מה קרה ביום הזה\"",
+          "url": "https://www.walla.co.il/news/politics/383965982"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "איך תעבוד ועדת החקירה לטבח 7 באוקטובר, מי צפוי להיחקר בה ומה מכשוליה?",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74b1-df23-afba-7efd851d0000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "איזנקוט נפגש עם משפחות נפגעי טבח 7.10: \"נבדוק מי התרשל וננקוט צעדים קשים\"",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/.premium/000001a2-753f-d04e-adbf-753f13860000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נתניהו שוקל: בניגוד לחוק, האופוזיציה תחרים את ועדת החקירה הממלכתית",
+          "url": "https://www.ynet.co.il/news/article/r14s39plme"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"בלי שינוי, זה יימשך עשורים\": מאחורי הקלעים של צמצום מנדט ועדת החקירה",
+          "url": "https://www.ynet.co.il/news/article/bjwsmapx7e"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המחדל בצפון נשאר מחוץ לוועדת החקירה: \"רק במזל נמנע 7 באוקטובר על סטרואידים\"",
+          "url": "https://www.ynet.co.il/news/article/byvbqq6gmg"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "הרמטכ\"ל: \"אנחנו מחוץ לאירוע. צה\"ל לא מעורב במשחק פוליטי\"",
+          "url": "https://www.ynet.co.il/news/article/r11ux26gmg"
+        }
+      ]
+    },
+    {
+      "id": "haredi-conscription-coalition-strain",
+      "kind": "news",
+      "en": {
+        "headline": "Haredi conscription law becomes first fault line in Israel's new coalition",
+        "scroll": "Weeks into Gadi Eisenkot's government, the ultra-Orthodox parties are testing the coalition over yeshiva-draft exemptions, even as ministers begin drafting a new conscription law.",
+        "coffee": "Less than two weeks into PM Gadi Eisenkot's government, the ultra-Orthodox parties that joined his coalition are already testing it. United Torah Judaism chairman MK Yaakov Asher criticized Foreign Minister Yair Lapid's diplomatic activity on Shabbat and warned his party has \"clear enforcement mechanisms\" — a possible threat of political sanctions — while leaving the door open to future cooperation with opposition leader Benjamin Netanyahu. Separately, the arrest of a yeshiva student by military police drew a sharp response from United Torah Judaism's other chairman, Yitzhak Goldknopf, who called it \"a disgrace in a Jewish state.\"\n\nOn substance, Defense Minister Avigdor Liberman asked reserve Maj. Gen. Eliezer Shkedi to produce an agreed conscription framework within about 60 days, balancing the military's operational needs with a future government bill, while Yisrael Beiteinu's Talia Lanqri — a reserve lieutenant colonel who supports drafting Haredi men — is set to chair the Knesset committee advancing the exemption law. Litvak Haredi leader Rabbi Dov Landau publicly defended joining the coalition for the first time, calling the considerations \"good, excellent, grounded and based,\" and warned of \"great danger\" without a conscription law on his terms.\n\nWhat to watch: whether Shkedi's framework can satisfy both the military and the Haredi parties, and whether friction over Shabbat diplomacy, enforcement threats or further arrests escalates into a real coalition crisis.",
+        "deep": "## Background\n\nThe question of whether, and how, ultra-Orthodox (Haredi) yeshiva students should be drafted into the military has been one of the most persistent fault lines in Israeli politics for decades, repeatedly straining and breaking coalitions. Israel's Supreme Court has ruled that blanket draft exemptions for yeshiva students are unconstitutional without a specific law regulating them, and successive governments have struggled to pass one that satisfies both the Haredi parties — for whom full-time Torah study is a core value and conscription is viewed as a threat to that way of life — and secular and religious-Zionist voters who see mandatory service as a basic civic obligation, especially as the current war has increased pressure on the IDF's manpower. PM Gadi Eisenkot, himself a former IDF chief of staff, formed his government only in the past two weeks, in what is, by recent Israeli standards, an unusual alliance: it includes United Torah Judaism, led by Rabbi Dov Landau, alongside more secular and security-oriented parties.\n\n## The story\n\nThe coalition's central fault line surfaced almost immediately. United Torah Judaism chairman MK Yaakov Asher criticized Foreign Minister Yair Lapid's diplomatic activity during Shabbat and signaled his party is watching the new government's conduct closely, warning it has \"clear enforcement mechanisms\" it could use if it detects a deliberate breach of coalition agreements — while pointedly keeping a line open to renewed cooperation with opposition leader Benjamin Netanyahu. Days later, the arrest of a yeshiva student by military police near Tefrah, in Israel's south, became what reporting described as the coalition's first political test with its Haredi partners, drawing a sharp response from United Torah Judaism's other chairman, Yitzhak Goldknopf, who called it \"a disgrace in a Jewish state.\" Rabbi Landau himself broke his public silence on joining the government, telling a visiting MK that the decision rested on considerations that were \"good, excellent, grounded and based,\" pushing back on critics — including voices within his own camp — who felt Haredi voters had been abandoned by the move; he separately warned of \"great danger\" if a conscription law isn't passed on his party's terms, and defended an associate, David Shapira, accused by critics of having engineered Netanyahu's removal from power.\n\nOn the legislative track, Defense Minister Avigdor Liberman held his first meeting with IDF Chief of Staff Eyal Zamir and reserve Maj. Gen. Eliezer Shkedi, asking Shkedi to produce, within roughly 60 days, an agreed conscription framework that answers the military's operational needs and can be turned into a government bill. Yisrael Beiteinu's Talia Lanqri — a reserve lieutenant colonel and former senior National Security Council official who supports drafting Haredi men — is due to chair the Knesset committee that will advance the eventual exemption law, under the coalition understandings reached with the Haredi parties. The coalition's math is also tighter than it looks: Yisrael Beiteinu's MK Sharon Sharabi voted against forming the government last week before reconciling with party leader Liberman, who called it \"a one-time vote,\" and Yesh! MK Elisaf Peretz made a similar point about remaining bound by coalition discipline after his own vote against the government.\n\n## Second-order effects\n\nConscription has broken Israeli coalitions before, and the structure here compresses the usual trade-offs into a short timeline: Shkedi has about two months to find language the IDF, the Haredi parties and the rest of the coalition can all live with, while Haredi leaders are simultaneously signaling — through both Asher's sanctions warning and Landau's \"great danger\" language — that they will not treat the eventual bill as a formality. The arrests issue adds a second track of friction running on its own clock, independent of the legislative process, since enforcement against yeshiva students who don't report for service is already happening on the ground even before any new law passes.\n\n## What to watch next\n\nWatch Shkedi's roughly 60-day deadline and whether his committee's composition, due to be set in the coming days, leans toward the IDF's manpower demands or the Haredi parties' exemption demands. Watch whether Asher's \"enforcement mechanisms\" language translates into an actual coalition vote withheld, and whether further arrests of yeshiva students produce more statements like Goldknopf's. And watch whether the door Haredi leaders are visibly keeping open to Netanyahu's opposition becomes more than rhetorical if the conscription talks stall."
+      },
+      "he": {
+        "headline": "חוק הגיוס לחרדים הופך לקו השבר הראשון בקואליציה החדשה",
+        "scroll": "פחות משבועיים לתוך כהונת ממשלת איזנקוט, המפלגות החרדיות כבר בוחנות את הקואליציה סביב פטור הגיוס לישיבות, בעוד השרים מתחילים לגבש חוק גיוס חדש.",
+        "coffee": "פחות משבועיים לתוך כהונתה של ממשלת גדי איזנקוט, המפלגות החרדיות שהצטרפו לקואליציה כבר בוחנות אותה. יו\"ר יהדות התורה, ח\"כ יעקב אשר, מתח ביקורת על פעילותו המדינית של שר החוץ יאיר לפיד בשבת, והזהיר כי למפלגתו \"מנגנוני אכיפה ברורים\" - איום אפשרי בסנקציות פוליטיות - תוך שהוא משאיר פתח לשיתוף פעולה עתידי עם יו\"ר האופוזיציה בנימין נתניהו. בנפרד, מעצרו של תלמיד ישיבה בידי המשטרה הצבאית עורר תגובה חריפה של יו\"ר יהדות התורה השני, יצחק גולדקנופף, שכינה זאת \"חרפה במדינה יהודית\".\n\nבמישור המעשי, שר הביטחון אביגדור ליברמן ביקש מאלוף (מיל') אליעזר שקדי לגבש בתוך כ-60 יום מתווה גיוס מוסכם, שיאזן בין הצרכים המבצעיים של צה\"ל לבין הצעת חוק ממשלתית עתידית, בעוד ח\"כ טליה לנקרי מישראל ביתנו - אלופת משנה במילואים התומכת בגיוס חרדים - מיועדת לעמוד בראש ועדת הכנסת שתקדם את חוק הפטור. מנהיג הציבור הליטאי, הרב דב לנדו, הגן בפומבי לראשונה על ההצטרפות לקואליציה, ותיאר את השיקולים כ\"טובים ומצוינים, מיוסדים ומבוססים\", והזהיר מפני \"סכנה גדולה\" ללא חוק גיוס לפי דרישתו.\n\nמה לעקוב אחריו: האם המתווה של שקדי יצליח לספק גם את הצבא וגם את המפלגות החרדיות, והאם החיכוכים סביב פעילות השבת, איומי האכיפה או מעצרים נוספים יסלימו למשבר קואליציוני של ממש.",
+        "deep": "## רקע\n\nהשאלה האם וכיצד לגייס בחורי ישיבות חרדים לצבא היא אחד מקווי השבר העמידים ביותר בפוליטיקה הישראלית כבר עשרות שנים, וטלטלה ואף הפילה קואליציות לא פעם בעבר. בג\"ץ קבע כי פטור גיוס גורף לתלמידי ישיבות אינו חוקתי ללא חוק ספציפי שיסדיר אותו, וממשלות רצופות התקשו להעביר חוק כזה שיספק גם את המפלגות החרדיות, שעבורן לימוד תורה במשרה מלאה הוא ערך יסוד והגיוס נתפס כאיום על אורח חייהן, וגם ציבור חילוני ודתי-לאומי הרואה בשירות חובה חובה אזרחית בסיסית - במיוחד לאחר שהמלחמה הנוכחית הגבירה את הלחץ על כוח האדם בצה\"ל. ראש הממשלה גדי איזנקוט, שעצמו שימש בעבר כרמטכ\"ל, הקים את ממשלתו רק לפני כשבועיים, בברית שהיא יוצאת דופן למדי במונחי הפוליטיקה הישראלית של השנים האחרונות: היא כוללת את יהדות התורה, בראשות הרב דב לנדו, לצד מפלגות חילוניות ובטחוניות יותר.\n\n## הסיפור\n\nקו השבר המרכזי של הקואליציה עלה כמעט מיד. יו\"ר יהדות התורה, ח\"כ יעקב אשר, מתח ביקורת על פעילותו המדינית של שר החוץ יאיר לפיד בשבת, ואיתת כי מפלגתו עוקבת מקרוב אחר התנהלות הממשלה החדשה, והזהיר כי יש לה \"מנגנוני אכיפה ברורים\" שבהם תוכל להשתמש אם תזהה הפרה מכוונת של ההסכמים הקואליציוניים - תוך שהוא משאיר במכוון פתח לחזרה לשיתוף פעולה עם יו\"ר האופוזיציה בנימין נתניהו. ימים אחדים לאחר מכן, מעצרו של תלמיד ישיבה בידי המשטרה הצבאית סמוך לצומת אשל הנשיא שבדרום הפך, לפי הדיווחים, ל\"מבחן פוליטי ראשון\" של הקואליציה מול שותפותיה החרדיות, ועורר תגובה חריפה של יו\"ר יהדות התורה השני, יצחק גולדקנופף, שכינה את המעצר \"חרפה במדינה יהודית\". הרב לנדו עצמו פרץ לראשונה את שתיקתו הפומבית בנוגע להצטרפות לממשלה, וסיפר לחבר כנסת שהגיע לברכו כי ההחלטה נשענה על שיקולים \"טובים ומצוינים, מיוסדים ומבוססים\", והדף בכך ביקורת - גם מתוך מחנהו שלו - שראתה בצעד נטישה של הציבור החרדי; בנפרד הזהיר מפני \"סכנה גדולה\" ללא חוק גיוס לפי דרישתו, והגן על מקורבו דוד שפירא, שמבקרים טענו כי עמד מאחורי המהלך להפלת נתניהו.\n\nבמישור החקיקתי, שר הביטחון אביגדור ליברמן קיים פגישה ראשונה עם הרמטכ\"ל רב-אלוף אייל זמיר ועם אלוף (מיל') אליעזר שקדי, וביקש משקדי לגבש בתוך כ-60 יום מתווה גיוס מוסכם שיענה על הצרכים המבצעיים של צה\"ל ויתורגם בהמשך להצעת חוק ממשלתית. ח\"כ טליה לנקרי מישראל ביתנו - אלופת משנה במילואים ולשעבר בכירה במטה לביטחון לאומי, התומכת בגיוס חרדים - מיועדת לעמוד בראש ועדת הכנסת שתקדם את חוק הפטור העתידי, בהתאם להסכמות הקואליציוניות עם המפלגות החרדיות. גם המתמטיקה הפרלמנטרית של הקואליציה שברירית משהנראה: ח\"כ שרון שרעבי מישראל ביתנו הצביע נגד הקמת הממשלה בשבוע שעבר לפני שעשה סולחה עם יו\"ר המפלגה ליברמן, שכינה זאת \"הצבעה חד-פעמית\", וח\"כ אליסף פרץ מישר! הבהיר באופן דומה שהוא נותר כפוף למשמעת קואליציונית למרות הצבעתו שלו נגד הממשלה.\n\n## השלכות מדרגה שנייה\n\nסוגיית הגיוס כבר הפילה קואליציות ישראליות בעבר, והמבנה הנוכחי דוחס את פשרות העבר הרגילות ללוח זמנים קצר: לשקדי יש כחודשיים למצוא ניסוח שיתקבל גם על הצבא, גם על המפלגות החרדיות וגם על שאר הקואליציה, בעוד מנהיגים חרדים מאותתים - הן באמצעות אזהרת \"מנגנוני האכיפה\" של אשר והן בשפת \"הסכנה הגדולה\" של לנדו - שלא יתייחסו לחוק העתידי כאל פורמליות. סוגיית המעצרים מוסיפה ציר חיכוך נפרד שפועל לפי לוח זמנים משלו, בלתי תלוי בתהליך החקיקתי, שכן אכיפה נגד תלמידי ישיבות שאינם מתייצבים לשירות כבר מתרחשת בשטח עוד לפני שחוק חדש כלשהו אושר.\n\n## מה לעקוב אחריו\n\nכדאי לעקוב אחרי לוח הזמנים של כ-60 הימים שקיבל שקדי, ואחרי השאלה האם הרכב הוועדה שלו, שאמור להיקבע בימים הקרובים, יטה לכיוון דרישות כוח האדם של הצבא או לכיוון דרישות הפטור של המפלגות החרדיות. כדאי לעקוב אחרי השאלה האם שפת \"מנגנוני האכיפה\" של אשר תתורגם להימנעות ממשית בהצבעה קואליציונית, והאם מעצרים נוספים של תלמידי ישיבות יולידו עוד הצהרות כמו זו של גולדקנופף. ולבסוף, כדאי לשים לב האם הפתח שמנהיגים חרדים משאירים באופן גלוי כלפי האופוזיציה בראשות נתניהו יהפוך למשהו מעבר לרטוריקה, אם שיחות הגיוס ייתקעו."
+      },
+      "tags": [
+        "coalition",
+        "haredim",
+        "conscription-law",
+        "yisrael-beiteinu"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "החרדים מאיימים בצעדים נגד הממשלה בעקבות פעילות לפיד בשבת: \"יש לנו מנגנוני אכיפה ברורים\"",
+          "url": "https://www.walla.co.il/news/politics/383965812"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מבחן ראשון לקואליציה: בן ישיבה נעצר בדרום; גולדקנופף: \"חרפה במדינה יהודית\"",
+          "url": "https://www.walla.co.il/news/politics/383965810"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שר הביטחון ליברמן ביקש מאליעזר שקדי לגבש מתווה מוסכם לחוק הגיוס בתוך כ-60 יום",
+          "url": "https://www.walla.co.il/news/politics/383965800"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הבטיחה גיוס לכולם – ותעמוד בראש הוועדה שתגבש את חוק הפטור לחרדים",
+          "url": "https://www.walla.co.il/news/politics/383965929"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הרב לנדו בהתייחסות ראשונה להצטרפות לקואליציה: \"היו שיקולים טובים ומצוינים, מיוסדים ומבוססים\"",
+          "url": "https://www.walla.co.il/news/politics/383966000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "הרב לנדו מגן על ההצטרפות לממשלה: \"השיקולים שלי היו מצוינים ומבוססים\"",
+          "url": "https://www.ynet.co.il/news/article/r1ru6ipgml"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הסולחה בישראל ביתנו: ליברמן ושרעבי שמים את המשקעים מאחור",
+          "url": "https://www.walla.co.il/news/politics/383965997"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ח\"כ אליסף פרץ לראשי סיעת ישר: לא עזבתי, אני כפוף למשמעת קואליציונית",
+          "url": "https://www.walla.co.il/news/politics/383965899"
+        }
+      ]
+    }
+  ]
+}
