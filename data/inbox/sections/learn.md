@@ -24,150 +24,145 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2025,
-   "text": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
+   "year": 2019,
+   "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
    "context": [
-    "Robert Reiner was an American filmmaker, actor, and political activist. He directed a series of acclaimed studio films in a career that spanned comedy, drama, romance, and documentary. Throughout his 6 decade career, Reiner received numerous accolades, including winning three Primetime Emmy Awards and a Hugo Award, as well as nominations for an Academy Award, a BAFTA Award, and nine Golden Globe Awards. He was honored with a star on the Hollywood Walk of Fame in 1999 and received the Chaplin Gala Tribute at the Film at Lincoln Center in 2014. Four of his films have been inducted into the National Film Registry."
+    "Protests occurred after the Citizenship Amendment Act (CAA) was enacted by the Government of India on 12 December 2019. The move sparked widespread national and overseas ongoing protests against the act and its associated proposals of the National Register of Citizens (NRC). The protests first began in Assam and spread swiftly to other states such as Delhi, Meghalaya, Arunachal Pradesh, and Tripura on 4 December 2019. Protests broke out rapidly across the country, although the concerns of the protesters in various regions varied."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2012,
-   "text": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
+   "year": 2013,
+   "text": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
    "context": [
-    "On December 14, 2012, a mass shooting occurred at Sandy Hook Elementary School in Newtown, Connecticut, in which 20-year-old Adam Lanza killed 26 people—20 first-grade children and six staff members—before killing himself. Lanza had earlier fatally shot his mother at their home before driving to the school, where he forced entry by shooting out a window near the locked front entrance. He was armed with a semi-automatic rifle and two handguns and killed the victims within about five minutes before shooting himself as police arrived. It remains the deadliest mass shooting at a K–12 school in U.S. history, and the fourth-deadliest mass shooting by a single perpetrator in the nation."
+    "The South Sudanese Civil War was a multi-sided civil war in South Sudan fought from 2013 to 2018 between government and opposition forces. The civil war caused rampant human rights abuses, including forced displacement, ethnic massacres, and killings of journalists by various parties. Since the war's end, South Sudan has been governed by a coalition formed by leaders of the former warring factions, Salva Kiir and Riek Machar. The country continues to recover from the war while experiencing ongoing and systemic ethnic violence."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2008,
-   "text": "Iraq War: Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.",
+   "year": 1981,
+   "text": "The Iraqi Shia Islamist group al-Dawa carried out one of the first modern suicide bombings, targeting the Iraqi embassy in Beirut, Lebanon, resulting in 61 deaths and at least 100 injuries.",
    "context": [
-    "The Iraq War, also referred to as the Second Gulf War, was a protracted armed conflict in Iraq from 2003 to 2011. It began in March 2003 with the invasion by a United States–led coalition, which resulted in the overthrow of the Ba'athist government of Saddam Hussein. During the US occupation of Iraq, the conflict persisted as an insurgency that arose against coalition forces and the newly established Iraqi government. US forces were officially withdrawn in 2011. In 2014, the US became re-engaged in Iraq, leading a new coalition under Combined Joint Task Force – Operation Inherent Resolve, as the conflict evolved into the ongoing Islamic State insurgency."
+    "Shia Islam is the second-largest branch of Islam. It is rooted in the belief that the Islamic prophet Muhammad explicitly designated his cousin and son-in-law Ali ibn Abi Talib as his rightful political successor (caliph) and the divinely guided spiritual leader of the Muslim community (imam). Shia Muslims maintain that Ali's divine right to leadership was unjustly usurped at the meeting of Saqifa, where certain companions of Muhammad apparently acted against the Prophet's mandate to appoint Abu Bakr as caliph. While Sunni Muslims accept the rule of Abu Bakr, Umar, and Uthman, Shia Muslims honour what they perceive to be the Prophet's wishes, recognizing Ali alone as Muhammad's true and legitimate successor."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1999,
-   "text": "Torrential rains caused flash floods in the Venezuelan state of Vargas, resulting in tens of thousands of deaths, the destruction of thousands of homes, and the complete collapse of the state's infrastructure.",
+   "year": 1970,
+   "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
    "context": [
-    "The Vargas tragedy was a natural disaster that occurred in Vargas State, Venezuela, on 15 December 1999, when torrential rains caused flash floods and debris flows that killed tens of thousands of people, destroyed thousands of homes, and led to the complete collapse of the state's infrastructure. According to relief workers, the neighborhood of Los Corales was buried under 3 meters (9.8 ft) of mud and a high percentage of homes were simply swept into the ocean. Entire towns including Cerro Grande and Carmen de Uria completely disappeared. As much as 10% of the population of Vargas died during the event. A deadlier natural disaster would not occur until the 2003 Bam earthquake. According to Guinness World Records, it is the deadliest mudslide ever recorded."
+    "Venera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1998,
-   "text": "Kosovo War: Yugoslav forces ambushed a group of Kosovo Liberation Army militants attempting to smuggle weapons into Yugoslavia from Albania.",
+   "year": 1961,
+   "text": "Former Nazi leader Adolf Eichmann was sentenced to death after being found guilty on fifteen criminal charges, including war crimes and crimes against humanity.",
    "context": [
-    "The Kosovo War was an armed conflict in Kosovo that lasted from 28 February 1998 until 11 June 1999. It was fought between the forces of the Federal Republic of Yugoslavia (FRY), which controlled Kosovo before the war, and the Kosovo Albanian separatist militia known as the Kosovo Liberation Army (KLA). The conflict ended when the North Atlantic Treaty Organization (NATO) intervened by beginning air strikes in March 1999, which resulted in Yugoslav forces withdrawing from Kosovo."
+    "Otto Adolf Eichmann was a German-Austrian official of the Nazi Party, an officer of the Schutzstaffel (SS), a convicted war criminal, and one of the major organizers of the Holocaust. He participated in the January 1942 Wannsee Conference, at which the implementation of the genocidal Final Solution to the Jewish Question was planned. Following this, he was tasked by SS-Obergruppenführer Reinhard Heydrich with facilitating and managing the logistics involved in the mass deportation of millions of Jews to Nazi ghettos and Nazi extermination camps across German-occupied Europe. He was captured and detained by the Allies in 1945, but he escaped and eventually settled in Argentina. In May 1960, he was tracked down and abducted by Israel's Mossad intelligence agency and put on trial before a special tribunal of the Jerusalem District Court. The highly publicised Eichmann trial resulted in his conviction in Jerusalem, following which he was executed by hanging in 1962."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1992,
-   "text": "War in Abkhazia: A helicopter carrying evacuees was shot down during the siege of Tkvarcheli, resulting in at least 52 deaths and catalysing more concerted Russian military intervention on behalf of Abkhazia.",
+   "year": 1945,
+   "text": "The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
    "context": [
-    "The War in Abkhazia was fought between Georgian government and paramilitary forces, and a coalition of Abkhaz separatist forces and North Caucasian militants between 1992 and 1993. Ethnic Georgians who lived in Abkhazia fought largely on the side of Georgian government forces. Ethnic Armenians, who formed the Bagramyan Battalion and Russians within Abkhazia's population largely supported the Abkhazians and many fought on their side. The separatists received support from thousands of North Caucasian and Cossack militants and from the Russian military forces stationed in and near Abkhazia. Ukrainian volunteers fought on the Georgian side. The conflict coincided with the civil war within Georgia proper, where supporters of the ousted president Zviad Gamsakhurdia clashed with the post-coup government led by Eduard Shevardnadze."
+    "The Supreme Commander for the Allied Powers, or SCAP, was the title held by General Douglas MacArthur during the United States–led Allied occupation of Japan following World War II. It issued SCAP Directives to the Japanese government, aiming to suppress its \"militaristic nationalism\". The position was created at the start of the occupation of Japan on August 14, 1945. It was originally styled the Supreme Commander of the Allied Powers."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1972,
-   "text": "Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+   "year": 1943,
+   "text": "World War II: Australian and American forces (pictured) began the Battle of Arawe against Japanese forces on New Britain as a diversion before a larger landing at Cape Gloucester.",
    "context": [
-    "Extravehicular activity (EVA) is any activity performed by an astronaut in outer space outside of a spacecraft. This includes spacewalks, lunar or planetary surface exploration, and stand-up EVAs (SEVAs) where astronauts stand through an open hatch without fully leaving the spacecraft. EVAs have been conducted by the Soviet Union/Russia, the United States, and China, with astronauts from Canada, Japan, the United Arab Emirates, and the European Space Agency also participating in EVAs conducted by those nations. Since there is no atmosphere in space, the astronaut is completely dependent on the space suit for environmental support."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, and Japan were occupied, and German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1960,
-   "text": "Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in cricket history.",
+   "year": 1939,
+   "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
    "context": [
-    "Ian Meckiff is an Australian former cricketer who represented Australia in 18 Test matches between 1957 and 1963. A left-arm fast bowler, he is best known for two matters that were unrelated to his skill as a player: he was the batsman run out by Joe Solomon in 1960, causing the first Tied Test in cricket history; and in December 1963, his career was sensationally ended when he was called for throwing in the First Test against South Africa by Australian umpire Col Egar. During the late 1950s and early 1960s, there had been a media frenzy about the perceived prevalence of illegal bowling actions in world cricket. The controversy and speculation that dogged Meckiff in the years preceding his final match caused sections of the cricket community to believe that he had been made a scapegoat by the Australian cricket authorities to prove their intent to stamp out throwing."
+    "Epic films are films which have large scale, sweeping scope, and spectacle. The term is slightly ambiguous, sometimes designating a film genre and at other times simply big-budget films. Like epics in the classical literary sense, an epic film is often focused on a heroic character. An epic's ambitious nature helps to set it apart from other genres such as the period piece or adventure film."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1948,
-   "text": "American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+   "year": 1906,
+   "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
    "context": [
-    "Thomas Toliver Goldsmith Jr. was an American television pioneer, the co-inventor of the cathode-ray tube amusement device, and a professor of physics at Furman University."
+    "The Great Northern, Piccadilly and Brompton Railway (GNP&BR), also known as the Piccadilly tube, was a railway company established in 1902 that constructed a deep-level underground \"tube\" railway in London, England. The GNP&BR was formed through a merger of two older companies, the Brompton and Piccadilly Circus Railway (B&PCR) and the Great Northern and Strand Railway (GN&SR). It also incorporated part of a tube route planned by a third company, the District Railway (DR). The combined company was a subsidiary of the Underground Electric Railways Company of London (UERL)."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1925,
-   "text": "Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
+   "year": 1871,
+   "text": "Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
    "context": [
-    "Wozzeck is the first opera by Austrian composer Alban Berg, created between 1914 and 1922 and premiered on 14 December 1925 at the Berlin State Opera. Based on Georg Büchner's play Woyzeck (1836), it depicts a soldier's tragic slide into madness and murder amid militarism and social oppression."
+    "Eliza Luella \"Ella\" Stewart Udall was an American telegraphist and entrepreneur. Recruited by Brigham Young in 1870 and stationed at the Deseret Telegraph Company office in Pipe Spring in 1871, Udall was the first telegraph operator in Arizona Territory."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1918,
-   "text": "Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
-   "context": [
-    "Giacomo Antonio Domenico Michele Secondo Maria Puccini was an Italian composer known primarily for his operas. Widely regarded as the greatest and most successful proponent of Italian opera after Verdi, he was descended from a long line of composers, stemming from the late Baroque era. Though his early work was firmly rooted in traditional late-nineteenth-century Romantic Italian opera, it later developed in the realistic verismo style, of which he became one of the leading exponents."
-   ]
-  },
-  {
-   "ref": "wikipedia#11",
-   "year": 1913,
-   "text": "Haruna (pictured), the fourth and last Japanese battlecruiser of the Kongō class, was launched and went on to serve in both world wars.",
-   "context": [
-    "Haruna  was a warship of the Imperial Japanese Navy during World War I and World War II. Designed by the British naval engineer George Thurston, she was the fourth and last battlecruiser of the Kongō class, amongst the most heavily armed ships of their type in any navy when built. Laid down in 1912 at the Kawasaki Shipyards in Kobe, Haruna was formally commissioned in 1915 on the same day as her sister ship, Kirishima."
-   ]
-  },
-  {
-   "ref": "wikipedia#12",
-   "year": 1911,
-   "text": "Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
-   "context": [
-    "Roald Engelbregt Gravning Amundsen was a Norwegian explorer of polar regions. He was a key figure of the period known as the Heroic Age of Antarctic Exploration."
-   ]
-  },
-  {
-   "ref": "wikipedia#13",
-   "year": 1863,
-   "text": "American Civil War: The Battle of Bean's Station, the final battle of the Knoxville campaign, was fought in Grainger County, Tennessee.",
+   "year": 1864,
+   "text": "American Civil War: Union troops defeated the Army of Tennessee, one of the largest Confederate forces, at the Battle of Nashville.",
    "context": [
     "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
    ]
   },
   {
-   "ref": "wikipedia#14",
-   "year": 1836,
-   "text": "The Toledo War, a mostly bloodless territorial dispute between Ohio and the Michigan Territory, was unofficially ended with a resolution passed by the controversial \"Frostbitten Convention\".",
+   "ref": "wikipedia#11",
+   "year": 1796,
+   "text": "War of the First Coalition: The French navy launched an expedition to Ireland to assist the Society of United Irishmen in a rebellion against the British.",
    "context": [
-    "The Toledo War (1835–1836), also known as the Michigan–Ohio War or Ohio–Michigan War, was a boundary dispute between the state of Ohio and the adjoining Michigan Territory over the Toledo Strip. Control of the Maumee River's mouth was seen by both parties as a valuable economic asset, due to the inland shipping opportunities that it offered and the good farmland to the west."
+    "The War of the First Coalition was a set of wars between a coalition of several European powers and France fought from 1792 to 1797. The coalition was only loosely allied and fought without much coordination; each power wanted to annex a different part of France should they defeat the French, something that never occurred."
+   ]
+  },
+  {
+   "ref": "wikipedia#12",
+   "year": 1791,
+   "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+   "context": [
+    "Thirty-three amendments to the Constitution of the United States have been proposed by the United States Congress and sent to the states for ratification since the Constitution was put into operation on March 4, 1789. Twenty-seven of those, having been ratified by the requisite number of states, are now part of the Constitution."
+   ]
+  },
+  {
+   "ref": "wikipedia#13",
+   "year": 1778,
+   "text": "American Revolutionary War: At the Battle of St. Lucia, the Royal Navy prevented French Navy ships from reaching their garrison on Saint Lucia in the West Indies.",
+   "context": [
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+   ]
+  },
+  {
+   "ref": "wikipedia#14",
+   "year": 1025,
+   "text": "Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
+   "context": [
+    "Constantine VIII was de jure Byzantine emperor from 962 until his death. He was the younger son of Emperor Romanos II and Empress Theophano. He was nominal co-emperor from 962, successively with his father; his stepfather, Nikephoros II Phokas; his uncle, John I Tzimiskes; and his brother, Basil II. Basil's death in 1025 left Constantine as the sole emperor. He occupied the throne for 66 years in total, making him de jure the longest-reigning amongst all Roman emperors since Augustus."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1814,
-   "text": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana.",
+   "year": 687,
+   "text": "Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
    "context": [
-    "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815."
+    "Pope Sergius I was the bishop of Rome from 15 December 687 to his death on 8 September 701, and is revered as a saint by the Roman Catholic Church. He was elected at a time when two rivals, Paschal and Theodore, were locked in a dispute about which of them should become pope. His papacy was dominated by his response to the Quinisext Council, the canons of which he steadfastly refused to accept. Thereupon Emperor Justinian II ordered Sergius's arrest, but the Roman people and the Italian militia of the exarch of Ravenna refused to allow the exarch to bring Sergius to Constantinople."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1650,
-   "text": "English domestic servant Anne Greene survived being hanged for infanticide.",
+   "year": 533,
+   "text": "Byzantines led by Belisarius defeated the Vandal King Gelimer at the Battle of Tricamarum, completing the \"Reconquest of North Africa\" under Byzantine Emperor Justinian I.",
    "context": [
-    "Anne Greene was an English domestic servant who was accused of committing infanticide in 1650. She is known for surviving her attempted execution by hanging, being revived by physicians from the University of Oxford."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 835,
-   "text": "In the Sweet Dew incident, Emperor Wenzong of the Tang dynasty conspired to kill the powerful eunuchs of the Tang court, but the plot was foiled.",
-   "context": [
-    "The Sweet Dew incident or Ganlu incident was a failed coup on 14 December 835 by Emperor Wenzong of the Chinese Tang dynasty to seize power from the eunuchs. The emperor planned to kill the eunuchs with the aid of the chancellor Li Xun and the general Zheng Zhu. The eunuchs learned of the plot and solidified their control with a counter-coup; Li, Zheng, many of their followers, and other officials were killed."
+    "Flavius Belisarius was a military commander of the Byzantine Empire under Emperor Justinian I. Belisarius was instrumental in the reconquest of much of the Mediterranean territory belonging to the former Western Roman Empire, which had been lost less than a century prior. He is considered one of the greatest military commanders of Byzantium and in history generally."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Vesting cliff (תקופת הבשלה ראשונית)",
+  "A seat at the table (מקום ליד השולחן)",
+  "Pyrrhic victory (ניצחון פירוס)",
   "Headwinds (רוחות נגד)",
   "Keep the lights on (לשמור על האורות דלוקים)",
   "Lipstick on a pig (ליפסטיק על חזיר)",
@@ -254,10 +249,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Betting the farm (להמר על הכל)",
   "Working Capital (הון חוזר)",
   "Pull-Forward Demand (הקדמת ביקוש)",
-  "Low-Hanging Fruit (פרי בשל בהישג יד)",
-  "Economic moat (חפיר כלכלי)",
-  "First-mover advantage (יתרון הנע הראשון)",
-  "Boil the frog (לבשל את הצפרדע)"
+  "Low-Hanging Fruit (פרי בשל בהישג יד)"
  ]
 }
 </input>

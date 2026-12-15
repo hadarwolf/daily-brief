@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -144,70 +144,81 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Is there a serious cost-benefit study of recent sports gambling?",
+     "published": "2026-12-15T01:37:56+00:00",
+     "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today. The post Is there a serious cost-benefit study of recent sports gambling? appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Incentives matter",
+     "published": "2026-12-14T19:25:57+00:00",
+     "summary": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money. Last year […] The post Incentives matter appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Monday assorted links",
      "published": "2026-12-14T16:27:49+00:00",
      "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job […] The post Monday assorted li"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "How AI can revolutionize historical research",
      "published": "2026-12-14T08:26:09+00:00",
      "summary": "Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance […] The post How AI can revolutionize h"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "There is a teen mental health recovery in the UK as well",
      "published": "2026-12-14T05:25:13+00:00",
      "summary": "So we’d be primed to ignore the recent review in the British Journal of Clinical Psychology of studies tracking some 80,000 young people in 15 countries. The study asks how much of the (undoubted) rise in young people’s anxiety and depression is down to social media use. It puts a number on it: 1 per […] The post There is a teen mental health recovery in the UK as well appeared first on Marginal R",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Dealing with robots and existential risk (from the comments)",
      "published": "2026-12-13T19:51:51+00:00",
      "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g. […] The post Dealing with robots and existential risk (from the comments) appeared first on Marginal R",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Sunday assorted links",
      "published": "2026-12-13T16:56:34+00:00",
      "summary": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite liked that show, and surely it is on the verge of becoming more […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Questions that are increasingly asked",
      "published": "2026-12-13T13:09:34+00:00",
      "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen […] The post Questions that are increasingly asked appeared f",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "full_text_file": "essays/marginal_revolution_7.txt"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "What I’ve been reading",
      "published": "2026-12-13T06:08:53+00:00",
-     "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […] The post What I’ve been reading appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_6.txt"
+     "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […] The post What I’ve been reading appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Glumlot is really pretty good",
      "published": "2026-12-12T22:36:43+00:00",
      "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Saturday assorted links",
      "published": "2026-12-12T16:10:00+00:00",
      "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy, […] The post Saturday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "The internal OpenAI model has studied economics",
      "published": "2026-12-12T08:11:14+00:00",
      "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading […] The post The internal OpenAI model has"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Are multi-agent systems excessively bureaucratic?",
      "published": "2026-12-12T06:05:23+00:00",
      "summary": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions. Today, we’re sharing real examples of these governance challenges draw"
@@ -344,6 +355,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "AI Models Are Now Proving Decades-Old Math Conjectures Faster Than Anyone Can Announce Them",
   "Tyler Cowen's Six Kinds of 'AI Disempowerment' — and Why Most Aren't Obviously Bad",
   "The Vindication of Ernst Mach: How Quantum Mechanics Settled a Century-Old Feud",
   "Catching a Secret AI Training Run: Watch the Power Grid, Not the Heat",
@@ -372,8 +384,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "Twenty years of precision cosmology hint that dark energy isn't constant after all",
   "Grain Didn't Build States — Horses, Boats and Conquest Did, a Historian Argues",
   "A New Answer to Why Anything Exists At All",
-  "Why Regimes Fear People Who Can Imagine a Different Life",
-  "A Mathematician's Log of What AI Actually Changes About Doing Math"
+  "Why Regimes Fear People Who Can Imagine a Different Life"
  ]
 }
 </input>
