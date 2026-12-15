@@ -494,153 +494,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
+     "published": "2026-12-15T22:28:00+00:00",
+     "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+     "published": "2026-12-15T22:00:03+00:00",
+     "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "Swansea City stronger after Matos exit - Gorringe",
      "published": "2026-12-15T21:57:54+00:00",
      "summary": "Swansea City stronger after Matos departure says Gorringe"
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#3",
      "title": "Prince William criticises football finance regulations",
      "published": "2026-12-15T20:35:36+00:00",
      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs."
     },
     {
-     "ref": "bbc_football#2",
-     "title": "What now as Dundee search for eighth manager in eight years?",
-     "published": "2026-12-15T17:39:54+00:00",
-     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
-    },
-    {
-     "ref": "bbc_football#3",
-     "title": "What now as Dundee search for eighth manager in eight years?",
-     "published": "2026-12-15T17:39:54+00:00",
-     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
-    },
-    {
      "ref": "bbc_football#4",
+     "title": "What now as Dundee search for eighth manager in eight years?",
+     "published": "2026-12-15T17:39:54+00:00",
+     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
+    },
+    {
+     "ref": "bbc_football#5",
+     "title": "What now as Dundee search for eighth manager in eight years?",
+     "published": "2026-12-15T17:39:54+00:00",
+     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
+    },
+    {
+     "ref": "bbc_football#6",
      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
      "published": "2026-12-15T16:58:53+00:00",
      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#7",
      "title": "QPR boss wants VAR in Championship for specific scenarios",
      "published": "2026-12-15T16:34:30+00:00",
      "summary": "QPR boss Julien Stephan says he would like video assistant referees used in Championship games for \"specific situations\"."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#8",
      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
      "published": "2026-12-15T14:48:37+00:00",
      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?"
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#9",
      "title": "The clubs that have never been relegated from Premier League",
      "published": "2026-12-15T14:04:06+00:00",
      "summary": "BBC Sport's Ask Me Anything team looks at which clubs have never been relegated from the Premier League."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#10",
      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
      "published": "2026-12-15T12:55:52+00:00",
      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
     },
     {
-     "ref": "bbc_football#9",
-     "title": "Cushing leading candidate to become Arsenal head coach",
-     "published": "2026-12-15T12:29:24+00:00",
-     "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach."
-    },
-    {
-     "ref": "bbc_football#10",
-     "title": "Cushing leading candidate to become Arsenal head coach",
-     "published": "2026-12-15T12:29:24+00:00",
-     "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach."
-    },
-    {
      "ref": "bbc_football#11",
+     "title": "Cushing leading candidate to become Arsenal head coach",
+     "published": "2026-12-15T12:29:24+00:00",
+     "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach."
+    },
+    {
+     "ref": "bbc_football#12",
+     "title": "Cushing leading candidate to become Arsenal head coach",
+     "published": "2026-12-15T12:29:24+00:00",
+     "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach."
+    },
+    {
+     "ref": "bbc_football#13",
      "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
      "published": "2026-12-15T12:08:58+00:00",
      "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#14",
      "title": "Watch highlights of Pressley's final game as Dundee boss",
      "published": "2026-12-15T11:09:31+00:00",
      "summary": "Watch highlights from Kilmarnock's 3-1 win over Dundee on Saturday, in what turned out to be Steven Pressley's final game in charge of the Dens Park club."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#15",
      "title": "Iraola wants month off for players to maximise performance",
      "published": "2026-12-15T10:46:04+00:00",
      "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#16",
      "title": "'Different voice required' as Pressley resigns as Dundee boss",
      "published": "2026-12-15T10:14:09+00:00",
      "summary": "Steven Pressley resigns as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\"."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#17",
      "title": "Which Premier League players are close to yellow-card suspensions?",
      "published": "2026-12-15T09:19:45+00:00",
      "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#18",
      "title": "The Irishman thriving in Norway after leaving Liverpool",
      "published": "2026-12-15T07:51:12+00:00",
      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#19",
      "title": "Celtic-linked Chiakha could make January move - gossip",
      "published": "2026-12-15T07:29:45+00:00",
      "summary": "Celtic target Amin Chiakha could leave Rosenborg in January, while Odin Thiago Holm is returning to Parkhead after an underwhelming loan spell."
     },
     {
-     "ref": "bbc_football#18",
-     "title": "'A lot of confusion' - why isn't Earps starting for London City?",
-     "published": "2026-12-15T07:16:16+00:00",
-     "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?"
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "'A lot of confusion' - why isn't Earps starting for London City?",
-     "published": "2026-12-15T07:16:16+00:00",
-     "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?"
-    },
-    {
      "ref": "bbc_football#20",
+     "title": "'A lot of confusion' - why isn't Earps starting for London City?",
+     "published": "2026-12-15T07:16:16+00:00",
+     "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?"
+    },
+    {
+     "ref": "bbc_football#21",
+     "title": "'A lot of confusion' - why isn't Earps starting for London City?",
+     "published": "2026-12-15T07:16:16+00:00",
+     "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?"
+    },
+    {
+     "ref": "bbc_football#22",
      "title": "The weird and wonderful phenomenon of 'positionless' players",
      "published": "2026-12-15T07:03:21+00:00",
      "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#23",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-15T06:34:04+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#24",
      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
      "published": "2026-12-14T23:43:46+00:00",
      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-     "published": "2026-12-14T23:25:21+00:00",
-     "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Hull's winning streak is longest in Premier League - and sums up its unpredictability",
-     "published": "2026-12-14T23:10:23+00:00",
-     "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?"
     }
    ]
   },
@@ -662,9 +662,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#2",
-     "title": "Lionel Messi’s Inter Miami teammate voted MLS’ most underrated player, as European interest reportedly grows - World Soccer Talk",
+     "title": "Lionel Messi, Inter Miami have ‘most underrated’ player in MLS as Yannick Bright draws interest - World Soccer Talk",
      "published": "2026-12-15T21:40:51+00:00",
-     "summary": "Lionel Messi’s Inter Miami teammate voted MLS’ most underrated player, as European interest reportedly grows World Soccer Talk"
+     "summary": "Lionel Messi, Inter Miami have ‘most underrated’ player in MLS as Yannick Bright draws interest World Soccer Talk"
     },
     {
      "ref": "gnews_inter_miami#3",

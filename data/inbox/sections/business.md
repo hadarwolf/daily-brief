@@ -18,111 +18,111 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Absci CEO on Latest Hair-Loss Drug Trial and Road Ahead",
+     "published": "2026-12-15T22:27:28+00:00",
+     "summary": "Absci CEO Sean McClain says the company’s hair-loss drug, ABS-201, targets the prolactin receptor, a pathway distinct from the one targeted by established treatments such as Rogaine and Propecia. He said the treatment may reactivate dormant follicles, reverse hair-follicle miniaturization and produce new hairs, including thicker growth over time. He speaks with Romaine Bostick on \"The Close.\" (Sou"
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap",
+     "published": "2026-12-15T22:06:31+00:00",
+     "summary": "Asian stocks were poised to decline after data pointing to persistent US inflation reinforced expectations for further interest-rate increases by the Federal Reserve."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Lula Seeks Deeper Ties With Xi in Critical Minerals, AI at G20",
+     "published": "2026-12-15T21:48:45+00:00",
+     "summary": "Brazilian President Luiz Inacio Lula da Silva said his country is looking to deepen cooperation with China in critical minerals and artificial intelligence during talks with Chinese leader Xi Jinping."
+    },
+    {
+     "ref": "bloomberg_markets#3",
      "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
      "published": "2026-12-15T21:32:22+00:00",
      "summary": "Foreign holdings of US Treasuries rebounded in October to the highest level since June, led by gains in the stockpiles of France and Japan."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#4",
+     "title": "Bond Traders Bet Big on December Rally Slashing 10-Year Yields",
+     "published": "2026-12-15T21:30:18+00:00",
+     "summary": "Traders are ramping up bets that a year-end bond rally will take yields on 10-year Treasuries to levels last seen this summer, before they shot up above 5% on mounting inflation fears."
+    },
+    {
+     "ref": "bloomberg_markets#5",
      "title": "The Big Switcheroo in Markets This Year",
      "published": "2026-12-15T21:22:03+00:00",
      "summary": "Will 2026 be remembered as the height of the AI financing cycle?"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#6",
      "title": "Millennium to Establish New Team in Physical Energy Trading Push",
      "published": "2026-12-15T21:11:46+00:00",
      "summary": "Izzy Englander’s Millennium Management plans to expand in the world of physical energy trading, joining rivals in making a push beyond derivatives into lucrative, volatile and relatively less liquid corners of global markets."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#7",
      "title": "How An Energy Squeeze Led The US To Overhaul Building",
      "published": "2026-12-15T21:04:43+00:00",
      "summary": "The US’s energy squeeze helped deliver the Bipartisan American Affordability and Jobs Act, but it’s divided the climate movement. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#8",
      "title": "Radiant World Executive Admits Fabricating Emails From Glencore",
      "published": "2026-12-15T20:48:26+00:00",
      "summary": "An executive at Radiant World has described how the company fabricated emails from its trading partners and created duplicate sets of trade documents, in a witness statement that shines new light on the inner workings of what has been alleged to be massive fraud by the commodity trading house."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#9",
      "title": "US Pens Trade Deal With Vietnam at G20",
      "published": "2026-12-15T20:33:58+00:00",
      "summary": "Brendan Murray, Bloomberg News trade tsar, said that a potential trade deal between the US and Vietnam introduces a market opening in the country with the widest trade imbalance with the United States with Vietnam set to slash tariffs on American goods. Murray also discussed the optics of a new Trump Tower being approved to go up in Hanoi only days before this deal was announced, saying that that "
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#10",
      "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting",
      "published": "2026-12-15T20:20:46+00:00",
      "summary": "Goldman Sachs Group Inc. was sued by a Michigan pension fund opposed to the bank’s plan to allow individual shareholders to automatically vote in accordance with the board’s recommendations."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#11",
      "title": "BP CEO: Hard To Envision a World With Less Volatility",
      "published": "2026-12-15T20:11:03+00:00",
      "summary": "BP CEO Meg O’Neill sat down with Bloomberg’s Romaine Bostick fresh off the company’s Strategy Day to outline the oil company’s plan to deliver more shareholder value. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#12",
      "title": "US Bank Regulators ‘Grappling’ With Evolving Threats as AI Booms",
      "published": "2026-12-15T20:07:06+00:00",
      "summary": "Top US regulators are working to ensure banks are resilient to potential cyber attacks, with the head of the Federal Deposit Insurance Corp. saying the transition to a more secure post-quantum system needs to “speed up dramatically.”"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#13",
      "title": "Absci Plunges After Hair-Loss Drug Made with AI Disappoints",
      "published": "2026-12-15T19:52:58+00:00",
      "summary": "Absci shares tumbled after its experimental treatment for hair loss showed mixed results in an early, small trial, leaving investors mostly unimpressed about its progress toward a new cure for baldness. Norah Mulinda has more. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
-     "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
-     "published": "2026-12-15T19:45:09+00:00",
-     "summary": "Stocks find relief from Oracle’s cloud boom, but Nvidia’s wild swings keep AI jitters alive. Goldman’s Alex Blostein discusses private credit’s next test, LUXUS CEO Dana Auslander takes us inside the Birkin Fund returning nearly 24%, Ares’ Julie Solomon highlights real estate opportunities, and Just Capital’s Martin Whittaker breaks down the data on AI-driven job cuts. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-     "published": "2026-12-15T19:31:05+00:00",
-     "summary": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance."
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Soldier Says Maduro Ouster Trades Were Bets on His Own Life",
-     "published": "2026-12-15T18:01:16+00:00",
-     "summary": "An Army special forces soldier on trial for using classified information to bet on the ouster of Nicolás Maduro said others were already making “morbid” wagers through prediction markets on military conflicts, so he decided to bet on his own life."
-    },
-    {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
      "published": "2026-12-15T16:45:08+00:00",
      "summary": "US natural gas futures ended lower after midday forecasts shifted to show warmer weather across the East. Milder winter weather indicates lower demand for the furnace fuel as consumers dial back their heating needs."
     },
     {
-     "ref": "bloomberg_markets#14",
-     "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
-     "published": "2026-12-15T16:18:47+00:00",
-     "summary": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle."
-    },
-    {
      "ref": "bloomberg_markets#15",
-     "title": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
-     "published": "2026-12-15T14:14:25+00:00",
-     "summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate, though a London judge also rebuked senior executives at the Baltic Exchange over their handling of a gauge they knew to be out of touch with market reality in the aftermath of the Iran war."
-    },
-    {
-     "ref": "bloomberg_markets#16",
      "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
      "published": "2026-12-15T12:43:59+00:00",
      "summary": "US equities slid on Tuesday, as worries over sticky inflation outweighed strong results from software and cloud-computing giant Oracle Corp."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#16",
      "title": "One Rock Weighs Potential Bid for Gerresheimer",
      "published": "2026-12-15T12:12:43+00:00",
      "summary": "One Rock Capital Partners and CD&R are weighing a possible takeover of German specialty packaging maker Gerresheimer AG, people with knowledge of the matter said."
+    },
+    {
+     "ref": "bloomberg_markets#17",
+     "title": "Gold Rises as Oil Retreats and Traders Weigh Rate-Hike Outlook",
+     "published": "2026-12-15T00:01:40+00:00",
+     "summary": "Gold advanced as traders weighed a retreat in oil prices against persistent US inflation and concerns over more interest-rate hikes, while a selloff in equities and cryptocurrencies revealed fragile risk appetite."
     },
     {
      "ref": "bloomberg_markets#18",
@@ -144,54 +144,48 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Border patrol agent charged with murder over Minneapolis shooting",
+     "published": "2026-12-15T22:34:46+00:00",
+     "summary": "State charges follow the killing of Alex Pretti during the immigration enforcement ‘surge’ earlier this year"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "UN readies caretaker secretary-general after election deadlock",
      "published": "2026-12-15T21:00:50+00:00",
      "summary": "Global organisation could have a stopgap leader for the first time since the 1960s"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
      "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
      "published": "2026-12-15T19:45:11+00:00",
      "summary": "Justice department argues that 250ft-high project is a ‘military and national security emergency’"
     },
     {
-     "ref": "ft_home#2",
-     "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
-     "published": "2026-12-15T18:39:10+00:00",
-     "summary": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal"
+     "ref": "ft_home#3",
+     "title": "If the AI boom is going to unravel, now would be a good time",
+     "published": "2026-12-15T18:05:11+00:00",
+     "summary": "Given the trillions of dollars yet to be spent, an early reckoning is the lesser evil"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#4",
      "title": "G20: Trump holds press conference",
      "published": "2026-12-15T13:19:15+00:00",
      "summary": "US president signals readiness to impose ‘some regulation’ on artificial intelligence industry in remarks at G20 summit"
     },
     {
-     "ref": "ft_home#4",
+     "ref": "ft_home#5",
      "title": "Whoever masters AI phobia will succeed Trump",
      "published": "2026-12-15T12:03:27+00:00",
      "summary": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology"
     },
     {
-     "ref": "ft_home#5",
+     "ref": "ft_home#6",
      "title": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era",
      "published": "2026-12-15T11:00:07+00:00",
      "summary": "Leading benchmark of US lenders slides 22% since August peak as concerns grow that rising borrowing costs will cool economy"
     },
     {
-     "ref": "ft_home#6",
-     "title": "State Street explores deals for UBS businesses",
-     "published": "2026-12-15T05:00:18+00:00",
-     "summary": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules"
-    },
-    {
      "ref": "ft_home#7",
-     "title": "Partners Group blames State Street for fund reporting error",
-     "published": "2026-12-15T05:00:17+00:00",
-     "summary": "Swiss buyout group suffered share price fall on the back of investor withdrawals"
-    },
-    {
-     "ref": "ft_home#8",
      "title": "Dubai investment group failures leave thousands chasing their savings",
      "published": "2026-12-15T05:00:09+00:00",
      "summary": "Halted payouts from firms that promised extraordinary returns undermine emirate’s emergence as a wealth hub"
@@ -359,153 +353,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Opinion | Time to Grab Putin’s Assets",
+     "published": "2026-12-15T22:39:00+00:00",
+     "summary": "Trump officials yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
+     "published": "2026-12-15T22:35:00+00:00",
+     "summary": "Plus, Trump is considering Bill Pulte for U.N. ambassador, and the secret to cheaper business-class flights."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "The WSJ Dollar Index Rises 0.03% to 100.33",
+     "published": "2026-12-15T22:21:00+00:00",
+     "summary": "The WSJ Dollar Index rose, up for two consecutive trading days."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Basic Materials Roundup: Market Talk",
+     "published": "2026-12-15T22:05:00+00:00",
+     "summary": "Find insight on gold futures, Endeavour Mining, copper prices and more in the latest Market Talks covering Basic Materials."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Health Care Roundup: Market Talk",
+     "published": "2026-12-15T22:03:00+00:00",
+     "summary": "Find insight on AstraZeneca, Novartis and more in the latest Market Talks covering Health Care."
+    },
+    {
+     "ref": "wsj_markets#5",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-15T22:02:00+00:00",
      "summary": "Find insight on Pinnacle Investment Management, bitcoin and more in the latest Market Talks covering Financial Services."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#6",
      "title": "Tech, Media & Telecom Roundup: Market Talk",
      "published": "2026-12-15T22:02:00+00:00",
      "summary": "Find insight on Oracle, Cloudflare, Nokia and more in the latest Market Talks covering Technology, Media and Telecom."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#7",
      "title": "Auto & Transport Roundup: Market Talk",
      "published": "2026-12-15T22:02:00+00:00",
      "summary": "Find insight on MDA Space, Stellantis and more in the latest Market Talks covering Auto and Transport."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#8",
      "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
      "published": "2026-12-15T21:47:00+00:00",
      "summary": "Stocks settled lower as investors closed the year out with anxiety around artificial-intelligence and inflation."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#9",
      "title": "Oil Futures Extend Decline on Oversupply Expectations",
      "published": "2026-12-15T21:30:00+00:00",
      "summary": "Oil futures settled lower as the market continued to expect global oversupply in 2027 and assigned a low probability to Middle East escalation."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#10",
      "title": "U.S. Natural Gas Futures Extend Pullback",
      "published": "2026-12-15T21:29:00+00:00",
      "summary": "U.S. natural gas futures extended losses to three sessions as forecasts pointed to milder weather toward the end of the month."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#11",
      "title": "Dow Drifts Into Red Amid Inflation Fears",
      "published": "2026-12-15T21:27:00+00:00",
      "summary": "Plus, Oracle’s surge fails to lift tech stocks."
     },
     {
-     "ref": "wsj_markets#7",
-     "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
-     "published": "2026-12-15T21:09:00+00:00",
-     "summary": "Treasury yields declined after little reaction to mixed wholesale price data."
-    },
-    {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#12",
      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
      "published": "2026-12-15T19:25:00+00:00",
      "summary": "Cryptocurrencies fell as investors rotated out of risk assets while the dollar reached a fresh 21-month high on safe-haven demand and firming bets of more interest-rate hikes by the Federal Reserve."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#13",
      "title": "U.S. Stocks Fall Despite Oracle Rally",
      "published": "2026-12-15T19:22:00+00:00",
      "summary": "U.S. stocks fell as a strong report card from Oracle failed to deliver a miracle for the broader market."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#14",
      "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
      "published": "2026-12-15T19:06:00+00:00",
      "summary": "Gold futures snapped a three-session losing streak as yields and the dollar eased following U.S. producer price inflation data."
     },
     {
-     "ref": "wsj_markets#11",
-     "title": "Basic Materials Roundup: Market Talk",
-     "published": "2026-12-15T17:27:00+00:00",
-     "summary": "Find insight on Endeavour Mining, copper prices and more in the latest Market Talks covering Basic Materials."
-    },
-    {
-     "ref": "wsj_markets#12",
-     "title": "BOJ Looks Unlikely to Intervene to Support Yen",
-     "published": "2026-12-15T17:06:00+00:00",
-     "summary": "The Bank of Japan may find it difficult to justify a currency intervention even as the yen weakened against the dollar to its lowest level in more than four months, XM said. The dollar was mixed."
-    },
-    {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#15",
      "title": "The Wild Bets Feeding the Stock-Market Frenzy",
      "published": "2026-12-15T16:00:00+00:00",
      "summary": "Plus, remembering Warren Buffett, and a Ponzi schemer goes to prison"
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#16",
      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
      "published": "2026-12-15T14:13:00+00:00",
      "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#17",
      "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
      "published": "2026-12-15T13:04:00+00:00",
      "summary": "The London Metal Exchange—the world’s oldest and largest marketplace for industrial metals—has tightened trading restrictions in an effort to ease a historic supply squeeze and maintain orderly trading."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#18",
      "title": "LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
      "published": "2026-12-15T13:01:00+00:00",
      "summary": "NantX is the first Finra-approved venue built specifically to trade actual New York Stock Exchange and Nasdaq-listed shares on a blockchain within standard U.S. market rules."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#19",
      "title": "More Americans Are Raiding 401(k) Piggy Banks",
      "published": "2026-12-15T11:29:00+00:00",
      "summary": "Plus, Oracle brings glad tidings"
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#20",
      "title": "Risky Loans to Software Companies Are Getting Battered",
      "published": "2026-12-15T10:30:00+00:00",
      "summary": "Write-downs on IT company debt hit a six-year high as AI tools proliferate."
     },
     {
-     "ref": "wsj_markets#19",
-     "title": "Oracle Sits on an AI Knife-Edge",
-     "published": "2026-12-15T10:30:00+00:00",
-     "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago."
-    },
-    {
-     "ref": "wsj_markets#20",
-     "title": "Oracle Sits on an AI Knife-Edge",
-     "published": "2026-12-15T10:30:00+00:00",
-     "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago."
-    },
-    {
      "ref": "wsj_markets#21",
+     "title": "Oracle Sits on an AI Knife-Edge",
+     "published": "2026-12-15T10:30:00+00:00",
+     "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago."
+    },
+    {
+     "ref": "wsj_markets#22",
+     "title": "Oracle Sits on an AI Knife-Edge",
+     "published": "2026-12-15T10:30:00+00:00",
+     "summary": "The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago."
+    },
+    {
+     "ref": "wsj_markets#23",
      "title": "The Pros and Cons of Claiming Social Security Earlier",
      "published": "2026-12-15T10:30:00+00:00",
      "summary": "Many financial advisers have long recommended holding off on withdrawing benefits, but some are pointing to the advantages of earlier claims."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#24",
      "title": "Stock Market Today: Dow Drifts Into Red for Year; Oracle Shares Rally",
      "published": "2026-12-15T09:54:37+00:00",
      "summary": "Wholesale price pressures ease, but investors worry inflation's still too hot for the Fed's liking"
-    },
-    {
-     "ref": "wsj_markets#23",
-     "title": "European Indexes Follow U.S., Asia Lower",
-     "published": "2026-12-15T08:38:00+00:00",
-     "summary": "European indexes fell in early trading, following moves in the U.S. and Asia."
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
-     "published": "2026-12-15T05:53:00+00:00",
-     "summary": "Comments by Fed officials since last week’s meeting have reaffirmed prospects of further monetary-policy tightening."
     }
    ]
   }
@@ -534,16 +528,16 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 81.96,
+   "last": 81.9,
    "prev_close": 84.78,
-   "change_pct": -3.33,
+   "change_pct": -3.4,
    "as_of": "2026-12-15"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45142.3203,
+   "last": 44959.8906,
    "prev_close": 45696.6406,
-   "change_pct": -1.21,
+   "change_pct": -1.61,
    "as_of": "2026-12-15"
   }
  },

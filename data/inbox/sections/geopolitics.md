@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News",
-     "published": "2026-12-15T21:47:00+00:00",
-     "summary": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation AP News"
+     "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis - AP News",
+     "published": "2026-12-15T22:39:00+00:00",
+     "summary": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News",
+     "published": "2026-12-15T22:08:00+00:00",
+     "summary": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Grand jury refused to indict ex-FBI chief Comey for classified leak case, prosecutor says - AP News",
+     "published": "2026-12-15T22:05:00+00:00",
+     "summary": "Grand jury refused to indict ex-FBI chief Comey for classified leak case, prosecutor says AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance - AP News",
+     "published": "2026-12-15T21:55:00+00:00",
+     "summary": "G20 takeaways: AI anxiety, Putin’s virtual return, Trump-branded diplomacy, rekindled Xi bromance AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Federal panel moves to exempt Trump’s plan for Lincoln Memorial promenade from its authority - AP News",
+     "published": "2026-12-15T21:48:00+00:00",
+     "summary": "Federal panel moves to exempt Trump’s plan for Lincoln Memorial promenade from its authority AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit - AP News",
      "published": "2026-12-15T21:45:00+00:00",
      "summary": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#6",
+     "title": "Formerly detained families sue over alleged bottled water markup at Texas detention center - AP News",
+     "published": "2026-12-15T21:32:00+00:00",
+     "summary": "Formerly detained families sue over alleged bottled water markup at Texas detention center AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one? - AP News",
      "published": "2026-12-15T21:27:00+00:00",
      "summary": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one? AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#8",
      "title": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison - AP News",
      "published": "2026-12-15T21:20:00+00:00",
      "summary": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#9",
+     "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings - AP News",
+     "published": "2026-12-15T21:19:00+00:00",
+     "summary": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "Bill Gothard, influential evangelical teacher accused of sexual harassment, dies at 92 - AP News",
      "published": "2026-12-15T21:17:00+00:00",
      "summary": "Bill Gothard, influential evangelical teacher accused of sexual harassment, dies at 92 AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#11",
+     "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami - AP News",
+     "published": "2026-12-15T21:06:00+00:00",
+     "summary": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "Oscar shortlists feature ‘Digger,’ ‘Dune: Part Three,’ Taylor Swift and a lot of ‘The Odyssey’ - AP News",
      "published": "2026-12-15T21:01:00+00:00",
      "summary": "Oscar shortlists feature ‘Digger,’ ‘Dune: Part Three,’ Taylor Swift and a lot of ‘The Odyssey’ AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#13",
      "title": "House Speaker Johnson says he has no regrets as he prepares to pass the gavel - AP News",
      "published": "2026-12-15T20:58:00+00:00",
      "summary": "House Speaker Johnson says he has no regrets as he prepares to pass the gavel AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#14",
      "title": "Drone attack in southwestern Colombia injures at least 60 - AP News",
      "published": "2026-12-15T20:45:00+00:00",
      "summary": "Drone attack in southwestern Colombia injures at least 60 AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#15",
+     "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
+     "published": "2026-12-15T20:45:00+00:00",
+     "summary": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News"
+    },
+    {
+     "ref": "ap_world#16",
      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
      "published": "2026-12-15T20:33:00+00:00",
      "summary": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#17",
      "title": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare - AP News",
      "published": "2026-12-15T20:31:00+00:00",
      "summary": "Florida couple arrested after a raccoon fatally mauls a 4-month-old girl at their daycare AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#18",
+     "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there - AP News",
+     "published": "2026-12-15T20:30:21+00:00",
+     "summary": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there AP News"
+    },
+    {
+     "ref": "ap_world#19",
      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap - AP News",
      "published": "2026-12-15T20:14:00+00:00",
      "summary": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#20",
      "title": "Trump administration cites national security in asking an appeals court to lift blocks on arch - AP News",
      "published": "2026-12-15T20:13:00+00:00",
      "summary": "Trump administration cites national security in asking an appeals court to lift blocks on arch AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#21",
      "title": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s capture - AP News",
      "published": "2026-12-15T20:07:00+00:00",
      "summary": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro’s capture AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami - AP News",
-     "published": "2026-12-15T20:07:00+00:00",
-     "summary": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#22",
      "title": "Sherrone Moore's former assistant sues Michigan, saying ex-coach's abuse 'was not a secret' - AP News",
-     "published": "2026-12-15T19:49:00+00:00",
+     "published": "2026-12-15T20:02:00+00:00",
      "summary": "Sherrone Moore's former assistant sues Michigan, saying ex-coach's abuse 'was not a secret' AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#23",
      "title": "Colombia’s president expels Cuban diplomats as tensions between both countries escalate - AP News",
      "published": "2026-12-15T19:48:00+00:00",
      "summary": "Colombia’s president expels Cuban diplomats as tensions between both countries escalate AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#24",
      "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution - AP News",
      "published": "2026-12-15T19:46:00+00:00",
      "summary": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days - AP News",
-     "published": "2026-12-15T19:28:00+00:00",
-     "summary": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC - AP News",
-     "published": "2026-12-15T19:20:00+00:00",
-     "summary": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake DC - AP News",
-     "published": "2026-12-15T19:19:00+00:00",
-     "summary": "Child safety advocates hoped TikTok settlement money would help kids. Trump is using it to remake DC AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Benjamin Netanyahu - AP News",
-     "published": "2026-12-15T18:45:28+00:00",
-     "summary": "Benjamin Netanyahu AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide - AP News",
-     "published": "2026-12-15T18:38:00+00:00",
-     "summary": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "New York to install new fare gates to more subway stations after killing of Chinese chef - AP News",
-     "published": "2026-12-15T18:24:00+00:00",
-     "summary": "New York to install new fare gates to more subway stations after killing of Chinese chef AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-15T18:21:07+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected - AP News",
-     "published": "2026-12-15T18:09:00+00:00",
-     "summary": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected AP News"
     }
    ]
   },
@@ -330,18 +330,24 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "economist_intl#0",
+     "title": "The big mouths of Donald Trump and Vladimir Putin",
+     "published": "2026-12-15T21:49:10+00:00",
+     "summary": "From world leaders to weekly columnists, everyone does better with a word limit"
+    },
+    {
+     "ref": "economist_intl#1",
      "title": "Before we reveal our country of the year, we assess past winners",
      "published": "2026-12-15T21:20:07+00:00",
      "summary": "We sometimes hope a bit too much"
     },
     {
-     "ref": "economist_intl#1",
+     "ref": "economist_intl#2",
      "title": "The War Room newsletter: Songs of war",
      "published": "2026-12-14T17:02:45+00:00",
      "summary": "For those who have not experienced war, songs are a superb way to gain a sense of it, writes Alex Turner, our defence editor, who ranks our readers’ favourite wartime tracks"
     },
     {
-     "ref": "economist_intl#2",
+     "ref": "economist_intl#3",
      "title": "Space: the final frontier of war",
      "published": "2026-12-10T14:07:35+00:00",
      "summary": "Countries are taking up arms in the cosmos"
@@ -456,81 +462,81 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war - Reuters",
+     "published": "2026-12-15T22:25:36+00:00",
+     "summary": "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
+     "published": "2026-12-15T22:13:26+00:00",
+     "summary": "Iraq PM escalates crackdown on powerful Iran-backed militia Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
+     "published": "2026-12-15T21:52:27+00:00",
+     "summary": "World leaders chart own course, expose rifts with Trump at G20 Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "US Border Patrol agent charged with murder in Alex Pretti killing - Reuters",
      "published": "2026-12-15T21:35:43+00:00",
      "summary": "US Border Patrol agent charged with murder in Alex Pretti killing Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#4",
      "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation - Reuters",
      "published": "2026-12-15T21:04:11+00:00",
      "summary": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation Reuters"
     },
     {
-     "ref": "reuters_world#2",
-     "title": "EXCLUSIVE: Zelenskiy says he is ready to step aside if Russia stops the war - Reuters",
-     "published": "2026-12-15T20:37:39+00:00",
-     "summary": "EXCLUSIVE: Zelenskiy says he is ready to step aside if Russia stops the war Reuters"
-    },
-    {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "EXCLUSIVE: Russia had no successful offensives on Ukraine's front in 2026, Zelenskiy says - Reuters",
      "published": "2026-12-15T20:36:10+00:00",
      "summary": "EXCLUSIVE: Russia had no successful offensives on Ukraine's front in 2026, Zelenskiy says Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says - Reuters",
      "published": "2026-12-15T20:14:51+00:00",
      "summary": "Separatist militants kill 10 civilians, soldier in Pakistan days after Barrick mine attack, army says Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange - Reuters",
      "published": "2026-12-15T19:58:41+00:00",
      "summary": "Ukraine and Russia swap 500 POWs each in first day of major exchange Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#8",
      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says - Reuters",
      "published": "2026-12-15T19:36:40+00:00",
      "summary": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "US fires air traffic controllers for time card fraud - Reuters",
      "published": "2026-12-15T19:35:50+00:00",
      "summary": "US fires air traffic controllers for time card fraud Reuters"
     },
     {
-     "ref": "reuters_world#8",
-     "title": "World leaders chart independent course at Trump's G20 summit - Reuters",
-     "published": "2026-12-15T19:32:09+00:00",
-     "summary": "World leaders chart independent course at Trump's G20 summit Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
      "published": "2026-12-15T19:19:22+00:00",
      "summary": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
      "published": "2026-12-15T19:05:28+00:00",
      "summary": "Bodies of four miners found from at least 50 trapped in Indian coal mine Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Germany's Merz urges Russia to engage in comprehensive Ukraine peace talks - Reuters",
      "published": "2026-12-15T19:02:45+00:00",
      "summary": "Germany's Merz urges Russia to engage in comprehensive Ukraine peace talks Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
-     "title": "Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades - Reuters",
-     "published": "2026-12-15T18:59:18+00:00",
-     "summary": "Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades Reuters"
     },
     {
      "ref": "reuters_world#13",
@@ -552,57 +558,57 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#16",
+     "title": "Uganda arrests former military chief turned opposition leader for subversion - Reuters",
+     "published": "2026-12-15T17:49:34+00:00",
+     "summary": "Uganda arrests former military chief turned opposition leader for subversion Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
      "title": "Europe faces cocaine 'tsunami' even as seizures hit record levels, report says - Reuters",
      "published": "2026-12-15T17:42:18+00:00",
      "summary": "Europe faces cocaine 'tsunami' even as seizures hit record levels, report says Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
      "published": "2026-12-15T17:41:20+00:00",
      "summary": "Trump says Turkey qualifies for F-35 jets after S-400 pledge Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks - Reuters",
      "published": "2026-12-15T17:22:11+00:00",
      "summary": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips - Reuters",
      "published": "2026-12-15T17:19:25+00:00",
      "summary": "Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Brazil, Canada push ahead with bilateral trade deal talks - Reuters",
      "published": "2026-12-15T17:05:43+00:00",
      "summary": "Brazil, Canada push ahead with bilateral trade deal talks Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports - Reuters",
      "published": "2026-12-15T17:04:07+00:00",
      "summary": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
      "published": "2026-12-15T16:47:25+00:00",
      "summary": "Drone hits tanker near Iraq's Basra oil port, officials say Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Canada's Carney says he won't make 'bad deal' with US - Reuters",
      "published": "2026-12-15T16:39:44+00:00",
      "summary": "Canada's Carney says he won't make 'bad deal' with US Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters",
-     "published": "2026-12-15T16:26:51+00:00",
-     "summary": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning Reuters"
     }
    ]
   }

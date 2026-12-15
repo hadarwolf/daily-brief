@@ -225,12 +225,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "What I’ve been reading",
      "published": "2026-12-13T06:08:53+00:00",
      "summary": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is best known for her fiction, but this is a sign her career may […] The post What I’ve been reading appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "Glumlot is really pretty good",
-     "published": "2026-12-12T22:36:43+00:00",
-     "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION ."
     }
    ]
   },

@@ -260,45 +260,51 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "OpenPilot 1.0",
-     "published": "2026-12-15T19:14:36+00:00",
-     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 338 # Comments: 109"
+     "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+     "published": "2026-12-15T20:48:44+00:00",
+     "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 152 # Comments: 44"
     },
     {
      "ref": "hn_frontpage#1",
+     "title": "OpenPilot 1.0",
+     "published": "2026-12-15T19:14:36+00:00",
+     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 408 # Comments: 146"
+    },
+    {
+     "ref": "hn_frontpage#2",
      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
      "published": "2026-12-15T18:02:09+00:00",
      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case"
     },
     {
-     "ref": "hn_frontpage#2",
+     "ref": "hn_frontpage#3",
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "published": "2026-12-15T16:03:32+00:00",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1417 # Comments: 684"
-    },
-    {
-     "ref": "hn_frontpage#3",
-     "title": "ZRuby: A Ruby Implementation in Zig",
-     "published": "2026-12-15T15:31:05+00:00",
-     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 161 # Comments: 28"
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1514 # Comments: 733"
     },
     {
      "ref": "hn_frontpage#4",
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "published": "2026-12-15T15:31:05+00:00",
+     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 173 # Comments: 29"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Ask HN: How do I stop getting dumber",
      "published": "2026-12-15T15:26:14+00:00",
      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yco"
     },
     {
-     "ref": "hn_frontpage#5",
+     "ref": "hn_frontpage#6",
      "title": "Go Contributions in the LLM Era",
      "published": "2026-12-15T14:53:47+00:00",
-     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 246 # Comments: 68"
+     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 264 # Comments: 81"
     },
     {
-     "ref": "hn_frontpage#6",
+     "ref": "hn_frontpage#7",
      "title": "Principles of Loop Engineering",
      "published": "2026-12-15T11:35:41+00:00",
-     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 477 # Comments: 319"
+     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 486 # Comments: 323"
     }
    ]
   },
