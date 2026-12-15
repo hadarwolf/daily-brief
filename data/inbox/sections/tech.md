@@ -262,37 +262,43 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "OpenPilot 1.0",
      "published": "2026-12-15T19:14:36+00:00",
-     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 316 # Comments: 103"
+     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 338 # Comments: 109"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Researcher releases iOS zero-day after no response from Apple",
-     "published": "2026-12-15T16:03:32+00:00",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1382 # Comments: 663"
+     "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+     "published": "2026-12-15T18:02:09+00:00",
+     "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "ZRuby: A Ruby Implementation in Zig",
-     "published": "2026-12-15T15:31:05+00:00",
-     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 156 # Comments: 28"
+     "title": "Researcher releases iOS zero-day after no response from Apple",
+     "published": "2026-12-15T16:03:32+00:00",
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1417 # Comments: 684"
     },
     {
      "ref": "hn_frontpage#3",
+     "title": "ZRuby: A Ruby Implementation in Zig",
+     "published": "2026-12-15T15:31:05+00:00",
+     "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 161 # Comments: 28"
+    },
+    {
+     "ref": "hn_frontpage#4",
      "title": "Ask HN: How do I stop getting dumber",
      "published": "2026-12-15T15:26:14+00:00",
      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yco"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#5",
      "title": "Go Contributions in the LLM Era",
      "published": "2026-12-15T14:53:47+00:00",
-     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 239 # Comments: 65"
+     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 246 # Comments: 68"
     },
     {
-     "ref": "hn_frontpage#5",
+     "ref": "hn_frontpage#6",
      "title": "Principles of Loop Engineering",
      "published": "2026-12-15T11:35:41+00:00",
-     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 474 # Comments: 317"
+     "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 477 # Comments: 319"
     }
    ]
   },
@@ -434,63 +440,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
+     "title": "Gemini’s computer use is now free on Mac",
+     "published": "2026-12-15T21:45:14+00:00",
+     "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]"
+    },
+    {
+     "ref": "the_verge#1",
      "title": "The New York Times reaches AI licensing deal with Google",
      "published": "2026-12-15T21:09:49+00:00",
      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]"
     },
     {
-     "ref": "the_verge#1",
+     "ref": "the_verge#2",
      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
      "published": "2026-12-15T20:30:00+00:00",
      "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]"
     },
     {
-     "ref": "the_verge#2",
+     "ref": "the_verge#3",
      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
      "published": "2026-12-15T19:33:05+00:00",
      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]"
     },
     {
-     "ref": "the_verge#3",
+     "ref": "the_verge#4",
      "title": "Bluesky gets an edit button",
      "published": "2026-12-15T19:15:36+00:00",
      "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]"
     },
     {
-     "ref": "the_verge#4",
+     "ref": "the_verge#5",
      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
      "published": "2026-12-15T19:04:36+00:00",
      "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]"
     },
     {
-     "ref": "the_verge#5",
+     "ref": "the_verge#6",
      "title": "Of course the Avengers sat down with Kai Cenat",
      "published": "2026-12-15T19:00:00+00:00",
      "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]"
     },
     {
-     "ref": "the_verge#6",
+     "ref": "the_verge#7",
      "title": "AI is getting smarter — and better at hiding what it’s up to",
      "published": "2026-12-15T19:00:00+00:00",
      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]"
     },
     {
-     "ref": "the_verge#7",
+     "ref": "the_verge#8",
      "title": "Muse AI now has a Windows app",
      "published": "2026-12-15T18:46:25+00:00",
      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]"
     },
     {
-     "ref": "the_verge#8",
+     "ref": "the_verge#9",
      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
      "published": "2026-12-15T18:12:17+00:00",
      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-     "published": "2026-12-15T17:36:09+00:00",
-     "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refurbished edition […]"
     }
    ]
   }

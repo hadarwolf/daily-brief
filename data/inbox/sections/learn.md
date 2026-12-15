@@ -24,142 +24,185 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2019,
-   "text": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+   "year": 2014,
+   "text": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
    "context": [
-    "Protests occurred after the Citizenship Amendment Act (CAA) was enacted by the Government of India on 12 December 2019. The move sparked widespread national and overseas ongoing protests against the act and its associated proposals of the National Register of Citizens (NRC). The protests first began in Assam and spread swiftly to other states such as Delhi, Meghalaya, Arunachal Pradesh, and Tripura on 4 December 2019. Protests broke out rapidly across the country, although the concerns of the protesters in various regions varied."
+    "The Lindt Café siege was a terrorist hostage-taking that occurred on 15–16 December 2014 when a lone gunman, Man Haron Monis, held ten customers and eight employees of a Lindt Chocolate Café hostage in the APA Building in Martin Place, Sydney, Australia."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2013,
-   "text": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
+   "year": 2012,
+   "text": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
    "context": [
-    "The South Sudanese Civil War was a multi-sided civil war in South Sudan fought from 2013 to 2018 between government and opposition forces. The civil war caused rampant human rights abuses, including forced displacement, ethnic massacres, and killings of journalists by various parties. Since the war's end, South Sudan has been governed by a coalition formed by leaders of the former warring factions, Salva Kiir and Riek Machar. The country continues to recover from the war while experiencing ongoing and systemic ethnic violence."
+    "The 2012 Delhi gang rape and murder, commonly known as the Nirbhaya case, involved the gang rape and murder of a 22-year-old woman, Jyoti Singh, in a moving bus on 16 December 2012 in Munirka, a neighbourhood in Delhi, India. The assault took place when Jyoti, a physical therapy intern, was beaten, gang raped, and tortured in a private bus in which she was travelling with her friend, Avnindra Pratap Pandey. There were six other men in the bus, including the driver, all of whom raped the woman and beat her friend. She was rushed to Safdarjung Hospital in Delhi for treatment and, as the public outrage mounted, the government had her transferred to Mount Elizabeth Hospital in Singapore eleven days after the assault, where she died from her injuries two days later. The incident generated widespread national and international coverage and was widely condemned, both in India and abroad. Subsequently, public protests against the Government of Delhi and the Government of India for failing to provide adequate security for women took place in New Delhi, where thousands of protesters clashed with security forces. Similar protests took place in major cities throughout the country. Since Indian law does not allow the press to publish a rape victim's name, the victim was widely known as Nirbhaya, meaning \"fearless\", and her struggle and death became a symbol of women's resistance to rape around the world."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1981,
-   "text": "The Iraqi Shia Islamist group al-Dawa carried out one of the first modern suicide bombings, targeting the Iraqi embassy in Beirut, Lebanon, resulting in 61 deaths and at least 100 injuries.",
+   "year": 2011,
+   "text": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
    "context": [
-    "Shia Islam is the second-largest branch of Islam. It is rooted in the belief that the Islamic prophet Muhammad explicitly designated his cousin and son-in-law Ali ibn Abi Talib as his rightful political successor (caliph) and the divinely guided spiritual leader of the Muslim community (imam). Shia Muslims maintain that Ali's divine right to leadership was unjustly usurped at the meeting of Saqifa, where certain companions of Muhammad apparently acted against the Prophet's mandate to appoint Abu Bakr as caliph. While Sunni Muslims accept the rule of Abu Bakr, Umar, and Uthman, Shia Muslims honour what they perceive to be the Prophet's wishes, recognizing Ali alone as Muhammad's true and legitimate successor."
+    "The Zhanaozen massacre took place in Kazakhstan's western Mangystau Region over the weekend of 16–17 December 2011. At least 14 protesters were killed by police in the oil town of Zhanaozen as they clashed with police on the country's Independence Day, with unrest spreading to other towns in the oil-rich oblys, or region. According to Amnesty International, the massacre was a stark illustration of the country's poor human rights record under President Nursultan Nazarbayev."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1970,
-   "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+   "year": 1997,
+   "text": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
    "context": [
-    "Venera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth."
+    "The United Kingdom was afflicted with an outbreak of bovine spongiform encephalopathy, and its human equivalent variant Creutzfeldt–Jakob disease (vCJD), in the 1980s and 1990s. Over four million head of cattle were slaughtered in an effort to contain the outbreak, and 178 people died after contracting vCJD through eating infected beef. A political and public health crisis resulted, and British beef was banned from export to numerous countries around the world, with some bans remaining in place until as late as 2019."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1961,
-   "text": "Former Nazi leader Adolf Eichmann was sentenced to death after being found guilty on fifteen criminal charges, including war crimes and crimes against humanity.",
+   "year": 1997,
+   "text": "\"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
    "context": [
-    "Otto Adolf Eichmann was a German-Austrian official of the Nazi Party, an officer of the Schutzstaffel (SS), a convicted war criminal, and one of the major organizers of the Holocaust. He participated in the January 1942 Wannsee Conference, at which the implementation of the genocidal Final Solution to the Jewish Question was planned. Following this, he was tasked by SS-Obergruppenführer Reinhard Heydrich with facilitating and managing the logistics involved in the mass deportation of millions of Jews to Nazi ghettos and Nazi extermination camps across German-occupied Europe. He was captured and detained by the Allies in 1945, but he escaped and eventually settled in Argentina. In May 1960, he was tracked down and abducted by Israel's Mossad intelligence agency and put on trial before a special tribunal of the Jerusalem District Court. The highly publicised Eichmann trial resulted in his conviction in Jerusalem, following which he was executed by hanging in 1962."
+    "\"Dennō Senshi Porygon\" is the 38th episode of the Pokémon anime's first season. During its sole broadcast in Japan on December 16, 1997, multiple scenes with flashing lights induced photosensitive epileptic seizures in children across the country. Over 600 people, mostly children, were taken to hospitals; many others experienced milder symptoms that did not necessitate hospitalization. Furthermore, it is estimated that the total number of children who were affected in some way, even if they were not taken to the hospital, reached several thousand. The incident is referred to in Japan as the \"Pokémon Shock\" ."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1945,
-   "text": "The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
+   "year": 1938,
+   "text": "Adolf Hitler instituted the Cross of Honour of the German Mother, an order of merit for German mothers with at least four children.",
    "context": [
-    "The Supreme Commander for the Allied Powers, or SCAP, was the title held by General Douglas MacArthur during the United States–led Allied occupation of Japan following World War II. It issued SCAP Directives to the Japanese government, aiming to suppress its \"militaristic nationalism\". The position was created at the start of the occupation of Japan on August 14, 1945. It was originally styled the Supreme Commander of the Allied Powers."
+    "Adolf Hitler was an Austrian-born German politician who was dictator of Germany in the Nazi era from 1933 until his suicide in 1945. He rose to power as the leader of the Nazi Party, becoming the chancellor of Germany in 1933 and then taking the title of Führer und Reichskanzler in 1934. Germany's invasion of Poland on 1 September 1939 under his leadership marked the outbreak of World War II. Throughout the ensuing conflict, Hitler was closely involved in the direction of German military operations and was central to the perpetration of the genocide of about six million Jews in the Holocaust as well as the deaths of millions of other victims."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1943,
-   "text": "World War II: Australian and American forces (pictured) began the Battle of Arawe against Japanese forces on New Britain as a diversion before a larger landing at Cape Gloucester.",
+   "year": 1930,
+   "text": "German-American gangster Herman Lamm killed himself during a botched robbery attempt in Clinton, Indiana, to avoid being captured by police.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, and Japan were occupied, and German and Japanese leaders were tried for war crimes."
+    "Herman Karl Lamm, known as Baron Lamm, was a German-American bank robber. A former Prussian Army soldier who emigrated to the United States, Lamm believed a heist required all the planning of a military operation. He pioneered the concepts of \"casing\" a bank and developing escape routes before conducting the robbery. Using a meticulous planning system called \"The Lamm Technique\", he conducted dozens of successful bank robberies from the end of World War I."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1939,
-   "text": "The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+   "year": 1922,
+   "text": "Gabriel Narutowicz (pictured), the first president of Poland, was assassinated only five days after having taken office.",
    "context": [
-    "Epic films are films which have large scale, sweeping scope, and spectacle. The term is slightly ambiguous, sometimes designating a film genre and at other times simply big-budget films. Like epics in the classical literary sense, an epic film is often focused on a heroic character. An epic's ambitious nature helps to set it apart from other genres such as the period piece or adventure film."
+    "Gabriel Józef Narutowicz was a Polish engineer and politician who served as the first president of Poland from 11 December 1922 until his assassination five days after assuming office. He previously served as the minister of public works from 1920 to 1922 and briefly as the minister of foreign affairs in 1922. A non-partisan and an engineer by profession, Narutowicz was the first elected head of state following Poland's regained sovereignty from partitioning powers."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1906,
-   "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
+   "year": 1920,
+   "text": "A magnitude-7.9 earthquake struck Haiyuan County, China, killing more than 250,000 people.",
    "context": [
-    "The Great Northern, Piccadilly and Brompton Railway (GNP&BR), also known as the Piccadilly tube, was a railway company established in 1902 that constructed a deep-level underground \"tube\" railway in London, England. The GNP&BR was formed through a merger of two older companies, the Brompton and Piccadilly Circus Railway (B&PCR) and the Great Northern and Strand Railway (GN&SR). It also incorporated part of a tube route planned by a third company, the District Railway (DR). The combined company was a subsidiary of the Underground Electric Railways Company of London (UERL)."
+    "The 1920 Haiyuan earthquake occurred in Haiyuan County, Ningxia Province, Republic of China at 19:05:53 (UTC+8) on 16 December 1920. It was also called the 1920 Gansu earthquake because Ningxia was a part of Gansu Province when the earthquake occurred. It caused destruction in the Lijunbu-Haiyuan-Ganyanchi area and was assigned the maximum intensity on the Mercalli intensity scale. Estimates of the death toll range from 258,707 to 273,407, making it one of the deadliest earthquakes in China and disasters in China by death toll."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1871,
-   "text": "Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
+   "year": 1918,
+   "text": "Vincas Mickevičius-Kapsukas declared the formation of the Lithuanian Soviet Socialist Republic, a puppet state created by Soviet Russia to justify the Lithuanian–Soviet War.",
    "context": [
-    "Eliza Luella \"Ella\" Stewart Udall was an American telegraphist and entrepreneur. Recruited by Brigham Young in 1870 and stationed at the Deseret Telegraph Company office in Pipe Spring in 1871, Udall was the first telegraph operator in Arizona Territory."
+    "Vincas Mickevičius, known under his pen name Kapsukas, was a Lithuanian communist political activist, publicist, and revolutionary."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1864,
-   "text": "American Civil War: Union troops defeated the Army of Tennessee, one of the largest Confederate forces, at the Battle of Nashville.",
+   "year": 1914,
+   "text": "First World War: The Imperial German Navy attacked ports in northern England, resulting in hundreds of civilian casualties.",
    "context": [
-    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
+    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1796,
-   "text": "War of the First Coalition: The French navy launched an expedition to Ireland to assist the Society of United Irishmen in a rebellion against the British.",
+   "year": 1901,
+   "text": "English writer Beatrix Potter (pictured) privately published 250 copies of The Tale of Peter Rabbit after several publishers' rejections.",
    "context": [
-    "The War of the First Coalition was a set of wars between a coalition of several European powers and France fought from 1792 to 1797. The coalition was only loosely allied and fought without much coordination; each power wanted to annex a different part of France should they defeat the French, something that never occurred."
+    "Helen Beatrix Heelis, usually known as Beatrix Potter, was an English writer, illustrator, natural scientist, and conservationist. She is best known for her children's books featuring animals, such as The Tale of Peter Rabbit, which was her first commercially published work in 1902. Her books, including The Tale of Jemima Puddle Duck and The Tale of Tom Kitten, have sold more than 250 million copies. An entrepreneur, Potter was a pioneer of character merchandising. In 1903, Peter Rabbit was the first fictional character to be made into a patented stuffed toy, making him the oldest licensed character."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1791,
-   "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+   "year": 1899,
+   "text": "Thousand Days' War: Columbian Liberal rebels repelled a Conservative government attack at the Battle of Peralonso.",
    "context": [
-    "Thirty-three amendments to the Constitution of the United States have been proposed by the United States Congress and sent to the states for ratification since the Constitution was put into operation on March 4, 1789. Twenty-seven of those, having been ratified by the requisite number of states, are now part of the Constitution."
+    "The Thousand Days' War was a civil war fought in Colombia from 17 October 1899 to 21 November 1902, at first between the Liberal Party and the government led by the National Party, and later – after the Conservative Party had ousted the National Party – between the liberals and the conservative government. Caused by the longstanding ideological tug-of-war of federalism versus centralism between the liberals, conservatives, and nationalists of Colombia following the implementation of the Constitution of 1886 and the political process known as the Regeneración, tensions ran high after the presidential election of 1898, and on 17 October 1899, official insurrection against the national government was announced by members of the Liberal Party in the Department of Santander. Hostilities did not begin until 11 November, when liberal factions attempted to take over the city of Bucaramanga, leading to active warfare. It would end three years later with the signing of the Treaty of Neerlandia and the Treaty of Wisconsin. The war resulted in a Conservative victory, and ensured the continued dominance of the Conservative Party in Colombian politics for another 28 years. Colombia's political structure as a unitary state has not been challenged since."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1778,
-   "text": "American Revolutionary War: At the Battle of St. Lucia, the Royal Navy prevented French Navy ships from reaching their garrison on Saint Lucia in the West Indies.",
+   "year": 1893,
+   "text": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
    "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+    "Antonín Leopold Dvořák was a Czech composer. He frequently employed rhythms and other aspects of the folk music of Moravia and his native Bohemia, following the Romantic era nationalist example of his predecessor Bedřich Smetana. Dvořák's style has been described as \"the fullest recreation of a national idiom with that of the symphonic tradition, absorbing folk influences and finding effective ways of using them\", and Dvořák has been described as \"arguably the most versatile... composer of his time\"."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1025,
-   "text": "Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
+   "year": 1850,
+   "text": "Settlers of the Canterbury Association aboard Randolph and Charlotte Jane arrived to establish a colony at Christchurch, New Zealand.",
    "context": [
-    "Constantine VIII was de jure Byzantine emperor from 962 until his death. He was the younger son of Emperor Romanos II and Empress Theophano. He was nominal co-emperor from 962, successively with his father; his stepfather, Nikephoros II Phokas; his uncle, John I Tzimiskes; and his brother, Basil II. Basil's death in 1025 left Constantine as the sole emperor. He occupied the throne for 66 years in total, making him de jure the longest-reigning amongst all Roman emperors since Augustus."
+    "The Canterbury Association was formed in 1848 in England by members of parliament, peers, and Anglican church leaders, to establish a colony in New Zealand. The settlement was to be called Canterbury, with its capital to be known as Christchurch. Organised emigration started in 1850 and the colony was established on the South Island. The First Four Ships took out approximately 750 settlers. The Association was not a financial success for the founding members and the organisation was wound up in 1855."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 687,
-   "text": "Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
+   "year": 1811,
+   "text": "The first two in a series of four severe earthquakes struck the Midwestern United States and made the Mississippi River appear to run backward.",
    "context": [
-    "Pope Sergius I was the bishop of Rome from 15 December 687 to his death on 8 September 701, and is revered as a saint by the Roman Catholic Church. He was elected at a time when two rivals, Paschal and Theodore, were locked in a dispute about which of them should become pope. His papacy was dominated by his response to the Quinisext Council, the canons of which he steadfastly refused to accept. Thereupon Emperor Justinian II ordered Sergius's arrest, but the Roman people and the Italian militia of the exarch of Ravenna refused to allow the exarch to bring Sergius to Constantinople."
+    "The 1811–1812 New Madrid earthquakes were a series of intense intraplate earthquakes beginning with an initial earthquake of moment magnitude 7.2–8.2 on December 16, 1811, followed by a moment magnitude 7.4 aftershock on the same day. Two additional earthquakes of similar magnitude followed in January and February 1812. They remain the most powerful earthquakes to hit the contiguous United States east of the Rocky Mountains in recorded history. The earthquakes, as well as the seismic zone of their occurrence, were named for the Mississippi River town of New Madrid, then part of the Louisiana Territory and now within the U.S. state of Missouri."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 533,
-   "text": "Byzantines led by Belisarius defeated the Vandal King Gelimer at the Battle of Tricamarum, completing the \"Reconquest of North Africa\" under Byzantine Emperor Justinian I.",
+   "year": 1761,
+   "text": "Seven Years' War: After a four-month siege, Russian forces captured Kolberg, the last major Prussian port on the Baltic Sea.",
    "context": [
-    "Flavius Belisarius was a military commander of the Byzantine Empire under Emperor Justinian I. Belisarius was instrumental in the reconquest of much of the Mediterranean territory belonging to the former Western Roman Empire, which had been lost less than a century prior. He is considered one of the greatest military commanders of Byzantium and in history generally."
+    "The Seven Years' War, 1756 to 1763, was a global conflict fought by numerous great powers, primarily in Europe, with significant subsidiary campaigns in North America and the Indian subcontinent. The primary warring states were Great Britain and Prussia fighting against France and Austria, with other countries joining these coalitions: Portugal, Spain, Sweden, and Russia, plus Saxony and many other minor states of the Holy Roman Empire. Related conflicts include the Third Silesian War, French and Indian War, Third Carnatic War, Anglo-Spanish War (1762–1763), and Spanish–Portuguese War."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1740,
+   "text": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
+   "context": [
+    "Frederick II was the monarch of Prussia from 1740 until his death in 1786. He was the last Hohenzollern monarch titled King in Prussia, declaring himself King of Prussia after annexing Royal Prussia from the Polish–Lithuanian Commonwealth in 1772. His most significant accomplishments include military successes in the Silesian wars, reorganisation of the Prussian Army, the First Partition of Poland, and patronage of the arts and the Enlightenment. Prussia greatly increased its territories and became a major military power in Europe under his rule. He became known as Frederick the Great and was nicknamed \"Old Fritz\"."
+   ]
+  },
+  {
+   "ref": "wikipedia#18",
+   "year": 1707,
+   "text": "The last recorded eruption of Japan's Mount Fuji released some 800 million m3 (28 billion cu ft) of volcanic ash.",
+   "context": [
+    "The Hōei eruption  of Mount Fuji started on December 16, 1707 and ended on February 24, 1708. It was the last confirmed eruption of Mount Fuji, with three unconfirmed eruptions reported from 1708 to 1854. The eruption took place during the reign of Emperor Higashiyama and the Shogun was Tokugawa Tsunayoshi. It is well known for the immense ash-fall it produced over eastern Japan and subsequent landslides and starvation across the country. Hokusai's One Hundred Views of Mount Fuji includes an image of the small crater at a secondary eruption site on the southwestern slope. The area where the eruption occurred is called Mount Hōei because it occurred in the fourth year of the Hōei era. Today, the crater of the main eruption can be visited from the Fujinomiya or Gotemba Trails on Mount Fuji."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1689,
+   "text": "The Parliament of England enacted the Bill of Rights, setting out basic civil rights and later influencing other documents such as the U.S. Bill of Rights and the Universal Declaration of Human Rights.",
+   "context": [
+    "The Parliament of England was the legislature of the Kingdom of England from the 13th century until 1707 when it was replaced by the Parliament of Great Britain as a result of the Treaty of Union 1707 which merged the parliament with the Parliament of Scotland. Parliament evolved from the great council of bishops and peers that advised the English monarch. Great councils were first called Parliaments during the reign of Henry III. By this time, the king required Parliament's consent to levy taxation."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 1653,
+   "text": "Oliver Cromwell became Lord Protector of the Commonwealth of England.",
+   "context": [
+    "Oliver Cromwell was an English statesman and soldier, widely regarded as one of the most important figures in British history. He came to prominence during the Wars of the Three Kingdoms, initially as a senior commander in the Parliamentarian army and later as a republican politician. A leading advocate of the execution of Charles I in January 1649, which led to the establishment of the Commonwealth of England, Cromwell ruled as Lord Protector from December 1653 until his death in September 1658."
+   ]
+  },
+  {
+   "ref": "wikipedia#21",
+   "year": 1598,
+   "text": "Led by Admiral Yi Sun-sin, the Korean navy were victorious at Battle of Noryang, ending the Japanese invasions of Korea.",
+   "context": [
+    "Yi Sun-sin was a Korean admiral and military general known for his victories against the Japanese navy during the Imjin War in the Joseon period. Yi's courtesy name was Yŏhae (여해), and he was posthumously honored with the title Lord of Loyal Valor."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Float (פלואט)",
+  "Walled garden (גן חומות)",
+  "Boiling the frog (לבשל את הצפרדע)",
   "Vesting cliff (תקופת הבשלה ראשונית)",
   "A seat at the table (מקום ליד השולחן)",
   "Pyrrhic victory (ניצחון פירוס)",
@@ -246,10 +289,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Dogfooding (אכילת מזון הכלבים של עצמך)",
   "Moral hazard (סיכון מוסרי)",
   "Melt-up (עלייה קדחתנית)",
-  "Betting the farm (להמר על הכל)",
-  "Working Capital (הון חוזר)",
-  "Pull-Forward Demand (הקדמת ביקוש)",
-  "Low-Hanging Fruit (פרי בשל בהישג יד)"
+  "Betting the farm (להמר על הכל)"
  ]
 }
 </input>

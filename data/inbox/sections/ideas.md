@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -371,6 +371,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "America's Liberal Consensus Was Never a Compliment — It Was a Warning",
   "AI Models Are Now Proving Decades-Old Math Conjectures Faster Than Anyone Can Announce Them",
   "Tyler Cowen's Six Kinds of 'AI Disempowerment' — and Why Most Aren't Obviously Bad",
   "The Vindication of Ernst Mach: How Quantum Mechanics Settled a Century-Old Feud",
@@ -399,8 +400,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "M.C. Escher Never Passed a Math Class. He Still Found Its Deepest Symmetries by Eye.",
   "Twenty years of precision cosmology hint that dark energy isn't constant after all",
   "Grain Didn't Build States — Horses, Boats and Conquest Did, a Historian Argues",
-  "A New Answer to Why Anything Exists At All",
-  "Why Regimes Fear People Who Can Imagine a Different Life"
+  "A New Answer to Why Anything Exists At All"
  ]
 }
 </input>

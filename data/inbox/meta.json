@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "prepared_at": "2026-12-15T21:45:12+00:00",
+ "date": "2026-12-16",
+ "prepared_at": "2026-12-15T22:06:01+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -26,19 +26,19 @@
    {
     "sport": "nba",
     "competition": "NBA",
-    "home": "Portland Trail Blazers",
-    "away": "Denver Nuggets",
-    "kickoff_utc": "2026-12-16T04:00:00.000Z"
+    "home": "Brooklyn Nets",
+    "away": "Dallas Mavericks",
+    "kickoff_utc": "2026-12-17T00:30:00.000Z"
    }
   ]
  },
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4201.23,
-   "prev_close": 4229.2998,
-   "change_pct": -0.66,
-   "as_of": "2026-12-15"
+   "last": 4229.2998,
+   "prev_close": 4149.3901,
+   "change_pct": 1.93,
+   "as_of": "2026-12-14"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -49,23 +49,23 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.389,
+   "last": 3.3889,
    "prev_close": 3.3216,
    "change_pct": 2.03,
    "as_of": "2026-12-15"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 81.81,
+   "last": 81.96,
    "prev_close": 84.78,
-   "change_pct": -3.5,
+   "change_pct": -3.33,
    "as_of": "2026-12-15"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45227.5391,
+   "last": 45142.3203,
    "prev_close": 45696.6406,
-   "change_pct": -1.03,
+   "change_pct": -1.21,
    "as_of": "2026-12-15"
   }
  },

@@ -54,7 +54,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#6",
-     "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting Plan",
+     "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting",
      "published": "2026-12-15T20:20:46+00:00",
      "summary": "Goldman Sachs Group Inc. was sued by a Michigan pension fund opposed to the bank’s plan to allow individual shareholders to automatically vote in accordance with the board’s recommendations."
     },
@@ -162,7 +162,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#3",
-     "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
+     "title": "G20: Trump holds press conference",
      "published": "2026-12-15T13:19:15+00:00",
      "summary": "US president signals readiness to impose ‘some regulation’ on artificial intelligence industry in remarks at G20 summit"
     },
@@ -204,152 +204,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "פחות מטרים, יותר ערבויות: כך צריך לפתוח מחדש הסכם פינוי־בינוי",
+     "published": "2026-12-15T21:38:42+00:00",
+     "summary": "ויתור על חלק משטח הדירה שהובטח לבעליה עשוי לשפר את כדאיותו הכלכלית של פרויקט פינוי־בינוי, אך לא בהכרח להוציא אותו לדרך ■ הסכמת בעלי הדירות לפשרה צריכה להיות מותנית בהתחייבות היזם לעמוד בלוחות זמנים לקבלת היתר בנייה וליווי בנקאי, ובעיגון מנגנון יציאה מההסכם במקרה של עיכוב נוסף"
+    },
+    {
+     "ref": "themarker#1",
      "title": "מניות הפיננסים והפארמה הובילו את הירידות בוול סטריט; אורקל זינקה ב-10%",
      "published": "2026-12-15T21:02:00+00:00",
      "summary": "מחיר הנפט ירד לכ-80 דולר לחבית ■ ברזיל, קנדה ומקסיקו מתכננות להיאבק בדומיננטיות של טראמפ ביבשת אמריקה ■ האבטלה בבריטניה עלתה ברבעון שהסתיים באוקטובר ■ נתונים מאכזבים מכיוון כלכלת סין: ההשקעות בנדל\"ן נפלו ביותר מ–20% בנובמבר"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "אבן קיסר מתרסקת ב-50% בעקבות דיווח שלפיו תגיש בקשה לפשיטת רגל בארה\"ב מחר",
      "published": "2026-12-15T19:27:10+00:00",
      "summary": "בנובמבר הזהירה אבן קיסר כי קיים ספק מהותי ביכולתה להמשיך לפעול כעסק חי ■ זאת לאחר שחבר מושבעים בקליפורניה קבע כי עליה לשלם כ–47 מיליון דולר לעובד שחלה במחלת הריאות סיליקוזיס ונזקק להשתלת שתי ריאות"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "מת עמנואל קוק, ממייסדי בית ההשקעות אי.בי.אי",
      "published": "2026-12-15T18:34:11+00:00",
      "summary": "קוק היה מראשוני אנשי שוק ההון בישראל, ושותף מרכזי בבנייתה ובהתפתחותה של תעשיית ניהול ההשקעות המקומית במשך למעלה משישה עשורים"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#4",
      "title": "הגול העצמי של אירלנד: מה קורה כשכלכלה שלמה תלויה בשלוש חברות ענק?",
      "published": "2026-12-15T18:01:20+00:00",
      "summary": "אירלנד היא אחת הכלכלות הצומחות ביותר באירופה, הודות למס החברות הנמוך שמשך אליה ענקיות אמריקאיות ■ הבעיה היא שהשגשוג לא מחלחל לאוכלוסייה"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "סכנת ליסטריה בשניצל, וגידול במכירות? מה דור אלון אמרה לשותף — ומה לבורסה",
      "published": "2026-12-15T17:52:57+00:00",
      "summary": "דור אלון קנתה את יצרנית ומשווקת המזון קפוא זן ב–90 מיליון שקל, אך קטעה את התשלום למייסד רמי שמש ■ החברה העלתה טענות לליקויים במפעל ונזק של עשרות מיליוני שקלים ■ כעת שמש תובע אותה ב–30 מיליון שקל ■ בינתיים בדו\"חות: התמונה ורודה — ולסכסוך אין זכר"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "הבורסה בת\"א תרכוש 37% ממס\"ב ב-150 מיליון שקל",
      "published": "2026-12-15T17:09:57+00:00",
      "summary": "הבורסה תרכוש את מניות לאומי ומזרחי במס\"ב (מרכז סליקה בנקאי) — גוף הסליקה המרכזי של הבנקים הנמצא כיום בבעלות הבנקים ■ העסקה משקפת למס\"ב שווי של 390 מיליון שקל"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "המדד ירד ב-0.2% בנובמבר; האינפלציה עלתה ל-1.4%; מחירי הדירות שבו לעלות",
      "published": "2026-12-15T16:30:00+00:00",
      "summary": "בהסתכלות על החודשים האחרונים, מדד מחירי הדירות עלה ב-0.2% — ואולם בהשוואה לתקופה המקבילה ב-2025 המדד ירד ב-0.7% ■ ירידות מחירים בולטות נרשמו בסעיפי פירות טריים וריהוט וציוד לבית ■ מדד מחירי תשומות הבנייה למגורים עלה ב-0.4% ■ בהחלטה הקרובה, בנק ישראל צפוי להשאיר את הריבית ברמתה הנוכחית"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "מתלבטים מה ללמוד? המקצוע שיפרח בעידן ה–AI ומשלם 19 אלף שקל למתחילים",
      "published": "2026-12-15T15:57:23+00:00",
      "summary": "הפורום הכלכלי העולמי צופה זינוק של 33% במשרות הסיעוד עד 2032 ■ בישראל, השכר הממוצע לאחים בבתי החולים עולה על 23 אלף שקל בחודש"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "אחרי גיוס של יותר מ-120 מיליון דולר: החברה של אחד ממייסדי מלאנוקס פנתה להקפאת הליכים",
      "published": "2026-12-15T15:35:25+00:00",
      "summary": "חברת השבבים צ'יין ריאקשן הגיעה לחדלות פירעון תזרימית לאחר שלא הצליחה להשלים סבב גיוס הון נוסף ■ החובות של החברה לעובדים, לספקים ולבנקים עומדים על כ-40 מיליון שקל"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#10",
      "title": "שנתיים אחרי אקזיט ב-300 מיליון דולר, פעילות אינוולב בישראל נסגרת ועוברת לארה\"ב",
      "published": "2026-12-15T14:35:08+00:00",
      "summary": "חברת אינוולב (Innovalve), שצמחה בבית החולים שיבא, פיתחה מערכת להחלפת מסתם בלב באמצעות צנתור ■ עשרות עובדים בישראל צפויים להיות מפוטרים, ואחרים עשויים לעבור לקיסריה ולארה\"ב"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "סכסוך שכר באוצר מאיים לשבש את התשלומים של משרדי הממשלה",
      "published": "2026-12-15T14:22:51+00:00",
      "summary": "800 עובדי אגף החשב הכללי דורשים תוספת שכר בעקבות רפורמה להטמעת בינה מלאכותית ובלוקצ'יין בעבודתם ■ בחלק ממשרדי הממשלה כבר הפסיקו החשבים לאשר הוצאות רכש ■ באוצר חוששים מפגיעה בניצול התקציב לקראת סוף השנה ובפרויקט הענן הממשלתי נימבוס"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "אחרי פרשת המודלים הבורחים: אירגיולר מגייסת לפי שווי שמזנק ל-1.5 מיליארד דולר",
      "published": "2026-12-15T14:00:00+00:00",
      "summary": "מעבדת בטיחות ה-AI הישראלית אירגיולר (Irregular) גייסה 200 מיליון דולר, חודשים ספורים לאחר שהייתה מעורבת בפרשת תקלות בדיקה של מודלי בינה מלאכותית ■ המנכ\"ל: \"הבעיות שהתמודדנו איתן ב-2024 הם מה שהתעשייה נתקלת בהם עכשיו\""
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "מנכ\"ל האפאג־לויד: \"צים תהיה תלויה בקטאר? פייק ניוז\"",
      "published": "2026-12-15T13:59:30+00:00",
      "summary": "רולף האבן יאנסן, מנכ\"ל האפאג־לויד, חושש שלחץ ציבורי והתנגדות מצד ועד העובדים יגרמו לסיכול העסקה: \"החברה תהיה עצמאית לחלוטין\" ■ לדבריו, \"העסקה אושרה על ידי 97% מבעלי המניות של צים, והמבנה של צים החדשה חוזק משמעותית\""
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "בלי תפקיד או שכר: אשת מנכ\"ל פפסיקו יושבת בישיבות ומעוררת תסיסה",
      "published": "2026-12-15T13:49:20+00:00",
      "summary": "מריה סולר החלה להצטרף לישיבות, התערבה במיתוג, באריזה ובפיתוח מתכונים חדשים, והמנהלים הבכירים של פפסיקו אינם מרוצים ■ הביקורת מגיעה גם על רקע ביצועים חלשים, וניסוי כושל להפיץ חטיפים ומשקאות באותה משאית, שנתפס כאמצעי לצימצום כוח אדם"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "תקציב ביטחון של 185 מיליארד יביא למשבר פיננסי וכלכלי",
      "published": "2026-12-15T13:37:30+00:00"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "כמעט כל קרנות ההשתלמות הפסידו בנובמבר: \"זה לא הזמן להוריד סיכון\"",
      "published": "2026-12-15T13:08:22+00:00",
      "summary": "נובמבר היה החודש האדום השני ברציפות בשווקים, בהובלת מניות השבבים ■ הראל, שהייתה בעלת חשיפה גבוהה לתחום תשתיות ה–AI הניבה את התשואה הנמוכה ביותר: המסלול הכללי שלה איבד 1.5% והמנייתי 4% ■ בראש הטבלה התמקמה מור, עם תשואה אפסית במסלול הכללי ותשואה שלילית של 1.9% במסלול המנייתי"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "בונה על קריירה פוליטית ממושכת? איזנקוט מקים סיעה בהסתדרות",
      "published": "2026-12-15T12:53:59+00:00",
      "summary": "מפלגת ישר מקימה פלטפורמה שתאפשר לה להתמודד בבחירות להסתדרות ■ בעבר בחנו את המהלך גם יש עתיד ותקווה חדשה — אך נסוגו"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "הפריצה ליוטפו הישראלית: פרטי לקוחות ברחבי העולם נחשפו ואפליקציית הדגל נעלמה",
      "published": "2026-12-15T12:42:38+00:00",
      "summary": "שורת רשתות קמעונאיות בעולם, ובהן ענקית הספרים האמריקאית בארנס אנד נובל, הודיעו ללקוחותיהן כי פרטיהם דלפו בעקבות פריצה ליוטפו ■ מיום שישי אפליקציית ביקורות המוצרים של החברה אינה זמינה להתקנות חדשות בחנות של שופיפיי"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "העתיקו מפלנטיר? פאראגון דיווחה על מכירות במדינות הידועות בשחיתות — וכעת טוענת שזו טעות",
      "published": "2026-12-15T12:29:19+00:00",
      "summary": "חברת הסייבר ההתקפי פאראגון, שהקימו עידן נוריק, אהוד שניאורסון ואהוד ברק, התגאתה כי היא מוכרת למדינות דמוקרטיות בלבד, אך החברה האם דיווחה על מכירות למדינות הידועות בשחיתות ■ פאראגון: \"נפלה טעות חמורה, נגיש תשקיף מתוקן\" ■ מסמכי המיזוג חושפים האטה בצמיחה וקשיים פיננסיים"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "מחטף כזה לא היה: חברה ממשלתית מינתה מנכ\"ל ביום השבעת הממשלה",
      "published": "2026-12-15T12:16:43+00:00",
      "summary": "דירקטוריון חברת קנט, מבטחת החקלאים, בחר בחמישי במנכ\"ל חדש חרף הוראות מפורשות לא לעשות זאת ולהפסיק את ההליך ■ דו\"ח ביקורת מצא באחרונה כי החברה \"נכבשה\" בידי לובי החקלאים ■ שר החקלאות הנכנס בחר היום למנכ\"לית את בתו של ראש מועצת הלול לשעבר ■ קנט: \"הטענות - חלק מניסיון לפרק אותנו\""
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "המלחמה באיראן סייעה לאנרגיות הירוקות. האם האפקט יחזיק מעמד גם אחרי שתסתיים?",
      "published": "2026-12-15T12:11:45+00:00",
      "summary": "המלחמה עם איראן האיצה את ההשקעות במכוניות חשמליות, פאנלים סולאריים וטכנולוגיות ירוקות נוספות בשל הזינוק במחירי הנפט ■ המלחמה צפויה להפחית את הביקוש העולמי לזהב השחור ב–2.6%, לפי תחזית סוכנות האנרגיה הבינלאומית"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "ח\"כ יצחק פינדרוס נבחר לעמוד בראשות ועדת הכספים של הכנסת",
      "published": "2026-12-15T11:47:25+00:00",
      "summary": "אמירותיו של פינדרוס בעבר עוררו ביקורת קשה ■ שרת האוצר איחלה לו הצלחה: \"אני מאמינה שעתיד הכלכלה הישראלית קשור לכך שכולם ייכנסו לכוח העבודה וייכנסו תחת אוהל הישראליות. אפעל לקידום המטרה הזאת עם שותפות הקואליציה\""
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "איזנקוט קיבל הזמנה לפורום הכלכלי העולמי בדאבוס",
      "published": "2026-12-15T11:38:55+00:00",
      "summary": "הכנס - שאליו מגיעים מנהיגים מכל רחבי העולם וכלכלנים בכירים - הוא הזדמנות עבור ראש הממשלה להציג את השינויים שממשלתו התחייבה להוביל"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "שרת התחבורה קרן טרנר: \"לא יהיו שיקולים זרים — הרמזורים היחידים שיהיו הם בכביש\"",
      "published": "2026-12-15T10:37:15+00:00",
      "summary": "שרת התחבורה החדשה בטקס הכניסה לתפקיד: \"אנשים ייבחרו לפי הניסיון, הכישורים והיכולות - לא כפרס על נאמנות פוליטית\" ■ טרנר גם הבטיחה לקדם \"מערכת תחבורה איכותית שמחברת את כל חלקי הארץ\", בניסיון לגשר על הפערים בין המרכז לפריפריה"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "בלי לגעת בעכבר: OpenAI משיקה שליטה מהירה במחשב באמצעות הקול",
-     "published": "2026-12-15T10:09:24+00:00",
-     "summary": "הכלי החדש, Skydive, הוא חלק משורה של פיתוחים של חברות ה-AI שמשנים את האופן שבו בני אדם מתקשרים עם מערכות הפעלה ויישומים ■ הוא יהיה זמין תחילה רק ב-MacOS"
     }
    ]
   },
@@ -359,75 +359,75 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Financial Services Roundup: Market Talk",
+     "published": "2026-12-15T22:02:00+00:00",
+     "summary": "Find insight on Pinnacle Investment Management, bitcoin and more in the latest Market Talks covering Financial Services."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "published": "2026-12-15T22:02:00+00:00",
+     "summary": "Find insight on Oracle, Cloudflare, Nokia and more in the latest Market Talks covering Technology, Media and Telecom."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Auto & Transport Roundup: Market Talk",
+     "published": "2026-12-15T22:02:00+00:00",
+     "summary": "Find insight on MDA Space, Stellantis and more in the latest Market Talks covering Auto and Transport."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+     "published": "2026-12-15T21:47:00+00:00",
+     "summary": "Stocks settled lower as investors closed the year out with anxiety around artificial-intelligence and inflation."
+    },
+    {
+     "ref": "wsj_markets#4",
      "title": "Oil Futures Extend Decline on Oversupply Expectations",
      "published": "2026-12-15T21:30:00+00:00",
      "summary": "Oil futures settled lower as the market continued to expect global oversupply in 2027 and assigned a low probability to Middle East escalation."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#5",
      "title": "U.S. Natural Gas Futures Extend Pullback",
      "published": "2026-12-15T21:29:00+00:00",
      "summary": "U.S. natural gas futures extended losses to three sessions as forecasts pointed to milder weather toward the end of the month."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#6",
      "title": "Dow Drifts Into Red Amid Inflation Fears",
      "published": "2026-12-15T21:27:00+00:00",
      "summary": "Plus, Oracle’s surge fails to lift tech stocks."
     },
     {
-     "ref": "wsj_markets#3",
-     "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
-     "published": "2026-12-15T21:24:00+00:00",
-     "summary": "Stocks settled lower as investors closed the year out with anxiety around artificial-intelligence and inflation."
-    },
-    {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#7",
      "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
      "published": "2026-12-15T21:09:00+00:00",
      "summary": "Treasury yields declined after little reaction to mixed wholesale price data."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#8",
      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
      "published": "2026-12-15T19:25:00+00:00",
      "summary": "Cryptocurrencies fell as investors rotated out of risk assets while the dollar reached a fresh 21-month high on safe-haven demand and firming bets of more interest-rate hikes by the Federal Reserve."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#9",
      "title": "U.S. Stocks Fall Despite Oracle Rally",
      "published": "2026-12-15T19:22:00+00:00",
      "summary": "U.S. stocks fell as a strong report card from Oracle failed to deliver a miracle for the broader market."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#10",
      "title": "Gold Futures Gain as Yields, U.S. Dollar Slip",
      "published": "2026-12-15T19:06:00+00:00",
      "summary": "Gold futures snapped a three-session losing streak as yields and the dollar eased following U.S. producer price inflation data."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#11",
      "title": "Basic Materials Roundup: Market Talk",
      "published": "2026-12-15T17:27:00+00:00",
      "summary": "Find insight on Endeavour Mining, copper prices and more in the latest Market Talks covering Basic Materials."
-    },
-    {
-     "ref": "wsj_markets#9",
-     "title": "Financial Services Roundup: Market Talk",
-     "published": "2026-12-15T17:26:00+00:00",
-     "summary": "Find insight on Banco Santander, Bank Indonesia, the Thai banking sector and more in the latest Market Talks covering Financial Services."
-    },
-    {
-     "ref": "wsj_markets#10",
-     "title": "Health Care Roundup: Market Talk",
-     "published": "2026-12-15T17:25:00+00:00",
-     "summary": "Find insight on AstraZeneca, Novartis, Sunway Healthcare and more in the latest Market Talks covering Health Care."
-    },
-    {
-     "ref": "wsj_markets#11",
-     "title": "Tech, Media & Telecom Roundup: Market Talk",
-     "published": "2026-12-15T17:23:00+00:00",
-     "summary": "Find insight on Oracle, Corus Entertainment, Anthropic and more in the latest Market Talks covering Technology, Media and Telecom."
     },
     {
      "ref": "wsj_markets#12",
@@ -513,10 +513,10 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4201.23,
-   "prev_close": 4229.2998,
-   "change_pct": -0.66,
-   "as_of": "2026-12-15"
+   "last": 4229.2998,
+   "prev_close": 4149.3901,
+   "change_pct": 1.93,
+   "as_of": "2026-12-14"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -527,27 +527,28 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.389,
+   "last": 3.3889,
    "prev_close": 3.3216,
    "change_pct": 2.03,
    "as_of": "2026-12-15"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 81.81,
+   "last": 81.96,
    "prev_close": 84.78,
-   "change_pct": -3.5,
+   "change_pct": -3.33,
    "as_of": "2026-12-15"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45227.5391,
+   "last": 45142.3203,
    "prev_close": 45696.6406,
-   "change_pct": -1.03,
+   "change_pct": -1.21,
    "as_of": "2026-12-15"
   }
  },
  "recent_weekly_concepts": [
+  "Network effects: why bigger can mean better",
   "Price elasticity of demand",
   "Price Elasticity of Demand",
   "Concept of the day: Monetary-policy transmission",
@@ -576,8 +577,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   "Network effects: why some products get unstoppable once they're big enough",
   "Tuck-in acquisitions: buying a small company to get a capability, not a revenue stream",
   "Network Effects: Why Some Products Get More Valuable As More People Use Them",
-  "The agency problem: when the people running the company aren't the people who own it",
-  "Network Effects (אפקט הרשת)"
+  "The agency problem: when the people running the company aren't the people who own it"
  ]
 }
 </input>
