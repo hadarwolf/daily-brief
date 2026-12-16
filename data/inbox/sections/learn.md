@@ -121,7 +121,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   {
    "ref": "wikipedia#12",
    "year": 1899,
-   "text": "Thousand Days' War: Columbian Liberal rebels repelled a Conservative government attack at the Battle of Peralonso.",
+   "text": "Thousand Days' War: Colombian Liberal rebels repelled a Conservative government attack at the Battle of Peralonso.",
    "context": [
     "The Thousand Days' War was a civil war fought in Colombia from 17 October 1899 to 21 November 1902, at first between the Liberal Party and the government led by the National Party, and later – after the Conservative Party had ousted the National Party – between the liberals and the conservative government. Caused by the longstanding ideological tug-of-war of federalism versus centralism between the liberals, conservatives, and nationalists of Colombia following the implementation of the Constitution of 1886 and the political process known as the Regeneración, tensions ran high after the presidential election of 1898, and on 17 October 1899, official insurrection against the national government was announced by members of the Liberal Party in the Department of Santander. Hostilities did not begin until 11 November, when liberal factions attempted to take over the city of Bucaramanga, leading to active warfare. It would end three years later with the signing of the Treaty of Neerlandia and the Treaty of Wisconsin. The war resulted in a Conservative victory, and ensured the continued dominance of the Conservative Party in Colombian politics for another 28 years. Colombia's political structure as a unitary state has not been challenged since."
    ]
