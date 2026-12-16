@@ -494,99 +494,99 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Man City will still qualify for Europe if they win EFL Cup",
+     "published": "2026-12-16T13:25:47+00:00",
+     "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Newcastle United announce plan to build new stadium",
      "published": "2026-12-16T13:03:29+00:00",
      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
      "published": "2026-12-16T12:18:16+00:00",
      "summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Everton to stage gigs at Hill Dickinson Stadium",
      "published": "2026-12-16T12:08:37+00:00",
      "summary": "Stadium shows and summer concerts are part of plans revealed by Everton FC."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
      "published": "2026-12-16T11:31:58+00:00",
      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
      "published": "2026-12-16T08:23:02+00:00",
      "summary": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?"
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Elvis quits Dundee: Who could replace him?",
      "published": "2026-12-16T08:00:00+00:00",
      "summary": "Steven Pressley quits Dundee, but which Scottish Premiership boss is next?"
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "How Man Utd youngsters can help first-team situation",
      "published": "2026-12-16T07:52:48+00:00",
      "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Rangers midfielder Neil set for two months out - gossip",
      "published": "2026-12-16T07:45:30+00:00",
      "summary": "Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
      "published": "2026-12-16T07:28:27+00:00",
      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-16T06:44:05+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Cherki's perfect response serves as reminder of magical talent",
      "published": "2026-12-15T23:20:06+00:00",
      "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
      "published": "2026-12-15T22:28:00+00:00",
      "summary": "Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
      "published": "2026-12-15T22:00:03+00:00",
      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Swansea City stronger after Matos exit - Gorringe",
      "published": "2026-12-15T21:57:54+00:00",
      "summary": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos"
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Prince William criticises football finance regulations",
      "published": "2026-12-15T20:35:36+00:00",
      "summary": "The Prince of Wales criticises football's financial regulations, saying they are \"not fit for purpose\" for all clubs."
-    },
-    {
-     "ref": "bbc_football#15",
-     "title": "What now as Dundee search for eighth manager in eight years?",
-     "published": "2026-12-15T17:39:54+00:00",
-     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
     },
     {
      "ref": "bbc_football#16",
@@ -596,51 +596,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#17",
+     "title": "What now as Dundee search for eighth manager in eight years?",
+     "published": "2026-12-15T17:39:54+00:00",
+     "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
+    },
+    {
+     "ref": "bbc_football#18",
      "title": "Why Liverpool and Iraola must restore Anfield fear factor",
      "published": "2026-12-15T16:58:53+00:00",
      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "QPR boss wants VAR in Championship for specific scenarios",
      "published": "2026-12-15T16:34:30+00:00",
      "summary": "QPR boss Julien Stephan says he would like video assistant referees used in Championship games for \"specific situations\"."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
      "published": "2026-12-15T14:48:37+00:00",
      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?"
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
      "published": "2026-12-15T12:55:52+00:00",
      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Cushing leading candidate to become Arsenal head coach",
      "published": "2026-12-15T12:29:24+00:00",
      "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
      "published": "2026-12-15T12:08:58+00:00",
      "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Watch highlights of Pressley's final game as Dundee boss",
      "published": "2026-12-15T11:09:31+00:00",
      "summary": "Watch highlights from Kilmarnock's 3-1 win over Dundee on Saturday, in what turned out to be Steven Pressley's final game in charge of the Dens Park club."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Iraola wants month off for players to maximise performance",
-     "published": "2026-12-15T10:46:04+00:00",
-     "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
     }
    ]
   },
@@ -704,99 +704,99 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#9",
+     "title": "Inter Miami CF 2027 Club Friendly Squad - ESPN",
+     "published": "2026-12-16T07:06:51+00:00",
+     "summary": "Inter Miami CF 2027 Club Friendly Squad ESPN"
+    },
+    {
+     "ref": "gnews_inter_miami#10",
+     "title": "Messi is MLS MVP for 3rd year uninterrupted - The Arkansas Democrat-Gazette",
+     "published": "2026-12-16T07:00:00+00:00",
+     "summary": "Messi is MLS MVP for 3rd year uninterrupted The Arkansas Democrat-Gazette"
+    },
+    {
+     "ref": "gnews_inter_miami#11",
      "title": "LA Galaxy (GLORY) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T06:00:25+00:00",
      "summary": "LA Galaxy (GLORY) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#12",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - Columbia Missourian",
      "published": "2026-12-16T05:57:00+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off Columbia Missourian"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#13",
      "title": "New York City FC (INFERNO) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T05:34:16+00:00",
      "summary": "New York City FC (INFERNO) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (TIGER) v LA Galaxy (GLORY) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T04:48:04+00:00",
      "summary": "Inter Miami CF (TIGER) v LA Galaxy (GLORY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (TIGER) v Atlanta United (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T04:48:04+00:00",
      "summary": "Inter Miami CF (TIGER) v Atlanta United (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF Academy U-14s Complete El Arbolito Cup in Austin, Texas - WebWire",
      "published": "2026-12-16T04:28:10+00:00",
      "summary": "Inter Miami CF Academy U-14s Complete El Arbolito Cup in Austin, Texas WebWire"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "Messi wins MLS MVP for third straight year with 79.11% of the vote - 懂球帝",
      "published": "2026-12-16T03:48:00+00:00",
      "summary": "Messi wins MLS MVP for third straight year with 79.11% of the vote 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF (TIGER) v New York City FC (INFERNO) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T03:37:48+00:00",
      "summary": "Inter Miami CF (TIGER) v New York City FC (INFERNO) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "Atlanta United (UNLEASHED) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T02:51:37+00:00",
      "summary": "Atlanta United (UNLEASHED) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "Messi's sons Thiago, Mateo and Ciro play for Inter Miami youth teams - 懂球帝",
      "published": "2026-12-16T02:47:00+00:00",
      "summary": "Messi's sons Thiago, Mateo and Ciro play for Inter Miami youth teams 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Messi named MLS’ most valuable player for third time - The Japan Times",
      "published": "2026-12-16T02:23:00+00:00",
      "summary": "Messi named MLS’ most valuable player for third time The Japan Times"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - TribLIVE.com",
      "published": "2026-12-16T01:19:35+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off TribLIVE.com"
     },
     {
-     "ref": "gnews_inter_miami#21",
-     "title": "Lionel Messi wins MLS MVP award for third consecutive year, a league first - The Korea Herald",
-     "published": "2026-12-16T00:57:37+00:00",
-     "summary": "Lionel Messi wins MLS MVP award for third consecutive year, a league first The Korea Herald"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Messi Becomes First MLS Player to Win MVP Three Consecutive Seasons - 조선일보",
      "published": "2026-12-16T00:48:06+00:00",
      "summary": "Messi Becomes First MLS Player to Win MVP Three Consecutive Seasons 조선일보"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Lionel Messi could leave Inter Miami for one last chapter in Argentina as Newell’s Old Boys’ plan emerges - World Soccer Talk",
      "published": "2026-12-15T23:39:55+00:00",
      "summary": "Lionel Messi could leave Inter Miami for one last chapter in Argentina as Newell’s Old Boys’ plan emerges World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami CF (CROWN) v New York City FC (EDEN) Odds - FanDuel Sportsbook",
-     "published": "2026-12-15T22:58:24+00:00",
-     "summary": "Inter Miami CF (CROWN) v New York City FC (EDEN) Odds FanDuel Sportsbook"
     }
    ]
   },
@@ -854,33 +854,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#8",
+     "title": "Micah Nori Postgame Interview | Portland Trail Blazers 111, Denver Nuggets 120 | Dec. 15, 2026 - NBA.com",
+     "published": "2026-12-16T07:27:29+00:00",
+     "summary": "Micah Nori Postgame Interview | Portland Trail Blazers 111, Denver Nuggets 120 | Dec. 15, 2026 NBA.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#9",
      "title": "Blazers Fall to Nuggets in Physical, High Emotion Game - roundtable.io",
      "published": "2026-12-16T07:22:51+00:00",
      "summary": "Blazers Fall to Nuggets in Physical, High Emotion Game roundtable.io"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Trail Blazers' Deni Avdija: Takes 19 free-throw attempts in loss - CBS Sports",
      "published": "2026-12-16T07:19:15+00:00",
      "summary": "Trail Blazers' Deni Avdija: Takes 19 free-throw attempts in loss CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija News: Takes 19 free-throw attempts in loss - RotoWire",
      "published": "2026-12-16T07:19:15+00:00",
      "summary": "Deni Avdija News: Takes 19 free-throw attempts in loss RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers - FOX Sports",
      "published": "2026-12-16T07:13:45+00:00",
      "summary": "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers FOX Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#12",
-     "title": "Ja Morant Highlights (21 Points, 7 Rebounds) | Dec. 15, 2026 | Portland Trail Blazers - NBA.com",
-     "published": "2026-12-16T07:13:31+00:00",
-     "summary": "Ja Morant Highlights (21 Points, 7 Rebounds) | Dec. 15, 2026 | Portland Trail Blazers NBA.com"
     },
     {
      "ref": "gnews_israeli_nba#13",
@@ -914,45 +914,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#18",
-     "title": "Trail Blazers vs. Pacers - Live Score - December 17, 2026 - FOX Sports",
-     "published": "2026-12-15T21:31:34+00:00",
-     "summary": "Trail Blazers vs. Pacers - Live Score - December 17, 2026 FOX Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#19",
-     "title": "Nuggets Gain Advantage Over Trail Blazers With Lopsided Injury Report - Sports Illustrated",
-     "published": "2026-12-15T20:15:58+00:00",
-     "summary": "Nuggets Gain Advantage Over Trail Blazers With Lopsided Injury Report Sports Illustrated"
-    },
-    {
-     "ref": "gnews_israeli_nba#20",
      "title": "How & Where to Watch Nuggets vs. Trail Blazers (Dec. 15) - NBC TV",
      "published": "2026-12-15T17:16:58+00:00",
      "summary": "How & Where to Watch Nuggets vs. Trail Blazers (Dec. 15) NBC TV"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#19",
      "title": "Help Deni Avdija earn another NBA All-Star selection | Here's how to vote - Ynetnews",
      "published": "2026-12-15T16:54:01+00:00",
      "summary": "Help Deni Avdija earn another NBA All-Star selection | Here's how to vote Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#20",
      "title": "Nets 123-112 Blue Coats (19 Nov, 2026) Play-by-Play - ESPN",
      "published": "2026-12-15T16:41:13+00:00",
      "summary": "Nets 123-112 Blue Coats (19 Nov, 2026) Play-by-Play ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#21",
      "title": "Best NBA Prop Bets Today (Predictions for Stephon Castle, Deni Avdija and Donovan Clingan on Tuesday) - Sports Illustrated",
      "published": "2026-12-15T16:18:26+00:00",
      "summary": "Best NBA Prop Bets Today (Predictions for Stephon Castle, Deni Avdija and Donovan Clingan on Tuesday) Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#22",
      "title": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Spurs vs. Cavs, Deni Avdija vs. Nuggets) - Sports Illustrated",
      "published": "2026-12-15T16:08:44+00:00",
      "summary": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Spurs vs. Cavs, Deni Avdija vs. Nuggets) Sports Illustrated"
+    },
+    {
+     "ref": "gnews_israeli_nba#23",
+     "title": "Denver vs Portland: Points Escalator - Coinbase",
+     "published": "2026-12-15T16:05:00+00:00",
+     "summary": "Denver vs Portland: Points Escalator Coinbase"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Will Deni Avdija make another All-Star appearance? - Israel National News",
+     "published": "2026-12-15T15:54:00+00:00",
+     "summary": "Will Deni Avdija make another All-Star appearance? Israel National News"
     }
    ]
   }
