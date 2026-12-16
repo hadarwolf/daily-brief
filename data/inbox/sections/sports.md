@@ -716,81 +716,81 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#11",
+     "title": "Messi is MLS MVP for 3rd year uninterrupted - The Arkansas Democrat-Gazette",
+     "published": "2026-12-16T07:00:00+00:00",
+     "summary": "Messi is MLS MVP for 3rd year uninterrupted The Arkansas Democrat-Gazette"
+    },
+    {
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami's Lionel Messi Wins Record 3rd Straight MLS MVP Award - 스타뉴스",
      "published": "2026-12-16T06:43:58+00:00",
      "summary": "Inter Miami's Lionel Messi Wins Record 3rd Straight MLS MVP Award 스타뉴스"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "LA Galaxy (GLORY) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T06:00:25+00:00",
      "summary": "LA Galaxy (GLORY) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - Columbia Missourian",
      "published": "2026-12-16T05:57:00+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off Columbia Missourian"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "New York City FC (INFERNO) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T05:34:16+00:00",
      "summary": "New York City FC (INFERNO) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (TIGER) v LA Galaxy (GLORY) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T04:48:04+00:00",
      "summary": "Inter Miami CF (TIGER) v LA Galaxy (GLORY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Inter Miami CF (TIGER) v Atlanta United (UNLEASHED) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T04:48:04+00:00",
      "summary": "Inter Miami CF (TIGER) v Atlanta United (UNLEASHED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF Academy U-14s Complete El Arbolito Cup in Austin, Texas - WebWire",
      "published": "2026-12-16T04:28:10+00:00",
      "summary": "Inter Miami CF Academy U-14s Complete El Arbolito Cup in Austin, Texas WebWire"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Inter Miami CF (TIGER) v New York City FC (INFERNO) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T03:37:48+00:00",
      "summary": "Inter Miami CF (TIGER) v New York City FC (INFERNO) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Atlanta United (UNLEASHED) v Inter Miami CF (TIGER) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T02:51:37+00:00",
      "summary": "Atlanta United (UNLEASHED) v Inter Miami CF (TIGER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Messi's sons Thiago, Mateo and Ciro play for Inter Miami youth teams - 懂球帝",
      "published": "2026-12-16T02:47:00+00:00",
      "summary": "Messi's sons Thiago, Mateo and Ciro play for Inter Miami youth teams 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Messi named MLS’ most valuable player for third time - The Japan Times",
      "published": "2026-12-16T02:23:00+00:00",
      "summary": "Messi named MLS’ most valuable player for third time The Japan Times"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off - TribLIVE.com",
      "published": "2026-12-16T01:19:35+00:00",
      "summary": "Lionel Messi win MLS MVP award for 3rd consecutive year, the 1st player to pull that off TribLIVE.com"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Lionel Messi wins MLS MVP award for third consecutive year, a league first - The Korea Herald",
-     "published": "2026-12-16T00:57:37+00:00",
-     "summary": "Lionel Messi wins MLS MVP award for third consecutive year, a league first The Korea Herald"
     },
     {
      "ref": "gnews_inter_miami#24",
@@ -884,75 +884,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#13",
-     "title": "NBA Scores today: Spurs vs Cavaliers and Nuggets vs Trail Blazers - GMA Network",
-     "published": "2026-12-16T06:31:51+00:00",
-     "summary": "NBA Scores today: Spurs vs Cavaliers and Nuggets vs Trail Blazers GMA Network"
-    },
-    {
-     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
      "published": "2026-12-16T06:25:43+00:00",
      "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Trail Blazers Expand Deni Avdija’s Offensive Role After Career Season - gadget.qoo10.co.id",
      "published": "2026-12-16T05:12:36+00:00",
      "summary": "Trail Blazers Expand Deni Avdija’s Offensive Role After Career Season gadget.qoo10.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Trail Blazers Expand Deni Avdija Role After Career Season - Demokratis.co.id",
      "published": "2026-12-16T05:11:40+00:00",
      "summary": "Trail Blazers Expand Deni Avdija Role After Career Season Demokratis.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "Live: Blazers Look to Snap Recent Losing Streak vs. Jokic, Nuggets - Sports Illustrated",
      "published": "2026-12-16T03:02:43+00:00",
      "summary": "Live: Blazers Look to Snap Recent Losing Streak vs. Jokic, Nuggets Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#17",
      "title": "Nuggets vs. Trail Blazers Best NBA Player Prop Bets, Predictions & Odds for Dec. 15 - Hard Rock Bet",
      "published": "2026-12-15T23:00:00+00:00",
      "summary": "Nuggets vs. Trail Blazers Best NBA Player Prop Bets, Predictions & Odds for Dec. 15 Hard Rock Bet"
     },
     {
-     "ref": "gnews_israeli_nba#19",
-     "title": "Trail Blazers vs. Pacers - Live Score - December 17, 2026 - FOX Sports",
-     "published": "2026-12-15T21:31:34+00:00",
-     "summary": "Trail Blazers vs. Pacers - Live Score - December 17, 2026 FOX Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#18",
      "title": "Nuggets Gain Advantage Over Trail Blazers With Lopsided Injury Report - Sports Illustrated",
      "published": "2026-12-15T20:15:58+00:00",
      "summary": "Nuggets Gain Advantage Over Trail Blazers With Lopsided Injury Report Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#19",
      "title": "How & Where to Watch Nuggets vs. Trail Blazers (Dec. 15) - NBC TV",
      "published": "2026-12-15T17:16:58+00:00",
      "summary": "How & Where to Watch Nuggets vs. Trail Blazers (Dec. 15) NBC TV"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#20",
      "title": "Help Deni Avdija earn another NBA All-Star selection | Here's how to vote - Ynetnews",
      "published": "2026-12-15T16:54:01+00:00",
      "summary": "Help Deni Avdija earn another NBA All-Star selection | Here's how to vote Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#21",
      "title": "Nets 123-112 Blue Coats (19 Nov, 2026) Play-by-Play - ESPN",
      "published": "2026-12-15T16:41:13+00:00",
      "summary": "Nets 123-112 Blue Coats (19 Nov, 2026) Play-by-Play ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#22",
      "title": "Best NBA Prop Bets Today (Predictions for Stephon Castle, Deni Avdija and Donovan Clingan on Tuesday) - Sports Illustrated",
      "published": "2026-12-15T16:18:26+00:00",
      "summary": "Best NBA Prop Bets Today (Predictions for Stephon Castle, Deni Avdija and Donovan Clingan on Tuesday) Sports Illustrated"
+    },
+    {
+     "ref": "gnews_israeli_nba#23",
+     "title": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Spurs vs. Cavs, Deni Avdija vs. Nuggets) - Sports Illustrated",
+     "published": "2026-12-15T16:08:44+00:00",
+     "summary": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Spurs vs. Cavs, Deni Avdija vs. Nuggets) Sports Illustrated"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Denver vs Portland: Points Escalator - Coinbase",
+     "published": "2026-12-15T16:05:00+00:00",
+     "summary": "Denver vs Portland: Points Escalator Coinbase"
     }
    ]
   }
