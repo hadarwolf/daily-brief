@@ -1,0 +1,121 @@
+{
+  "section": "business",
+  "date": "2026-12-16",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-16T03:42:21+00:00",
+  "stories": [
+    {
+      "id": "ai-financing-cycle",
+      "kind": "analysis",
+      "en": {
+        "headline": "Oracle's earnings beat exposed the AI boom's real problem: a cash gap",
+        "scroll": "Oracle's stock jumped 10% on strong earnings, but the broader market sold off anyway — Wall Street is worried AI spending is outrunning the cash it actually generates.",
+        "coffee": "Oracle's stock jumped 10% on Tuesday after a strong earnings report, but the rally didn't spread: the Dow and Nasdaq fell for a second straight day as investors stayed anxious about further Fed rate hikes and the broader AI trade.\n\nThe disconnect points to a deeper worry. The Wall Street Journal's own read on Oracle was that \"the period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago\" — a strong quarter doesn't erase doubts about when AI investment actually turns into cash. Those doubts aren't just about Oracle: the Journal also reported that write-downs on IT company debt have hit a six-year high as lenders reassess loans made on the assumption of AI-driven growth, and Bloomberg is openly asking whether 2026 will be remembered as the peak of the \"AI financing cycle.\"\n\nWhat to watch: whether more AI-exposed companies post Oracle's pattern — good headline numbers, lingering cash-timing doubts — and whether those credit write-downs keep climbing.",
+        "deep": "## Background\n\nThe AI boom of the past few years has been financed as much by debt as by sales. Cloud and software companies have spent heavily on data centers, chips and computing capacity, betting that AI revenue will eventually catch up to the capital poured in. The gap between booking a contract and collecting cash for it can stretch for years, and much of this buildout has been funded by issuing bonds and loans against future AI revenue that hasn't materialized yet. That gap between promise and cash is exactly where Wall Street's nerves currently sit.\n\n## The story\n\nOn Tuesday, Oracle delivered what should have been unambiguously good news: a strong earnings report that sent its stock up 10%. Bloomberg's market wrap captured the split screen directly: \"US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings.\" But the rally stayed contained to Oracle's own stock. The Dow and Nasdaq fell for a second straight day, and the Wall Street Journal summed up the mismatch bluntly: \"Oracle's surge fails to lift tech stocks,\" noting that \"a strong report card from Oracle failed to deliver a miracle for the broader market.\"\n\nThe reason, per the Journal's own analysis of Oracle itself, is that the earnings beat didn't resolve the real question hanging over the stock: \"The period between now and when Oracle starts generating cash from its AI-computing business looks more uncertain than it did several months ago.\" In other words, bookings and reported profit are not the same thing as cash in hand, and the market is no longer taking it on faith that the two will converge on schedule.\n\nThat skepticism isn't confined to Oracle. The Journal also reported that \"write-downs on IT company debt hit a six-year high as AI tools proliferate\" — lenders who extended credit to software companies on the assumption of AI-driven growth are now marking down those loans at the fastest pace in years. And Bloomberg's own framing of 2026's market story asked the question directly: \"Will 2026 be remembered as the height of the AI financing cycle?\"\n\n## Second-order effects\n\nThe credit stress isn't isolated to AI-adjacent lenders. The Financial Times reported separately that a leading benchmark of US bank stocks has slid 22% since its August peak, \"as concerns grow that rising borrowing costs will cool economy\" — a combination of high rates and cyber-security risk hitting the sector's so-called \"Goldilocks\" run. Higher-for-longer interest rates raise the cost of exactly the kind of debt financing that has been underwriting the AI buildout, which means every rate-hike scare doubles as a stress test for AI-linked credit. A company like Oracle can report a genuinely strong quarter and still get caught in that wider repricing, because investors are no longer valuing it purely on its own numbers — they're also pricing in how exposed the whole AI financing chain is to a rate shock.\n\n## What to watch next\n\nThe Financial Times has started making the contrarian case explicitly: \"If the AI boom is going to unravel, now would be a good time... given the trillions of dollars yet to be spent, an early reckoning is the lesser evil.\" That framing treats a correction now as cheaper than one after more capital is committed. Watch two things in the coming weeks: whether other AI-exposed companies report the same pattern Oracle just did — strong headline results paired with lingering doubts about when the cash actually arrives — and whether write-downs on software and IT lending keep climbing from their six-year high. Both would be signs that the \"AI financing cycle\" question Bloomberg is asking is moving from a market curiosity to a real credit story."
+      },
+      "he": {
+        "headline": "אורקל זינקה בזכות הדו\"ח — אבל השוק חושש מפער המזומנים של ה-AI",
+        "scroll": "אורקל זינקה ב-10% בעקבות דו\"ח רווחים חזק, אבל השוק הרחב ירד בכל זאת — וול סטריט חוששת שההוצאות על AI מקדימות את המזומן שהן בפועל מייצרות.",
+        "coffee": "מניית אורקל זינקה ב-10% ביום שלישי בעקבות דו\"ח רווחים חזק, אבל הזינוק לא התפשט לשאר השוק: מדדי הדאו והנאסד\"ק ירדו ליום שני ברציפות, כשהמשקיעים ממשיכים לחשוש מהעלאות ריבית נוספות של הפד ומהתנהגות מניות ה-AI בכלל.\n\nהפער הזה מצביע על דאגה עמוקה יותר. לפי וול סטריט ג'ורנל, \"התקופה שבין היום לבין הרגע שבו אורקל תתחיל לייצר מזומן מעסקי ה-AI שלה נראית כיום פחות ודאית מאשר לפני כמה חודשים\" — כלומר רבעון חזק לא מבטל את הספקות לגבי המועד שבו ההשקעה ב-AI אכן הופכת למזומן. הספקות האלה לא נוגעות רק לאורקל: וול סטריט ג'ורנל דיווח גם שמחיקות על חוב של חברות IT הגיעו לשיא של שש שנים, ככל שמלווים בוחנים מחדש הלוואות שניתנו על בסיס ציפייה לצמיחה מונעת-AI, ובלומברג שואלת בגלוי אם 2026 ייזכר כשיא \"מחזור המימון של ה-AI\" (AI financing cycle).\n\nמה לעקוב אחריו: האם עוד חברות החשופות ל-AI ידווחו על אותה תבנית שהראתה אורקל — מספרים טובים בכותרת לצד ספקות מתמשכים לגבי תזמון המזומן — והאם מחיקות האשראי הללו ימשיכו לטפס.",
+        "deep": "## רקע\n\nבשנים האחרונות שגשוג ה-AI מומן לא פחות באמצעות חוב מאשר במכירות בפועל. חברות ענן ותוכנה השקיעו סכומים אדירים בהקמת מרכזי נתונים, רכישת שבבים והרחבת תשתיות מחשוב, מתוך הנחה שההכנסות מ-AI יתפסו בסופו של דבר את ההון שהושקע. הפער בין רישום חוזה בספרים לבין קבלת המזומן בפועל יכול להימשך שנים, וחלק ניכר מהבנייה הזו מומן באמצעות הנפקת אג\"ח והלוואות כנגד הכנסות AI עתידיות שטרם התממשו. בדיוק בפער הזה שבין ההבטחה למזומן נמצאים כיום עצבי וול סטריט.\n\n## הסיפור\n\nביום שלישי אורקל פרסמה מה שהיה אמור להיות בשורה חיובית וחד-משמעית: דו\"ח רווחים חזק ששלח את המניה לזנק ב-10%. סקירת השווקים של בלומברג תפסה את הפיצול בדיוק: מניות ארה\"ב צנחו בשל חשש מהעלאת ריבית, ואילו אורקל זינקה בעקבות הדו\"ח. אבל הזינוק נשאר מוגבל למניית אורקל עצמה. מדדי הדאו והנאסד\"ק ירדו ליום שני ברציפות, ו-וול סטריט ג'ורנל סיכם את הפער הזה בפשטות: הזינוק של אורקל לא הצליח להרים את מניות הטכנולוגיה, ודו\"ח חזק מצד אורקל לא הצליח לחולל נס עבור השוק הרחב יותר.\n\nהסיבה לכך, לפי ניתוח של וול סטריט ג'ורנל על אורקל עצמה, היא שהדו\"ח החזק לא פתר את השאלה האמיתית שמרחפת מעל המניה: \"התקופה שבין היום לבין הרגע שבו אורקל תתחיל לייצר מזומן מעסקי ה-AI שלה נראית כיום פחות ודאית מאשר לפני כמה חודשים.\" במילים אחרות, הזמנות שנרשמות בספרים (bookings) ורווח מדווח אינם זהים למזומן שכבר נמצא בקופה, והשוק כבר לא לוקח כמובן מאליו שהם יתכנסו בזמן.\n\nהספקנות הזו לא מוגבלת לאורקל. וול סטריט ג'ורנל דיווח גם כי מחיקות על חוב של חברות טכנולוגיה (IT) הגיעו לשיא של שש שנים ככל שכלים מבוססי AI מתרבים — כלומר מלווים שהעניקו אשראי לחברות תוכנה מתוך הנחה של צמיחה מונעת-AI מוחקים כעת חלק מההלוואות הללו בקצב המהיר ביותר מזה שנים. בלומברג, בניסוח המסגרת שלה לסיפור השוק של 2026, שאלה במישרין: האם 2026 ייזכר כשיא מחזור המימון של ה-AI (AI financing cycle)?\n\n## אפקטים מסדר שני\n\nלחץ האשראי אינו מוגבל למלווים הקרובים ל-AI. הפייננשל טיימס דיווח בנפרד כי מדד מוביל של מניות הבנקים בארה\"ב צנח ב-22% מהשיא שלו באוגוסט, על רקע חשש גובר שעליית עלויות המימון תקרר את הכלכלה — שילוב של ריבית גבוהה וסיכוני סייבר שפגע ב\"תור הזהב\" (Goldilocks era) של הסקטור. ריבית גבוהה לאורך זמן מייקרת בדיוק את סוג מימון החוב שעמד מאחורי בניית תשתיות ה-AI, כך שכל חשש מהעלאת ריבית הופך למעשה למבחן לחץ עבור האשראי הקשור ל-AI. חברה כמו אורקל יכולה לדווח על רבעון חזק באמת ועדיין להיסחף בתמחור מחדש הרחב הזה, כי המשקיעים כבר לא מתמחרים אותה רק לפי המספרים שלה — הם מתמחרים גם עד כמה כל שרשרת המימון של ה-AI חשופה להלם ריבית.\n\n## מה לעקוב אחריו\n\nהפייננשל טיימס כבר מעלה את הטיעון ההפוך במפורש: אם בועת ה-AI עומדת להתפוצץ, עכשיו זה הזמן הטוב לכך — לנוכח הטריליונים שעוד לא הושקעו, חשבון מוקדם הוא הרע במיעוטו. מסגור כזה מתייחס לתיקון עכשיו כזול יותר מתיקון אחרי שעוד הון יוזרם. כדאי לעקוב בשבועות הקרובים אחרי שני דברים: האם חברות נוספות החשופות ל-AI ידווחו על אותה תבנית שאורקל הראתה זה עתה — תוצאות חזקות בכותרת לצד ספקות מתמשכים לגבי מועד הגעת המזומן בפועל — והאם מחיקות האשראי בתחום התוכנה וה-IT ימשיכו לטפס מעבר לשיא של שש השנים. שני הסימנים הללו יעידו שהשאלה של בלומברג על מחזור המימון של ה-AI עוברת מסקרנות שוק לסיפור אשראי של ממש."
+      },
+      "tags": [
+        "ai",
+        "oracle",
+        "credit-risk",
+        "markets"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "The Big Switcheroo in Markets This Year",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "מניות הפיננסים והפארמה הובילו את הירידות בוול סטריט; אורקל זינקה ב-10%",
+          "url": "https://www.themarker.com/wallstreet/2026-12-15/ty-article-live/000001a2-68e1-d54c-aff7-eff16a400000"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+          "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Fall Despite Oracle Rally",
+          "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "More Americans Are Raiding 401(k) Piggy Banks",
+          "url": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Risky Loans to Software Companies Are Getting Battered",
+          "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Oracle Sits on an AI Knife-Edge",
+          "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "If the AI boom is going to unravel, now would be a good time",
+          "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era",
+          "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4229.2998,
+      "prev_close": 4149.3901,
+      "change_pct": 1.93,
+      "as_of": "2026-12-14"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 6893.46,
+      "prev_close": 6984.5801,
+      "change_pct": -1.3,
+      "as_of": "2026-12-15"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3889,
+      "prev_close": 3.3216,
+      "change_pct": 2.03,
+      "as_of": "2026-12-15"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 81.9,
+      "prev_close": 84.78,
+      "change_pct": -3.4,
+      "as_of": "2026-12-15"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 44959.8906,
+      "prev_close": 45696.6406,
+      "change_pct": -1.61,
+      "as_of": "2026-12-15"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-16",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-16T03:42:21+00:00",
+  "stories": [
+    {
+      "id": "word-toll-booth",
+      "kind": "word",
+      "en": {
+        "headline": "Toll-booth business model (מודל עסקי של תחנת אגרה)",
+        "scroll": "A toll-booth business sits on a chokepoint everyone must pass through and collects a fee no matter who wins the market around it.",
+        "coffee": "A toll-booth business doesn't need to pick winners in a market — it profits from everyone who passes through a chokepoint it controls. Think of a credit-card network: whether you buy from Amazon or a corner store, Visa and Mastercard take their cut either way. The model is prized because it's resilient to competition one layer up — brands can rise and fall in the market it sits on top of, and the toll-booth keeps collecting.\n\n\"This chip foundry is basically a toll-booth business — every AI company needs it, whoever wins the GPU race.\"",
+        "deep": "Use it when a company's profit depends less on who wins a market than on controlling something that market can't avoid — a payment rail, a standard, a piece of infrastructure, a licensing requirement. The classic examples are card networks, domain registries, app-store commissions, and some chip-fabrication plants: the companies above them compete fiercely, but the toll-booth collects from all of them.\n\nThe common confusion is calling any profitable middleman a toll-booth business. The real test is pricing power that survives even if the players above it reshuffle completely — a distributor that depends on one retailer's goodwill isn't a toll-booth; a stock exchange that charges a fee on every trade, regardless of which broker places it, is.\n\nMore examples: \"Regulators get nervous about toll-booth businesses because a monopoly chokepoint is hard to compete away.\" \"Investors love a toll-booth model — it's one reason payment processors trade at such high multiples.\"\n\nIn Hebrew: מודל עסקי של תחנת אגרה."
+      },
+      "he": {
+        "headline": "Toll-booth business model (מודל עסקי של תחנת אגרה)",
+        "scroll": "עסק מסוג תחנת אגרה (toll-booth) יושב על צוואר בקבוק שכל אחד חייב לעבור דרכו, וגובה עמלה בלי קשר למי מנצח בשוק מסביב.",
+        "coffee": "עסק מסוג תחנת אגרה (toll-booth business) לא צריך לנחש מי ינצח בשוק - הוא מרוויח מכל מי שעובר דרך צוואר הבקבוק שהוא שולט בו. חשבו על רשת כרטיסי אשראי: בין אם קניתם מאמזון או מהמכולת השכונתית, ויזה ומאסטרקארד גובות את העמלה שלהן בכל מקרה. המודל מוערך כי הוא עמיד בפני תחרות בשכבה שמעליו - מותגים יכולים לעלות וליפול בשוק שהוא יושב מעליו, ותחנת האגרה ממשיכה לגבות.\n\n\"המפעל הזה לייצור שבבים הוא בעצם עסק של תחנת אגרה - כל חברת בינה מלאכותית צריכה אותו, מי שלא ינצח במרוץ ה-GPU.\"",
+        "deep": "השתמשו במונח כשהרווח של חברה תלוי פחות במי שמנצח בשוק מסוים ויותר בשליטה במשהו שאי אפשר לעקוף - מסילת תשלומים, תקן, תשתית, או דרישת רישוי. הדוגמאות הקלאסיות הן רשתות כרטיסי אשראי, רשמי שמות מתחם, עמלות חנויות האפליקציות, וחלק ממפעלי ייצור השבבים: החברות שמעליהן מתחרות בעוצמה, אבל תחנת האגרה גובה מכולן.\n\nהבלבול הנפוץ הוא לכנות כל מתווך רווחי \"תחנת אגרה\". המבחן האמיתי הוא כוח תמחור ששורד גם אם השחקנים מעל מתחלפים לגמרי - מפיץ שתלוי ברצון הטוב של קמעונאי אחד הוא לא תחנת אגרה; בורסה שגובה עמלה על כל עסקה, בלי קשר לברוקר שמבצע אותה, היא תחנת אגרה.\n\nדוגמאות נוספות: \"הרגולטורים מתוחים לגבי עסקי תחנת אגרה כי קשה להתחרות בצוואר בקבוק מונופוליסטי.\" \"משקיעים אוהבים מודל של תחנת אגרה - זו אחת הסיבות שחברות סליקת תשלומים נסחרות במכפילים כל כך גבוהים.\"\n\nבאנגלית: toll-booth business model."
+      },
+      "tags": [
+        "business",
+        "vocabulary",
+        "economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-first-mover-advantage",
+      "kind": "word",
+      "en": {
+        "headline": "First-mover advantage (יתרון המניע הראשון)",
+        "scroll": "The edge a company gets from entering a market before competitors — locking in customers, brand recognition, or scarce resources first.",
+        "coffee": "First-mover advantage is the head start a company earns by being first into a market: it can grab the best customers, lock down suppliers or shelf space, set the standard everyone else has to follow, and build a brand before anyone else shows up.\n\n\"Amazon's first-mover advantage in cloud computing gave it years to build scale before Google and Microsoft caught up.\" The advantage isn't automatic — it has to be defended, or a better-funded rival can simply copy the idea and out-execute the pioneer.",
+        "deep": "First-mover advantage matters most when a market has strong network effects, high switching costs, or limited scarce resources (prime retail locations, spectrum licenses, key patents) that go to whoever moves first. It's weaker in markets where technology changes fast or where customers switch easily.\n\nThe common confusion is assuming first-mover advantage always wins. In practice, \"fast-follower advantage\" often beats it: the second company watches the pioneer make expensive mistakes, learns what customers actually want, and launches a cheaper, better-executed version. Facebook wasn't the first social network; Google wasn't the first search engine. Both out-executed earlier movers.\n\nMore examples: \"Being first to market gave the startup a first-mover advantage in brand recognition, even before it turned a profit.\" \"Analysts debated whether the company's first-mover advantage in EVs would survive once legacy automakers entered the market.\"\n\nIn Hebrew: יתרון המניע הראשון."
+      },
+      "he": {
+        "headline": "First-mover advantage (יתרון המניע הראשון)",
+        "scroll": "היתרון שחברה מקבלת מכניסה לשוק לפני המתחרים - תפיסת לקוחות, מיתוג מוקדם או משאבים מוגבלים ראשונה.",
+        "coffee": "יתרון המניע הראשון (first-mover advantage) הוא ההתחלה המוקדמת שחברה מרוויחה מהיותה הראשונה בשוק: היא יכולה לתפוס את הלקוחות הטובים ביותר, לנעול ספקים או מקומות מדף, לקבוע את הסטנדרט שכולם נאלצים ללכת לפיו, ולבנות מותג לפני שמישהו אחר בכלל מופיע.\n\n\"היתרון של אמזון כמניעה הראשונה בענן נתן לה שנים לבנות קנה מידה לפני שגוגל ומיקרוסופט השיגו אותה.\" היתרון הזה לא אוטומטי - צריך להגן עליו, אחרת מתחרה עם יותר הון יכול פשוט להעתיק את הרעיון ולבצע אותו טוב יותר.",
+        "deep": "יתרון המניע הראשון חשוב במיוחד בשווקים עם אפקטי רשת (network effects) חזקים, עלויות מעבר (switching costs) גבוהות, או משאבים נדירים ומוגבלים (מיקומי קמעונאות מובילים, רישיונות תדרים, פטנטים מרכזיים) שמוקצים למי שזז ראשון. הוא חלש יותר בשווקים שבהם הטכנולוגיה משתנה מהר או שבהם קל ללקוחות לעבור הלאה.\n\nהבלבול הנפוץ הוא ההנחה שהמניע הראשון תמיד מנצח. בפועל, \"יתרון העוקב המהיר\" (fast-follower advantage) מנצח אותו לא פעם: החברה השנייה צופה בחלוצה עושה טעויות יקרות, לומדת מה הלקוחות באמת רוצים, ומשיקה גרסה זולה יותר ומבוצעת טוב יותר. פייסבוק לא הייתה הרשת החברתית הראשונה; גוגל לא היה מנוע החיפוש הראשון. שתיהן ביצעו טוב יותר מהמניעים הראשונים.\n\nדוגמאות נוספות: \"ההיות ראשונה בשוק נתנה לסטארטאפ יתרון מניע ראשון בהכרת המותג, עוד לפני שהגיעה לרווחיות.\" \"אנליסטים התווכחו אם יתרון המניעה הראשונה של החברה ברכבים חשמליים ישרוד ברגע שיצרני הרכב הוותיקים ייכנסו לשוק.\"\n\nבאנגלית: first-mover advantage."
+      },
+      "tags": [
+        "business",
+        "vocabulary",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "idiom-kicking-the-ladder-away",
+      "kind": "word",
+      "en": {
+        "headline": "Kicking the ladder away (לבעוט בסולם)",
+        "scroll": "Using protectionist or supportive policies to climb to the top, then opposing those same policies for others so they can't follow.",
+        "coffee": "\"Kicking the ladder away\" describes a country, company, or person that climbed to success using a tool — tariffs, subsidies, lax regulation, cheap labor — and then, once on top, pushes to ban that same tool for everyone still climbing.\n\n\"Developed economies that protected their own industries for a century are accused of kicking the ladder away when they tell poorer countries free trade is the only legitimate path to growth.\" It's an accusation of hypocrisy, not a formal law or policy.",
+        "deep": "The phrase comes from economic historian Ha-Joon Chang's critique of rich-country trade policy: Britain and the US both used high tariffs and state support to build their industries, then later promoted free trade and open markets to the rest of the world — rules they didn't follow themselves at the same stage of development.\n\nThe common confusion is treating it as only about trade. It applies anywhere an incumbent benefited from rules, support, or conditions it now argues others shouldn't get: a company that grew by copying competitors' ideas before patents mattered to it, then suing smaller rivals for doing the same; a licensed profession that trained informally before credentialing existed, then requiring expensive credentials from newcomers.\n\nMore examples: \"Critics say the tech giant is kicking the ladder away — it scraped the open web to train its models, then wants to restrict scraping now that it's on top.\" \"The union accused senior staff of kicking the ladder away by ending the mentorship program they themselves benefited from.\"\n\nIn Hebrew: לבעוט בסולם."
+      },
+      "he": {
+        "headline": "Kicking the ladder away (לבעוט בסולם)",
+        "scroll": "שימוש במדיניות הגנתית או תומכת כדי לטפס לפסגה, ואז התנגדות לאותה מדיניות עבור אחרים כדי שלא יוכלו לטפס בעצמם.",
+        "coffee": "\"לבעוט בסולם\" (kicking the ladder away) מתאר מדינה, חברה או אדם שטיפסו להצלחה בעזרת כלי מסוים - מכסי מגן, סבסוד, רגולציה רפויה, עבודה זולה - ואז, אחרי שהגיעו לפסגה, דוחפים לאסור את אותו כלי על כל מי שעדיין מטפס.\n\n\"כלכלות מפותחות שהגנו על התעשייה שלהן במשך מאה שנה מואשמות בבעיטה בסולם כשהן אומרות למדינות עניות יותר שסחר חופשי הוא הדרך הלגיטימית היחידה לצמיחה.\" זו האשמה בצביעות, לא חוק או מדיניות רשמית.",
+        "deep": "הביטוי מגיע מהביקורת של ההיסטוריון הכלכלי הא-ג'ון צ'אנג (Ha-Joon Chang) על מדיניות הסחר של מדינות עשירות: בריטניה וארצות הברית השתמשו שתיהן במכסים גבוהים ובתמיכה ממשלתית כדי לבנות את התעשייה שלהן, ואז קידמו סחר חופשי ושווקים פתוחים בשאר העולם - כללים שהן עצמן לא פעלו לפיהם באותו שלב של התפתחות.\n\nהבלבול הנפוץ הוא לחשוב שזה נוגע רק לסחר. הביטוי חל בכל מקום שבו גורם ותיק נהנה מכללים, תמיכה או תנאים שהוא עכשיו טוען שאחרים לא צריכים לקבל: חברה שגדלה מהעתקת רעיונות של מתחרים לפני שפטנטים היו חשובים לה, ואז תובעת מתחרים קטנים יותר על אותו דבר; מקצוע מוסדר שהכשיר אנשים באופן לא פורמלי לפני שהיה הסמכה, ואז דורש הסמכה יקרה מהבאים אחריו.\n\nדוגמאות נוספות: \"מבקרים אומרים שענקית הטכנולוגיה בועטת בסולם - היא גרפה את האינטרנט הפתוח כדי לאמן את המודלים שלה, ועכשיו רוצה להגביל גריפה אחרי שהיא כבר למעלה.\" \"האיגוד האשים את הבכירים בבעיטה בסולם כשסיימו את תוכנית החניכה שמהם עצמם נהנו בזמנו.\"\n\nבאנגלית: kicking the ladder away."
+      },
+      "tags": [
+        "economics",
+        "vocabulary",
+        "trade-policy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-price-elasticity",
+      "kind": "concept",
+      "en": {
+        "headline": "Price Elasticity of Demand",
+        "scroll": "Price elasticity of demand measures how much the quantity people buy changes when the price changes — the key to knowing whether raising prices grows or shrinks revenue.",
+        "coffee": "Price elasticity of demand measures how sensitive buyers are to a price change. If a 10% price increase causes demand to fall by more than 10%, demand is 'elastic' — raising the price actually lowers total revenue, because the drop in sales outweighs the higher price per unit. If demand falls by less than 10%, it's 'inelastic' — revenue goes up despite fewer sales, because most customers keep buying anyway.\n\nWhat decides which one you're dealing with: how many substitutes exist, whether the product is a necessity or a luxury, and how big a share of someone's budget it takes up. Insulin is inelastic — people need it regardless of price. A specific brand of soda is elastic — switch to the brand next to it on the shelf.\n\nThis is why airlines raise prices on routes with no competing carrier, and why a corner store can't raise the price of milk without losing customers to the supermarket down the street.",
+        "deep": "## Background\nPrice elasticity of demand is one of the oldest ideas in economics, formalized by Alfred Marshall in the 1890s. It answers a question every business eventually has to: if I change my price, does revenue go up or down? The intuitive answer — 'raise the price, make more money' — is wrong often enough that economists gave it a name.\n\n## The idea\nElasticity is calculated as the percentage change in quantity demanded divided by the percentage change in price. If that number's absolute value is greater than 1, demand is elastic: a small price move causes a bigger swing in sales. If it's less than 1, demand is inelastic: sales barely move even when price moves a lot.\n\n## Worked example\nSay a coffee shop sells 1,000 cups a day at ₪12. It raises the price to ₪13.20 (a 10% increase) and daily sales fall to 850 cups (a 15% drop).\n\nElasticity = -15% / 10% = -1.5 (elastic, since |1.5| > 1).\n\nRevenue before: 1,000 × ₪12 = ₪12,000.\nRevenue after: 850 × ₪13.20 = ₪11,220.\n\nDespite charging more per cup, the shop makes less money overall — the demand was elastic enough that the price hike cost more in lost volume than it gained in margin. Had sales only dropped to 950 cups (a 5% drop, inelastic), revenue would have risen to ₪12,540.\n\n## Second-order effects\nElasticity isn't fixed — it shifts with context. Demand for a product gets more elastic over time as people find substitutes, and more inelastic in the short run when switching is inconvenient. It also varies by customer: business travelers booking flights the night before are far less price-sensitive than tourists who booked months ahead, which is exactly why airlines charge them differently for the same seat.\n\n## What to watch\nWatch for elasticity showing up disguised as other business decisions: a subscription price hike, a toll increase, a tax on cigarettes. In each case the real question being gambled on is the same one from the coffee shop example — will the people who leave cost more revenue than the extra money collected from the people who stay?"
+      },
+      "he": {
+        "headline": "גמישות הביקוש למחיר",
+        "scroll": "גמישות הביקוש למחיר מודדת כמה הכמות שאנשים קונים משתנה כשהמחיר משתנה - המפתח לדעת אם העלאת מחיר מגדילה או מקטינה הכנסות.",
+        "coffee": "גמישות הביקוש למחיר (price elasticity of demand) מודדת עד כמה הקונים רגישים לשינוי מחיר. אם העלאת מחיר של 10% גורמת לביקוש לרדת ביותר מ-10%, הביקוש \"גמיש\" (elastic) - העלאת המחיר דווקא מורידה את ההכנסה הכוללת, כי הירידה במכירות גדולה יותר מהרווח הנוסף ליחידה. אם הביקוש יורד בפחות מ-10%, הוא \"בלתי גמיש\" (inelastic) - ההכנסה עולה למרות ירידה במכירות, כי רוב הלקוחות ממשיכים לקנות בכל מקרה.\n\nמה שקובע לאיזו קטגוריה מוצר שייך: כמה תחליפים קיימים, האם המוצר הוא מוצר חיוני או מותרות, ואיזה חלק מהתקציב של מישהו הוא תופס. אינסולין הוא בלתי גמיש - אנשים צריכים אותו בלי קשר למחיר. מותג ספציפי של משקה מוגז הוא גמיש - קל לעבור למותג שליד על המדף.\n\nזו הסיבה שחברות תעופה מעלות מחירים בקווים ללא מתחרה, ולמה מכולת שכונתית לא יכולה להעלות את מחיר החלב בלי לאבד לקוחות לסופרמרקט במורד הרחוב.",
+        "deep": "## רקע\nגמישות הביקוש למחיר היא אחד הרעיונות העתיקים ביותר בכלכלה, שגובש על ידי אלפרד מרשל (Alfred Marshall) בשנות ה-1890. היא עונה על שאלה שכל עסק נתקל בה בסוף: אם אני משנה את המחיר, ההכנסה עולה או יורדת? התשובה האינטואיטיבית - \"תעלה את המחיר, תרוויח יותר\" - טועה לעיתים קרובות מספיק כדי שכלכלנים ייתנו לה שם.\n\n## הרעיון\nהגמישות מחושבת כאחוז השינוי בכמות המבוקשת חלקי אחוז השינוי במחיר. אם הערך המוחלט של המספר הזה גדול מ-1, הביקוש גמיש: שינוי מחיר קטן גורם לתנודה גדולה יותר במכירות. אם הוא קטן מ-1, הביקוש בלתי גמיש: המכירות בקושי זזות גם כשהמחיר זז הרבה.\n\n## דוגמה מחושבת\nנניח שבית קפה מוכר 1,000 כוסות ביום במחיר 12 ש\"ח. הוא מעלה את המחיר ל-13.20 ש\"ח (עלייה של 10%), והמכירות היומיות יורדות ל-850 כוסות (ירידה של 15%).\n\nגמישות = -15% / 10% = -1.5 (גמיש, כי |1.5| > 1).\n\nהכנסה לפני: 1,000 × 12 ש\"ח = 12,000 ש\"ח.\nהכנסה אחרי: 850 × 13.20 ש\"ח = 11,220 ש\"ח.\n\nלמרות שבית הקפה גובה יותר לכוס, הוא מרוויח פחות בסך הכול - הביקוש היה גמיש מספיק כך שעליית המחיר עלתה יותר בנפח אבוד מאשר הרוויחה במרווח. אם המכירות היו יורדות רק ל-950 כוסות (ירידה של 5%, בלתי גמיש), ההכנסה הייתה עולה ל-12,540 ש\"ח.\n\n## אפקטים מסדר שני\nהגמישות אינה קבועה - היא משתנה לפי ההקשר. הביקוש למוצר הופך גמיש יותר עם הזמן ככל שאנשים מוצאים תחליפים, ובלתי גמיש יותר בטווח הקצר כשהמעבר לא נוח. היא גם משתנה לפי סוג הלקוח: נוסעי עסקים שמזמינים טיסה לילה לפני הטיסה רגישים הרבה פחות למחיר מתיירים שהזמינו חודשים מראש, וזו בדיוק הסיבה שחברות תעופה גובות מהם מחירים שונים על אותו מושב.\n\n## למה לשים לב\nשימו לב לגמישות שמסתתרת בהחלטות עסקיות אחרות: העלאת מחיר מנוי, העלאת אגרת כביש, מס על סיגריות. בכל מקרה השאלה האמיתית שמהמרים עליה זהה לזו מבית הקפה - האם מי שעוזב יעלה יותר הכנסה ממה שנאסף מהתוספת ממי שנשאר?"
+      },
+      "tags": [
+        "economics",
+        "concept",
+        "pricing"
+      ],
+      "sources": []
+    },
+    {
+      "id": "otd-pokemon-shock",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1997: A Pokémon Episode Sends Hundreds of Japanese Children to Hospital",
+        "scroll": "On this day in 1997, flashing red-and-blue lights in a Pokémon episode triggered photosensitive seizures in hundreds of Japanese children, in what became known as the \"Pokémon Shock.\"",
+        "coffee": "On 16 December 1997, Japanese broadcaster TV Tokyo aired the 38th episode of the Pokémon anime, \"Dennō Senshi Porygon.\" A scene with rapid red-and-blue strobing lights induced photosensitive epileptic seizures in viewers across the country — over 600 people, mostly children, were hospitalized, and the true number affected, including milder symptoms, is estimated at several thousand.\n\nThe episode was never broadcast again, and Japanese TV networks imposed stricter rules on flashing visual effects afterward. The incident remains a textbook case in both broadcast standards and the study of photosensitive epilepsy — a reminder that a small fraction of the population can have a severe neurological reaction to a specific pattern of flashing light, strobe frequency and color contrast, even from something as innocuous as a children's cartoon.\n\nWhat to watch: the same flicker-and-strobe risk is why modern broadcast and gaming standards, and platforms like YouTube, still flag or restrict certain strobing effects today.",
+        "deep": "## Background\nPokémon premiered as a Japanese anime in 1997, based on the Game Boy games that were already a phenomenon among children. By December of that year it was a weekly fixture for millions of young viewers across Japan, airing in an early-evening slot aimed squarely at children already home from school.\n\n## The story\nOn 16 December 1997, episode 38, \"Dennō Senshi Porygon\" (\"Electric Soldier Porygon\"), aired on TV Tokyo and its affiliate stations. Partway through, a scene depicting an explosion inside a computer system used a rapid-fire strobing effect, alternating red and blue frames at roughly 12 flashes per second across the full screen for several seconds.\n\nWithin minutes, children across Japan began experiencing symptoms: seizures, vomiting, blurred vision, and loss of consciousness. Emergency services were overwhelmed with calls. Over 600 people were taken to hospitals, the vast majority of them children; estimates of everyone who felt some effect, hospitalized or not, run into the thousands. Japanese media dubbed the event \"Pokémon Shock\" (ポケモンショック).\n\n## Second-order effects\nThe episode was pulled immediately and has never been rebroadcast or released on home video anywhere in the world; it remains one of the few Pokémon episodes that doesn't officially exist in reruns. The anime itself went on a four-month hiatus before returning with a toned-down visual style. Japan's National Association of Commercial Broadcasters introduced new guidelines limiting flash rates and contrast in televised animation, and similar standards spread internationally — these are direct ancestors of the flashing-light warnings and broadcast restrictions still used today.\n\nThe incident also became a major case study in photosensitive epilepsy, a condition in which specific patterns of flickering light or contrasting colors trigger seizures in an estimated 1 in 4,000 people, more commonly children. Researchers studying the broadcast afterward concluded the specific combination of flash rate, full-screen coverage, and red-blue contrast was unusually provocative — a near-worst-case trigger pattern that most television content never approaches.\n\n## What to watch next\nThe same underlying risk shows up anywhere rapid, high-contrast flashing is rendered at scale: video games, LED stage lighting at concerts, and autoplaying web video. Accessibility guidelines for video, including WCAG, the standard behind most web accessibility law, still cite flash-rate limits traceable to this kind of incident, and platforms occasionally have to pull or flag content for the same reason — the mechanism that hospitalized hundreds of children in 1997 hasn't gone away, only the warnings around it have gotten more systematic."
+      },
+      "he": {
+        "headline": "1997: פרק של פוקימון שולח מאות ילדים יפנים לבית החולים",
+        "scroll": "בתאריך הזה ב-1997, הבהובי אור אדום-כחול מהירים בפרק של פוקימון גרמו להתקפים אפילפטיים אצל מאות ילדים ביפן, באירוע שכונה \"הלם הפוקימון\".",
+        "coffee": "ב-16 בדצמבר 1997 שידרה רשת הטלוויזיה היפנית TV Tokyo את הפרק ה-38 של אנימת הפוקימון, \"דנו סנשי פוריגון\" (\"החייל החשמלי פוריגון\"). סצנה עם הבהובים מהירים של אור אדום וכחול גרמה להתקפי אפילפסיה פוטוסנסיטיבית אצל צופים ברחבי המדינה - למעלה מ-600 בני אדם, רובם ילדים, אושפזו, וההערכה למספר האמיתי שנפגע, כולל תסמינים קלים יותר, היא כמה אלפים.\n\nהפרק מעולם לא שודר שוב, ורשתות הטלוויזיה היפניות הטילו כללים מחמירים יותר על אפקטים ויזואליים מהבהבים לאחר מכן. האירוע נשאר מקרה מבחן קלאסי גם בתקני שידור וגם במחקר על אפילפסיה פוטוסנסיטיבית - תזכורת לכך שחלק קטן מהאוכלוסייה יכול להגיב תגובה נוירולוגית חמורה לדפוס ספציפי של אור מהבהב, תדירות הבהוב וניגודיות צבעים, אפילו ממשהו תמים כמו סדרת מצוירים לילדים.\n\nלמה לשים לב: אותו סיכון של הבהוב וסטרובוסקופ הוא הסיבה שתקני שידור ומשחקים מודרניים, וגם פלטפורמות כמו יוטיוב, עדיין מסמנים או מגבילים אפקטים מהבהבים מסוימים גם היום.",
+        "deep": "## רקע\nפוקימון עלה לראשונה כאנימה יפנית ב-1997, בהתבסס על משחקי הגיים בוי שכבר היו תופעה בקרב ילדים. עד דצמבר של אותה שנה הוא היה אירוע שבועי קבוע עבור מיליוני צופים צעירים ברחבי יפן, ששודר בשעת ערב מוקדמת שמיועדת בדיוק לילדים שכבר חזרו הביתה מבית הספר.\n\n## הסיפור\nב-16 בדצמבר 1997 שודר פרק 38, \"דנו סנשי פוריגון\" (\"החייל החשמלי פוריגון\"), ב-TV Tokyo ובתחנות השותפות שלה. באמצע הפרק, סצנה שמתארת פיצוץ בתוך מערכת מחשב השתמשה באפקט הבהוב מהיר, שהחליף בין פריימים אדומים וכחולים בקצב של כ-12 הבהובים בשנייה על פני כל המסך, למשך כמה שניות.\n\nתוך דקות, ילדים ברחבי יפן החלו לחוות תסמינים: התקפים, הקאות, טשטוש ראייה ואיבוד הכרה. שירותי החירום הוצפו בשיחות. למעלה מ-600 בני אדם פונו לבתי חולים, רובם המכריע ילדים; ההערכות למספר כל מי שהרגיש אפקט כלשהו, מאושפז או לא, מגיעות לאלפים. התקשורת היפנית כינתה את האירוע \"הלם הפוקימון\" (ポケモンショック).\n\n## אפקטים מסדר שני\nהפרק הוסר מיד ומעולם לא שודר שוב או יצא בפורמט ביתי בשום מקום בעולם; הוא נשאר אחד הפרקים היחידים של פוקימון שלא קיים רשמית בשידורים חוזרים. הסדרה עצמה יצאה להפסקה של ארבעה חודשים לפני שחזרה עם סגנון ויזואלי מרוכך יותר. האיגוד הלאומי היפני של משדרים מסחריים הנהיג הנחיות חדשות שמגבילות קצבי הבהוב וניגודיות באנימציה משודרת, ותקנים דומים התפשטו בעולם - אלה אבות קדמונים ישירים לאזהרות אור מהבהב ולהגבלות שידור שעדיין בשימוש היום.\n\nהאירוע הפך גם למקרה מבחן מרכזי באפילפסיה פוטוסנסיטיבית, מצב שבו דפוסים ספציפיים של אור מהבהב או צבעים מנוגדים גורמים להתקפים אצל כ-1 מכל 4,000 בני אדם, בעיקר ילדים. חוקרים שבדקו את השידור לאחר מכן הגיעו למסקנה שהשילוב הספציפי של קצב ההבהוב, הכיסוי של כל המסך, והניגודיות אדום-כחול היה פרובוקטיבי באופן יוצא דופן - דפוס טריגר שקרוב למקרה הגרוע ביותר שרוב תוכן הטלוויזיה אף פעם לא מתקרב אליו.\n\n## למה לעקוב הלאה\nאותו סיכון בסיסי מופיע בכל מקום שבו הבהוב מהיר וניגודי מוצג בקנה מידה גדול: משחקי וידאו, תאורת במה בלדים בהופעות, וסרטוני רשת שמתנגנים אוטומטית. הנחיות נגישות לווידאו, כולל WCAG, התקן שמאחורי רוב החקיקה בנושא נגישות באינטרנט, עדיין מצטטות הגבלות קצב הבהוב שמקורן באירועים מהסוג הזה, ופלטפורמות נאלצות מדי פעם להסיר או לסמן תוכן מאותה סיבה - המנגנון שאישפז מאות ילדים ב-1997 לא נעלם, רק האזהרות סביבו הפכו שיטתיות יותר."
+      },
+      "tags": [
+        "history",
+        "science",
+        "media"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1997: \"Dennō Senshi Porygon\", an episode of the Japanese television series Pokémon, induced epileptic seizures in 685 children.",
+          "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon"
+        }
+      ]
+    }
+  ]
+}

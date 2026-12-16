@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": "q1-sports-messi-mvp",
+      "section": "sports",
+      "story_id": "messi-third-mls-mvp",
+      "answer_index": 0,
+      "en": {
+        "question": "What made Lionel Messi's 2026 MLS MVP award a league first?",
+        "options": [
+          "It made him the first player in MLS history to win the MVP award three times",
+          "It was the first MVP award ever given to an Inter Miami player",
+          "It was voted on by players for the first time in league history",
+          "It made him the first MLS player to win Rookie of the Year and MVP in the same career"
+        ],
+        "explanation": "Messi became the first player in MLS history to win the MVP award three times, even though Inter Miami's season ended with a loss."
+      },
+      "he": {
+        "question": "מה הפך את זכייתו של ליאו מסי ב-MVP של MLS לעונת 2026 להישג חסר תקדים בליגה?",
+        "options": [
+          "הוא הפך לשחקן הראשון בתולדות הליגה שזוכה בפרס ה-MVP שלוש פעמים",
+          "זה היה פרס ה-MVP הראשון אי פעם לשחקן של אינטר מיאמי",
+          "זו הייתה הפעם הראשונה שהפרס הוכרע בהצבעת השחקנים",
+          "הוא הפך לשחקן ה-MLS הראשון שזוכה בתואר מתחיל השנה ובתואר השחקן המצטיין באותה קריירה"
+        ],
+        "explanation": "מסי הפך לשחקן הראשון בתולדות MLS שזוכה בפרס השחקן המצטיין שלוש פעמים, למרות שעונת אינטר מיאמי הסתיימה בהפסד."
+      }
+    },
+    {
+      "id": "q2-business-oracle-ai-cash-gap",
+      "section": "business",
+      "story_id": "ai-financing-cycle",
+      "answer_index": 0,
+      "en": {
+        "question": "Why didn't Oracle's strong earnings and 10% stock jump lift the broader market?",
+        "options": [
+          "Investors remain uncertain about when AI investments like Oracle's will actually generate cash",
+          "Oracle's results were later found to be inaccurate",
+          "The Federal Reserve announced an immediate emergency rate cut",
+          "Oracle's cloud division reported a surprise loss despite the earnings beat"
+        ],
+        "explanation": "Even after Oracle's earnings beat, doubts persisted over when its AI-computing business will start generating cash, and broader indexes kept falling on similar AI-financing worries."
+      },
+      "he": {
+        "question": "מדוע דו\"ח הרווחים החזק של אורקל והזינוק של 10% במניה לא הצליחו למשוך את השוק הרחב כלפי מעלה?",
+        "options": [
+          "המשקיעים עדיין לא בטוחים מתי השקעות כמו אלה של אורקל ב-AI אכן יתחילו לייצר מזומן",
+          "התברר בדיעבד שתוצאות אורקל לא היו מדויקות",
+          "הבנק הפדרלי הודיע על הפחתת ריבית חירום מיידית",
+          "חטיבת הענן של אורקל דיווחה על הפסד מפתיע למרות עקיפת התחזיות"
+        ],
+        "explanation": "גם אחרי שאורקל עקפה את התחזיות, נותרו ספקות לגבי המועד שבו עסקי ה-AI שלה יתחילו לייצר מזומן בפועל, והמדדים הרחבים המשיכו לרדת על רקע חששות דומים לגבי מימון ה-AI."
+      }
+    },
+    {
+      "id": "q3-geopolitics-ukraine-swap",
+      "section": "geopolitics",
+      "story_id": "ukraine-prisoner-swap-zelensky",
+      "answer_index": 2,
+      "en": {
+        "question": "What did Volodymyr Zelensky say alongside Ukraine and Russia's largest prisoner swap of the war?",
+        "options": [
+          "That he was launching a new offensive against Russian forces",
+          "That he would resign immediately regardless of the war's outcome",
+          "That he was ready to step down if it would end the war",
+          "That Ukraine would not negotiate with Russia under any circumstances"
+        ],
+        "explanation": "In an interview with Reuters, Zelensky said he's ready to step down if that would end the war, a statement that landed alongside the 1,000-prisoner exchange."
+      },
+      "he": {
+        "question": "מה אמר וולודימיר זלנסקי לצד חילופי השבויים הגדולים ביותר במלחמה בין אוקראינה לרוסיה?",
+        "options": [
+          "שהוא פותח במתקפה חדשה נגד הכוחות הרוסיים",
+          "שהוא יתפטר מיידית ללא קשר לתוצאת המלחמה",
+          "שהוא מוכן לפרוש מתפקידו אם זה יביא לסיום המלחמה",
+          "שאוקראינה לא תנהל משא ומתן עם רוסיה בשום תנאי"
+        ],
+        "explanation": "בראיון לרויטרס אמר זלנסקי שהוא מוכן לפרוש מתפקידו אם זה יביא לסיום המלחמה - הצהרה שהגיעה לצד חילופי 1,000 השבויים."
+      }
+    }
+  ]
+}
