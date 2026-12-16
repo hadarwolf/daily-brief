@@ -141,6 +141,132 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
+     "published": "2026-12-16T13:15:42+00:00",
+     "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
+     "published": "2026-12-16T12:00:13+00:00",
+     "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink לפרק מערכות כדי להבין איך הן עובדות, למצוא חולשות ולפתור בעיות שמישהו התאמץ להסתיר: תחום הסייבר מציע אתגר טכנולוגי ייחודי שקשה למצוא במחלקות אחרות. השימוש הגובר ב-AI, התפתחות תשתיות הענן והשתכללות שיטות התקיפה הופכים את העבודה בסייבר למגוונת ומרתקת במיוחד. קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, […] The post מחפשים תפקיד שווה בס"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+     "published": "2026-12-16T11:30:47+00:00",
+     "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אותו",
+     "published": "2026-12-16T10:59:25+00:00",
+     "summary": "כולנו כבר נפרדנו מרוברט דאוני ג'וניור ב-2019 כשטוני סטארק הקיש באצבעותיו בפעם האחרונה והציל את היקום מת'אנוס, ויש אפילו מי שהזילו דמעה כש\"ההוכחה שלטוני סטארק יש לב\" צפה לה על המים בסוף \"אנדגיים\". חמש שנים אחרי, כשה-MCU נמצא מרחק שנות אור מהשיא שלו – דיסני החזירה את דאוני לחיינו בהפתעה: הוא יהיה ד\"ר דום בסרט […] The post ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אות"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
+     "published": "2026-12-16T08:51:14+00:00",
+     "summary": "מאת דין שוב ועידן הראל נסו לדמיין יום רגיל, בלי השקה גדולה או קמפיין פרסומי חדש במיליונים, שבו מספר ההרשמות למוצר שלכם במדינה אחת פתאום מזנק פי 35, ממש תוך דקות. מי שמנהל מערכות בסקייל ישאל קודם כל: מי תוקף אותנו? זה מה שקרה לנו בספטמבר 2025. ממשלת נפאל הורתה לחסום 26 פלטפורמות של רשתות […] The post תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ",
+     "published": "2026-12-16T08:01:53+00:00",
+     "summary": "חדשות טובות למשתמשים באייג'נטים כמו אינסטינקט או Dots: רשות התחרות הישראלית הצליחה לבלום את מהלך החסימה העולמי של מטא, לפחות באופן זמני. אין חסימה – עד הודעה חדשה שופטת בית המשפט המחוזי בירושלים, דנה כהן-לקח, קיבלה את בקשתה של רשות התחרות והוציאה היום (ד') צו מניעה זמני במעמד צד אחד נגד מטא ו-WhatsApp. כתוצאה מכך, […] The post מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ app"
+    },
+    {
+     "ref": "geektime#6",
+     "title": "בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל",
+     "published": "2026-12-16T07:48:07+00:00",
+     "summary": "אני לא יודע מה איתכם, אבל שיחת טלפון בשנת 2026 היא אירוע מטרגר, על אחת כמה וכמה אם מדובר במספר לא מזוהה, ופי כמה מונים כשזה קורה בוואטסאפ. נראה שגם בוואטסאפ יודעים ששיחות ממספרים לא מזוהים יכולות להיות מעצבנות, ומציגים אפשרות חדשה לסינון שיחות שראינו בכמה מכשירי דגל בעבר. \"מה אתה רוצה?\" עד כה, יכולתם […] The post בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#7",
+     "title": "רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו לא הנתון הכי מדאיג",
+     "published": "2026-12-16T06:56:54+00:00",
+     "summary": "מה שעד עכשיו היה בעיקר שיחות במיטאפים וכנסים או תחושות שעולות משיטוטים בלינקדאין הופך עכשיו לרשמי. דוח חדש שפרסמה היום (ד') רשות החדשנות חושף ש-27.7% מיזמי ההייטק הישראלים שהקימו חברות ב-2024 עברו להתגורר בחו\"ל. לשם השוואה, ב-2022 שיעור היזמים שמקימים חברות ועוזבים את הארץ עמד על 17.5% בלבד, כלומר זינוק חד של 58% בתוך שנתיים […] The post רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו "
+    },
+    {
+     "ref": "geektime#8",
+     "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק",
+     "published": "2026-12-15T16:47:07+00:00",
+     "summary": "רק לפני כמה חודשים, אם הייתם שואלים את הקוראים הממוצעים מה הם יודעים על הסטארטאפ הישראלי Irregular (אירגולר), התשובה כנראה הייתה קשורה לכותרות המלחיצות על מודל AI ש\"ברח\" מסביבת הבדיקות שלו אל הרשת הפתוחה. תרחיש סקיינט קלאסי, על הנייר, כשחלק מהאצבעות המאשימות הופנו לסטארטאפ הישראלי, שפתאום נדחף לאור הזרקורים. אלא שבשיחה עם דן להב, המנכ\"ל […] The post \"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מ"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "מחפשים? הנה 7 משרות טכנולוגיות שלא כדאי לפספס",
+     "published": "2026-12-15T16:03:03+00:00",
+     "summary": "בודקים מה הכיוון הבא שלכם ומחפשים עבודה בהייטק? אז יש לנו חדשות טובות, הגעתם לכתבה שמביאה לכם רשימת משרות פיתוח ומשרות מומלצות בהייטק, בדיוק עבור הרגע הזה שאתם רוצים לרענן את הטייטל. החברות, שמופיעות גם בגיקטיים אינסיידר, מציעות משרות שפתוחות עכשיו ובעמודים שלהן תוכלו לקבל פרטים על החברה, הגישה שלה ללמידה ופיתוח מקצועי, הסטאק הטכנולוגי, […] The post מחפשים? הנה 7 משרות טכנולוגיות שלא כדאי לפספס ap"
+    },
+    {
+     "ref": "geektime#10",
+     "title": "בלי ספויילרים: האם שווה לכם לראות את \"חולית: חלק שלישי\"?",
+     "published": "2026-12-15T14:50:49+00:00",
+     "summary": "איכשהו, שנת 2026 מסתמנת כאחת השנים הטובות ביותר לחובבי הקולנוע בעשור האחרון. עם הצלחות מפתיעות של סרטים \"קטנים\" יחסית כמו Obsession ו-Backrooms, לצד סרטים מפלצתיים כמו \"ספיידרמן: יום חדש\" ו\"האודיסיאה\". ורגע לפני שאנחנו חותמים את השנה הפנומנלית הזאת, ממש כמו באירוע של אפל, יש One More Thing. סליחה, Two More Things, עם שני סרטים קטנטנים […] The post בלי ספויילרים: האם שווה לכם לראות את \"חולית: חלק ש"
+    },
+    {
+     "ref": "geektime#11",
+     "title": "200 מיליון דולר לסטארטאפ הישראלי ששומר שקלוד, ג'מיני ו-GPT לא יעשו שטויות",
+     "published": "2026-12-15T13:50:11+00:00",
+     "summary": "בקיץ האחרון הוצפנו לראשונה בסיפורים על מודלים וסוכנים שהצליחו לחמוק מסביבות הבדיקה שלהם, ולבצע פעולות שלא התבקשו, כולל כמה שהן לא חוקיות. אבל למרות שבכל פעם היה מדובר במעבדת AI אחרת, אחד השמות שחזר שוב ושוב הוא זה של הסטארטאפ הישראלי Irregular, שמתכנן ומפעיל את סביבות הבדיקה של המודלים, ומנסה למנוע מקרים מעין אלו. היום (ג') […] The post 200 מיליון דולר לסטארטאפ הישראלי ששומר שקלוד, ג'מיני ו-GPT לא"
+    },
+    {
+     "ref": "geektime#12",
+     "title": "אתגר Open Hack מטורף שולח את הסוכנים שלכם לפתור תעלומה בתל אביב",
+     "published": "2026-12-15T12:00:12+00:00",
+     "summary": "כדי לפצח את האתגר הזה, לא מספיק לענות על שאלות – ואתם הולכים לעוף על זה: מיקרוסופט מזמינה אתכם ליום Open Hack מעשי שבו תבנו סוכני AI ותשלבו ביניהם כדי להתמודד עם תרחיש עירוני מציאותי. הסוכן שלכם יצטרך לאסוף מידע על תל אביב, להפעיל כלים דרך MCP, להיות מתואם עם סוכן נוסף ולזכור מה כבר […] The post אתגר Open Hack מטורף שולח את הסוכנים שלכם לפתור תעלומה בתל אביב appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#13",
+     "title": "אפל דוחה את הפיצ'רים החדשים שלה, ולא נתפלא אם היא תבטל אותם",
+     "published": "2026-12-15T11:32:49+00:00",
+     "summary": "אמש (ב') שחררה אפל את iOS 27.3, העדכון החדש למערכת ההפעלה של האייפון, לצד עדכונים נוספים למכשיריה, בהם גם ה-Apple Watch. אולם לצד כמה שדרוגים מאוד מעניינים וחשובים, מתברר שכצפוי, אפל דוחה את ההשקה של כמה פיצ'רים מאוד שנויים במחלוקת ממש בדקה ה-90. האם הם בדרך לסל המחזור? הרבה שדרוגים, אבל שני נעדרים בולטים במסגרת […] The post אפל דוחה את הפיצ'רים החדשים שלה, ולא נתפלא אם היא תבטל אותם appeared firs"
+    },
+    {
+     "ref": "geektime#14",
+     "title": "אם לא תשאל את עצמך כל יום למה צריך אותך, מישהו אחר יעשה את זה במקומך",
+     "published": "2026-12-15T09:36:17+00:00",
+     "summary": "\"ביום שבו אנחנו משיקים מוצר, המתחרה שלנו רואה אותו. הוא כבר לא יצטרך לעבוד עליו חמישה חודשים כמונו. הוא יכול להשיק גרסה משלו כבר מחר, תוך שימוש באותם כלים שיש לנו. זה שהגענו לשוק ראשונים כבר לא מספיק. אני לא יכול להגיד לך כמה פעמים אני שואל את מנהלי המוצר שלנו: למה שהלקוח יבחר דווקא […] The post אם לא תשאל את עצמך כל יום למה צריך אותך, מישהו אחר יעשה את זה במקומך appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#15",
+     "title": "גוגל הופכת את Gemini לסוכן AI שיתחרה ב-Muse, Dots ו-Duet עם יתרון שיש רק לה",
+     "published": "2026-12-15T08:18:47+00:00",
+     "summary": "תעצרו אותנו אם זה נשמע לכם מוכר: גוגל נתפסת שוב לא מוכנה במרוץ ה-AI, ואחרי שהיא מגיבה באיחור לכל שאר המתחרות שלה, היא גם משנה כיוונים ומוצרים תוך כדי תנועה. אז גם הפעם, גוגל טוענת שיש לה סוף סוף מענה הולם לטרנד ה-AI Agents, רק שהפעם הוא \"סופי עם הקובץ 2\" ומגיע עם מה שהיה […] The post גוגל הופכת את Gemini לסוכן AI שיתחרה ב-Muse, Dots ו-Duet עם יתרון שיש רק לה appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#16",
+     "title": "בלי עכבר ומקלדת: OpenAI מאפשרת לכם לשלוט במחשב בקול",
+     "published": "2026-12-15T07:30:47+00:00",
+     "summary": "עד היום, לתת לסוכן AI להשתלט לכם על המחשב הרגיש קצת כמו לראות נהג חדש שמנסה לחנות ברוורס… איטי, עושה טעויות ובשלב כלשהו אתם אומרים \"נו הייתי עושה את זה לבד, זה היה יותר מהר\". עכשיו OpenAI רוצה לשנות את חוקי המשחק עם פיצ'ר חדש ל-ChatGPT, שרואה את המסך שלכם בשידור חי, מאזין לכם, ומבצע […] The post בלי עכבר ומקלדת: OpenAI מאפשרת לכם לשלוט במחשב בקול appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#17",
+     "title": "השגנו לכם את הסוודר המכוער של מיקרוסופט. עכשיו רק תענו לנו על שאלה אחת",
+     "published": "2026-12-15T06:38:41+00:00",
+     "summary": "עדכון: הפעילות הסתיימה. בקרוב נפרסם את שם הזוכה. תודה לכולם וכולן! אנחנו לא מכירים הרבה מוצרים שמתגאים בזה שהם מכוערים. האמת? אנחנו מכירים בדיוק אחד, וכמו כל שנה בדצמבר – כולם בטירוף עליו: הסוודר המכוער השנתי של מיקרוסופט, שהפך עם השנים לפריט אספנות של ממש. המלאי מוגבל כרגיל, והאספנים כבר מרפרשים בלי הפסקה, אבל אתם […] The post השגנו לכם את הסוודר המכוער של מיקרוסופט. עכשיו רק תענו לנו על שאלה אחת"
+    },
+    {
+     "ref": "geektime#18",
+     "title": "זה המהנדס הראשון של OpenAI בישראל",
+     "published": "2026-12-14T19:36:50+00:00",
+     "summary": "אחרי שגייסה בישראל אנשי מפתח לצוות העסקי שלה, OpenAI עושה צעד נוסף בהעמקת האחיזה שלה באקוסיסטם המקומי. הערב (ב') נחשף הגיוס השלישי של מפתחת ChatGPT בארץ – והפעם, לראשונה, מדובר בגיוס טכני של יזם ומהנדס ישראלי שיצטרף לעבודה ישירה מול סטארטאפים מקומיים. \"ישראל היא ביתם של כמה מהיזמים החדים ביותר\" בספטמבר האחרון נחשף הגיוס הראשון […] The post זה המהנדס הראשון של OpenAI בישראל appeared first on גיקטיי"
+    },
+    {
+     "ref": "geektime#19",
+     "title": "לגוגל יש דרך חדשה להריץ אפליקציות אנדרואיד על מק",
+     "published": "2026-12-14T16:30:28+00:00",
+     "summary": "גוגל בונה כלי חדש בשם apksim (או droidsim), שאותו החביאה ב-Android CLI, ממשק שורת הפקודה שלה למפתחי אנדרואיד, ומאפשר להריץ אפליקציות אנדרואיד ישירות על המק – בלי שימוש באמולטור כלשהו ובלי שימוש במכונה וירטואלית. איך זה עובד? בדרך כלל, כדי להריץ אפליקציית אנדרואיד על מק, אתם צריכים להרים מכונת אנדרואיד וירטואלית ורק עליה להריץ את […] The post לגוגל יש דרך חדשה להריץ אפליקציות אנדרואיד על מק appeare"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -148,91 +274,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
      "published": "2026-12-16T11:02:32+00:00",
-     "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 349 # Comments: 200"
+     "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 388 # Comments: 222"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
      "published": "2026-12-16T10:14:21+00:00",
-     "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 160 # Comments: 26"
+     "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 177 # Comments: 30"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "I figured out how to handle cell phones in my classroom",
      "published": "2026-12-16T04:54:00+00:00",
-     "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 442 # Comments: 347"
+     "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 448 # Comments: 357"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
      "published": "2026-12-16T03:48:24+00:00",
-     "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 155 # Comments: 50"
+     "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 160 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "AI attack tools are making margin calls on tech debt",
      "published": "2026-12-16T03:26:39+00:00",
-     "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 302 # Comments: 203"
+     "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 308 # Comments: 205"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Way faster lossless compression with LLMs",
      "published": "2026-12-16T01:42:12+00:00",
-     "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 156 # Comments: 77"
+     "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 160 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "We call upon Congress to protect open source and open-weight A.I.",
      "published": "2026-12-16T00:36:57+00:00",
-     "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 928 # Comments: 312"
+     "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 937 # Comments: 315"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
      "published": "2026-12-16T00:26:59+00:00",
-     "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 797 # Comments: 228"
+     "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 808 # Comments: 235"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
      "published": "2026-12-16T00:03:43+00:00",
-     "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 150 # Comments: 97"
+     "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 151 # Comments: 98"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Gemini Decision 2",
      "published": "2026-12-15T22:07:20+00:00",
-     "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 487 # Comments: 141"
+     "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 488 # Comments: 141"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "AI was cheap until we couldn't work without it",
      "published": "2026-12-15T21:57:34+00:00",
-     "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 311 # Comments: 341"
+     "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 315 # Comments: 347"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
      "published": "2026-12-15T20:48:44+00:00",
-     "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 377 # Comments: 109"
+     "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 379 # Comments: 110"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "OpenPilot 1.0",
      "published": "2026-12-15T19:14:36+00:00",
-     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 952 # Comments: 333"
+     "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 960 # Comments: 333"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Researcher releases iOS zero-day after no response from Apple",
      "published": "2026-12-15T16:03:32+00:00",
-     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2312 # Comments: 1161"
+     "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2319 # Comments: 1163"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "Go Contributions in the LLM Era",
      "published": "2026-12-15T14:53:47+00:00",
-     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 462 # Comments: 168"
+     "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 464 # Comments: 168"
     }
    ]
   },

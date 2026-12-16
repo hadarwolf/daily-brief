@@ -84,33 +84,33 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#11",
-     "title": "Takeaways from AP’s reporting on Sudan’s worsening hunger crisis - AP News",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Takeaways from AP’s reporting on Sudan’s worsening hunger crisis AP News"
-    },
-    {
-     "ref": "ap_world#12",
      "title": "The UK plans to charge every household to fund the BBC - AP News",
      "published": "2026-12-16T10:54:00+00:00",
      "summary": "The UK plans to charge every household to fund the BBC AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#12",
      "title": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18 - AP News",
      "published": "2026-12-16T10:52:00+00:00",
      "summary": "Up to 55 miners feared still trapped after India coal mine blast as death toll rises to 18 AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#13",
      "title": "In the Netherlands, you can find Christmas cheer deep underground - AP News",
      "published": "2026-12-16T10:49:00+00:00",
      "summary": "In the Netherlands, you can find Christmas cheer deep underground AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#14",
      "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought - AP News",
      "published": "2026-12-16T10:35:00+00:00",
      "summary": "Sudanese mothers despair as hungry children die in a country upended by war and drought AP News"
+    },
+    {
+     "ref": "ap_world#15",
+     "title": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies - AP News",
+     "published": "2026-12-16T09:55:00+00:00",
+     "summary": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies AP News"
     },
     {
      "ref": "ap_world#16",
@@ -132,39 +132,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#19",
-     "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
-     "published": "2026-12-16T06:39:00+00:00",
-     "summary": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News"
-    },
-    {
-     "ref": "ap_world#20",
      "title": "AP photos show what one of the world’s most severe food crises looks like in Sudan - AP News",
      "published": "2026-12-16T05:33:00+00:00",
      "summary": "AP photos show what one of the world’s most severe food crises looks like in Sudan AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#20",
      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News",
      "published": "2026-12-16T05:17:00+00:00",
      "summary": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#21",
      "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - AP News",
      "published": "2026-12-16T05:02:00+00:00",
      "summary": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#22",
      "title": "AI is changing life on college campuses, adding to concerns about student mental health - AP News",
      "published": "2026-12-16T05:01:00+00:00",
      "summary": "AI is changing life on college campuses, adding to concerns about student mental health AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#23",
      "title": "False testimony, fabricated records: US judges call out ICE for pattern of deception - AP News",
      "published": "2026-12-16T05:01:00+00:00",
      "summary": "False testimony, fabricated records: US judges call out ICE for pattern of deception AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings - AP News",
+     "published": "2026-12-16T04:55:00+00:00",
+     "summary": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings AP News"
     }
    ]
   },
@@ -474,135 +474,135 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#3",
+     "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters",
+     "published": "2026-12-16T12:15:48+00:00",
+     "summary": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
      "published": "2026-12-16T12:15:23+00:00",
      "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "Britain to make all households pay £150 a year for BBC - Reuters",
      "published": "2026-12-16T12:04:54+00:00",
      "summary": "Britain to make all households pay £150 a year for BBC Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Ukraine and Russia begin second day of biggest prisoner swap - Reuters",
      "published": "2026-12-16T11:55:00+00:00",
      "summary": "Ukraine and Russia begin second day of biggest prisoner swap Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
      "published": "2026-12-16T11:38:08+00:00",
      "summary": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "Volkswagen clears way for Audi division's first US plant - Reuters",
      "published": "2026-12-16T11:32:07+00:00",
      "summary": "Volkswagen clears way for Audi division's first US plant Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "Philippine VP Duterte impeachment trial heads to Senate vote - Reuters",
      "published": "2026-12-16T11:23:25+00:00",
      "summary": "Philippine VP Duterte impeachment trial heads to Senate vote Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent - Reuters",
      "published": "2026-12-16T10:46:09+00:00",
      "summary": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters",
      "published": "2026-12-16T10:39:53+00:00",
      "summary": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Financials, IT stocks lead Indian shares lower - Reuters",
      "published": "2026-12-16T10:38:41+00:00",
      "summary": "Financials, IT stocks lead Indian shares lower Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "France circulates final Lebanon resolution eyeing Thursday UN vote - Reuters",
      "published": "2026-12-16T10:35:38+00:00",
      "summary": "France circulates final Lebanon resolution eyeing Thursday UN vote Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday - Reuters",
      "published": "2026-12-16T10:30:25+00:00",
      "summary": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "EU has right to vet small deals but was too late in Nvidia case, court says - Reuters",
      "published": "2026-12-16T10:29:12+00:00",
      "summary": "EU has right to vet small deals but was too late in Nvidia case, court says Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "G20 leaders diverge from Trump before he dines with Xi - Reuters",
      "published": "2026-12-16T10:28:41+00:00",
      "summary": "G20 leaders diverge from Trump before he dines with Xi Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Trump administration extends Obamacare enrollment period - Reuters",
      "published": "2026-12-16T10:28:18+00:00",
      "summary": "Trump administration extends Obamacare enrollment period Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "India's Tata Motors PV to invest $435 million in new plant in expansion push - Reuters",
      "published": "2026-12-16T10:25:12+00:00",
      "summary": "India's Tata Motors PV to invest $435 million in new plant in expansion push Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters",
      "published": "2026-12-16T10:23:13+00:00",
      "summary": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "India coal mine blast toll rises to 18, hopes of survivors fade - Reuters",
      "published": "2026-12-16T10:13:50+00:00",
      "summary": "India coal mine blast toll rises to 18, hopes of survivors fade Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Rupee trips on dollar rally; extends gains against euro, pound - Reuters",
      "published": "2026-12-16T10:05:32+00:00",
      "summary": "Rupee trips on dollar rally; extends gains against euro, pound Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Trial over Swiss bar fire that killed 41 may be eight years away, lawyer warns - Reuters",
      "published": "2026-12-16T09:52:00+00:00",
      "summary": "Trial over Swiss bar fire that killed 41 may be eight years away, lawyer warns Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "More than 1,000 Russian POWs to return home on Wednesday, Moscow's chief negotiator says - Reuters",
      "published": "2026-12-16T09:39:36+00:00",
      "summary": "More than 1,000 Russian POWs to return home on Wednesday, Moscow's chief negotiator says Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
      "published": "2026-12-16T09:38:58+00:00",
      "summary": "UK inflation sticks at 3.6% ahead of expected BoE rate hike Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters",
-     "published": "2026-12-16T09:24:23+00:00",
-     "summary": "China enters 2027 with upper hand as US trade tensions rumble on Reuters"
     }
    ]
   }
