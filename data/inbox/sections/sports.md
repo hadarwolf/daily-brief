@@ -500,9 +500,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
-     "title": "Le Tissier dreaming of World Cup with England",
-     "published": "2026-12-17T08:14:46+00:00",
-     "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
+     "title": "The evolution of Arsenal - what is the next step for Arteta?",
+     "published": "2026-12-17T08:43:19+00:00",
+     "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?"
     },
     {
      "ref": "bbc_football#1",
@@ -512,9 +512,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#2",
-     "title": "The Spurs player who returned four months after brain surgery",
-     "published": "2026-12-17T07:59:07+00:00",
-     "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham."
+     "title": "Le Tissier dreaming of World Cup with England",
+     "published": "2026-12-17T08:14:46+00:00",
+     "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
     },
     {
      "ref": "bbc_football#3",
@@ -524,33 +524,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#4",
+     "title": "The Spurs player who returned four months after brain surgery",
+     "published": "2026-12-17T07:59:07+00:00",
+     "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham."
+    },
+    {
+     "ref": "bbc_football#5",
      "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
      "published": "2026-12-17T07:32:19+00:00",
      "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Can Palmer salvage his season with Chelsea?",
      "published": "2026-12-17T07:13:29+00:00",
      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?"
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-17T06:28:04+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
      "published": "2026-12-17T06:24:11+00:00",
      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before."
-    },
-    {
-     "ref": "bbc_football#8",
-     "title": "Why Arsenal & Man City enter play-offs without fear",
-     "published": "2026-12-17T00:20:59+00:00",
-     "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
     },
     {
      "ref": "bbc_football#9",
@@ -560,21 +560,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#10",
+     "title": "Why Arsenal & Man City enter play-offs without fear",
+     "published": "2026-12-17T00:20:59+00:00",
+     "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
+    },
+    {
+     "ref": "bbc_football#11",
      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
      "published": "2026-12-16T23:56:54+00:00",
      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
      "published": "2026-12-16T23:24:15+00:00",
      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more."
-    },
-    {
-     "ref": "bbc_football#12",
-     "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-     "published": "2026-12-16T19:54:15+00:00",
-     "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell."
     },
     {
      "ref": "bbc_football#13",
@@ -584,27 +584,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#14",
+     "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+     "published": "2026-12-16T19:54:15+00:00",
+     "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell."
+    },
+    {
+     "ref": "bbc_football#15",
      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
      "published": "2026-12-16T19:05:54+00:00",
      "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Watford owner Pozzo in talks to sell Championship club",
      "published": "2026-12-16T17:59:05+00:00",
      "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
      "published": "2026-12-16T17:57:44+00:00",
      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final."
-    },
-    {
-     "ref": "bbc_football#17",
-     "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-     "published": "2026-12-16T17:52:08+00:00",
-     "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days."
     },
     {
      "ref": "bbc_football#18",
@@ -614,27 +614,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#19",
+     "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+     "published": "2026-12-16T17:52:08+00:00",
+     "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days."
+    },
+    {
+     "ref": "bbc_football#20",
      "title": "Arsenal agree deal to appoint Cushing as manager",
      "published": "2026-12-16T17:22:44+00:00",
      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
      "published": "2026-12-16T16:40:52+00:00",
      "summary": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?"
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Fifa to revamp Peace Prize after Trump controversy",
      "published": "2026-12-16T16:06:39+00:00",
      "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago."
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-     "published": "2026-12-16T16:05:17+00:00",
-     "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month."
     },
     {
      "ref": "bbc_football#23",
@@ -644,9 +644,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#24",
-     "title": "Dundee won't rush finding Pressley's successor - Longwell",
-     "published": "2026-12-16T15:54:07+00:00",
-     "summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach."
+     "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+     "published": "2026-12-16T16:05:17+00:00",
+     "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month."
     }
    ]
   },
@@ -668,141 +668,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#2",
-     "title": "Inter Miami’s Lionel Messi wins historic third Landon Donovan MLS MVP award - MLSsoccer.com",
-     "published": "2026-12-17T06:44:54+00:00",
-     "summary": "Inter Miami’s Lionel Messi wins historic third Landon Donovan MLS MVP award MLSsoccer.com"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami CF (DANTE) v LA Galaxy (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T06:01:34+00:00",
      "summary": "Inter Miami CF (DANTE) v LA Galaxy (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#3",
      "title": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' - The National",
      "published": "2026-12-17T05:19:15+00:00",
      "summary": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' The National"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#4",
      "title": "New York City FC (GRIMACE) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T05:03:21+00:00",
      "summary": "New York City FC (GRIMACE) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#5",
      "title": "LA Galaxy (EXECUTIONER) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T04:05:10+00:00",
      "summary": "LA Galaxy (EXECUTIONER) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#6",
      "title": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T03:06:53+00:00",
      "summary": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (DANTE) v New York City FC (GRIMACE) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T03:06:53+00:00",
      "summary": "Inter Miami CF (DANTE) v New York City FC (GRIMACE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#8",
      "title": "Messi claims third straight MVP - China.org.cn",
      "published": "2026-12-17T02:49:26+00:00",
      "summary": "Messi claims third straight MVP China.org.cn"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#9",
      "title": "LA Galaxy (ADEPT) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T02:08:39+00:00",
      "summary": "LA Galaxy (ADEPT) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (RIVAL) v Atlanta United (GHOST) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T02:08:39+00:00",
      "summary": "Inter Miami CF (RIVAL) v Atlanta United (GHOST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#11",
      "title": "New York City FC (NAVY) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T01:28:26+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami CF vs. Nashville SC - Live Score - March 06, 2027 - FOX Sports",
      "published": "2026-12-17T01:11:16+00:00",
      "summary": "Inter Miami CF vs. Nashville SC - Live Score - March 06, 2027 FOX Sports"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Whitecaps FC (RESISTANCE) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T00:12:05+00:00",
      "summary": "Whitecaps FC (RESISTANCE) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (THREAT) v New York City FC (MARS) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T23:07:37+00:00",
      "summary": "Inter Miami CF (THREAT) v New York City FC (MARS) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (THREAT) v Whitecaps FC (RESISTANCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T23:07:35+00:00",
      "summary": "Inter Miami CF (THREAT) v Whitecaps FC (RESISTANCE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#16",
      "title": "Gerardo Valenzuela scores first professional goal against Inter Miami - ESPN",
      "published": "2026-12-16T22:25:00+00:00",
      "summary": "Gerardo Valenzuela scores first professional goal against Inter Miami ESPN"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#17",
      "title": "Suárez: I'm not ready to retire and will continue playing alongside Lionel Messi - AllFootball",
      "published": "2026-12-16T22:21:14+00:00",
      "summary": "Suárez: I'm not ready to retire and will continue playing alongside Lionel Messi AllFootball"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF (THREAT) v Atlanta United (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T22:09:19+00:00",
      "summary": "Inter Miami CF (THREAT) v Atlanta United (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#19",
      "title": "New York City FC (MARS) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T21:21:08+00:00",
      "summary": "New York City FC (MARS) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF: Top Academy Moments in 2026 - Inter Miami CF",
      "published": "2026-12-16T20:39:06+00:00",
      "summary": "Inter Miami CF: Top Academy Moments in 2026 Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF vs. D.C. United - Live Score - March 31, 2027 - FOX Sports",
      "published": "2026-12-16T19:53:27+00:00",
      "summary": "Inter Miami CF vs. D.C. United - Live Score - March 31, 2027 FOX Sports"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#22",
      "title": "Deck the Halls in Pink & Black: Give the Gift of Inter Miami this Holiday Season - Inter Miami CF",
      "published": "2026-12-16T19:18:04+00:00",
      "summary": "Deck the Halls in Pink & Black: Give the Gift of Inter Miami this Holiday Season Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#23",
      "title": "Messi Becomes First MLS Player to Win MVP Three Straight Years - 조선일보",
      "published": "2026-12-16T19:00:28+00:00",
      "summary": "Messi Becomes First MLS Player to Win MVP Three Straight Years 조선일보"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Luis Suárez addresses retiring alongside Lionel Messi with Inter Miami star’s future uncertain - Yahoo Sports",
+     "published": "2026-12-16T18:56:58+00:00",
+     "summary": "Luis Suárez addresses retiring alongside Lionel Messi with Inter Miami star’s future uncertain Yahoo Sports"
     }
    ]
   },

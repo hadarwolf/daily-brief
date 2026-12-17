@@ -24,9 +24,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#1",
-     "title": "Associated Press News: Breaking News | Latest News Today - AP News",
-     "published": "2026-12-17T07:38:55+00:00",
-     "summary": "Associated Press News: Breaking News | Latest News Today AP News"
+     "title": "Italy’s family-run Beretta marks 500 years, from Venetian gun barrels to Olympic shooting - AP News",
+     "published": "2026-12-17T06:46:00+00:00",
+     "summary": "Italy’s family-run Beretta marks 500 years, from Venetian gun barrels to Olympic shooting AP News"
     },
     {
      "ref": "ap_world#2",
@@ -108,63 +108,63 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#15",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-17T01:21:49+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "Heisman Trophy finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year - AP News",
+     "published": "2026-12-17T00:56:00+00:00",
+     "summary": "Heisman Trophy finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year AP News"
+    },
+    {
+     "ref": "ap_world#17",
      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge - AP News",
      "published": "2026-12-17T00:46:00+00:00",
      "summary": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says - AP News",
      "published": "2026-12-16T23:51:00+00:00",
      "summary": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#19",
      "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report - AP News",
      "published": "2026-12-16T23:48:00+00:00",
      "summary": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#20",
      "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible - AP News",
      "published": "2026-12-16T23:46:00+00:00",
      "summary": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#21",
      "title": "McConnell’s official portrait unveiled in a final Senate farewell - AP News",
      "published": "2026-12-16T23:39:00+00:00",
      "summary": "McConnell’s official portrait unveiled in a final Senate farewell AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#22",
      "title": "New California law bans 4 ingredients used in common candies. It’s setting a national trend - AP News",
      "published": "2026-12-16T23:34:00+00:00",
      "summary": "New California law bans 4 ingredients used in common candies. It’s setting a national trend AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#23",
      "title": "How the proposed 20% cap on international players might alter college sports - AP News",
      "published": "2026-12-16T23:30:17+00:00",
      "summary": "How the proposed 20% cap on international players might alter college sports AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#24",
      "title": "Houston is sued over putting limits on ICE cooperation after Democrats win in Texas - AP News",
      "published": "2026-12-16T23:14:00+00:00",
      "summary": "Houston is sued over putting limits on ICE cooperation after Democrats win in Texas AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Tampa Bay Buccaneers running back Bucky Irving excused from team, hints at retirement - AP News",
-     "published": "2026-12-16T23:05:00+00:00",
-     "summary": "Tampa Bay Buccaneers running back Bucky Irving excused from team, hints at retirement AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "National Park Service will now allow guns in visitor centers, other public building areas - AP News",
-     "published": "2026-12-16T23:04:00+00:00",
-     "summary": "National Park Service will now allow guns in visitor centers, other public building areas AP News"
     }
    ]
   },
@@ -174,153 +174,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "published": "2026-12-17T08:39:29+00:00",
+     "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+     "published": "2026-12-17T08:37:35+00:00",
+     "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "Nigeria hit by nationwide blackout after power grid collapse",
      "published": "2026-12-17T08:13:32+00:00",
      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#3",
      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
      "published": "2026-12-17T07:58:48+00:00",
      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#4",
      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
      "published": "2026-12-17T07:52:54+00:00",
      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
     },
     {
-     "ref": "bbc_world#3",
-     "title": "Trump vetoes Epstein files bill minutes before deadline",
-     "published": "2026-12-17T07:32:21+00:00",
-     "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
-    },
-    {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
      "published": "2026-12-17T05:13:55+00:00",
      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
      "published": "2026-12-17T04:43:02+00:00",
      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
      "published": "2026-12-17T02:00:49+00:00",
      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "Two catchy songs, one familiar tune and a $10m dispute",
      "published": "2026-12-17T01:51:07+00:00",
      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
      "published": "2026-12-17T01:42:43+00:00",
      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Young Africans hired to play video games for Chinese players",
      "published": "2026-12-17T01:28:36+00:00",
      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
      "published": "2026-12-17T00:59:09+00:00",
      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#12",
      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
      "published": "2026-12-17T00:30:57+00:00",
      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#13",
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
      "published": "2026-12-17T00:18:13+00:00",
      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#14",
      "title": "Latvian security guard jailed for spying for Russia",
      "published": "2026-12-16T22:15:30+00:00",
      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#15",
      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
      "published": "2026-12-16T21:50:42+00:00",
      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#16",
      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
      "published": "2026-12-16T21:30:21+00:00",
      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
      "published": "2026-12-16T21:19:43+00:00",
      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#18",
      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
      "published": "2026-12-16T19:26:16+00:00",
      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#19",
      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
      "published": "2026-12-16T18:10:29+00:00",
      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#20",
      "title": "Florida couple charged after pet raccoon kills baby at nursery",
      "published": "2026-12-16T17:46:06+00:00",
      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#21",
      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
      "published": "2026-12-16T17:45:34+00:00",
      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners."
     },
     {
-     "ref": "bbc_world#21",
+     "ref": "bbc_world#22",
      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
      "published": "2026-12-16T16:02:12+00:00",
      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
     },
     {
-     "ref": "bbc_world#22",
+     "ref": "bbc_world#23",
      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
      "published": "2026-12-16T15:46:04+00:00",
      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter."
     },
     {
-     "ref": "bbc_world#23",
+     "ref": "bbc_world#24",
      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
      "published": "2026-12-16T14:22:58+00:00",
      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-     "published": "2026-12-16T14:21:56+00:00",
-     "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
     }
    ]
   },
@@ -456,153 +456,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "More than 20 injured as Russian strikes batter southeastern Ukraine - Reuters",
+     "published": "2026-12-17T08:30:21+00:00",
+     "summary": "More than 20 injured as Russian strikes batter southeastern Ukraine Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "US Senate passes Chinese car ban through at least 2042 - Reuters",
+     "published": "2026-12-17T08:28:40+00:00",
+     "summary": "US Senate passes Chinese car ban through at least 2042 Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain - Reuters",
+     "published": "2026-12-17T07:47:51+00:00",
+     "summary": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
      "published": "2026-12-17T07:23:06+00:00",
      "summary": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#4",
      "title": "Asian stocks rally as AI trades roar back, central banks loom - Reuters",
      "published": "2026-12-17T07:07:57+00:00",
      "summary": "Asian stocks rally as AI trades roar back, central banks loom Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#5",
      "title": "London police to scan faces in tourist hotspot in search of wanted criminals - Reuters",
      "published": "2026-12-17T07:00:09+00:00",
      "summary": "London police to scan faces in tourist hotspot in search of wanted criminals Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#6",
      "title": "India coal mine blast toll rises to 33, dozens trapped - Reuters",
      "published": "2026-12-17T06:54:58+00:00",
      "summary": "India coal mine blast toll rises to 33, dozens trapped Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#7",
      "title": "Ex-Marine accused of training Chinese pilots extradited to US from Australia - Reuters",
      "published": "2026-12-17T06:48:50+00:00",
      "summary": "Ex-Marine accused of training Chinese pilots extradited to US from Australia Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#8",
      "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - Reuters",
      "published": "2026-12-17T06:40:50+00:00",
      "summary": "Gold rebounds from two-week low as markets assess Fed rate outlook Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#9",
      "title": "Philippine Senate starts voting in VP Duterte's make-or-break impeachment trial - Reuters",
      "published": "2026-12-17T06:37:11+00:00",
      "summary": "Philippine Senate starts voting in VP Duterte's make-or-break impeachment trial Reuters"
     },
     {
-     "ref": "reuters_world#7",
-     "title": "More than 20 injured as Russian strikes batter southeastern Ukraine - Reuters",
-     "published": "2026-12-17T06:31:43+00:00",
-     "summary": "More than 20 injured as Russian strikes batter southeastern Ukraine Reuters"
-    },
-    {
-     "ref": "reuters_world#8",
-     "title": "US Senate passes Chinese car ban through at least 2042 - Reuters",
-     "published": "2026-12-17T06:13:47+00:00",
-     "summary": "US Senate passes Chinese car ban through at least 2042 Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar - Reuters",
      "published": "2026-12-17T06:06:57+00:00",
      "summary": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions - Reuters",
      "published": "2026-12-17T05:48:59+00:00",
      "summary": "Dollar steady near 21-month peak ahead of ECB, BoE decisions Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Australia warns against panic buying as Woolworths hack leaves some shelves bare - Reuters",
      "published": "2026-12-17T05:38:58+00:00",
      "summary": "Australia warns against panic buying as Woolworths hack leaves some shelves bare Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "How will judges reach a decision in Philippine VP Duterte's impeachment trial? - Reuters",
      "published": "2026-12-17T05:29:28+00:00",
      "summary": "How will judges reach a decision in Philippine VP Duterte's impeachment trial? Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Trump vetoes legislation requiring release of Epstein files - Reuters",
      "published": "2026-12-17T05:01:15+00:00",
      "summary": "Trump vetoes legislation requiring release of Epstein files Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Indian shares hit three-week low as rising crude prices weigh - Reuters",
      "published": "2026-12-17T04:48:48+00:00",
      "summary": "Indian shares hit three-week low as rising crude prices weigh Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision - Reuters",
      "published": "2026-12-17T04:45:15+00:00",
      "summary": "US lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "California police nab more than $200 million in stolen Nvidia chips - Reuters",
      "published": "2026-12-17T04:41:16+00:00",
      "summary": "California police nab more than $200 million in stolen Nvidia chips Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria - Reuters",
      "published": "2026-12-17T04:40:09+00:00",
      "summary": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Israel approves the advancement of new settlement plans in occupied West Bank - Reuters",
      "published": "2026-12-17T04:08:15+00:00",
      "summary": "Israel approves the advancement of new settlement plans in occupied West Bank Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
      "published": "2026-12-17T04:07:17+00:00",
      "summary": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "North Korea's Kim pushes to expand weapons production during factory visit, KCNA says - Reuters",
      "published": "2026-12-17T03:46:28+00:00",
      "summary": "North Korea's Kim pushes to expand weapons production during factory visit, KCNA says Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
      "published": "2026-12-17T02:08:21+00:00",
      "summary": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Dominica's Skerrit wins re-election, extending 22-year rule - Reuters",
      "published": "2026-12-17T01:55:32+00:00",
      "summary": "Dominica's Skerrit wins re-election, extending 22-year rule Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters",
      "published": "2026-12-17T01:47:13+00:00",
      "summary": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
-     "published": "2026-12-17T01:42:08+00:00",
-     "summary": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says Reuters"
     }
    ]
   }

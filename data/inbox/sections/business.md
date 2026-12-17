@@ -131,9 +131,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
+     "title": "US Futures Climb as Oil Rally Weighs on Treasuries: Markets Wrap",
      "published": "2026-12-16T22:13:27+00:00",
-     "summary": "Stocks climbed as a flurry of artificial intelligence partnerships and financing deals rekindled investor appetite for technology shares. Bonds slumped amid expectations of tighter global monetary policy and rising oil prices."
+     "summary": "A recovery in US stocks is carrying into a second day as investors look to Micron Technology Inc.’s earnings and fresh scrutiny of US chip exports to test whether the artificial intelligence trade is turning a corner."
     }
    ]
   },
@@ -149,7 +149,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#1",
-     "title": "Donald Trump vetoes bill to release more Epstein files",
+     "title": "Trump vetoes bill to release more Epstein files",
      "published": "2026-12-17T06:41:55+00:00",
      "summary": "US president says legislation would not ‘result in additional public transparency’"
     },
@@ -209,14 +209,14 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "המסחר בת\"א נפתח בעליות; מדד ת\"א 35 עולה ב-0.7%, הדולר נחלש ל-3.36 שקלים",
-     "published": "2026-12-17T08:14:45+00:00"
+     "title": "עליות של עד 1% בבורסות אירופה — לקראת יום של העלאות צפויות בריבית",
+     "published": "2026-12-17T08:19:00+00:00",
+     "summary": "מחירי הנפט עולים ב–2%; איראן טוענת כי ארבע מכליות התפוצצו במצר הורמוז ■ אסיה נסגרה בעליות; טוקיו קפצה ב–3% בהובלת סופטבנק שזינקה ביותר מ–11%; פיינננשל טיימס דיווח על תוכנית אמריקאית לרכוש 15% מסמסונג, הצדדים מכחישים; TSMC הודיעה על השקעה של יותר מ–22 מיליארד דולר במתקני ייצור חדשים בטקסס ■ מניות השבבים זינקו אמש והובילו את וול סטריט לעליות; נאסד\"ק טיפס ב–1.5%"
     },
     {
      "ref": "themarker#1",
-     "title": "אסיה נסגרה בעליות; טוקיו קפצה ב–3% בהובלת סופטבנק שזינקה ביותר מ–11%",
-     "published": "2026-12-17T08:07:00+00:00",
-     "summary": "מחירי הנפט עולים ב–2%; איראן טוענת כי ארבע מכליות התפוצצו במצר הורמוז ■ פיינננשל טיימס דיווח על תוכנית אמריקאית לרכוש 15% מסמסונג, הצדדים מכחישים; TSMC הודיעה על השקעה של יותר מ–22 מיליארד דולר במתקני ייצור חדשים בטקסס ■ מניות השבבים זינקו והובילו את וול סטריט לעליות; נאסד\"ק טיפס ב–1.5%; הדולר קפץ ב–0.8% מול סל המטבעות"
+     "title": "המסחר בת\"א נפתח בעליות; מדד ת\"א 35 עולה ב-0.7%, הדולר נחלש ל-3.36 שקלים",
+     "published": "2026-12-17T08:14:45+00:00"
     },
     {
      "ref": "themarker#2",
@@ -364,81 +364,81 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "European Indexes Open Higher on Tech Rebound",
+     "published": "2026-12-17T08:45:00+00:00",
+     "summary": "European indexes opened higher after suffering heavy losses over the week on artificial-intelligence trade fears and interest-rate-hike expectations."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets",
+     "published": "2026-12-17T08:35:00+00:00",
+     "summary": "The U.S district court in New York ruled that the money—along with accrued interest—must be moved to a U.S. settlement fund to pay judgment creditors."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
      "published": "2026-12-17T08:16:00+00:00",
      "summary": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#3",
      "title": "BOE Rate-Rise Expectations Could Support Sterling in Near Term",
      "published": "2026-12-17T07:58:00+00:00",
      "summary": "Sterling rose. Market expectations of Bank of England interest rate rises could provide near-term support for sterling, Commerzbank said."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#4",
      "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
      "published": "2026-12-17T07:45:00+00:00",
      "summary": "Santos and partners including ExxonMobil and TotalEnergies approved a final investment decision on a liquefied natural gas project in Papua New Guinea at a gross capital cost of about $13.85 billion."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#5",
      "title": "U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings",
      "published": "2026-12-17T07:10:00+00:00",
      "summary": "​Treasury yields rose as equity sentiment improved, while in Europe, investors turned their attention to Germany’s 2027 borrowing plans and central-bank meetings."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#6",
      "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
      "published": "2026-12-17T05:42:00+00:00",
      "summary": "Investors weighed developments in the tech sector against the prospect of more interest-rate increases by the Federal Reserve."
     },
     {
-     "ref": "wsj_markets#5",
-     "title": "Global Chip Industry Poised to Extend Strong Momentum",
-     "published": "2026-12-17T05:13:00+00:00",
-     "summary": "The global chip industry is likely to continue its strong momentum next year, Daiwa said."
-    },
-    {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Gold Rises in Likely Technical Rebound",
      "published": "2026-12-17T01:27:00+00:00",
      "summary": "Gold rose in Asia in a likely technical rebound after falling sharply overnight."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "Oil Rises; Recent Selling Appears Overdone",
      "published": "2026-12-17T01:21:00+00:00",
      "summary": "Oil gained in Asian trade. Buyers are likely returning to the crude market on technical signs that the recent selling has been overdone, ANZ said."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "Opinion | Time to Grab Putin’s Assets",
      "published": "2026-12-16T23:10:00+00:00",
      "summary": "Trump officials yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#10",
      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
      "published": "2026-12-16T22:49:00+00:00",
      "summary": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#11",
      "title": "Opinion | The Legal Fight Over Prediction Markets",
      "published": "2026-12-16T22:42:00+00:00",
      "summary": "States make a strong case that a CFTC rule violates federalism."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#12",
      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
      "published": "2026-12-16T22:28:00+00:00",
      "summary": "Plus, Mark Walter is in talks to resolve a criminal-fraud probe, and inside Japan’s bet on age tech."
-    },
-    {
-     "ref": "wsj_markets#12",
-     "title": "Auto & Transport Roundup: Market Talk",
-     "published": "2026-12-16T21:58:00+00:00",
-     "summary": "Find insight on Volkswagen, Forvia Hella, TKMS and more in the latest Market Talks covering Auto and Transport."
     },
     {
      "ref": "wsj_markets#13",
@@ -518,9 +518,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4261.5098,
+   "last": 4258.0,
    "prev_close": 4219.4102,
-   "change_pct": 1.0,
+   "change_pct": 0.91,
    "as_of": "2026-12-17"
   },
   "SP500": {
@@ -532,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.363,
+   "last": 3.3617,
    "prev_close": 3.385,
-   "change_pct": -0.65,
+   "change_pct": -0.69,
    "as_of": "2026-12-17"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 86.17,
+   "last": 86.08,
    "prev_close": 86.18,
-   "change_pct": -0.01,
+   "change_pct": -0.12,
    "as_of": "2026-12-17"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45097.6914,
+   "last": 45108.4102,
    "prev_close": 43988.5391,
-   "change_pct": 2.52,
+   "change_pct": 2.55,
    "as_of": "2026-12-17"
   }
  },

@@ -117,114 +117,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא",
-     "published": "2026-12-17T06:02:21+00:00",
-     "summary": "מלחמת האייג'נטים עולה מדרגה בישראל, וכפי שפורסם לראשונה בגיקטיים, היום (ה') הושק בישראל Muse, סוכן ה-AI החכם של חברת Meta. אז מה הוא יודע לעשות? העוזר שחי בענן בניגוד לכלים כמו הצ'אטבוטים הבסיסיים של ChatGPT או Gemini שכולם משתמשים בהם, מיוז הוא סוכן AI שחי בענן משלו, שם יש לו \"מכונה וירטואלית\" שהיא בעצם מחשב […] The post זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#1",
-     "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
-     "published": "2026-12-16T13:44:17+00:00",
-     "summary": "חברת הסייבר והפורנזיקה הדיגיטלית סלברייט הכריזה היום (ד') על הרכישה של סטארטאפ ישראלי בשם Vetric בעסקה בשווי 60 מיליון דולר. אקזיט מבלי לגייס ממשקיעים הסטארטאפ הנרכש, Vetric, מפתח תשתית לאיסוף ועיבוד של מידע פומבי מהרשת, בדגש על רשתות חברתיות. הפלטפורמה של החברה מציעה גישה למידע גלוי מרחבי הרשת והופכת אותו למידע מובנה שארגוני ביטחון והגנה […] The post אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאי"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
-     "published": "2026-12-16T13:15:42+00:00",
-     "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
-     "published": "2026-12-16T12:00:13+00:00",
-     "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink לפרק מערכות כדי להבין איך הן עובדות, למצוא חולשות ולפתור בעיות שמישהו התאמץ להסתיר: תחום הסייבר מציע אתגר טכנולוגי ייחודי שקשה למצוא במחלקות אחרות. השימוש הגובר ב-AI, התפתחות תשתיות הענן והשתכללות שיטות התקיפה הופכים את העבודה בסייבר למגוונת ומרתקת במיוחד. קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, […] The post מחפשים תפקיד שווה בס"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-     "published": "2026-12-16T11:30:47+00:00",
-     "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי"
-    },
-    {
-     "ref": "geektime#5",
-     "title": "ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אותו",
-     "published": "2026-12-16T10:59:25+00:00",
-     "summary": "כולנו כבר נפרדנו מרוברט דאוני ג'וניור ב-2019 כשטוני סטארק הקיש באצבעותיו בפעם האחרונה והציל את היקום מת'אנוס, ויש אפילו מי שהזילו דמעה כש\"ההוכחה שלטוני סטארק יש לב\" צפה לה על המים בסוף \"אנדגיים\". חמש שנים אחרי, כשה-MCU נמצא מרחק שנות אור מהשיא שלו – דיסני החזירה את דאוני לחיינו בהפתעה: הוא יהיה ד\"ר דום בסרט […] The post ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אות"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
-     "published": "2026-12-16T08:51:14+00:00",
-     "summary": "מאת דין שוב ועידן הראל נסו לדמיין יום רגיל, בלי השקה גדולה או קמפיין פרסומי חדש במיליונים, שבו מספר ההרשמות למוצר שלכם במדינה אחת פתאום מזנק פי 35, ממש תוך דקות. מי שמנהל מערכות בסקייל ישאל קודם כל: מי תוקף אותנו? זה מה שקרה לנו בספטמבר 2025. ממשלת נפאל הורתה לחסום 26 פלטפורמות של רשתות […] The post תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#7",
-     "title": "מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ",
-     "published": "2026-12-16T08:01:53+00:00",
-     "summary": "חדשות טובות למשתמשים באייג'נטים כמו אינסטינקט או Dots: רשות התחרות הישראלית הצליחה לבלום את מהלך החסימה העולמי של מטא, לפחות באופן זמני. אין חסימה – עד הודעה חדשה שופטת בית המשפט המחוזי בירושלים, דנה כהן-לקח, קיבלה את בקשתה של רשות התחרות והוציאה היום (ד') צו מניעה זמני במעמד צד אחד נגד מטא ו-WhatsApp. כתוצאה מכך, […] The post מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ app"
-    },
-    {
-     "ref": "geektime#8",
-     "title": "בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל",
-     "published": "2026-12-16T07:48:07+00:00",
-     "summary": "אני לא יודע מה איתכם, אבל שיחת טלפון בשנת 2026 היא אירוע מטרגר, על אחת כמה וכמה אם מדובר במספר לא מזוהה, ופי כמה מונים כשזה קורה בוואטסאפ. נראה שגם בוואטסאפ יודעים ששיחות ממספרים לא מזוהים יכולות להיות מעצבנות, ומציגים אפשרות חדשה לסינון שיחות שראינו בכמה מכשירי דגל בעבר. \"מה אתה רוצה?\" עד כה, יכולתם […] The post בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#9",
-     "title": "רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו לא הנתון הכי מדאיג",
-     "published": "2026-12-16T06:56:54+00:00",
-     "summary": "מה שעד עכשיו היה בעיקר שיחות במיטאפים וכנסים או תחושות שעולות משיטוטים בלינקדאין הופך עכשיו לרשמי. דוח חדש שפרסמה היום (ד') רשות החדשנות חושף ש-27.7% מיזמי ההייטק הישראלים שהקימו חברות ב-2024 עברו להתגורר בחו\"ל. לשם השוואה, ב-2022 שיעור היזמים שמקימים חברות ועוזבים את הארץ עמד על 17.5% בלבד, כלומר זינוק חד של 58% בתוך שנתיים […] The post רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו "
-    },
-    {
-     "ref": "geektime#10",
-     "title": "\"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מנכ\"ל Irregular בריאיון אחרי הגיוס הענק",
-     "published": "2026-12-15T16:47:07+00:00",
-     "summary": "רק לפני כמה חודשים, אם הייתם שואלים את הקוראים הממוצעים מה הם יודעים על הסטארטאפ הישראלי Irregular (אירגולר), התשובה כנראה הייתה קשורה לכותרות המלחיצות על מודל AI ש\"ברח\" מסביבת הבדיקות שלו אל הרשת הפתוחה. תרחיש סקיינט קלאסי, על הנייר, כשחלק מהאצבעות המאשימות הופנו לסטארטאפ הישראלי, שפתאום נדחף לאור הזרקורים. אלא שבשיחה עם דן להב, המנכ\"ל […] The post \"אנחנו מוודאים שסוכני AI לא קושרים קשר נגדנו\": מ"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "מחפשים? הנה 7 משרות טכנולוגיות שלא כדאי לפספס",
-     "published": "2026-12-15T16:03:03+00:00",
-     "summary": "בודקים מה הכיוון הבא שלכם ומחפשים עבודה בהייטק? אז יש לנו חדשות טובות, הגעתם לכתבה שמביאה לכם רשימת משרות פיתוח ומשרות מומלצות בהייטק, בדיוק עבור הרגע הזה שאתם רוצים לרענן את הטייטל. החברות, שמופיעות גם בגיקטיים אינסיידר, מציעות משרות שפתוחות עכשיו ובעמודים שלהן תוכלו לקבל פרטים על החברה, הגישה שלה ללמידה ופיתוח מקצועי, הסטאק הטכנולוגי, […] The post מחפשים? הנה 7 משרות טכנולוגיות שלא כדאי לפספס ap"
-    },
-    {
-     "ref": "geektime#12",
-     "title": "בלי ספויילרים: האם שווה לכם לראות את \"חולית: חלק שלישי\"?",
-     "published": "2026-12-15T14:50:49+00:00",
-     "summary": "איכשהו, שנת 2026 מסתמנת כאחת השנים הטובות ביותר לחובבי הקולנוע בעשור האחרון. עם הצלחות מפתיעות של סרטים \"קטנים\" יחסית כמו Obsession ו-Backrooms, לצד סרטים מפלצתיים כמו \"ספיידרמן: יום חדש\" ו\"האודיסיאה\". ורגע לפני שאנחנו חותמים את השנה הפנומנלית הזאת, ממש כמו באירוע של אפל, יש One More Thing. סליחה, Two More Things, עם שני סרטים קטנטנים […] The post בלי ספויילרים: האם שווה לכם לראות את \"חולית: חלק ש"
-    },
-    {
-     "ref": "geektime#13",
-     "title": "200 מיליון דולר לסטארטאפ הישראלי ששומר שקלוד, ג'מיני ו-GPT לא יעשו שטויות",
-     "published": "2026-12-15T13:50:11+00:00",
-     "summary": "בקיץ האחרון הוצפנו לראשונה בסיפורים על מודלים וסוכנים שהצליחו לחמוק מסביבות הבדיקה שלהם, ולבצע פעולות שלא התבקשו, כולל כמה שהן לא חוקיות. אבל למרות שבכל פעם היה מדובר במעבדת AI אחרת, אחד השמות שחזר שוב ושוב הוא זה של הסטארטאפ הישראלי Irregular, שמתכנן ומפעיל את סביבות הבדיקה של המודלים, ומנסה למנוע מקרים מעין אלו. היום (ג') […] The post 200 מיליון דולר לסטארטאפ הישראלי ששומר שקלוד, ג'מיני ו-GPT לא"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "אתגר Open Hack מטורף שולח את הסוכנים שלכם לפתור תעלומה בתל אביב",
-     "published": "2026-12-15T12:00:12+00:00",
-     "summary": "כדי לפצח את האתגר הזה, לא מספיק לענות על שאלות – ואתם הולכים לעוף על זה: מיקרוסופט מזמינה אתכם ליום Open Hack מעשי שבו תבנו סוכני AI ותשלבו ביניהם כדי להתמודד עם תרחיש עירוני מציאותי. הסוכן שלכם יצטרך לאסוף מידע על תל אביב, להפעיל כלים דרך MCP, להיות מתואם עם סוכן נוסף ולזכור מה כבר […] The post אתגר Open Hack מטורף שולח את הסוכנים שלכם לפתור תעלומה בתל אביב appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#15",
-     "title": "אפל דוחה את הפיצ'רים החדשים שלה, ולא נתפלא אם היא תבטל אותם",
-     "published": "2026-12-15T11:32:49+00:00",
-     "summary": "אמש (ב') שחררה אפל את iOS 27.3, העדכון החדש למערכת ההפעלה של האייפון, לצד עדכונים נוספים למכשיריה, בהם גם ה-Apple Watch. אולם לצד כמה שדרוגים מאוד מעניינים וחשובים, מתברר שכצפוי, אפל דוחה את ההשקה של כמה פיצ'רים מאוד שנויים במחלוקת ממש בדקה ה-90. האם הם בדרך לסל המחזור? הרבה שדרוגים, אבל שני נעדרים בולטים במסגרת […] The post אפל דוחה את הפיצ'רים החדשים שלה, ולא נתפלא אם היא תבטל אותם appeared firs"
-    },
-    {
-     "ref": "geektime#16",
-     "title": "אם לא תשאל את עצמך כל יום למה צריך אותך, מישהו אחר יעשה את זה במקומך",
-     "published": "2026-12-15T09:36:17+00:00",
-     "summary": "\"ביום שבו אנחנו משיקים מוצר, המתחרה שלנו רואה אותו. הוא כבר לא יצטרך לעבוד עליו חמישה חודשים כמונו. הוא יכול להשיק גרסה משלו כבר מחר, תוך שימוש באותם כלים שיש לנו. זה שהגענו לשוק ראשונים כבר לא מספיק. אני לא יכול להגיד לך כמה פעמים אני שואל את מנהלי המוצר שלנו: למה שהלקוח יבחר דווקא […] The post אם לא תשאל את עצמך כל יום למה צריך אותך, מישהו אחר יעשה את זה במקומך appeared first on גיקטיים ."
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -232,13 +124,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
      "published": "2026-12-17T01:12:08+00:00",
-     "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 165 # Comments: 28"
+     "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 168 # Comments: 29"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Linux privilege escalation on every kernel from v4.20",
      "published": "2026-12-17T00:04:32+00:00",
-     "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 362 # Comments: 129"
+     "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 373 # Comments: 133"
     },
     {
      "ref": "hn_frontpage#2",
@@ -256,97 +148,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#4",
      "title": "Windscribe Is Leaving Canada",
      "published": "2026-12-16T22:05:48+00:00",
-     "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 381 # Comments: 60"
+     "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 390 # Comments: 62"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Muse Ember 1.1",
      "published": "2026-12-16T20:31:53+00:00",
-     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 180 # Comments: 80"
+     "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 182 # Comments: 80"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Gemini Live 1 and Gemini Live Duplex 1",
      "published": "2026-12-16T20:07:25+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 297 # Comments: 116"
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 298 # Comments: 117"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Own Your Phone",
      "published": "2026-12-16T19:58:25+00:00",
-     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1115 # Comments: 296"
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1137 # Comments: 304"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Upcoming Critical PHP Security Release",
      "published": "2026-12-16T19:56:01+00:00",
-     "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 245 # Comments: 142"
+     "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 249 # Comments: 145"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Xorg-Server 26.1.0",
      "published": "2026-12-16T19:55:58+00:00",
-     "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 175 # Comments: 91"
+     "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 177 # Comments: 97"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
      "published": "2026-12-16T19:19:40+00:00",
-     "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 433 # Comments: 125"
+     "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 437 # Comments: 125"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-     "published": "2026-12-16T19:15:05+00:00",
-     "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 158 # Comments: 113"
+     "title": "The end of Anna's Archive",
+     "published": "2026-12-16T18:58:40+00:00",
+     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3043 # Comments: 738"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "The end of Anna's Archive",
-     "published": "2026-12-16T18:58:40+00:00",
-     "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3015 # Comments: 730"
+     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+     "published": "2026-12-16T18:45:47+00:00",
+     "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 348 # Comments: 85"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-     "published": "2026-12-16T18:45:47+00:00",
-     "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 344 # Comments: 85"
+     "title": "AI undermines decades of research on effective problem solving",
+     "published": "2026-12-16T16:23:17+00:00",
+     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 488 # Comments: 206"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "AI undermines decades of research on effective problem solving",
-     "published": "2026-12-16T16:23:17+00:00",
-     "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 478 # Comments: 205"
+     "title": "Allstate has been attacked almost continuously by AI tools",
+     "published": "2026-12-16T16:22:03+00:00",
+     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 492 # Comments: 363"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "Allstate has been attacked almost continuously by AI tools",
-     "published": "2026-12-16T16:22:03+00:00",
-     "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 492 # Comments: 362"
+     "title": "Gemini Titanium",
+     "published": "2026-12-16T16:03:28+00:00",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 701 # Comments: 314"
     },
     {
      "ref": "hn_frontpage#16",
-     "title": "Gemini Titanium",
-     "published": "2026-12-16T16:03:28+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 698 # Comments: 315"
+     "title": "What's using all my System Data on iOS?",
+     "published": "2026-12-16T16:00:10+00:00",
+     "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 199 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#17",
-     "title": "What's using all my System Data on iOS?",
-     "published": "2026-12-16T16:00:10+00:00",
-     "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 193 # Comments: 63"
+     "title": "Opensky – Open-source alternative to OpenAI Skydive",
+     "published": "2026-12-16T15:19:06+00:00",
+     "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 509 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#18",
-     "title": "Opensky – Open-source alternative to OpenAI Skydive",
-     "published": "2026-12-16T15:19:06+00:00",
-     "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 504 # Comments: 122"
-    },
-    {
-     "ref": "hn_frontpage#19",
      "title": "Micron and Apple expand partnership with American-made memory",
      "published": "2026-12-16T14:29:14+00:00",
-     "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 470 # Comments: 223"
+     "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 471 # Comments: 224"
     }
    ]
   },
