@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-17",
+  "questions": [
+    {
+      "id": "quiz-business-1",
+      "section": "business",
+      "story_id": "ai-financing-web",
+      "answer_index": 2,
+      "en": {
+        "question": "Why did the Federal Reserve's vice-chair for supervision warn about the financing behind Nvidia, Anthropic and their Wall Street partners?",
+        "options": [
+          "Because Nvidia is selling chips to Anthropic below cost to undercut competitors",
+          "Because TeraWulf refused to disclose its bond interest rate to regulators",
+          "Because the deals create vendor financing where the same small group of firms funds and profits from each other's spending, making the real economics hard to assess from outside",
+          "Because Apollo Global and Blackstone are being investigated for insider trading"
+        ],
+        "explanation": "Nvidia, Anthropic, TeraWulf and their Wall Street backers finance and profit from each other's spending in an opaque, circular arrangement that the Fed's vice-chair for supervision flagged as a financial-stability risk."
+      },
+      "he": {
+        "question": "מדוע סגן יו\"ר הפיקוח של הבנק הפדרלי האמריקאי (Fed) הזהיר מפני אופן המימון מאחורי העסקאות של NVIDIA, Anthropic ושותפותיהן בוול סטריט?",
+        "options": [
+          "כי NVIDIA מוכרת שבבים מתחת לעלות ל-Anthropic כדי להכשיל מתחרות",
+          "כי TeraWulf סירבה לחשוף לרגולטורים את הריבית על האג\"ח שהנפיקה",
+          "כי העסקאות יוצרות מימון ספקים (vendor financing) שבו אותה קבוצה קטנה של חברות מממנת ומרוויחה זו מהוצאותיה של זו, מה שמקשה להעריך מבחוץ את הכלכלה האמיתית של העסקאות",
+          "כי Apollo Global ו-Blackstone נחשדות במסחר פנים"
+        ],
+        "explanation": "NVIDIA, Anthropic, TeraWulf והגופים הפיננסיים שמאחוריהן מממנים ומרוויחים זה מהוצאותיו של זה באופן לא שקוף ומעגלי, מה שסגן יו\"ר הפיקוח של הפד סימן כסיכון ליציבות הפיננסית."
+      }
+    },
+    {
+      "id": "quiz-geopolitics-1",
+      "section": "geopolitics",
+      "story_id": "ukraine-peace-push-g20",
+      "answer_index": 3,
+      "en": {
+        "question": "After Donald Trump said at the G20 that Vladimir Putin wants a Ukraine peace deal but Volodymyr Zelensky does not, how did European leaders respond?",
+        "options": [
+          "They called for Zelensky to resign and allow new elections",
+          "They announced a joint European peacekeeping force for Ukraine",
+          "They froze all military aid to Ukraine pending a ceasefire",
+          "They publicly reaffirmed support for Zelensky and agreed Ukraine could take a further step toward EU membership"
+        ],
+        "explanation": "European leaders pushed back on Trump's framing by publicly reaffirming their backing for Zelensky and moving Ukraine's EU accession forward."
+      },
+      "he": {
+        "question": "אחרי שדונלד טראמפ אמר בפסגת ה-G20 שוולדימיר פוטין רוצה הסכם שלום באוקראינה אך וולודימיר זלנסקי לא, כיצד הגיבו מנהיגי אירופה?",
+        "options": [
+          "הם קראו לזלנסקי להתפטר ולקיים בחירות חדשות",
+          "הם הכריזו על הקמת כוח שמירת שלום אירופי משותף לאוקראינה",
+          "הם הקפיאו את כל הסיוע הצבאי לאוקראינה עד להפסקת אש",
+          "הם הביעו בפומבי תמיכה מחודשת בזלנסקי והסכימו שאוקראינה תוכל לקדם צעד נוסף לקראת חברות באיחוד האירופי"
+        ],
+        "explanation": "מנהיגי אירופה דחו את התיאור של טראמפ באמצעות תמיכה פומבית מחודשת בזלנסקי וקידום תהליך הצטרפות אוקראינה לאיחוד האירופי."
+      }
+    },
+    {
+      "id": "quiz-learn-1",
+      "section": "learn",
+      "story_id": "concept-network-effects",
+      "answer_index": 1,
+      "en": {
+        "question": "What is a network effect, as the term is used for products like WhatsApp or eBay?",
+        "options": [
+          "A product's price drops automatically once a company reaches a large enough customer base",
+          "A product becomes more valuable to each user simply because more people use it, with no change to the product itself",
+          "A marketing technique where a company pays influencers to promote a product on social networks",
+          "A government regulation that forces competing platforms to share their user data"
+        ],
+        "explanation": "Network effects mean a product's value rises for each user as more people join, which is why platforms like WhatsApp or eBay get harder for smaller competitors to beat as they grow."
+      },
+      "he": {
+        "question": "מהו אפקט רשת (network effect), כפי שהמונח משמש למוצרים כמו וואטסאפ או eBay?",
+        "options": [
+          "מחיר המוצר יורד אוטומטית ברגע שהחברה מגיעה למספיק לקוחות",
+          "מוצר הופך לבעל ערך רב יותר עבור כל משתמש פשוט בגלל שיותר אנשים משתמשים בו, בלי שום שינוי במוצר עצמו",
+          "טכניקת שיווק שבה חברה משלמת למשפיענים לקדם מוצר ברשתות החברתיות",
+          "רגולציה ממשלתית שמחייבת פלטפורמות מתחרות לשתף נתוני משתמשים"
+        ],
+        "explanation": "אפקט רשת אומר שערך המוצר עולה עבור כל משתמש ככל שיותר אנשים מצטרפים אליו, ולכן קשה יותר למתחרות קטנות להתחרות בפלטפורמות כמו וואטסאפ או eBay ככל שהן גדלות."
+      }
+    }
+  ]
+}

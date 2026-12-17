@@ -1,0 +1,96 @@
+{
+  "section": "business",
+  "date": "2026-12-17",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-17T03:46:30+00:00",
+  "stories": [
+    {
+      "id": "ai-financing-web",
+      "kind": "analysis",
+      "en": {
+        "headline": "Nvidia, Anthropic and Wall Street Are Financing the AI Boom — and the Fed Doesn't Like What It Sees",
+        "scroll": "Nvidia's near-$17bn chip sale to Anthropic and a high-coupon bond sale for its data-center partner reveal opaque, circular AI financing that the Fed's top regulator now calls a financial-stability risk.",
+        "coffee": "Nvidia is nearing a $17 billion chip sale to Anthropic, the first piece of a financing agreement Jensen Huang struck with Apollo Global, Blackstone, Goldman Sachs and other Wall Street firms. Separately, TeraWulf, a data-center partner that hosts Anthropic's AI infrastructure, sold $5 billion of bonds carrying a steep 10.25% coupon; Anthropic agreed to cover the extra borrowing cost through additional payments over the life of those bonds.\n\nBoth deals are forms of vendor financing: the supplier, or the financial backers behind it, helps fund the customer's purchase, so the same small group of companies — chipmaker, AI lab, private-equity lenders and banks — ends up financing and profiting from each other's spending. That makes the AI buildout's real economics hard to read from outside, which is exactly what worries the Federal Reserve's vice-chair for supervision, who warned this week that increasingly opaque financing behind the data-center boom is becoming a threat to financial stability.\n\nMarkets, for now, read it differently: a wave of AI deals and chip-financing news pushed Asian stocks higher and helped US indexes claw back earlier losses, as investors treated closed deals as reduced uncertainty rather than new risk. The gap between that relief rally and the Fed's unease is the thing worth watching.",
+        "deep": "## Background\n\nWhen a company can't pay cash for something it badly needs, a supplier sometimes agrees to help finance the purchase — lending money to the buyer, or arranging for others to lend it, so the deal happens anyway. This is vendor financing, and it has a long history in capital-intensive industries. In the dot-com era, telecom equipment makers extended billions in credit to young carriers buying their switches and fiber gear; when the carriers couldn't generate enough revenue to repay, the losses hit the vendors directly, and the apparent demand behind the boom turned out to be partly manufactured by the financing itself.\n\nThe AI buildout runs on a similar logic, at a larger scale. Training and running frontier models requires enormous data-center capacity — land, power, cooling and, above all, chips — and the capital needed to build that capacity exceeds what AI labs or even their chip suppliers can easily fund from their own balance sheets. The result is a growing web of financing arrangements that route through private-equity firms and Wall Street banks rather than traditional bank loans, a shift sometimes described as the growth of private credit.\n\n## The story\n\nNvidia is nearing a $17 billion sale of chips to Anthropic. It is the first tranche of a broader financing arrangement that Nvidia chief executive Jensen Huang arranged with Apollo Global, Blackstone, Goldman Sachs and other firms — effectively, Wall Street capital helping Anthropic buy the chips it needs from Nvidia.\n\nAt the same time, TeraWulf, a company that hosts data-center capacity for Anthropic, sold $5 billion of bonds to fund its build-out. Those bonds carry a 10.25% coupon, a high rate for corporate debt that signals lenders see meaningful credit risk in the deal. Anthropic has agreed to help cover that elevated borrowing cost by making extra payments over the life of the bonds — in effect, subsidizing its infrastructure partner's debt so the data centers get built.\n\nLayered together, the two deals show capital moving in a circle: Nvidia sells chips to Anthropic; Wall Street financing backs the purchase; Anthropic also backstops the debt of the partner that houses the chips; and all of it ultimately depends on AI demand generating enough revenue, someday, to repay everyone. The Federal Reserve's vice-chair for supervision flagged exactly this pattern this week, warning that increasingly opaque financing underpinning the data-center build-out poses a threat to financial stability — a notable statement from the official whose job is to watch for exactly these risks.\n\n## Second-order effects\n\nThe immediate risk isn't that any single deal fails — it's concentration and circularity. The same small set of names — Nvidia, Anthropic, a handful of private-equity firms, a handful of banks — is showing up on multiple sides of the same transactions, as supplier, customer, lender and guarantor at once. If AI revenue growth disappoints, losses would not stay contained to one company; they would show up simultaneously in the chipmaker's order book, the AI lab's balance sheet, the data-center operator's bonds and the private-credit funds that bought those bonds.\n\nBecause much of this financing sits in private credit rather than conventional bank loans, it is also harder for regulators and outside investors to see how much leverage is really in the system — the opacity the Fed official pointed to. That is the same structural worry behind the term shadow banking: risk migrating to less-regulated, less-visible corners of the financial system doesn't make the risk smaller, just harder to price until something goes wrong.\n\nMarkets, meanwhile, are reading these headlines as good news for now: a flurry of AI deals and chip-financing announcements helped lift Asian stocks and let US indexes recover some of the week's earlier losses, as investors treated each closed deal as reducing uncertainty about AI capital spending. That is a reasonable short-term reaction to deals getting done, but it sits oddly next to a bank supervisor warning that the financing behind those same deals is becoming harder to assess.\n\n## What to watch next\n\nThree things worth tracking: whether the Nvidia-Anthropic chip sale actually closes on the reported terms; whether other data-center operators have to pay similarly high coupons to raise debt, which would confirm lenders are pricing in real credit risk across the sector and not just at TeraWulf; and whether the Fed's supervisory arm follows its warning with concrete steps — more disclosure requirements, stress-testing of bank exposure to AI-linked private credit, or just louder public commentary. None of this means the AI buildout is a bubble; it means the financing underneath it is now complex enough that even the people whose job is to monitor financial stability are saying they cannot fully see through it."
+      },
+      "he": {
+        "headline": "אנבידיה, אנתרופיק ו'וול סטריט' מממנות את פריחת ה-AI — והפד לא אוהב את מה שהוא רואה",
+        "scroll": "עסקת שבבים של כמעט 17 מיליארד דולר בין אנבידיה לאנתרופיק, לצד מכירת אג\"ח בריבית (coupon) גבוהה של 10.25% לשותפת תשתיות שלה, חושפות מימון מעגלי ואטום לבניית תשתיות ה-AI, שסגן יו\"ר הפיקוח של הפד כבר מכנה סיכון ליציבות הפיננסית (financial stability).",
+        "coffee": "אנבידיה מתקרבת לעסקה למכירת שבבים בהיקף של כ-17 מיליארד דולר לאנתרופיק (Anthropic) — החלק הראשון בהסדר מימון רחב יותר שגיבש מנכ\"ל אנבידיה ג'נסן הואנג עם אפולו גלובל (Apollo Global), בלקסטון (Blackstone), גולדמן זאקס ועוד גופי וול סטריט. במקביל, חברת טרהוולף (TeraWulf), שמפעילה עבור אנתרופיק מרכזי נתונים (data centers), מכרה אג\"ח ב-5 מיליארד דולר עם קופון (coupon) גבוה של 10.25% — ואנתרופיק התחייבה לכסות חלק מעלות המימון הגבוהה הזו באמצעות תשלומים נוספים לאורך חיי האג\"ח.\n\nשתי העסקאות הן צורה של מימון ספקים (vendor financing): הספק, או הגופים הפיננסיים מאחוריו, בעצם מסייע לממן את רכישת הלקוח — כך שאותה קבוצה מצומצמת של חברות (יצרנית השבבים, מעבדת ה-AI, קרנות הפרייבט אקוויטי (private equity) והבנקים) מממנת ומרוויחה זו מזו בו-זמנית. זה מקשה להעריך מבחוץ את הכלכלה האמיתית של בניית תשתיות ה-AI — בדיוק מה שמדאיג את סגן יו\"ר הפיקוח של הבנק הפדרלי, שהזהיר השבוע כי המימון ההולך ונעשה אטום יותר מאחורי גאות מרכזי הנתונים הופך לאיום על היציבות הפיננסית.\n\nהשווקים, לעת עתה, קוראים את זה אחרת: גל של עסקאות AI וחדשות על מימון שבבים דחף את המניות באסיה למעלה וסייע למדדים האמריקאים למחוק חלק מהירידות המוקדמות של השבוע, כשמשקיעים מתייחסים לעסקאות שנסגרות כהפחתת אי-ודאות ולא כסיכון חדש. הפער בין ראלי ההקלה הזה לאי-הנוחות של הפד הוא מה שכדאי לעקוב אחריו.",
+        "deep": "## רקע\n\nכשחברה לא יכולה לשלם במזומן על משהו שהיא זקוקה לו נואשות, לפעמים הספק מסכים לעזור לממן את הרכישה — להלוות לקונה כסף, או לדאוג שאחרים ילוו לו, כדי שהעסקה בכל זאת תצא לפועל. זהו מימון ספקים (vendor financing), ויש לו היסטוריה ארוכה בענפים עתירי הון. בעידן הדוט-קום, יצרניות ציוד טלקום העניקו אשראי של מיליארדי דולרים לחברות תקשורת צעירות שקנו מהן ציוד מיתוג וסיבים אופטיים; כשהחברות האלה לא הצליחו לייצר מספיק הכנסות כדי להחזיר את החוב, ההפסדים פגעו ישירות ביצרניות עצמן, והתברר שחלק מה\"ביקוש\" שהניע את הגאות נוצר בעצם על ידי המימון עצמו.\n\nבניית תשתיות ה-AI פועלת לפי היגיון דומה, בקנה מידה גדול יותר. אימון והפעלה של מודלים מתקדמים דורשים קיבולת עצומה של מרכזי נתונים (data centers) — קרקע, חשמל, קירור ובעיקר שבבים — וההון הנדרש לבנות את הקיבולת הזו חורג מהיכולת של מעבדות ה-AI, ואפילו של יצרניות השבבים שמספקות להן, לממן מתוך המאזן העצמי שלהן. התוצאה היא רשת הולכת וגדלה של הסדרי מימון שעוברים דרך קרנות פרייבט אקוויטי (private equity) ובנקי השקעות במקום הלוואות בנקאיות מסורתיות — מגמה שמכונה לעיתים צמיחת האשראי הפרטי (private credit).\n\n## הסיפור\n\nאנבידיה מתקרבת למכירת שבבים בהיקף של כ-17 מיליארד דולר לאנתרופיק. לפי הדיווחים, זהו הפלח הראשון בהסדר מימון רחב יותר שגיבש מנכ\"ל אנבידיה ג'נסן הואנג עם אפולו גלובל, בלקסטון, גולדמן זאקס וגופים נוספים — בפועל, הון של וול סטריט מסייע לאנתרופיק לקנות את השבבים שהיא צריכה מאנבידיה.\n\nבמקביל, טרהוולף — חברה שמפעילה עבור אנתרופיק קיבולת של מרכזי נתונים — מכרה אג\"ח בהיקף 5 מיליארד דולר כדי לממן את ההקמה. האג\"ח האלה נושאות קופון של 10.25%, ריבית גבוהה לחוב תאגידי שמאותתת שהמלווים רואים בעסקה סיכון אשראי (credit risk) משמעותי. אנתרופיק התחייבה לסייע לכסות את עלות המימון הגבוהה הזו באמצעות תשלומים נוספים לאורך חיי האג\"ח — למעשה, לסבסד את החוב של שותפת התשתיות שלה כדי שמרכזי הנתונים ייבנו.\n\nיחד, שתי העסקאות מראות הון שזורם במעגל: אנבידיה מוכרת שבבים לאנתרופיק; מימון של וול סטריט עומד מאחורי הרכישה; אנתרופיק גם מגבה את החוב של השותפה שמאחסנת את השבבים הללו; וכל זה תלוי בסופו של דבר בכך שהביקוש ל-AI ייצר, יום אחד, מספיק הכנסות כדי להחזיר לכולם. סגן יו\"ר הפיקוח של הבנק הפדרלי הצביע בדיוק על הדפוס הזה השבוע, כשהזהיר שהמימון ההולך ונעשה אטום יותר מאחורי בניית מרכזי הנתונים הופך לאיום על היציבות הפיננסית — הצהרה בולטת מצד הגורם שתפקידו בדיוק לפקח על סיכונים כאלה.\n\n## השפעות מסדר שני\n\nהסיכון המיידי אינו שעסקה בודדת תיכשל — אלא ריכוזיות (concentration) ומעגליות. אותה קבוצה מצומצמת של שמות (אנבידיה, אנתרופיק, כמה קרנות פרייבט אקוויטי, כמה בנקים) מופיעה בכמה צדדים בו-זמנית של אותן עסקאות — כספק, כלקוח, כמלווה וכערב. אם צמיחת ההכנסות מ-AI תאכזב, ההפסדים לא יישארו מבודדים בחברה אחת; הם יופיעו בו-זמנית בספר ההזמנות של יצרנית השבבים, במאזן של מעבדת ה-AI, באג\"ח של מפעילת מרכז הנתונים ובקרנות האשראי הפרטי שרכשו את האג\"ח האלה.\n\nמכיוון שחלק גדול מהמימון הזה יושב באשראי פרטי ולא בהלוואות בנקאיות רגילות, גם קשה יותר לרגולטורים ולמשקיעים חיצוניים לראות כמה מינוף (leverage) באמת קיים במערכת — זו האטימות שעליה הצביע הגורם בפד. זה בדיוק החשש המבני שמאחורי המושג \"בנקאות צללים\" (shadow banking): סיכון שנודד לפינות פחות מפוקחות ופחות גלויות של המערכת הפיננסית לא הופך קטן יותר, רק קשה יותר לתמחר עד שמשהו משתבש.\n\nבינתיים, השווקים קוראים את הכותרות האלה כחדשות טובות: גל של עסקאות AI והודעות על מימון שבבים עזר למניות באסיה לעלות ולמדדים האמריקאיים למחוק חלק מהירידות המוקדמות של השבוע, כשמשקיעים מתייחסים לכל עסקה שנסגרת כהפחתת אי-ודאות לגבי ההשקעות ההוניות (capex) בתחום ה-AI. זו תגובה סבירה לטווח קצר לעסקאות שנסגרות, אבל היא יושבת לא בנוח לצד אזהרה של מפקח בנקאי שהמימון מאחורי אותן עסקאות בדיוק הופך קשה יותר להערכה.\n\n## מה לעקוב אחריו\n\nשלושה דברים שכדאי לעקוב אחריהם: האם עסקת השבבים בין אנבידיה לאנתרופיק אכן תיסגר בתנאים המדווחים; האם מפעילות מרכזי נתונים נוספות ייאלצו לשלם קופונים גבוהים בדומה כדי לגייס חוב — מה שיאשר שהמלווים מתמחרים סיכון אשראי אמיתי בכל הענף, ולא רק אצל טרהוולף; והאם זרוע הפיקוח של הפד תגבה את האזהרה בצעדים קונקרטיים — דרישות גילוי נרחבות יותר, בדיקות לחץ (stress tests) לחשיפת הבנקים לאשראי פרטי הקשור ל-AI, או סתם הצהרות פומביות נוקבות יותר. שום דבר מכל זה לא אומר שבניית תשתיות ה-AI היא בהכרח בועה; זה אומר שהמימון שמאחוריה הפך מורכב דיו שגם מי שתפקידו לפקח על היציבות הפיננסית מודה שהוא לא רואה אותו עד הסוף."
+      },
+      "tags": [
+        "ai",
+        "financing",
+        "nvidia",
+        "anthropic"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+          "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Top Fed official warns of threat to financial stability from AI boom",
+          "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Asian Stocks Rally on Wave of AI Deals, Oil Climbs: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4219.4102,
+      "prev_close": 4201.23,
+      "change_pct": 0.43,
+      "as_of": "2026-12-16"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 6974.0801,
+      "prev_close": 6893.46,
+      "change_pct": 1.17,
+      "as_of": "2026-12-16"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3731,
+      "prev_close": 3.385,
+      "change_pct": -0.35,
+      "as_of": "2026-12-17"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 86.31,
+      "prev_close": 83.17,
+      "change_pct": 3.78,
+      "as_of": "2026-12-16"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 44835.6797,
+      "prev_close": 44234.3945,
+      "change_pct": 1.36,
+      "as_of": "2026-12-17"
+    }
+  }
+}
