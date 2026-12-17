@@ -115,7 +115,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    "year": 1939,
    "text": "World War II: After sustaining moderate damage in the Battle of the River Plate two days earlier, the German cruiser Graf Spee was scuttled by its commander, Hans Langsdorff, to avoid its internment by Uruguay.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, Germany, Austria, and Japan were occupied, and German and Japanese leaders were tried for war crimes."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
