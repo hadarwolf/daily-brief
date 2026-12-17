@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -37,8 +37,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "aeon#1",
      "title": "Structural limits",
      "published": "2026-12-15T11:00:00+00:00",
-     "summary": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
-     "full_text_file": "essays/aeon_1.txt"
+     "summary": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon"
     },
     {
      "ref": "aeon#2",
@@ -129,12 +128,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "The Seven Virtues of Informing",
      "published": "2026-12-07T21:00:03+00:00",
      "summary": "As an individual, your strength as a rationalist is your ability to be more confused by fiction than reality . In a group, a strong rationalist is someone for whom the truth flows through them freely, but falsehood encounters friction. Does the information you emit reliably come out cleaner and more accurate than when it came to you? Do you direct it to the people who need it most? How easily can "
-    },
-    {
-     "ref": "lesswrong_curated#2",
-     "title": "A cat-belling problem for FDT",
-     "published": "2026-12-02T22:44:51+00:00",
-     "summary": "[AI disclosure: I used Opus 5.5 for light edits after my first draft] Functional decision theory (Yudkowsky and Soares 2017) proposes choosing actions as follows (equation 4 in the paper): Here is the agent's probability distribution, is a graph saying how changing a logical variable affects other variables, is the observation history, and is utility. The underlines denote dequoting: is a variable"
     }
    ]
   },
@@ -144,89 +137,90 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "AI in science: early insights",
+     "published": "2026-12-16T19:58:32+00:00",
+     "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode […] The post AI in science: early insights appeared first on M",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Wednesday assorted links",
+     "published": "2026-12-16T16:50:42+00:00",
+     "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared fi"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "*Google on the Brink*",
      "published": "2026-12-16T08:13:55+00:00",
      "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter […] The post *Google on the Brink* appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Where do the very talented women end up?",
      "published": "2026-12-16T05:43:30+00:00",
      "summary": "The data-driven results of this paper are consistent with my intuitions: Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives’ military conscription tests, show that women in 1970 […] The post Whe",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Why Chicago was beautiful? (from my email)",
      "published": "2026-12-15T19:59:46+00:00",
      "summary": "In 1894, the builders of the Chicago Stock Exchange spent as much on ornamental iron as they did on plumbing, gas, and sewers combined. From Adler & Sullivan’s original construction cost breakdown: Construction category Approximate original cost Structural iron $134,050 Ornamental iron $70,000 Plumbing, gas and sewers $70,000 Entire building $1,131,555 From 6.3 Astra…responding to pics […] The pos"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Tuesday assorted links",
      "published": "2026-12-15T17:30:03+00:00",
      "summary": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter.” (Sweden) 5. Non-fiction recommended on MR over the years. 6. Is insurance […] The post Tuesday assorted links appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
      "published": "2026-12-15T12:13:27+00:00",
      "summary": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won’t happen in 2027. Even some […] The post My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments appeared firs",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Los Angeles in the late 1980s",
      "published": "2026-12-15T07:36:31+00:00",
      "summary": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets. Nothing had burnt down yet, […] The post Los Angeles in the late 1980s appeared first on Marginal REV"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "How does time allocation change during Xmas season?",
      "published": "2026-12-15T05:51:29+00:00",
      "summary": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative […] The post How does time allocation change du"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Is there a serious cost-benefit study of recent sports gambling?",
      "published": "2026-12-15T01:37:56+00:00",
      "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today. The post Is there a serious cost-benefit study of recent sports gambling? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Incentives matter",
      "published": "2026-12-14T19:25:57+00:00",
      "summary": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money. Last year […] The post Incentives matter appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Monday assorted links",
      "published": "2026-12-14T16:27:49+00:00",
      "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job […] The post Monday assorted li"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "How AI can revolutionize historical research",
      "published": "2026-12-14T08:26:09+00:00",
      "summary": "Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance […] The post How AI can revolutionize h"
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "There is a teen mental health recovery in the UK as well",
      "published": "2026-12-14T05:25:13+00:00",
      "summary": "So we’d be primed to ignore the recent review in the British Journal of Clinical Psychology of studies tracking some 80,000 young people in 15 countries. The study asks how much of the (undoubted) rise in young people’s anxiety and depression is down to social media use. It puts a number on it: 1 per […] The post There is a teen mental health recovery in the UK as well appeared first on Marginal R"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Dealing with robots and existential risk (from the comments)",
-     "published": "2026-12-13T19:51:51+00:00",
-     "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g. […] The post Dealing with robots and existential risk (from the comments) appeared first on Marginal R"
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Sunday assorted links",
-     "published": "2026-12-13T16:56:34+00:00",
-     "summary": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite liked that show, and surely it is on the verge of becoming more […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -236,16 +230,16 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "psyche#0",
-     "title": "How to become dirtbag rich",
+     "title": "Why catharsis isn’t the answer to anger",
      "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+     "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
      "full_text_file": "essays/psyche_0.txt"
     },
     {
      "ref": "psyche#1",
-     "title": "Why catharsis isn’t the answer to anger",
+     "title": "How to become dirtbag rich",
      "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
      "full_text_file": "essays/psyche_1.txt"
     },
     {
@@ -259,8 +253,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "psyche#3",
      "title": "Horseback spirituality",
      "published": "2026-12-15T11:00:00+00:00",
-     "summary": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche",
-     "full_text_file": "essays/psyche_3.txt"
+     "summary": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche"
     },
     {
      "ref": "psyche#4",
@@ -300,15 +293,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#10",
-     "title": "Your daydreams are stranger than you think",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
-    },
-    {
-     "ref": "psyche#11",
      "title": "Someone else’s war",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
+    },
+    {
+     "ref": "psyche#11",
+     "title": "Your daydreams are stranger than you think",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
     },
     {
      "ref": "psyche#12",
@@ -336,38 +329,40 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "quanta#0",
+     "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+     "published": "2026-12-16T14:55:43+00:00",
+     "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+     "full_text_file": "essays/quanta_0.txt"
+    },
+    {
+     "ref": "quanta#1",
      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
      "published": "2026-12-14T14:50:19+00:00",
      "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine"
     },
     {
-     "ref": "quanta#1",
+     "ref": "quanta#2",
      "title": "The AI Avalanche Continues to Sweep Over Math",
      "published": "2026-12-11T16:15:03+00:00",
      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine"
     },
     {
-     "ref": "quanta#2",
+     "ref": "quanta#3",
      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
      "published": "2026-12-09T17:05:25+00:00",
      "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine"
     },
     {
-     "ref": "quanta#3",
+     "ref": "quanta#4",
      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
      "published": "2026-12-07T15:30:54+00:00",
      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine"
-    },
-    {
-     "ref": "quanta#4",
-     "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-     "published": "2026-12-04T15:16:26+00:00",
-     "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine"
     }
    ]
   }
  ],
  "recently_featured": [
+  "AlphaFold Is a Triumph of Prediction, Not a Solution to Protein Folding",
   "America's Liberal Consensus Was Never a Compliment — It Was a Warning",
   "AI Models Are Now Proving Decades-Old Math Conjectures Faster Than Anyone Can Announce Them",
   "Tyler Cowen's Six Kinds of 'AI Disempowerment' — and Why Most Aren't Obviously Bad",
@@ -396,8 +391,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "If AI Isn't Conscious, Maybe Achilles Wasn't Either",
   "M.C. Escher Never Passed a Math Class. He Still Found Its Deepest Symmetries by Eye.",
   "Twenty years of precision cosmology hint that dark energy isn't constant after all",
-  "Grain Didn't Build States — Horses, Boats and Conquest Did, a Historian Argues",
-  "A New Answer to Why Anything Exists At All"
+  "Grain Didn't Build States — Horses, Boats and Conquest Did, a Historian Argues"
  ]
 }
 </input>
