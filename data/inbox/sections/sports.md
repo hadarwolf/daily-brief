@@ -656,27 +656,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' - The National",
+     "published": "2026-12-17T09:03:58+00:00",
+     "summary": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' The National"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "Whitecaps, Revs chase first title, look to overcome past MLS Cup flops - Miami Herald",
      "published": "2026-12-17T08:21:08+00:00",
      "summary": "Whitecaps, Revs chase first title, look to overcome past MLS Cup flops Miami Herald"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Luis Suárez drops a hint about his Inter Miami future - Diario AS",
      "published": "2026-12-17T07:54:34+00:00",
      "summary": "Luis Suárez drops a hint about his Inter Miami future Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami CF (DANTE) v LA Galaxy (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T06:01:34+00:00",
      "summary": "Inter Miami CF (DANTE) v LA Galaxy (EXECUTIONER) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#3",
-     "title": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' - The National",
-     "published": "2026-12-17T05:19:15+00:00",
-     "summary": "Lionel Messi has 'two or three years' left as Cristiano Ronaldo rivalry drives 'two animals' The National"
     },
     {
      "ref": "gnews_inter_miami#4",
@@ -686,75 +686,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#5",
+     "title": "Messi-less Miami win on Casemiro debut - New Age BD",
+     "published": "2026-12-17T04:50:28+00:00",
+     "summary": "Messi-less Miami win on Casemiro debut New Age BD"
+    },
+    {
+     "ref": "gnews_inter_miami#6",
      "title": "LA Galaxy (EXECUTIONER) v Inter Miami CF (DANTE) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T04:05:10+00:00",
      "summary": "LA Galaxy (EXECUTIONER) v Inter Miami CF (DANTE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T03:06:53+00:00",
      "summary": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Inter Miami CF (DANTE) v New York City FC (GRIMACE) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T03:06:53+00:00",
      "summary": "Inter Miami CF (DANTE) v New York City FC (GRIMACE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Messi claims third straight MVP - China.org.cn",
      "published": "2026-12-17T02:49:26+00:00",
      "summary": "Messi claims third straight MVP China.org.cn"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "LA Galaxy (ADEPT) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T02:08:39+00:00",
      "summary": "LA Galaxy (ADEPT) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami CF (RIVAL) v Atlanta United (GHOST) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T02:08:39+00:00",
      "summary": "Inter Miami CF (RIVAL) v Atlanta United (GHOST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "New York City FC (NAVY) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T01:28:26+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Inter Miami CF vs. Nashville SC - Live Score - March 06, 2027 - FOX Sports",
      "published": "2026-12-17T01:11:16+00:00",
      "summary": "Inter Miami CF vs. Nashville SC - Live Score - March 06, 2027 FOX Sports"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Whitecaps FC (RESISTANCE) v Inter Miami CF (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T00:12:05+00:00",
      "summary": "Whitecaps FC (RESISTANCE) v Inter Miami CF (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (THREAT) v New York City FC (MARS) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T23:07:37+00:00",
      "summary": "Inter Miami CF (THREAT) v New York City FC (MARS) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (THREAT) v Whitecaps FC (RESISTANCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-16T23:07:35+00:00",
      "summary": "Inter Miami CF (THREAT) v Whitecaps FC (RESISTANCE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#16",
-     "title": "Gerardo Valenzuela scores first professional goal against Inter Miami - ESPN",
-     "published": "2026-12-16T22:25:00+00:00",
-     "summary": "Gerardo Valenzuela scores first professional goal against Inter Miami ESPN"
     },
     {
      "ref": "gnews_inter_miami#17",
@@ -812,15 +812,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
-     "title": "Deni Avdija Prop Picks & Prediction - 12/17/26 - Picks and Parlays",
-     "published": "2026-12-17T06:52:00+00:00",
-     "summary": "Deni Avdija Prop Picks & Prediction - 12/17/26 Picks and Parlays"
+     "title": "Trail Blazers vs. Pacers Time, TV & Stream – Dec. 17 - FOX SPORTS 550 The ZONE",
+     "published": "2026-12-17T07:48:47+00:00",
+     "summary": "Trail Blazers vs. Pacers Time, TV & Stream – Dec. 17 FOX SPORTS 550 The ZONE"
     },
     {
      "ref": "gnews_israeli_nba#1",
-     "title": "Portland Trail Blazers at Denver Nuggets - NBA Game Summary - Nov 02, 2026 - USA Today",
-     "published": "2026-12-17T05:45:37+00:00",
-     "summary": "Portland Trail Blazers at Denver Nuggets - NBA Game Summary - Nov 02, 2026 USA Today"
+     "title": "Deni Avdija Prop Picks & Prediction - 12/17/26 - Picks and Parlays",
+     "published": "2026-12-17T06:52:00+00:00",
+     "summary": "Deni Avdija Prop Picks & Prediction - 12/17/26 Picks and Parlays"
     },
     {
      "ref": "gnews_israeli_nba#2",
