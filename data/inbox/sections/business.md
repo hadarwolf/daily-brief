@@ -18,92 +18,92 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Funeral Wreaths Mark Bank of Korea Staff’s Relocation Protest",
+     "published": "2026-12-17T08:13:09+00:00",
+     "summary": "Bank of Korea employees lined central bank’s headquarters with funeral-style wreaths and announced plans for head-shaving protests as they mount a fierce campaign against a possible relocation out of Seoul."
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
      "published": "2026-12-17T07:36:06+00:00",
      "summary": "UBS Group AG’s asset management arm has won a mandate to manage about £70 billion ($89.4 billion) of equities for Scottish Widows, one of the largest such appointments in the UK pensions market in recent years."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision",
      "published": "2026-12-17T07:30:49+00:00",
      "summary": "Plus, bank stocks and the FTSE 100 flash a worrying sign"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Young: Oil Oversupply Contingent on Mideast Security",
      "published": "2026-12-17T07:28:35+00:00",
      "summary": "Oil rose for a second day after Iran mounted fresh strikes on merchant shipping in the Middle East. At least four vessels reported attacks to monitoring body UKMTO this week, the highest daily level since November. Meanwhile the IEA expects production surplus to be 2.5 million b/d in 2027. Karen Young, Senior Research Scholar at the Center on Global Energy Policy at Columbia University spoke to Bl"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "IFM Set to Take Full Control of Aqualia in €2.9 Billion Deal",
      "published": "2026-12-17T07:21:47+00:00",
      "summary": "IFM Investors Pty Ltd is set to take full control of Spanish water treatment company Aqualia, one of Europe’s largest water operators, by buying out the 51% stake held by FCC."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Italian Stocks Need New Drivers After Doubling in Four Years",
      "published": "2026-12-17T07:21:03+00:00",
      "summary": "Italian stocks have more than doubled in four years, leaving much of Europe behind. The question now is whether there is enough firepower left to extend that winning streak in 2027."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Indian Banks Face Worst Cash Crunch in 21 Months on Tax Outflows",
      "published": "2026-12-17T06:58:45+00:00",
      "summary": "Indian banks are facing their largest cash shortfall in about 21 months as quarterly tax payments by companies drain liquidity, driving up borrowing costs for businesses."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "FTSE 100 Live: Gilt Yields Rise Ahead of Bank of England Meeting",
      "published": "2026-12-17T06:53:22+00:00"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "What to Expect From Today's Knife-Edge BOE Decision",
      "published": "2026-12-17T06:31:26+00:00",
      "summary": "The Bank of England decides today whether to raise interest rates above 4% for the first time in over a year. Two thirds of economists surveyed by Bloomberg expect the central bank to increase the benchmark cost of borrowing to 4.25%, the highest level since August last year, with the rest predicting no change. Bloomberg's Morwenna Coniam has the details. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
      "published": "2026-12-17T06:30:25+00:00",
      "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
      "published": "2026-12-17T06:30:00+00:00",
      "summary": "European pharmaceutical stocks face headwinds in 2027 as a looming wave of patent expirations puts pressure on drugmakers to prove they can replace blockbusters with new treatments."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "ECB Expected to Hike for Third Time This Year",
      "published": "2026-12-17T06:29:10+00:00",
      "summary": "The European Central Bank is set to lift interest rates again as the Iran war keeps inflation stuck far above its target. The deposit rate will be raised to 2.75% on Thursday, according to all economists polled by Bloomberg. Bloomberg's Oliver Crook is in Frankfurt with a preview. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Canada's Banks Have Their Eyes on Europe",
      "published": "2026-12-17T06:13:35+00:00",
      "summary": "Mark Carney is steering Canada closer to Europe. Now the country’s biggest banks are getting in on the action. Georgia Hall explains. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
      "published": "2026-12-17T06:08:11+00:00",
      "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
      "published": "2026-12-17T05:53:45+00:00",
      "summary": "US Treasuries fell in Asian trading as oil rallied for a second day and improving risk appetite lifted equities, damping demand for haven assets."
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
-     "published": "2026-12-17T05:16:01+00:00",
-     "summary": "Iran has broadened its attacks on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers. At least four vessels reported attacks earlier this week, the highest daily level since November. Bloomberg's Abeer Abu Omar has more on the broader outlook in the region. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#15",
@@ -144,8 +144,8 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     {
      "ref": "ft_home#0",
      "title": "Imperial Brands rejects £28.8bn bid from rivals",
-     "published": "2026-12-17T07:22:09+00:00",
-     "summary": "London-listed cigarette maker says approach from Altria and Japan Tobacco undervalues the company"
+     "published": "2026-12-17T08:09:28+00:00",
+     "summary": "London-listed cigarette maker says approach from Altria and Japan Tobacco ‘significantly undervalues’ the company"
     },
     {
      "ref": "ft_home#1",
@@ -209,153 +209,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "המסחר בת\"א נפתח בעליות; מדד ת\"א 35 עולה ב-0.7%, הדולר נחלש ל-3.36 שקלים",
+     "published": "2026-12-17T08:14:45+00:00"
+    },
+    {
+     "ref": "themarker#1",
      "title": "אסיה נסגרה בעליות; טוקיו קפצה ב–3% בהובלת סופטבנק שזינקה ביותר מ–11%",
      "published": "2026-12-17T08:07:00+00:00",
      "summary": "מחירי הנפט עולים ב–2%; איראן טוענת כי ארבע מכליות התפוצצו במצר הורמוז ■ פיינננשל טיימס דיווח על תוכנית אמריקאית לרכוש 15% מסמסונג, הצדדים מכחישים; TSMC הודיעה על השקעה של יותר מ–22 מיליארד דולר במתקני ייצור חדשים בטקסס ■ מניות השבבים זינקו והובילו את וול סטריט לעליות; נאסד\"ק טיפס ב–1.5%; הדולר קפץ ב–0.8% מול סל המטבעות"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "טראמפ הטיל וטו נשיאותי - והחלק השני והסודי במסמכי אפשטיין יישאר מצונזר, בינתיים",
      "published": "2026-12-17T08:02:49+00:00",
      "summary": "בהודעה אמש לקונגרס, נשיא ארה\"ב הטיל וטו על החוק השני לשקיפות במסמכי אפשטיין, שהיה מוביל לשחרור של מיליוני עמודים נוספים בחקירה שהתנהלה נגד עבריין המין הנודע ■ מחוקקים משתי המפלגות זעמו: \"זה וטו נשיאותי מהפתטיים ביותר שהיו אי פעם\""
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "עסקת ענק: אנלייט רוכשת 90% מחברה גרמנית בכ–400 מיליון דולר",
      "published": "2026-12-17T07:41:27+00:00",
      "summary": "לחברה, EEF, פורטפוליו נכסים של 2.5 ג'יגה־ואט כשמחצית מהם בשלבי פיתוח ראשוניים ■ אנלייט צופה שהחברה תכפיל את הכנסותיה מדי שנה"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#4",
      "title": "מינוי פוליטי: ליברמן צירף את איילת שקד לקואליציה – בדרך מפתיעה",
      "published": "2026-12-17T06:48:15+00:00",
      "summary": "לשקד חסר ניסיון בסוגיות שונות שיעמדו לפתחו של תפקיד מנכ\"לית משרד הביטחון שאותו תמלא, כמו המאבק על היקפו של תקציב הביטחון והובלת המשא ומתן מול נציגי הממשל האמריקאי בנוגע לגורל הסכם הסיוע לישראל"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "רגע אחרי שחסמה את המתחרה — מטא משיקה את עוזר ה–AI האישי שלה בישראל",
      "published": "2026-12-17T06:44:38+00:00",
      "summary": "העוזר האישי מיוז, שיכול לשלוח מיילים ולבצע רכישות עבור המשתמשים, יהיה זמין בחינם גם בוואטסאפ ■ המתחרה אינסטינקט עדיין חסום באפליקציה, אף שבית הדין לתחרות הוציא אתמול צו מניעה זמני נגד מטא"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "ניו זילנד קוראת לתושבים להתכונן לאירוע סייבר משמעותי — ולאגור אספקה לשלושה ימים",
      "published": "2026-12-17T06:42:24+00:00",
      "summary": "בהודעה ראשונה מסוגה בניו זילנד, הממשלה מכינה את התושבים לקראת שיבוש בשירותים דיגיטליים חיוניים ■ תושבים מתבקשים להצטייד במזון, נייר טואלט ומזומן, ואף לפתוח חשבון שני בבנק אחר"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "להקשיב למבול התחזיות? באפט אמר שהן מלמדות יותר על החזאי מאשר על העתיד",
      "published": "2026-12-17T06:38:29+00:00",
      "summary": "גיוסי האג\"ח זינקו ב-20% לשיא חדש, באיילון מתנגדים לעסקת המיזוג עם אלטשולר שחם, הצעת רוכשות צים הוגשה למדינה מעל ראש החברה — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "כלכלת רוסיה נהרסת, ומחכה שפוטין יבין שנותרו לו שתי אפשרויות: להיכנע או למות",
      "published": "2026-12-17T04:12:54+00:00",
      "summary": "בנובמבר רוסיה איבדה יותר חיילים מאשר במהלך העשור לאחר שפלשה לאפגניסטן ■ אולם את המחיר הכלכלי קשה יותר להעריך, כאשר הנזק מוסתר מהציבור והמשטר רק מגביר את הדיכוי"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "קריסת ה–AI ופלישה לטייוואן: המשקיעים צריכים להיערך לשמונה סיכונים לכלכלה הגלובלית ב–2027",
      "published": "2026-12-17T04:10:23+00:00",
      "summary": "מפלישה סינית לטייוואן ועד משבר חובות באירופה, בלומברג בחן את התרחישים לכלכלה העולמית בשנה הבאה, ובהם הסיכונים הגדולים ביותר — ואת המקלטים הבטוחים כנגדם"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#10",
      "title": "בבנקים כבר מכירים את הבורסה — ומגינים על עצמם מפני הזנקת העמלות במערכת התשלומים",
      "published": "2026-12-17T04:09:40+00:00",
      "summary": "הבורסה פועלת להפוך לקבוצת אחזקות עם רכישת מרכז הסליקה הבנקאי, ובבנקים מתגוננים מראש מפני צעדי ייקור תעריפים בסליקה ■ בינתיים, בבורסה ממשיכים להזניק עמלות בשוק ההון — ובקרוב תקודם העלאה של 50% בעמלות על פקודות מסחר מרכזיות ■ הבורסה: \"פועלים לשכלול שוק ההון הישראלי ולחיזוק האטרקטיביות שלו\""
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "ההייטק כבר לא בראש הטבלה. איזה ענף מוביל בתקציב הארוחות לעובדים?",
      "published": "2026-12-17T04:07:33+00:00",
      "summary": "לפי דו\"ח סיבוס השנתי, תקציב ההסעדה בהייטק עלה ב–4% בלבד, לעומת זינוק של 19% במגזר הציבורי ■ עובדי ההייטק עדיין מוציאים יותר מכולם בכל עסקה: 97 שקל בממוצע ■ יותר מחמישית מהעסקות מתבצעות כיום מחוץ לשעות העבודה — ורבות מהן משמשות בכלל לקניות בסופרמרקט"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "הבנקים דוהרים, הנדל\"ן התקרר: גיוסי האג\"ח זינקו ב-20% לשיא חדש",
      "published": "2026-12-17T04:06:32+00:00",
      "summary": "שנת שיא של 192 מיליארד שקל בגיוסי האג\"ח ב–2026 ■ מידרוג: מגזר הפיננסים הוביל את הגיוסים, כשהבנקים אחראים לכמחצית מהם ■ הנפקות האג\"ח של חברות הנדל\"ן האמריקאיות הידועות כחבורת ה–BVI ירדו בכ–50%"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "משרד החקלאות הוא לובי ולא משרד מקצועי. צריך לפרק אותו",
      "published": "2026-12-17T04:05:42+00:00",
      "summary": "אפרת טובלי אביאני, היועצת המשפטית של משרד החקלאות, מונתה למנכ\"לית המשרד ■ היא באה ממשפחה חקלאית, ולאורך שנותיה במשרד היא תמכה בלובי החקלאי והתנגדה לתחרות ■ המינוי שלה מבטיח כי ממשלת איזנקוט תיכשל בנסיונה להקטין את יוקר המחיה בתחום המזון"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "הרכבת הקלה תגיע לשיבא, אך התוכנית להסדרת גישה להולכי רגל תקועה",
      "published": "2026-12-17T04:02:07+00:00",
      "summary": "הקו הסגול של הרכבת הקלה יצא לנסיעת המבחן הראשונה לקראת הפעלה מלאה בעוד שנה וחצי ■ בינתיים, הגישה של הולכי רגל מתחנת שיבא מרכז לבית החולים עדיין לא הוסדרה, והפתרונות תקועים עקב מחלוקות בין משרד התחבורה לעיריית רמת גן"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "מס הרכישה למשקיעים צפוי לרדת, אבל אל תצפו להשפעה על מחירי הדירות",
      "published": "2026-12-17T04:01:21+00:00",
      "summary": "סופו של המס המוגדל ב-10 בפברואר צפוי להגביר את פעילות המשקיעים בשוק הדיור, אלא שמקרי העבר כבר הוכיחו כי אין לכך השפעה על רמת המחירים ■ בתמורה לביטול, הממשלה צפויה לדרוש גם את ביטול הפטור המלא על הכנסות מהשכרת דירה עד 5,654 שקל, אבל הסיכויים לדיל כזה אינם גבוהים מסיבות פוליטיות"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "\"איילון תשלם — ולא תיהנה מהערך\": התנגדות למיזוג עם אלטשולר שחם",
      "published": "2026-12-17T04:00:19+00:00",
      "summary": "בעל מניות באיילון פנה לוועדה הבלתי תלויה בדרישה לנטרל מהעסקה פרמיית שליטה של כ–200 מיליון שקל שתשלם החברה האם ווישור גלובלטק ■ לטענתו, איילון תקבל רק אחזקת מיעוט של 33% בחברת הגמל הממוזגת — ולכן יש להבטיח שתקבל חלק הולם גם מרווחי הסינרגיה והחיסכון התפעולי"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "\"כמתכנתת הייתה לי משכורת מכובדת ומעמד, אבל היום אני מגשימה את עצמי. אני לא מבינה איך לא עשיתי את זה קודם\"",
      "published": "2026-12-17T04:00:00+00:00",
      "summary": "עמית נתיב שירתה כמתכנתת, ולאחר שירותה הצבאי עבדה בסטארט־אפ ופתחה עסק ייעוץ לצבא ■ לאחר שהשגרה שחקה אותה החליטה לשנות כיוון, וכיום היא מפיקת חתונות ומנהלת אירועים ■ \"מפחיד לשים את כל הז'יטונים שלי על עצמי\""
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "16 אלף מילואימניקים נצחיים: כך הפך שירות המילואים למקום עבודה קבוע",
      "published": "2026-12-17T03:59:30+00:00",
      "summary": "לפי הביטוח הלאומי, 23% ממשרתי המילואים אינם עובדים כלל מחוץ לצבא ■ עם תגמול מינימלי של כמעט 10 אלף שקל בחודש ושלל מענקים, לישראלים רבים משתלם להישאר במדים ■ אלא שהשירות הממושך עלול לפגוע בהתקדמותם המקצועית ובחיסכון שלהם לפנסיה"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "הלחץ עבד: גוגל תאפשר לתלמידים לבצע חיפוש ללא AI — ותשלם מיליארד דולר",
      "published": "2026-12-16T18:11:02+00:00",
      "summary": "ענקית הטכנולוגיה הגיעה להסדר עם נציבות הסחר הפדרלית, לאחר שזו פתחה בחקירה נגדה ■ רק לפני חודש גוגל טענה שה–AI משולבת במנוע החיפוש שלה באופן עמוק מכדי להפריד ביניהם"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "חוק קרעי — הסוף: הכנסת ביטלה סופית את חוק השידורים",
      "published": "2026-12-16T17:55:42+00:00",
      "summary": "החוק, שהיה נדבך מרכזי בהפיכה המשטרית, הוקפא בבג\"ץ בעקבות 11 עתירות שהוגשו נגדו ■ ועדת דיסטל קידמה אותו במשך חצי שנה במאות שעות של דיונים תוך דריסת כל גורמי המקצוע ■ שרת התקשורת אפרת רייטן: \"הניסיון להכניע את התקשורת החופשית בישראל – נכשל\""
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "המשקיע המוביל חשף: הסכום של רכישת הסייבר נסגר במשחק פינג פונג",
      "published": "2026-12-16T17:52:03+00:00",
      "summary": "סיארה גייסה הון לפי שווי של 20 מיליארד דולר, ולא רק הסכום מעורר שאלות לגבי אופוריה מוגזמת בסייבר ■ וגם - זינוק בשיעור יזמי ההייטק שעוברים לחו\"ל, הגסיסה האיטית של אבן קיסר, ומה קרה כשמשה ינאי נעזר בצ'אט בדרך לבית המשפט? ■ כל מה שצריך לדעת על היום שהיה בכלכלה"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "בישראל מקווים שמינוי השגרירה החדשה יסייע לקדם השקעות במרוקו — ומעבר לה",
      "published": "2026-12-16T17:36:07+00:00",
      "summary": "ממשלת איזנקוט קוצרת את פירות השיפור ביחסים עם מרוקו כבר בשבוע הראשון להשבעתה ■ במינהל סחר החוץ של משרד הכלכלה והתעשייה מדברים על מרוקו כ\"שער לאפריקה\", ולדברי הנספח הכלכלי ברבאט אביחי לוין מינוי השגרירה בישראל יאפשר להרחיב את שיתופי הפעולה העסקיים באזור"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "נערכים להנפקה: ניצן גולדברג ימונה למנכ\"ל ישרקו, זרוע הסחר של טיב טעם",
      "published": "2026-12-16T15:58:43+00:00",
      "summary": "בעל השליטה בטיב טעם, חגי שלום, מציב לישרקו יעד של מחזור מכירות של מיליארד שקל — כמעט פי שניים מהכנסות החברה ב–2025 ■ גולדברג יחליף את יריב ארדון, שמכהן כמנכ\"ל ישרקו מאז 2018"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "פחות מחודש לאחר פרסום התשקיף: ברידג'ווייז דוחה את ההנפקה",
      "published": "2026-12-16T15:45:37+00:00",
      "summary": "ההערכות הן כי ברידג'ווייז, שביקשה לגייס כ-200 מיליון שקל בבורסה בתל אביב, מעכבת את ההנפקה על רקע תנאי השוק, והתנודתיות במניות ה-AI ■ החברה מפתחת פתרונות בינה מלאכותית עבור לקוחותיהם הקמעונאיים של בנקים, בורסות וברוקרים"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "בצרפת דיווחו כי קרפור ישראל זכתה במכרז של משרד הביטחון; החברה האם: לא ידענו, נבחן זאת משפטית",
-     "published": "2026-12-16T15:42:56+00:00",
-     "summary": "קרפור הצרפתית, שבאחרונה הקפיאה את הנפקת הזיכיון הישראלי שבשליטת אלקטרה צריכה, לא התייחסה לשאלה אם היא שוקלת סנקציות נגדה ■ הסערה שעורר הדיווח בצרפת מצטרף לשורה של תקריות שבהן החברה נחשפה לביקורת על יחסיה עם הזיכיון המקומי"
     }
    ]
   },
@@ -365,21 +364,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+     "published": "2026-12-17T08:16:00+00:00",
+     "summary": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "BOE Rate-Rise Expectations Could Support Sterling in Near Term",
      "published": "2026-12-17T07:58:00+00:00",
      "summary": "Sterling rose. Market expectations of Bank of England interest rate rises could provide near-term support for sterling, Commerzbank said."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
      "published": "2026-12-17T07:45:00+00:00",
      "summary": "Santos and partners including ExxonMobil and TotalEnergies approved a final investment decision on a liquefied natural gas project in Papua New Guinea at a gross capital cost of about $13.85 billion."
-    },
-    {
-     "ref": "wsj_markets#2",
-     "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach from Altria Consortium",
-     "published": "2026-12-17T07:25:00+00:00",
-     "summary": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it."
     },
     {
      "ref": "wsj_markets#3",
@@ -519,10 +518,10 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4219.4102,
-   "prev_close": 4201.23,
-   "change_pct": 0.43,
-   "as_of": "2026-12-16"
+   "last": 4261.5098,
+   "prev_close": 4219.4102,
+   "change_pct": 1.0,
+   "as_of": "2026-12-17"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -533,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3625,
+   "last": 3.363,
    "prev_close": 3.385,
-   "change_pct": -0.66,
+   "change_pct": -0.65,
    "as_of": "2026-12-17"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 86.26,
+   "last": 86.17,
    "prev_close": 86.18,
-   "change_pct": 0.09,
+   "change_pct": -0.01,
    "as_of": "2026-12-17"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45078.9492,
+   "last": 45097.6914,
    "prev_close": 43988.5391,
-   "change_pct": 2.48,
+   "change_pct": 2.52,
    "as_of": "2026-12-17"
   }
  },

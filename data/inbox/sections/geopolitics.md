@@ -19,134 +19,134 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "ap_world#0",
      "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact - AP News",
-     "published": "2026-12-17T06:25:00+00:00",
+     "published": "2026-12-17T07:48:31+00:00",
      "summary": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+     "published": "2026-12-17T07:38:55+00:00",
+     "summary": "Associated Press News: Breaking News | Latest News Today AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Police arrest former and serving members of Japan's military in officer's death linked to hazing - AP News",
+     "published": "2026-12-17T06:18:00+00:00",
+     "summary": "Police arrest former and serving members of Japan's military in officer's death linked to hazing AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override - AP News",
      "published": "2026-12-17T05:50:00+00:00",
      "summary": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#4",
+     "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims - AP News",
+     "published": "2026-12-17T05:42:07+00:00",
+     "summary": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party - AP News",
      "published": "2026-12-17T05:05:00+00:00",
      "summary": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#6",
      "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority - AP News",
      "published": "2026-12-17T05:04:00+00:00",
      "summary": "Tearful farewells echo through Senate as Republicans brace for life in the minority AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#7",
      "title": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia - AP News",
      "published": "2026-12-17T05:02:00+00:00",
      "summary": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#8",
      "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation - AP News",
      "published": "2026-12-17T05:01:00+00:00",
      "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#9",
      "title": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys - AP News",
      "published": "2026-12-17T05:00:00+00:00",
      "summary": "Tame Impala and Jennie are shocked by how huge 'Dracula' became. Now, it's headed to the Grammys AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#10",
      "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump - AP News",
      "published": "2026-12-17T04:50:00+00:00",
      "summary": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#11",
      "title": "Argentina scraps presidential primaries, boosting Milei’s reelection bid - AP News",
      "published": "2026-12-17T04:48:00+00:00",
      "summary": "Argentina scraps presidential primaries, boosting Milei’s reelection bid AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#12",
      "title": "House approves short-term extension of divisive national security surveillance measure - AP News",
      "published": "2026-12-17T04:08:00+00:00",
      "summary": "House approves short-term extension of divisive national security surveillance measure AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#13",
      "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation - AP News",
      "published": "2026-12-17T02:47:00+00:00",
      "summary": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#14",
      "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time - AP News",
      "published": "2026-12-17T01:39:00+00:00",
      "summary": "With time running out, UN fails to agree on a successor to Guterres for the 11th time AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-17T01:21:49+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "Heisman Trophy finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year - AP News",
-     "published": "2026-12-17T00:56:00+00:00",
-     "summary": "Heisman Trophy finalist Devon Dampier puts NFL dream on hold, will return to Utah for fifth year AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge - AP News",
      "published": "2026-12-17T00:46:00+00:00",
      "summary": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault charge AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#16",
      "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says - AP News",
      "published": "2026-12-16T23:51:00+00:00",
      "summary": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report - AP News",
      "published": "2026-12-16T23:48:00+00:00",
      "summary": "Learjet turned to avoid bad weather before fatal Florida crash but flew into turbulence: report AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible - AP News",
      "published": "2026-12-16T23:46:00+00:00",
      "summary": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "McConnell’s official portrait unveiled in a final Senate farewell - AP News",
      "published": "2026-12-16T23:39:00+00:00",
      "summary": "McConnell’s official portrait unveiled in a final Senate farewell AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "New California law bans 4 ingredients used in common candies. It’s setting a national trend - AP News",
      "published": "2026-12-16T23:34:00+00:00",
      "summary": "New California law bans 4 ingredients used in common candies. It’s setting a national trend AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "How the proposed 20% cap on international players might alter college sports - AP News",
      "published": "2026-12-16T23:30:17+00:00",
      "summary": "How the proposed 20% cap on international players might alter college sports AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago - AP News",
-     "published": "2026-12-16T23:23:14+00:00",
-     "summary": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago AP News"
     },
     {
      "ref": "ap_world#22",
@@ -174,153 +174,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Nigeria hit by nationwide blackout after power grid collapse",
+     "published": "2026-12-17T08:13:32+00:00",
+     "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+     "published": "2026-12-17T07:58:48+00:00",
+     "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
      "published": "2026-12-17T07:52:54+00:00",
      "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#3",
      "title": "Trump vetoes Epstein files bill minutes before deadline",
      "published": "2026-12-17T07:32:21+00:00",
      "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#4",
      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
      "published": "2026-12-17T05:13:55+00:00",
      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#5",
      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
      "published": "2026-12-17T04:43:02+00:00",
      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#6",
      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
      "published": "2026-12-17T02:00:49+00:00",
      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#7",
      "title": "Two catchy songs, one familiar tune and a $10m dispute",
      "published": "2026-12-17T01:51:07+00:00",
      "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#8",
      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
      "published": "2026-12-17T01:42:43+00:00",
      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#9",
      "title": "Young Africans hired to play video games for Chinese players",
      "published": "2026-12-17T01:28:36+00:00",
      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#10",
      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
      "published": "2026-12-17T00:59:09+00:00",
      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#11",
      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
      "published": "2026-12-17T00:30:57+00:00",
      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#12",
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
      "published": "2026-12-17T00:18:13+00:00",
      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#13",
      "title": "Latvian security guard jailed for spying for Russia",
      "published": "2026-12-16T22:15:30+00:00",
      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#14",
      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
      "published": "2026-12-16T21:50:42+00:00",
      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#15",
      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
      "published": "2026-12-16T21:30:21+00:00",
      "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#16",
      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
      "published": "2026-12-16T21:19:43+00:00",
      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#17",
      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
      "published": "2026-12-16T19:26:16+00:00",
      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#18",
      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
      "published": "2026-12-16T18:10:29+00:00",
      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#19",
      "title": "Florida couple charged after pet raccoon kills baby at nursery",
      "published": "2026-12-16T17:46:06+00:00",
      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#20",
      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
      "published": "2026-12-16T17:45:34+00:00",
      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#21",
      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
      "published": "2026-12-16T16:02:12+00:00",
      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#22",
      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
      "published": "2026-12-16T15:46:04+00:00",
      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter."
     },
     {
-     "ref": "bbc_world#21",
+     "ref": "bbc_world#23",
      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
      "published": "2026-12-16T14:22:58+00:00",
      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-     "ref": "bbc_world#22",
+     "ref": "bbc_world#24",
      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
      "published": "2026-12-16T14:21:56+00:00",
      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-     "published": "2026-12-16T13:27:46+00:00",
-     "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-     "published": "2026-12-16T06:09:13+00:00",
-     "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
     }
    ]
   },

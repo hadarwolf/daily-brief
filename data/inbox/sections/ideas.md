@@ -227,12 +227,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Monday assorted links",
      "published": "2026-12-14T16:27:49+00:00",
      "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job […] The post Monday assorted li"
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "How AI can revolutionize historical research",
-     "published": "2026-12-14T08:26:09+00:00",
-     "summary": "Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance […] The post How AI can revolutionize h"
     }
    ]
   },
