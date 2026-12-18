@@ -24,158 +24,129 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2021,
-   "text": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
+   "year": 2023,
+   "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
    "context": [
-    "On 17 December 2021, a fire occurred in a psychiatric clinic located on the fourth floor of the Dojima Kita Building in Kita-ku, Osaka, Japan. The fire is suspected to have been started deliberately. It killed 26 people and injured another."
+    "On 18 December 2023, a series of mass protests began in Belgrade, the capital of Serbia, after the parliamentary and Belgrade City Assembly elections on 17 December. The protests were organised by the opposition Serbia Against Violence (SPN) coalition, the Students Against Violence youth organisation, and the ProGlas initiative."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2016,
-   "text": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
+   "year": 2017,
+   "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
    "context": [
-    "In December 2016, over 70 people died of methanol poisoning in the Russian city of Irkutsk. Caused by the consumption of adulterated surrogate alcohol, it was the deadliest such incident in Russia's post-Soviet history."
+    "The Amtrak Cascades is a passenger train route in the Pacific Northwest, operated by Amtrak in partnership with the U.S. states of Washington and Oregon. It is named after the Cascade mountain range that the route parallels. The 460-mile (740 km) corridor runs from Vancouver, British Columbia, through Seattle, Washington, and Portland, Oregon, to Eugene, Oregon."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2010,
-   "text": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+   "year": 1996,
+   "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
    "context": [
-    "The Arab Spring was a series of pro-democracy anti-government protests, uprisings, and armed rebellions that spread across much of the Arab world in the early 2010s. It began in Tunisia in response to the death of Mohamed Bouazizi by self-immolation. From Tunisia, the protests initially spread to five other countries: Libya, Egypt, Yemen, Syria and Bahrain. The rulers deposed include: Zine El Abidine Ben Ali of Tunisia, Muammar Gaddafi of Libya, and Hosni Mubarak of Egypt, all in 2011; and Ali Abdullah Saleh of Yemen in 2012. Major uprisings and social violence occurred, including riots, civil wars, or insurgencies. Sustained street demonstrations took place in Morocco, Iraq, Algeria, Lebanon, Jordan, Kuwait, Oman and Sudan. Minor protests took place in Djibouti, Mauritania, Palestine, Saudi Arabia and the Western Sahara. A major slogan of the demonstrators in the Arab world is ash-shaʻb yurīd isqāṭ an-niẓām!."
+    "Oakland Unified School District is a public education school district in Oakland, California, United States, serving a total of 44,800 students as of 2024. It operates a total of 50 elementary schools, 17 middle schools (6–8), 17 high schools (9–12), and 8 alternative education programs, which served 34,000 students in 2024, and there are also 24 district-authorized charter schools."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1990,
-   "text": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
+   "year": 1979,
+   "text": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
    "context": [
-    "Lesbian, gay, bisexual, transgender and queer (LGBTQ) movements are social movements that advocate for the inclusion, recognition, and rights of LGBTQ people and other gender and sexual minorities."
+    "Mohammad Mofatteh was an Iranian philosopher, theologian, and political activist. He was a Twelver Shia ayatollah and an important figure in the 1979 Iranian revolution, leading religious and anti-monarchist activities at Javid Mosque and Qoba Mosque. Mofatteh was arrested several times by SAVAK for his activities, and performed the 1978 Eid al-Fitr prayer that led to the Black Friday mass shooting."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1983,
-   "text": "The Troubles: The Provisional Irish Republican Army detonated a car bomb outside Harrods in London, killing six people and injuring about 90 others.",
+   "year": 1969,
+   "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
    "context": [
-    "The Troubles were an ethno-nationalist conflict in Northern Ireland that lasted from the late 1960s to 1998. Also known internationally as the Northern Ireland conflict, it is usually deemed to have ended with the Good Friday Agreement of 1998. Although centred in Northern Ireland, violence at times spilled into the Republic of Ireland, England, and mainland Europe. The conflict arose from political and nationalistic disputes with a strong ethnic and sectarian dimension. Unionists and loyalists, mostly Ulster Protestants, wanted Northern Ireland to remain in the United Kingdom, while Irish nationalists and republicans, mostly Irish Catholics, wanted it to join a united Ireland. Despite the division between Protestants and Catholics, it was not a religious war."
+    "On Her Majesty's Secret Service is a 1969 epic spy film and the sixth in the James Bond series produced by Eon Productions. It is based on the 1963 novel by Ian Fleming, whose title is a derivative of the term \"On Her Majesty's Service\". Following Sean Connery's decision to retire from the role after You Only Live Twice, Eon selected George Lazenby, a model with no prior acting credits, to play the part of James Bond. During filming, Lazenby announced that he would play the role of Bond only once. Connery returned to portray Bond in 1971's Diamonds Are Forever."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1970,
-   "text": "Polish soldiers fired at workers (memorial pictured) emerging from trains in Gdynia, beginning the government's crackdown on mass anti-communist protests across the country.",
+   "year": 1966,
+   "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
    "context": [
-    "The December 1970 protests in Poland, also known as the December 1970 events, December events, December revolution, and the Coast Massacre, occurred in northern Poland from 14–19 December 1970. The protests were sparked by a sudden increase in the prices of food and other everyday items while wages remained stagnant. Strikes were put down by the Polish People's Army and the Citizen's Militia, resulting in at least 44 people killed and more than 1,000 wounded."
+    "Epimetheus is an inner satellite of Saturn. It is named after the titan Epimetheus, the brother of Prometheus and son of Iapetus."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1967,
-   "text": "Harold Holt, the prime minister of Australia, disappeared while swimming near Portsea, Victoria; his body was never recovered.",
+   "year": 1963,
+   "text": "Ghanaian and other African students organized a protest in Moscow's Red Square in response to the alleged murder of medical student Edmund Assare-Addo.",
    "context": [
-    "Harold Edward Holt was the 17th prime minister of Australia, serving from 1966 until his disappearance and presumed death in 1967. He held office as leader of the Liberal Party of Australia and held various ministerial positions from 1949 to 1966 in the governments of Robert Menzies and Arthur Fadden."
+    "On 18 December 1963, a number of students from Ghana and other African countries organized a protest on Moscow's Red Square in response to the alleged murder of the medical student Edmund Assare-Addo. The number of participants was reported at 500–700, but the Ghanaian physician Edward Na, who participated in the protests, claimed there were at most 150 protesters. The ambassador of Ghana in the Soviet Union, John Banks Elliott, requested militsiya protection of the Ghanaian embassy following the allegations of attacks by the protesters."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1951,
-   "text": "The Civil Rights Congress presented a document to the United Nations Genocide Convention charging the United States government with genocide against African Americans.",
+   "year": 1958,
+   "text": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
    "context": [
-    "The Civil Rights Congress (CRC) was a United States civil rights organization, formed in 1946 at a national conference for radicals and disbanded in 1956. It succeeded the International Labor Defense, the National Federation for Constitutional Liberties, and the National Negro Congress, serving as a defense organization. Beginning about 1948, it became involved in representing African Americans sentenced to death and other highly prominent cases, in part to highlight racial injustice in the United States. After Rosa Lee Ingram and her two teenage sons were sentenced in Georgia, the CRC conducted a national appeals campaign on their behalf, their first for African Americans."
+    "SCORE was the world's first purpose-built communications satellite. Launched on December 18,1958, SCORE provided the first broadcast of a human voice from space. It was also the first successful usage of the Atlas rocket as a launch vehicle, The satellite was popularly dubbed \"The Talking Atlas\" as well as \"Chatterbox\"."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1948,
-   "text": "The Finnish Security Police was established to remove communist leadership from its predecessor, the State Police.",
-   "context": [
-    "The Finnish Security and Intelligence Service, formerly the Finnish Security Police and Finnish Security Intelligence Service, is the security and intelligence agency of Finland in charge of national security, such as counter-intelligence and counter-terrorism, under the jurisdiction of the Ministry of the Interior. The agency had a distinct role during the Cold War in monitoring communists as well as in the balance between Finnish independence and Soviet appeasement. After the 1990s, Supo has focused more on countering terrorism and in the 2010s, on preventing hybrid operations."
-   ]
-  },
-  {
-   "ref": "wikipedia#9",
-   "year": 1945,
-   "text": "The modern flag of Kurdistan was raised for the first time in Mahabad, Iran.",
-   "context": [
-    "The flag of Kurdistan, also called Ala Rengin, is the flag of Kurds and was created by the Society for the Rise of Kurdistan in 1920. It would later be adopted as the national flag of different Kurdish states including Republic of Ararat, Republic of Mahabad, and most recently by Kurdistan Region in 1992. Moreover, the Kingdom of Kurdistan used a crescent flag which was also considered a Kurdish flag."
-   ]
-  },
-  {
-   "ref": "wikipedia#10",
-   "year": 1944,
-   "text": "Nazi troops under Joachim Peiper killed unarmed prisoners of war, captured during the Battle of the Bulge, with machine guns near Malmedy, Belgium.",
-   "context": [
-    "Joachim \"Jochen\" Peiper was a German commander and senior officier in the Waffen-SS. He was a Nazi war criminal found guilty of the Malmedy massacre of U.S. Army prisoners of war. During the Second World War in Europe, Peiper served as personal adjutant to Heinrich Himmler, leader of the SS, and as a tank commander in the Waffen-SS. Peiper fought in the Third Battle of Kharkov and in the Battle of the Bulge, from which battles his eponymous battle group—Kampfgruppe Peiper—became notorious for committing war crimes against civilians and POWs."
-   ]
-  },
-  {
-   "ref": "wikipedia#11",
    "year": 1939,
-   "text": "World War II: After sustaining moderate damage in the Battle of the River Plate two days earlier, the German cruiser Graf Spee was scuttled by its commander, Hans Langsdorff, to avoid its internment by Uruguay.",
+   "text": "Second World War: The Luftwaffe won a victory over the Royal Air Force in the Battle of the Heligoland Bight, greatly influencing both sides' future aerial warfare strategy.",
    "context": [
     "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
-   "ref": "wikipedia#12",
-   "year": 1926,
-   "text": "A coup d'état by the Lithuanian military replaced the democratically elected President Kazys Grinius with Antanas Smetona (pictured).",
+   "ref": "wikipedia#9",
+   "year": 1932,
+   "text": "Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League.",
    "context": [
-    "The 1926 Lithuanian coup d'état was a military coup d'état in Lithuania that replaced the democratically elected government with a authoritarian regime led by Antanas Smetona. The coup took place on 17 December 1926 and was largely organized by the military; Smetona's role remains the subject of debate. The coup brought the Lithuanian Nationalist Union, the most conservative party at the time, to power. Previously it had been a fairly new and insignificant nationalistic party. By 1926, its membership reached about 2,000 and it had won only three seats in the parliamentary elections. The Lithuanian Christian Democratic Party, the largest party in the Seimas at the time, collaborated with the military and provided constitutional legitimacy to the coup, but accepted no major posts in the new government and withdrew in May 1927. After the military handed power over to the civilian government, it ceased playing a direct role in political life."
+    "Chicago Stadium was an indoor arena in Chicago from 1929 to 1995, located at 1800 West Madison Street. When it was built, it was the largest indoor arena in the world with a maximum seating capacity of 26,000. It was the home of the National Hockey League's Chicago Blackhawks and the National Basketball Association's Chicago Bulls. It was used for numerous other sporting events, opening with a championship boxing match in March 1929. In sports, it gained the nickname, the \"Madhouse on Madison,\" and a feature during events was the playing of the largest Barton pipe organ ever built. It also hosted five United States presidential nominating conventions, including for Franklin D. Roosevelt, and for his opponents in 1932 and 1944."
+   ]
+  },
+  {
+   "ref": "wikipedia#10",
+   "year": 1913,
+   "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
+   "context": [
+    "The Jew's Christmas is a 1913 silent film. The film was written by Lois Weber, and directed by Weber and her husband Phillips Smalley. The first American film to include a rabbi as a character, it was positively received, and novelized the year after its release. Modern analysts have described the film as encouraging Jewish assimilation and interfaith marriage in Judaism, and as incorporating prejudiced ideas about Jews."
+   ]
+  },
+  {
+   "ref": "wikipedia#11",
+   "year": 1867,
+   "text": "In Angola, New York, the last coach of a Lake Shore Railway train derailed, plunged 40 feet (12 m) down a gully, and caught fire, resulting in approximately 49 deaths.",
+   "context": [
+    "Angola is a village in the town of Evans in Erie County, New York, United States. Located 2 miles (3 km) east of Lake Erie, the village is 22 miles (35 km) southwest of downtown Buffalo. As of the 2020 census, Angola had a population of 2,046. An unincorporated community known as Angola on the Lake, with a population of 1,675, lies between Angola village and Lake Erie."
+   ]
+  },
+  {
+   "ref": "wikipedia#12",
+   "year": 1792,
+   "text": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+   "context": [
+    "Thomas Paine was an English-born American Founding Father, inventor, political philosopher, and statesman. He authored Common Sense (1776) and The American Crisis (1776–1783), two of the most influential pamphlets at the start of the American Revolution, and he helped to inspire the colonial era patriots in 1776 to declare independence from Great Britain. His ideas reflected Enlightenment-era ideals of human rights."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1918,
-   "text": "About 1,000 demonstrators marched on Government House in Darwin, Australia, where they burned an effigy of Administrator John Gilruth and demanded his resignation.",
+   "year": 1622,
+   "text": "Portuguese forces and their Imbangala allies defeated the Kongo army at the Battle of Mbumbi.",
    "context": [
-    "The Darwin rebellion of 17 December 1918 was the culmination of unrest in the Australian Workers' Union which had existed between 1911 and early 1919. Led by Harold Nelson, over 1,000 demonstrators marched on Government House at Liberty Square in Darwin, Northern Territory, Australia where they burnt an effigy of the Administrator of the Northern Territory, John Gilruth, and demanded his resignation."
+    "The Imbangala or Mbangala were groups of warriors and marauders, who worked as hired mercenaries in 17th-century Angola, and later founded the Kasanje Kingdom. They served both the Portuguese Empire and its regional enemies at different periods. The Portuguese valued them as partners in the African slave trade because their reputation as fierce warriors who practised cannibalism helped them subjugate rival groups and supply captives to slave traders."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1862,
-   "text": "American Civil War: Union General Ulysses S. Grant issued General Order No. 11, expelling Jews from Tennessee, Mississippi, and Kentucky.",
+   "year": 1499,
+   "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
    "context": [
-    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1790,
-   "text": "The Aztec sun stone (pictured), now a modern symbol of Mexican culture, was excavated in the Zócalo, the main square of Mexico City.",
-   "context": [
-    "The Aztec sun stone is a late post-classic Mexica sculpture housed in the National Anthropology Museum in Mexico City, and is perhaps the most famous work of Mexica sculpture. It measures 3.6 metres (12 ft) in diameter and 98 centimetres (39 in) thick, and weighs 24,590 kg (54,210 lb). Shortly after the Spanish conquest, the monolithic sculpture was buried in the Zócalo, the main square of Mexico City. It was rediscovered on 17 December 1790 during repairs on the Mexico City Cathedral. Following its rediscovery, the sun stone was mounted on an exterior wall of the cathedral, where it remained until 1885. Early scholars initially thought that the stone was carved in the 1470s, though modern research suggests that it was carved some time between 1502 and 1521."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 1583,
-   "text": "Cologne War: Forces under Ernest of Bavaria defeated Gebhard Truchsess von Waldburg's troops at the siege of Godesberg.",
-   "context": [
-    "The Cologne War was a conflict between Protestant and Catholic factions that devastated the Electorate of Cologne, a historical ecclesiastical principality of the Holy Roman Empire, within present-day North Rhine-Westphalia, in Germany. The war occurred within the context of the Protestant Reformation in Germany and the subsequent Counter-Reformation, and concurrently with the Dutch Revolt and the French Wars of Religion."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 942,
-   "text": "William Longsword of Normandy was ambushed and assassinated by supporters of Arnulf I, Count of Flanders, while both were at a peace conference to settle their differences.",
-   "context": [
-    "William Longsword was the second ruler of Normandy, from 927 until his assassination in 942."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 546,
-   "text": "Gothic War: Rome was sacked by the Ostrogoths led by Totila after a year-long siege.",
-   "context": [
-    "The Gothic War between the Byzantine Empire during the reign of Emperor Justinian I and the Ostrogoths (Goths) took place from 535 to 554 in the Italian Peninsula, Dalmatia, Sardinia, Sicily, and Corsica. It was the last of the Gothic wars against the Byzantine Empire. The war had its roots in Justinian's ambition to recover the provinces of the former Western Roman Empire, which had been lost to invading barbarian tribes during the Migration Period."
+    "Granada is the capital city of the province of Granada, in the autonomous community of Andalusia, Spain. Granada is located at the foot of the Sierra Nevada mountains, at the confluence of four rivers, the Darro, the Genil, the Monachil and the Beiro. Ascribed to the Vega de Granada comarca, the city sits at an average elevation of 738 m (2,421 ft) above sea level 50 km from the Mediterranean coast, the Costa Tropical. With a population of 233,532 as of 2024, it is the 20th-largest city in Spain and is an important wine growing region. It was the last Muslim stronghold in Islamic Spain."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Moral hazard (סיכון מוסרי)",
+  "Whisper number (מספר לחש)",
+  "Buy the rumor, sell the news (לקנות על השמועה, למכור עם החדשות)",
   "Toll-booth business model (מודל עסקי של תחנת אגרה)",
   "First-mover advantage (יתרון המניע הראשון)",
   "Kicking the ladder away (לבעוט בסולם)",
@@ -262,10 +233,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Throwing good money after bad (להשקיע כסף טוב אחרי כסף רע)",
   "Bellwether (מדד מקדים)",
   "Sticker shock (תדהמת מחיר)",
-  "Cash cow (פרת מזומנים)",
-  "Vintage (וינטג')",
-  "Hockey-stick growth (צמיחת מקל הוקי)",
-  "Dogfooding (אכילת מזון הכלבים של עצמך)"
+  "Cash cow (פרת מזומנים)"
  ]
 }
 </input>
