@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-18",
+  "questions": [
+    {
+      "id": "quiz-whatsapp-agents",
+      "section": "tech",
+      "story_id": "meta-whatsapp-agents-israel",
+      "answer_index": 1,
+      "en": {
+        "question": "Why did an Israeli court block Meta from kicking rival AI agents off WhatsApp?",
+        "options": [
+          "A European Union ruling forced Meta to comply worldwide",
+          "The Competition Authority argued Meta was blocking rivals while promoting its own competing agent",
+          "The agents were found to violate Israeli privacy law",
+          "WhatsApp's app store license required it to host competitors"
+        ],
+        "explanation": "Israel's Competition Authority sought relief against Meta restricting rivals' access to the same channel it uses to distribute its own agent, Muse, a classic self-preferencing complaint."
+      },
+      "he": {
+        "question": "מדוע בית משפט ישראלי מנע ממטא להסיר סוכני AI מתחרים מוואטסאפ?",
+        "options": [
+          "פסיקה של האיחוד האירופי חייבה את מטא לציית בעולם כולו",
+          "רשות התחרות טענה שמטא חוסמת מתחרים בזמן שהיא מקדמת את הסוכן המתחרה שלה עצמה",
+          "נמצא שהסוכנים מפרים את חוק הגנת הפרטיות הישראלי",
+          "רישיון חנות האפליקציות של וואטסאפ חייב אותה לארח מתחרים"
+        ],
+        "explanation": "רשות התחרות הישראלית ביקשה סעד נגד הגבלת מטא על גישת מתחרים לאותו ערוץ שבו היא מפיצה את הסוכן המתחרה שלה עצמה, Muse, טענת העדפה עצמית קלאסית."
+      }
+    },
+    {
+      "id": "quiz-eisenkot-week",
+      "section": "israeli_politics",
+      "story_id": "eisenkot-government-first-week",
+      "answer_index": 3,
+      "en": {
+        "question": "What did the Knesset plenum do in its first week under PM Gadi Eisenkot regarding the judicial overhaul?",
+        "options": [
+          "It postponed any vote on the judicial overhaul until after the budget",
+          "It passed new laws expanding the judicial overhaul",
+          "It referred the judicial overhaul laws to the Supreme Court for review",
+          "It completed the repeal of three central judicial-overhaul laws and the broadcasting law"
+        ],
+        "explanation": "The Knesset plenum completed repealing three central judicial-overhaul laws and, separately, voted 58-42 to repeal the Communications (Broadcasting) Law."
+      },
+      "he": {
+        "question": "מה עשתה מליאת הכנסת בשבועה הראשון תחת ראש הממשלה גדי איזנקוט בנוגע למהפכה המשפטית?",
+        "options": [
+          "היא דחתה כל הצבעה על המהפכה המשפטית עד לאחר אישור התקציב",
+          "היא העבירה חוקים חדשים להרחבת המהפכה המשפטית",
+          "היא העבירה את חוקי המהפכה המשפטית לבדיקת בית המשפט העליון",
+          "היא השלימה את ביטולם של שלושה מהחוקים המרכזיים של המהפכה המשפטית ואת חוק השידורים"
+        ],
+        "explanation": "מליאת הכנסת השלימה את ביטול שלושה מהחוקים המרכזיים של המהפכה המשפטית, ובנפרד אישרה ברוב 58 מול 42 את ביטול חוק התקשורת (שידורים)."
+      }
+    },
+    {
+      "id": "quiz-prophecy-fails",
+      "section": "ideas",
+      "story_id": "certainty-after-prophecy-fails",
+      "answer_index": 3,
+      "en": {
+        "question": "According to the psychological mechanism described in the Aeon essay on Heaven's Gate, what typically happens when a cult's predicted apocalypse fails to arrive?",
+        "options": [
+          "Followers demand a refund or compensation from the group",
+          "Leaders are forced to publicly admit the prediction was false",
+          "Believers almost always abandon the group immediately",
+          "Believers usually reinterpret the failure as proof their faith worked, rather than abandoning it"
+        ],
+        "explanation": "Drawing on Leon Festinger's 'When Prophecy Fails,' the essay explains that believers typically reinterpret a failed prediction as confirmation rather than disproof, because the belief has fused with their identity."
+      },
+      "he": {
+        "question": "לפי המנגנון הפסיכולוגי שמתואר במסה של Aeon על 'שער גן עדן', מה בדרך כלל קורה כשנבואת אפוקליפסה של כת לא מתגשמת?",
+        "options": [
+          "החסידים דורשים החזר כספי או פיצוי מהכת",
+          "המנהיגים נאלצים להודות בפומבי שהנבואה הייתה שגויה",
+          "המאמינים כמעט תמיד עוזבים את הכת מיד",
+          "המאמינים בדרך כלל מפרשים מחדש את הכישלון כהוכחה שהאמונה פעלה, במקום לנטוש אותה"
+        ],
+        "explanation": "בהסתמך על הספר 'When Prophecy Fails' של ליאון פסטינגר, המסה מסבירה שמאמינים בדרך כלל מפרשים מחדש נבואה שנכשלה כאישור ולא כהפרכה, מכיוון שהאמונה התמזגה עם זהותם."
+      }
+    }
+  ]
+}

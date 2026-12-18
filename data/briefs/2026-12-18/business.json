@@ -1,0 +1,96 @@
+{
+  "section": "business",
+  "date": "2026-12-18",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-18T03:46:12+00:00",
+  "stories": [
+    {
+      "id": "boj-rate-hike-transmission",
+      "kind": "analysis",
+      "en": {
+        "headline": "Bank of Japan Raises Rates to a 31-Year High, Despite Two Dissents",
+        "scroll": "The Bank of Japan hiked its benchmark rate to a 31-year high despite two board dissents, strengthening the yen and already cooling Tokyo's two-year luxury-condo boom.",
+        "coffee": "The Bank of Japan raised its benchmark interest rate by a quarter point to its highest level in 31 years, continuing Japan's slow climb out of decades of near-zero borrowing costs. Two of the board's members voted against the move — a reminder that even inside a central bank, there's genuine debate over how fast to tighten. The timing wasn't an accident: hours earlier, data showed Japanese consumer inflation accelerating to its fastest pace in a year, driven largely by a jump in electricity costs, which gave the majority the cover to act.\n\nThe yen, which had already jumped in anticipation, held its gains after the decision, while traders stayed alert to the chance that Japan's authorities could step in directly to manage the currency if moves get too sharp. The hike is also showing up off the trading screens: prime condo prices in Tokyo's most expensive neighborhoods are already falling, as the prospect of costlier mortgages ends a price boom that began in 2024. That's the monetary-policy transmission mechanism working in real time — a central bank's decision travels from currency and bond markets into borrowing costs, and from there into what people actually pay for an apartment.\n\nWorth watching: the split vote suggests the BOJ isn't done debating how far to go next, and Japan's low-yielding yen has long been the cheap funding currency behind trades across global markets — so further hikes could ripple well beyond Tokyo.",
+        "deep": "## Background\n\nFor most of the last three decades, Japan was the outlier among major economies: a country fighting deflation, not inflation, with interest rates stuck near zero — and, for a stretch, below zero. While the US Federal Reserve and the European Central Bank spent recent years raising rates aggressively to fight post-pandemic inflation, the Bank of Japan (BOJ) held back, wary of choking off a recovery that had eluded it for a generation. Only in recent years has the BOJ begun a slow, deliberate exit from that ultra-easy regime, raising rates in small steps rather than the large jumps other central banks used.\n\nThat gradualism is itself a lesson in central banking: Japan's economy and its banking system spent so long adapted to free money that the BOJ has had to move carefully, worried that a shock of higher rates could hit heavily indebted borrowers, a fragile bond market and a currency prone to sharp swings.\n\n## The hike\n\nOn Thursday, the BOJ raised its benchmark rate by a quarter point to its highest level in 31 years. Two of the board's members dissented, voting against the increase — a detail that matters more than it might seem. Central bank decisions are usually read as a single signal, but a split vote shows there's a live argument inside the institution about how much more tightening the economy can absorb. The timing reinforced the case for the hawks: hours before the decision, data showed Japan's consumer inflation accelerating to its fastest pace in a year, driven largely by a jump in electricity costs. That's a useful distinction in its own right — inflation driven by rising energy costs (cost-push inflation) is a different animal from inflation driven by strong demand, and it puts central banks in an awkward spot, since raising rates does little to fix an energy price shock but does slow everything else in the economy.\n\n## Second-order effects: the transmission mechanism in real time\n\nInterest-rate decisions rarely move only the thing they're aimed at, and this one is a clean example of the full chain working at once.\n\nThe most immediate channel is currency. The yen had already strengthened in the run-up to the decision and held its gains afterward. For years, Japan's near-zero rates made the yen the cheapest major currency to borrow in, fueling the so-called \"carry trade\": investors borrow yen at low cost and invest the proceeds in higher-yielding assets elsewhere, pocketing the spread. As Japanese rates rise, that spread narrows, the trade gets less attractive, and some of that borrowed money flows back into yen — one reason the currency tends to strengthen around hikes like this one. It's also why traders are watching for intervention risk: Japan's authorities have a history of stepping into the foreign-exchange market when the yen's moves get disorderly, and a rate decision is exactly the kind of event that can trigger a sharp, fast move.\n\nThe slower-moving channel is real estate. Prime condo prices in central Tokyo's most expensive districts are already falling, breaking a price boom that began in 2024. This is monetary-policy transmission doing its textbook job: higher expected rates raise the cost of a mortgage, which cools buyer demand, and they also raise the discount rate investors use to value property as an income-producing asset, which lowers what that property is worth today. A rate decision made at the central bank's headquarters shows up, with a lag, in what a buyer in Tokyo's wealthiest postal codes is willing to pay for a two-bedroom apartment.\n\n## What to watch next\n\nThree threads are worth following. First, whether the BOJ's majority can hold: two dissents on a board that has leaned cautious for years suggests the next move is genuinely contested, not pre-decided. Second, whether Tokyo's property cooldown spreads beyond the priciest districts — a broader slowdown would be a sharper signal about how much higher rates the Japanese economy can really absorb. Third, and most relevant well beyond Japan, is the carry trade: Japan's ultra-low rates have quietly funded leveraged positions in markets from US tech stocks to emerging-market bonds for years, and further BOJ tightening narrows that funding advantage. When that trade has unwound sharply in the past, it has produced outsized volatility in markets that have nothing directly to do with Japan — a reminder that in a globalized financial system, a quarter-point decision in Tokyo is never purely a domestic story."
+      },
+      "he": {
+        "headline": "בנק יפן מעלה את הריבית לשיא של 31 שנה — חרף שתי הצבעות נגד",
+        "scroll": "בנק יפן העלה את הריבית לשיא של 31 שנה חרף התנגדות שני חברי ועדה, מה שחיזק את היין וכבר מקרר את גל דירות היוקרה בטוקיו.",
+        "coffee": "בנק יפן (BOJ) העלה את ריבית הבסיס ברבע אחוז, לשיא של 31 שנה, בהמשך לתהליך האיטי שבו יפן יוצאת מעשורים של ריבית אפסית. שניים מחברי הוועדה המוניטרית הצביעו נגד המהלך — תזכורת לכך שגם בתוך בנק מרכזי יש ויכוח אמיתי על הקצב הנכון לצמצום המוניטרי. התזמון לא היה מקרי: שעות קודם לכן פורסמו נתונים שהראו שהאינפלציה בצרכן ביפן האיצה לקצב המהיר ביותר מזה שנה, בעיקר בשל זינוק במחירי החשמל — נתון שנתן לרוב בוועדה את הכיסוי הדרוש לפעול.\n\nהיין, שכבר זינק לפני ההחלטה, שמר על העליות גם אחריה — כשהסוחרים ערניים לסיכוי שרשויות יפן יתערבו ישירות בשוק המט\"ח (FX intervention) אם התנודות יהיו חדות מדי. ההעלאה כבר ניכרת גם מחוץ למסכי המסחר: מחירי דירות היוקרה בשכונות היקרות ביותר במרכז טוקיו כבר יורדים, כשהציפייה למשכנתאות יקרות יותר עוצרת גל עליות מחירים שהחל ב-2024. זהו בדיוק מנגנון התמסורת המוניטרית (monetary policy transmission) בפעולה: החלטה של בנק מרכזי עוברת משוקי המט\"ח והאג\"ח אל עלויות המימון, ומשם אל המחיר שבני אדם משלמים בפועל על דירה.\n\nכדאי לעקוב: פיצול ההצבעה מרמז שבבנק יפן עוד לא סיכמו עד כמה להמשיך להדק, והיין הזול היה במשך שנים מטבע המימון (funding currency) הזול לעסקאות ברחבי העולם — כך שהעלאות נוספות עלולות להדהד הרחק מעבר לטוקיו.",
+        "deep": "## רקע\n\nברוב שלושת העשורים האחרונים יפן הייתה יוצאת הדופן בין הכלכלות הגדולות: מדינה שנלחמה בדפלציה, לא באינפלציה, עם ריבית שנתקעה סביב האפס - ולפרקים אף מתחתיו. בזמן שהפדרל ריזרב האמריקאי (Fed) והבנק המרכזי האירופי (ECB) העלו ריבית בחדות בשנים האחרונות כדי להילחם באינפלציה שלאחר הקורונה, בנק יפן (BOJ) נשאר מאחור, מחשש לחנוק התאוששות שחיפש אחריה דור שלם. רק בשנים האחרונות החל ה-BOJ ביציאה איטית וזהירה מהמדיניות המוניטרית המקילה הזו (ultra-easy monetary policy), תוך העלאות ריבית בצעדים קטנים, בניגוד לקפיצות הגדולות שביצעו בנקים מרכזיים אחרים.\n\nההדרגתיות הזו היא כשלעצמה שיעור בבנקאות מרכזית: הכלכלה והמערכת הבנקאית ביפן התרגלו כל כך הרבה זמן לכסף חינם, שה-BOJ נאלץ לנוע בזהירות, מחשש ששוק אג\"ח שביר ולווים ממונפים לא יעמדו בזעזוע של ריבית גבוהה יותר.\n\n## ההעלאה\n\nביום חמישי העלה ה-BOJ את ריבית הבסיס ברבע אחוז, לשיא של 31 שנה. שניים מחברי הוועדה המוניטרית הצביעו נגד המהלך - פרט שחשוב יותר משנדמה במבט ראשון. בדרך כלל מפרשים החלטות של בנקים מרכזיים כאיתות אחיד, אבל הצבעה מפוצלת חושפת ויכוח חי בתוך המוסד עצמו על כמה צמצום מוניטרי נוסף הכלכלה יכולה לספוג. התזמון חיזק את עמדת הניצים: שעות ספורות לפני ההחלטה פורסמו נתונים שהראו שהאינפלציה בצרכן ביפן האיצה לקצב המהיר ביותר מזה שנה, בעיקר בשל זינוק במחירי החשמל. זו הבחנה שימושית כשלעצמה: אינפלציה שמונעת מעליית מחירי אנרגיה (אינפלציית עלויות, cost-push inflation) היא תופעה שונה מאינפלציה שמונעת מביקוש חזק, והיא מעמידה בנקים מרכזיים במצב לא נוח - כי העלאת ריבית כמעט לא עוזרת נגד זעזוע מחירי אנרגיה, אבל היא כן מאטה כמעט כל דבר אחר בכלכלה.\n\n## אפקטים מסדר שני: התמסורת המוניטרית בזמן אמת\n\nהחלטות ריבית כמעט אף פעם לא משפיעות רק על מה שהן מכוונות אליו, וההחלטה הזו היא דוגמה נקייה לכל השרשרת שפועלת בבת אחת.\n\nהערוץ המיידי ביותר הוא המטבע. היין כבר התחזק לקראת ההחלטה ושמר על העליות גם אחריה. במשך שנים הריבית האפסית ביפן הפכה את היין למטבע הזול ביותר ללווה מבין המטבעות הגדולים, והזינה את מה שמכונה \"עסקת קארי\" (carry trade): משקיעים לווים ין בעלות נמוכה ומשקיעים את הכסף בנכסים בעלי תשואה גבוהה יותר במקום אחר, וכך גוזרים לעצמם את מרווח הריבית. ככל שהריבית ביפן עולה, המרווח הזה מצטמצם, העסקה הופכת פחות אטרקטיבית, וחלק מהכסף הלווה זורם בחזרה ליין - אחת הסיבות לכך שהמטבע נוטה להתחזק סביב העלאות ריבית כאלה. זו גם הסיבה שסוחרים עוקבים אחרי סיכון ההתערבות (intervention risk): לרשויות יפן יש היסטוריה של כניסה לשוק המט\"ח כשהתנודות ביין הופכות לא מסודרות, והחלטת ריבית היא בדיוק מהסוג שעלול להצית מהלך חד ומהיר כזה.\n\nהערוץ האיטי יותר הוא נדל\"ן. מחירי דירות היוקרה בשכונות היקרות ביותר במרכז טוקיו כבר יורדים, ושוברים גל עליות מחירים שהחל ב-2024. זהו בדיוק מנגנון התמסורת המוניטרית (monetary policy transmission) בפעולה לפי הספר: ציפייה לריבית גבוהה יותר מייקרת משכנתאות, מה שמקרר ביקוש מצד קונים, וגם מעלה את שיעור ההיוון (discount rate) שמשקיעים משתמשים בו כדי לתמחר נדל\"ן כנכס מניב - מה שמוריד את השווי שלו היום. החלטה שהתקבלה במטה הבנק המרכזי מגיעה, בפיגור מסוים, עד למה שקונה באחד המיקודים העשירים בטוקיו מוכן לשלם על דירת שני חדרים.\n\n## למה לשים לב בהמשך\n\nשלושה דברים כדאי לעקוב אחריהם. ראשית, האם הרוב בוועדה המוניטרית יחזיק מעמד: שתי הצבעות נגד בוועדה שנטתה לזהירות במשך שנים מרמזות שהצעד הבא באמת שנוי במחלוקת, ולא מוכרע מראש. שנית, האם ההתקררות בשוק הנדל\"ן בטוקיו תתפשט מעבר לשכונות היוקרה - האטה רחבה יותר תהיה איתות חד יותר על כמה ריבית גבוהה הכלכלה היפנית באמת יכולה לספוג. שלישית, והרלוונטי ביותר הרחק מעבר ליפן, היא עסקת הקארי: הריבית האפסית ביפן מימנה בשקט במשך שנים פוזיציות ממונפות בשווקים שונים - ממניות טכנולוגיה אמריקאיות ועד אג\"ח של שווקים מתעוררים - וכל הידוק נוסף של ה-BOJ מצמצם את יתרון המימון הזה. כשעסקת הקארי התפרקה בעבר בצורה חדה, היא יצרה תנודתיות חריגה בשווקים שאין להם קשר ישיר ליפן - תזכורת לכך שבמערכת פיננסית גלובלית, החלטה של רבע אחוז בטוקיו היא לעולם לא סיפור מקומי בלבד."
+      },
+      "tags": [
+        "monetary-policy",
+        "boj",
+        "yen",
+        "japan"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Bank of Japan raises rates to 31-year high",
+          "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4219.4102,
+      "prev_close": 4201.23,
+      "change_pct": 0.43,
+      "as_of": "2026-12-16"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7196.6001,
+      "prev_close": 6974.0801,
+      "change_pct": 3.19,
+      "as_of": "2026-12-17"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3155,
+      "prev_close": 3.389,
+      "change_pct": -2.17,
+      "as_of": "2026-12-18"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 87.54,
+      "prev_close": 86.18,
+      "change_pct": 1.58,
+      "as_of": "2026-12-17"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 44589.2188,
+      "prev_close": 43988.5391,
+      "change_pct": 1.37,
+      "as_of": "2026-12-18"
+    }
+  }
+}
