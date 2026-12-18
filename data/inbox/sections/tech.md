@@ -129,212 +129,122 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "התקנתם את Muse? אחלה. עכשיו תשנו את ההגדרה הזאת",
-     "published": "2026-12-17T16:49:09+00:00",
-     "summary": "חודשים ספורים לאחר ההשקה שלו בארצות הברית, הבוקר (ה') הושק בישראל Muse, סוכן ה-AI של מטא. לפחות לפי כמות התגובות שלכם עם קוד ה-Referral שנותן מיליארד טוקנים, נראה שרבים מכם כבר הורידו אותו והתחילו לשחק איתו. אבל לפני שאתם מאכילים אותו בכל המידע שלכם, אנחנו ממליצים לכם לעצור לכמה שניות ולשנות הגדרה חשובה. לפני שאתם […] The post התקנתם את Muse? אחלה. עכשיו תשנו את ההגדרה הזאת appeared first on גיקטי"
-    },
-    {
-     "ref": "geektime#1",
-     "title": "פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שנים",
-     "published": "2026-12-17T15:05:33+00:00",
-     "summary": "מסע השופינג של פאלו אלטו נטוורקס לא עוצר, ואחרי שבשבוע שעבר דווח כי רכשה 3 סטארטאפים ישראליים, עכשיו יש לנו הודעה רשמית ראשונה על רכישה נוספת. הפעם מדובר ב-Clutch Security. הסטארטאפ, שהוקם לפני כ-3 שנים, עומד להצטרף לענקית הסייבר תמורת מאות מיליוני דולרים. אקזיט של פי 17.5 מסך הגיוסים הדיווחים על העסקה המתגבשת בין Palo […] The post פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שני"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "\"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד אירו",
-     "published": "2026-12-17T14:05:16+00:00",
-     "summary": "אם מצאתם את עצמכם פעם גוללים בטיקטוק בשתיים בלילה ולא מבינים לאן נעלמו שלוש השעות האחרונות, בנציבות האירופית חושבים שזה לא מקרי, אלא מדיניות מכוונת של הענקית הסינית, מדיניות שהפרה לכאורה את חוקי האיחוד. היום (ה') הטיל האיחוד האירופי קנס תקדימי של 1.91 מיליארד אירו על טיקטוק, במסגרת חוק השירותים הדיגיטליים או בקיצור ה-DSA. מדובר […] The post \"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד איר"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "כן, כן, Instinct ישנה לכם את החיים. אבל ראיתם מה הוא עושה עם המידע שלכם?",
-     "published": "2026-12-17T12:12:51+00:00",
-     "summary": "\"Instinct שינה לי את החיים\". את המשפט הזה קראתי בתגובה לפוסט על אינסטינקט, סוכן ה-AI שכולם מדברים עליו. עכשיו מדברים עליו עוד יותר: מטא חסמה את Instinct בוואטסאפ, ורשויות התחרות לא נשארו אדישות. בבריטניה הוציאה רשות התחרות צו זמני המחייב את מטא לאפשר לסוכני בינה מלאכותית מתחרים להמשיך לפעול בפלטפורמה כל עוד החקירה נמשכת, ואתמול (ד') […] The post כן, כן, Instinct ישנה לכם את החיים. אבל ראיתם מה הוא"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "גם בלי שותף טכנולוגי: התוכנית הזאת הופכת רעיונות ל-MVP ותחבר אתכם למשקיעים",
-     "published": "2026-12-17T09:55:57+00:00",
-     "summary": "\"4 מיליון דולר מכירות בלי איש מכירות אחד\", \"30 מיליון דולר כדי לפתור את הכאוס בבתי החולים\", \"הסטארטאפ הישראלי שגייס 10 מיליון דולר\": ההייטק הישראלי מלא בסיפורי הצלחה מטורפים, ואלה רק כמה דוגמאות מהשבוע האחרון. אבל הכותרות האלה לא תמיד מספרות את כל הסיפור. ידוע שהדרך מרעיון לגיוס הראשון הוא מסע ארוך ומאתגר, אבל זה […] The post גם בלי שותף טכנולוגי: התוכנית הזאת הופכת רעיונות ל-MVP ותחבר אתכם למשקיע"
-    },
-    {
-     "ref": "geektime#5",
-     "title": "הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטורים חדש",
-     "published": "2026-12-17T09:15:46+00:00",
-     "summary": "חברת ה-HR-Tech הישראלית-אמריקאית Deel השיקה שירות חדש בשם Deel Termination Service, שמיועד לחברות שמעסיקות דרכה עובדים מרחוק. השירות החדש נועד לטפל בחלק היותר מורכב ופחות צפוי של סיום העסקה של עובדים מעבר לים: המשא ומתן, העלויות המשפטיות והסיכון לתביעות מצד העובדים שפוטרו. בפועל, תמורת תשלום שנתי קבוע, Deel למעשה לוקחת על עצמה את ניהול כל […] The post הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטור"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא",
-     "published": "2026-12-17T06:02:21+00:00",
-     "summary": "מלחמת האייג'נטים עולה מדרגה בישראל, וכפי שפורסם לראשונה בגיקטיים, היום (ה') הושק בישראל Muse, סוכן ה-AI החכם של חברת Meta. אז מה הוא יודע לעשות? העוזר שחי בענן בניגוד לכלים כמו הצ'אטבוטים הבסיסיים של ChatGPT או Gemini שכולם משתמשים בהם, מיוז הוא סוכן AI שחי בענן משלו, שם יש לו \"מכונה וירטואלית\" שהיא בעצם מחשב […] The post זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#7",
-     "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
-     "published": "2026-12-16T13:44:17+00:00",
-     "summary": "חברת הסייבר והפורנזיקה הדיגיטלית סלברייט הכריזה היום (ד') על הרכישה של סטארטאפ ישראלי בשם Vetric בעסקה בשווי 60 מיליון דולר. אקזיט מבלי לגייס ממשקיעים הסטארטאפ הנרכש, Vetric, מפתח תשתית לאיסוף ועיבוד של מידע פומבי מהרשת, בדגש על רשתות חברתיות. הפלטפורמה של החברה מציעה גישה למידע גלוי מרחבי הרשת והופכת אותו למידע מובנה שארגוני ביטחון והגנה […] The post אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאי"
-    },
-    {
-     "ref": "geektime#8",
-     "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
-     "published": "2026-12-16T13:15:42+00:00",
-     "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
-     "published": "2026-12-16T12:00:13+00:00",
-     "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink לפרק מערכות כדי להבין איך הן עובדות, למצוא חולשות ולפתור בעיות שמישהו התאמץ להסתיר: תחום הסייבר מציע אתגר טכנולוגי ייחודי שקשה למצוא במחלקות אחרות. השימוש הגובר ב-AI, התפתחות תשתיות הענן והשתכללות שיטות התקיפה הופכים את העבודה בסייבר למגוונת ומרתקת במיוחד. קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, […] The post מחפשים תפקיד שווה בס"
-    },
-    {
-     "ref": "geektime#10",
-     "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-     "published": "2026-12-16T11:30:47+00:00",
-     "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אותו",
-     "published": "2026-12-16T10:59:25+00:00",
-     "summary": "כולנו כבר נפרדנו מרוברט דאוני ג'וניור ב-2019 כשטוני סטארק הקיש באצבעותיו בפעם האחרונה והציל את היקום מת'אנוס, ויש אפילו מי שהזילו דמעה כש\"ההוכחה שלטוני סטארק יש לב\" צפה לה על המים בסוף \"אנדגיים\". חמש שנים אחרי, כשה-MCU נמצא מרחק שנות אור מהשיא שלו – דיסני החזירה את דאוני לחיינו בהפתעה: הוא יהיה ד\"ר דום בסרט […] The post ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אות"
-    },
-    {
-     "ref": "geektime#12",
-     "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
-     "published": "2026-12-16T08:51:14+00:00",
-     "summary": "מאת דין שוב ועידן הראל נסו לדמיין יום רגיל, בלי השקה גדולה או קמפיין פרסומי חדש במיליונים, שבו מספר ההרשמות למוצר שלכם במדינה אחת פתאום מזנק פי 35, ממש תוך דקות. מי שמנהל מערכות בסקייל ישאל קודם כל: מי תוקף אותנו? זה מה שקרה לנו בספטמבר 2025. ממשלת נפאל הורתה לחסום 26 פלטפורמות של רשתות […] The post תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#13",
-     "title": "מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ",
-     "published": "2026-12-16T08:01:53+00:00",
-     "summary": "חדשות טובות למשתמשים באייג'נטים כמו אינסטינקט או Dots: רשות התחרות הישראלית הצליחה לבלום את מהלך החסימה העולמי של מטא, לפחות באופן זמני. אין חסימה – עד הודעה חדשה שופטת בית המשפט המחוזי בירושלים, דנה כהן-לקח, קיבלה את בקשתה של רשות התחרות והוציאה היום (ד') צו מניעה זמני במעמד צד אחד נגד מטא ו-WhatsApp. כתוצאה מכך, […] The post מכה למטא: בית המשפט אוסר עליה לחסום בישראל סוכנים חיצוניים בוואטסאפ app"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל",
-     "published": "2026-12-16T07:48:07+00:00",
-     "summary": "אני לא יודע מה איתכם, אבל שיחת טלפון בשנת 2026 היא אירוע מטרגר, על אחת כמה וכמה אם מדובר במספר לא מזוהה, ופי כמה מונים כשזה קורה בוואטסאפ. נראה שגם בוואטסאפ יודעים ששיחות ממספרים לא מזוהים יכולות להיות מעצבנות, ומציגים אפשרות חדשה לסינון שיחות שראינו בכמה מכשירי דגל בעבר. \"מה אתה רוצה?\" עד כה, יכולתם […] The post בקרוב בוואטסאפ: סינון שיחות בסגנון גוגל appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#15",
-     "title": "רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו לא הנתון הכי מדאיג",
-     "published": "2026-12-16T06:56:54+00:00",
-     "summary": "מה שעד עכשיו היה בעיקר שיחות במיטאפים וכנסים או תחושות שעולות משיטוטים בלינקדאין הופך עכשיו לרשמי. דוח חדש שפרסמה היום (ד') רשות החדשנות חושף ש-27.7% מיזמי ההייטק הישראלים שהקימו חברות ב-2024 עברו להתגורר בחו\"ל. לשם השוואה, ב-2022 שיעור היזמים שמקימים חברות ועוזבים את הארץ עמד על 17.5% בלבד, כלומר זינוק חד של 58% בתוך שנתיים […] The post רשות החדשנות טוענת שיותר מרבע מהיזמים עברו לחו\"ל, וזה אפילו "
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Keycloak authentication bypass/account takeover vulnerability",
-     "published": "2026-12-17T20:44:55+00:00",
-     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 293 # Comments: 77"
+     "title": "The Hacker News community in your city",
+     "published": "2026-12-18T04:55:30+00:00",
+     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 229 # Comments: 56"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Magnolia, a free post-quantum CA operated in Europe",
-     "published": "2026-12-17T20:30:57+00:00",
-     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 192 # Comments: 23"
+     "title": "Keycloak authentication bypass/account takeover vulnerability",
+     "published": "2026-12-17T20:44:55+00:00",
+     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 350 # Comments: 102"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Mistral 5 Nano and Flash",
-     "published": "2026-12-17T18:33:57+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1048 # Comments: 289"
+     "title": "Magnolia, a free post-quantum CA operated in Europe",
+     "published": "2026-12-17T20:30:57+00:00",
+     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 279 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "1Password autofill leaked name, email and partial card numbers",
-     "published": "2026-12-17T17:43:42+00:00",
-     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 361 # Comments: 176"
+     "title": "Mistral 5 Nano and Flash",
+     "published": "2026-12-17T18:33:57+00:00",
+     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1265 # Comments: 332"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Go 1.28 Release Candidate is released",
-     "published": "2026-12-17T17:08:18+00:00",
-     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 174 # Comments: 71"
+     "title": "1Password autofill leaked name, email and partial card numbers",
+     "published": "2026-12-17T17:43:42+00:00",
+     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 443 # Comments: 217"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Claude Conjectures",
-     "published": "2026-12-17T17:05:34+00:00",
-     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 512 # Comments: 301"
+     "title": "Go 1.28 Release Candidate is released",
+     "published": "2026-12-17T17:08:18+00:00",
+     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 200 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Goodbye Electron: Native desktop and web on Rune",
-     "published": "2026-12-17T15:01:06+00:00",
-     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 834 # Comments: 486"
+     "title": "Claude Conjectures",
+     "published": "2026-12-17T17:05:34+00:00",
+     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 565 # Comments: 333"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Bill C-22's passage is a generational mistake",
-     "published": "2026-12-17T14:24:52+00:00",
-     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1316 # Comments: 362"
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "published": "2026-12-17T15:01:06+00:00",
+     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 906 # Comments: 524"
     },
     {
      "ref": "hn_frontpage#8",
+     "title": "Bill C-22's passage is a generational mistake",
+     "published": "2026-12-17T14:24:52+00:00",
+     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1454 # Comments: 398"
+    },
+    {
+     "ref": "hn_frontpage#9",
      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
      "published": "2026-12-17T14:24:41+00:00",
      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I "
     },
     {
-     "ref": "hn_frontpage#9",
+     "ref": "hn_frontpage#10",
      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
      "published": "2026-12-17T14:22:02+00:00",
-     "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 228 # Comments: 92"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-     "published": "2026-12-17T12:12:01+00:00",
-     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 293 # Comments: 308"
+     "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 240 # Comments: 104"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Reflections on xkcd's “Internet Friends”",
-     "published": "2026-12-17T05:55:27+00:00",
-     "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 454 # Comments: 319"
+     "title": "BX3D Engine for NES",
+     "published": "2026-12-17T14:05:39+00:00",
+     "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 177 # Comments: 27"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Unshredding the Epstein Files",
-     "published": "2026-12-17T04:44:07+00:00",
-     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 472 # Comments: 175"
+     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+     "published": "2026-12-17T12:12:01+00:00",
+     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 346 # Comments: 364"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Google Search now forcing login after 30 results",
-     "published": "2026-12-17T00:17:40+00:00",
-     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 395 # Comments: 229"
+     "title": "Gmail \"Send as\" for third-party accounts is staying",
+     "published": "2026-12-17T06:42:36+00:00",
+     "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 255 # Comments: 102"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Evolving a Coding Font for Astigmatism",
-     "published": "2026-12-16T21:03:11+00:00",
-     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 192 # Comments: 53"
+     "title": "Unshredding the Epstein Files",
+     "published": "2026-12-17T04:44:07+00:00",
+     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 610 # Comments: 226"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "Own Your Phone",
-     "published": "2026-12-16T19:58:25+00:00",
-     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1762 # Comments: 509"
+     "title": "Google Search now forcing login after 30 results",
+     "published": "2026-12-17T00:17:40+00:00",
+     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 470 # Comments: 268"
     },
     {
      "ref": "hn_frontpage#16",
+     "title": "Evolving a Coding Font for Astigmatism",
+     "published": "2026-12-16T21:03:11+00:00",
+     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 222 # Comments: 58"
+    },
+    {
+     "ref": "hn_frontpage#17",
+     "title": "Own Your Phone",
+     "published": "2026-12-16T19:58:25+00:00",
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1800 # Comments: 514"
+    },
+    {
+     "ref": "hn_frontpage#18",
      "title": "Internet Friends",
      "published": "2026-12-16T18:53:47+00:00",
-     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2059 # Comments: 421"
+     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2591 # Comments: 539"
     }
    ]
   },

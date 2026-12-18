@@ -44,8 +44,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "aeon#2",
      "title": "Plato’s ship of state",
      "published": "2026-12-16T11:01:00+00:00",
-     "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
-     "full_text_file": "essays/aeon_2.txt"
+     "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon"
     },
     {
      "ref": "aeon#3",
@@ -145,84 +144,85 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "How does AI change talent spotting?",
+     "published": "2026-12-18T07:50:16+00:00",
+     "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means […] The post How does AI change talent spotting? appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Who becomes a founder?",
+     "published": "2026-12-18T05:33:37+00:00",
+     "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […] The post Who ",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Thursday assorted links",
      "published": "2026-12-17T17:12:12+00:00",
      "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs. The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Astra on US Institutions Most In Need of Reform",
      "published": "2026-12-17T12:18:09+00:00",
      "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of […] The post Astra on US Institutions Most In Need of Reform appeared first o",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "That was then, this is now (Cuba fact of the day)",
      "published": "2026-12-17T07:53:16+00:00",
      "summary": "…the Trump administration has made the Cuban government and its people highly dependent on the United States for everything from food to fuel. It has done so by turning the 64-year-old U.S. trade embargo against Cuba on its head. Instead of banning most American commerce with Cuba, President Trump has made the United States its […] The post That was then, this is now (Cuba fact of the day) appeare"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "My excellent Conversation with Walter Isaacson",
      "published": "2026-12-17T05:26:28+00:00",
      "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for […] The post My excellent Conversation with Walter Isaacson appeared first on M",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "AI in science: early insights",
      "published": "2026-12-16T19:58:32+00:00",
      "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode […] The post AI in science: early insights appeared first on M",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "full_text_file": "essays/marginal_revolution_6.txt"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Wednesday assorted links",
      "published": "2026-12-16T16:50:42+00:00",
      "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared fi"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "*Google on the Brink*",
      "published": "2026-12-16T08:13:55+00:00",
      "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter […] The post *Google on the Brink* appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Where do the very talented women end up?",
      "published": "2026-12-16T05:43:30+00:00",
      "summary": "The data-driven results of this paper are consistent with my intuitions: Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives’ military conscription tests, show that women in 1970 […] The post Whe"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Why Chicago was beautiful? (from my email)",
      "published": "2026-12-15T19:59:46+00:00",
      "summary": "In 1894, the builders of the Chicago Stock Exchange spent as much on ornamental iron as they did on plumbing, gas, and sewers combined. From Adler & Sullivan’s original construction cost breakdown: Construction category Approximate original cost Structural iron $134,050 Ornamental iron $70,000 Plumbing, gas and sewers $70,000 Entire building $1,131,555 From 6.3 Astra…responding to pics […] The pos"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Tuesday assorted links",
      "published": "2026-12-15T17:30:03+00:00",
      "summary": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter.” (Sweden) 5. Non-fiction recommended on MR over the years. 6. Is insurance […] The post Tuesday assorted links appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
      "published": "2026-12-15T12:13:27+00:00",
      "summary": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won’t happen in 2027. Even some […] The post My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments appeared firs"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Los Angeles in the late 1980s",
-     "published": "2026-12-15T07:36:31+00:00",
-     "summary": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime Lakers, and you could go see them at affordable rates by buying Clippers tickets. Nothing had burnt down yet, […] The post Los Angeles in the late 1980s appeared first on Marginal REV"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "How does time allocation change during Xmas season?",
-     "published": "2026-12-15T05:51:29+00:00",
-     "summary": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative […] The post How does time allocation change du"
     }
    ]
   },
@@ -239,15 +239,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#1",
-     "title": "How to become dirtbag rich",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
-    },
-    {
-     "ref": "psyche#2",
      "title": "Why catharsis isn’t the answer to anger",
      "published": "2026-12-16T11:00:00+00:00",
      "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
+    },
+    {
+     "ref": "psyche#2",
+     "title": "How to become dirtbag rich",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
     },
     {
      "ref": "psyche#3",
@@ -331,8 +331,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "quanta#0",
      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
      "published": "2026-12-16T14:55:43+00:00",
-     "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
-     "full_text_file": "essays/quanta_0.txt"
+     "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine"
     },
     {
      "ref": "quanta#1",
