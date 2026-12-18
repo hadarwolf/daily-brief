@@ -95,9 +95,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#13",
-     "title": "Yen Pares Gains as Ueda Says Rates Assessed at Every Meeting",
+     "title": "Yen Pares Gains as BOJ’s Ueda Struggles to ‘Out-Hawk’ The Fed",
      "published": "2026-12-18T02:57:38+00:00",
-     "summary": "The yen pared gains against the dollar after Bank of Japan Governor Kazuo Ueda said the bank will consider policy changes at every board meeting, including the next one."
+     "summary": "Not even a pledge from Bank of Japan Governor Kazuo Ueda to consider policy changes at every board meeting was enough to give the yen a sustained boost against the US dollar."
     },
     {
      "ref": "bloomberg_markets#14",
@@ -125,9 +125,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#18",
-     "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
+     "title": "US Stock Rally Fades as Micron Cools AI Optimism: Markets Wrap",
      "published": "2026-12-17T22:19:55+00:00",
-     "summary": "US equity-index futures retreated after a strong rally on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors."
+     "summary": "US equities are poised to give back some of the gains from an extraordinary rally after a lackluster outlook from Micron Technology Inc. cooled enthusiasm for artificial intelligence stocks."
     },
     {
      "ref": "bloomberg_markets#19",
@@ -143,9 +143,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "Asian stocks post modest gains after big Wall Street jump",
-     "published": "2026-12-18T06:02:56+00:00",
-     "summary": "Futures point to Nasdaq 100 moderating after best one-day performance in almost a month"
+     "title": "US tech stocks set to slide after one-day surge",
+     "published": "2026-12-18T08:27:29+00:00",
+     "summary": "Markets extend volatile run as investors grapple with the outlook for AI"
     },
     {
      "ref": "ft_home#1",
@@ -203,9 +203,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "הריבית ביפן עלתה לשיא של יותר מ-30 שנה; טוקיו טיפסה ב-1%",
-     "published": "2026-12-18T08:04:00+00:00",
-     "summary": "הריבית ביפן עלתה ב-0.25% ל-1.5% ■ מחירי הנפט יורדים - אבל בדרך לעלייה שבועית של 5% ■ נאסד\"ק זינק ב-4%; S&P רשם את היום השני הטוב ביותר שלו השנה; אנבידיה עלתה ב-12% ■ תוצאות מעודדות לטיפול בסרטן הקפיצו את מניית מודרנה ב-10%"
+     "title": "עליות קלות באירופה; מחירי הנפט בדרך לעלייה שבועית של 5%",
+     "published": "2026-12-18T08:35:00+00:00",
+     "summary": "המכירות הקמעונאיות בבריטניה עלו בהרבה על התחזיות ■ אסיה נסגרה בעליות; הריבית ביפן עלתה ב-0.25% לשיא של יותר מ-30 שנה; טוקיו טיפסה ב-1% ■ נאסד\"ק זינק ב-4%; S&P רשם את היום השני הטוב ביותר שלו השנה; אנבידיה עלתה ב-12%"
     },
     {
      "ref": "themarker#1",
@@ -340,7 +340,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "themarker#23",
-     "title": "\"המיליארדרים עשו כסף בזכותי\", יילל ביבי. מה קרה?",
+     "title": "\"המיליארדרים עשו כסף בזכותי\", יילל נתניהו. מה קרה?",
      "published": "2026-12-18T04:04:19+00:00",
      "summary": "הקרב הפוליטי עובר לרחוב ■ ינצח מי שיקדים לפרק את המחנה היריב — אחרת יפרקו את המחנה שלו"
     },
@@ -358,51 +358,51 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Eurozone Bond Yields Little Changed as Quiet Sessions Loom",
+     "published": "2026-12-18T08:41:00+00:00",
+     "summary": "Eurozone government bonds yields were little changed in the wake of the European Central Bank’s quarter-point interest-rate hike Thursday."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
+     "published": "2026-12-18T08:40:00+00:00",
+     "summary": "European stock markets opened mixed Friday in the final full trading week of the year."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
      "published": "2026-12-18T07:48:00+00:00",
      "summary": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance."
     },
     {
-     "ref": "wsj_markets#1",
-     "title": "Singapore Stocks’ Recent Correction Likely Offers Buying Opportunity",
-     "published": "2026-12-18T07:36:00+00:00",
-     "summary": "Singapore stocks’ recent correction likely opens up a better entry point, according to J.P. Morgan."
-    },
-    {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Dollar’s Recent Strong Rally Pauses",
      "published": "2026-12-18T07:34:00+00:00",
      "summary": "The dollar eased as investors took profit after the greenback’s recent strong rally."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
      "published": "2026-12-18T02:08:00+00:00",
      "summary": "Howard Lutnick’s former firm has transformed itself and boosted its revenue, but now faces congressional scrutiny."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
      "published": "2026-12-18T02:00:00+00:00",
      "summary": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
      "published": "2026-12-18T01:29:00+00:00",
      "summary": "Oil fell in Asian trade. The oil market is likely to remain caught between geopolitical risks and improving physical supply, said Infinox."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Gold Wavers as Markets Weigh Central Bank Decisions",
      "published": "2026-12-18T01:17:00+00:00",
      "summary": "Gold wavered at the start of the Asia session, attempting to hold on to the gains made overnight despite higher yields."
-    },
-    {
-     "ref": "wsj_markets#7",
-     "title": "JGBs Fall Ahead of BOJ Meeting Outcome",
-     "published": "2026-12-18T01:10:00+00:00",
-     "summary": "JGBs fell in price terms in morning Tokyo trade, before the outcome of the Bank of Japan’s meeting due out today."
     },
     {
      "ref": "wsj_markets#8",
@@ -442,69 +442,69 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "wsj_markets#14",
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "published": "2026-12-17T22:47:00+00:00",
+     "summary": "Find insight on Nvidia, Accenture, STMicroelectronics and more in the latest Market Talks covering Technology, Media and Telecom."
+    },
+    {
+     "ref": "wsj_markets#15",
      "title": "U.S. Stocks Surge as AI Optimism Rekindles",
      "published": "2026-12-17T21:52:00+00:00",
      "summary": "U.S. stocks extended their rally, as investors are increasingly hopeful about steady demand and easing regulatory concerns within the artificial-intelligence industry."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Tech Stocks Soar as Investors Rush Back in to AI",
      "published": "2026-12-17T21:44:00+00:00",
      "summary": "The Nasdaq jumps 4.1%, wrapping up its best two-day stretch of the year."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
      "published": "2026-12-17T21:33:00+00:00",
      "summary": "If investing is irrational, then emotional drivers such as music, the lack of sleep and the amount of available sunlight may influence the market."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "Tech Stocks Surge",
      "published": "2026-12-17T21:09:00+00:00",
      "summary": "Plus, Nvidia jumps while oil advances."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
      "published": "2026-12-17T19:00:00+00:00",
      "summary": "Gold futures recovered from the previous session’s losses, looking past higher yields as the U.S. dollar eased."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
      "published": "2026-12-17T16:53:00+00:00",
      "summary": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "Canada Producer Prices Drop 2.9% in November",
      "published": "2026-12-17T14:34:00+00:00",
      "summary": "The monthly decline in Canadian manufactured goods prices was much sharper than the 0.1% decrease economists were expecting."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
      "published": "2026-12-17T14:13:00+00:00",
      "summary": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
      "published": "2026-12-17T13:00:00+00:00",
      "summary": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "We’re Watching the Wrong Stock Market Target",
      "published": "2026-12-17T11:16:00+00:00",
      "summary": "Plus, can Micron keep it going?"
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-     "published": "2026-12-17T10:30:00+00:00",
-     "summary": "Inflation-protected securities are assuming prices come back in line with the Fed’s target."
     }
    ]
   }
@@ -512,9 +512,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4256.75,
+   "last": 4262.8799,
    "prev_close": 4255.3701,
-   "change_pct": 0.03,
+   "change_pct": 0.18,
    "as_of": "2026-12-18"
   },
   "SP500": {
@@ -526,23 +526,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3218,
+   "last": 3.322,
    "prev_close": 3.389,
    "change_pct": -1.98,
    "as_of": "2026-12-18"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 87.17,
+   "last": 87.08,
    "prev_close": 89.66,
-   "change_pct": -2.78,
+   "change_pct": -2.88,
    "as_of": "2026-12-18"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44721.6211,
+   "last": 44591.8906,
    "prev_close": 44772.5352,
-   "change_pct": -0.11,
+   "change_pct": -0.4,
    "as_of": "2026-12-18"
   }
  },

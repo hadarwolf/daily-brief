@@ -226,115 +226,109 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "The Hacker News community in your city",
      "published": "2026-12-18T04:55:30+00:00",
-     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 249 # Comments: 61"
+     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 280 # Comments: 74"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Pangram Bounty Claimed",
      "published": "2026-12-17T22:46:08+00:00",
-     "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 192 # Comments: 141"
+     "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 201 # Comments: 143"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Keycloak authentication bypass/account takeover vulnerability",
      "published": "2026-12-17T20:44:55+00:00",
-     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 356 # Comments: 103"
+     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 367 # Comments: 106"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Magnolia, a free post-quantum CA operated in Europe",
      "published": "2026-12-17T20:30:57+00:00",
-     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 287 # Comments: 42"
+     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 301 # Comments: 42"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Mistral 5 Nano and Flash",
      "published": "2026-12-17T18:33:57+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1286 # Comments: 330"
+     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1314 # Comments: 333"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "1Password autofill leaked name, email and partial card numbers",
      "published": "2026-12-17T17:43:42+00:00",
-     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 446 # Comments: 217"
+     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 457 # Comments: 220"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Go 1.28 Release Candidate is released",
-     "published": "2026-12-17T17:08:18+00:00",
-     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 201 # Comments: 79"
+     "title": "Claude Conjectures",
+     "published": "2026-12-17T17:05:34+00:00",
+     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 578 # Comments: 342"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Claude Conjectures",
-     "published": "2026-12-17T17:05:34+00:00",
-     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 567 # Comments: 339"
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "published": "2026-12-17T15:01:06+00:00",
+     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 912 # Comments: 531"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Goodbye Electron: Native desktop and web on Rune",
-     "published": "2026-12-17T15:01:06+00:00",
-     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 907 # Comments: 527"
+     "title": "Bill C-22's passage is a generational mistake",
+     "published": "2026-12-17T14:24:52+00:00",
+     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1474 # Comments: 406"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Bill C-22's passage is a generational mistake",
-     "published": "2026-12-17T14:24:52+00:00",
-     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1462 # Comments: 399"
-    },
-    {
-     "ref": "hn_frontpage#10",
      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
      "published": "2026-12-17T14:24:41+00:00",
      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I "
     },
     {
-     "ref": "hn_frontpage#11",
+     "ref": "hn_frontpage#10",
      "title": "BX3D Engine for NES",
      "published": "2026-12-17T14:05:39+00:00",
-     "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 178 # Comments: 27"
+     "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 183 # Comments: 27"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+     "published": "2026-12-17T12:12:01+00:00",
+     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 355 # Comments: 387"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-     "published": "2026-12-17T12:12:01+00:00",
-     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 349 # Comments: 373"
+     "title": "Gmail \"Send as\" for third-party accounts is staying",
+     "published": "2026-12-17T06:42:36+00:00",
+     "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 277 # Comments: 120"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Gmail \"Send as\" for third-party accounts is staying",
-     "published": "2026-12-17T06:42:36+00:00",
-     "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 263 # Comments: 109"
+     "title": "Unshredding the Epstein Files",
+     "published": "2026-12-17T04:44:07+00:00",
+     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 628 # Comments: 233"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Unshredding the Epstein Files",
-     "published": "2026-12-17T04:44:07+00:00",
-     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 615 # Comments: 231"
+     "title": "Google Search now forcing login after 30 results",
+     "published": "2026-12-17T00:17:40+00:00",
+     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 481 # Comments: 270"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "Google Search now forcing login after 30 results",
-     "published": "2026-12-17T00:17:40+00:00",
-     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 472 # Comments: 267"
+     "title": "Evolving a Coding Font for Astigmatism",
+     "published": "2026-12-16T21:03:11+00:00",
+     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 229 # Comments: 59"
     },
     {
      "ref": "hn_frontpage#16",
-     "title": "Evolving a Coding Font for Astigmatism",
-     "published": "2026-12-16T21:03:11+00:00",
-     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 226 # Comments: 59"
+     "title": "Own Your Phone",
+     "published": "2026-12-16T19:58:25+00:00",
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1811 # Comments: 515"
     },
     {
      "ref": "hn_frontpage#17",
-     "title": "Own Your Phone",
-     "published": "2026-12-16T19:58:25+00:00",
-     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1803 # Comments: 514"
-    },
-    {
-     "ref": "hn_frontpage#18",
      "title": "Internet Friends",
      "published": "2026-12-16T18:53:47+00:00",
-     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2627 # Comments: 541"
+     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2696 # Comments: 552"
     }
    ]
   },
