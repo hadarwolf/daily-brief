@@ -18,116 +18,116 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
+     "published": "2026-12-18T07:58:41+00:00",
+     "summary": "The Bank of Japan has voted 7-2 to raise its policy rate by a quarter percentage point to 1.5%. The widely expected move marks the first time in 37 years that the central bank has raised rates three times in a single year. Hiromi Ishihara, Head of Equity Investment at Amundi Japan spoke to Bloomberg’s Abeer Abu Omar on Horizons Middle East & Africa post the decision. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
+     "published": "2026-12-18T07:54:06+00:00",
+     "summary": "Plus, strategist predictions for where the FTSE 100 goes next year"
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
+     "published": "2026-12-18T07:41:28+00:00",
+     "summary": "Japan will consider introducing nuclear-powered submarines to counter growing threats from China, Tokyo said in an update of defense-planning documents that stated deepening concerns over regional security."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "BOJ Hikes Rates to 30-Year High",
+     "published": "2026-12-18T07:34:34+00:00",
+     "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#4",
      "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
      "published": "2026-12-18T07:15:00+00:00",
      "summary": "Europe’s luxury-goods makers taught investors one lesson this year: Even when the worst appears over, there’s still room to fall."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#5",
      "title": "China Investigates Sale of Sick-Pig Meat in Food Safety Probe",
      "published": "2026-12-18T07:06:43+00:00",
      "summary": "China is investigating the alleged sale of meat from sick and dying pigs, with the food safety scare hitting the country’s struggling pork industry during a period of peak demand."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#6",
      "title": "More BOJ Rate Increases Expected: Advisory CEO",
      "published": "2026-12-18T06:56:20+00:00",
      "summary": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026. The move, widely expected by economists and investors, marked the first time in 37 years that the BOJ raised rates three times in a single year. Ed Rogers, CEO and CIO at Rogers Investment Advisors, unpacks the BOJ’s move and considers the outlook for Japan’s manufacturing sector. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#7",
      "title": "FTSE 100 to Extend Gain While AI Resurgence Cools Off",
      "published": "2026-12-18T06:51:49+00:00"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#8",
      "title": "Citi and HSBC See Record Winning Streak for European Stocks",
      "published": "2026-12-18T06:45:01+00:00",
      "summary": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#9",
      "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
      "published": "2026-12-18T06:40:55+00:00",
      "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#10",
      "title": "Sara Duterte Ouster Blows Philippine 2028 Presidential Race Wide Open",
      "published": "2026-12-18T06:21:31+00:00",
      "summary": "Former Philippine Vice President Sara Duterte’s ban from politics throws the nation’s 2028 presidential election wide open now she’s no longer the expected favorite."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#11",
      "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
      "published": "2026-12-18T06:07:35+00:00",
      "summary": "Emerging-market stocks extended gains for a third consecutive day, buoyed by an overnight rally on Wall Street as investors looked past a disappointing revenue outlook from Micron Technology Inc."
     },
     {
-     "ref": "bloomberg_markets#8",
-     "title": "Farms Dump Milk and Hawk Eggs as Woolworths Hack Strands Supply",
-     "published": "2026-12-18T06:00:22+00:00",
-     "summary": "Faced with a mountain of strawberries and a retailer unable to receive its usual quota, West Australian grower Paul Da Silva set up an impromptu shop in Perth. More than 2,000 miles (3,200 kilometers) away near Sydney, a small farm put a call-out on social media for egg lovers to buy its supply."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
-     "published": "2026-12-18T05:58:45+00:00",
-     "summary": "Two tankers carrying Venezuelan oil are heading toward Southeast Asia, after previously signaling they would deliver the first cargoes from the country to China since the ouster of Nicolás Maduro."
-    },
-    {
-     "ref": "bloomberg_markets#10",
-     "title": "BNI Replaces Private Credit in Indonesia Pharma Shareholder Deal",
-     "published": "2026-12-18T05:39:19+00:00",
-     "summary": "Bank Negara Indonesia has refinanced an A$175 million ($112.4 million) private credit deal for the holding company of Indonesian pharmaceutical firm Soho Global Health, people familiar with the matter said, underscoring growing competition from traditional banks in the higher-yielding structured credit market."
-    },
-    {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
      "published": "2026-12-18T05:27:46+00:00",
      "summary": "The Thai baht dropped to its lowest level in 20 months as foreign outflows from stocks and a slowdown in tourism weighed on the currency."
     },
     {
-     "ref": "bloomberg_markets#12",
-     "title": "Yen Pares Gains as Ueda Vows Proper Decision at Every Meeting",
+     "ref": "bloomberg_markets#13",
+     "title": "Yen Pares Gains as Ueda Says Rates Assessed at Every Meeting",
      "published": "2026-12-18T02:57:38+00:00",
-     "summary": "The yen pared gains against the dollar after Bank of Japan Governor Kazuo Ueda said the bank will endeavor to make the right policy decision at every board meeting."
+     "summary": "The yen pared gains against the dollar after Bank of Japan Governor Kazuo Ueda said the bank will consider policy changes at every board meeting, including the next one."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
      "published": "2026-12-18T02:35:08+00:00",
      "summary": "Copper declined with most industrial metals, paring a weekly advance, as concerns around Federal Reserve tightening and artificial intelligence weighed on the demand outlook."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong ECM Rankings",
      "published": "2026-12-18T01:59:15+00:00",
      "summary": "HSBC Holdings Plc is on track to finish 2026 as one of Hong Kong’s top equity dealmakers, vaulting 15 places as it sealed lead roles on share sales while also undergoing a restructuring."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "Gold Slips as Japan’s Rate Hike Adds to Global Tightening Trend",
      "published": "2026-12-18T00:00:50+00:00",
      "summary": "Gold fell after the Bank of Japan raised interest rates for a third time this year, adding to a global wave of monetary tightening to combat inflation."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Outlook Weighs",
      "published": "2026-12-17T23:47:15+00:00",
      "summary": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market."
     },
     {
-     "ref": "bloomberg_markets#17",
+     "ref": "bloomberg_markets#18",
      "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
      "published": "2026-12-17T22:19:55+00:00",
      "summary": "US equity-index futures retreated after a strong rally on Wall Street Thursday, as Micron Technology Inc.’s revenue outlook failed to impress investors."
-    },
-    {
-     "ref": "bloomberg_markets#18",
-     "title": "New York or Nowhere CEO and Founder on Growth Strategy",
-     "published": "2026-12-17T22:11:03+00:00",
-     "summary": "New York or Nowhere CEO and Founder Quincy Moore joined Bloomberg’s Romaine Bostick to discuss the company’s origin, collaborations with teams like the New York Knicks, and its plans for the future. (Corrects title of interviewee.) (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#19",
@@ -155,27 +155,27 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#2",
-     "title": "The unravelling of the international order",
-     "published": "2026-12-18T05:00:23+00:00",
-     "summary": "Global institutions are coming apart in the G2 age"
-    },
-    {
-     "ref": "ft_home#3",
      "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
      "published": "2026-12-18T05:00:23+00:00",
      "summary": "There is an ideological contest over the technology that threatens to hobble international co-operation"
     },
     {
-     "ref": "ft_home#4",
+     "ref": "ft_home#3",
      "title": "Young people’s mental health is improving — why?",
      "published": "2026-12-18T05:00:22+00:00",
      "summary": "There are many theories but few are a neat fit for the evidence"
     },
     {
-     "ref": "ft_home#5",
+     "ref": "ft_home#4",
      "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
      "published": "2026-12-18T05:00:22+00:00",
      "summary": "Insurers are struggling to cope with a deluge of claims from US companies as cybercriminals run riot"
+    },
+    {
+     "ref": "ft_home#5",
+     "title": "FTAV’s big Xmas charts quiz",
+     "published": "2026-12-18T05:00:13+00:00",
+     "summary": "Get plotto"
     },
     {
      "ref": "ft_home#6",
@@ -203,152 +203,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "הריבית ביפן עלתה לשיא של יותר מ-30 שנה; טוקיו טיפסה ב-1%",
+     "published": "2026-12-18T08:04:00+00:00",
+     "summary": "הריבית ביפן עלתה ב-0.25% ל-1.5% ■ מחירי הנפט יורדים - אבל בדרך לעלייה שבועית של 5% ■ נאסד\"ק זינק ב-4%; S&P רשם את היום השני הטוב ביותר שלו השנה; אנבידיה עלתה ב-12% ■ תוצאות מעודדות לטיפול בסרטן הקפיצו את מניית מודרנה ב-10%"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "7.6 טריליון דולר בבת אחת: היכונו לפקיעת האופציות הגדולה אי‏־פעם",
+     "published": "2026-12-18T07:58:10+00:00",
+     "summary": "אופציות בערך נקוב של כ-7.6 טריליון דולר ברחבי מדדים, מניות בודדות וקרנות סל אמורות לפקוע היום, באירוע המכונה \"פקיעה משולשת\" ■ \"אנחנו ערוכים לעליות חזקות למדי לקראת סוף השנה\""
+    },
+    {
+     "ref": "themarker#2",
      "title": "שתי דירות 4 חדרים באשדוד, בגדלים דומים — נמכרו בפער של 1.5 מיליון שקל",
      "published": "2026-12-18T07:30:12+00:00",
      "summary": "וגם: ביקנעם עילית נמכרה דירת 5 חדרים, בקומה 2 מתוך 3, עם שני מקומות חניה, תמורת 2.71 מיליון שקל ■ ובכמה נמכרה דירת 3 חדרים בפתח תקווה, בקומת קרקע מתוך 3?"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#3",
      "title": "מסתמן: פרופ' אודי ניסן ימונה למנכ\"ל האוצר",
      "published": "2026-12-18T07:11:55+00:00",
      "summary": "ניסן עמד בראש אגף התקציבים, וכיום הוא פרופ' וחוקר כלכלת ישראל באוניברסיטה העברית"
     },
     {
-     "ref": "themarker#2",
-     "title": "בהמשך לזינוק אמש בוול סטריט: בורסת תל אביב צפויה להיפתח בעליות; הדולר יורד ל-3.32 שקלים",
+     "ref": "themarker#4",
+     "title": "בורסת תל אביב נפתחה בעליות קלות; הדולר יורד ל-3.31 שקלים",
      "published": "2026-12-18T06:39:36+00:00"
     },
     {
-     "ref": "themarker#3",
-     "title": "הריבית ביפן עלתה לשיא של יותר מ-30 שנה; טוקיו טיפסה ב-1%",
-     "published": "2026-12-18T06:14:00+00:00",
-     "summary": "הין מתחזק מול הדולר לאחר שהריבית ביפן עלתה ל-1.5% ■ נאסד\"ק זינק ב-4%; S&P רשם את היום השני הטוב ביותר שלו השנה; אנבידיה עלתה ב-12% ■ תוצאות מעודדות לטיפול בסרטן הקפיצו את מניית מודרנה ב-10% ■ הנפט זינק ביותר מ-3.5%"
-    },
-    {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "הסיפור הכלכלי הישן לא רלוונטי: המהפכה הטכנולוגית תחולל אי־שוויון חסר תקדים",
      "published": "2026-12-18T06:06:18+00:00",
      "summary": "האוטומציה המתרחבת בחסות הבינה המלאכותית מאיימת על כל המשרות בכל התחומים, כולל האחרונות שנותרו בידיים אנושיות במפעלים ■ השינוי הכלכלי והחברתי שהיא גורמת מחייב חשיבה חדשה על חלוקת ההון"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "הישראלית שעקפה את וויז ומקצוע העתיד: הסיפורים שהכי הפתיעו אותנו השבוע",
      "published": "2026-12-18T05:49:16+00:00",
      "summary": "החברה הקיבוצית שנקלעה להליכי פשיטת רגל, הסטארט־אפ הישראלי שעקף את Wiz, האבסורד שמאחורי יבוא התירס מסין והמקצוע שמציע שכר התחלתי של 19 אלף שקל בחודש. דירגנו את חמשת הסיפורים הכלכליים הכי מפתיעים של השבוע החולף"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "שלושה דברים מאיימים על שרידותה של הממשלה החדשה",
      "published": "2026-12-18T05:43:57+00:00",
      "summary": "ההסדר לגיוס החרדים ותקציב המדינה תלויים במידה רבה בממשלה החדשה — כמה רחוק היא מוכנה ללכת כדי לשרוד ■ הלחץ של האופוזיציה, לעומת זאת, תלוי בממשלה באופן חלקי ■ חברי הממשלה צריכים להבין שמי שנלחץ — לוחצים עליו יותר, ומי שלא נלחץ — לרוב מניחים לו"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "שלטון הבנקים החליף את הפרעונים: בלונדון תיבנה הפירמידה הגדולה בעולם",
      "published": "2026-12-18T04:42:22+00:00",
      "summary": "ג'יי.פי מורגן צ'ייס, הבנק הגדול בעולם, מתכנן להקים בלונדון מטה חדש בגובה 265 מטר ובעלות של כ-3 מיליארד ליש\"ט. המגדל בצורת פירמידה יגמד את שאר הבניינים ברובע הפיננסי של העיר, ויהיה סמל אולטימטיבי לדומיננטיות הגלובלית של הבנק"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "צוקרברג, נתניהו והסוכנים שלא עובדים עבורנו",
      "published": "2026-12-18T04:30:09+00:00",
      "summary": "אי־אפשר לבנות דמוקרטיה על תשתיות דיגיטליות שנשלטות בידי אוליגרכים. עכשיו יש לנו הזדמנות לתקן את הטעות הזאת"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#10",
      "title": "מהודעה תמימה בוואטסאפ של פאב הקיבוץ עד ללב סגול מאודרי היפה. כך פועלת הונאת משקיעים",
      "published": "2026-12-18T04:27:30+00:00",
      "summary": "הקוסמופוליטיות המשכרת, הבלונד הזוהר וההבטחה לרווחים ו\"תובנות עושר\". כתבנו בילה 24 ימים במלכודת הדבש המושלמת וחזר כדי לספר"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "\"פעם העולם שלנו כאן בקיבוץ יפעת היה מצומצם — והיום כל העולם פתוח לנו, החיים פה נהדרים\"",
      "published": "2026-12-18T04:23:13+00:00",
      "summary": "שרה אליהו חיה בשלום עם הקיבוץ השיתופי הישן, אבל \"אחרי ההפרטה בנינו כאן בית חדש — זה פותח לך את החיים. כשיצאנו לעצמאות, העיניים נפתחו, והיום קיבוץ יפעת הוא יישוב כפרי עם הרבה ביקוש\""
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "מזעזעים את החומה: כך הסינים משנים את שוק הרכב בישראל",
      "published": "2026-12-18T04:18:47+00:00",
      "summary": "היצרניות הסיניות כבשו בסערה את השוק הישראלי, הציפו את הכבישים בשלל מותגים, חוללו מלחמת מחירים שהיטיבה עם הצרכנים ופגעו ברווחי היבואניות. ולמרות הקרבה לאיראן והחששות מריגול — הסינים כאן כדי להישאר"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "\"הסתובבנו הרבה באירופה, אבל בעינינו קריית טבעון היא העיירה היפה ביותר בעולם\"",
      "published": "2026-12-18T04:18:05+00:00",
      "summary": "שכונת קריית עמל בקריית טבעון מתאפיינת בנוף פסטורלי, קהילתיות חזקה וחיי תרבות ענפים, אך מי שמגיע אליה יגלה שקשה לקנות בה בית. \"הבחירה לחיות כאן לא פשוטה, ודאי בתקופה של מלחמה. כשנוסף לזה הקושי הכלכלי, זה מעורר הרבה שאלות על העתיד\""
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "\"נשים כבר לא מתביישות, היום לחבוש פאה זה כמו ללבוש שמלה\"",
      "published": "2026-12-18T04:17:04+00:00",
      "summary": "תעשיית הפאות ותוספות השיער מגלגלת מיליארדי דולרים בשנה ברחבי העולם, ובישראל היא כבר מזמן יצאה מתחומי החברה החרדית, והמחירים יכולים להגיע לעשרות אלפי שקלים לפאה. \"מגיעות אליי בנות עם האימהות שלהן והן כמו בחנות סוכריות, מודדות את כל הפאות, מעלות את עצמן לרשתות — והביקוש גדל\""
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "עם הירושה שקיבלו, הילדים של אחד מעשירי העולם יצטרכו להמשיך לעבוד",
      "published": "2026-12-18T04:15:54+00:00",
      "summary": "מיטב הסיפורים החשובים והמעניינים בכלכלה העולמית השבוע"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "פרופ' מייקל לויט: \"עם AI, אני מאמין שנבנה עולם טוב יותר, בלי אי־שוויון קיצוני\"",
      "published": "2026-12-18T04:13:50+00:00",
      "summary": "חתן פרס נובל לכימיה, פרופ' מייקל לויט, אוטוטו בן 80, הוא חסיד גדול של השימוש בבינה מלאכותית, וכבר \"לא יכול לדמיין את החיים בלעדי סוכני ה–AI שלי\". הוא לא מודאג מהשגיונות של אילון מאסק ומכך שהמוני אנשים יאבדו את עבודתם, ולדבריו כך הם יוכלו להתפנות לדברים רוחניים, ואולי אפילו כבר לא יצטרכו לשרת בצבא"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "\"ממשלה של חננות\": היתרון הגדול של ממשלת איזנקוט הוא גם נקודת התורפה שלה",
      "published": "2026-12-18T04:12:56+00:00",
      "summary": "מרוב אנשי מקצוע חדורי תחושת שליחות וכוונות טובות, לא ברור לאן נעלמה הפוליטיקה בממשלה החדשה, שזקוקה נואשות גם לפולטיקאים מנוסים — וכן, גם תחמנים"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "\"מפתיע שמשרדי אדריכלים עוד שורדים בענף. השאלה היא מתי כל זה יתפוצץ\"",
      "published": "2026-12-18T04:11:32+00:00",
      "summary": "ב. פלג אדריכלים תיכנן מבנים בולטים בארץ, כמו קריית הממשלה בתל אביב ומגדל הפיקוח בנתב\"ג, ונחשב לאחד המשרדים הגדולים והמוכרים בתחום — אז איך ייתכן שצבר חובות של עשרות מיליוני שקלים, ומה זה אומר על הענף?"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "הם צחקו על בית התה שלו — ובן משה בנה רשת של 30 סניפים ו-10 מיליון שקל בחודש",
      "published": "2026-12-18T04:10:45+00:00",
      "summary": "תה באבל, המשקה הפוטוגני מהאינסטגרם, מגלגל ברחבי העולם 4 מיליארד דולר בשנה — ולא פוסח על ישראל. בן משה, שמחזיק ב–30 סניפים של TeaBar מספר כיצד מייבאים בועות מטייוואן, איך מחנכים את הישראלים לשתות תה עם קרח — וכמה מרוויחים בשורה התחתונה. \"הרחובות בארץ הם בושה וחרפה, בלי הקניונים לא הייתה לי רשת\""
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "מאז עזבתי את הפסיכולוג ועברתי לטיפול באמצעות קלוד, אני חוסך המון כסף — ומצב הרוח השתפר",
      "published": "2026-12-18T04:07:52+00:00",
      "summary": "למה כדאי להחזיק סניף פיתוח בישראל, האם הסיעוד הוא באמת מקצוע משתלם, מה עובר החקלאי כשהוא מנסה להתחרות בחו\"ל — והאם הבינה המלאכותית תשמיד את האנושות ■ הטוקבקים הנבחרים של השבוע באתר TheMarker"
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "ב-2025 הם דחו הצעה של 2.85 מיליון שקל על הדירה. הטעות עלתה להם ביוקר",
      "published": "2026-12-18T04:06:33+00:00",
      "summary": "חברים בקבוצת רכישה שהקימה פרויקט בפתח תקווה ניסו למכור את הדירה מיד עם האכלוס, אך לא קיבלו את ההצעות שלהן ציפו ■ שנה וחצי אחרי, החולשה בשוק גרמה להם להסכים לעסקה שנמוכה בכ-600 אלף שקל מתג המחיר המקורי"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "הייתם רוצים ש–AI תקבע כמה תשלמו על כרטיס טיסה? בארה\"ב זה כבר קורה",
      "published": "2026-12-18T04:05:34+00:00",
      "summary": "תביעות שהוגשו בארה\"ב טוענות כי חברות תעופה משתמשות בנתונים אישיים כדי לקבוע תעריפים אינדיווידואליים — באמצעות בינה מלאכותית ■ על פי התביעות, חברות התעופה משתפות מידע תמחור רגיש עם חברות טכנולוגיה, כמו פטצ'ר הישראלית, בדרכים שפוגעות בתחרות"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "\"המיליארדרים עשו כסף בזכותי\", יילל ביבי. מה קרה?",
      "published": "2026-12-18T04:04:19+00:00",
      "summary": "הקרב הפוליטי עובר לרחוב ■ ינצח מי שיקדים לפרק את המחנה היריב — אחרת יפרקו את המחנה שלו"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "\"השוק במרכז קפוא, הדרום התייקר — היה לנו ברור שהביקוש ינדוד לצפון\"",
      "published": "2026-12-18T04:03:21+00:00",
      "summary": "בזמן ששוק הדיור מתקשה כמעט בכל הארץ, הצפון רשם באוקטובר זינוק של 51% במכירות של דירות חדשות. אלא שעדיין לא מדובר בפריחה, והאחראיות לנתונים המחמיאים הן בעיקר השכונות החדשות בעכו ובנהריה. ובכל זאת, השקט הביטחוני מתחיל לחלחל, האמון באזור מתחיל לחזור — ועכשיו רק צריך לדאוג לתעסוקה"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "נהג דרס הולכת רגל והורשע בגרימת מוות ברשלנות. האם הוא זכאי לפיצויים?",
-     "published": "2026-12-18T04:00:09+00:00",
-     "summary": "נהג שדרס למוות הולכת רגל הורשע בגרימת מוות ברשלנות וריצה ארבעה חודשי מאסר ■ בעקבות התאונה הוא סבל מנזק נפשי ותבע פיצויים ממבטחת רכבו, שטענה כי אינו זכאי להם ■ בית המשפט הבהיר מדוע גם מי שאחראי לתאונה קטלנית זכאי לפיצוי"
     }
    ]
   },
@@ -512,10 +512,10 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4255.3701,
-   "prev_close": 4219.4102,
-   "change_pct": 0.85,
-   "as_of": "2026-12-17"
+   "last": 4256.75,
+   "prev_close": 4255.3701,
+   "change_pct": 0.03,
+   "as_of": "2026-12-18"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -526,23 +526,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3213,
+   "last": 3.3218,
    "prev_close": 3.389,
-   "change_pct": -2.0,
+   "change_pct": -1.98,
    "as_of": "2026-12-18"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 87.39,
+   "last": 87.17,
    "prev_close": 89.66,
-   "change_pct": -2.53,
+   "change_pct": -2.78,
    "as_of": "2026-12-18"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44735.1406,
+   "last": 44721.6211,
    "prev_close": 44772.5352,
-   "change_pct": -0.08,
+   "change_pct": -0.11,
    "as_of": "2026-12-18"
   }
  },

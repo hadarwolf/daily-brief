@@ -24,147 +24,147 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#1",
+     "title": "Jeffrey Epstein - AP News",
+     "published": "2026-12-18T05:54:48+00:00",
+     "summary": "Jeffrey Epstein AP News"
+    },
+    {
+     "ref": "ap_world#2",
      "title": "National power grid failure plunges much of Nigeria into darkness - AP News",
      "published": "2026-12-18T05:46:00+00:00",
      "summary": "National power grid failure plunges much of Nigeria into darkness AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting - AP News",
      "published": "2026-12-18T05:09:00+00:00",
      "summary": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
      "title": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami - AP News",
      "published": "2026-12-18T05:08:00+00:00",
      "summary": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#5",
      "title": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck - AP News",
      "published": "2026-12-18T05:07:00+00:00",
      "summary": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#6",
+     "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon - AP News",
+     "published": "2026-12-18T05:05:00+00:00",
+     "summary": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital - AP News",
      "published": "2026-12-18T05:01:00+00:00",
      "summary": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#8",
      "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case - AP News",
      "published": "2026-12-18T05:01:00+00:00",
      "summary": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#9",
      "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - AP News",
      "published": "2026-12-18T05:01:00+00:00",
      "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers - AP News",
      "published": "2026-12-18T05:01:00+00:00",
      "summary": "How Italy managed $208 billion in pandemic recovery funds, by the numbers AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "Taiwan receives 3 more delayed US fighter jets - AP News",
      "published": "2026-12-18T05:00:05+00:00",
      "summary": "Taiwan receives 3 more delayed US fighter jets AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News",
      "published": "2026-12-18T04:59:00+00:00",
      "summary": "Israel advances approval for more settler homes in the West Bank, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party - AP News",
      "published": "2026-12-18T04:51:00+00:00",
      "summary": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution - AP News",
      "published": "2026-12-18T04:32:00+00:00",
      "summary": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Cooper Flagg gets his first career triple-double at age 19 and impresses even LeBron James - AP News",
      "published": "2026-12-18T04:12:00+00:00",
      "summary": "Cooper Flagg gets his first career triple-double at age 19 and impresses even LeBron James AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "Jeffrey Epstein - AP News",
-     "published": "2026-12-18T04:08:05+00:00",
-     "summary": "Jeffrey Epstein AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#16",
      "title": "DC sues over Trump administration efforts to ease approval process for president’s projects - AP News",
      "published": "2026-12-18T03:40:00+00:00",
      "summary": "DC sues over Trump administration efforts to ease approval process for president’s projects AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash - AP News",
      "published": "2026-12-18T03:28:00+00:00",
      "summary": "AP source: 2 LaGuardia controllers were suspended, not fired, for leaving early before crash AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files - AP News",
      "published": "2026-12-18T02:24:00+00:00",
      "summary": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster - AP News",
      "published": "2026-12-18T02:20:00+00:00",
      "summary": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "Aaron Donald says his Rams comeback is 'not what I expected.' He's still fighting for sacks and wins - AP News",
      "published": "2026-12-18T01:06:00+00:00",
      "summary": "Aaron Donald says his Rams comeback is 'not what I expected.' He's still fighting for sacks and wins AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment - AP News",
      "published": "2026-12-18T00:58:00+00:00",
      "summary": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups - AP News",
      "published": "2026-12-18T00:56:00+00:00",
      "summary": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Justice Department charges 5 in alleged scheme to sell US security clearances - AP News",
      "published": "2026-12-18T00:51:00+00:00",
      "summary": "Justice Department charges 5 in alleged scheme to sell US security clearances AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands - AP News",
      "published": "2026-12-18T00:32:50+00:00",
      "summary": "Congress approves $1.8 billion for repairs backlog at national parks and public lands AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "School districts and school boards sue to block rules for federal school choice tax credit - AP News",
-     "published": "2026-12-18T00:32:00+00:00",
-     "summary": "School districts and school boards sue to block rules for federal school choice tax credit AP News"
     }
    ]
   },
@@ -426,153 +426,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Lutnick says chip-tracking requirement in the works - Reuters",
+     "published": "2026-12-18T07:53:14+00:00",
+     "summary": "Lutnick says chip-tracking requirement in the works Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
      "published": "2026-12-18T07:51:47+00:00",
      "summary": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
+     "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says - Reuters",
+     "published": "2026-12-18T07:50:32+00:00",
+     "summary": "Ukraine attacks Crimean Bridge, Moscow-installed official says Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
+     "published": "2026-12-18T07:48:30+00:00",
+     "summary": "Ukraine's Zelenskiy says European response this week was like first day of the war Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths - Reuters",
      "published": "2026-12-18T07:44:06+00:00",
      "summary": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths Reuters"
     },
     {
-     "ref": "reuters_world#2",
-     "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says - Reuters",
-     "published": "2026-12-18T07:13:50+00:00",
-     "summary": "Ukraine attacks Crimean Bridge, Moscow-installed official says Reuters"
+     "ref": "reuters_world#5",
+     "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike - Reuters",
+     "published": "2026-12-18T07:06:24+00:00",
+     "summary": "Asian stocks rise but AI worries linger, yen firms after BOJ hike Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#6",
      "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
      "published": "2026-12-18T06:43:07+00:00",
      "summary": "Gold set for second weekly fall as Fed rate concerns loom Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#7",
+     "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters",
+     "published": "2026-12-18T06:41:46+00:00",
+     "summary": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
      "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
      "published": "2026-12-18T06:40:37+00:00",
      "summary": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#9",
      "title": "India coal mine blast kills 42, few hopes left for trapped workers - Reuters",
      "published": "2026-12-18T06:18:59+00:00",
      "summary": "India coal mine blast kills 42, few hopes left for trapped workers Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#10",
      "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
      "published": "2026-12-18T06:14:56+00:00",
      "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#11",
+     "title": "Iran's economy is under siege, but resisting collapse - Reuters",
+     "published": "2026-12-18T06:09:50+00:00",
+     "summary": "Iran's economy is under siege, but resisting collapse Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
      "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes - Reuters",
      "published": "2026-12-18T05:44:27+00:00",
      "summary": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#13",
      "title": "Death toll rises to 42 from India coal mine blast - Reuters",
      "published": "2026-12-18T05:16:29+00:00",
      "summary": "Death toll rises to 42 from India coal mine blast Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#14",
      "title": "Coal mine deaths rise in India as more private operators enter sector - Reuters",
      "published": "2026-12-18T05:11:17+00:00",
      "summary": "Coal mine deaths rise in India as more private operators enter sector Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#15",
      "title": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption - Reuters",
      "published": "2026-12-18T05:09:59+00:00",
      "summary": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#16",
      "title": "Chinese battery company CATL sues US over military designation - Reuters",
      "published": "2026-12-18T05:09:55+00:00",
      "summary": "Chinese battery company CATL sues US over military designation Reuters"
     },
     {
-     "ref": "reuters_world#12",
-     "title": "Asian stocks rise after US tech rally, yen steady as BOJ hikes - Reuters",
-     "published": "2026-12-18T04:43:14+00:00",
-     "summary": "Asian stocks rise after US tech rally, yen steady as BOJ hikes Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#17",
      "title": "Australia's Bondi inquiry says attack may not have been preventable - Reuters",
      "published": "2026-12-18T03:48:22+00:00",
      "summary": "Australia's Bondi inquiry says attack may not have been preventable Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#18",
      "title": "US military says strike killed three in Caribbean - Reuters",
      "published": "2026-12-18T03:26:48+00:00",
      "summary": "US military says strike killed three in Caribbean Reuters"
     },
     {
-     "ref": "reuters_world#15",
-     "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters",
-     "published": "2026-12-18T03:07:16+00:00",
-     "summary": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#19",
      "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
      "published": "2026-12-18T02:57:22+00:00",
      "summary": "US says China inaccurately quoted Trump on Taiwan Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#20",
      "title": "China, Sri Lanka agree to strengthen maritime ties - Reuters",
      "published": "2026-12-18T02:00:05+00:00",
      "summary": "China, Sri Lanka agree to strengthen maritime ties Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "Britain's Miliband to visit Berlin for Iran talks - Reuters",
      "published": "2026-12-18T01:06:26+00:00",
      "summary": "Britain's Miliband to visit Berlin for Iran talks Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi - Reuters",
      "published": "2026-12-18T00:24:09+00:00",
      "summary": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#23",
      "title": "UK auto production ends three-month growth run as shipments fall, SMMT data shows - Reuters",
      "published": "2026-12-18T00:09:37+00:00",
      "summary": "UK auto production ends three-month growth run as shipments fall, SMMT data shows Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#24",
      "title": "Two air traffic controllers who left work before New York crash not fired, union says - Reuters",
      "published": "2026-12-17T23:28:21+00:00",
      "summary": "Two air traffic controllers who left work before New York crash not fired, union says Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "US House votes to approve Chinese car ban, sends to Trump - Reuters",
-     "published": "2026-12-17T23:23:27+00:00",
-     "summary": "US House votes to approve Chinese car ban, sends to Trump Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Senate Democrats say Trump broadband access program unfairly favors SpaceX - Reuters",
-     "published": "2026-12-17T23:12:35+00:00",
-     "summary": "Senate Democrats say Trump broadband access program unfairly favors SpaceX Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
-     "published": "2026-12-17T23:02:38+00:00",
-     "summary": "Ukraine's Zelenskiy says European response this week was like first day of the war Reuters"
     }
    ]
   }

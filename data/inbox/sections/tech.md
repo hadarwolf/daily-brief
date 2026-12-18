@@ -129,6 +129,96 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "בוט וואטסאפ ישראלי חדש צד קופונים שגוגל וה-AI לא מכירים",
+     "published": "2026-12-18T07:47:40+00:00",
+     "summary": "גם לכם יצא להגיע למסך התשלום על איזו הזמנה, ואז לחפש קוד קופון ברגע האחרון בגוגל, וליפול על אותם אתרי קופונים גנריים שהקודים בהם לא באמת עובדים? אז אם אתם כמוני, אתם בטח משלימים עם גורלכם המר, ממשיכים לתשלום כמו פראיירים טובים, ולא יודעים שיש עולם שלם של קודי הנחה אקסקלוסיביים שמתחבאים אצל משפיעניות (ומשפיענים?) […] The post בוט וואטסאפ ישראלי חדש צד קופונים שגוגל וה-AI לא מכירים appeared first on"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "התקנתם את Muse? אחלה. עכשיו תשנו את ההגדרה הזאת",
+     "published": "2026-12-17T16:49:09+00:00",
+     "summary": "חודשים ספורים לאחר ההשקה שלו בארצות הברית, הבוקר (ה') הושק בישראל Muse, סוכן ה-AI של מטא. לפחות לפי כמות התגובות שלכם עם קוד ה-Referral שנותן מיליארד טוקנים, נראה שרבים מכם כבר הורידו אותו והתחילו לשחק איתו. אבל לפני שאתם מאכילים אותו בכל המידע שלכם, אנחנו ממליצים לכם לעצור לכמה שניות ולשנות הגדרה חשובה. לפני שאתם […] The post התקנתם את Muse? אחלה. עכשיו תשנו את ההגדרה הזאת appeared first on גיקטי"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שנים",
+     "published": "2026-12-17T15:05:33+00:00",
+     "summary": "מסע השופינג של פאלו אלטו נטוורקס לא עוצר, ואחרי שבשבוע שעבר דווח כי רכשה 3 סטארטאפים ישראליים, עכשיו יש לנו הודעה רשמית ראשונה על רכישה נוספת. הפעם מדובר ב-Clutch Security. הסטארטאפ, שהוקם לפני כ-3 שנים, עומד להצטרף לענקית הסייבר תמורת מאות מיליוני דולרים. אקזיט של פי 17.5 מסך הגיוסים הדיווחים על העסקה המתגבשת בין Palo […] The post פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שני"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "\"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד אירו",
+     "published": "2026-12-17T14:05:16+00:00",
+     "summary": "אם מצאתם את עצמכם פעם גוללים בטיקטוק בשתיים בלילה ולא מבינים לאן נעלמו שלוש השעות האחרונות, בנציבות האירופית חושבים שזה לא מקרי, אלא מדיניות מכוונת של הענקית הסינית, מדיניות שהפרה לכאורה את חוקי האיחוד. היום (ה') הטיל האיחוד האירופי קנס תקדימי של 1.91 מיליארד אירו על טיקטוק, במסגרת חוק השירותים הדיגיטליים או בקיצור ה-DSA. מדובר […] The post \"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד איר"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "כן, כן, Instinct ישנה לכם את החיים. אבל ראיתם מה הוא עושה עם המידע שלכם?",
+     "published": "2026-12-17T12:12:51+00:00",
+     "summary": "\"Instinct שינה לי את החיים\". את המשפט הזה קראתי בתגובה לפוסט על אינסטינקט, סוכן ה-AI שכולם מדברים עליו. עכשיו מדברים עליו עוד יותר: מטא חסמה את Instinct בוואטסאפ, ורשויות התחרות לא נשארו אדישות. בבריטניה הוציאה רשות התחרות צו זמני המחייב את מטא לאפשר לסוכני בינה מלאכותית מתחרים להמשיך לפעול בפלטפורמה כל עוד החקירה נמשכת, ואתמול (ד') […] The post כן, כן, Instinct ישנה לכם את החיים. אבל ראיתם מה הוא"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "גם בלי שותף טכנולוגי: התוכנית הזאת הופכת רעיונות ל-MVP ותחבר אתכם למשקיעים",
+     "published": "2026-12-17T09:55:57+00:00",
+     "summary": "\"4 מיליון דולר מכירות בלי איש מכירות אחד\", \"30 מיליון דולר כדי לפתור את הכאוס בבתי החולים\", \"הסטארטאפ הישראלי שגייס 10 מיליון דולר\": ההייטק הישראלי מלא בסיפורי הצלחה מטורפים, ואלה רק כמה דוגמאות מהשבוע האחרון. אבל הכותרות האלה לא תמיד מספרות את כל הסיפור. ידוע שהדרך מרעיון לגיוס הראשון הוא מסע ארוך ומאתגר, אבל זה […] The post גם בלי שותף טכנולוגי: התוכנית הזאת הופכת רעיונות ל-MVP ותחבר אתכם למשקיע"
+    },
+    {
+     "ref": "geektime#6",
+     "title": "הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטורים חדש",
+     "published": "2026-12-17T09:15:46+00:00",
+     "summary": "חברת ה-HR-Tech הישראלית-אמריקאית Deel השיקה שירות חדש בשם Deel Termination Service, שמיועד לחברות שמעסיקות דרכה עובדים מרחוק. השירות החדש נועד לטפל בחלק היותר מורכב ופחות צפוי של סיום העסקה של עובדים מעבר לים: המשא ומתן, העלויות המשפטיות והסיכון לתביעות מצד העובדים שפוטרו. בפועל, תמורת תשלום שנתי קבוע, Deel למעשה לוקחת על עצמה את ניהול כל […] The post הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטור"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא",
+     "published": "2026-12-17T06:02:21+00:00",
+     "summary": "מלחמת האייג'נטים עולה מדרגה בישראל, וכפי שפורסם לראשונה בגיקטיים, היום (ה') הושק בישראל Muse, סוכן ה-AI החכם של חברת Meta. אז מה הוא יודע לעשות? העוזר שחי בענן בניגוד לכלים כמו הצ'אטבוטים הבסיסיים של ChatGPT או Gemini שכולם משתמשים בהם, מיוז הוא סוכן AI שחי בענן משלו, שם יש לו \"מכונה וירטואלית\" שהיא בעצם מחשב […] The post זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#8",
+     "title": "אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאילנד נמכר עכשיו ב-60 מיליון דולר",
+     "published": "2026-12-16T13:44:17+00:00",
+     "summary": "חברת הסייבר והפורנזיקה הדיגיטלית סלברייט הכריזה היום (ד') על הרכישה של סטארטאפ ישראלי בשם Vetric בעסקה בשווי 60 מיליון דולר. אקזיט מבלי לגייס ממשקיעים הסטארטאפ הנרכש, Vetric, מפתח תשתית לאיסוף ועיבוד של מידע פומבי מהרשת, בדגש על רשתות חברתיות. הפלטפורמה של החברה מציעה גישה למידע גלוי מרחבי הרשת והופכת אותו למידע מובנה שארגוני ביטחון והגנה […] The post אקזיט בגיל 26: הסטארטאפ שהוקם בטיול שחרור בתאי"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
+     "published": "2026-12-16T13:15:42+00:00",
+     "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi"
+    },
+    {
+     "ref": "geektime#10",
+     "title": "מחפשים תפקיד שווה בסייבר? החברות האלה מגייסות עכשיו",
+     "published": "2026-12-16T12:00:13+00:00",
+     "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink לפרק מערכות כדי להבין איך הן עובדות, למצוא חולשות ולפתור בעיות שמישהו התאמץ להסתיר: תחום הסייבר מציע אתגר טכנולוגי ייחודי שקשה למצוא במחלקות אחרות. השימוש הגובר ב-AI, התפתחות תשתיות הענן והשתכללות שיטות התקיפה הופכים את העבודה בסייבר למגוונת ומרתקת במיוחד. קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, […] The post מחפשים תפקיד שווה בס"
+    },
+    {
+     "ref": "geektime#11",
+     "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+     "published": "2026-12-16T11:30:47+00:00",
+     "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי"
+    },
+    {
+     "ref": "geektime#12",
+     "title": "ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אותו",
+     "published": "2026-12-16T10:59:25+00:00",
+     "summary": "כולנו כבר נפרדנו מרוברט דאוני ג'וניור ב-2019 כשטוני סטארק הקיש באצבעותיו בפעם האחרונה והציל את היקום מת'אנוס, ויש אפילו מי שהזילו דמעה כש\"ההוכחה שלטוני סטארק יש לב\" צפה לה על המים בסוף \"אנדגיים\". חמש שנים אחרי, כשה-MCU נמצא מרחק שנות אור מהשיא שלו – דיסני החזירה את דאוני לחיינו בהפתעה: הוא יהיה ד\"ר דום בסרט […] The post ביקורת: ד\"ר דום מאיים להשמיד את היקום הקולנועי של מארוול, אבל התסריט מקדים אות"
+    },
+    {
+     "ref": "geektime#13",
+     "title": "תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה",
+     "published": "2026-12-16T08:51:14+00:00",
+     "summary": "מאת דין שוב ועידן הראל נסו לדמיין יום רגיל, בלי השקה גדולה או קמפיין פרסומי חדש במיליונים, שבו מספר ההרשמות למוצר שלכם במדינה אחת פתאום מזנק פי 35, ממש תוך דקות. מי שמנהל מערכות בסקייל ישאל קודם כל: מי תוקף אותנו? זה מה שקרה לנו בספטמבר 2025. ממשלת נפאל הורתה לחסום 26 פלטפורמות של רשתות […] The post תוך דקות, מספר ההרשמות שלנו זינק פי 35. חשבנו שזו מתקפה appeared first on גיקטיים ."
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -136,115 +226,115 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "The Hacker News community in your city",
      "published": "2026-12-18T04:55:30+00:00",
-     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 229 # Comments: 56"
+     "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 249 # Comments: 61"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Keycloak authentication bypass/account takeover vulnerability",
-     "published": "2026-12-17T20:44:55+00:00",
-     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 350 # Comments: 102"
+     "title": "Pangram Bounty Claimed",
+     "published": "2026-12-17T22:46:08+00:00",
+     "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 192 # Comments: 141"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Magnolia, a free post-quantum CA operated in Europe",
-     "published": "2026-12-17T20:30:57+00:00",
-     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 279 # Comments: 41"
+     "title": "Keycloak authentication bypass/account takeover vulnerability",
+     "published": "2026-12-17T20:44:55+00:00",
+     "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 356 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Mistral 5 Nano and Flash",
-     "published": "2026-12-17T18:33:57+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1265 # Comments: 332"
+     "title": "Magnolia, a free post-quantum CA operated in Europe",
+     "published": "2026-12-17T20:30:57+00:00",
+     "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 287 # Comments: 42"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "1Password autofill leaked name, email and partial card numbers",
-     "published": "2026-12-17T17:43:42+00:00",
-     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 443 # Comments: 217"
+     "title": "Mistral 5 Nano and Flash",
+     "published": "2026-12-17T18:33:57+00:00",
+     "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1286 # Comments: 330"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Go 1.28 Release Candidate is released",
-     "published": "2026-12-17T17:08:18+00:00",
-     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 200 # Comments: 79"
+     "title": "1Password autofill leaked name, email and partial card numbers",
+     "published": "2026-12-17T17:43:42+00:00",
+     "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 446 # Comments: 217"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Claude Conjectures",
-     "published": "2026-12-17T17:05:34+00:00",
-     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 565 # Comments: 333"
+     "title": "Go 1.28 Release Candidate is released",
+     "published": "2026-12-17T17:08:18+00:00",
+     "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 201 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Goodbye Electron: Native desktop and web on Rune",
-     "published": "2026-12-17T15:01:06+00:00",
-     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 906 # Comments: 524"
+     "title": "Claude Conjectures",
+     "published": "2026-12-17T17:05:34+00:00",
+     "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 567 # Comments: 339"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Bill C-22's passage is a generational mistake",
-     "published": "2026-12-17T14:24:52+00:00",
-     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1454 # Comments: 398"
+     "title": "Goodbye Electron: Native desktop and web on Rune",
+     "published": "2026-12-17T15:01:06+00:00",
+     "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 907 # Comments: 527"
     },
     {
      "ref": "hn_frontpage#9",
+     "title": "Bill C-22's passage is a generational mistake",
+     "published": "2026-12-17T14:24:52+00:00",
+     "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1462 # Comments: 399"
+    },
+    {
+     "ref": "hn_frontpage#10",
      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
      "published": "2026-12-17T14:24:41+00:00",
      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I "
     },
     {
-     "ref": "hn_frontpage#10",
-     "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-     "published": "2026-12-17T14:22:02+00:00",
-     "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 240 # Comments: 104"
-    },
-    {
      "ref": "hn_frontpage#11",
      "title": "BX3D Engine for NES",
      "published": "2026-12-17T14:05:39+00:00",
-     "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 177 # Comments: 27"
+     "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 178 # Comments: 27"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
      "published": "2026-12-17T12:12:01+00:00",
-     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 346 # Comments: 364"
+     "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 349 # Comments: 373"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Gmail \"Send as\" for third-party accounts is staying",
      "published": "2026-12-17T06:42:36+00:00",
-     "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 255 # Comments: 102"
+     "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 263 # Comments: 109"
     },
     {
      "ref": "hn_frontpage#14",
      "title": "Unshredding the Epstein Files",
      "published": "2026-12-17T04:44:07+00:00",
-     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 610 # Comments: 226"
+     "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 615 # Comments: 231"
     },
     {
      "ref": "hn_frontpage#15",
      "title": "Google Search now forcing login after 30 results",
      "published": "2026-12-17T00:17:40+00:00",
-     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 470 # Comments: 268"
+     "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 472 # Comments: 267"
     },
     {
      "ref": "hn_frontpage#16",
      "title": "Evolving a Coding Font for Astigmatism",
      "published": "2026-12-16T21:03:11+00:00",
-     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 222 # Comments: 58"
+     "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 226 # Comments: 59"
     },
     {
      "ref": "hn_frontpage#17",
      "title": "Own Your Phone",
      "published": "2026-12-16T19:58:25+00:00",
-     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1800 # Comments: 514"
+     "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1803 # Comments: 514"
     },
     {
      "ref": "hn_frontpage#18",
      "title": "Internet Friends",
      "published": "2026-12-16T18:53:47+00:00",
-     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2591 # Comments: 539"
+     "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 2627 # Comments: 541"
     }
    ]
   },
@@ -356,90 +446,102 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "Quoting Hang Xu",
+     "published": "2026-12-18T08:03:51+00:00",
+     "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang X"
+    },
+    {
+     "ref": "simon_willison#1",
+     "title": "llm-openai-via-codex 0.1a1",
+     "published": "2026-12-18T07:10:13+00:00",
+     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm"
+    },
+    {
+     "ref": "simon_willison#2",
      "title": "Quoting Gilad Edelman",
      "published": "2026-12-18T00:27:27+00:00",
      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow p"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#3",
      "title": "UK mountains in the Grand Canyon",
      "published": "2026-12-17T22:32:19+00:00",
      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it "
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#4",
      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
      "published": "2026-12-17T21:14:21+00:00",
      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and y"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#5",
      "title": "datasette-enrichments-re2 0.2a0",
      "published": "2026-12-17T01:02:01+00:00",
      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#6",
      "title": "re2-pyodide v1.1.20261208",
      "published": "2026-12-17T00:42:42+00:00",
      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped "
     },
     {
-     "ref": "simon_willison#5",
+     "ref": "simon_willison#7",
      "title": "Datasette Enrichments (Datasette Advent Day 16)",
      "published": "2026-12-16T23:54:15+00:00",
      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-"
     },
     {
-     "ref": "simon_willison#6",
+     "ref": "simon_willison#8",
      "title": "datasette-enrichments 0.7a0",
      "published": "2026-12-16T22:37:40+00:00",
      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update an"
     },
     {
-     "ref": "simon_willison#7",
+     "ref": "simon_willison#9",
      "title": "xkcd 3338: Internet Friends",
      "published": "2026-12-16T22:17:40+00:00",
      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
     },
     {
-     "ref": "simon_willison#8",
+     "ref": "simon_willison#10",
      "title": "California Brown Pelican",
      "published": "2026-12-16T16:35:00+00:00",
      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for "
     },
     {
-     "ref": "simon_willison#9",
+     "ref": "simon_willison#11",
      "title": "datasette 1.0a49",
      "published": "2026-12-16T05:30:37+00:00",
      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec"
     },
     {
-     "ref": "simon_willison#10",
+     "ref": "simon_willison#12",
      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
      "published": "2026-12-15T23:54:07+00:00",
      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th"
     },
     {
-     "ref": "simon_willison#11",
+     "ref": "simon_willison#13",
      "title": "datasette-agent-sandbox-sprites 0.1a0",
      "published": "2026-12-15T22:58:14+00:00",
      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing"
     },
     {
-     "ref": "simon_willison#12",
+     "ref": "simon_willison#14",
      "title": "datasette-agent-sandbox 0.1a0",
      "published": "2026-12-15T22:50:58+00:00",
      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette"
     },
     {
-     "ref": "simon_willison#13",
+     "ref": "simon_willison#15",
      "title": "datasette-secrets 0.3a1",
      "published": "2026-12-15T22:27:05+00:00",
      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette"
     },
     {
-     "ref": "simon_willison#14",
+     "ref": "simon_willison#16",
      "title": "Ask HN: How do I stop getting dumber",
      "published": "2026-12-15T15:58:40+00:00",
      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal unders"
