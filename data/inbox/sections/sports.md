@@ -745,57 +745,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#9",
-     "title": "Lionel Messi stats 2026: goals, assists and appearances - VAVEL.com",
-     "published": "2026-12-17T21:56:55+00:00",
-     "summary": "Lionel Messi stats 2026: goals, assists and appearances VAVEL.com"
-    },
-    {
-     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-17T21:36:21+00:00",
      "summary": "Inter Miami CF (RIVAL) v New York City FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#10",
      "title": "Columbus Crew's Brais Mendez talks matchup vs Messi, Inter Miami CF - USA Today",
      "published": "2026-12-17T21:19:40+00:00",
      "summary": "Columbus Crew's Brais Mendez talks matchup vs Messi, Inter Miami CF USA Today"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi makes MLS history with third consecutive MVP award - Soy Futbol",
      "published": "2026-12-17T20:08:40+00:00",
      "summary": "Lionel Messi makes MLS history with third consecutive MVP award Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "On Sale Now: Group Tickets for Inter Miami CF 2027 Sprint Season - Inter Miami CF",
      "published": "2026-12-17T20:06:42+00:00",
      "summary": "On Sale Now: Group Tickets for Inter Miami CF 2027 Sprint Season Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Thomas Müller leads Vancouver Whitecaps back to MLS Cup - Soy Futbol",
      "published": "2026-12-17T20:02:36+00:00",
      "summary": "Thomas Müller leads Vancouver Whitecaps back to MLS Cup Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Every Casemiro goal for Inter Miami in the 2026 MLS season - OneFootball",
      "published": "2026-12-17T19:52:30+00:00",
      "summary": "Every Casemiro goal for Inter Miami in the 2026 MLS season OneFootball"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "Season in Review: Your 2026 Inter Miami CF Team - Inter Miami CF",
      "published": "2026-12-17T19:24:36+00:00",
      "summary": "Season in Review: Your 2026 Inter Miami CF Team Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF Academy Product Lesther García Joins Real Club Deportivo España - Inter Miami CF",
      "published": "2026-12-17T18:11:40+00:00",
      "summary": "Inter Miami CF Academy Product Lesther García Joins Real Club Deportivo España Inter Miami CF"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
+     "title": "David Ayala attracts interest from several MLS clubs as Argentine midfielder faces uncertain future - Pasión Fútbol",
+     "published": "2026-12-17T17:33:00+00:00",
+     "summary": "David Ayala attracts interest from several MLS clubs as Argentine midfielder faces uncertain future Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#18",
@@ -805,38 +805,38 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#19",
-     "title": "NYCFC vs. Inter Miami CF - Live Score - March 03, 2027 - FOX Sports",
-     "published": "2026-12-17T16:10:27+00:00",
-     "summary": "NYCFC vs. Inter Miami CF - Live Score - March 03, 2027 FOX Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF Teams Up with Baptist Health for a Special Holiday Celebration for Pediatric Cancer Patients - Inter Miami CF",
      "published": "2026-12-17T16:06:24+00:00",
      "summary": "Inter Miami CF Teams Up with Baptist Health for a Special Holiday Celebration for Pediatric Cancer Patients Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "Every Suárez goal for Inter Miami in the 2026 MLS season, Major League Soccer - Forza Football",
      "published": "2026-12-17T15:16:56+00:00",
      "summary": "Every Suárez goal for Inter Miami in the 2026 MLS season, Major League Soccer Forza Football"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Every Casemiro goal for Inter Miami in the 2026 MLS season, Major League Soccer - Forza Football",
      "published": "2026-12-17T15:16:54+00:00",
      "summary": "Every Casemiro goal for Inter Miami in the 2026 MLS season, Major League Soccer Forza Football"
     },
     {
+     "ref": "gnews_inter_miami#22",
+     "title": "Every Casemiro goal for Inter Miami in the 2026 MLS season - OneFootball",
+     "published": "2026-12-17T14:46:05+00:00",
+     "summary": "Every Casemiro goal for Inter Miami in the 2026 MLS season OneFootball"
+    },
+    {
      "ref": "gnews_inter_miami#23",
-     "title": "Messi and Luis Suárez at the heart of Inter Miami’s ambitious project for 2027 - Pasión Fútbol",
-     "published": "2026-12-17T15:15:00+00:00",
-     "summary": "Messi and Luis Suárez at the heart of Inter Miami’s ambitious project for 2027 Pasión Fútbol"
+     "title": "Every Suárez goal for Inter Miami in the 2026 MLS season - OneFootball",
+     "published": "2026-12-17T14:41:20+00:00",
+     "summary": "Every Suárez goal for Inter Miami in the 2026 MLS season OneFootball"
     },
     {
      "ref": "gnews_inter_miami#24",
      "title": "Every Casemiro goal for Inter Miami in the 2026 MLS season - OneFootball",
-     "published": "2026-12-17T14:46:05+00:00",
+     "published": "2026-12-17T14:41:02+00:00",
      "summary": "Every Casemiro goal for Inter Miami in the 2026 MLS season OneFootball"
     }
    ]
@@ -859,141 +859,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#2",
-     "title": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 - KATU",
-     "published": "2026-12-18T06:08:51+00:00",
-     "summary": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 KATU"
-    },
-    {
-     "ref": "gnews_israeli_nba#3",
      "title": "Shorthanded Portland Trail Blazers Crush Indiana Pacers 108-100 Behind Deni Avdija, Ja Morant, And Toumani Camara’s Six Triples - NDTV Sports",
      "published": "2026-12-18T05:32:13+00:00",
      "summary": "Shorthanded Portland Trail Blazers Crush Indiana Pacers 108-100 Behind Deni Avdija, Ja Morant, And Toumani Camara’s Six Triples NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#3",
      "title": "NBA Most Improved Player Odds & Favorites for 2027 - sports.betmgm.com",
      "published": "2026-12-18T05:13:47+00:00",
      "summary": "NBA Most Improved Player Odds & Favorites for 2027 sports.betmgm.com"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#4",
      "title": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers - The Times of Israel",
      "published": "2026-12-18T04:25:49+00:00",
      "summary": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#5",
      "title": "Trail Blazers' Deni Avdija: Picks up another double-double - CBS Sports",
      "published": "2026-12-18T04:07:29+00:00",
      "summary": "Trail Blazers' Deni Avdija: Picks up another double-double CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija News: Picks up another double-double - RotoWire",
      "published": "2026-12-18T04:07:29+00:00",
      "summary": "Deni Avdija News: Picks up another double-double RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#7",
      "title": "Trail Blazers open road trip with win in Indiana, 108-100 - KATU",
      "published": "2026-12-18T04:02:26+00:00",
      "summary": "Trail Blazers open road trip with win in Indiana, 108-100 KATU"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#8",
      "title": "Portland Trail Blazers at Indiana Pacers - NBA Game Summary - Dec 17, 2026 - USA Today",
      "published": "2026-12-18T03:22:36+00:00",
      "summary": "Portland Trail Blazers at Indiana Pacers - NBA Game Summary - Dec 17, 2026 USA Today"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#9",
      "title": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers - The Times of Israel",
      "published": "2026-12-18T03:10:48+00:00",
      "summary": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#10",
      "title": "The Portland Trail Blazers held firm down the stretch against Indiana. - NBA.com",
      "published": "2026-12-18T03:06:16+00:00",
      "summary": "The Portland Trail Blazers held firm down the stretch against Indiana. NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#11",
      "title": "Trail Blazers 108-100 Pacers (Dec 17, 2026) Game Recap - ESPN",
      "published": "2026-12-18T03:02:31+00:00",
      "summary": "Trail Blazers 108-100 Pacers (Dec 17, 2026) Game Recap ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#12",
      "title": "See photos of the Indiana Pacers game against the Portland Trail Blazers - IndyStar",
      "published": "2026-12-18T03:01:00+00:00",
      "summary": "See photos of the Indiana Pacers game against the Portland Trail Blazers IndyStar"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija Props Today: Live Odds, Trends, & Lines - sports.betmgm.com",
      "published": "2026-12-18T02:55:18+00:00",
      "summary": "Deni Avdija Props Today: Live Odds, Trends, & Lines sports.betmgm.com"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija throws it down - NBA.com",
      "published": "2026-12-18T02:45:34+00:00",
      "summary": "Deni Avdija throws it down NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija with the flush, 12/17/2026 - Yahoo Sports",
      "published": "2026-12-18T02:42:13+00:00",
      "summary": "Deni Avdija with the flush, 12/17/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "December 17, 2026: Indiana vs Portland: Total Rebounds Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-17T23:54:34+00:00",
      "summary": "December 17, 2026: Indiana vs Portland: Total Rebounds Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#17",
      "title": "December 17, 2026: Indiana vs Portland: Double-doubles Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-17T23:24:24+00:00",
      "summary": "December 17, 2026: Indiana vs Portland: Double-doubles Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#18",
      "title": "Trail Blazers vs. Pacers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 17 - Sports Illustrated",
      "published": "2026-12-17T15:20:00+00:00",
      "summary": "Trail Blazers vs. Pacers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 17 Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija gets the basket plus the foul - ESPN",
      "published": "2026-12-17T15:09:06+00:00",
      "summary": "Deni Avdija gets the basket plus the foul ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#20",
      "title": "Best NBA Prop Bets Today (Predictions for Cooper Flagg, Deni Avdija, Dyson Daniels on Thursday) - Sports Illustrated",
      "published": "2026-12-17T15:03:34+00:00",
      "summary": "Best NBA Prop Bets Today (Predictions for Cooper Flagg, Deni Avdija, Dyson Daniels on Thursday) Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#21",
      "title": "Blazers Kick Off Road Trip vs. Tyrese Haliburton, Red-Hot Pacers - Sports Illustrated",
      "published": "2026-12-17T14:00:00+00:00",
      "summary": "Blazers Kick Off Road Trip vs. Tyrese Haliburton, Red-Hot Pacers Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija scores team-high 25 points vs. DEN - NBC Sports",
      "published": "2026-12-17T07:15:47+00:00",
      "summary": "Deni Avdija scores team-high 25 points vs. DEN NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija Prop Picks & Prediction - 12/17/26 - Picks and Parlays",
      "published": "2026-12-17T06:52:00+00:00",
      "summary": "Deni Avdija Prop Picks & Prediction - 12/17/26 Picks and Parlays"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Portland vs Indiana: Points - Coinbase",
+     "published": "2026-12-17T05:10:00+00:00",
+     "summary": "Portland vs Indiana: Points Coinbase"
     }
    ]
   }

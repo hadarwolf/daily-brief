@@ -18,9 +18,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "NVIDIA Corp. - AP News",
-     "published": "2026-12-18T08:41:00+00:00",
-     "summary": "NVIDIA Corp. AP News"
+     "title": "Death toll at explosion-hit coal mine in eastern India rises to 42 - AP News",
+     "published": "2026-12-18T07:24:00+00:00",
+     "summary": "Death toll at explosion-hit coal mine in eastern India rises to 42 AP News"
     },
     {
      "ref": "ap_world#1",
@@ -30,99 +30,99 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#2",
+     "title": "Jeffrey Epstein - AP News",
+     "published": "2026-12-18T05:54:48+00:00",
+     "summary": "Jeffrey Epstein AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "National power grid failure plunges much of Nigeria into darkness - AP News",
      "published": "2026-12-18T05:46:00+00:00",
      "summary": "National power grid failure plunges much of Nigeria into darkness AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
+     "title": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos - AP News",
+     "published": "2026-12-18T05:37:00+00:00",
+     "summary": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Taiwan receives 3 more delayed US fighter jets - AP News",
+     "published": "2026-12-18T05:35:00+00:00",
+     "summary": "Taiwan receives 3 more delayed US fighter jets AP News"
+    },
+    {
+     "ref": "ap_world#6",
      "title": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital - AP News",
      "published": "2026-12-18T05:22:00+00:00",
      "summary": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#7",
      "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting - AP News",
      "published": "2026-12-18T05:09:00+00:00",
      "summary": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#8",
      "title": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck - AP News",
      "published": "2026-12-18T05:07:00+00:00",
      "summary": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#9",
      "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon - AP News",
      "published": "2026-12-18T05:05:00+00:00",
      "summary": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#10",
      "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case - AP News",
      "published": "2026-12-18T05:01:00+00:00",
      "summary": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - AP News",
+     "ref": "ap_world#11",
+     "title": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday - AP News",
      "published": "2026-12-18T05:01:00+00:00",
-     "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice AP News"
+     "summary": "Family and NYC leaders will mourn Chinese chef fatally beaten in subway at funeral on Friday AP News"
     },
     {
-     "ref": "ap_world#9",
-     "title": "Taiwan receives 3 more delayed US fighter jets - AP News",
-     "published": "2026-12-18T05:00:05+00:00",
-     "summary": "Taiwan receives 3 more delayed US fighter jets AP News"
-    },
-    {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news - AP News",
      "published": "2026-12-18T04:59:00+00:00",
      "summary": "Israel advances approval for more settler homes in the West Bank, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party - AP News",
      "published": "2026-12-18T04:51:00+00:00",
      "summary": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution - AP News",
      "published": "2026-12-18T04:32:00+00:00",
      "summary": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - AP News",
      "published": "2026-12-18T04:23:00+00:00",
      "summary": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "Cooper Flagg gets his first career triple-double at age 19 and impresses even LeBron James - AP News",
      "published": "2026-12-18T04:12:00+00:00",
      "summary": "Cooper Flagg gets his first career triple-double at age 19 and impresses even LeBron James AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "Jeffrey Epstein - AP News",
-     "published": "2026-12-18T04:08:05+00:00",
-     "summary": "Jeffrey Epstein AP News"
-    },
-    {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "DC sues over Trump administration efforts to ease approval process for president’s projects - AP News",
      "published": "2026-12-18T03:40:00+00:00",
      "summary": "DC sues over Trump administration efforts to ease approval process for president’s projects AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people - AP News",
-     "published": "2026-12-18T03:38:00+00:00",
-     "summary": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people AP News"
     },
     {
      "ref": "ap_world#18",
@@ -150,15 +150,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#22",
-     "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment - AP News",
-     "published": "2026-12-18T00:58:00+00:00",
-     "summary": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment AP News"
+     "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups - AP News",
+     "published": "2026-12-18T01:04:19+00:00",
+     "summary": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups - AP News",
-     "published": "2026-12-18T00:56:00+00:00",
-     "summary": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups AP News"
+     "title": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment - AP News",
+     "published": "2026-12-18T00:58:00+00:00",
+     "summary": "Judicial council reprimands Texas federal judge and says her conduct may warrant impeachment AP News"
     },
     {
      "ref": "ap_world#24",
@@ -246,7 +246,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#12",
-     "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+     "title": "We've never seen this many cyber-attacks. This is why they're happening",
      "published": "2026-12-18T00:32:48+00:00",
      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
     },
@@ -399,24 +399,6 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
      "title": "Trump’s Hollow Sphere of Influence",
      "published": "2026-12-14T09:00:00+00:00",
      "summary": "Why his Latin American allies won’t cohere into a bloc."
-    },
-    {
-     "ref": "foreign_affairs#11",
-     "title": "Israel’s New Foreign Policy Should Start in Syria",
-     "published": "2026-12-11T09:00:00+00:00",
-     "summary": "How Eisenkot can make a deal with Damascus."
-    },
-    {
-     "ref": "foreign_affairs#12",
-     "title": "What’s Really Wrong With Europe’s Economy",
-     "published": "2026-12-11T09:00:00+00:00",
-     "summary": "Why panic about the continent’s economic decline is unwarranted."
-    },
-    {
-     "ref": "foreign_affairs#13",
-     "title": "How Ukraine Gained the Advantage",
-     "published": "2026-12-11T09:00:00+00:00",
-     "summary": "Will Kyiv’s advances push Moscow to negotiate?"
     }
    ]
   },
@@ -426,153 +408,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Iran's economy is under siege, but resisting collapse - Reuters",
+     "published": "2026-12-18T08:15:46+00:00",
+     "summary": "Iran's economy is under siege, but resisting collapse Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes - Reuters",
      "published": "2026-12-18T07:58:23+00:00",
      "summary": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "Lutnick says chip-tracking requirement in the works - Reuters",
      "published": "2026-12-18T07:53:14+00:00",
      "summary": "Lutnick says chip-tracking requirement in the works Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
      "published": "2026-12-18T07:51:47+00:00",
      "summary": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says - Reuters",
      "published": "2026-12-18T07:50:32+00:00",
      "summary": "Ukraine attacks Crimean Bridge, Moscow-installed official says Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
      "published": "2026-12-18T07:48:30+00:00",
      "summary": "Ukraine's Zelenskiy says European response this week was like first day of the war Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths - Reuters",
      "published": "2026-12-18T07:44:06+00:00",
      "summary": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
      "published": "2026-12-18T07:41:45+00:00",
      "summary": "Japan's biggest postwar military buildup reaches factories and homes Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
+     "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+     "published": "2026-12-18T07:40:04+00:00",
+     "summary": "US says China inaccurately quoted Trump on Taiwan Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
      "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike - Reuters",
      "published": "2026-12-18T07:06:24+00:00",
      "summary": "Asian stocks rise but AI worries linger, yen firms after BOJ hike Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
      "published": "2026-12-18T06:43:07+00:00",
      "summary": "Gold set for second weekly fall as Fed rate concerns loom Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters",
      "published": "2026-12-18T06:41:46+00:00",
      "summary": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
      "published": "2026-12-18T06:40:37+00:00",
      "summary": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "India coal mine blast kills 42, few hopes left for trapped workers - Reuters",
      "published": "2026-12-18T06:18:59+00:00",
      "summary": "India coal mine blast kills 42, few hopes left for trapped workers Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
      "published": "2026-12-18T06:14:56+00:00",
      "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say Reuters"
     },
     {
-     "ref": "reuters_world#13",
-     "title": "Iran's economy is under siege, but resisting collapse - Reuters",
-     "published": "2026-12-18T06:09:50+00:00",
-     "summary": "Iran's economy is under siege, but resisting collapse Reuters"
+     "ref": "reuters_world#15",
+     "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows - Reuters",
+     "published": "2026-12-18T06:14:25+00:00",
+     "summary": "US State Department takes some systems offline following 'potential security incident,' internal memo shows Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#16",
      "title": "Death toll rises to 42 from India coal mine blast - Reuters",
      "published": "2026-12-18T05:16:29+00:00",
      "summary": "Death toll rises to 42 from India coal mine blast Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#17",
      "title": "Coal mine deaths rise in India as more private operators enter sector - Reuters",
      "published": "2026-12-18T05:11:17+00:00",
      "summary": "Coal mine deaths rise in India as more private operators enter sector Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption - Reuters",
      "published": "2026-12-18T05:09:59+00:00",
      "summary": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
      "title": "Chinese battery company CATL sues US over military designation - Reuters",
      "published": "2026-12-18T05:09:55+00:00",
      "summary": "Chinese battery company CATL sues US over military designation Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
+     "title": "Indian shares slip, on track for weekly loss as crude prices rise - Reuters",
+     "published": "2026-12-18T04:48:27+00:00",
+     "summary": "Indian shares slip, on track for weekly loss as crude prices rise Reuters"
+    },
+    {
+     "ref": "reuters_world#21",
      "title": "Australia's Bondi inquiry says attack may not have been preventable - Reuters",
      "published": "2026-12-18T03:48:22+00:00",
      "summary": "Australia's Bondi inquiry says attack may not have been preventable Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "US military says strike killed three in Caribbean - Reuters",
      "published": "2026-12-18T03:26:48+00:00",
      "summary": "US military says strike killed three in Caribbean Reuters"
     },
     {
-     "ref": "reuters_world#20",
-     "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
-     "published": "2026-12-18T02:57:22+00:00",
-     "summary": "US says China inaccurately quoted Trump on Taiwan Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#23",
      "title": "China, Sri Lanka agree to strengthen maritime ties - Reuters",
      "published": "2026-12-18T02:00:05+00:00",
      "summary": "China, Sri Lanka agree to strengthen maritime ties Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#24",
      "title": "Britain's Miliband to visit Berlin for Iran talks - Reuters",
      "published": "2026-12-18T01:06:26+00:00",
      "summary": "Britain's Miliband to visit Berlin for Iran talks Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi - Reuters",
-     "published": "2026-12-18T00:24:09+00:00",
-     "summary": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "UK auto production ends three-month growth run as shipments fall, SMMT data shows - Reuters",
-     "published": "2026-12-18T00:09:37+00:00",
-     "summary": "UK auto production ends three-month growth run as shipments fall, SMMT data shows Reuters"
     }
    ]
   }

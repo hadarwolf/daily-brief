@@ -18,104 +18,104 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
+     "published": "2026-12-18T09:02:12+00:00",
+     "summary": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+     "published": "2026-12-18T09:00:18+00:00",
+     "summary": "How two top strategists are thinking about the next year."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Odd Lots: Goldman’s Hatzius and Snider on 2027 Outlook (Podcast)",
+     "published": "2026-12-18T09:00:00+00:00",
+     "summary": "We said 2025 was remarkable. If you don’t remember why, it’s because the market was exceptionally robust and defied recession worries. And in some sense, the market defied odds again in 2026. But it’s hard not to feel like the vibe shifted and the word that might best describe 2026 is “volatile.” That leaves us wondering: What does 2027 hold? Today is our annual episode with two of the top minds a"
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Strategists See European Stocks Gaining 10% in 2027",
+     "published": "2026-12-18T08:51:03+00:00",
+     "summary": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists. Bloomberg's Michael Msika explains. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Kuala Lumpur Looks Beyond Skyscrapers in Urban Revival",
+     "published": "2026-12-18T08:49:55+00:00",
+     "summary": "Kuala Lumpur is betting hundreds of millions of dollars on reviving its historic heart using greener public spaces and pedestrian-friendly streets to lure more visitors and businesses downtown. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#5",
      "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes",
      "published": "2026-12-18T07:58:41+00:00",
      "summary": "The Bank of Japan has voted 7-2 to raise its policy rate by a quarter percentage point to 1.5%. The widely expected move marks the first time in 37 years that the central bank has raised rates three times in a single year. Hiromi Ishihara, Head of Equity Investment at Amundi Japan spoke to Bloomberg’s Abeer Abu Omar on Horizons Middle East & Africa post the decision. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#6",
      "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
      "published": "2026-12-18T07:54:06+00:00",
      "summary": "Plus, strategist predictions for where the FTSE 100 goes next year"
     },
     {
-     "ref": "bloomberg_markets#2",
-     "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
+     "ref": "bloomberg_markets#7",
+     "title": "Japan Considers Nuclear-Powered Subs in New Security Plans",
      "published": "2026-12-18T07:41:28+00:00",
      "summary": "Japan will consider introducing nuclear-powered submarines to counter growing threats from China, Tokyo said in an update of defense-planning documents that stated deepening concerns over regional security."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#8",
      "title": "BOJ Hikes Rates to 30-Year High",
      "published": "2026-12-18T07:34:34+00:00",
      "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#9",
      "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
      "published": "2026-12-18T07:15:00+00:00",
      "summary": "Europe’s luxury-goods makers taught investors one lesson this year: Even when the worst appears over, there’s still room to fall."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#10",
      "title": "China Investigates Sale of Sick-Pig Meat in Food Safety Probe",
      "published": "2026-12-18T07:06:43+00:00",
      "summary": "China is investigating the alleged sale of meat from sick and dying pigs, with the food safety scare hitting the country’s struggling pork industry during a period of peak demand."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#11",
      "title": "More BOJ Rate Increases Expected: Advisory CEO",
      "published": "2026-12-18T06:56:20+00:00",
      "summary": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026. The move, widely expected by economists and investors, marked the first time in 37 years that the BOJ raised rates three times in a single year. Ed Rogers, CEO and CIO at Rogers Investment Advisors, unpacks the BOJ’s move and considers the outlook for Japan’s manufacturing sector. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#12",
      "title": "FTSE 100 to Extend Gain While AI Resurgence Cools Off",
      "published": "2026-12-18T06:51:49+00:00"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#13",
      "title": "Citi and HSBC See Record Winning Streak for European Stocks",
      "published": "2026-12-18T06:45:01+00:00",
      "summary": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#14",
      "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
      "published": "2026-12-18T06:40:55+00:00",
      "summary": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
-     "title": "Sara Duterte Ouster Blows Philippine 2028 Presidential Race Wide Open",
-     "published": "2026-12-18T06:21:31+00:00",
-     "summary": "Former Philippine Vice President Sara Duterte’s ban from politics throws the nation’s 2028 presidential election wide open now she’s no longer the expected favorite."
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
-     "published": "2026-12-18T06:07:35+00:00",
-     "summary": "Emerging-market stocks extended gains for a third consecutive day, buoyed by an overnight rally on Wall Street as investors looked past a disappointing revenue outlook from Micron Technology Inc."
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
-     "published": "2026-12-18T05:27:46+00:00",
-     "summary": "The Thai baht dropped to its lowest level in 20 months as foreign outflows from stocks and a slowdown in tourism weighed on the currency."
-    },
-    {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#15",
      "title": "Yen Pares Gains as BOJ’s Ueda Struggles to ‘Out-Hawk’ The Fed",
      "published": "2026-12-18T02:57:38+00:00",
      "summary": "Not even a pledge from Bank of Japan Governor Kazuo Ueda to consider policy changes at every board meeting was enough to give the yen a sustained boost against the US dollar."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#16",
      "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
      "published": "2026-12-18T02:35:08+00:00",
      "summary": "Copper declined with most industrial metals, paring a weekly advance, as concerns around Federal Reserve tightening and artificial intelligence weighed on the demand outlook."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong ECM Rankings",
-     "published": "2026-12-18T01:59:15+00:00",
-     "summary": "HSBC Holdings Plc is on track to finish 2026 as one of Hong Kong’s top equity dealmakers, vaulting 15 places as it sealed lead roles on share sales while also undergoing a restructuring."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Gold Slips as Japan’s Rate Hike Adds to Global Tightening Trend",
-     "published": "2026-12-18T00:00:50+00:00",
-     "summary": "Gold fell after the Bank of Japan raised interest rates for a third time this year, adding to a global wave of monetary tightening to combat inflation."
     },
     {
      "ref": "bloomberg_markets#17",
@@ -143,54 +143,60 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "US tech stocks set to slide after one-day surge",
-     "published": "2026-12-18T08:27:29+00:00",
-     "summary": "Markets extend volatile run as investors grapple with the outlook for AI"
+     "title": "Bank of Japan raises rates to 31-year high",
+     "published": "2026-12-18T09:03:51+00:00",
+     "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year"
     },
     {
      "ref": "ft_home#1",
+     "title": "US tech stocks set to slide after one-day surge",
+     "published": "2026-12-18T08:27:29+00:00",
+     "summary": "Markets extend volatile run as investors grapple with outlook for AI"
+    },
+    {
+     "ref": "ft_home#2",
+     "title": "Japan approves sweeping defence overhaul to combat rising threats",
+     "published": "2026-12-18T08:25:55+00:00",
+     "summary": "Prime Minister Sanae Takaichi has already sought large increase in security spending"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "Momentum vs volatility vs fundamentals",
+     "published": "2026-12-18T06:30:02+00:00",
+     "summary": "Plus, the BoE’s real inflation target"
+    },
+    {
+     "ref": "ft_home#4",
      "title": "France set to adopt budget after Lecornu proposes more generous pensions",
      "published": "2026-12-18T05:00:31+00:00",
      "summary": "Premier’s minority government expected to survive a confidence vote in the National Assembly"
     },
     {
-     "ref": "ft_home#2",
+     "ref": "ft_home#5",
      "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
      "published": "2026-12-18T05:00:23+00:00",
      "summary": "There is an ideological contest over the technology that threatens to hobble international co-operation"
     },
     {
-     "ref": "ft_home#3",
+     "ref": "ft_home#6",
      "title": "Young people’s mental health is improving — why?",
      "published": "2026-12-18T05:00:22+00:00",
      "summary": "There are many theories but few are a neat fit for the evidence"
     },
     {
-     "ref": "ft_home#4",
-     "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
-     "published": "2026-12-18T05:00:22+00:00",
-     "summary": "Insurers are struggling to cope with a deluge of claims from US companies as cybercriminals run riot"
-    },
-    {
-     "ref": "ft_home#5",
+     "ref": "ft_home#7",
      "title": "FTAV’s big Xmas charts quiz",
      "published": "2026-12-18T05:00:13+00:00",
      "summary": "Get plotto"
     },
     {
-     "ref": "ft_home#6",
+     "ref": "ft_home#8",
      "title": "Anthropic debates whether AI chatbot might deserve rights",
      "published": "2026-12-18T05:00:04+00:00",
      "summary": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations"
     },
     {
-     "ref": "ft_home#7",
-     "title": "Bank of Japan raises rates to 31-year high",
-     "published": "2026-12-18T04:19:52+00:00",
-     "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year"
-    },
-    {
-     "ref": "ft_home#8",
+     "ref": "ft_home#9",
      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
      "published": "2026-12-18T01:30:36+00:00",
      "summary": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill"
@@ -512,9 +518,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4262.8799,
+   "last": 4259.0898,
    "prev_close": 4255.3701,
-   "change_pct": 0.18,
+   "change_pct": 0.09,
    "as_of": "2026-12-18"
   },
   "SP500": {
@@ -526,23 +532,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.322,
+   "last": 3.3197,
    "prev_close": 3.389,
-   "change_pct": -1.98,
+   "change_pct": -2.04,
    "as_of": "2026-12-18"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 87.08,
+   "last": 86.72,
    "prev_close": 89.66,
-   "change_pct": -2.88,
+   "change_pct": -3.28,
    "as_of": "2026-12-18"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 44591.8906,
+   "last": 44564.1406,
    "prev_close": 44772.5352,
-   "change_pct": -0.4,
+   "change_pct": -0.47,
    "as_of": "2026-12-18"
   }
  },
