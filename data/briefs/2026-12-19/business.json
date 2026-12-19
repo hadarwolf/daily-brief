@@ -1,0 +1,96 @@
+{
+  "section": "business",
+  "date": "2026-12-19",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-19T03:49:58+00:00",
+  "stories": [
+    {
+      "id": "ai-debt-financing",
+      "kind": "analysis",
+      "en": {
+        "headline": "The AI Boom Is Increasingly Financed With Debt, Not Cash",
+        "scroll": "Wall Street is shifting from funding the AI buildout with cash and equity to issuing a record wave of corporate bonds, raising questions about who bears the risk if AI revenue disappoints.",
+        "coffee": "For the past two years, the AI infrastructure boom — data centers, chips, power capacity — was largely funded by Big Tech's own cash flow and buoyant stock prices. That's changing. Analysts now expect AI-linked corporate bond issuance to top $400 billion next year, a jump that is starting to pressure the big bond funds that buy this debt, according to the Wall Street Journal.\n\nThe shift matters because debt behaves differently from equity. A company that raises money by selling bonds owes that money back regardless of how the AI investment performs; equity investors absorb losses if it doesn't. As more of the buildout moves onto balance sheets via debt, the AI trade's risk migrates from stock portfolios into credit markets — pension funds, insurers and bond funds that are supposed to be the conservative end of the market.\n\nThat shift comes as Wall Street itself is increasingly unsure whether AI revenue can justify the scale of investment, a question Bloomberg's year-end review flagged directly, even as stocks just closed out a third straight day of gains on AI optimism. Separately, scrutiny of Nvidia's unusually smooth profit margins — the result of subtle accounting choices, per the Journal — suggests some of the sector's reported strength may be less solid than it looks.",
+        "deep": "## Background\n\nCompanies can fund large capital expenditures (capex) — a data center, a chip order, new power capacity — in three basic ways: spend retained earnings (cash already on the balance sheet), issue new equity (sell more shares), or issue debt (borrow, usually via corporate bonds). Each has a different risk profile. Equity dilutes existing shareholders but imposes no repayment obligation — if the investment flops, shareholders simply own a less valuable company. Debt is the opposite: bondholders must be repaid principal and interest on a fixed schedule no matter how the underlying investment performs. The price of borrowing — the credit spread, the extra yield a company pays over a safe benchmark like a Treasury bond — rises when lenders see more risk in that repayment.\n\nFor most of the current AI buildout, the companies doing the spending — the hyperscalers and the next tier of AI infrastructure firms — relied heavily on the first two options: cash flow from enormously profitable existing businesses, and equity markets happy to reward anything AI-related with a higher share price. That cushioned the risk: if a data center investment underdelivers, it mostly shows up as a lower stock price, which investors chose to accept.\n\n## The story\n\nThat financing mix is shifting toward debt. The Wall Street Journal reports that analysts expect the torrent of AI-linked corporate bond issuance to intensify to over $400 billion next year, and that this growing supply of AI debt is \"putting more pressure on big bond funds\" — the institutional investors, from pension funds to fixed-income mutual funds, that buy this paper and now have to absorb an unusually large, concentrated bet on one industry's returns.\n\nThis is happening alongside, not despite, a buoyant stock market: stocks notched a third consecutive day of gains fueled by \"AI ebullience,\" even after Micron's underwhelming guidance briefly spooked investors. But Bloomberg's own year-end roundup, \"Wall Street Week,\" posed the question directly: after another year of massive AI spending, can the revenue actually justify the investment? That's a question equity investors can keep deferring as long as share prices climb. Bondholders, who get a fixed return regardless of how AI monetizes, have less patience for deferral — they want certainty that the borrower can service the debt.\n\nAdding to the unease, the Journal separately flagged that Nvidia's profit margins — a gauge of how much of the AI boom is \"real\" demand versus suppliers extending generous terms to customers — have looked unusually smooth for two years running, a pattern the paper attributes to subtle accounting choices rather than pure operating strength.\n\n## Second-order effects\n\nShifting AI financing from equity to debt changes who absorbs a disappointment, not just how big the bill is. A stock market correction destroys paper wealth but rarely cascades on its own; a wave of defaults or downgrades in corporate bonds can freeze credit markets more broadly, because the institutions holding that debt — insurers, pension funds, bond funds — often face their own obligations to policyholders and retirees that don't flex the way an equity portfolio does. The more AI capex is financed this way, the more a slowdown in AI revenue growth would transmit beyond tech stocks into the plumbing of the broader financial system.\n\nIt also creates a split-screen dynamic: equity markets can keep re-rating AI optimism upward on any good news, while credit markets price in risk more cautiously and durably, since bond investors can't \"wait it out\" the way a shareholder can. Watch for that gap between an exuberant stock market and a more skeptical bond market to widen if AI earnings disappoint.\n\n## What to watch next\n\n- Whether AI-linked corporate bond issuance actually reaches or exceeds the $400 billion forecast for next year, and at what credit spread.\n- Any sign of AI-related corporate bonds trading wider (falling in price, implying investors want more compensation for the risk) even as AI stocks rally.\n- Capex and margin disclosures in the next round of earnings calls — specifically whether revenue growth is catching up to the pace of data-center and chip spending.\n- Whether scrutiny of Nvidia's accounting, and by extension its customers' and suppliers' reported margins, spreads to other AI infrastructure companies."
+      },
+      "he": {
+        "headline": "בועת ה-AI עוברת ממימון במזומן למימון בחוב",
+        "scroll": "וול סטריט עוברת ממימון בניית תשתית הבינה המלאכותית במזומן והון עצמי, להנפקת גל שיא של אג\"ח קונצרני (corporate bonds) — ועולה השאלה מי יישא בסיכון אם ההכנסות מה-AI יאכזבו.",
+        "coffee": "בשנתיים האחרונות מומנה בניית התשתית של הבינה המלאכותית — מרכזי נתונים, שבבים, קיבולת חשמל — בעיקר מתזרים המזומנים העצמי של ענקיות הטכנולוגיה ומהעליות החדות במניותיהן. זה משתנה. אנליסטים כעת צופים שהנפקות אג\"ח קונצרני (corporate bonds) הקשורות ל-AI יחצו את רף 400 מיליארד הדולר בשנה הבאה, קפיצה שכבר מתחילה להעיק על קרנות האג\"ח הגדולות שרוכשות את החוב הזה, לפי הוול סטריט ג'ורנל.\n\nלשינוי הזה יש משמעות כי חוב מתנהג אחרת מהון עצמי (equity). חברה שגייסה כסף באמצעות הנפקת אג\"ח חייבת להחזיר אותו ללא קשר לתשואה שתניב השקעת ה-AI; משקיעי הון עצמי, לעומת זאת, סופגים את ההפסד אם ההשקעה לא מצליחה. ככל שיותר מהבנייה עוברת למאזנים דרך חוב, כך הסיכון של \"סחר ה-AI\" נודד מתיקי מניות לשוקי האשראי — קרנות פנסיה, חברות ביטוח וקרנות אג\"ח שאמורות להיות הצד השמרני בשוק.\n\nהשינוי מגיע בדיוק כשוול סטריט עצמה הולכת ומתקשה להחליט אם ההכנסות מה-AI מצדיקות את היקף ההשקעה — שאלה שסיכום השנה של בלומברג העלה במפורש, גם אם המניות סיימו זה עתה יום שלישי ברציפות של עליות על רקע אופטימיות סביב ה-AI. במקביל, ביקורת על שולי הרווח החלקים באופן חריג של אנבידיה (Nvidia) — שנובעים, לפי הוול סטריט ג'ורנל, משינויים חשבונאיים עדינים — מרמזת שחלק מהחוזק המדווח של הסקטור עשוי להיות פחות יציב משנראה.",
+        "deep": "## רקע\n\nחברה שרוצה לממן הוצאת הון גדולה (capex) — מרכז נתונים, הזמנת שבבים, קיבולת חשמל חדשה — יכולה לעשות זאת בשלוש דרכים עיקריות: להשתמש ברווחים שנצברו (מזומן שכבר נמצא במאזן), להנפיק הון עצמי חדש (למכור עוד מניות), או להנפיק חוב (ללוות, בדרך כלל באמצעות אג\"ח קונצרני - corporate bonds). לכל דרך פרופיל סיכון שונה. הון עצמי מדלל את בעלי המניות הקיימים אך לא מטיל חובת החזר - אם ההשקעה נכשלת, בעלי המניות פשוט מחזיקים בחברה פחות שווה. חוב הוא ההפך: מחזיקי האג\"ח חייבים לקבל בחזרה את הקרן והריבית לפי לוח זמנים קבוע, בלי קשר לביצועי ההשקעה שמאחוריה. מחיר ההלוואה - מרווח האשראי (credit spread), התשואה העודפת שחברה משלמת מעבר לאג\"ח ממשלתי בטוח - עולה כשהמלווים רואים יותר סיכון בהחזר.\n\nברוב תקופת בניית תשתית ה-AI עד כה, החברות שהוציאו את הכסף - ענקיות הטכנולוגיה ושכבת החברות הבאה בתשתיות AI - נשענו בעיקר על שתי הדרכים הראשונות: תזרים מזומנים מעסקים קיימים רווחיים ביותר, ושוקי הון עצמי שמחים לתגמל כל דבר הקשור ל-AI במחיר מניה גבוה יותר. זה ריכך את הסיכון: אם השקעה במרכז נתונים לא מספקת, זה בעיקר בא לידי ביטוי במחיר מניה נמוך יותר, וזה סיכון שמשקיעים בחרו לקבל.\n\n## הסיפור\n\nתמהיל המימון הזה עובר כעת לכיוון החוב. הוול סטריט ג'ורנל מדווח שאנליסטים צופים שגל הנפקות האג\"ח הקונצרני הקשורות ל-AI יתעצם ויחצה את רף 400 מיליארד הדולר בשנה הבאה, ושההיצע הגדל של חוב AI \"מעיק יותר על קרנות האג\"ח הגדולות\" - המשקיעים המוסדיים, מקרנות פנסיה ועד קרנות נאמנות אג\"חיות, שרוכשים את הנייר הזה ונדרשים כעת לספוג הימור חריג בגודלו ובריכוזו על התשואות של ענף אחד.\n\nזה קורה במקביל לשוק מניות תוסס, לא חרף זאת: המניות סיימו יום שלישי ברציפות של עליות שהונעו מ\"התלהבות סביב ה-AI\", גם אחרי שהתחזית המאכזבת של מיקרון הבהילה משקיעים לרגע. אבל סיכום השנה של בלומברג, \"Wall Street Week\", שאל את השאלה במפורש: אחרי עוד שנה של הוצאות AI אדירות, האם ההכנסות בכלל מצדיקות את ההשקעה? זו שאלה שמשקיעי הון עצמי יכולים להמשיך ולדחות כל עוד מחירי המניות מטפסים. מחזיקי אג\"ח, שמקבלים תשואה קבועה בלי קשר לאופן שבו ה-AI יהפוך לכסף, פחות סבלניים לדחייה כזו - הם רוצים ודאות שהלווה יוכל לשרת את החוב.\n\nלהוסיף לאי-הנוחות, הוול סטריט ג'ורנל ציין בנפרד ששולי הרווח של אנבידיה - מדד לכמה מבועת ה-AI היא ביקוש \"אמיתי\" לעומת ספקים שנותנים ללקוחות תנאים נדיבים - נראים חלקים באופן חריג כבר שנתיים ברציפות, דפוס שהעיתון מייחס לבחירות חשבונאיות עדינות ולא לכוח תפעולי טהור.\n\n## אפקטים מסדר שני\n\nמעבר מימון ה-AI מהון עצמי לחוב משנה מי סופג אכזבה, לא רק את גודל החשבון. תיקון בשוק המניות משמיד עושר \"על הנייר\" אבל לרוב לא גולש מעצמו; גל של חדלות פירעון או הורדות דירוג (downgrades) באג\"ח קונצרני יכול להקפיא שוקי אשראי באופן רחב יותר, כי המוסדות שמחזיקים בחוב - חברות ביטוח, קרנות פנסיה, קרנות אג\"ח - לרוב מתמודדים עם התחייבויות משלהם כלפי מבוטחים ופנסיונרים, שלא \"גמישות\" כמו תיק מניות. ככל שיותר מהוצאות ה-capex על AI ממומנות כך, כך האטה בצמיחת ההכנסות מ-AI תעבור מעבר למניות הטכנולוגיה, אל תוך מערכת הפיננסים הרחבה יותר.\n\nזה גם יוצר מציאות של מסך מפוצל: שוקי המניות יכולים להמשיך ולתמחר מחדש כלפי מעלה כל חדשה טובה על AI, בעוד שוקי האשראי מתמחרים סיכון בזהירות ובעקביות רבה יותר, כי משקיעי אג\"ח לא יכולים \"לחכות שזה יעבור\" כמו בעל מניה. כדאי לעקוב אחרי הפער הזה בין שוק מניות נלהב לשוק אג\"ח ספקן יותר, ולראות אם הוא מתרחב אם תוצאות ה-AI יאכזבו.\n\n## מה לעקוב אחריו\n\n- האם הנפקות האג\"ח הקונצרני הקשורות ל-AI אכן יגיעו או יחרגו מהתחזית של 400 מיליארד דולר לשנה הבאה, ובאיזה מרווח אשראי.\n- סימנים לכך שאג\"ח הקשור ל-AI נסחר ב\"מרווח רחב יותר\" (המחיר יורד, כלומר משקיעים דורשים פיצוי גבוה יותר על הסיכון) גם כשמניות ה-AI ממשיכות לעלות.\n- גילויים על capex ושולי רווח בעונת הדו\"חות הבאה - ובפרט האם צמיחת ההכנסות מדביקה את קצב ההוצאה על מרכזי נתונים ושבבים.\n- האם הביקורת על החשבונאות של אנבידיה, ובהרחבה על שולי הרווח המדווחים של לקוחותיה וספקיה, מתפשטת לחברות תשתית AI נוספות."
+      },
+      "tags": [
+        "ai",
+        "corporate-bonds",
+        "credit-markets",
+        "capex"
+      ],
+      "sources": [
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Year That AI Tanked the Corporate Bond Market",
+          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+          "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4259.4502,
+      "prev_close": 4255.3701,
+      "change_pct": 0.1,
+      "as_of": "2026-12-18"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7301.3301,
+      "prev_close": 7196.6001,
+      "change_pct": 1.46,
+      "as_of": "2026-12-18"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3176,
+      "prev_close": 3.3317,
+      "change_pct": -0.42,
+      "as_of": "2026-12-19"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.23,
+      "prev_close": 89.66,
+      "change_pct": -1.59,
+      "as_of": "2026-12-18"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 46909.9883,
+      "prev_close": 44772.5352,
+      "change_pct": 4.77,
+      "as_of": "2026-12-19"
+    }
+  }
+}

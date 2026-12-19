@@ -1,0 +1,98 @@
+{
+  "section": "geopolitics",
+  "date": "2026-12-19",
+  "title_en": "Geopolitics",
+  "title_he": "גיאופוליטיקה",
+  "default_lang": "en",
+  "generated_at": "2026-12-19T03:49:58+00:00",
+  "stories": [
+    {
+      "id": "unifil-lebanon-drawdown",
+      "kind": "analysis",
+      "en": {
+        "headline": "UN Security Council approves phased exit of Lebanon peacekeeping force",
+        "scroll": "The UN Security Council voted to wind down the nearly 50-year UNIFIL peacekeeping mission in Lebanon over the coming year, a shift with direct stakes for Israel's northern border and for Hezbollah's position.",
+        "coffee": "The UN Security Council has approved the conditions for a phased drawdown of UNIFIL, the peacekeeping force that has patrolled the Israel-Lebanon border for nearly 50 years, with the exit stretching over the next year rather than happening at once. The resolution lets the mission keep carrying out some of its activities even after its formal mandate ends, a sign the Council wants continuity in border monitoring rather than a clean break.\n\nUNIFIL was set up in 1978 after Israel's invasion of southern Lebanon and was expanded after the 2006 war to help keep the area south of the Litani River free of weapons belonging to non-state actors, chiefly Hezbollah. Israel has long argued the force, despite its size, hasn't stopped Hezbollah from rebuilding military infrastructure in that zone, and has pushed for it to be scaled back or replaced.\n\nWhat happens in the vacuum UNIFIL leaves is the open question: whether Lebanon's own army expands into the monitoring role, a smaller UN presence continues it, or Israel and Lebanon end up relying on a more ad hoc, less neutral arrangement to manage disputes along the border.",
+        "deep": "## Background\n\nUNIFIL — the UN Interim Force in Lebanon — has patrolled the Israel-Lebanon border since 1978, when the Security Council created it in the aftermath of Israel's invasion of southern Lebanon. Its mandate was renewed, largely unchanged in character, through the 1980s and 1990s, Israel's 2000 withdrawal from southern Lebanon, and the 2006 war between Israel and Hezbollah. After that war, the Council expanded the force's role under Resolution 1701, charging it with helping keep the area south of the Litani River free of weapons held by armed groups other than the Lebanese state, chiefly Hezbollah. For most of its history UNIFIL numbered somewhere around 10,000 troops drawn from dozens of contributing countries, making it one of the UN's largest peacekeeping operations.\n\n## The story\n\nThe Security Council has now voted to approve the conditions for winding the mission down, backing a phased exit over the coming year rather than an abrupt withdrawal. Notably, the resolution allows the mission to continue performing some of its activities even after its formal mandate expires — language that suggests the Council wants some continuity in monitoring the border rather than simply switching it off. The reporting available does not specify a firm final exit date, the pace of the troop reduction, or who, if anyone, is meant to take over the monitoring role UNIFIL has held.\n\n## Second-order effects\n\nA UNIFIL drawdown changes who watches the Israel-Lebanon border on a daily basis. Israel has argued for years that the force, for all its size, failed to stop Hezbollah from rebuilding military infrastructure south of the Litani — the very thing its mandate was meant to prevent — which is part of why Israel has pushed to see it scaled back. But if no comparable international presence replaces UNIFIL, responsibility for enforcing the ceasefire arrangements with Hezbollah shifts more heavily onto Lebanon's own army, which is widely seen as under-resourced relative to Hezbollah, and onto Israel's own monitoring and enforcement — raising the odds that disputed violations get settled unilaterally rather than through a UN-backed mechanism. Commentary in Foreign Affairs has framed this moment in Lebanon more broadly, pointing to pressure from both Iran and Israel on the country's sovereignty, as a test of whether Lebanese state institutions can hold together at all; a reduced UN footprint adds one more strain to that picture, even if it is a small piece of it.\n\n## What to watch next\n\nThe practical test over the next year is what, if anything, fills the gap UNIFIL leaves: an expanded monitoring role for the Lebanese army, a smaller but continuing UN presence, or an ad hoc arrangement worked out more directly between Israel and Lebanon's government, likely with US or French mediation as has been the pattern in the past. Any significant flare-up along the border during the drawdown period will be read as an early verdict on whether winding the mission down now was premature."
+      },
+      "he": {
+        "headline": "מועצת הביטחון של האו\"ם מאשרת יציאה הדרגתית של כוח השלום מלבנון",
+        "scroll": "מועצת הביטחון של האו\"ם הצביעה בעד צמצום הדרגתי של כוח השלום UNIFIL בלבנון, הפועל כבר כמעט 50 שנה, על פני השנה הקרובה - מהלך עם השלכות ישירות על הגבול הצפוני של ישראל ועל מעמדו של חיזבאללה.",
+        "coffee": "מועצת הביטחון של האו\"ם אישרה את התנאים לצמצום הדרגתי של UNIFIL, כוח השלום שפעל לאורך הגבול ישראל-לבנון כמעט 50 שנה, כאשר היציאה תתפרס על פני השנה הקרובה ולא תתבצע בבת אחת. ההחלטה מאפשרת לכוח להמשיך ולבצע חלק מפעילותו גם לאחר תום המנדט הרשמי שלו, מה שמעיד שהמועצה מעוניינת בהמשכיות כלשהי בניטור הגבול ולא בניתוק מוחלט.\n\nUNIFIL הוקם ב-1978 בעקבות פלישת ישראל ללבנון, והורחב לאחר מלחמת 2006 כדי לסייע בשמירה על האזור מדרום לנהר הליטני נקי מנשק של גורמים שאינם המדינה הלבנונית, ובראשם חיזבאללה. ישראל טוענת כבר שנים שהכוח, על אף היקפו, לא מנע מחיזבאללה לבנות מחדש תשתית צבאית באותו אזור, ולכן דחפה לצמצמו או להחליפו.\n\nהשאלה הפתוחה היא מה ימלא את החלל שתשאיר UNIFIL: האם הצבא הלבנוני יתרחב לתפקיד הניטור, האם נוכחות או\"ם מצומצמת יותר תמשיך בכך, או שישראל ולבנון ימצאו את עצמן תלויות בהסדר אד-הוק פחות ניטרלי לניהול מחלוקות לאורך הגבול.",
+        "deep": "## רקע\n\nUNIFIL - כוח הביניים של האו\"ם בלבנון - פעל לאורך הגבול ישראל-לבנון החל מ-1978, אז הקימה אותו מועצת הביטחון בעקבות פלישת ישראל לדרום לבנון. המנדט שלו חודש, בעיקרו ללא שינוי, לאורך שנות ה-80 וה-90, נסיגת ישראל מדרום לבנון ב-2000, ומלחמת 2006 בין ישראל לחיזבאללה. לאחר אותה מלחמה הרחיבה המועצה את תפקיד הכוח במסגרת החלטה 1701, והטילה עליו לסייע בשמירה על האזור מדרום לנהר הליטני נקי מנשק של גורמים חמושים שאינם המדינה הלבנונית, ובראשם חיזבאללה. לאורך רוב ההיסטוריה שלו מנה UNIFIL כ-10,000 חיילים ממדינות תורמות רבות, מה שהפך אותו לאחת מפעולות השמירה על השלום הגדולות של האו\"ם.\n\n## הסיפור\n\nמועצת הביטחון הצביעה כעת בעד אישור התנאים לצמצום הכוח, ותמכה ביציאה הדרגתית על פני השנה הקרובה ולא בנסיגה פתאומית. באופן בולט, ההחלטה מאפשרת לכוח להמשיך לבצע חלק מפעילותו גם לאחר שהמנדט הרשמי שלו יפוג - ניסוח שמרמז שהמועצה מעוניינת בהמשכיות מסוימת בניטור הגבול ולא בכיבוי פשוט. הדיווחים הזמינים אינם מפרטים תאריך יציאה סופי, קצב צמצום הכוחות, או מי, אם בכלל, אמור לקחת על עצמו את תפקיד הניטור שהיה בידי UNIFIL.\n\n## השלכות מדרגה שנייה\n\nצמצום UNIFIL משנה מי משגיח על הגבול ישראל-לבנון באופן יומיומי. ישראל טענה שנים שהכוח, על אף היקפו, לא מנע מחיזבאללה לבנות מחדש תשתית צבאית מדרום לליטני - בדיוק הדבר שהמנדט שלו נועד למנוע - וזו אחת הסיבות לכך שישראל דחפה לצמצמו. אך אם אף נוכחות בינלאומית דומה לא תחליף את UNIFIL, האחריות לאכיפת הסדרי הפסקת האש עם חיזבאללה תעבור במידה רבה יותר לצבא הלבנוני, הנתפס כבעל משאבים מוגבלים ביחס לחיזבאללה, ולניטור ואכיפה ישראליים עצמאיים - מה שמעלה את הסיכוי שהפרות שנויות במחלוקת ייושבו באופן חד-צדדי ולא דרך מנגנון הנתמך על ידי האו\"ם. פרשנות בכתב העת Foreign Affairs תיארה את הרגע הזה בלבנון בהקשר רחב יותר, תוך הצבעה על לחץ גם מצד איראן וגם מצד ישראל על ריבונות המדינה, כמבחן ליכולתן של מוסדות המדינה הלבנוניים להחזיק מעמד בכלל; צמצום הנוכחות של האו\"ם מוסיף עוד מתח לתמונה הזו, גם אם מדובר בחלק קטן ממנה.\n\n## מה לעקוב אחריו\n\nהמבחן המעשי בשנה הקרובה הוא מה, אם בכלל, ימלא את החלל ש-UNIFIL משאיר: תפקיד ניטור מורחב לצבא הלבנוני, נוכחות או\"ם מצומצמת אך נמשכת, או הסדר אד-הוק שייסגר באופן ישיר יותר בין ישראל לממשלת לבנון, ככל הנראה בתיווך אמריקאי או צרפתי כפי שהיה בעבר. כל התלקחות משמעותית לאורך הגבול בתקופת הצמצום תיקרא כפסק דין מוקדם על השאלה אם צמצום הכוח כעת היה מוקדם מדי."
+      },
+      "tags": [
+        "lebanon",
+        "unifil",
+        "israel",
+        "hezbollah"
+      ],
+      "sources": [
+        {
+          "outlet": "AP — World (via Google News)",
+          "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon - AP News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "The End of Lebanon",
+          "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya"
+        }
+      ]
+    },
+    {
+      "id": "black-sea-escalation",
+      "kind": "analysis",
+      "en": {
+        "headline": "Black Sea tensions spike as Ukraine hits Crimea bridge and drones strike ships",
+        "scroll": "A strike on the bridge linking Crimea to Russia, drone attacks on three Black Sea ships, and power cuts across Russian-held areas of Ukraine mark a sharp rise in the war's maritime front this week.",
+        "coffee": "Russia says Ukraine struck the bridge connecting annexed Crimea to the Russian mainland, briefly suspending train service, though the extent of the damage is still unclear. Separately, Romania said three ships in the Black Sea were struck by drones, and power cuts hit Russian-annexed Crimea as well as Russian-held parts of Kherson and Zaporizhzhia. Russia has accused Ukraine of escalating the conflict in the Black Sea.\n\nThe bridge has been a recurring target through the war because it is Russia's main physical supply link to occupied Crimea, while the Black Sea itself has become a contested corridor where both sides use naval drones, missiles and mines to threaten shipping. The latest cluster of strikes and outages lands at a moment when attention on the war is increasingly focused on whether any ceasefire framework can hold, making Russia's claim of escalation as much a political statement as a military one.\n\nWhat to watch: whether these strikes are isolated incidents or the start of a wider push against Crimea's infrastructure, and what effect renewed Black Sea risk has on shipping insurance costs and the grain and energy routes that pass through the region.",
+        "deep": "## Background\n\nThe Kerch Strait bridge connecting Crimea to the Russian mainland has been one of the most fought-over pieces of infrastructure in the war, because it is Russia's principal physical and logistical link to the peninsula it annexed in 2014. Ukraine has targeted it repeatedly over the years, both to disrupt Russian military resupply into Crimea and for its symbolic value. The Black Sea more broadly has evolved into its own front in the war: after Russia's initial naval blockade and the collapse of the grain-export deal, both sides built up fleets of naval drones, and Ukraine has used them to push the Russian Black Sea Fleet back from much of its former operating area, while Russia has continued to target Ukrainian port infrastructure.\n\n## The story\n\nAccording to Russian authorities, Ukraine struck the Kerch bridge again, forcing a temporary suspension of train services; Russia has not detailed the scale of the damage, and independent confirmation is not yet available. Around the same time, Romania reported that three ships in the Black Sea were hit by drones — a reminder that commercial and other shipping in the area remains exposed even away from the immediate conflict zone. Power cuts also hit Russian-annexed Crimea and Russian-held sections of Kherson and Zaporizhzhia in Ukraine, though the reporting does not specify the cause or scale of those outages. Russia has framed the combination of events as a deliberate Ukrainian escalation in the Black Sea.\n\n## Second-order effects\n\nEach of these threads has its own knock-on effects. A damaged or disrupted Kerch bridge complicates Russian military logistics into Crimea, a persistent strategic headache for Moscow regardless of the scale of any single strike. Drone strikes on ships in the Black Sea — a body of water that carries a meaningful share of the region's grain and energy trade — tend to show up quickly in shipping insurance premiums and in operators' willingness to use the route at all, which can ripple into global food and energy prices even when the physical damage is contained. And power cuts in occupied or contested Ukrainian territory affect both the civilian population there and Russia's ability to project that its administration of those areas is stable.\n\n## What to watch next\n\nThe immediate questions are whether Ukraine confirms or denies the bridge strike and what it says about its intent, whether Romania or other Black Sea states report further drone incidents in the coming days, and whether insurers and shipping lines respond by raising war-risk premiums for Black Sea routes. More broadly, this cluster of incidents is worth watching as a signal of whether the war's Black Sea front is intensifying again after periods of relative quiet, at a time when any movement toward a ceasefire would likely hinge in part on exactly this kind of maritime and infrastructure activity."
+      },
+      "he": {
+        "headline": "מתיחות בים השחור מחריפה: אוקראינה פוגעת בגשר לקרים ורחפנים תוקפים ספינות",
+        "scroll": "פגיעה בגשר המחבר בין קרים לרוסיה, התקפות רחפנים על שלוש ספינות בים השחור והפסקות חשמל בשטחים הכבושים באוקראינה מסמנות החרפה חדה בחזית הימית של המלחמה השבוע.",
+        "coffee": "לפי רוסיה, אוקראינה פגעה שוב בגשר המחבר בין קרים הסופחת לשטח רוסיה, מה שגרם להשעיה זמנית של שירותי הרכבות, אך היקף הנזק עדיין לא ברור. בנפרד, רומניה דיווחה ששלוש ספינות בים השחור נפגעו מרחפנים, והפסקות חשמל פגעו הן בקרים הסופחת והן בחלקים הכבושים על ידי רוסיה בחרסון ובזפוריז'יה. רוסיה האשימה את אוקראינה בהסלמה בים השחור.\n\nהגשר היה יעד חוזר לאורך המלחמה מכיוון שהוא נתיב האספקה הפיזי המרכזי של רוסיה לחצי האי הכבוש, ואילו ים השחור עצמו הפך למסדרון שנוי במחלוקת שבו שני הצדדים משתמשים ברחפנים ימיים, טילים ומוקשים כדי לאיים על השיט. צרור הפגיעות וההפסקות האחרון מגיע ברגע שבו תשומת הלב במלחמה מתמקדת יותר ויותר בשאלה אם מסגרת כלשהי להפסקת אש תחזיק מעמד, מה שהופך את טענת ההסלמה של רוסיה להצהרה פוליטית לא פחות מאשר צבאית.\n\nמה לעקוב אחריו: האם מדובר באירועים מבודדים או בתחילתה של מתקפה רחבה יותר נגד התשתית בקרים, ואיזו השפעה תהיה להחרפת הסיכון בים השחור על עלויות ביטוח השיט ועל נתיבי הדגנים והאנרגיה העוברים דרך האזור.",
+        "deep": "## רקע\n\nגשר מצר קרץ' המחבר בין קרים לשטח רוסיה היה אחת מתשתיות התשתית השנויות ביותר במחלוקת לאורך המלחמה, משום שהוא נתיב האספקה הפיזי והלוגיסטי העיקרי של רוסיה לחצי האי שסיפחה ב-2014. אוקראינה תקפה אותו שוב ושוב במהלך השנים, הן כדי לשבש את אספקת הכוחות הרוסיים לקרים והן בשל ערכו הסמלי. ים השחור בכללותו הפך לחזית בפני עצמה במלחמה: לאחר ההסגר הימי הראשוני של רוסיה וקריסת הסכם ייצוא הדגנים, שני הצדדים בנו צי של רחפנים ימיים, ואוקראינה השתמשה בהם כדי לדחוק את צי הים השחור הרוסי מרוב שטח הפעילות הקודם שלו, בעוד רוסיה המשיכה לתקוף תשתיות נמל אוקראיניות.\n\n## הסיפור\n\nלפי הרשויות הרוסיות, אוקראינה פגעה שוב בגשר קרץ', מה שהכריח השעיה זמנית של שירותי הרכבות; רוסיה לא פירטה את היקף הנזק, ואישור בלתי תלוי אינו זמין עדיין. בסמוך לכך, רומניה דיווחה ששלוש ספינות בים השחור נפגעו מרחפנים - תזכורת לכך ששיט מסחרי ואחר באזור נותר חשוף גם הרחק מאזור העימות המיידי. הפסקות חשמל פגעו גם בקרים הסופחת ובחלקים הכבושים על ידי רוסיה בחרסון ובזפוריז'יה באוקראינה, אם כי הדיווחים אינם מפרטים את הסיבה או את היקף ההפסקות. רוסיה הציגה את צירוף האירועים כהסלמה אוקראינית מכוונת בים השחור.\n\n## השלכות מדרגה שנייה\n\nלכל אחד מהחוטים האלה יש השלכות משלו. גשר קרץ' פגוע או משובש מסבך את הלוגיסטיקה הצבאית הרוסית לכיוון קרים, כאב ראש אסטרטגי מתמשך למוסקבה ללא קשר להיקפה של כל פגיעה בודדת. התקפות רחפנים על ספינות בים השחור - גוף מים שמעביר נתח משמעותי מסחר הדגנים והאנרגיה של האזור - נוטות להשתקף במהירות בפרמיות ביטוח השיט ובנכונות המפעילים להשתמש בנתיב בכלל, מה שעלול להשפיע בגלים על מחירי מזון ואנרגיה גלובליים גם כשהנזק הפיזי מוכל. והפסקות חשמל בשטח אוקראיני כבוש או שנוי במחלוקת פוגעות הן באוכלוסייה האזרחית שם והן ביכולתה של רוסיה להציג את שלטונה באותם אזורים כיציב.\n\n## מה לעקוב אחריו\n\nהשאלות המיידיות הן האם אוקראינה תאשר או תכחיש את הפגיעה בגשר ומה היא תאמר על כוונותיה, האם רומניה או מדינות ים שחור אחרות ידווחו על אירועי רחפנים נוספים בימים הקרובים, והאם חברות ביטוח וקווי שיט יגיבו בהעלאת פרמיות סיכון מלחמה עבור נתיבי הים השחור. באופן רחב יותר, כדאי לעקוב אחר צרור האירועים הזה כסימן לכך שחזית הים השחור של המלחמה מתעצמת מחדש לאחר תקופות של רגיעה יחסית, בזמן שכל תזוזה לכיוון הפסקת אש תהיה תלויה ככל הנראה, בין היתר, בדיוק בסוג הזה של פעילות ימית ותשתיתית."
+      },
+      "tags": [
+        "ukraine",
+        "russia",
+        "black-sea",
+        "crimea"
+      ],
+      "sources": [
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Three Black Sea ships struck by drones, Romania says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5"
+        }
+      ]
+    }
+  ]
+}

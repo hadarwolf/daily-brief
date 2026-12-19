@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-19",
+  "questions": [
+    {
+      "id": "q1-unifil-drawdown",
+      "section": "geopolitics",
+      "story_id": "unifil-lebanon-drawdown",
+      "answer_index": 3,
+      "en": {
+        "question": "What did the UN Security Council decide about UNIFIL, the peacekeeping force on the Israel-Lebanon border?",
+        "options": [
+          "It extended the force's mandate unchanged for another decade",
+          "It transferred full command of the force to the Lebanese army effective immediately",
+          "It voted to double the size of the force immediately",
+          "It approved a phased drawdown of the force over the coming year"
+        ],
+        "explanation": "The Security Council approved the conditions for winding UNIFIL down over the next year, rather than extending or expanding it."
+      },
+      "he": {
+        "question": "מה החליטה מועצת הביטחון של האו\"ם לגבי UNIFIL, כוח השלום בגבול ישראל-לבנון?",
+        "options": [
+          "היא האריכה את המנדט של הכוח ללא שינוי לעשור נוסף",
+          "היא העבירה את הפיקוד המלא על הכוח לצבא הלבנוני באופן מיידי",
+          "היא הצביעה להכפיל מיידית את גודל הכוח",
+          "היא אישרה צמצום הדרגתי של הכוח על פני השנה הקרובה"
+        ],
+        "explanation": "מועצת הביטחון אישרה את התנאים לצמצום הדרגתי של UNIFIL על פני השנה הקרובה, במקום להאריך או להרחיב את הכוח."
+      }
+    },
+    {
+      "id": "q2-ai-debt-financing",
+      "section": "business",
+      "story_id": "ai-debt-financing",
+      "answer_index": 2,
+      "en": {
+        "question": "According to analysts, how is financing for the AI infrastructure boom changing?",
+        "options": [
+          "It is funded mostly by individual retail investors buying AI stocks directly",
+          "It is moving entirely away from Big Tech's balance sheets to government subsidies",
+          "It is shifting from cash and equity toward corporate-bond debt, expected to top $400 billion next year",
+          "It is shrinking overall as banks refuse to lend to data-center projects"
+        ],
+        "explanation": "AI-linked corporate bond issuance is expected to exceed $400bn next year as financing shifts from cash and equity to debt, moving risk into credit markets."
+      },
+      "he": {
+        "question": "לפי אנליסטים, כיצד משתנה אופן המימון של בניית תשתית הבינה המלאכותית?",
+        "options": [
+          "המימון מגיע בעיקר ממשקיעים פרטיים שקונים ישירות מניות של חברות AI",
+          "המימון עובר כולו מהמאזנים של ענקיות הטכנולוגיה לסובסידיות ממשלתיות",
+          "המימון עובר ממזומן והון עצמי לחוב באמצעות אג\"ח קונצרני, שצפוי לחצות את רף 400 מיליארד הדולר בשנה הבאה",
+          "היקף המימון מצטמצם באופן כללי כי בנקים מסרבים להלוות לפרויקטים של מרכזי נתונים"
+        ],
+        "explanation": "הנפקות אג\"ח קונצרני הקשורות ל-AI צפויות לחצות את ה-400 מיליארד דולר בשנה הבאה, ככל שהמימון עובר ממזומן והון עצמי לחוב, מה שמעביר את הסיכון לשוקי האשראי."
+      }
+    },
+    {
+      "id": "q3-lucid-dreaming",
+      "section": "ideas",
+      "story_id": "lucid-dreaming-surrender",
+      "answer_index": 2,
+      "en": {
+        "question": "What is the central claim writer Lyndsey Garrett draws from her two decades of lucid dreaming?",
+        "options": [
+          "The best way to master lucid dreaming is through more aggressive nightly training",
+          "Lucid dreaming has no effect on a person's waking mental state",
+          "Consciousness is not something you create, but a finite resource you borrow from waking life",
+          "Dreams can be scientifically proven to predict future events"
+        ],
+        "explanation": "Garrett concludes that years spent maximizing consciousness inside her dreams drained a shared pool of awareness rather than adding to it, leaving less of it for her waking life."
+      },
+      "he": {
+        "question": "מהי הטענה המרכזית שהסופרת לינדזי גארט מגבשת מתוך עשרים שנות חלימה צלולה?",
+        "options": [
+          "הדרך הטובה ביותר לשלוט בחלימה צלולה היא אימון לילי אגרסיבי יותר",
+          "לחלימה צלולה אין שום השפעה על מצבו הנפשי של אדם בשעות הערות",
+          "תודעה היא לא משהו שיוצרים, אלא משאב מוגבל שלווים אותו משעות הערות",
+          "ניתן להוכיח מדעית שחלומות חוזים את העתיד"
+        ],
+        "explanation": "גארט מסיקה ששנים של ניסיון למקסם מודעות בתוך החלום לא הוסיפו לבריכת התודעה המשותפת אלא ניקזו אותה, והותירו לה פחות ממנה בשעות הערות."
+      }
+    }
+  ]
+}
