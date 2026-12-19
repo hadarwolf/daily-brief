@@ -228,12 +228,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Wednesday assorted links",
      "published": "2026-12-16T16:50:42+00:00",
      "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are […] The post Wednesday assorted links appeared fi"
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "*Google on the Brink*",
-     "published": "2026-12-16T08:13:55+00:00",
-     "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter […] The post *Google on the Brink* appeared first on Marginal REVOLUTION ."
     }
    ]
   },

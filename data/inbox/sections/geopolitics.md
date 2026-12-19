@@ -18,69 +18,69 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
+     "published": "2026-12-19T07:02:00+00:00",
+     "summary": "Second Google engineer resigns publicly amid AI concerns AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana - AP News",
      "published": "2026-12-19T05:47:00+00:00",
      "summary": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#2",
      "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup - AP News",
      "published": "2026-12-19T05:29:00+00:00",
      "summary": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "Latest news - AP News",
      "published": "2026-12-19T05:01:20+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
      "title": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores - AP News",
      "published": "2026-12-19T05:01:00+00:00",
      "summary": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores AP News"
     },
     {
-     "ref": "ap_world#4",
-     "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - AP News",
-     "published": "2026-12-19T05:00:00+00:00",
-     "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy AP News"
+     "ref": "ap_world#5",
+     "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
+     "published": "2026-12-19T05:01:00+00:00",
+     "summary": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#6",
      "title": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell - AP News",
      "published": "2026-12-19T04:12:00+00:00",
      "summary": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#7",
      "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson - AP News",
      "published": "2026-12-19T03:46:00+00:00",
      "summary": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#8",
      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
      "published": "2026-12-19T03:30:00+00:00",
      "summary": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#9",
      "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
-     "published": "2026-12-19T03:05:44+00:00",
+     "published": "2026-12-19T03:26:03+00:00",
      "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#10",
      "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido - AP News",
      "published": "2026-12-19T02:59:00+00:00",
      "summary": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido AP News"
-    },
-    {
-     "ref": "ap_world#10",
-     "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
-     "published": "2026-12-19T01:56:00+00:00",
-     "summary": "Second Google engineer resigns publicly amid AI concerns AP News"
     },
     {
      "ref": "ap_world#11",
@@ -102,27 +102,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#14",
-     "title": "TIM REYNOLDS - AP News",
-     "published": "2026-12-19T01:16:13+00:00",
-     "summary": "TIM REYNOLDS AP News"
-    },
-    {
-     "ref": "ap_world#15",
      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal - AP News",
      "published": "2026-12-19T01:05:00+00:00",
      "summary": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News"
     },
     {
-     "ref": "ap_world#16",
-     "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
-     "published": "2026-12-19T00:59:00+00:00",
-     "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News"
+     "ref": "ap_world#15",
+     "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
+     "published": "2026-12-19T00:56:00+00:00",
+     "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#16",
      "title": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say - AP News",
      "published": "2026-12-19T00:51:00+00:00",
      "summary": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say AP News"
+    },
+    {
+     "ref": "ap_world#17",
+     "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
+     "published": "2026-12-19T00:42:40+00:00",
+     "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News"
     },
     {
      "ref": "ap_world#18",
@@ -150,21 +150,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#22",
-     "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
-     "published": "2026-12-18T23:05:47+00:00",
-     "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News"
-    },
-    {
-     "ref": "ap_world#23",
      "title": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park - AP News",
      "published": "2026-12-18T23:03:00+00:00",
      "summary": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#23",
      "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - AP News",
      "published": "2026-12-18T22:56:00+00:00",
      "summary": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says - AP News",
+     "published": "2026-12-18T22:30:00+00:00",
+     "summary": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says AP News"
     }
    ]
   },
@@ -174,111 +174,111 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Chinese premiere of Dune: Part Three cancelled",
+     "published": "2026-12-19T08:04:25+00:00",
+     "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "US says thousands of Somali refugees could be deported",
+     "published": "2026-12-19T07:27:23+00:00",
+     "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+    },
+    {
+     "ref": "bbc_world#2",
      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
      "published": "2026-12-19T05:13:33+00:00",
      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#3",
      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
      "published": "2026-12-19T04:47:47+00:00",
      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#4",
      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
      "published": "2026-12-19T03:33:24+00:00",
      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#5",
      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
      "published": "2026-12-19T03:10:23+00:00",
      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#6",
      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
      "published": "2026-12-19T01:58:10+00:00",
      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#7",
      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
      "published": "2026-12-19T00:33:50+00:00",
      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#8",
      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
      "published": "2026-12-19T00:28:59+00:00",
      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#9",
      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
      "published": "2026-12-19T00:16:22+00:00",
      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#10",
      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
      "published": "2026-12-19T00:12:39+00:00",
      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#11",
      "title": "A little boy's thank you letter takes this Indian film to Oscars",
      "published": "2026-12-19T00:01:55+00:00",
      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#12",
      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
      "published": "2026-12-18T23:54:54+00:00",
      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#13",
      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
      "published": "2026-12-18T23:01:59+00:00",
      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#14",
      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
      "published": "2026-12-18T21:18:24+00:00",
      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#15",
      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
      "published": "2026-12-18T19:57:35+00:00",
      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#16",
      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
      "published": "2026-12-18T19:55:02+00:00",
      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
     },
     {
-     "ref": "bbc_world#15",
-     "title": "German states back commission to assess possible ban on far-right AfD",
-     "published": "2026-12-18T15:51:58+00:00",
-     "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution."
-    },
-    {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
      "published": "2026-12-18T14:21:37+00:00",
      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'."
-    },
-    {
-     "ref": "bbc_world#17",
-     "title": "Justin Timberlake tells documentary he was abused as a toddler",
-     "published": "2026-12-18T12:49:23+00:00",
-     "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre."
     },
     {
      "ref": "bbc_world#18",
