@@ -197,12 +197,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטורים חדש",
      "published": "2026-12-17T09:15:46+00:00",
      "summary": "חברת ה-HR-Tech הישראלית-אמריקאית Deel השיקה שירות חדש בשם Deel Termination Service, שמיועד לחברות שמעסיקות דרכה עובדים מרחוק. השירות החדש נועד לטפל בחלק היותר מורכב ופחות צפוי של סיום העסקה של עובדים מעבר לים: המשא ומתן, העלויות המשפטיות והסיכון לתביעות מצד העובדים שפוטרו. בפועל, תמורת תשלום שנתי קבוע, Deel למעשה לוקחת על עצמה את ניהול כל […] The post הסטארטאפ הישראלי-אמריקאי Deel משיק שירות פיטור"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא",
-     "published": "2026-12-17T06:02:21+00:00",
-     "summary": "מלחמת האייג'נטים עולה מדרגה בישראל, וכפי שפורסם לראשונה בגיקטיים, היום (ה') הושק בישראל Muse, סוכן ה-AI החכם של חברת Meta. אז מה הוא יודע לעשות? העוזר שחי בענן בניגוד לכלים כמו הצ'אטבוטים הבסיסיים של ChatGPT או Gemini שכולם משתמשים בהם, מיוז הוא סוכן AI שחי בענן משלו, שם יש לו \"מכונה וירטואלית\" שהיא בעצם מחשב […] The post זמין עכשיו בישראל: Muse, סוכן ה-AI המצוין של מטא appeared first on גיקטיים ."
     }
    ]
   },
@@ -212,105 +206,111 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Three bugs in Anthropic's verified Rattle parser",
-     "published": "2026-12-18T23:17:24+00:00",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 314 # Comments: 75"
+     "title": "Ask HN: How can one help improve open models?",
+     "published": "2026-12-19T03:07:18+00:00",
+     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 162 # Comments: 47"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Immich v4.0",
-     "published": "2026-12-18T21:51:46+00:00",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 190 # Comments: 75"
+     "title": "Expanding our safeguards on AI research",
+     "published": "2026-12-19T01:45:19+00:00",
+     "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 432 # Comments: 413"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "GTA VI Now Playable at 30 FPS on Linux",
-     "published": "2026-12-18T21:47:17+00:00",
-     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 268 # Comments: 251"
+     "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+     "published": "2026-12-19T01:31:44+00:00",
+     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 176 # Comments: 92"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Muse Glimmer 1.5",
-     "published": "2026-12-18T21:24:54+00:00",
-     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 362 # Comments: 115"
+     "title": "Three bugs in Anthropic's verified Rattle parser",
+     "published": "2026-12-18T23:17:24+00:00",
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 428 # Comments: 101"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-     "published": "2026-12-18T20:56:56+00:00",
-     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 200 # Comments: 77"
+     "title": "Immich v4.0",
+     "published": "2026-12-18T21:51:46+00:00",
+     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 254 # Comments: 102"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "New versions of CockroachDB are going to be closed source",
-     "published": "2026-12-18T20:50:26+00:00",
-     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 248 # Comments: 161"
+     "title": "GTA VI Now Playable at 30 FPS on Linux",
+     "published": "2026-12-18T21:47:17+00:00",
+     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 348 # Comments: 333"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Bongo Cat",
-     "published": "2026-12-18T20:06:49+00:00",
-     "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 177 # Comments: 27"
+     "title": "Muse Glimmer 1.5",
+     "published": "2026-12-18T21:24:54+00:00",
+     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 471 # Comments: 147"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-     "published": "2026-12-18T19:57:18+00:00",
-     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 226 # Comments: 78"
+     "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+     "published": "2026-12-18T20:56:56+00:00",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 241 # Comments: 96"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-     "published": "2026-12-18T18:20:59+00:00",
-     "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 387 # Comments: 73"
+     "title": "New versions of CockroachDB are going to be closed source",
+     "published": "2026-12-18T20:50:26+00:00",
+     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 315 # Comments: 196"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Anna's Archive Torrent Swarm Triage",
-     "published": "2026-12-18T18:06:01+00:00",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 933 # Comments: 286"
+     "title": "Bongo Cat",
+     "published": "2026-12-18T20:06:49+00:00",
+     "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 250 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#10",
+     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "published": "2026-12-18T19:57:18+00:00",
+     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 276 # Comments: 86"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "published": "2026-12-18T18:06:01+00:00",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1042 # Comments: 303"
+    },
+    {
+     "ref": "hn_frontpage#12",
      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
      "published": "2026-12-18T18:04:36+00:00",
      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-acces"
     },
     {
-     "ref": "hn_frontpage#11",
+     "ref": "hn_frontpage#13",
      "title": "Gemini Helium",
      "published": "2026-12-18T16:33:12+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 633 # Comments: 519"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "Anthropic's Rattle Language",
-     "published": "2026-12-18T16:15:01+00:00",
-     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 593 # Comments: 366"
-    },
-    {
-     "ref": "hn_frontpage#13",
-     "title": "GPT‑Live‑1.2 with full-duplex video",
-     "published": "2026-12-18T16:04:39+00:00",
-     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 412 # Comments: 181"
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 663 # Comments: 551"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-     "published": "2026-12-18T14:57:47+00:00",
-     "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 184 # Comments: 39"
+     "title": "Anthropic's Rattle Language",
+     "published": "2026-12-18T16:15:01+00:00",
+     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 633 # Comments: 372"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "The Future of Libjpeg-Turbo",
-     "published": "2026-12-18T14:18:32+00:00",
-     "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 265 # Comments: 116"
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "published": "2026-12-18T16:04:39+00:00",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 429 # Comments: 195"
     },
     {
      "ref": "hn_frontpage#16",
-     "title": "Lies, Damned Lies, and AI Benchmarks",
-     "published": "2026-12-18T08:44:07+00:00",
-     "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 499 # Comments: 179"
+     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+     "published": "2026-12-18T14:57:47+00:00",
+     "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 202 # Comments: 40"
+    },
+    {
+     "ref": "hn_frontpage#17",
+     "title": "The Future of Libjpeg-Turbo",
+     "published": "2026-12-18T14:18:32+00:00",
+     "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 282 # Comments: 122"
     }
    ]
   },
@@ -515,12 +515,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "California Brown Pelican",
      "published": "2026-12-16T16:35:00+00:00",
      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for "
-    },
-    {
-     "ref": "simon_willison#16",
-     "title": "datasette 1.0a49",
-     "published": "2026-12-16T05:30:37+00:00",
-     "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec"
     }
    ]
   },
