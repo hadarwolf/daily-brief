@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Latest news - AP News",
-     "published": "2026-12-19T05:50:14+00:00",
-     "summary": "Latest news AP News"
-    },
-    {
-     "ref": "ap_world#1",
      "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana - AP News",
      "published": "2026-12-19T05:47:00+00:00",
      "summary": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana AP News"
     },
     {
+     "ref": "ap_world#1",
+     "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup - AP News",
+     "published": "2026-12-19T05:29:00+00:00",
+     "summary": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News"
+    },
+    {
      "ref": "ap_world#2",
+     "title": "Latest news - AP News",
+     "published": "2026-12-19T05:01:20+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#3",
      "title": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores - AP News",
      "published": "2026-12-19T05:01:00+00:00",
      "summary": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
+     "title": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - AP News",
+     "published": "2026-12-19T05:00:00+00:00",
+     "summary": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell - AP News",
      "published": "2026-12-19T04:12:00+00:00",
      "summary": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#6",
      "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson - AP News",
      "published": "2026-12-19T03:46:00+00:00",
      "summary": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#7",
      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
      "published": "2026-12-19T03:30:00+00:00",
      "summary": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#8",
      "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
-     "published": "2026-12-19T03:26:03+00:00",
+     "published": "2026-12-19T03:05:44+00:00",
      "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#9",
      "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido - AP News",
      "published": "2026-12-19T02:59:00+00:00",
      "summary": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#10",
      "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
      "published": "2026-12-19T01:56:00+00:00",
      "summary": "Second Google engineer resigns publicly amid AI concerns AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#11",
      "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times - AP News",
      "published": "2026-12-19T01:44:00+00:00",
      "summary": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay - AP News",
      "published": "2026-12-19T01:31:00+00:00",
      "summary": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects - AP News",
      "published": "2026-12-19T01:30:00+00:00",
      "summary": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "TIM REYNOLDS - AP News",
      "published": "2026-12-19T01:16:13+00:00",
      "summary": "TIM REYNOLDS AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal - AP News",
      "published": "2026-12-19T01:05:00+00:00",
      "summary": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
      "published": "2026-12-19T00:59:00+00:00",
      "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
-     "published": "2026-12-19T00:56:00+00:00",
-     "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News"
-    },
-    {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say - AP News",
      "published": "2026-12-19T00:51:00+00:00",
      "summary": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon - AP News",
      "published": "2026-12-18T23:42:00+00:00",
      "summary": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "2 Michigan deputies shot, critically wounded while making welfare check at home - AP News",
      "published": "2026-12-18T23:32:00+00:00",
      "summary": "2 Michigan deputies shot, critically wounded while making welfare check at home AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "College football postseason kicks off during a week filled with off-field drama and chaos - AP News",
      "published": "2026-12-18T23:29:00+00:00",
      "summary": "College football postseason kicks off during a week filled with off-field drama and chaos AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader - AP News",
      "published": "2026-12-18T23:16:09+00:00",
      "summary": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
+     "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
+     "published": "2026-12-18T23:05:47+00:00",
+     "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News"
+    },
+    {
+     "ref": "ap_world#23",
      "title": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park - AP News",
      "published": "2026-12-18T23:03:00+00:00",
      "summary": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#24",
      "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - AP News",
      "published": "2026-12-18T22:56:00+00:00",
      "summary": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says - AP News",
-     "published": "2026-12-18T22:30:00+00:00",
-     "summary": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress - AP News",
-     "published": "2026-12-18T22:28:00+00:00",
-     "summary": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress AP News"
     }
    ]
   },
@@ -291,12 +291,6 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
      "title": "Watch: Why is the US population growing at its lowest rate in history?",
      "published": "2026-12-17T22:41:04+00:00",
      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
-    },
-    {
-     "ref": "bbc_world#20",
-     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-     "published": "2026-12-17T07:52:54+00:00",
-     "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
     }
    ]
   },

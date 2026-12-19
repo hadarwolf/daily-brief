@@ -18,111 +18,111 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+     "published": "2026-12-19T07:40:51+00:00",
+     "summary": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration."
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
      "published": "2026-12-19T06:20:39+00:00",
      "summary": "Chinese authorities summoned the top leadership of northeastern Harbin’s municipal government over the alleged illegal slaughter and sale of sick and dying pigs, according to a regulator’s statement."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
      "published": "2026-12-19T06:17:45+00:00",
      "summary": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
      "published": "2026-12-19T03:45:46+00:00",
      "summary": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal & Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
      "published": "2026-12-19T02:11:55+00:00",
      "summary": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
      "published": "2026-12-19T01:42:53+00:00",
      "summary": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
      "published": "2026-12-19T00:12:55+00:00",
      "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive AI spending, Wall Street is asking whether the revenue can justify the investment"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
      "published": "2026-12-18T23:56:31+00:00",
      "summary": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
      "published": "2026-12-18T23:28:20+00:00",
      "summary": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
      "published": "2026-12-18T23:15:50+00:00",
      "summary": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups in Michaels’ business. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
      "published": "2026-12-18T23:14:46+00:00",
      "summary": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
      "published": "2026-12-18T22:56:20+00:00",
      "summary": "Paul Dergarabedian, Rentrak’s Marketplace Trends Head, says the release of Dune: Part Three and Avengers: Doomsday could produce the biggest domestic movie-theater weekend ever. The films generated a combined $75 million in Thursday previews, according to Dergarabedian, topping the cited previous preview record. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
      "published": "2026-12-18T22:50:14+00:00",
      "summary": "Gopuff Co-Founder and Co-CEO Yakir Gola discusses the company’s partnership with streamer IShowSpeed and sneaker brand Balun to launch a $60 shoe line in the U.S. through GoPuff’s app and website. GoPuff is the retailer of record, using its fulfillment centers, delivery network, technology and customer base to sell and deliver the shoes, with some orders arriving in as little as 10 minutes. Gola s"
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
      "published": "2026-12-18T22:42:28+00:00",
      "summary": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
      "published": "2026-12-18T22:37:50+00:00",
      "summary": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: Morgan Stanley Wealth Management CIO Lisa Shalett and Datatrek Research Co-Founder Nick Colas. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
      "published": "2026-12-18T22:25:39+00:00",
      "summary": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
      "published": "2026-12-18T22:19:41+00:00",
      "summary": "AM Best downgraded credit ratings of Mark Walter’s life insurers after analysts grew concerned about the pace of the sports mogul’s efforts to unwind billions of dollars of loans the firms funded to his other businesses."
     },
     {
-     "ref": "bloomberg_markets#16",
+     "ref": "bloomberg_markets#17",
      "title": "Magnolia Bakery's Recipe for Success",
      "published": "2026-12-18T22:17:14+00:00",
      "summary": "Magnolia Bakery CEO Nathan Louer discusses the company's franchise business model and growth strategy with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#17",
-     "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-     "published": "2026-12-18T22:01:08+00:00",
-     "summary": "Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, and steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US. (Source: Bloomberg)"
     },
     {
      "ref": "bloomberg_markets#18",
@@ -195,6 +195,12 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
      "published": "2026-12-18T20:44:52+00:00",
      "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
+    },
+    {
+     "ref": "ft_home#9",
+     "title": "It is back to basics for investors",
+     "published": "2026-12-18T18:00:10+00:00",
+     "summary": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits"
     }
    ]
   },
@@ -540,9 +546,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47168.6992,
+   "last": 47230.7383,
    "prev_close": 45702.8281,
-   "change_pct": 3.21,
+   "change_pct": 3.34,
    "as_of": "2026-12-19"
   }
  },
