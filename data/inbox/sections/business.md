@@ -156,15 +156,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#2",
-     "title": "Be a Buffett of ideas",
-     "published": "2026-12-19T05:00:30+00:00",
-     "summary": "Contempt for novelty is even more important in intellectual life than in investment"
-    },
-    {
-     "ref": "ft_home#3",
      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
      "published": "2026-12-19T05:00:30+00:00",
      "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "Be a Buffett of ideas",
+     "published": "2026-12-19T05:00:30+00:00",
+     "summary": "Contempt for novelty is even more important in intellectual life than in investment"
     },
     {
      "ref": "ft_home#4",
@@ -174,30 +174,24 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#5",
-     "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-     "published": "2026-12-18T23:46:30+00:00",
-     "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal"
+     "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+     "published": "2026-12-18T23:30:31+00:00",
+     "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid"
     },
     {
      "ref": "ft_home#6",
-     "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-     "published": "2026-12-18T22:58:07+00:00",
-     "summary": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system"
+     "title": "How cyber hackers stole Australia’s Christmas",
+     "published": "2026-12-18T21:00:09+00:00",
+     "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos"
     },
     {
      "ref": "ft_home#7",
-     "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-     "published": "2026-12-18T22:25:29+00:00",
-     "summary": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018"
-    },
-    {
-     "ref": "ft_home#8",
      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
      "published": "2026-12-18T20:44:52+00:00",
      "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
     },
     {
-     "ref": "ft_home#9",
+     "ref": "ft_home#8",
      "title": "It is back to basics for investors",
      "published": "2026-12-18T18:00:10+00:00",
      "summary": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits"
@@ -546,9 +540,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 47201.0,
+   "last": 46970.9297,
    "prev_close": 45702.8281,
-   "change_pct": 3.28,
+   "change_pct": 2.77,
    "as_of": "2026-12-19"
   }
  },

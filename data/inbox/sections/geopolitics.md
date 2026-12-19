@@ -18,27 +18,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Latest news - AP News",
+     "published": "2026-12-19T07:46:24+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
      "published": "2026-12-19T07:02:00+00:00",
      "summary": "Second Google engineer resigns publicly amid AI concerns AP News"
     },
     {
-     "ref": "ap_world#1",
-     "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana - AP News",
-     "published": "2026-12-19T05:47:00+00:00",
-     "summary": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana AP News"
-    },
-    {
      "ref": "ap_world#2",
      "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup - AP News",
-     "published": "2026-12-19T05:29:00+00:00",
+     "published": "2026-12-19T05:54:00+00:00",
      "summary": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Latest news - AP News",
-     "published": "2026-12-19T05:01:20+00:00",
-     "summary": "Latest news AP News"
+     "title": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana - AP News",
+     "published": "2026-12-19T05:47:00+00:00",
+     "summary": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana AP News"
     },
     {
      "ref": "ap_world#4",
@@ -54,27 +54,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#6",
+     "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
+     "published": "2026-12-19T04:28:34+00:00",
+     "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell - AP News",
      "published": "2026-12-19T04:12:00+00:00",
      "summary": "Judges grant new restraining orders, restoring eligibility for LSU's Clark and Mizzou's Mitchell AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#8",
      "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson - AP News",
      "published": "2026-12-19T03:46:00+00:00",
      "summary": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#9",
      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - AP News",
      "published": "2026-12-19T03:30:00+00:00",
      "summary": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "NHL Scores, News & Stats | Latest NHL News - AP News",
-     "published": "2026-12-19T03:26:03+00:00",
-     "summary": "NHL Scores, News & Stats | Latest NHL News AP News"
     },
     {
      "ref": "ap_world#10",
@@ -108,21 +108,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#15",
+     "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
+     "published": "2026-12-19T00:59:00+00:00",
+     "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News"
+    },
+    {
+     "ref": "ap_world#16",
      "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
      "published": "2026-12-19T00:56:00+00:00",
      "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say - AP News",
      "published": "2026-12-19T00:51:00+00:00",
      "summary": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Rubio determines Somali refugees without permanent residence can be deported - AP News",
-     "published": "2026-12-19T00:42:40+00:00",
-     "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News"
     },
     {
      "ref": "ap_world#18",
@@ -408,153 +408,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say - Reuters",
+     "published": "2026-12-19T08:36:20+00:00",
+     "summary": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
      "published": "2026-12-19T07:19:43+00:00",
      "summary": "India watchdog proposes social media curbs, not ban, for children Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue - Reuters",
      "published": "2026-12-19T06:08:14+00:00",
      "summary": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters",
      "published": "2026-12-19T05:28:19+00:00",
      "summary": "Trump presses South Korea on trade gap, troop costs at summit Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
      "published": "2026-12-19T02:34:43+00:00",
      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters",
      "published": "2026-12-19T02:15:49+00:00",
      "summary": "'Offered a job, not a war': Southeast Asians duped into Russia's fight Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
      "published": "2026-12-19T00:34:13+00:00",
      "summary": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
      "published": "2026-12-19T00:33:43+00:00",
      "summary": "Russia accuses Ukraine of Black Sea escalation Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters",
      "published": "2026-12-19T00:21:18+00:00",
      "summary": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
      "published": "2026-12-18T23:39:41+00:00",
      "summary": "UN to pick caretaker chief after no deal on secretary-general, diplomat says Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
      "published": "2026-12-18T23:27:40+00:00",
      "summary": "Nvidia board consulted US national security officials before Huang's return Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Court deals Trump setback in effort to ban foreign students at Harvard - Reuters",
      "published": "2026-12-18T23:16:09+00:00",
      "summary": "Court deals Trump setback in effort to ban foreign students at Harvard Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
      "published": "2026-12-18T22:54:46+00:00",
      "summary": "Trump says he wants Fed's Cook out, as Hassett prepares report Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays - Reuters",
      "published": "2026-12-18T22:49:08+00:00",
      "summary": "Brazil's data centers face $15 billion in lost investments over tax incentive delays Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Trump says a meeting with North Korean leader will be arranged next year - Reuters",
      "published": "2026-12-18T22:40:24+00:00",
      "summary": "Trump says a meeting with North Korean leader will be arranged next year Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "North Korea says it convened key party plenary meeting - Reuters",
      "published": "2026-12-18T21:49:43+00:00",
      "summary": "North Korea says it convened key party plenary meeting Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
      "published": "2026-12-18T21:33:27+00:00",
      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Bolivia passes investment law aimed at attracting private capital - Reuters",
      "published": "2026-12-18T21:33:21+00:00",
      "summary": "Bolivia passes investment law aimed at attracting private capital Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway - Reuters",
      "published": "2026-12-18T21:18:53+00:00",
      "summary": "Hundreds attend funeral for Chinese immigrant killed on New York subway Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
      "published": "2026-12-18T21:18:18+00:00",
      "summary": "France passes 2027 budget, Macron's last, ahead of presidential vote Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Brazil sees 2027 opening to trim costly floating-rate debt - Reuters",
      "published": "2026-12-18T21:00:36+00:00",
      "summary": "Brazil sees 2027 opening to trim costly floating-rate debt Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra - Reuters",
      "published": "2026-12-18T20:41:35+00:00",
      "summary": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Three Black Sea ships struck by drones, Romania says - Reuters",
      "published": "2026-12-18T20:28:26+00:00",
      "summary": "Three Black Sea ships struck by drones, Romania says Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
      "published": "2026-12-18T20:04:18+00:00",
      "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "US retailers must identify origins of some beef under farm bill - Reuters",
      "published": "2026-12-18T19:45:43+00:00",
      "summary": "US retailers must identify origins of some beef under farm bill Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Turkey wants to dispose of Russian S-400s, defence minister says - Reuters",
-     "published": "2026-12-18T19:44:40+00:00",
-     "summary": "Turkey wants to dispose of Russian S-400s, defence minister says Reuters"
     }
    ]
   }

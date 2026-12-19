@@ -206,117 +206,111 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+     "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
      "published": "2026-12-19T05:17:10+00:00",
-     "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 201 # Comments: 98"
+     "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 234 # Comments: 115"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Ask HN: How can one help improve open models?",
      "published": "2026-12-19T03:07:18+00:00",
-     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 196 # Comments: 55"
+     "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 211 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Expanding our safeguards on AI research",
      "published": "2026-12-19T01:45:19+00:00",
-     "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 483 # Comments: 483"
+     "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 497 # Comments: 513"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
      "published": "2026-12-19T01:31:44+00:00",
-     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 200 # Comments: 103"
+     "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 207 # Comments: 114"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Three bugs in Anthropic's verified Rattle parser",
      "published": "2026-12-18T23:17:24+00:00",
-     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 449 # Comments: 105"
+     "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 458 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Immich v4.0",
-     "published": "2026-12-18T21:51:46+00:00",
-     "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 280 # Comments: 113"
+     "title": "GTA VI Now Playable at 30 FPS on Linux",
+     "published": "2026-12-18T21:47:17+00:00",
+     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 372 # Comments: 352"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "GTA VI Now Playable at 30 FPS on Linux",
-     "published": "2026-12-18T21:47:17+00:00",
-     "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 358 # Comments: 347"
+     "title": "Muse Glimmer 1.5",
+     "published": "2026-12-18T21:24:54+00:00",
+     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 513 # Comments: 160"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Muse Glimmer 1.5",
-     "published": "2026-12-18T21:24:54+00:00",
-     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 501 # Comments: 156"
+     "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+     "published": "2026-12-18T20:56:56+00:00",
+     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 260 # Comments: 101"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-     "published": "2026-12-18T20:56:56+00:00",
-     "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 256 # Comments: 101"
+     "title": "New versions of CockroachDB are going to be closed source",
+     "published": "2026-12-18T20:50:26+00:00",
+     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 343 # Comments: 204"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "New versions of CockroachDB are going to be closed source",
-     "published": "2026-12-18T20:50:26+00:00",
-     "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 335 # Comments: 201"
+     "title": "Bongo Cat",
+     "published": "2026-12-18T20:06:49+00:00",
+     "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 275 # Comments: 43"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Bongo Cat",
-     "published": "2026-12-18T20:06:49+00:00",
-     "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 267 # Comments: 42"
+     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "published": "2026-12-18T19:57:18+00:00",
+     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 293 # Comments: 92"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-     "published": "2026-12-18T19:57:18+00:00",
-     "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 290 # Comments: 90"
+     "title": "Anna's Archive Torrent Swarm Triage",
+     "published": "2026-12-18T18:06:01+00:00",
+     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1098 # Comments: 305"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Anna's Archive Torrent Swarm Triage",
-     "published": "2026-12-18T18:06:01+00:00",
-     "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1082 # Comments: 303"
-    },
-    {
-     "ref": "hn_frontpage#13",
      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
      "published": "2026-12-18T18:04:36+00:00",
      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-acces"
     },
     {
-     "ref": "hn_frontpage#14",
+     "ref": "hn_frontpage#13",
      "title": "Gemini Helium",
      "published": "2026-12-18T16:33:12+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 675 # Comments: 553"
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 679 # Comments: 556"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "Anthropic's Rattle Language",
+     "published": "2026-12-18T16:15:01+00:00",
+     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 647 # Comments: 381"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "Anthropic's Rattle Language",
-     "published": "2026-12-18T16:15:01+00:00",
-     "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 644 # Comments: 376"
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "published": "2026-12-18T16:04:39+00:00",
+     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 438 # Comments: 198"
     },
     {
      "ref": "hn_frontpage#16",
-     "title": "GPT‑Live‑1.2 with full-duplex video",
-     "published": "2026-12-18T16:04:39+00:00",
-     "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 437 # Comments: 198"
+     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+     "published": "2026-12-18T14:57:47+00:00",
+     "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 206 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#17",
-     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-     "published": "2026-12-18T14:57:47+00:00",
-     "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 204 # Comments: 41"
-    },
-    {
-     "ref": "hn_frontpage#18",
      "title": "The Future of Libjpeg-Turbo",
      "published": "2026-12-18T14:18:32+00:00",
-     "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 285 # Comments: 125"
+     "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 286 # Comments: 126"
     }
    ]
   },

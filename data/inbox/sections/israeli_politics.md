@@ -213,33 +213,33 @@ Output: write `drafts/israeli_politics.json` matching `schemas/israeli_politics.
     },
     {
      "ref": "kan_news#7",
+     "title": "18.12.2026-Ночная смена משמרת לילה - כאן 11",
+     "published": "2026-12-19T06:02:16+00:00",
+     "summary": "18.12.2026-Ночная смена משמרת לילה כאן 11"
+    },
+    {
+     "ref": "kan_news#8",
      "title": "התרעה חריגה ביו\"ש: תושבים הונחו לא לצאת מגבולות יישובים, כוחות גדולים במקום - כאן 11",
      "published": "2026-12-19T05:01:17+00:00",
      "summary": "התרעה חריגה ביו\"ש: תושבים הונחו לא לצאת מגבולות יישובים, כוחות גדולים במקום כאן 11"
     },
     {
-     "ref": "kan_news#8",
+     "ref": "kan_news#9",
      "title": "העלאת הכוננות ביו\"ש: בעקבות התרעה מודיעינית על כוונה לביצוע פיגוע - כאן 11",
      "published": "2026-12-19T04:58:37+00:00",
      "summary": "העלאת הכוננות ביו\"ש: בעקבות התרעה מודיעינית על כוונה לביצוע פיגוע כאן 11"
     },
     {
-     "ref": "kan_news#9",
+     "ref": "kan_news#10",
      "title": "תרבות ואמנות, כללי - כאן 11",
      "published": "2026-12-19T03:08:04+00:00",
      "summary": "תרבות ואמנות, כללי כאן 11"
     },
     {
-     "ref": "kan_news#10",
+     "ref": "kan_news#11",
      "title": "דיווח: ממשל טראמפ פועל לעקוף את התנגדות הקונגרס ולאשר מכירת נשק לישראל בכ-7 מיליארד דולר - כאן 11",
      "published": "2026-12-19T02:49:12+00:00",
      "summary": "דיווח: ממשל טראמפ פועל לעקוף את התנגדות הקונגרס ולאשר מכירת נשק לישראל בכ-7 מיליארד דולר כאן 11"
-    },
-    {
-     "ref": "kan_news#11",
-     "title": "- כאן 11",
-     "published": "2026-12-19T02:45:31+00:00",
-     "summary": "כאן 11"
     },
     {
      "ref": "kan_news#12",
@@ -262,20 +262,20 @@ Output: write `drafts/israeli_politics.json` matching `schemas/israeli_politics.
     {
      "ref": "kan_news#15",
      "title": "- כאן 11",
-     "published": "2026-12-19T02:06:43+00:00",
+     "published": "2026-12-19T02:14:56+00:00",
      "summary": "כאן 11"
     },
     {
      "ref": "kan_news#16",
-     "title": "Genre Tags - כאן 11",
-     "published": "2026-12-19T02:03:39+00:00",
-     "summary": "Genre Tags כאן 11"
+     "title": "- כאן 11",
+     "published": "2026-12-19T02:04:32+00:00",
+     "summary": "כאן 11"
     },
     {
      "ref": "kan_news#17",
-     "title": "- כאן 11",
-     "published": "2026-12-19T02:02:57+00:00",
-     "summary": "כאן 11"
+     "title": "Genre Tags - כאן 11",
+     "published": "2026-12-19T02:03:39+00:00",
+     "summary": "Genre Tags כאן 11"
     },
     {
      "ref": "kan_news#18",
@@ -309,15 +309,15 @@ Output: write `drafts/israeli_politics.json` matching `schemas/israeli_politics.
     },
     {
      "ref": "kan_news#23",
-     "title": "18.12.2026-Kan English News - כאן 11",
-     "published": "2026-12-18T22:13:24+00:00",
-     "summary": "18.12.2026-Kan English News כאן 11"
+     "title": "- כאן 11",
+     "published": "2026-12-18T22:20:21+00:00",
+     "summary": "כאן 11"
     },
     {
      "ref": "kan_news#24",
-     "title": "18.12.2026-שעון מוזיקלי - כאן 11",
-     "published": "2026-12-18T22:11:19+00:00",
-     "summary": "18.12.2026-שעון מוזיקלי כאן 11"
+     "title": "18.12.2026-Kan English News - כאן 11",
+     "published": "2026-12-18T22:13:24+00:00",
+     "summary": "18.12.2026-Kan English News כאן 11"
     }
    ]
   },
