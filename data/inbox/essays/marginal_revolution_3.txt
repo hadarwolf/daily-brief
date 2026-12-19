@@ -1,47 +1,11 @@
-Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of reforms would be required to fix them?
+The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest example is a bipartisan, Alexandria Ocasio-Cortez–sponsored bill that would make it illegal for Kalshi and Polymarket to offer prediction markets on clinical trials.
 
-I would concentrate on institutions that have become increasingly insulated from the consequences of poor performance, that can increase their revenue without increasing their useful output, or that have acquired the power to prevent other institutions from becoming more productive.
+The public doesn’t like to mix the sacred and the profane. Betting on sports is OK because both betting and sports are profane. But betting on a cancer drug is taboo. As usual, however, the public gets it backwards. Sports betting is entertaining, but putting a probability on whether the Chiefs cover a three-point spread isn’t socially valuable. On the other hand, knowing whether an Alzheimer’s drug will clear the FDA is socially valuable. Information like this can help improve investment decisions.
 
-The third category is especially important. An institution with a relatively small budget can impose enormous costs on the rest of the economy by obstructing investment, innovation, construction, or the movement of skilled workers.
+We know that prediction markets are very well calibrated and reliably produce knowledge. A Federal Reserve study found that Kalshi’s macro markets posted a perfect record calling Fed rate decisions since 2022 and matched or beat Bloomberg consensus on inflation. An epidemic prediction market set up in collaboration with Taiwan’s CDC forecast epidemics faster and more accurately than Taiwan’s traditional methods. Eli Lilly let fifty employees trade shares on six drug candidates in 2003; the market picked all three winners and beat management’s own forecasts.
 
-My assessment is that the United States has developed serious institutional weaknesses in three areas since approximately 1970.
+Moreover, having the option to take large bets of this kind motivates the production of more information. Infamously, for example, the French Whale paid for polls to improve his multimillion-dollar bets on the 2024 election. Short sellers do the same thing. Smelling something suspicious at biopharmaceutical firm MiMedx, short sellers interviewed former employees and distributors to expose a multi-year revenue-inflation scheme that auditors and regulators had missed. The profit-motivated sleuthing of short sellers triggered federal investigations that sent MiMedx’s former CEO and COO to prison. Betting didn’t harm patients—it prevented fraud on patients and investors.
 
-These problems overlap, but they require different reforms.
+Is it possible that prediction markets could cause problems, such as people breaking secrecy in a clinical trial? Of course. Sometimes life insurance is a motivation for murder. And yet, despite once being considered immoral, life insurance is a $22 trillion market in the United States. Bills to ban prediction markets for clinical trials are not narrowly targeted to problems—none of which have yet occurred—but are ill-targeted moral broadsides.
 
-The following is my judgment about relative priorities. It incorporates long-term economic growth, living standards, resource consumption, and institutional adaptability. The ratings are qualitative assessments, rather than statistically estimated scores.
-
-American health care combines extraordinary scientific capabilities with unusually expensive institutional arrangements.
-
-In 2024, the United States spent $5.3 trillion, or 18% of GDP, on health care. CMS
-
-A major 2019 JAMA review estimated the following annual waste in the spending levels of that period.
-
-The authors identified interventions with estimated potential savings of $191–286 billion annually, excluding potential savings from administrative simplification. pubmed.ncbi.nlm.nih.gov
-
-Some excessive prices represent transfers between Americans. Administrative labor, unnecessary procedures and preventable complications represent more direct consumption of resources.
-
-Recent research on hospital acquisitions of physician practices finds substantial price increases without corresponding measured quality improvements. nber.org
-
-I would make medical productivity an explicit federal research objective, alongside improved health outcomes.
-
-An advance that allows a physician to treat 30% more patients safely could have greater aggregate economic value than many expensive new treatments for relatively uncommon conditions.
-
-I would rank municipal zoning and development approval systems first if the sole objective were increasing long-term per capita economic growth.
-
-Their economic effects extend far beyond housing prices.
-
-They can prevent workers from moving to locations where they would be more productive, constrain the expansion of successful companies, discourage family formation and undermine economies of scale in construction.
-
-A particularly important recent study by D’Amico, Glaeser, Gyourko, Kerr and Ponzetto documents rapid American housing construction productivity growth between 1940 and 1970, followed by a substantial decline. Their proposed explanation connects land-use restrictions to smaller construction projects, smaller construction companies and reduced incentives to invest in technology. nber.org
-
-That last effect is especially relevant to the development of automated construction and factory-built housing.
-
-Early zoning was partly intended to separate incompatible land uses and address genuine neighborhood externalities. Over time, residential land-use restrictions proliferated in many markets. nber.org
-
-In many prosperous communities, the system now gives existing property owners considerable influence over whether additional people can live there.
-
-Future residents have almost no political representation in these decisions.
-
-Houston offers one useful example. In 1998 it reduced minimum lot sizes in its urban core from 5,000 to 1,400 square feet for most homes. pew.org
-
-I would aim to create conditions in which homebuilders could profitably invest billions of dollars in automated factories serving multiple metropolitan areas.
+The public has yet to catch up with Bernard Mandeville, who scandalously explained how private vices can lead to public virtues, or Adam Smith, who slightly more gently pointed out that it isn’t from benevolence that you get your bread and beer, but from self-interest. Indeed, the problem with prediction markets is that there often isn’t enough liquidity—enough people interested in taking a bet—in socially valuable fields like epidemic prediction compared with football scores. Thus, the socially responsible thing to do is not to ban prediction markets from fields like clinical trials, but to subsidize them.

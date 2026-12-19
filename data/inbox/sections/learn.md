@@ -24,126 +24,113 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2023,
-   "text": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.",
+   "year": 2016,
+   "text": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
    "context": [
-    "On 18 December 2023, a series of mass protests began in Belgrade, the capital of Serbia, after the parliamentary and Belgrade City Assembly elections on 17 December. The protests were organised by the opposition Serbia Against Violence (SPN) coalition, the Students Against Violence youth organisation, and the ProGlas initiative."
+    "Andrei Gennadyevich Karlov was a Russian diplomat who served as the Russian ambassador to Turkey and earlier as the Russian ambassador to North Korea."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2017,
-   "text": "An Amtrak Cascades passenger train derailed near DuPont, Washington, killing three people and injuring sixty-five others.",
+   "year": 2013,
+   "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
    "context": [
-    "The Amtrak Cascades is a passenger train route in the Pacific Northwest, operated by Amtrak in partnership with the U.S. states of Washington and Oregon. It is named after the Cascade mountain range that the route parallels. The 460-mile (740 km) corridor runs from Vancouver, British Columbia, through Seattle, Washington, and Portland, Oregon, to Eugene, Oregon."
+    "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around €8.3 billion."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1996,
-   "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
+   "year": 1997,
+   "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
    "context": [
-    "Oakland Unified School District is a public education school district in Oakland, California, United States, serving a total of 44,800 students as of 2024. It operates a total of 50 elementary schools, 17 middle schools (6–8), 17 high schools (9–12), and 8 alternative education programs, which served 34,000 students in 2024, and there are also 24 district-authorized charter schools."
+    "Titanic is a 1997 American historical romance film written and directed by James Cameron. Incorporating both historical and fictional aspects, it is based on accounts of the sinking of RMS Titanic in 1912. Leonardo DiCaprio and Kate Winslet star as members of different social classes who fall in love during the ship's ill-fated maiden voyage. The ensemble cast includes Billy Zane, Kathy Bates, Frances Fisher, Bernard Hill, Jonathan Hyde, Danny Nucci, David Warner and Bill Paxton."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1979,
-   "text": "Mohammad Mofatteh, an Iranian philosopher, was assassinated by the Forqan Group.",
+   "year": 1997,
+   "text": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
    "context": [
-    "Mohammad Mofatteh was an Iranian philosopher, theologian, and political activist. He was a Twelver Shia ayatollah and an important figure in the 1979 Iranian revolution, leading religious and anti-monarchist activities at Javid Mosque and Qoba Mosque. Mofatteh was arrested several times by SAVAK for his activities, and performed the 1978 Eid al-Fitr prayer that led to the Black Friday mass shooting."
+    "SilkAir Flight 185 was a scheduled international passenger flight operated by a Boeing 737-300 from Soekarno–Hatta International Airport in Jakarta, Indonesia to Changi Airport in Singapore that crashed into the Musi River near Palembang, Sumatra, on 19 December 1997, killing all 97 passengers and 7 crew members on board."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1969,
-   "text": "On Her Majesty's Secret Service, the sixth James Bond film and the only one to star George Lazenby, premiered at the Odeon Luxe Leicester Square in London.",
+   "year": 1985,
+   "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
    "context": [
-    "On Her Majesty's Secret Service is a 1969 epic spy film and the sixth in the James Bond series produced by Eon Productions. It is based on the 1963 novel by Ian Fleming, whose title is a derivative of the term \"On Her Majesty's Service\". Following Sean Connery's decision to retire from the role after You Only Live Twice, Eon selected George Lazenby, a model with no prior acting credits, to play the part of James Bond. During filming, Lazenby announced that he would play the role of Bond only once. Connery returned to portray Bond in 1971's Diamonds Are Forever."
+    "Aeroflot Flight 101/435 was a Soviet domestic passenger flight that was hijacked by its co-pilot, Shamil Alimuradov, on 19 December 1985, en route from Takhtamygda to Chita. Armed with a hatchet, Alimuradov demanded that captain Vyacheslav Abramyan divert the Antonov An-24 aircraft to China. Soviet officials authorized the crew to land in China, and gave Abramyan the radio frequency of Qiqihar Airport, but Alimuradov demanded that Abramayan fly to Hailar instead. The aircraft ran out of fuel, and landed in a cow pasture. Alimuradov was apprehended by the Chinese, and the passengers were allowed to travel to Hailar and Harbin. On 21 December, the crew and all 46 passengers returned safely to the Soviet Union."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1966,
-   "text": "Epimetheus (pictured), one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+   "year": 1984,
+   "text": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
    "context": [
-    "Epimetheus is an inner satellite of Saturn. It is named after the titan Epimetheus, the brother of Prometheus and son of Iapetus."
+    "The Sino-British Joint Declaration was a bilateral treaty signed in 1984 between the governments of China and the United Kingdom on the Hong Kong handover to be taken place on 1 July 1997."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1963,
-   "text": "Ghanaian and other African students organized a protest in Moscow's Red Square in response to the alleged murder of medical student Edmund Assare-Addo.",
+   "year": 1983,
+   "text": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen from the offices of the Brazilian Football Confederation.",
    "context": [
-    "On 18 December 1963, a number of students from Ghana and other African countries organized a protest on Moscow's Red Square in response to the alleged murder of the medical student Edmund Assare-Addo. The number of participants was reported at 500–700, but the Ghanaian physician Edward Na, who participated in the protests, claimed there were at most 150 protesters. The ambassador of Ghana in the Soviet Union, John Banks Elliott, requested militsiya protection of the Ghanaian embassy following the allegations of attacks by the protesters."
+    "The FIFA World Cup is a trophy made primarily of gold that is awarded to the winners of the FIFA World Cup association football tournament, which takes place every olympiad. Since the advent of the World Cup in 1930, two different trophies have been used: the Jules Rimet Trophy from 1930 to 1970, and thereafter the FIFA World Cup Trophy from 1974 to the present day. As of June 2026, the material cost of the current trophy is estimated at US$713,000."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1958,
-   "text": "The United States launched SCORE (rocket pictured), the world's first communications satellite.",
+   "year": 1964,
+   "text": "The ruling junta of South Vietnam, led by Nguyễn Khánh, initiated a coup, dissolving the High National Council, a civilian advisory body.",
    "context": [
-    "SCORE was the world's first purpose-built communications satellite. Launched on December 18,1958, SCORE provided the first broadcast of a human voice from space. It was also the first successful usage of the Atlas rocket as a launch vehicle, The satellite was popularly dubbed \"The Talking Atlas\" as well as \"Chatterbox\"."
+    "The Republic of Vietnam, commonly known as South Vietnam, was a country in Southeast Asia that existed from 1955 to 1975. It first garnered recognition in 1949 as the associated State of Vietnam within the French Union, with its capital at Saigon. Since 1950, it was a member of the Western Bloc during the Cold War. Following the 1954 partition of Vietnam, it became known as South Vietnam and was established as a republic in 1955. Although South Vietnam failed to gain admission into the United Nations as a result of a Soviet veto in 1957, its sovereignty was recognized by 95 countries as of January 1975. It was succeeded by the communist-controlled Republic of South Vietnam in 1975. In 1976, North Vietnam and the Republic of South Vietnam merged to form the Socialist Republic of Vietnam."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1939,
-   "text": "Second World War: The Luftwaffe won a victory over the Royal Air Force in the Battle of the Heligoland Bight, greatly influencing both sides' future aerial warfare strategy.",
+   "year": 1956,
+   "text": "British physician and suspected serial killer John Bodkin Adams was arrested in connection with the death of Edith Alice Morrell.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+    "John Bodkin Adams was a British general practitioner, convicted fraudster, and suspected serial killer. He was born to Samuel and Ellen Adams. The family were listed as ‘Christian Brethren’. Between 1946 and 1956, 163 of his patients died while in comas, which was deemed to be worthy of investigation. In addition, 132 out of 310 patients had left Adams money or items in their wills."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1932,
-   "text": "Playing indoors at Chicago Stadium on a modified American football field, the Chicago Bears defeated the Portsmouth Spartans in the first playoff game of the National Football League.",
+   "year": 1843,
+   "text": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
    "context": [
-    "Chicago Stadium was an indoor arena in Chicago from 1929 to 1995, located at 1800 West Madison Street. When it was built, it was the largest indoor arena in the world with a maximum seating capacity of 26,000. It was the home of the National Hockey League's Chicago Blackhawks and the National Basketball Association's Chicago Bulls. It was used for numerous other sporting events, opening with a championship boxing match in March 1929. In sports, it gained the nickname, the \"Madhouse on Madison,\" and a feature during events was the playing of the largest Barton pipe organ ever built. It also hosted five United States presidential nominating conventions, including for Franklin D. Roosevelt, and for his opponents in 1932 and 1944."
+    "A Christmas Carol. In Prose. Being a Ghost Story of Christmas, commonly known as A Christmas Carol, is a novella by Charles Dickens, first published in London by Chapman & Hall in 1843 and illustrated by John Leech. It recounts the story of Ebenezer Scrooge, an elderly miser who is visited by the ghost of his former business partner Jacob Marley and the spirits of Christmas Past, Present and Yet to Come. In the process, Scrooge is transformed into a kinder, gentler man."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1913,
-   "text": "The Jew's Christmas, the first American film to include a rabbi as a character, was released.",
+   "year": 1828,
+   "text": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
    "context": [
-    "The Jew's Christmas is a 1913 silent film. The film was written by Lois Weber, and directed by Weber and her husband Phillips Smalley. The first American film to include a rabbi as a character, it was positively received, and novelized the year after its release. Modern analysts have described the film as encouraging Jewish assimilation and interfaith marriage in Judaism, and as incorporating prejudiced ideas about Jews."
+    "The nullification crisis was a sectional political crisis in the United States in 1832 and 1833, during the presidency of Andrew Jackson, that involved a confrontation between the state of South Carolina and the federal government. It occurred after South Carolina declared the federal Tariffs of 1828 and 1832 unconstitutional and therefore null and void within the sovereign boundaries of the state."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1867,
-   "text": "In Angola, New York, the last coach of a Lake Shore Railway train derailed, plunged 40 feet (12 m) down a gully, and caught fire, resulting in approximately 49 deaths.",
-   "context": [
-    "Angola is a village in the town of Evans in Erie County, New York, United States. Located 2 miles (3 km) east of Lake Erie, the village is 22 miles (35 km) southwest of downtown Buffalo. As of the 2020 census, Angola had a population of 2,046. An unincorporated community known as Angola on the Lake, with a population of 1,675, lies between Angola village and Lake Erie."
-   ]
-  },
-  {
-   "ref": "wikipedia#12",
-   "year": 1792,
-   "text": "Thomas Paine (depicted) was found guilty of seditious libel for the publication of the second part of his book Rights of Man.",
+   "year": 1776,
+   "text": "Thomas Paine published the first of a series of pamphlets titled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
    "context": [
     "Thomas Paine was an English-born American Founding Father, inventor, political philosopher, and statesman. He authored Common Sense (1776) and The American Crisis (1776–1783), two of the most influential pamphlets at the start of the American Revolution, and he helped to inspire the colonial era patriots in 1776 to declare independence from Great Britain. His ideas reflected Enlightenment-era ideals of human rights."
    ]
   },
   {
-   "ref": "wikipedia#13",
-   "year": 1622,
-   "text": "Portuguese forces and their Imbangala allies defeated the Kongo army at the Battle of Mbumbi.",
+   "ref": "wikipedia#12",
+   "year": 1154,
+   "text": "Henry II (depicted) was crowned king of England in Westminster Abbey, London.",
    "context": [
-    "The Imbangala or Mbangala were groups of warriors and marauders, who worked as hired mercenaries in 17th-century Angola, and later founded the Kasanje Kingdom. They served both the Portuguese Empire and its regional enemies at different periods. The Portuguese valued them as partners in the African slave trade because their reputation as fierce warriors who practised cannibalism helped them subjugate rival groups and supply captives to slave traders."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
-   "year": 1499,
-   "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
-   "context": [
-    "Granada is the capital city of the province of Granada, in the autonomous community of Andalusia, Spain. Granada is located at the foot of the Sierra Nevada mountains, at the confluence of four rivers, the Darro, the Genil, the Monachil and the Beiro. Ascribed to the Vega de Granada comarca, the city sits at an average elevation of 738 m (2,421 ft) above sea level 50 km from the Mediterranean coast, the Costa Tropical. With a population of 233,532 as of 2024, it is the 20th-largest city in Spain and is an important wine growing region. It was the last Muslim stronghold in Islamic Spain."
+    "Henry II was King of England from 1154 until his death in 1189. During his reign, he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called the Angevin Empire, and also held power over Scotland for a time and the Duchy of Brittany."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Blitzscaling (צמיחת ברק)",
+  "Loss leader (מוצר מושך הפסד)",
+  "Eat your own dog food (לאכול את אוכל הכלבים של עצמך)",
   "Moral hazard (סיכון מוסרי)",
   "Whisper number (מספר לחש)",
   "Buy the rumor, sell the news (לקנות על השמועה, למכור עם החדשות)",
@@ -230,10 +217,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Jump the shark (לקפוץ מעל הכריש)",
   "Hurdle rate (שיעור תשואה נדרש)",
   "Land and expand (לנחות ולהתרחב)",
-  "Throwing good money after bad (להשקיע כסף טוב אחרי כסף רע)",
-  "Bellwether (מדד מקדים)",
-  "Sticker shock (תדהמת מחיר)",
-  "Cash cow (פרת מזומנים)"
+  "Throwing good money after bad (להשקיע כסף טוב אחרי כסף רע)"
  ]
 }
 </input>
