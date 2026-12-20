@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-20T08:13:49+00:00",
-     "summary": "College football | Latest News & Updates AP News"
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2026-12-20T08:39:05+00:00",
+     "summary": "Gadi Eisenkot AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Italians expected to spend €500 million less on Christmas gifts as prices rise, officials say - AP News",
+     "published": "2026-12-20T08:36:00+00:00",
+     "summary": "Italians expected to spend €500 million less on Christmas gifts as prices rise, officials say AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Texas - AP News",
+     "published": "2026-12-20T08:17:52+00:00",
+     "summary": "Texas AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories - AP News",
+     "published": "2026-12-20T08:00:00+00:00",
+     "summary": "Miami, Texas, Iowa, BYU advance to CFP quarterfinals after first-round victories AP News"
+    },
+    {
+     "ref": "ap_world#4",
      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump - AP News",
      "published": "2026-12-20T06:47:00+00:00",
      "summary": "Congress approves sweeping overhaul of college sports, sending it to Trump AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#5",
+     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - AP News",
+     "published": "2026-12-20T06:43:00+00:00",
+     "summary": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea AP News"
+    },
+    {
+     "ref": "ap_world#6",
      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea - AP News",
      "published": "2026-12-20T06:41:00+00:00",
      "summary": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#7",
+     "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears - AP News",
+     "published": "2026-12-20T06:32:00+00:00",
+     "summary": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears AP News"
+    },
+    {
+     "ref": "ap_world#8",
      "title": "Violent attacks on Ebola centers deepen fear as WHO chief warns of insecurity in DR Congo - AP News",
      "published": "2026-12-20T06:28:00+00:00",
      "summary": "Violent attacks on Ebola centers deepen fear as WHO chief warns of insecurity in DR Congo AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#9",
      "title": "Inside the Miami comebacks: How the Hurricanes pulled off a CFP win over Texas Tech - AP News",
      "published": "2026-12-20T06:26:00+00:00",
      "summary": "Inside the Miami comebacks: How the Hurricanes pulled off a CFP win over Texas Tech AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#10",
      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News",
      "published": "2026-12-20T06:16:00+00:00",
      "summary": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#11",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-20T06:12:10+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office - AP News",
      "published": "2026-12-20T06:09:00+00:00",
      "summary": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#13",
      "title": "A long, strange week for Texas Tech QB Thomas Castellanos ends with loss to Miami in CFP game - AP News",
      "published": "2026-12-20T06:05:00+00:00",
      "summary": "A long, strange week for Texas Tech QB Thomas Castellanos ends with loss to Miami in CFP game AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#14",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-20T06:01:12+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#15",
      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom - AP News",
      "published": "2026-12-20T06:00:00+00:00",
      "summary": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#16",
      "title": "San Diego State makes second-half run, holds off No. 24 BYU 70-69 - AP News",
      "published": "2026-12-20T05:50:00+00:00",
      "summary": "San Diego State makes second-half run, holds off No. 24 BYU 70-69 AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#17",
      "title": "New Christmas market in Nairobi, Kenya aims to provide new festive experiences - AP News",
      "published": "2026-12-20T05:48:00+00:00",
      "summary": "New Christmas market in Nairobi, Kenya aims to provide new festive experiences AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#18",
      "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents - AP News",
      "published": "2026-12-20T05:11:00+00:00",
      "summary": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#19",
      "title": "Russian attacks make civilian evacuations increasingly difficult in Ukraine’s embattled Donetsk region - AP News",
      "published": "2026-12-20T05:08:00+00:00",
      "summary": "Russian attacks make civilian evacuations increasingly difficult in Ukraine’s embattled Donetsk region AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#20",
      "title": "College sports - AP News",
      "published": "2026-12-20T05:07:19+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears - AP News",
-     "published": "2026-12-20T05:06:00+00:00",
-     "summary": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#21",
      "title": "Deportes - AP News",
      "published": "2026-12-20T05:02:37+00:00",
      "summary": "Deportes AP News"
     },
     {
-     "ref": "ap_world#16",
-     "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
-     "published": "2026-12-20T04:42:04+00:00",
-     "summary": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll AP News"
+     "ref": "ap_world#22",
+     "title": "Ruben Prey's career night propels No. 14 St. John's to 72-61 win over DePaul in Big East opener - AP News",
+     "published": "2026-12-20T05:00:00+00:00",
+     "summary": "Ruben Prey's career night propels No. 14 St. John's to 72-61 win over DePaul in Big East opener AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#23",
      "title": "Mason Falslev scores 21, Will Hornseth adds 17; Utah State beats Tulsa at Texas Legends Classic - AP News",
      "published": "2026-12-20T04:36:00+00:00",
      "summary": "Mason Falslev scores 21, Will Hornseth adds 17; Utah State beats Tulsa at Texas Legends Classic AP News"
     },
     {
-     "ref": "ap_world#18",
-     "title": "The last Saturday before Christmas means it's time for millions of people to go shopping, find deals - AP News",
-     "published": "2026-12-20T04:18:00+00:00",
-     "summary": "The last Saturday before Christmas means it's time for millions of people to go shopping, find deals AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina - AP News",
-     "published": "2026-12-20T04:13:00+00:00",
-     "summary": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-20T04:07:35+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific - AP News",
-     "published": "2026-12-20T04:04:00+00:00",
-     "summary": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "No. 1 South Carolina stays unbeaten with 80-65 win over No. 10 UCLA in national title game rematch - AP News",
-     "published": "2026-12-20T03:59:00+00:00",
-     "summary": "No. 1 South Carolina stays unbeaten with 80-65 win over No. 10 UCLA in national title game rematch AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Runners in Sarajevo take part in annual Advent Run 5K ahead of Christmas - AP News",
-     "published": "2026-12-20T03:46:00+00:00",
-     "summary": "Runners in Sarajevo take part in annual Advent Run 5K ahead of Christmas AP News"
-    },
-    {
      "ref": "ap_world#24",
-     "title": "Holloway’s freak deflection helps the Blues to a 5-2 win over Washington - AP News",
-     "published": "2026-12-20T03:33:00+00:00",
-     "summary": "Holloway’s freak deflection helps the Blues to a 5-2 win over Washington AP News"
+     "title": "Women’s college basketball - AP News",
+     "published": "2026-12-20T04:25:11+00:00",
+     "summary": "Women’s college basketball AP News"
     }
    ]
   },
@@ -276,15 +276,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#17",
-     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-     "published": "2026-12-19T00:16:22+00:00",
-     "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
+     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+     "published": "2026-12-19T01:13:58+00:00",
+     "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
     },
     {
      "ref": "bbc_world#18",
-     "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-     "published": "2026-12-18T23:01:59+00:00",
-     "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped."
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "published": "2026-12-19T00:16:22+00:00",
+     "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024."
     },
     {
      "ref": "bbc_world#19",
@@ -408,15 +408,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Jordan executes three men over deadly church attack - Reuters",
-     "published": "2026-12-20T07:15:04+00:00",
-     "summary": "Jordan executes three men over deadly church attack Reuters"
+     "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
+     "published": "2026-12-20T08:14:52+00:00",
+     "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
-     "published": "2026-12-20T07:00:36+00:00",
-     "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters"
+     "title": "Jordan executes three men over deadly church attack - Reuters",
+     "published": "2026-12-20T07:15:04+00:00",
+     "summary": "Jordan executes three men over deadly church attack Reuters"
     },
     {
      "ref": "reuters_world#2",

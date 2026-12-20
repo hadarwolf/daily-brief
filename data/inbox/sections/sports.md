@@ -34,20 +34,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
   "matches": {
    "yesterday": [
     {
-     "competition": "Premier League",
+     "competition": "Championship",
      "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Brentford",
-     "away": "Newcastle",
+     "home": "Watford",
+     "away": "Bolton",
      "status": "FINISHED",
-     "score": "1-4"
+     "score": "3-2"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Millwall",
-     "away": "Charlton",
+     "home": "Birmingham",
+     "away": "West Ham",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "0-2"
     },
     {
      "competition": "Championship",
@@ -66,20 +66,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-4"
     },
     {
-     "competition": "Championship",
+     "competition": "Premier League",
      "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Birmingham",
-     "away": "West Ham",
+     "home": "Brentford",
+     "away": "Newcastle",
      "status": "FINISHED",
-     "score": "0-2"
+     "score": "1-4"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Watford",
-     "away": "Bolton",
+     "home": "Millwall",
+     "away": "Charlton",
      "status": "FINISHED",
-     "score": "3-2"
+     "score": "1-1"
     },
     {
      "competition": "Primera Division",
@@ -100,18 +100,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-19T14:30:00Z",
-     "home": "Mainz",
-     "away": "1. FC Köln",
+     "home": "Leverkusen",
+     "away": "Frankfurt",
      "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-19T14:30:00Z",
-     "home": "Elversberg",
-     "away": "HSV",
-     "status": "FINISHED",
-     "score": "1-1"
+     "score": "4-1"
     },
     {
      "competition": "Bundesliga",
@@ -124,42 +116,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-19T14:30:00Z",
-     "home": "Leverkusen",
-     "away": "Frankfurt",
+     "home": "Mainz",
+     "away": "1. FC Köln",
      "status": "FINISHED",
-     "score": "4-1"
+     "score": "2-2"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Southampton",
-     "away": "Blackburn",
-     "status": "FINISHED",
-     "score": "3-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Derby County",
-     "away": "Lincoln City",
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "home": "Elversberg",
+     "away": "HSV",
      "status": "FINISHED",
      "score": "1-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Norwich",
-     "away": "Wolverhampton",
-     "status": "FINISHED",
-     "score": "3-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Man City",
-     "away": "Hull City",
-     "status": "FINISHED",
-     "score": "2-1"
     },
     {
      "competition": "Championship",
@@ -200,6 +168,38 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "QPR",
      "status": "FINISHED",
      "score": "2-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "home": "Norwich",
+     "away": "Wolverhampton",
+     "status": "FINISHED",
+     "score": "3-1"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "home": "Man City",
+     "away": "Hull City",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "home": "Derby County",
+     "away": "Lincoln City",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "home": "Southampton",
+     "away": "Blackburn",
+     "status": "FINISHED",
+     "score": "3-2"
     },
     {
      "competition": "Primera Division",
@@ -274,20 +274,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-3"
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-12-19T20:00:00Z",
-     "home": "Barça",
-     "away": "Real Sociedad",
-     "status": "FINISHED",
-     "score": "3-0"
-    },
-    {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-19T20:00:00Z",
      "home": "Utrecht",
      "away": "Heerenveen",
      "status": "FINISHED",
      "score": "0-0"
+    },
+    {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "home": "Barça",
+     "away": "Real Sociedad",
+     "status": "FINISHED",
+     "score": "3-0"
     },
     {
      "competition": "Primeira Liga",
@@ -340,10 +340,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Nottingham",
+     "away": "Everton",
+     "status": "TIMED",
+     "score": null
+    },
+    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Venezia FC",
-     "away": "Monza",
+     "home": "Torino",
+     "away": "Cagliari",
      "status": "TIMED",
      "score": null
     },
@@ -364,18 +372,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Nottingham",
-     "away": "Everton",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Serie A",
      "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Torino",
-     "away": "Cagliari",
+     "home": "Venezia FC",
+     "away": "Monza",
      "status": "TIMED",
      "score": null
     },
@@ -412,18 +412,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-20T16:30:00Z",
-     "home": "Arsenal",
-     "away": "Man United",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Bundesliga",
      "kickoff_utc": "2026-12-20T16:30:00Z",
      "home": "Union Berlin",
      "away": "Hoffenheim",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-20T16:30:00Z",
+     "home": "Arsenal",
+     "away": "Man United",
      "status": "TIMED",
      "score": null
     },
@@ -438,16 +438,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-20T17:30:00Z",
-     "home": "Getafe",
-     "away": "Levante",
+     "home": "Alavés",
+     "away": "Elche",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-20T17:30:00Z",
-     "home": "Alavés",
-     "away": "Elche",
+     "home": "Getafe",
+     "away": "Levante",
      "status": "TIMED",
      "score": null
     },
@@ -1627,7 +1627,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "ref": "gnews_israeli_nba#24",
      "title": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 - KATU",
-     "published": "2026-12-18T03:02:40+00:00",
+     "published": "2026-12-18T03:01:46+00:00",
      "summary": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 KATU"
     }
    ]

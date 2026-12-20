@@ -130,25 +130,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "published": "2026-12-20T02:44:21+00:00",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 316 # Comments: 132"
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 342 # Comments: 138"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Claudnt: A chatbot that refuses every request",
      "published": "2026-12-20T02:16:33+00:00",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 264 # Comments: 53"
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 276 # Comments: 53"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "published": "2026-12-20T00:59:15+00:00",
-     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 227 # Comments: 183"
+     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 241 # Comments: 197"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Don't pay Claude API rates",
      "published": "2026-12-19T22:47:07+00:00",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 714 # Comments: 330"
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 732 # Comments: 335"
     },
     {
      "ref": "hn_frontpage#4",
@@ -166,49 +166,49 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#6",
      "title": "Brilliant computer chip Diné weaving",
      "published": "2026-12-19T17:58:06+00:00",
-     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 163 # Comments: 19"
+     "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 164 # Comments: 19"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
      "published": "2026-12-19T16:14:51+00:00",
-     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1864 # Comments: 442"
+     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1877 # Comments: 444"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "1Password to stop using Linux devices after fake job interview led to breach",
      "published": "2026-12-19T15:15:45+00:00",
-     "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 349 # Comments: 313"
+     "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 352 # Comments: 315"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "What code looks like when you're blind",
      "published": "2026-12-19T14:10:05+00:00",
-     "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 335 # Comments: 40"
+     "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 342 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
      "published": "2026-12-19T14:06:24+00:00",
-     "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2346 # Comments: 797"
+     "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2372 # Comments: 802"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
      "published": "2026-12-19T03:48:35+00:00",
-     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 309 # Comments: 153"
+     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 318 # Comments: 154"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "City Wikis could make the internet kinda fun again",
      "published": "2026-12-18T18:47:10+00:00",
-     "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 259 # Comments: 84"
+     "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 265 # Comments: 85"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Notes from atop the A.I. summit",
      "published": "2026-12-18T13:52:39+00:00",
-     "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 260 # Comments: 151"
+     "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 268 # Comments: 155"
     }
    ]
   },

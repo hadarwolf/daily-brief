@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "prepared_at": "2026-12-20T08:16:33+00:00",
+ "prepared_at": "2026-12-20T08:43:28+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -70,11 +70,11 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46589.1602,
+   "last": 46543.5781,
    "prev_close": 47046.8398,
-   "change_pct": -0.97,
+   "change_pct": -1.07,
    "as_of": "2026-12-20"
   }
  },
- "essays_fetched": 7
+ "essays_fetched": 6
 }
