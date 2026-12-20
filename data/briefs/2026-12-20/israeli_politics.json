@@ -1,0 +1,252 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-20",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-20T03:47:32+00:00",
+  "stories": [
+    {
+      "id": "haredi-draft-exemption-vote",
+      "kind": "news",
+      "en": {
+        "headline": "Government votes today on Haredi draft-exemption framework as Treasury warns of \"double loss\"",
+        "scroll": "Israel's cabinet votes today on a plan to launch a Haredi draft-exemption law and freeze draft-evader arrests, as Treasury budget officials warn it will hurt security and the economy.",
+        "coffee": "Gadi Eisenkot's government votes today on a decision launching two moves agreed with United Torah Judaism (UTJ): drafting a permanent law exempting yeshiva students from military service, and freezing enforcement against draft evaders. Under the draft text, an evader could declare why he didn't enlist and commit to regularizing his status, lowering the priority of his arrest. A public-government committee would design the arrangement, and the defense minister would report to the PM on implementation. The coalition deal set a two-week deadline from the government's formation to start this.\n\nThe Finance Ministry's budget division objected sharply, calling it a \"double loss\" that would hurt security and the economy while costing billions without boosting enlistment. UTJ chairman MK Yaakov Asher expects the bill to pass only a first reading now, before the state budget is approved, which he says would give the government long-term stability and reduce UTJ's future leverage. Separately, Shas's Council of Torah Sages finalized its decision not to join, citing concerns including Sabbath violations by ministers, and Netanyahu met UTJ MK Meir Porush amid an internal party rift over joining the coalition.\n\nWhat to watch: whether today's vote passes as drafted, how the first Knesset reading goes, and whether the arrangement survives scrutiny - or ends up, as UTJ itself estimates, only a partial win.",
+        "deep": "## Background\nThe exemption of yeshiva students from military service has been a live issue in Israeli politics for decades. Since the state's founding, the \"Torato Umanuto\" arrangement has in practice exempted thousands of yeshiva students from the draft, but Israel's Supreme Court has repeatedly struck down such arrangements (including the \"Tal Law\" and the draft law that replaced it) for violating the principle of equal burden-sharing. Since the war that followed the October 7, 2023 Hamas attack, the issue has become especially sensitive given the IDF's growing manpower needs and public criticism of low enlistment rates in the Haredi (ultra-Orthodox) community. United Torah Judaism's (UTJ) decision to join Gadi Eisenkot's government was reportedly conditioned on progress on exactly this point.\n\n## The story\nToday (Sunday), Eisenkot's government votes on a decision that would launch two moves: drafting a permanent exemption law, and freezing enforcement policy against draft evaders. Under the draft text, anyone who hasn't enlisted could declare why, and - conditional on committing to regularize his status with the authorities - his arrest would be deprioritized. A public-government committee would be established to design the arrangement, and the defense minister would be required to report to the prime minister on its implementation. The proposal follows a commitment in the coalition agreement with UTJ to get the process moving within two weeks of the government's formation.\n\nThe government's legal counsel has reportedly already approved the decision proposal. It also emerged that even before UTJ joined the government, former Attorney General Avichai Mandelblit served as a secret advisor to the Haredi parties in shaping the framework, and assessed that there was legal feasibility for anchoring the exemption and the value of Torah study in a Basic Law - a step he believed could survive both the government's legal counsel and the Supreme Court.\n\n## The two sides\nThe Finance Ministry's budget division came out hard against the framework, calling it a \"double loss\": harming both security needs and the economy, costing billions, without actually increasing enlistment. UTJ, by contrast, sees the move as delivering on the central promise that brought it into the coalition. Party chairman MK Yaakov Asher expects the bill to pass only a first reading at this stage, before the state budget - likely a two-year budget - is approved, which he says would give the government long-term stability while reducing UTJ's future leverage.\n\n## The other side of the Haredi map\nWhile UTJ moves toward the government, Shas's Council of Torah Sages finalized its decision not to join Eisenkot's coalition, citing concern over steps and statements by ministers, including Sabbath violations. Within UTJ itself there's a rift: MKs Meir Porush and Eliyakim Shtark voted against forming the government, against the rest of their faction, and Netanyahu - now opposition leader - met with Porush amid the dispute. Associates of the government reportedly conveyed to Porush and Shtark that refusing to join could jeopardize the government meeting commitments already made to the party.\n\n## Second-order effects\nIf the law passes only a first reading for now, UTJ remains dependent on continued cooperation with the government until legislation is completed - a mutual leverage point: the government needs UTJ's votes to survive, but UTJ also needs a tangible achievement to justify to its voters joining a government that isn't a clear right-wing one. Within UTJ itself, reportedly, the assessment is that even \"complete failure\" wouldn't cause the party significant electoral damage - an assessment that reduces internal pressure for a far-reaching compromise and could extend the negotiations.\n\n## What to watch\nWhether today's cabinet vote passes as drafted or with changes following the criticism; how the legal counsel and the Supreme Court respond to the arrangement, especially if it's anchored in a Basic Law as Mandelblit assessed; the pace of the bill's progress in the Knesset against the state budget timeline; and whether the de facto freeze on evader arrests draws further criticism from security officials or the wider public."
+      },
+      "he": {
+        "headline": "הממשלה מצביעה היום על מתווה הפטור מגיוס לחרדים, אגף התקציבים מתריע מפני עלות כפולה",
+        "scroll": "הממשלה מצביעה היום על הצעת החלטה שתתניע חוק פטור מגיוס לחרדים ותקפיא מעצרי עריקים, בעוד אגף התקציבים מזהיר מפגיעה בביטחון ובכלכלה.",
+        "coffee": "ממשלתו של גדי איזנקוט תצביע היום על הצעת החלטה שתתניע שני מהלכים שסוכמו בהסכם הקואליציוני עם יהדות התורה: גיבוש חוק קבע לפטור מגיוס לישיבות, והקפאת מדיניות מעצרי עריקים ומשתמטים. לפי טיוטת ההחלטה, כל משתמט יוכל להצהיר מדוע לא התגייס ולהתחייב להסדיר את מעמדו - ובכך יתועדף מעצרו נמוך. תוקם ועדה ציבורית-ממשלתית שתגבש את ההסדר, ושר הביטחון יידרש לדווח לראש הממשלה על יישומו. ההסכם הקואליציוני קבע לוח זמנים של שבועיים מיום כינון הממשלה להנעת המהלך.\n\nאגף התקציבים באוצר יצא בחוות דעת חריפה נגד המתווה, בטענה שהוא \"הפסד כפול\" שיפגע הן בצורכי הביטחון והן בכלכלה ויעלה מיליארדים מבלי להביא לגיוס בפועל. יו\"ר יהדות התורה ח\"כ יעקב אשר צופה כי החוק יעבור בשלב זה רק בקריאה ראשונה, לפני אישור תקציב המדינה הדו-שנתי - צעד שלדבריו יקנה לממשלה יציבות ארוכת טווח ויצמצם את מינוף יהדות התורה בהמשך הדרך. במקביל, מועצת חכמי התורה של ש\"ס אשררה סופית שהמפלגה לא תצטרף לממשלה, בין היתר על רקע חילולי שבת וצעדים נוספים של שרים, ונתניהו נפגש עם ח\"כ מאיר פרוש מיהדות התורה על רקע קרע פנימי במפלגה סביב ההצטרפות לקואליציה.\n\nמה לעקוב אחריו: האם ההצבעה הקבינטית היום עוברת כלשונה, איך תתקדם הקריאה הראשונה בכנסת, ואם ההסדר ישרוד את הביקורת המשפטית והציבורית - או יתגלגל, כפי שמעריכים ביהדות התורה עצמה, להישג חלקי בלבד.",
+        "deep": "## רקע\nסוגיית הפטור משירות צבאי לתלמידי ישיבות מלווה את הפוליטיקה הישראלית כבר עשרות שנים. מאז הקמת המדינה פעל הסדר \"תורתו אומנותו\" שפטר בפועל אלפי תלמידי ישיבה משירות, אך בג\"ץ פסל שוב ושוב הסדרים דומים (ובהם \"חוק טל\" וחוק הגיוס שהחליף אותו) בטענה שהם פוגעים בעקרון השוויון בנטל. מאז פרוץ המלחמה שלאחר 7 באוקטובר 2023 הפכה הסוגיה לרגישה במיוחד נוכח הצורך הגובר בכוח אדם בצה\"ל והביקורת הציבורית על שיעורי הגיוס הנמוכים בציבור החרדי. הצטרפות יהדות התורה לממשלתו של גדי איזנקוט הותנתה, לפי הדיווחים, בהתקדמות בדיוק בנקודה הזו.\n\n## הסיפור\nהיום (ראשון) מצביעה ממשלת איזנקוט על הצעת החלטה שתתניע שני מהלכים: גיבוש חוק קבע לפטור מגיוס, והקפאת מדיניות האכיפה נגד עריקים ומשתמטים. לפי הטיוטה, כל מי שלא התגייס יוכל להצהיר מדוע, ובכפוף להתחייבות להסדיר את מעמדו מול הרשויות - מעצרו יתועדף נמוך. תוקם ועדה ציבורית-ממשלתית לגיבוש ההסדר, ושר הביטחון יחויב לדווח לראש הממשלה על יישומו. פרסום ההצעה בא בעקבות התחייבות בהסכם הקואליציוני עם יהדות התורה להתניע את המהלך תוך שבועיים מכינון הממשלה.\n\nהייעוץ המשפטי לממשלה, כך דווח, כבר אישר את הצעת ההחלטה. עם זאת, נחשף כי עוד לפני הצטרפות יהדות התורה לממשלה, שימש היועץ המשפטי לשעבר אביחי מנדלבליט יועץ חשאי למפלגות החרדיות בגיבוש המתווה, והעריך כי יש היתכנות משפטית לעיגון הפטור וערך לימוד התורה בחוק יסוד - צעד שלהערכתו עשוי לשרוד גם את הייעוץ המשפטי לממשלה וגם את בג\"ץ.\n\n## הצדדים\nאגף התקציבים באוצר יצא נגד המתווה בחריפות, וטען כי מדובר ב\"הפסד כפול\": פגיעה הן בצורכי הביטחון והן בכלכלה, עלות של מיליארדים - וללא תוצאה בפועל בשיעורי הגיוס. מנגד, יהדות התורה רואה במהלך מימוש הבטחה מרכזית שלשמה הצטרפה לקואליציה. יו\"ר המפלגה ח\"כ יעקב אשר מעריך כי בשלב זה החוק יעבור רק בקריאה ראשונה, לפני אישור תקציב המדינה - ככל הנראה תקציב דו-שנתי שיקנה לממשלה יציבות ממושכת ויצמצם את כוח המיקוח העתידי של המפלגה.\n\n## מה קורה בצד השני של המפה החרדית\nבעוד יהדות התורה מתקדמת לכיוון הממשלה, מועצת חכמי התורה של ש\"ס אשררה סופית שהמפלגה לא תצטרף לממשלת איזנקוט, והביעה דאגה מצעדים ואמירות של שרים בממשלה, ובהם חילולי שבת. בתוך יהדות התורה עצמה קיים קרע: ח\"כים מאיר פרוש ואליקים שטארק הצביעו נגד הקמת הממשלה בניגוד לשאר סיעתם, ונתניהו - כעת יו\"ר האופוזיציה - נפגש עם פרוש על רקע המחלוקת. בצד הממשלתי הועברו לשניים מסרים לפיהם סירוב להצטרף עלול לסכן עמידה בהתחייבויות שניתנו למפלגה.\n\n## אפקטים מסדר שני\nאם החוק אכן יעבור בשלב ראשוני בלבד, יהדות התורה תיוותר תלויה בהמשך שיתוף הפעולה עם הממשלה עד להשלמת החקיקה - נקודת מינוף הדדית: הממשלה זקוקה לקולות יהדות התורה כדי לשרוד, אך גם יהדות התורה זקוקה להישג מוחשי כדי להצדיק בפני ציבור הבוחרים שלה הצטרפות לממשלה שאינה ממשלת ימין מובהקת. בתוך יהדות התורה עצמה מעריכים, לפי הדיווחים, שגם \"כישלון מוחלט\" לא יסב למפלגה נזק אלקטורלי משמעותי - הערכה שמפחיתה את הלחץ הפנימי להשיג פשרה מרחיקת לכת, ועשויה להאריך את המו\"מ.\n\n## מה לעקוב אחריו\nהאם ההצבעה הקבינטית עוברת היום כלשונה או עם שינויים בעקבות הביקורת; תגובת הייעוץ המשפטי לממשלה ובג\"ץ להסדר, במיוחד אם ייעוגן בחוק יסוד כפי שהעריך מנדלבליט; קצב ההתקדמות של החוק בכנסת מול לוח הזמנים של תקציב המדינה; והאם ההקפאה בפועל של מעצרי עריקים תעורר ביקורת נוספת מצד גורמי ביטחון או הציבור הרחב."
+      },
+      "tags": [
+        "haredim",
+        "draft-law",
+        "coalition",
+        "knesset"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "בצל מחלוקות על הנוסח, הממשלה אמורה להצביע היום על מתווה הפטור מגיוס",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article/.premium/000001a2-8f5e-d92c-a9e3-dfdfc35d0000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "אגף התקציבים באוצר נגד מתווה הפטור מגיוס: \"יפגע בצורכי הביטחון ובכלכלה\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tYU50aHN1bHJzQWJONHljTUxyMURaZ2VxUzVSRUdUN0t0UXVOYi1CcFFVYjVrSTZrYlJjVFpKR0Q5ZUJ5YURXakNXdzNPcVIzWEIwanJ0ZW9uMDFkTDBvSTRKZVpQRzdE?oc=5"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ההתחייבות לחרדים יוצאת לדרך: ההצעה לקידום חוק הפטור מגיוס תעלה היום בממשלה",
+          "url": "https://www.walla.co.il/news/politics/383966731"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ההימור של יהדות התורה: גם ב\"כישלון מוחלט\" - לא מפסידים",
+          "url": "https://www.walla.co.il/news/politics/383966621"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הקפאת מעצרי עריקים והתנעת חוק הפטור מגיוס: ההחלטה שתובא ביום ראשון לממשלה",
+          "url": "https://www.walla.co.il/news/politics/383966541"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "על רקע הקרע ביהדות התורה: נתניהו נפגש עם מאיר פרוש",
+          "url": "https://www.walla.co.il/news/politics/383966533"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "יועץ הסתרים של החרדים: המעורבות של מנדלבליט בגיבוש חוק הגיוס",
+          "url": "https://www.walla.co.il/news/politics/383966390"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "יעקב אשר בטוח: חוק הגיוס יעבור בקריאה ראשונה בלבד לפני התקציב",
+          "url": "https://www.walla.co.il/news/politics/383966378"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מועצת חכמי התורה החליטה סופית: ש\"ס לא תצטרף לממשלת איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383966377"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
+          "url": "https://www.ynet.co.il/news/article/rj1tasvbqe"
+        }
+      ]
+    },
+    {
+      "id": "right-wing-protests-violence",
+      "kind": "news",
+      "en": {
+        "headline": "Night of violence on the Ayalon: tens of thousands protest against Eisenkot government, 45 arrested, 43 police injured",
+        "scroll": "A pro-Netanyahu protest against Eisenkot's government turned violent on the Ayalon highway and besieged Knesset Speaker Kahana; 45 arrested, 43 police hurt, Netanyahu vows to protest until the government falls.",
+        "coffee": "A mass pro-Netanyahu protest against Gadi Eisenkot's government turned violent overnight Saturday. Protesters who broke through police barricades at Tel Aviv's Kaplan junction blocked the Ayalon highway for about six hours, threw stones and fireworks at police, set fire to a police car and trees, and climbed onto train tracks, halting rail service over safety fears. Police dispersed the crowd with water cannon and stun grenades; 45 were arrested, 43 officers injured, and a ynet photographer was hospitalized after being hit by a stone. Separately, protesters surrounded a house in Bnei Deklaim where Knesset Speaker Matan Kahana was a guest for three to four hours and blocked his car for two more, until police units extracted him; a rifle bullet was found near Internal Security Minister Yair Golan's home.\n\nNetanyahu, speaking at Kaplan, vowed to keep protesting \"until we bring down this government of fraud, lies, deceit and breach of trust,\" and called Golan a \"fascist.\" Golan said Netanyahu is \"stoking hatred, violence and chaos.\" Eisenkot called the siege of Kahana's house \"a very grave event we must not come to terms with,\" having warned earlier against a \"violent hunting campaign\" against Arab citizens - who were attacked in recent nights, prompting a Tel Aviv Saturday bus line's suspension and two teens' detention in Herzliya. A Maariv poll found the public split: a majority backs the October 7 inquiry, but also the right-wing protest and its road blockages.\n\nWhat to watch: whether police tighten security at future protests, how the Netanyahu-Golan clash develops, and whether violence against Arab citizens continues.",
+        "deep": "## Background\nTel Aviv's Kaplan junction is well known for mass protests - since 2023 it has regularly hosted large demonstrations tied to political and security crises. This time the roles are reversed: instead of a protest against Netanyahu's government, this is a protest by Netanyahu supporters and the right against the government of Gadi Eisenkot, a former IDF chief of staff who now serves as prime minister while Netanyahu serves as opposition leader. The tension comes against the backdrop of a series of moves by the new government - including establishing a state commission of inquiry into the October 7 events and repealing legislation from the Netanyahu era - alongside the ongoing dispute over Haredi conscription and other security and identity issues.\n\n## The story\nThe night between Saturday and Sunday descended into what was described as \"chaos\": tens of thousands of protesters at Kaplan broke through police barricades, blocked the Ayalon highway for about six hours, and threw stones, metal rods and fireworks at police. A police car and trees were set on fire, and protesters climbed onto train tracks - forcing rail operators to halt service in Tel Aviv over fears for passengers after riders pressed emergency buttons. Police dispersed the crowd with water cannon and stun grenades; Magen David Adom treated 34 injured, police reported 45 arrests and 43 injured officers, and a ynet photojournalist was hospitalized after being hit in the head by a stone, bleeding and unable to open his eyes.\n\nOutside Tel Aviv, Knesset Speaker Matan Kahana found himself besieged at the home of his wife's relatives in the settlement of Bnei Deklaim (a community built by evacuees of the 2005 Gaza disengagement), where he was a Shabbat guest. Before the siege, when he entered the local synagogue, worshippers stood up and left in protest of his presence. After Shabbat ended, large numbers of protesters gathered around the house for three to four hours, and after special police units extracted him, his car was stuck in the crowd for another two hours. Kahana said: \"It's regrettable that even now we're witnessing phenomena of boycott and exclusion.\" Separately, around twenty protesters demonstrated outside Internal Security Minister Yair Golan's home in Rosh HaAyin and tried to block his car; his security detail found a rifle bullet near the house, an incident being examined as a possible threat against the minister.\n\n## Who said what\nNetanyahu, speaking at the Kaplan protest, declared: \"We will keep protesting until we bring down this government of fraud, lies, deceit and breach of trust,\" and called Golan a \"fascist.\" Golan responded that he was \"backing Matan Kahana and giving full support to the special police units working to ensure his safety and security,\" adding that \"Netanyahu is stoking hatred, violence and chaos.\" Eisenkot called the siege of Kahana's house \"a very grave event that we must not come to terms with,\" and had already warned on X before Shabbat: \"Israel's government will not stand idle in the face of a violent hunting campaign against Israel's Arab citizens. The right to protest doesn't grant the right to attack and terrorize citizens.\" Ben Gvir, for his part, said in an interview that he does \"not justify those who shout 'death to Arabs.'\" Joint List chairman MK Yousef Jabarin accused Netanyahu of incitement and said he himself has been receiving threats in the street.\n\n## Impact on Arab citizens\nAlongside the unrest around the government, there were reports of attacks on Arab drivers: in Herzliya, teenagers pepper-sprayed and cursed at a bus driver, and two 15- and 16-year-olds were detained; in Tel Aviv, the \"Naim BaSofash\" Saturday bus service was suspended after Arab drivers were spat at and had stones thrown at them, with deputy mayor Meital Lehavi saying \"this doesn't happen in a vacuum\" and \"it starts with the discourse of elected officials.\" A Maariv poll by the Lazar Research institute found the public split in a way that upends the traditional right-left divide: a majority supports the state commission of inquiry into the October 7 massacre, but a majority also supports the right-wing protest against Eisenkot's government and its road blockages.\n\n## Second-order effects\nThe escalation puts Eisenkot's government in a double bind: it must demonstrate it can maintain public order and protect officials and police, while any enforcement action against protesters risks being seen as suppressing legitimate protest - the very argument once made by supporters of the same tactics when they targeted Netanyahu's government. If attacks on Arab citizens continue, they risk disrupting daily life further (as already happened with the suspended bus line) and fueling calls for stronger enforcement or even new incitement legislation. Meanwhile, the sharp exchanges between Netanyahu and Golan signal that the political confrontation between government and opposition has moved from parliament to the street, in a way that could deepen polarization and shape how future protests unfold.\n\n## What to watch\nWhether police change security procedures for upcoming protests; whether legal action is taken against protesters who used violence or against whoever may have threatened a minister; how the government responds on protecting Arab citizens targeted by attacks; and whether the mutual accusations between Netanyahu and Golan translate into further political or legal steps."
+      },
+      "he": {
+        "headline": "ליל אלימות באיילון: עשרות אלפים הפגינו נגד ממשלת איזנקוט, 45 נעצרו ו-43 שוטרים נפצעו",
+        "scroll": "מחאת תומכי נתניהו נגד ממשלת איזנקוט הידרדרה לאלימות באיילון ולמצור על יו\"ר הכנסת כהנא; 45 נעצרו, 43 שוטרים נפצעו, ונתניהו הבטיח להמשיך עד הפלת הממשלה.",
+        "coffee": "מחאה המונית של תומכי הימין ונתניהו נגד ממשלת גדי איזנקוט הידרדרה אמש (שבת) לאלימות קשה. מפגינים שפרצו מחסומי משטרה בצומת קפלן חסמו את נתיבי איילון כשש שעות, השליכו אבנים וזיקוקים לעבר שוטרים, הציתו ניידת ועצים, וירדו למסילות עד שהרכבת הושבתה מחשש לחיי אדם. המשטרה פיזרה את הקהל במכת\"זית וברימוני הלם; 45 נעצרו, 43 שוטרים נפצעו, וגם צלם ynet נפגע מאבן ופונה לבית חולים. במקביל, מפגינים כיתרו כשלוש-ארבע שעות בית בבני דקלים שבו התארח יו\"ר הכנסת מתן כהנא, ועצרו את רכבו כשעתיים עד שיס\"מ חילץ אותו; ליד ביתו של השר לביטחון פנים יאיר גולן נמצא כדור רובה.\n\nנתניהו, שנאם בקפלן, הבטיח להמשיך \"עד שנפיל את ממשלת ההונאה השקר המרמה והפרת האמונים\" וכינה את גולן \"פשיסט\". גולן השיב כי נתניהו \"מלבה את השנאה, האלימות והכאוס\". איזנקוט כינה את המצור על כהנא \"אירוע חמור מאוד שאסור להשלים איתו\", והזהיר קודם לכן מ\"מסע ציד אלים\" נגד אזרחים ערבים - שבהם הותקפו נהגים, קו הסעות שבת בתל אביב הושבת, ושני נערים נעצרו בהרצליה. סקר מעריב מצא ציבור חצוי: רוב תומך בוועדת החקירה ל-7 באוקטובר, אך רוב תומך גם במחאת הימין ובחסימות הכבישים.\n\nמה לעקוב אחריו: האם המשטרה תגביר אבטחה בהפגנות הבאות, איך תתפתח ההתכתשות בין נתניהו לגולן, והאם האלימות כלפי אזרחים ערבים תימשך.",
+        "deep": "## רקע\nתל אביב מכירה היטב מחאות המוניות בצומת קפלן - מאז 2023 התקיימו שם באופן סדיר הפגנות עתירות משתתפים סביב משברים פוליטיים וביטחוניים. הפעם הגלגל התהפך: לא עוד מחאה נגד ממשלת נתניהו, אלא מחאה של תומכי נתניהו והימין נגד ממשלתו של גדי איזנקוט, רב-אלוף (מיל') ולשעבר רמטכ\"ל, שכעת עומד בראש הממשלה בעוד נתניהו משמש יו\"ר האופוזיציה. המתיחות מגיעה על רקע סדרת מהלכים של הממשלה החדשה - ובהם הקמת ועדת חקירה ממלכתית לאירועי 7 באוקטובר וביטול חקיקה מתקופת נתניהו - לצד המשך המחלוקת סביב גיוס חרדים וסוגיות ביטחון וזהות נוספות.\n\n## הסיפור\nהלילה שבין שבת לראשון הידרדר למה שתואר כ\"כאוס\": רבבות מפגינים בקפלן פרצו מחסומי משטרה, חסמו את נתיבי איילון במשך כשש שעות, והשליכו אבנים, ברזלים וזיקוקים לעבר שוטרים. ניידת משטרה ועצים הוצתו, ומפגינים ירדו למסילות הרכבת - מה שאילץ את הרכבת להשבית את התנועה בתל אביב מחשש לפגיעה בנוסעים לאחר שנוסעים לחצו על לחצני חירום. המשטרה פיזרה את הקהל במכת\"זית וברימוני הלם; מד\"א פינה 34 פצועים, המשטרה דיווחה על 45 עצורים ו-43 שוטרים פצועים, וצלם עיתונות של ynet נפגע מאבן בראשו ופונה לבית החולים כשהוא מדמם ומתקשה לפתוח את עיניו.\n\nמחוץ לתל אביב, יו\"ר הכנסת מתן כהנא מצא עצמו נצור בבית קרובי משפחת רעייתו ביישוב בני דקלים (יישוב שהוקם על ידי מפוני ההתנתקות), שם התארח לשבת. לפני המצור, כאשר נכנס לבית הכנסת, מתפללים קמו ועזבו במחאה על נוכחותו. לאחר צאת השבת, מפגינים רבים התאספו סביב הבית במשך כשלוש עד ארבע שעות, ולאחר שיחידות יס\"מ חילצו אותו - התעכב רכבו בתוך ההמון כשעתיים נוספות. כהנא עצמו הגיב: \"מצער שגם בעת הזו אנו עדים לתופעות של חרם והדרה\". במקביל, כעשרים מפגינים הפגינו מול ביתו של השר לביטחון הפנים יאיר גולן בראש העין וניסו לחסום את רכבו, ומאבטחיו איתרו כדור רובה סמוך לבית - מקרה שנבדק כחשד לאיום על השר.\n\n## מי אמר מה\nנתניהו, שנאם בהפגנת קפלן, הצהיר: \"נמשיך להפגין עד שנפיל את ממשלת ההונאה השקר המרמה והפרת האמונים\", וכינה את גולן \"פשיסט\". גולן השיב כי הוא \"מחזק את מתן כהנא ומעניק גיבוי מלא לכוחות היס\"מ הפועלים להבטחת שלומו וביטחונו\", והוסיף כי \"נתניהו מלבה את השנאה, האלימות והכאוס\". איזנקוט כינה את המצור על בית כהנא \"אירוע חמור מאוד שאסור לנו להשלים איתו\", ועוד ביום שישי, לקראת השבת, הזהיר ברשת X: \"ממשלת ישראל לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד אזרחי ישראל הערבים. זכות המחאה אינה מקנה את הזכות לתקוף ולהטיל אימה על אזרחים\". בן גביר, לעומת זאת, אמר בריאיון כי הוא \"לא מצדיק את מי שצועק 'מוות לערבים'\". יו\"ר הרשימה המשותפת ח\"כ יוסף ג'בארין האשים את נתניהו בהסתה ואמר שהוא עצמו מקבל איומים ברחובות.\n\n## אפקט על אזרחים ערבים\nלצד ההתפרעויות סביב הממשלה, דווח על תקיפות נהגים ערבים: בהרצליה ריססו נערים גז פלפל וקיללו נהג אוטובוס, ושניים בני 15 ו-16 נעצרו; בתל אביב הושבת קו הסעות השבת \"נעים בסופ\"ש\" לאחר יריקות וזריקת אבנים לעבר נהגים ערבים, וסגנית ראש העיר מיטל להבי אמרה כי \"זה אינו קורה בחלל ריק\" וכי \"זה מתחיל בשיח של נבחרי ציבור\". סקר מעריב שערך מכון לזר מחקרים מצא כי הציבור חצוי באופן שמערער את החלוקה המסורתית ימין-שמאל: רוב תומך בוועדת החקירה הממלכתית לטבח 7 באוקטובר, אך רוב תומך גם במחאת הימין נגד איזנקוט ובחסימות הכבישים.\n\n## אפקטים מסדר שני\nההסלמה מציבה את ממשלת איזנקוט בפני אתגר כפול: מצד אחד, עליה להפגין שליטה בסדר הציבורי ולהגן על נבחרי ציבור ושוטרים; מצד שני, כל צעד אכיפה נגד מפגינים עלול להיתפס כניסיון לדכא מחאה לגיטימית - בדיוק הטיעון שהפכו לסמל תומכי המחאות כשהיו מכוונות נגד ממשלת נתניהו. ההתקפות על אזרחים ערבים, אם יימשכו, מעלות סיכון לפגיעה ישירה בשגרת חיים (כפי שכבר קרה עם השבתת קווי הסעות) ולדרישה גוברת לאכיפה ואף לחקיקה נגד הסתה. בד בבד, ההתבטאויות החריפות של נתניהו וגולן זה כלפי זה מסמנות שהעימות הפוליטי בין הממשלה לאופוזיציה עבר מהזירה הפרלמנטרית לרחוב, באופן שעשוי להעמיק את הקיטוב ולהשפיע על האופן שבו יתנהלו הפגנות עתידיות.\n\n## מה לעקוב אחריו\nהאם המשטרה תשנה את נוהלי האבטחה בהפגנות הקרובות; האם יינקטו צעדים משפטיים נגד מפגינים שהשתמשו באלימות או נגד מי שאיים על שר; כיצד תגיב הממשלה לסוגיית ההגנה על אזרחים ערבים נפגעי תקיפות; והאם ההתבטאויות ההדדיות בין נתניהו לגולן יתורגמו לצעדים פוליטיים או משפטיים נוספים."
+      },
+      "tags": [
+        "protests",
+        "political-violence",
+        "netanyahu",
+        "policing"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "המוני תומכי ימין הפגינו ברחבי הארץ; 45 נעצרו ו־43 שוטרים נפצעו",
+          "url": "https://www.haaretz.co.il/2026-12-20/ty-article/000001a2-902c-de99-a1bb-96fd80950000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "עשרות צרו על יו\"ר הכנסת כהנא, שוטרים חילצו אותו לאחר יותר משלוש שעות",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "המשטרה: 45 נעצרו ו־43 שוטרים נפצעו בהפגנת תומכי נתניהו; איילון נפתח לשני הצדדים",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "מדורות, יידוי אבנים וחסימת כבישים בהפגנת הימין באיילון: 34 פצועים, מהם 9 שוטרים - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kcG1sNFZyYjlvLWQtYVFfTTJpWmk4UmJmbzNocVNxZkpnVDVQcXY2QXNVckZFVDRtVjVaSHdhcHZQOEdheU9DakRsM0thbEJ1MVNYZXRPaDNfRk9TSGhndVdnU0Q?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "לאחר כ-4 שעות שהיה נצור: יו\"ר הכנסת מתן כהנא חולץ מבית קרובי משפחתו בבני דקלים - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVZUblBGalJaaTgwWnd1UW13aEcyaFVVak5YUklMOXVhMzc5ekI3SC1ib1djaGp5UzBYYjlZUU9nRVVydGNmSkp2TkQ1d2hxbUZWLVJNVm8wNEVxcm1zdEtsWFRnblBMNkVmVVFJRXYxa2l4eDg1TVZETW5jLWxpNDh3?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "נתניהו בהפגנה בקפלן: \"נמשיך להפגין עד שנפיל את ממשלת ההונאה השקר המרמה והפרת האמונים\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGtrUE9qb1I3STlrWHd3VWkwTXRBTmY3NXcwQmdkeGpaRGlfRFpsaEZJVFFOd2ZFcEhqSDBfUENPM3hma1pYYjdsYy1ROW5RVUZfdUk3THhmWHRDaG9hVUVGb2puRWplLWxjbm1OaVVmekcyUlprSUhhaGhHZEl6anV3?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "השר לביטחון פנים יאיר גולן: \"מחזק את מתן כהנא ומעניק גיבי מלא לכוחות היס\"מ הפועלים להבטחת שלומו וביטחונו. נתניהו מלבה את השנאה, האלימות והכאוס\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkUyc0VlR09PZldmeTZzaVNrbkNRekN4STZkV0JNVmRJOXM1THV6LVg0dUlWemFJTzktM25wZ2ZiR09GRU5leDc3RmdxYjFFck9kVjkxak9ZZzJVR0ZSZGdJV2I4X3ZrWnB2SHl3NDVsYXhodTZEZlVVTFdFeGkybWFR?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "רה\"מ איזנקוט על המצור על הבית בו שוהה יו\"ר הכנסת: \"אירוע חמור מאוד שאסור לנו להשלים איתו\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVVtZHI5b1B4T0NxMWdDU2JfR0ZBX1lSUlA2U3c0Mm45M1dtcmZsLVdFVkRfNG4yV3dyc1JhaldqeHpoSmJGbWJQeDJrak81OVNyMjRsb3NqWkY5UDgwVjRPQktlX2Fqc1cyR3NBZTdqTFRWY2lJUDRRZFQ5TGZScGVB?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "לאחר קרוב ל-4 שעות: יו\"ר הכנסת כהנא חולץ מבית הורי רעייתו בבני דקלים - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBITjFIWjJfYm5TSE8tN2E2ZmNfNnNNOUJ4bURJc3ptR1VWR0xQUGhmbTFQZXJPRHJGeFR4WmdrRWstSVVQSFh4UjYxaDdOWUs0am9jUVFHVVpuTlp3WmN3M1N5SlVQS0k?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "עשרות מפגינים התאספו מול בית בו התארח יו\"ר הכנסת ביישוב בני דקלים - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGNoekppNGZ2NnUtaC1tZkFwWjdqNi1tZEVGX1dhZGE1TmhWVTN5U3F2OEpNVVpFNG8zVHB0T1RYcF8wQm54WmM4bzdLbnA3Zm1nZExIaGVnckFETVpGTmNhM2h2dmppOWcyQjhIc0FxT0pmN2JSUVpDdHNFYWo4ZUtR?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "בן גביר בריאיון: \"לא מצדיק את מי שצועק 'מוות לערבים', זה לא בסדר\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWhhOTlBaWtxMGY3eDhQSlhrM1N6a29QSWxaN0hyUERZeDNEcG1KR3NOak50bGhpQnZFanR3WVNjU0Q2a0pPTDRuTk1XaGd3bVR0cWlidTNYR2JOX0pCMTdib19QZ2pQcWkyQXNNUzUwQTA1TnZSbWQyVDlFVmZvcHJn?oc=5"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לאחר כארבע שעות: מתן כהנא חולץ מבני דקלים לאחר שמפגינים חסמו את דרכו והלמו ברכבו | תיעוד",
+          "url": "https://www.walla.co.il/news/politics/383966733"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט מזהיר: \"הניסיונות להבעיר את רחובות ישראל עלולים לגבות מחיר דמים\"",
+          "url": "https://www.walla.co.il/news/politics/383966649"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הציבור מבולבל? הסקר שמערער את החלוקה המסורתית בין ימין לשמאל",
+          "url": "https://www.walla.co.il/news/politics/383966590"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ג'בארין מאשים את נתניהו בהסתה: \"אני מקבל איומים ברחובות\"",
+          "url": "https://www.walla.co.il/news/politics/383966289"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "ניידת שרופה, שוטרים מדממים ומדורות באיילון: לילה של כאוס במחאת האופוזיציה",
+          "url": "https://www.ynet.co.il/news/article/hysfvnezxg"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "מפגינים ניסו לחסום את גולן, מאבטחיו איתרו כדור רובה מחוץ לביתו",
+          "url": "https://www.ynet.co.il/news/article/sjqvnue117e"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "סון הר מלך סירבה לקרוא למפגינים לא לתקוף נהגים ערבים - ונטשה ריאיון",
+          "url": "https://www.ynet.co.il/news/article/bjma4wewqe"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "ריססו עם גז פלפל וקיללו: נערים תקפו נהג אוטובוס ערבי שפונה לבי\"ח, שניים נעצרו",
+          "url": "https://www.ynet.co.il/news/article/rkqrzv411mx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "המון הקיף את רכבו של יו\"ר הכנסת במשך שעתיים; כשנכנס לבית כנסת - המתפללים עזבו",
+          "url": "https://www.ynet.co.il/news/article/ryzvdhvewmx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נהגים ערבים הותקפו, קו שבת בת\"א הושבת: \"ההסתה מחלחלת לכל מקום\"",
+          "url": "https://www.ynet.co.il/news/article/rj6zdfe11xl"
+        }
+      ]
+    },
+    {
+      "id": "knesset-repeals-laws-inquiry-chair",
+      "kind": "news",
+      "en": {
+        "headline": "One week into Eisenkot's government: Knesset repeals three Netanyahu-era flagship laws, dispute over who chairs the October 7 inquiry",
+        "scroll": "A week after being sworn in, Eisenkot's government repealed three \"judicial overhaul\" laws and Karhi's communications law, alongside setting up an October 7 inquiry that still lacks a chair.",
+        "coffee": "A week after being sworn in, Eisenkot's government saw the Knesset plenum complete, overnight Thursday into Friday, the repeal of three central laws that the previous Netanyahu government had advanced as part of what was called the \"judicial overhaul.\" That same first week, the government also approved establishing the state commission of inquiry into the October 7 massacre - meaning, per Walla, that Eisenkot's government closed out its first week with four achievements fulfilling key campaign promises. In addition, the plenum approved, in second and third reading, repealing the Communications Law (broadcasts) advanced by former communications minister Shlomo Karhi; the repeal bill was submitted by MK Ahmad Tibi together with a group of MKs and passed 58 to 42.\n\nAlongside these legislative achievements, a dispute has emerged over who will chair the state commission of inquiry. Supreme Court President Yitzhak Amit announced he had met with two candidates for the post: former Supreme Court president Esther Hayut, and acting Supreme Court president Uzi Vogelman, who succeeded her. The announcement, according to a Walla opinion column, caused confusion within the legal system over how it was presented - resembling a screening process between two people Amit has known personally for years within the same institution.\n\nWhat to watch: who is chosen to chair the state commission of inquiry and when; whether repealing the judicial-overhaul laws prompts opposition countermoves in the Knesset; and how these repeals affect relations between the government, the judiciary and the communications regulator.",
+        "deep": "## Background\nThe \"judicial overhaul\" was a package of major legislative initiatives advanced by the previous Netanyahu government (2022-2023) aimed at curbing the judiciary's power - including limiting the \"reasonableness\" standard of judicial review and changing the composition of the committee that selects judges - which sparked mass protests throughout 2023. The communications law advanced by then-minister Shlomo Karhi was also controversial at the time, concerning regulation of the broadcast market. On October 7, 2023, Hamas carried out the massacre that triggered the prolonged war in Gaza; establishing a state commission of inquiry into those events was a central demand of bereaved families and large parts of the Israeli public throughout the period since.\n\n## The story\nJust one week after Gadi Eisenkot's government was sworn in, the Knesset plenum completed, overnight Thursday into Friday, the repeal of three of the central laws from the judicial overhaul. This came on top of a decision already approved at the government's first cabinet meeting to establish a state commission of inquiry into the October 7 massacre. According to a Walla report, Eisenkot's government thus closed its first week in power with four significant achievements fulfilling key campaign promises.\n\nThat same night, the plenum also approved, in second and third reading, repealing the Communications Law (broadcasts) advanced by former communications minister Shlomo Karhi. The repeal bill was submitted by MK Ahmad Tibi together with a group of MKs, presented in the plenum by MK Alex Rif, and passed 58 votes to 42.\n\n## The dispute over who chairs the inquiry\nAlongside these legislative wins, a dispute is brewing over who will head the state commission of inquiry. Supreme Court President Yitzhak Amit announced he had met with two candidates for the post: former Supreme Court president Esther Hayut, and acting Supreme Court president Uzi Vogelman, who succeeded her after her retirement. According to an opinion column published on Walla, the way Amit presented the announcement - resembling a kind of \"interview\" process between two people he knows personally within Israel's relatively small legal establishment - confused many within the legal system and raised questions about why such a process was even needed given two well-known, veteran candidates.\n\n## Second-order effects\nRepealing the judicial-overhaul laws returns much of the balance of power between the government and the judiciary to roughly where it stood before 2023 - a move that could ease some of the tension that built up between the previous government and the Supreme Court, but could also become a new point of contention if the former opposition (now led by Netanyahu) chooses to frame the repeal as erasing a \"reform\" it says the public supported. Repealing Karhi's communications law may affect the regulatory structure of Israel's broadcast and public communications market, though the precise operational consequences aren't clear from current reporting. As for the state inquiry - the choice between Hayut and Vogelman isn't merely technical: the two hold different standing in the public eye, and the decision could shape how the commission's eventual conclusions are received, including among the bereaved families who demanded its creation.\n\n## What to watch\nWhen and through what process a chair for the state commission of inquiry will be chosen; whether the opposition tries to revive legislation similar to the repealed judicial-overhaul laws in the future; and how the broadcast regulator and media market respond to the repeal of Karhi's communications law."
+      },
+      "he": {
+        "headline": "שבוע לממשלת איזנקוט: הכנסת ביטלה שלושה מחוקי הדגל של נתניהו, ומחלוקת על ראשות ועדת החקירה ל-7 באוקטובר",
+        "scroll": "שבוע לאחר השבעתה השלימה ממשלת איזנקוט ביטול שלושה מחוקי \"המהפכה המשפטית\" וחוק התקשורת של קרעי, לצד הקמת ועדת חקירה ל-7 באוקטובר שעדיין חסרה יו\"ר.",
+        "coffee": "שבוע לאחר השבעת ממשלתו, השלימה מליאת הכנסת בליל חמישי-שישי את ביטולם של שלושה מהחוקים המרכזיים שקידמה ממשלת נתניהו הקודמת במסגרת מה שכונה \"המהפכה המשפטית\". באותו שבוע ראשון אישרה הממשלה גם את הקמת ועדת החקירה הממלכתית לטבח 7 באוקטובר - כך שלפי וואלה, ממשלת איזנקוט סוגרת שבוע ראשון עם ארבעה הישגים המממשים הבטחות בחירות מרכזיות. בנוסף, המליאה אישרה בקריאה שנייה ושלישית את ביטול חוק התקשורת (שידורים) שקידם שר התקשורת הקודם שלמה קרעי; את הצעת הביטול הגיש ח\"כ אחמד טיבי עם קבוצת חברי כנסת, וכשהצביעו 58 בעד מול 42 נגד.\n\nבמקביל להישגים החקיקתיים מתגלעת מחלוקת סביב זהות ראש ועדת החקירה הממלכתית. נשיא בית המשפט העליון יצחק עמית הודיע כי נפגש עם שני מועמדים לתפקיד: נשיאת בית המשפט העליון לשעבר אסתר חיות, ומ\"מ נשיא בית המשפט העליון עוזי פוגלמן, שהחליף אותה בתפקיד. ההודעה, כך נכתב בטור דעה בוואלה, עוררה בלבול במערכת המשפטית בשל האופן שבו הוצגה - כעין תהליך מיון בין שני אנשים שעמית מכיר אישית שנים ארוכות באותה מערכת.\n\nמה לעקוב אחריו: מי ייבחר לראשות ועדת החקירה הממלכתית ומתי, האם ביטול חוקי המהפכה המשפטית יעורר מהלכי נגד בכנסת מצד האופוזיציה, וכיצד ישפיעו הביטולים הללו על מערכת היחסים בין הממשלה לרשות השופטת ולרגולטור התקשורתי.",
+        "deep": "## רקע\n\"המהפכה המשפטית\" הייתה סדרת יוזמות חקיקה מרכזיות של ממשלת נתניהו הקודמת (2022–2023) שנועדו לצמצם את כוחה של הרשות השופטת - בהן הגבלת עילת הסבירות ושינוי הרכב הוועדה לבחירת שופטים - והציתה מחאה המונית שנמשכה לאורך 2023. גם חוק התקשורת שקידם השר הקודם שלמה קרעי עורר בשעתו מחלוקת סביב הסדרת שוק השידור. ב-7 באוקטובר 2023 ביצע חמאס את הטבח שהוביל למלחמה הממושכת ברצועת עזה; הקמת ועדת חקירה ממלכתית לאירועים ההם הייתה דרישה מרכזית של משפחות שכולות וחלקים נרחבים בציבור הישראלי לאורך כל התקופה שלאחר הטבח.\n\n## הסיפור\nשבוע בלבד לאחר שהושבעה ממשלתו של גדי איזנקוט, השלימה מליאת הכנסת בליל חמישי-שישי את ביטולם של שלושה מהחוקים המרכזיים של המהפכה המשפטית. זאת, בנוסף להחלטה שאושרה כבר בישיבת הממשלה הראשונה להקים ועדת חקירה ממלכתית לטבח 7 באוקטובר. כך, לפי דיווח וואלה, סוגרת ממשלת איזנקוט שבוע ראשון בשלטון עם ארבעה הישגים משמעותיים המממשים הבטחות בחירות מרכזיות שלה.\n\nבאותו לילה אישרה המליאה, בקריאה שנייה ושלישית, גם את ביטול חוק התקשורת (שידורים) שקידם שר התקשורת הקודם שלמה קרעי. את הצעת הביטול הגיש ח\"כ אחמד טיבי יחד עם קבוצת חברי כנסת, היא הוצגה במליאה על ידי ח\"כ אלקס ריף, ו-58 חברי כנסת תמכו בה מול 42 מתנגדים.\n\n## המחלוקת על ראשות ועדת החקירה\nלצד ההישגים החקיקתיים, מתפתחת מחלוקת סביב זהות מי שיעמוד בראש ועדת החקירה הממלכתית. נשיא בית המשפט העליון יצחק עמית הודיע כי נפגש עם שני מועמדים לתפקיד: נשיאת בית המשפט העליון לשעבר אסתר חיות, ומ\"מ נשיא בית המשפט העליון עוזי פוגלמן, שהחליף אותה בתפקיד לאחר פרישתה. לפי טור דעה שפורסם בוואלה, האופן שבו הציג עמית את ההודעה - כמעין תהליך \"ראיונות\" בין שני אנשים שהוא מכיר אישית במערכת המשפטית הקטנה יחסית - בלבל רבים במערכת המשפטית ועורר תהיות על עצם הצורך בתהליך כזה מול שני מועמדים ותיקים ומוכרים.\n\n## אפקטים מסדר שני\nביטול חוקי המהפכה המשפטית מחזיר חלק ניכר ממבנה הכוח בין הממשלה לרשות השופטת לנקודת המוצא שלפני 2023 - צעד שעשוי להרגיע חלק מהמתיחות שהצטברה בין הממשלה הקודמת לבג\"ץ, אך גם עלול לשמש נקודת מחלוקת חדשה אם האופוזיציה הקודמת (כעת בראשות נתניהו) תבחר להציג את הביטול כמחיקת \"רפורמה\" שלטענתה הציבור תמך בה. ביטול חוק התקשורת של קרעי עשוי להשפיע על מבנה הרגולציה של שוק השידור והתקשורת הציבורית בישראל, אם כי הפרטים המדויקים של ההשלכות התפעוליות אינם ברורים מהדיווחים הנוכחיים. באשר לוועדת החקירה הממלכתית - הבחירה בין חיות לפוגלמן אינה רק עניין טכני: לשתי הדמויות מעמד ציבורי שונה, וההחלטה עשויה להשפיע על האופן שבו יתקבלו מסקנות הוועדה בציבור, כולל בקרב משפחות שכולות שדרשו את הקמתה.\n\n## מה לעקוב אחריו\nמתי ובאיזה הליך תיבחר הדמות שתעמוד בראש ועדת החקירה הממלכתית; האם האופוזיציה תנסה בעתיד לחדש חקיקה דומה לחוקי המהפכה המשפטית שבוטלו; וכיצד יגיב שוק השידור והתקשורת לביטול חוק התקשורת של קרעי."
+      },
+      "tags": [
+        "knesset",
+        "judicial-overhaul",
+        "supreme-court",
+        "october-7-inquiry"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לא אודישנים, לא מצמוצים: אסתר חיות היא הבחירה המתבקשת",
+          "url": "https://www.walla.co.il/news/politics/383966479"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שבוע להשבעת ממשלת איזנקוט: שלושה מחוקי הדגל של נתניהו בוטלו",
+          "url": "https://www.walla.co.il/news/politics/383966423"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הכנסת אישרה את ביטול חוק התקשורת של קרעי בקריאה שנייה ושלישית",
+          "url": "https://www.walla.co.il/news/politics/383966411"
+        }
+      ]
+    }
+  ]
+}

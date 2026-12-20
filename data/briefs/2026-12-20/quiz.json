@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-20",
+  "questions": [
+    {
+      "id": "q-ai-debt-wave",
+      "section": "business",
+      "story_id": "ai-debt-wave",
+      "answer_index": 0,
+      "en": {
+        "question": "Why are analysts worried about hedge funds buying a growing share of AI-related corporate bonds?",
+        "options": [
+          "Hedge funds are \"fast money\" that could sell quickly if sentiment turns, unlike buy-and-hold insurers and pension funds",
+          "Hedge funds are barred by regulators from holding investment-grade debt",
+          "Hedge funds have refused to buy any AI-related bonds this year",
+          "Hedge funds only buy bonds once a company has already defaulted"
+        ],
+        "explanation": "Traditional buyers like insurers and pension funds hold bonds to maturity, while hedge funds trade in and out fast and could sell quickly if AI revenue disappoints."
+      },
+      "he": {
+        "question": "למה אנליסטים מודאגים מכך שקרנות גידור קונות נתח גדל והולך מאג\"ח קונצרני הקשור לבינה מלאכותית?",
+        "options": [
+          "קרנות גידור הן כסף \"מהיר\" שעשוי להימכר מהר אם הסנטימנט מתהפך, בניגוד לחברות ביטוח וקרנות פנסיה שמחזיקות עד לפדיון",
+          "הרגולטורים אוסרים על קרנות גידור להחזיק אג\"ח בדירוג השקעה",
+          "קרנות גידור סירבו לקנות אג\"ח הקשור לבינה מלאכותית השנה",
+          "קרנות גידור קונות אג\"ח רק אחרי שהחברה כבר פשטה רגל"
+        ],
+        "explanation": "קוני אג\"ח מסורתיים כמו חברות ביטוח וקרנות פנסיה מחזיקים עד לפדיון, בעוד שקרנות גידור נכנסות ויוצאות מהר ועלולות למכור בבהלה אם הכנסות הבינה המלאכותית יאכזבו."
+      }
+    },
+    {
+      "id": "q-why-nature-rhymes",
+      "section": "ideas",
+      "story_id": "why-nature-rhymes",
+      "answer_index": 0,
+      "en": {
+        "question": "According to the essay \"Why Does Nature Rhyme?\", why do water near its critical point and a demagnetizing metal share the same mathematical exponent?",
+        "options": [
+          "Near a phase transition, only dimensionality and symmetry determine the exponent, not the material's specific chemistry",
+          "The measurement equipment used to study them was identical",
+          "Physicists simply chose to round their results to match",
+          "Both substances are made of the same chemical elements"
+        ],
+        "explanation": "The essay calls this \"universality\": near a phase transition, the exponent depends only on dimensionality and symmetry, not on what the material is made of."
+      },
+      "he": {
+        "question": "לפי המאמר \"Why Does Nature Rhyme?\", למה למים בנקודה הקריטית שלהם ולמתכת שמאבדת את המגנטיות שלה יש אותו מעריך מתמטי?",
+        "options": [
+          "בקרבת מעבר פאזה (phase transition), רק הממדיות והסימטריה קובעות את המעריך, לא הכימיה הספציפית של החומר",
+          "ציוד המדידה ששימש לחקור את שני החומרים היה זהה",
+          "הפיזיקאים פשוט בחרו לעגל את התוצאות כך שיתאימו",
+          "שני החומרים בנויים מאותם יסודות כימיים"
+        ],
+        "explanation": "המאמר מכנה זאת \"אוניברסליות\": בקרבת מעבר פאזה, המעריך תלוי רק בממדיות ובסימטריה, לא בהרכב החומר."
+      }
+    },
+    {
+      "id": "q-anthropic-safety-vs-science",
+      "section": "tech",
+      "story_id": "anthropic-safety-vs-science",
+      "answer_index": 0,
+      "en": {
+        "question": "Why did Anthropic's new $100 million science-research program draw criticism the same week it was announced?",
+        "options": [
+          "Claude's safety filters were refusing ordinary \"biology-adjacent\" research code for real scientists even as Anthropic recruited scientists to use Claude",
+          "The program had already been fully funded by universities before the announcement",
+          "Anthropic canceled all existing academic discounts for Claude",
+          "Claude's newest model scored worse than its predecessor on biology questions"
+        ],
+        "explanation": "A biomedical postdoc reported Claude refusing routine bioinformatics code as \"biology-adjacent\" the same week Anthropic launched a program recruiting scientists to pursue Claude-generated biology ideas."
+      },
+      "he": {
+        "question": "למה תוכנית המחקר המדעי בשווי 100 מיליון דולר של אנתרופיק (Anthropic) עוררה ביקורת באותו השבוע שבו הוכרזה?",
+        "options": [
+          "כי סינוני הבטיחות של קלוד המשיכו לחסום קוד מחקר שגרתי ב\"תחום קרוב לביולוגיה\" עבור מדענים אמיתיים, באותו הזמן שבו אנתרופיק גייסה מדענים להשתמש בקלוד",
+          "כי התוכנית כבר מומנה במלואה על ידי אוניברסיטאות לפני ההכרזה",
+          "כי אנתרופיק ביטלה את כל ההנחות האקדמיות הקיימות לקלוד",
+          "כי הדגם החדש של קלוד קיבל ציון נמוך יותר מקודמו בשאלות ביולוגיה"
+        ],
+        "explanation": "פוסט-דוקטורנט בביולוגיה דיווח שקלוד סירב לקוד ביואינפורמטיקה שגרתי בתור \"תחום קרוב לביולוגיה\", באותו השבוע שבו אנתרופיק השיקה תוכנית שמגייסת מדענים לרדוף אחרי רעיונות ביולוגיים שקלוד מייצר."
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "section": "business",
+  "date": "2026-12-20",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-20T03:47:32+00:00",
+  "stories": [
+    {
+      "id": "ai-debt-wave",
+      "kind": "analysis",
+      "en": {
+        "headline": "AI's Capex Boom Is Becoming a Bond Market Problem",
+        "scroll": "AI companies are funding their data-center buildout mostly with debt, not equity; as bond issuance surges toward $400 billion next year, hedge funds are absorbing more of that risk.",
+        "coffee": "Hedge funds are taking a bigger role buying high-grade (investment-grade) corporate bonds, as Wall Street increasingly leans on these fast-money buyers to absorb what Bloomberg calls an \"unprecedented wave of AI debt.\" The Wall Street Journal is blunter, calling 2026 \"The Year That AI Tanked the Corporate Bond Market,\" and says analysts expect the torrent of AI-related bond issuance to intensify to over $400 billion next year, piling more pressure on big bond funds.\n\nThis matters because it's a structural shift in who holds the risk. Traditional buyers of high-grade bonds are usually \"real money\" — insurers and pension funds that hold to maturity and rarely trade. Hedge funds are \"fast money\": they trade in and out quickly and will sell fast if sentiment sours. Bloomberg separately frames 2026 as the year the AI trade \"cracked — at least temporarily,\" with a $4.5 trillion debate over whether that's a breather or the start of something worse. A bond market increasingly stocked with traders rather than patient holders can reprice much faster if AI revenue disappoints.\n\nWatch three things into 2027: whether issuance really hits roughly $400 billion and at what credit spread; whether hedge funds keep buying through a downturn or pull back; and whether scrutiny of Nvidia's profit margins — the WSJ flags \"subtle accounting tweaks\" that have shaped recent beats and misses — feeds back into how this debt gets priced.",
+        "deep": "## Background: how companies pay for massive growth\n\nWhen a company needs to spend big — building factories, or in 2026, data centers packed with chips — it has two basic financing options: sell equity (shares, diluting existing owners) or borrow (issue bonds, promising fixed interest and principal repayment). Debt is usually cheaper than equity because bondholders get paid before shareholders and take less risk, so they demand a lower return. But debt also adds leverage: fixed obligations that must be paid regardless of how the business performs, which raises the stakes if revenue disappoints.\n\nHistorically, high-grade (investment-grade, meaning low default risk) corporate bonds have mainly been bought by \"real money\": insurance companies and pension funds that hold them to maturity and rarely trade them. Hedge funds, by contrast, are \"fast money\" — they trade in and out quickly, often use leverage themselves, and will exit a position fast if sentiment turns.\n\n## The story: an unprecedented wave of AI debt\n\nAccording to Bloomberg's Credit Weekly, hedge funds are now taking a bigger role buying high-grade corporate bonds, as Wall Street increasingly leans on these fast-money buyers to absorb what it calls an \"unprecedented wave of AI debt\" [bloomberg_markets#2]. The Wall Street Journal frames 2026 bluntly as \"The Year That AI Tanked the Corporate Bond Market,\" and reports that analysts expect the torrent of AI-related bond issuance to intensify to over $400 billion next year, piling more pressure on big bond funds [wsj_markets#16].\n\nBloomberg separately describes 2026 as the year markets will remember as the one when \"the artificial intelligence trade cracked — at least temporarily,\" framing a $4.5 trillion debate over whether this is a breather or the start of something worse [bloomberg_markets#14].\n\nPut together: the companies building AI infrastructure — chipmakers, cloud providers, data-center operators — are financing an enormous capex (capital expenditure) cycle substantially through debt issuance, at a scale and pace the bond market hasn't had to absorb before.\n\n## Second-order effects: who actually holds the risk\n\nThis matters because of where that debt is ending up. Traditional high-grade bond buyers increasingly can't absorb the entire AI issuance pipeline alone, so hedge funds are stepping in. That changes the character of the buyer base: hold-to-maturity insurers and pension funds are being partly replaced by traders who will exit the moment they're worried about losses. If the AI capex story disappoints — slower revenue growth than the debt assumed, or chipmakers' numbers coming under scrutiny — a market increasingly stocked with fast money can reprice and sell much faster than one dominated by patient, long-term holders. That is a structural shift in how shocks could propagate through credit markets, not just equity markets.\n\nIt also connects to a separate thread in this week's news: the WSJ flags that \"subtle accounting tweaks\" at Nvidia \"over the past two years have made the difference between beats and misses\" on profit margins [wsj_markets#17]. Nvidia sits at the center of the AI capex chain — its chip sales are what much of this debt is ultimately funding — so scrutiny of how cleanly its earnings reflect real demand is directly relevant to whether the debt backing AI infrastructure is being priced appropriately.\n\n## What to watch next\n\nThree signals worth tracking into 2027: first, whether next year's AI bond issuance actually reaches the roughly $400 billion analysts are projecting, and at what credit spread (the extra yield investors demand over a risk-free benchmark) — a widening spread signals rising perceived risk. Second, whether hedge funds' growing share of this market holds up in a selloff, or whether they pull back and leave issuers scrambling for buyers. Third, whether the \"AI trade cracked\" narrative Bloomberg describes proves to be a temporary breather — as the ongoing $4.5 trillion debate suggests markets are still arguing — or whether it marks the start of a more painful repricing across both the AI equity trade and the AI credit trade together."
+      },
+      "he": {
+        "headline": "גל החוב של הבינה המלאכותית מגיע לשוק האג\"ח הקונצרני",
+        "scroll": "חברות הבינה המלאכותית מממנות את בניית מרכזי הנתונים בעיקר באמצעות חוב ולא הון עצמי, ולקראת גיוסי אג\"ח של כ-400 מיליארד דולר בשנה הבאה, קרנות גידור סופגות חלק גדל מהסיכון.",
+        "coffee": "לפי בלומברג, קרנות גידור (hedge funds) מגדילות את נוכחותן ברכישת אג\"ח קונצרני בדירוג גבוה (high-grade / investment-grade corporate bonds), ככל שוול סטריט נשען יותר על קוני \"כסף מהיר\" (fast money) כדי לספוג את מה שהעיתון מכנה \"גל חוב חסר תקדים של בינה מלאכותית\". ה-וול סטריט ג'ורנל חד יותר, ומכנה את 2026 \"השנה שבה הבינה המלאכותית הכתה בשוק האג\"ח הקונצרני\", וצופה שגל ההנפקות הקשורות לבינה המלאכותית יתעצם ליותר מ-400 מיליארד דולר בשנה הבאה, מה שיוסיף לחץ על קרנות אג\"ח גדולות.\n\nזה חשוב כי מדובר בשינוי מבני בזהות מחזיקי הסיכון. קוני אג\"ח בדירוג גבוה הם בדרך כלל \"כסף אמיתי\" — חברות ביטוח וקרנות פנסיה שמחזיקות עד לפדיון וכמעט לא סוחרות. קרנות גידור הן \"כסף מהיר\": הן נכנסות ויוצאות מהר, ועלולות למכור בבהלה אם הסנטימנט מתהפך. בלומברג מתארת בנפרד את 2026 כשנה שתיזכר כזו שבה \"עסקת הבינה המלאכותית נסדקה — לפחות זמנית\", על רקע ויכוח של 4.5 טריליון דולר סביב השאלה אם זו רק הפסקת נשימה. שוק אג\"ח שמאוכלס יותר ויותר בסוחרים ולא במחזיקים סבלניים עלול לתמחר מחדש הרבה יותר מהר אם ההכנסות מהבינה המלאכותית יאכזבו.\n\nלעקוב אחרי שלושה דברים ב-2027: האם ההנפקות אכן יגיעו לכ-400 מיליארד דולר ובאיזה מרווח אשראי (credit spread); האם קרנות הגידור ימשיכו לקנות גם בירידה או ייסוגו; ואיך זה מתחבר לביקורת על שולי הרווח של אנבידיה (Nvidia) — ה-וול סטריט ג'ורנל מזהיר מ\"התאמות חשבונאיות עדינות\" שעיצבו הכאות ופספוסים בשנתיים האחרונות.",
+        "deep": "## רקע: איך מממנים צמיחה ענקית\n\nכשחברה צריכה להוציא הון עתק — בניית מפעלים, או ב-2026, מרכזי נתונים עמוסי שבבים — יש לה בעיקרון שתי דרכים לממן זאת: למכור הון עצמי (מניות, שמדלל את הבעלים הקיימים) או ללוות (להנפיק אג\"ח, ולהתחייב לריבית קבועה ולהחזר קרן). חוב בדרך כלל זול יותר מהון כי מחזיקי האג\"ח מקבלים תשלום לפני בעלי המניות ולוקחים פחות סיכון, ולכן דורשים תשואה נמוכה יותר. אבל חוב גם מוסיף מינוף (leverage): התחייבויות קבועות שצריך לשלם בלי קשר לביצועי העסק, מה שמגדיל את הסיכון אם ההכנסות מאכזבות.\n\nמבחינה היסטורית, אג\"ח קונצרני בדירוג גבוה (high-grade / investment-grade, כלומר סיכון חדלות פירעון נמוך) נרכש בעיקר על ידי \"כסף אמיתי\" — חברות ביטוח וקרנות פנסיה שמחזיקות עד לפדיון וכמעט לא סוחרות בו. קרנות גידור, לעומת זאת, הן \"כסף מהיר\" (fast money) — הן נכנסות ויוצאות מפוזיציות במהירות, לעיתים משתמשות במינוף בעצמן, ועלולות לצאת מפוזיציה מהר אם הסנטימנט מתהפך.\n\n## הסיפור: גל חוב חסר תקדים\n\nלפי מדור ה-Credit Weekly של בלומברג, קרנות גידור מגדילות את תפקידן ברכישת אג\"ח קונצרני בדירוג גבוה, ככל שוול סטריט נשען יותר ויותר על קוני \"כסף מהיר\" כדי לספוג את מה שהכתבה מכנה \"גל חוב חסר תקדים של בינה מלאכותית\" [bloomberg_markets#2]. ה-וול סטריט ג'ורנל מגדיר את 2026 בכותרת חדה: \"השנה שבה הבינה המלאכותית הכתה בשוק האג\"ח הקונצרני\", וכותב שאנליסטים צופים שגל הנפקות האג\"ח הקשורות לבינה המלאכותית יתעצם ליותר מ-400 מיליארד דולר בשנה הבאה, מה שיוסיף לחץ על קרנות אג\"ח גדולות [wsj_markets#16].\n\nבנפרד, בלומברג מתארת את 2026 כשנה שתיזכר כזו שבה \"עסקת הבינה המלאכותית נסדקה — לפחות באופן זמני\", ומציבה ויכוח של 4.5 טריליון דולר סביב השאלה אם מדובר בהפסקת נשימה או בתחילתו של משהו גרוע יותר [bloomberg_markets#14].\n\nיחד, זה מצטרף לתמונה אחת: החברות שבונות את תשתית הבינה המלאכותית — יצרני שבבים, ספקיות ענן, מפעילות מרכזי נתונים — ממנות מחזור הוצאות הון (capex) ענקי בעיקר דרך הנפקת חוב, בקנה מידה ובקצב שהשוק לא נדרש להם בעבר.\n\n## אפקטי משנה: מי מחזיק בפועל בסיכון\n\nזה חשוב בגלל לאן החוב הזה מגיע. קוני האג\"ח המסורתיים כבר לא מסוגלים לבד לספוג את כל צינור ההנפקות של הבינה המלאכותית, ולכן קרנות גידור נכנסות לתמונה. זה משנה את אופי בסיס הקונים: מחזיקים ארוכי טווח כמו חברות ביטוח וקרנות פנסיה מוחלפים חלקית בסוחרים שיֵצאו ברגע שיחששו מהפסד. אם סיפור הוצאות ההון של הבינה המלאכותית יאכזב — צמיחת הכנסות איטית מהצפוי, או שהמספרים של יצרני השבבים ייכנסו לבדיקה — שוק שנשלט יותר ויותר על ידי כסף מהיר עלול לתמחר מחדש ולמכור הרבה יותר מהר משוק שנשלט על ידי מחזיקים סבלניים וארוכי טווח. זהו שינוי מבני באופן שבו זעזועים עלולים להתפשט דרך שוקי האשראי (credit markets), לא רק שוקי המניות.\n\nזה גם מתחבר לחוט נפרד בחדשות השבוע: ה-וול סטריט ג'ורנל מציין ש\"התאמות חשבונאיות עדינות\" אצל אנבידיה (Nvidia) \"בשנתיים האחרונות עשו את ההבדל בין הכאת תחזיות לפספוס\" ברווחיות [wsj_markets#17]. אנבידיה נמצאת במרכז שרשרת הוצאות ההון של הבינה המלאכותית — מכירות השבבים שלה הן מה שחלק גדול מהחוב הזה בסופו של דבר מממן — ולכן בדיקה עד כמה הדוחות שלה משקפים באמת ביקוש אמיתי רלוונטית ישירות לשאלה אם החוב שעומד מאחורי תשתית הבינה המלאכותית מתומחר נכון.\n\n## מה לעקוב אחריו\n\nשלושה סימנים לעקוב אחריהם לקראת 2027: ראשית, האם הנפקות האג\"ח של הבינה המלאכותית בשנה הבאה אכן יגיעו לכ-400 מיליארד דולר כפי שאנליסטים צופים, ובאיזה מרווח אשראי (credit spread, התשואה העודפת שמשקיעים דורשים מעבר לנכס חסר סיכון) — מרווח שמתרחב מסמן סיכון נתפס גובר. שנית, האם הנתח הגדל של קרנות הגידור בשוק הזה יחזיק מעמד גם בירידות, או שהן ייסוגו וישאירו את המנפיקים מחפשים קונים בייאוש. שלישית, האם הנרטיב של \"עסקת הבינה המלאכותית שנסדקה\", כפי שבלומברג מתארת, יתברר כהפסקת נשימה זמנית — כפי שהוויכוח על 4.5 טריליון הדולר מרמז שהשווקים עדיין מתווכחים — או שמדובר בתחילתו של תמחור מחדש כואב יותר, שיפגע גם במניות וגם באג\"ח הקשורות לבינה המלאכותית ביחד."
+      },
+      "tags": [
+        "ai",
+        "corporate-bonds",
+        "credit-markets",
+        "hedge-funds"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Year That AI Tanked the Corporate Bond Market",
+          "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+          "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4259.4502,
+      "prev_close": 4255.3701,
+      "change_pct": 0.1,
+      "as_of": "2026-12-18"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7301.3301,
+      "prev_close": 7196.6001,
+      "change_pct": 1.46,
+      "as_of": "2026-12-18"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3176,
+      "prev_close": 3.3317,
+      "change_pct": -0.42,
+      "as_of": "2026-12-19"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.02,
+      "prev_close": 89.66,
+      "change_pct": 0.4,
+      "as_of": "2026-12-18"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 46469.6211,
+      "prev_close": 45702.8281,
+      "change_pct": 1.68,
+      "as_of": "2026-12-20"
+    }
+  }
+}
