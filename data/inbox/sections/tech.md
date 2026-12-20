@@ -123,60 +123,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
-     "published": "2026-12-20T06:53:27+00:00",
-     "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first "
-    },
-    {
-     "ref": "geektime#1",
-     "title": "מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ההמלצות שלנו לשבוע הקרוב",
-     "published": "2026-12-19T16:56:15+00:00",
-     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Microsoft Open Hack Challenge – Lost in Tel Aviv מתי? […] The post מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ה"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו",
-     "published": "2026-12-19T14:49:49+00:00",
-     "summary": "פעם הבעיה הייתה הפוכה: אפליקציות שכל משתמש ווינדוס הכיר והשתמש בהן לא היו זמינות ב-macOS, מערכת ההפעלה של מחשבי המק של אפל. אבל בעשור האחרון המגמה השתנתה לחלוטין, ולא רק ששאלות כמו \"יש אופיס בעברית למק?\" התבטלו, אלא שיש אפילו אפליקציות למק שמשתמשי ווינדוס ממש היו רוצים להשתמש בהן. כעת, נראה שזה הופך לאפשרי, ולא […] The post אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו ap"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
-     "published": "2026-12-19T11:27:28+00:00",
-     "summary": "כשלמדתי לתואר, החיים שלי היו קלים בזכות החידוש של אחסון בענן – מה שנתן לי גישה לכמות אדירה של סיכומי שיעורים, ספרים ומאמרים של חבריי לתואר. אבל כאמור זה היה בעידן המזוזואיקון, הרבה לפני עידן ה-AI. עזב את התואר אחרי ChatGPT בסוף 2022, בערך בתקופה שבה ChatGPT הגיח לאוויר העולם, המפתח האמריקאי ריילי וולז פרש […] The post \"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים appeared "
-    },
-    {
-     "ref": "geektime#4",
-     "title": "זה היה מהיר: OpenAI משיקה את Skydive גם ל-Windows",
-     "published": "2026-12-19T09:07:28+00:00",
-     "summary": "רק לפני כמה ימים השיקה OpenAI את Skydive למחשבי מק, וגרמה למשתמשי Windows להרגיש שוב כמו האח החורג והמוזנח. אבל הפעם ההמתנה הייתה קצרה במיוחד: הלילה (ו') הודיעה החברה על השקת הפיצ'ר גם למערכת ההפעלה של מיקרוסופט. ויש גם בונוס משמח למי שפחות בקטע של להיפרד ממאות דולרים בחודש על מנוי Pro. ה-AI משתלט עושה […] The post זה היה מהיר: OpenAI משיקה את Skydive גם ל-Windows appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "מיקרוסופט מקימה בישראל צוות תקיפה חדש לסוכני AI",
-     "published": "2026-12-18T15:37:11+00:00",
-     "summary": "מה קורה כשהאייג'נט שאמור להגן על הארגון שלכם מפישינג מקבל פקודות סודיות דווקא מהתוקף? מיקרוסופט לא רוצה שתגלו את זה בדרך הקשה, ומקימה בישראל קבוצת מחקר חדשה שתפקידה לנסות ולהפיל את מודלי הסייבר הבאים עוד לפני שהם מגיעים למשתמשים. \"מביאים את נקודת המבט של התוקף לשלבי התכנון והאימון\" הקבוצה החדשה, שנקראת Models & Agents Red […] The post מיקרוסופט מקימה בישראל צוות תקיפה חדש לסוכני AI appeared first "
-    },
-    {
-     "ref": "geektime#6",
-     "title": "לכבוד ממשלת ישראל ה-38",
-     "published": "2026-12-18T10:27:42+00:00",
-     "summary": "השבוע החלה לכהן ממשלת ישראל ה-38, וממש כמו ג'ון טרנוס שנכנס לתפקיד מנכ\"ל אפל – כשאנשים חדשים נכנסים לתפקיד, דברים יכולים להשתנות. אז בואו ננצל את תקופת החפיפה של השרים והשרות החדשים כדי לשלוח להם כמה בקשות חשובות מקהילת הטכנולוגיה וההייטק. כן, אנחנו יודעים שיש דברים הרבה יותר חשובים על הפרק ושחלק גדול מהבעיות האלה […] The post לכבוד ממשלת ישראל ה-38 appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#7",
-     "title": "בוט וואטסאפ ישראלי חדש צד קופונים שגוגל וה-AI לא מכירים",
-     "published": "2026-12-18T07:47:40+00:00",
-     "summary": "גם לכם יצא להגיע למסך התשלום על איזו הזמנה, ואז לחפש קוד קופון ברגע האחרון בגוגל, וליפול על אותם אתרי קופונים גנריים שהקודים בהם לא באמת עובדים? אז אם אתם כמוני, אתם בטח משלימים עם גורלכם המר, ממשיכים לתשלום כמו פראיירים טובים, ולא יודעים שיש עולם שלם של קודי הנחה אקסקלוסיביים שמתחבאים אצל משפיעניות (ומשפיענים?) […] The post בוט וואטסאפ ישראלי חדש צד קופונים שגוגל וה-AI לא מכירים appeared first on"
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -184,25 +130,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
      "published": "2026-12-20T02:44:21+00:00",
-     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 281 # Comments: 118"
+     "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 316 # Comments: 132"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Claudnt: A chatbot that refuses every request",
      "published": "2026-12-20T02:16:33+00:00",
-     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 258 # Comments: 48"
+     "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 264 # Comments: 53"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
      "published": "2026-12-20T00:59:15+00:00",
-     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 212 # Comments: 171"
+     "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 227 # Comments: 183"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Don't pay Claude API rates",
      "published": "2026-12-19T22:47:07+00:00",
-     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 688 # Comments: 319"
+     "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 714 # Comments: 330"
     },
     {
      "ref": "hn_frontpage#4",
@@ -226,43 +172,43 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#7",
      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
      "published": "2026-12-19T16:14:51+00:00",
-     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1849 # Comments: 439"
+     "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1864 # Comments: 442"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "1Password to stop using Linux devices after fake job interview led to breach",
      "published": "2026-12-19T15:15:45+00:00",
-     "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 342 # Comments: 311"
+     "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 349 # Comments: 313"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "What code looks like when you're blind",
      "published": "2026-12-19T14:10:05+00:00",
-     "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 327 # Comments: 40"
+     "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 335 # Comments: 40"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
      "published": "2026-12-19T14:06:24+00:00",
-     "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2314 # Comments: 785"
+     "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2346 # Comments: 797"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
      "published": "2026-12-19T03:48:35+00:00",
-     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 300 # Comments: 148"
+     "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 309 # Comments: 153"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "City Wikis could make the internet kinda fun again",
      "published": "2026-12-18T18:47:10+00:00",
-     "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 253 # Comments: 82"
+     "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 259 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Notes from atop the A.I. summit",
      "published": "2026-12-18T13:52:39+00:00",
-     "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 252 # Comments: 147"
+     "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 260 # Comments: 151"
     }
    ]
   },

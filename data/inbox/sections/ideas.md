@@ -228,12 +228,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Astra on US Institutions Most In Need of Reform",
      "published": "2026-12-17T12:18:09+00:00",
      "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of […] The post Astra on US Institutions Most In Need of Reform appeared first o"
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "That was then, this is now (Cuba fact of the day)",
-     "published": "2026-12-17T07:53:16+00:00",
-     "summary": "…the Trump administration has made the Cuban government and its people highly dependent on the United States for everything from food to fuel. It has done so by turning the 64-year-old U.S. trade embargo against Cuba on its head. Instead of banning most American commerce with Cuba, President Trump has made the United States its […] The post That was then, this is now (Cuba fact of the day) appeare"
     }
    ]
   },

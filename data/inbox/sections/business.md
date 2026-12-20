@@ -480,12 +480,6 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
      "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
      "published": "2026-12-18T08:40:00+00:00",
      "summary": "European stock markets opened mixed Friday in the final full trading week of the year."
-    },
-    {
-     "ref": "wsj_markets#21",
-     "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
-     "published": "2026-12-18T07:48:00+00:00",
-     "summary": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance."
     }
    ]
   }
@@ -521,9 +515,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46536.9297,
+   "last": 46589.1602,
    "prev_close": 47046.8398,
-   "change_pct": -1.08,
+   "change_pct": -0.97,
    "as_of": "2026-12-20"
   }
  },
