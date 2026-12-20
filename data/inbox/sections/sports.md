@@ -36,30 +36,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Watford",
-     "away": "Bolton",
-     "status": "FINISHED",
-     "score": "3-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Birmingham",
-     "away": "West Ham",
-     "status": "FINISHED",
-     "score": "0-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T12:30:00Z",
-     "home": "Swansea",
-     "away": "Preston NE",
-     "status": "FINISHED",
-     "score": "1-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T12:30:00Z",
      "home": "Bristol City",
      "away": "Cardiff",
      "status": "FINISHED",
@@ -82,6 +58,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-1"
     },
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "home": "Swansea",
+     "away": "Preston NE",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "home": "Watford",
+     "away": "Bolton",
+     "status": "FINISHED",
+     "score": "3-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T12:30:00Z",
+     "home": "Birmingham",
+     "away": "West Ham",
+     "status": "FINISHED",
+     "score": "0-2"
+    },
+    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-19T13:00:00Z",
      "home": "Sevilla FC",
@@ -94,14 +94,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-19T14:00:00Z",
      "home": "Sassuolo",
      "away": "Parma",
-     "status": "FINISHED",
-     "score": "4-1"
-    },
-    {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-19T14:30:00Z",
-     "home": "Leverkusen",
-     "away": "Frankfurt",
      "status": "FINISHED",
      "score": "4-1"
     },
@@ -130,20 +122,28 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "1-1"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Burnley",
-     "away": "Stoke",
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-19T14:30:00Z",
+     "home": "Leverkusen",
+     "away": "Frankfurt",
      "status": "FINISHED",
-     "score": "3-3"
+     "score": "4-1"
     },
     {
-     "competition": "Premier League",
+     "competition": "Championship",
      "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Leeds United",
-     "away": "Fulham",
+     "home": "Derby County",
+     "away": "Lincoln City",
      "status": "FINISHED",
-     "score": "3-0"
+     "score": "1-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-19T15:00:00Z",
+     "home": "Southampton",
+     "away": "Blackburn",
+     "status": "FINISHED",
+     "score": "3-2"
     },
     {
      "competition": "Championship",
@@ -188,18 +188,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Derby County",
-     "away": "Lincoln City",
+     "home": "Burnley",
+     "away": "Stoke",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "3-3"
     },
     {
-     "competition": "Championship",
+     "competition": "Premier League",
      "kickoff_utc": "2026-12-19T15:00:00Z",
-     "home": "Southampton",
-     "away": "Blackburn",
+     "home": "Leeds United",
+     "away": "Fulham",
      "status": "FINISHED",
-     "score": "3-2"
+     "score": "3-0"
     },
     {
      "competition": "Primera Division",
@@ -274,20 +274,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-3"
     },
     {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-19T20:00:00Z",
-     "home": "Utrecht",
-     "away": "Heerenveen",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-19T20:00:00Z",
      "home": "Barça",
      "away": "Real Sociedad",
      "status": "FINISHED",
      "score": "3-0"
+    },
+    {
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-19T20:00:00Z",
+     "home": "Utrecht",
+     "away": "Heerenveen",
+     "status": "FINISHED",
+     "score": "0-0"
     },
     {
      "competition": "Primeira Liga",
@@ -342,22 +342,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Nottingham",
-     "away": "Everton",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Torino",
-     "away": "Cagliari",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
      "home": "Sunderland",
      "away": "Crystal Palace",
      "status": "TIMED",
@@ -376,6 +360,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-20T14:00:00Z",
      "home": "Venezia FC",
      "away": "Monza",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Nottingham",
+     "away": "Everton",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Torino",
+     "away": "Cagliari",
      "status": "TIMED",
      "score": null
     },
@@ -412,18 +412,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-20T16:30:00Z",
-     "home": "Union Berlin",
-     "away": "Hoffenheim",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-20T16:30:00Z",
      "home": "Arsenal",
      "away": "Man United",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-20T16:30:00Z",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
      "status": "TIMED",
      "score": null
     },
@@ -438,16 +438,16 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-20T17:30:00Z",
-     "home": "Alavés",
-     "away": "Elche",
+     "home": "Getafe",
+     "away": "Levante",
      "status": "TIMED",
      "score": null
     },
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-20T17:30:00Z",
-     "home": "Getafe",
-     "away": "Levante",
+     "home": "Alavés",
+     "away": "Elche",
      "status": "TIMED",
      "score": null
     },
@@ -1111,216 +1111,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    ]
   },
   {
-   "outlet": "ESPN NBA",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_nba#0",
-     "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center."
-    },
-    {
-     "ref": "espn_nba#1",
-     "title": "Shorthanded Lakers stay 'connected' in victory over Nuggets",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very connected group.\""
-    },
-    {
-     "ref": "espn_nba#2",
-     "title": "NBA to strip Bucks of two first-round picks for Trent deal",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks."
-    },
-    {
-     "ref": "espn_nba#3",
-     "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee."
-    },
-    {
-     "ref": "espn_nba#4",
-     "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards."
-    },
-    {
-     "ref": "espn_nba#5",
-     "title": "Sources: Knicks coaches, staffers have now all received rings",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN."
-    },
-    {
-     "ref": "espn_nba#6",
-     "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be."
-    },
-    {
-     "ref": "espn_nba#7",
-     "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania."
-    },
-    {
-     "ref": "espn_nba#8",
-     "title": "👀 Marks' trade season preview: Players, picks, deals to watch",
-     "published": "2026-12-20T07:06:44+00:00",
-     "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams."
-    },
-    {
-     "ref": "espn_nba#9",
-     "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-     "published": "2026-12-20T02:46:26+00:00",
-     "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks."
-    },
-    {
-     "ref": "espn_nba#10",
-     "title": "NBA trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
-     "published": "2026-12-20T01:44:37+00:00",
-     "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline."
-    },
-    {
-     "ref": "espn_nba#11",
-     "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
-     "published": "2026-12-19T22:29:27+00:00",
-     "summary": "The NBA is expected to approve ownership groups for Las Vegas and Seattle expansion. Here's what that means for the league and cities involved."
-    },
-    {
-     "ref": "espn_nba#12",
-     "title": "How lessons learned from Luka and Wemby can help forecast Brooks and Hachimura",
-     "published": "2026-12-19T22:28:57+00:00",
-     "summary": "Andre looks at which players turn high usage into fantasy points, and how to spot the players likely to improve."
-    },
-    {
-     "ref": "espn_nba#13",
-     "title": "2027 NBA draft rankings: Updated top 100 prospects",
-     "published": "2026-12-19T22:27:58+00:00",
-     "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?"
-    },
-    {
-     "ref": "espn_nba#14",
-     "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
-     "published": "2026-12-19T05:30:10+00:00",
-     "summary": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?"
-    }
-   ]
-  },
-  {
-   "outlet": "ESPN FC",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_soccer#0",
-     "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
-     "published": "2026-12-20T02:25:06+00:00",
-     "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?"
-    },
-    {
-     "ref": "espn_soccer#1",
-     "title": "How should USMNT fans feel about Martinez as next coach? Will he succeed?",
-     "published": "2026-12-20T02:25:06+00:00",
-     "summary": "ESPN's experts share their reactions to the expected hiring of Martinez as the USMNT's next coach."
-    },
-    {
-     "ref": "espn_soccer#2",
-     "title": "U.S. star Pulisic scores 50th goal for Milan in draw with Como",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday."
-    },
-    {
-     "ref": "espn_soccer#3",
-     "title": "Müller says some MLS players 'wouldn't play here' if they worked harder",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "Thomas Müller has once again criticized aspects of MLS, saying there are a number of players in the league who would be playing elsewhere if they worked harder."
-    },
-    {
-     "ref": "espn_soccer#4",
-     "title": "Bloodied Barça keeper García suffers broken nose after collision with teammate",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "Barcelona coach Hansi Flick confirmed goalkeeper Joan García broke his nose in Saturday's 3-0 LaLiga win over Real Sociedad at Spotify Camp Nou."
-    },
-    {
-     "ref": "espn_soccer#5",
-     "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final."
-    },
-    {
-     "ref": "espn_soccer#6",
-     "title": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United."
-    },
-    {
-     "ref": "espn_soccer#7",
-     "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
-     "published": "2026-12-20T02:01:27+00:00",
-     "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
-    },
-    {
-     "ref": "espn_soccer#8",
-     "title": "De Zerbi slams officials in Spurs defeat: 'We're waiting for another excuse'",
-     "published": "2026-12-20T02:01:26+00:00",
-     "summary": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool."
-    },
-    {
-     "ref": "espn_soccer#9",
-     "title": "Donnarumma backed by City boss Maresca despite error leaving him 'shaking'",
-     "published": "2026-12-20T02:01:26+00:00",
-     "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error in the 2-1 win over Hull City."
-    },
-    {
-     "ref": "espn_soccer#10",
-     "title": "Wrexham send visiting co-owner Reynolds home with 'important win'",
-     "published": "2026-12-20T02:01:26+00:00",
-     "summary": "Wrexham manager Phil Parkinson said he was delighted that his team were able to give owner Ryan Reynolds the Christmas present of an \"important\" victory."
-    },
-    {
-     "ref": "espn_soccer#11",
-     "title": "Arteta opens up on 'father figure' Pochettino, how he's lasted 7 years as Arsenal boss",
-     "published": "2026-12-20T02:01:24+00:00",
-     "summary": "Mikel Arteta, the Premier League's longest-serving boss, began life at Arsenal in a similar situation as Mauricio Pochettino now faces at Man United."
-    },
-    {
-     "ref": "espn_soccer#12",
-     "title": "Cody Gakpo shows he is indispensable to Liverpool as they beat Tottenham",
-     "published": "2026-12-19T22:33:53+00:00",
-     "summary": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs."
-    },
-    {
-     "ref": "espn_soccer#13",
-     "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-     "published": "2026-12-19T21:41:24+00:00",
-     "summary": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter."
-    },
-    {
-     "ref": "espn_soccer#14",
-     "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
-     "published": "2026-12-19T12:15:01+00:00",
-     "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest."
-    },
-    {
-     "ref": "espn_soccer#15",
-     "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-     "published": "2026-12-19T10:05:34+00:00",
-     "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?"
-    },
-    {
-     "ref": "espn_soccer#16",
-     "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
-     "published": "2026-12-18T15:14:08+00:00",
-     "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!"
-    },
-    {
-     "ref": "espn_soccer#17",
-     "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-     "published": "2026-12-18T08:50:02+00:00",
-     "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
-    }
-   ]
-  },
-  {
    "outlet": "Google News — Inter Miami",
    "lang": "en",
    "items": [
@@ -1464,15 +1254,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Vancouver Whitecaps beat New England 1-0 to win first MLS Cup - Free Malaysia Today",
-     "published": "2026-12-19T04:51:48+00:00",
-     "summary": "Vancouver Whitecaps beat New England 1-0 to win first MLS Cup Free Malaysia Today"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
      "title": "Every Suárez goal for Inter Miami in the 2026 MLS season - Yahoo Sports",
      "published": "2026-12-19T03:51:40+00:00",
      "summary": "Every Suárez goal for Inter Miami in the 2026 MLS season Yahoo Sports"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Inter Miami CF (TEMPEST) v LA Galaxy (AGENT) Odds - FanDuel Sportsbook",
+     "published": "2026-12-19T03:51:08+00:00",
+     "summary": "Inter Miami CF (TEMPEST) v LA Galaxy (AGENT) Odds FanDuel Sportsbook"
     }
    ]
   },
@@ -1494,93 +1284,93 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#2",
+     "title": "Deni Avdija News: Flirts with triple-double - RotoWire",
+     "published": "2026-12-20T02:54:26+00:00",
+     "summary": "Deni Avdija News: Flirts with triple-double RotoWire"
+    },
+    {
+     "ref": "gnews_israeli_nba#3",
      "title": "Deni Avdija Scores 16 Points In Win Over Hornets - FanDuel",
      "published": "2026-12-20T02:30:59+00:00",
      "summary": "Deni Avdija Scores 16 Points In Win Over Hornets FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108 - Seattle Post-Intelligencer",
      "published": "2026-12-20T02:03:41+00:00",
      "summary": "Toumani Camara's eight points in OT help Trail Blazers end Hornets' 4-game win streak, 119-108 Seattle Post-Intelligencer"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija scores and draws the foul, 12/19/2026 - Yahoo Sports",
      "published": "2026-12-20T01:47:27+00:00",
      "summary": "Deni Avdija scores and draws the foul, 12/19/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Portland vs Charlotte: Rebounds - Coinbase",
      "published": "2026-12-19T07:50:00+00:00",
      "summary": "Portland vs Charlotte: Rebounds Coinbase"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Slips to 11th in NBA MVP Rankings Despite Stellar Season - Haaretz",
      "published": "2026-12-19T02:57:00+00:00",
      "summary": "Deni Avdija Slips to 11th in NBA MVP Rankings Despite Stellar Season Haaretz"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Trail Blazers 119-108 Hornets (19 Dec, 2026) Final Score - ESPN",
      "published": "2026-12-19T00:12:40+00:00",
      "summary": "Trail Blazers 119-108 Hornets (19 Dec, 2026) Final Score ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "5 Burning Questions as Blazers Visit Hornets - Sports Illustrated",
      "published": "2026-12-18T23:00:01+00:00",
      "summary": "5 Burning Questions as Blazers Visit Hornets Sports Illustrated"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija’s MVP hopes: Israeli star drops three spots in NBA rankings - Ynetnews",
      "published": "2026-12-18T20:14:30+00:00",
      "summary": "Deni Avdija’s MVP hopes: Israeli star drops three spots in NBA rankings Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "3 Winners, 1 Loser in Blazers Win Over Pacers - Yahoo",
      "published": "2026-12-18T17:00:03+00:00",
      "summary": "3 Winners, 1 Loser in Blazers Win Over Pacers Yahoo"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Europeans in the NBA: Jokic’s 29-11-9 not enough as Hawks rally, Aldama sets season high - basketballsphere.com",
      "published": "2026-12-18T08:06:02+00:00",
      "summary": "Europeans in the NBA: Jokic’s 29-11-9 not enough as Hawks rally, Aldama sets season high basketballsphere.com"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "The Portland Trail Blazers Earn the Win - NBA.com",
      "published": "2026-12-18T06:47:44+00:00",
      "summary": "The Portland Trail Blazers Earn the Win NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Shorthanded Portland Trail Blazers Crush Indiana Pacers 108-100 Behind Deni Avdija, Ja Morant, And Toumani Camara’s Six Triples - NDTV Sports",
      "published": "2026-12-18T05:32:13+00:00",
      "summary": "Shorthanded Portland Trail Blazers Crush Indiana Pacers 108-100 Behind Deni Avdija, Ja Morant, And Toumani Camara’s Six Triples NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers - The Times of Israel",
      "published": "2026-12-18T04:25:49+00:00",
      "summary": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "NBA: Ja Morant, Trail Blazers beat Pacers to end 4-game losing streak - Inquirer.net",
      "published": "2026-12-18T04:08:00+00:00",
      "summary": "NBA: Ja Morant, Trail Blazers beat Pacers to end 4-game losing streak Inquirer.net"
-    },
-    {
-     "ref": "gnews_israeli_nba#16",
-     "title": "Deni Avdija News: Picks up another double-double - RotoWire",
-     "published": "2026-12-18T04:07:29+00:00",
-     "summary": "Deni Avdija News: Picks up another double-double RotoWire"
     },
     {
      "ref": "gnews_israeli_nba#17",
@@ -1590,45 +1380,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#18",
+     "title": "Deni Avdija News: Picks up another double-double - RotoWire",
+     "published": "2026-12-18T04:07:29+00:00",
+     "summary": "Deni Avdija News: Picks up another double-double RotoWire"
+    },
+    {
+     "ref": "gnews_israeli_nba#19",
      "title": "Trail Blazers open road trip with win in Indiana, 108-100 - KATU",
      "published": "2026-12-18T04:02:26+00:00",
      "summary": "Trail Blazers open road trip with win in Indiana, 108-100 KATU"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Trail Blazers 108–100 Pacers: Camara's sixth three halts Indiana's rally - www.razonysaber.com",
      "published": "2026-12-18T03:24:31+00:00",
      "summary": "Trail Blazers 108–100 Pacers: Camara's sixth three halts Indiana's rally www.razonysaber.com"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Portland Trail Blazers at Indiana Pacers - NBA Game Summary - Dec 17, 2026 - USA Today",
      "published": "2026-12-18T03:22:36+00:00",
      "summary": "Portland Trail Blazers at Indiana Pacers - NBA Game Summary - Dec 17, 2026 USA Today"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija’s 22 Points Lead Portland Trail Blazers Past Indiana Pacers 108-100 - NewsBreak: Local News & Alerts",
      "published": "2026-12-18T03:14:46+00:00",
      "summary": "Deni Avdija’s 22 Points Lead Portland Trail Blazers Past Indiana Pacers 108-100 NewsBreak: Local News & Alerts"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers - The Times of Israel",
      "published": "2026-12-18T03:10:48+00:00",
      "summary": "Israeli NBA player Deni Avdija stars in Trail Blazers’ 108-100 win over Pacers The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "The Portland Trail Blazers held firm down the stretch against Indiana. - NBA.com",
      "published": "2026-12-18T03:06:16+00:00",
      "summary": "The Portland Trail Blazers held firm down the stretch against Indiana. NBA.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 - KATU",
-     "published": "2026-12-18T03:01:46+00:00",
-     "summary": "Rip City Wrap-Up: Blazers beat the Pacers, 108-100 KATU"
     }
    ]
   }

@@ -144,21 +144,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Dozens injured in Israel as anti-government protests turn violent",
+     "published": "2026-12-20T08:41:59+00:00",
+     "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires"
+    },
+    {
+     "ref": "ft_home#1",
      "title": "Gratitude doesn’t have to be a platitude",
      "published": "2026-12-20T05:00:11+00:00",
      "summary": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#2",
      "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
      "published": "2026-12-20T05:00:11+00:00",
      "summary": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election"
-    },
-    {
-     "ref": "ft_home#2",
-     "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-     "published": "2026-12-20T05:00:11+00:00",
-     "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes"
     },
     {
      "ref": "ft_home#3",
@@ -222,9 +222,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "themarker#3",
-     "title": "כאוס ברכבת בזמן הפגנת הימין; טרנר: נתחקר את התנהלות הרכבות",
+     "title": "מפגינים שפרצו למסילה היו בסכנת התחשמלות; המשטרה לא השתלטה על האירוע",
      "published": "2026-12-20T06:14:19+00:00",
-     "summary": "השרה עודכנה שברכבת ישראל נערכו לתגבור תנועת הרכבות לקראת ההפגנה, אך בפועל, כבר בדרך אליה נוצרו \"עומסים בלתי סבירים והתפתחו אירועי בטיחות קשים שהובילו לעצירת השירות הרכבתי\""
+     "summary": "במשרד התחבורה יחקרו את ההתנהלות ברכבת - לאחר שבהפגנות נגד הממשלה טיפסו מפגינים על עמודי חשמל בתחנת רכבת ההגנה — ולמעשה היו בסכנת התחשמלות ■ כוחות המשטרה שנפרסו באזור לא הצליחו להשתלט על ההמון. לפי דיווחים, היו נוסעים שמשכו את ידית החירום של הרכבת כשהתקרבה לתחנת משה דיין בראשון לציון"
     },
     {
      "ref": "themarker#4",
@@ -509,9 +509,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46543.5781,
+   "last": 46486.2305,
    "prev_close": 47046.8398,
-   "change_pct": -1.07,
+   "change_pct": -1.19,
    "as_of": "2026-12-20"
   }
  },
