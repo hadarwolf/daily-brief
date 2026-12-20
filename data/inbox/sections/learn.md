@@ -24,110 +24,113 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2016,
-   "text": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
+   "year": 2007,
+   "text": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
    "context": [
-    "Andrei Gennadyevich Karlov was a Russian diplomat who served as the Russian ambassador to Turkey and earlier as the Russian ambassador to North Korea."
+    "Pablo Ruiz Picasso was a Spanish painter, sculptor, printmaker, and ceramicist who spent most of his adult life in France. As one of the most influential artists of the 20th century, he is known for co-founding the Cubist movement, the invention of constructed sculpture, the co-invention of collage, producing 50,000 artworks across diverse mediums, and for the wide variety of styles that he helped develop and explore. Among his most famous works are the proto-Cubist Les Demoiselles d'Avignon (1907) and the anti-war painting Guernica (1937), a dramatic portrayal of the bombing of Guernica by German and Italian air forces during the Spanish Civil War. His career spanned more than 76 years, from his late teens to his death in 1973."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2013,
-   "text": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+   "year": 2004,
+   "text": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
    "context": [
-    "The European Space Agency is a 23-member international organisation devoted to space exploration. It has its headquarters in Paris and a staff of around 3,000 people globally as of 2025. ESA was founded in 1975 in the context of European integration. Its 2026 annual budget was around €8.3 billion."
+    "On 20 December 2004, £26.5 million in cash was stolen from the headquarters of Northern Bank on Donegall Square West in Belfast, Northern Ireland. Having taken family members of two bank officials hostage, an armed gang forced the workers to help them steal both used and unused pound sterling banknotes. The money was then loaded into a van and driven away in two trips. This was one of the largest bank robberies in the history of the United Kingdom."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1997,
-   "text": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+   "year": 1999,
+   "text": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
    "context": [
-    "Titanic is a 1997 American historical romance film written and directed by James Cameron. Incorporating both historical and fictional aspects, it is based on accounts of the sinking of RMS Titanic in 1912. Leonardo DiCaprio and Kate Winslet star as members of different social classes who fall in love during the ship's ill-fated maiden voyage. The ensemble cast includes Billy Zane, Kathy Bates, Frances Fisher, Bernard Hill, Jonathan Hyde, Danny Nucci, David Warner and Bill Paxton."
+    "The handover of Macau from the Portuguese Republic to the People's Republic of China (PRC) officially occurred at midnight on 20 December 1999. This event ended 442 years of Portuguese rule in the former settlement, which began in 1557."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1997,
-   "text": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
+   "year": 1995,
+   "text": "American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board.",
    "context": [
-    "SilkAir Flight 185 was a scheduled international passenger flight operated by a Boeing 737-300 from Soekarno–Hatta International Airport in Jakarta, Indonesia to Changi Airport in Singapore that crashed into the Musi River near Palembang, Sumatra, on 19 December 1997, killing all 97 passengers and 7 crew members on board."
+    "American Airlines Flight 965 was a regularly scheduled flight from Miami International Airport in Miami, Florida, to Alfonso Bonilla Aragón International Airport in Cali, Colombia. On December 20, 1995, the Boeing 757 flying this route crashed into a mountain in Buga, Colombia, around 9:40 pm local time killing 151 of the 155 passengers and all 8 crew members."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1985,
-   "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+   "year": 1995,
+   "text": "Mandated by the Dayton Agreement that ended the Bosnian War, the NATO-led Implementation Force began peacekeeping operations in Bosnia and Herzegovina.",
    "context": [
-    "Aeroflot Flight 101/435 was a Soviet domestic passenger flight that was hijacked by its co-pilot, Shamil Alimuradov, on 19 December 1985, en route from Takhtamygda to Chita. Armed with a hatchet, Alimuradov demanded that captain Vyacheslav Abramyan divert the Antonov An-24 aircraft to China. Soviet officials authorized the crew to land in China, and gave Abramyan the radio frequency of Qiqihar Airport, but Alimuradov demanded that Abramayan fly to Hailar instead. The aircraft ran out of fuel, and landed in a cow pasture. Alimuradov was apprehended by the Chinese, and the passengers were allowed to travel to Hailar and Harbin. On 21 December, the crew and all 46 passengers returned safely to the Soviet Union."
+    "The General Framework Agreement for Peace in Bosnia and Herzegovina, also known as the Dayton Agreement or the Dayton Accords, and colloquially known as the Dayton, is the peace agreement ending the three-and-a-half-year-long Bosnian War, an armed conflict part of the larger Yugoslav Wars. It was signed on 21 November 1995 in Dayton, Ohio, United States, at Wright-Patterson Air Force Base. It was re-signed ceremonially in Paris, France, on 14 December 1995."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1984,
-   "text": "China and the United Kingdom signed the Sino-British Joint Declaration, agreeing to the transfer of sovereignty of Hong Kong to China on 1 July 1997.",
+   "year": 1987,
+   "text": "The deadliest peacetime maritime disaster in history occurred when the MV Doña Paz (pictured) sank after colliding with an oil tanker in the Tablas Strait in the Philippines, resulting in an estimated 4,385 deaths.",
    "context": [
-    "The Sino-British Joint Declaration was a bilateral treaty signed in 1984 between the governments of China and the United Kingdom on the Hong Kong handover to be taken place on 1 July 1997."
+    "The list of maritime disasters is a link page for maritime disasters by century."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1983,
-   "text": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen from the offices of the Brazilian Football Confederation.",
+   "year": 1984,
+   "text": "Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
    "context": [
-    "The FIFA World Cup is a trophy made primarily of gold that is awarded to the winners of the FIFA World Cup association football tournament, which takes place every olympiad. Since the advent of the World Cup in 1930, two different trophies have been used: the Jules Rimet Trophy from 1930 to 1970, and thereafter the FIFA World Cup Trophy from 1974 to the present day. As of June 2026, the material cost of the current trophy is estimated at US$713,000."
+    "Jonelle Renee Matthews was a 12-year-old American girl who disappeared near Greeley, Colorado, on December 20, 1984. Her remains were discovered on July 24, 2019, by construction workers installing a new pipeline 15 miles (24 km) from her home. Steven Pankey was sentenced to life imprisonment on October 31, 2022, after his arrest and trial for Matthews' murder."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1964,
-   "text": "The ruling junta of South Vietnam, led by Nguyễn Khánh, initiated a coup, dissolving the High National Council, a civilian advisory body.",
+   "year": 1980,
+   "text": "NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
    "context": [
-    "The Republic of Vietnam, commonly known as South Vietnam, was a country in Southeast Asia that existed from 1955 to 1975. It first garnered recognition in 1949 as the associated State of Vietnam within the French Union, with its capital at Saigon. Since 1950, it was a member of the Western Bloc during the Cold War. Following the 1954 partition of Vietnam, it became known as South Vietnam and was established as a republic in 1955. Although South Vietnam failed to gain admission into the United Nations as a result of a Soviet veto in 1957, its sovereignty was recognized by 95 countries as of January 1975. It was succeeded by the communist-controlled Republic of South Vietnam in 1975. In 1976, North Vietnam and the Republic of South Vietnam merged to form the Socialist Republic of Vietnam."
+    "The National Broadcasting Company (NBC) is an American commercial broadcast television network, serving as the flagship property of NBC Entertainment, a division of NBCUniversal, which is a subsidiary of Comcast. It is one of NBCUniversal's two flagship namesake properties, alongside Universal Studios. It is the first and oldest major broadcast network in the United States."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1956,
-   "text": "British physician and suspected serial killer John Bodkin Adams was arrested in connection with the death of Edith Alice Morrell.",
+   "year": 1951,
+   "text": "Experimental Breeder Reactor I (EBR-I) near Arco, Idaho, U.S., became the world's first operating nuclear power plant, generating electricity to turn on four 200-watt light bulbs (pictured).",
    "context": [
-    "John Bodkin Adams was a British general practitioner, convicted fraudster, and suspected serial killer. He was born to Samuel and Ellen Adams. The family were listed as ‘Christian Brethren’. Between 1946 and 1956, 163 of his patients died while in comas, which was deemed to be worthy of investigation. In addition, 132 out of 310 patients had left Adams money or items in their wills."
+    "Experimental Breeder Reactor I (EBR-I) is a decommissioned research reactor and U.S. National Historic Landmark located in the desert about 18 miles (29 km) southeast of Arco, Idaho. It was the world's first breeder reactor. At 1:50 p.m. on December 20, 1951, it became one of the world's first electricity-generating nuclear power plants when it produced sufficient electricity to illuminate four 200-watt light bulbs. EBR-I soon generated sufficient electricity to power its building and continued to be used for experimental research until it was decommissioned in 1964. The museum is open for visitors from Memorial Day weekend through Labor Day weekend."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1843,
-   "text": "A Christmas Carol, a novella by Charles Dickens about the miser Ebenezer Scrooge and his transformation after being visited by ghosts, was published.",
+   "year": 1940,
+   "text": "The superhero Captain America made his first published appearance in the comic book Captain America Comics #1.",
    "context": [
-    "A Christmas Carol. In Prose. Being a Ghost Story of Christmas, commonly known as A Christmas Carol, is a novella by Charles Dickens, first published in London by Chapman & Hall in 1843 and illustrated by John Leech. It recounts the story of Ebenezer Scrooge, an elderly miser who is visited by the ghost of his former business partner Jacob Marley and the spirits of Christmas Past, Present and Yet to Come. In the process, Scrooge is transformed into a kinder, gentler man."
+    "Captain America is a superhero created by Joe Simon and Jack Kirby who appears in American comic books published by Marvel Comics. The character first appeared in Captain America Comics #1, published on December 20, 1940, by Timely Publications, a corporate predecessor to Marvel. Captain America's civilian identity is Steven \"Steve\" Rogers, a frail man rejected by the United States Army for physical unfitness who is enhanced to the peak of human physical perfection by an experimental \"super-soldier serum\". Equipped with an American flag–inspired costume and a virtually indestructible shield, Captain America and his sidekick Bucky Barnes clashed frequently with the villainous Red Skull and other agents of the Axis powers amid World War II. In the war's final days, an accident left Captain America frozen in a state of suspended animation until he was revived in modern times. He resumes his exploits as a costumed hero and becomes a leader of the superhero team the Avengers, while frequently struggling as a \"man out of time\" to adjust to the new era."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1828,
-   "text": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
+   "year": 1852,
+   "text": "Led by George Cathcart, British troops defeated Basuto and Taung forces at the Battle of Berea in present-day Lesotho, leading to an offer of peace from King Moshoeshoe I.",
    "context": [
-    "The nullification crisis was a sectional political crisis in the United States in 1832 and 1833, during the presidency of Andrew Jackson, that involved a confrontation between the state of South Carolina and the federal government. It occurred after South Carolina declared the federal Tariffs of 1828 and 1832 unconstitutional and therefore null and void within the sovereign boundaries of the state."
+    "Major-General Sir George Cathcart was a Scottish general of the British Army and diplomat."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1776,
-   "text": "Thomas Paine published the first of a series of pamphlets titled The American Crisis, opening with the line: \"These are the times that try men's souls.\"",
+   "year": 1334,
+   "text": "Cardinal Jacques Fournier, a Cistercian monk, was elected Pope Benedict XII.",
    "context": [
-    "Thomas Paine was an English-born American Founding Father, inventor, political philosopher, and statesman. He authored Common Sense (1776) and The American Crisis (1776–1783), two of the most influential pamphlets at the start of the American Revolution, and he helped to inspire the colonial era patriots in 1776 to declare independence from Great Britain. His ideas reflected Enlightenment-era ideals of human rights."
+    "A cardinal is a senior member of the clergy of the Catholic Church. As titular members of the clergy of the Diocese of Rome, they serve as advisors to the pope, who is the bishop of Rome and the visible head of the worldwide Catholic Church. Cardinals are chosen and formally created by the pope, and typically hold the title for life. Collectively, they constitute the College of Cardinals. The most solemn responsibility of the cardinals is to elect a new pope in a conclave when the Holy See is vacant. With a few historical exceptions, popes are elected from among the College of Cardinals."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1154,
-   "text": "Henry II (depicted) was crowned king of England in Westminster Abbey, London.",
+   "year": 1248,
+   "text": "Attempting to form an alliance with the Mongol Empire, Louis IX of France met with two of their envoys while en route to the Seventh Crusade.",
    "context": [
-    "Henry II was King of England from 1154 until his death in 1189. During his reign, he controlled England, limited parts of Wales and Ireland, and much of France, an area that was later called the Angevin Empire, and also held power over Scotland for a time and the Duchy of Brittany."
+    "Several attempts at a military alliance between the Frankish Crusaders and the Mongol Empire against the Islamic caliphates, their common enemy, were made by various leaders among them during the 13th century. Such an alliance might have seemed an obvious choice: the Mongols were already sympathetic to Christianity, given the presence of many influential Nestorian Christians in the Mongol court. The Franks in both Western Europe and the Levantine Crusader states were open to the idea of support from the East, in part owing to the long-running legend of Prester John, an Eastern king in an Eastern kingdom who many believed would one day come to the assistance of the Crusaders in the Holy Land. The Franks and Mongols also shared a common enemy in the caliphates. However, despite many messages, gifts, and emissaries over the course of several decades, the often-proposed alliance never came to fruition."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Hockey-stick growth (צמיחת מקל הוקי)",
+  "Golden share (מניית זהב)",
+  "Cash cow (פרת מזומנים)",
   "Blitzscaling (צמיחת ברק)",
   "Loss leader (מוצר מושך הפסד)",
   "Eat your own dog food (לאכול את אוכל הכלבים של עצמך)",
@@ -214,10 +217,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Bake-off (תחרות ספקים)",
   "Churn rate (שיעור נטישה)",
   "Bleeding edge (חוד החרב הטכנולוגי)",
-  "Jump the shark (לקפוץ מעל הכריש)",
-  "Hurdle rate (שיעור תשואה נדרש)",
-  "Land and expand (לנחות ולהתרחב)",
-  "Throwing good money after bad (להשקיע כסף טוב אחרי כסף רע)"
+  "Jump the shark (לקפוץ מעל הכריש)"
  ]
 }
 </input>
