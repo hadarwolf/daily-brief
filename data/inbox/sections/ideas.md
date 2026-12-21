@@ -149,90 +149,85 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "The Lucas Museum of Narrative Art, Los Angeles",
+     "published": "2026-12-21T06:00:30+00:00",
+     "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal ",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Toward a theory of which countries have good food",
      "published": "2026-12-20T19:09:13+00:00",
      "summary": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and desire for excellence in the culture Access to a wide variety of ingredients Whether the country is […] The post Toward a theory of which countries have good food appeared first on"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "Sunday assorted links",
      "published": "2026-12-20T17:21:40+00:00",
      "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […] The post Sunday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "The economics of restaurant evaluation",
      "published": "2026-12-20T08:41:46+00:00",
      "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […] The post"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "The Effects of Teacher-Facing Generative AI",
      "published": "2026-12-20T05:49:53+00:00",
      "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing […] The post The Effects of Teacher-Facin",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Debt information and legal institutions in ancient Greece",
      "published": "2026-12-19T19:42:27+00:00",
      "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to […] The post Debt i"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "Saturday assorted links",
      "published": "2026-12-19T16:51:01+00:00",
      "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what […] The post Saturday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "The Great Recession and fertility",
      "published": "2026-12-19T07:40:01+00:00",
      "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […] The post The Great Recession and fer"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "One big reason why crime rates are falling",
      "published": "2026-12-19T05:41:17+00:00",
      "summary": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve […] The post One big reason why crime rates are falli",
-     "full_text_file": "essays/marginal_revolution_7.txt"
+     "full_text_file": "essays/marginal_revolution_8.txt"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "John Burn-Murdoch on improvements in teen mental health",
      "published": "2026-12-18T22:55:24+00:00",
      "summary": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. “This is exactly the kind of news we’ve been hoping for,” he told me. “But we shouldn’t mistake […] The post John Burn-Murdoch on improvements in teen mental health appeared first on Marginal REVOLU"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
      "published": "2026-12-18T19:29:59+00:00",
      "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range […] T",
-     "full_text_file": "essays/marginal_revolution_9.txt"
+     "full_text_file": "essays/marginal_revolution_10.txt"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#11",
      "title": "Friday assorted links",
      "published": "2026-12-18T16:48:02+00:00",
      "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#12",
      "title": "The Prediction Market Paradox",
      "published": "2026-12-18T12:16:50+00:00",
      "summary": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest example is a bipartisan, Alexandria Ocasio-Cortez–sponsored bill that would make it illegal for Kalshi and Polymarket to offer prediction […] The post The Prediction Market Paradox appea"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "How does AI change talent spotting?",
-     "published": "2026-12-18T07:50:16+00:00",
-     "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means […] The post How does AI change talent spotting? appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Who becomes a founder?",
-     "published": "2026-12-18T05:33:37+00:00",
-     "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […] The post Who "
     }
    ]
   },
