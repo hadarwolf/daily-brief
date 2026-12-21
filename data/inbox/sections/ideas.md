@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -149,91 +149,90 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Toward a theory of which countries have good food",
+     "published": "2026-12-20T19:09:13+00:00",
+     "summary": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and desire for excellence in the culture Access to a wide variety of ingredients Whether the country is […] The post Toward a theory of which countries have good food appeared first on"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Sunday assorted links",
+     "published": "2026-12-20T17:21:40+00:00",
+     "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […] The post Sunday assorted links appeared first on Mar"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "The economics of restaurant evaluation",
      "published": "2026-12-20T08:41:46+00:00",
      "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […] The post"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "The Effects of Teacher-Facing Generative AI",
      "published": "2026-12-20T05:49:53+00:00",
      "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing […] The post The Effects of Teacher-Facin",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Debt information and legal institutions in ancient Greece",
      "published": "2026-12-19T19:42:27+00:00",
      "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to […] The post Debt i"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Saturday assorted links",
      "published": "2026-12-19T16:51:01+00:00",
      "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what […] The post Saturday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "The Great Recession and fertility",
      "published": "2026-12-19T07:40:01+00:00",
      "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […] The post The Great Recession and fer"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "One big reason why crime rates are falling",
      "published": "2026-12-19T05:41:17+00:00",
      "summary": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve […] The post One big reason why crime rates are falli",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "full_text_file": "essays/marginal_revolution_7.txt"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "John Burn-Murdoch on improvements in teen mental health",
      "published": "2026-12-18T22:55:24+00:00",
      "summary": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. “This is exactly the kind of news we’ve been hoping for,” he told me. “But we shouldn’t mistake […] The post John Burn-Murdoch on improvements in teen mental health appeared first on Marginal REVOLU"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
      "published": "2026-12-18T19:29:59+00:00",
      "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range […] T",
-     "full_text_file": "essays/marginal_revolution_7.txt"
+     "full_text_file": "essays/marginal_revolution_9.txt"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Friday assorted links",
      "published": "2026-12-18T16:48:02+00:00",
      "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast. The post Friday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "The Prediction Market Paradox",
      "published": "2026-12-18T12:16:50+00:00",
-     "summary": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest example is a bipartisan, Alexandria Ocasio-Cortez–sponsored bill that would make it illegal for Kalshi and Polymarket to offer prediction […] The post The Prediction Market Paradox appea",
-     "full_text_file": "essays/marginal_revolution_9.txt"
+     "summary": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest example is a bipartisan, Alexandria Ocasio-Cortez–sponsored bill that would make it illegal for Kalshi and Polymarket to offer prediction […] The post The Prediction Market Paradox appea"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "How does AI change talent spotting?",
      "published": "2026-12-18T07:50:16+00:00",
      "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means […] The post How does AI change talent spotting? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "Who becomes a founder?",
      "published": "2026-12-18T05:33:37+00:00",
      "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth […] The post Who "
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Thursday assorted links",
-     "published": "2026-12-17T17:12:12+00:00",
-     "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs. The post Thursday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Astra on US Institutions Most In Need of Reform",
-     "published": "2026-12-17T12:18:09+00:00",
-     "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of […] The post Astra on US Institutions Most In Need of Reform appeared first o"
     }
    ]
   },
@@ -321,15 +320,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#13",
-     "title": "Your daydreams are stranger than you think",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
-    },
-    {
-     "ref": "psyche#14",
      "title": "Someone else’s war",
      "published": "2026-12-08T11:00:00+00:00",
      "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
+    },
+    {
+     "ref": "psyche#14",
+     "title": "Your daydreams are stranger than you think",
+     "published": "2026-12-08T11:00:00+00:00",
+     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
     },
     {
      "ref": "psyche#15",
@@ -347,8 +346,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "quanta#0",
      "title": "Why Does Nature Rhyme?",
      "published": "2026-12-18T14:37:27+00:00",
-     "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-     "full_text_file": "essays/quanta_0.txt"
+     "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine"
     },
     {
      "ref": "quanta#1",
@@ -378,6 +376,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "Why the same equations keep turning up across unrelated parts of physics",
   "What Two Decades of Lucid Dreaming Taught One Writer About Surrender",
   "When Prophecy Fails, Certainty Doesn't",
   "Blake Boles on why 'dirtbag rich' beats getting rich",
@@ -406,8 +405,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "The DNA Repair Machinery That Secretly Powers Gene Editing",
   "Will AI Growth Reach the Developing World? An Economist Pushes Back on a Pessimistic Model",
   "Two Researchers Found the Only Four Things That Can Break a 'Perfectly Resilient' Network",
-  "AI Companions Don't Replace Parents — They Expose Where Parenting Already Failed",
-  "If AI Isn't Conscious, Maybe Achilles Wasn't Either"
+  "AI Companions Don't Replace Parents — They Expose Where Parenting Already Failed"
  ]
 }
 </input>
