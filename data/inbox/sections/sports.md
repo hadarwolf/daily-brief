@@ -139,20 +139,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "0-0"
     },
     {
-     "competition": "Bundesliga",
-     "kickoff_utc": "2026-12-20T16:30:00Z",
-     "home": "Union Berlin",
-     "away": "Hoffenheim",
-     "status": "FINISHED",
-     "score": "1-5"
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-20T16:30:00Z",
      "home": "Arsenal",
      "away": "Man United",
      "status": "FINISHED",
      "score": "3-2"
+    },
+    {
+     "competition": "Bundesliga",
+     "kickoff_utc": "2026-12-20T16:30:00Z",
+     "home": "Union Berlin",
+     "away": "Hoffenheim",
+     "status": "FINISHED",
+     "score": "1-5"
     },
     {
      "competition": "Serie A",
@@ -237,18 +237,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-12-21T20:00:00Z",
-     "home": "Athletic",
-     "away": "Real Betis",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-21T20:00:00Z",
      "home": "Chelsea",
      "away": "Aston Villa",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-12-21T20:00:00Z",
+     "home": "Athletic",
+     "away": "Real Betis",
      "status": "TIMED",
      "score": null
     },
@@ -812,87 +812,87 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#9",
+     "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+     "published": "2026-12-20T22:21:59+00:00",
+     "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break."
+    },
+    {
+     "ref": "bbc_football#10",
      "title": "State of play as European football enters winter break",
      "published": "2026-12-20T22:18:55+00:00",
      "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
      "published": "2026-12-20T21:30:14+00:00",
      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
      "published": "2026-12-20T21:04:39+00:00",
      "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
      "published": "2026-12-20T20:49:44+00:00",
      "summary": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "'The team is alive' - Pochettino on Arsenal defeat",
      "published": "2026-12-20T20:40:39+00:00",
      "summary": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Forest withstand nervy finish to earn win over Everton",
      "published": "2026-12-20T20:30:09+00:00",
      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Birmingham beat West Ham to end five-game losing run",
      "published": "2026-12-20T20:17:05+00:00",
      "summary": "Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
      "published": "2026-12-20T20:05:15+00:00",
      "summary": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
      "published": "2026-12-20T20:03:21+00:00",
      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
      "published": "2026-12-20T20:03:18+00:00",
      "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
      "published": "2026-12-20T20:02:26+00:00",
      "summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
      "published": "2026-12-20T19:13:16+00:00",
      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
      "published": "2026-12-20T18:53:52+00:00",
      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-     "published": "2026-12-20T18:43:07+00:00",
-     "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?"
     },
     {
      "ref": "bbc_football#23",
@@ -902,9 +902,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#24",
-     "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-     "published": "2026-12-20T18:28:51+00:00",
-     "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
+     "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+     "published": "2026-12-20T18:43:07+00:00",
+     "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?"
     }
    ]
   },
@@ -914,75 +914,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "'Absolutely stunning' - Lionel Messi's wife Antonela goes braless as she stuns in plunging dress - The Irish Sun",
+     "published": "2026-12-21T08:52:48+00:00",
+     "summary": "'Absolutely stunning' - Lionel Messi's wife Antonela goes braless as she stuns in plunging dress The Irish Sun"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "Thomas Müller rubbishes MLS days after Messi's MVP triumph - Pulse Nigeria",
      "published": "2026-12-21T08:26:41+00:00",
      "summary": "Thomas Müller rubbishes MLS days after Messi's MVP triumph Pulse Nigeria"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Lionel Messi admits he will miss Argentina national team but remains 'convinced' retirement was the right time - Goal.com",
      "published": "2026-12-21T07:00:04+00:00",
      "summary": "Lionel Messi admits he will miss Argentina national team but remains 'convinced' retirement was the right time Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "When is Messi's next game? Inter Miami face River Plate on January 19, then open MLS on February 19 - Nacionale",
      "published": "2026-12-21T05:35:51+00:00",
      "summary": "When is Messi's next game? Inter Miami face River Plate on January 19, then open MLS on February 19 Nacionale"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami CF (TEMPEST) v LA Galaxy (DUSK) Odds - FanDuel Sportsbook",
      "published": "2026-12-21T05:19:50+00:00",
      "summary": "Inter Miami CF (TEMPEST) v LA Galaxy (DUSK) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Messi hits hat-trick as Carlos Tevez signs off in style with star-studded farewell match in Buenos Aires - Times of Oman",
      "published": "2026-12-21T04:58:00+00:00",
      "summary": "Messi hits hat-trick as Carlos Tevez signs off in style with star-studded farewell match in Buenos Aires Times of Oman"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "LA Galaxy (DUSK) v Inter Miami CF (TEMPEST) Odds - FanDuel Sportsbook",
      "published": "2026-12-21T04:39:48+00:00",
      "summary": "LA Galaxy (DUSK) v Inter Miami CF (TEMPEST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (TEMPEST) v New York City FC (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-21T04:39:47+00:00",
      "summary": "Inter Miami CF (TEMPEST) v New York City FC (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "New York City FC vs. Columbus Crew: Live game updates, stats, play-by-play - Yahoo Sports",
      "published": "2026-12-21T02:55:09+00:00",
      "summary": "New York City FC vs. Columbus Crew: Live game updates, stats, play-by-play Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "New York City FC (ORACLE) v Inter Miami CF (TEMPEST) Odds - FanDuel Sportsbook",
      "published": "2026-12-21T02:43:40+00:00",
      "summary": "New York City FC (ORACLE) v Inter Miami CF (TEMPEST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Is Messi retired from Argentina? Yes, and he talked about it before Tevez's farewell match - Nacionale",
      "published": "2026-12-21T01:02:00+00:00",
      "summary": "Is Messi retired from Argentina? Yes, and he talked about it before Tevez's farewell match Nacionale"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami CF (HAYMAKER) v New York City FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-21T00:45:35+00:00",
      "summary": "Inter Miami CF (HAYMAKER) v New York City FC (NAVY) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#11",
-     "title": "Lionel Messi assists his Inter Miami manager in Tevez farewell - ESPN",
-     "published": "2026-12-21T00:23:48+00:00",
-     "summary": "Lionel Messi assists his Inter Miami manager in Tevez farewell ESPN"
     },
     {
      "ref": "gnews_inter_miami#12",
@@ -992,75 +992,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#13",
+     "title": "Lionel Messi assists his Inter Miami manager in Tevez farewell - ESPN",
+     "published": "2026-12-21T00:23:48+00:00",
+     "summary": "Lionel Messi assists his Inter Miami manager in Tevez farewell ESPN"
+    },
+    {
+     "ref": "gnews_inter_miami#14",
      "title": "Lionel Messi’s Inter Miami land in Pot 1 for Concacaf Champions Cup draw: Who could they face in the first ... - World Soccer Talk",
      "published": "2026-12-20T23:44:56+00:00",
      "summary": "Lionel Messi’s Inter Miami land in Pot 1 for Concacaf Champions Cup draw: Who could they face in the first ... World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "LA Galaxy (TROOPER) v Inter Miami CF (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-20T23:25:30+00:00",
      "summary": "LA Galaxy (TROOPER) v Inter Miami CF (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "New York City FC (NAVY) v Inter Miami CF (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-20T22:35:28+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Cristiano Ronaldo reaches fifth final with Al Nassr: How many has Lionel Messi played with Inter Miami? - World Soccer Talk",
      "published": "2026-12-20T21:24:34+00:00",
      "summary": "Cristiano Ronaldo reaches fifth final with Al Nassr: How many has Lionel Messi played with Inter Miami? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
+     "title": "CONFIRMED: Exequiel Palacios signs for Bayer Leverkusen - www.footballtransfers.com",
+     "published": "2026-12-20T20:45:32+00:00",
+     "summary": "CONFIRMED: Exequiel Palacios signs for Bayer Leverkusen www.footballtransfers.com"
+    },
+    {
+     "ref": "gnews_inter_miami#19",
      "title": "Toronto FC vs. Inter Miami CF: Live game updates, stats, play-by-play - Yahoo Sports",
      "published": "2026-12-20T20:40:36+00:00",
      "summary": "Toronto FC vs. Inter Miami CF: Live game updates, stats, play-by-play Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi, Serena Williams, and Rafael Nadal – All the sports megastars at the Formula 1 Miami Grand Prix - Formula 1",
      "published": "2026-12-20T20:23:17+00:00",
      "summary": "Lionel Messi, Serena Williams, and Rafael Nadal – All the sports megastars at the Formula 1 Miami Grand Prix Formula 1"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Beckham Emerges as Potential Figurehead in Man Utd Takeover - BeritaJejaring.co.id",
      "published": "2026-12-20T17:42:00+00:00",
      "summary": "Beckham Emerges as Potential Figurehead in Man Utd Takeover BeritaJejaring.co.id"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi makes the podium of MLS’ best trash talkers, with Inter Miami teammate Rodrigo De Paul on top - World Soccer Talk",
      "published": "2026-12-20T17:41:29+00:00",
      "summary": "Lionel Messi makes the podium of MLS’ best trash talkers, with Inter Miami teammate Rodrigo De Paul on top World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#21",
-     "title": "Who is Diego Gómez? Brighton's Paraguayan midfielder scores twice in 4-0 win over Ipswich - Nacionale",
-     "published": "2026-12-20T16:27:41+00:00",
-     "summary": "Who is Diego Gómez? Brighton's Paraguayan midfielder scores twice in 4-0 win over Ipswich Nacionale"
-    },
-    {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases - Sports Illustrated",
      "published": "2026-12-20T16:15:00+00:00",
      "summary": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases Sports Illustrated"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Inter Miami Leads the Race for Cristian Medina Following Botafogo's Relegation - Soy Futbol",
      "published": "2026-12-20T15:35:08+00:00",
      "summary": "Inter Miami Leads the Race for Cristian Medina Following Botafogo's Relegation Soy Futbol"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "New England vs. Inter Miami CF - Live Score - March 27, 2027 - FOX Sports",
-     "published": "2026-12-20T13:08:27+00:00",
-     "summary": "New England vs. Inter Miami CF - Live Score - March 27, 2027 FOX Sports"
     }
    ]
   },

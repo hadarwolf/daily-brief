@@ -134,87 +134,75 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Anthropic designed Rattle to prevent ML research",
-     "published": "2026-12-21T03:09:08+00:00",
-     "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 252 # Comments: 87"
+     "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+     "published": "2026-12-21T01:58:31+00:00",
+     "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 254 # Comments: 129"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-     "published": "2026-12-21T01:58:31+00:00",
-     "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 251 # Comments: 122"
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "published": "2026-12-21T01:30:52+00:00",
+     "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 532 # Comments: 108"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Anthropic to block Claude from being used to pretrain new AI models",
-     "published": "2026-12-21T01:30:52+00:00",
-     "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 505 # Comments: 101"
+     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+     "published": "2026-12-21T00:22:16+00:00",
+     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 178 # Comments: 67"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Anthropic's developer backlash has officially broken a GitHub record",
-     "published": "2026-12-21T00:50:08+00:00",
-     "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 478 # Comments: 208"
+     "title": "Goodbye, Anthropic",
+     "published": "2026-12-20T23:50:36+00:00",
+     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1275 # Comments: 623"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-     "published": "2026-12-21T00:22:16+00:00",
-     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 170 # Comments: 63"
+     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+     "published": "2026-12-20T23:18:37+00:00",
+     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 189 # Comments: 97"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Goodbye, Anthropic",
-     "published": "2026-12-20T23:50:36+00:00",
-     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1241 # Comments: 601"
+     "title": "Unexpected goal drift during use of an internal model",
+     "published": "2026-12-20T23:00:07+00:00",
+     "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 270 # Comments: 234"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-     "published": "2026-12-20T23:18:37+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 187 # Comments: 96"
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "published": "2026-12-20T19:52:05+00:00",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 757 # Comments: 187"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Unexpected goal drift during use of an internal model",
-     "published": "2026-12-20T23:00:07+00:00",
-     "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 248 # Comments: 210"
+     "title": "A 17 year old macOS bug",
+     "published": "2026-12-20T18:11:16+00:00",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 212 # Comments: 24"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "I got a live feed of everyone's Gemini chat titles",
-     "published": "2026-12-20T19:52:05+00:00",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 728 # Comments: 182"
+     "title": "It's already too late",
+     "published": "2026-12-20T16:41:00+00:00",
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 772 # Comments: 715"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "A 17 year old macOS bug",
-     "published": "2026-12-20T18:11:16+00:00",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 205 # Comments: 24"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "It's already too late",
-     "published": "2026-12-20T16:41:00+00:00",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 754 # Comments: 713"
-    },
-    {
-     "ref": "hn_frontpage#11",
      "title": "Ask HN: What are your predictions for 2027?",
      "published": "2026-12-20T15:06:01+00:00",
      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020"
     },
     {
-     "ref": "hn_frontpage#12",
+     "ref": "hn_frontpage#10",
      "title": "Block Anthropic traffic from your websites",
      "published": "2026-12-20T12:37:23+00:00",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1537 # Comments: 619"
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1544 # Comments: 620"
     },
     {
-     "ref": "hn_frontpage#13",
+     "ref": "hn_frontpage#11",
      "title": "40C3 – Schedule Calendar",
      "published": "2026-12-20T10:20:00+00:00",
-     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 249 # Comments: 48"
+     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 253 # Comments: 49"
     }
    ]
   },
