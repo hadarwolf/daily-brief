@@ -1,0 +1,186 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-21",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-21T03:46:40+00:00",
+  "stories": [
+    {
+      "id": "haredi-draft-law",
+      "kind": "news",
+      "en": {
+        "headline": "Government Unanimously Advances Haredi Draft-Exemption Framework",
+        "scroll": "Israel's government unanimously approved a plan to draft a military-service law for yeshiva students and freeze draft-dodger arrests, fulfilling a coalition pledge to Haredi parties.",
+        "coffee": "On Sunday, the Eizenkot government unanimously approved a decision titled \"Regulating Service,\" put forward by Prime Minister Gadi Eizenkot and Defense Minister Avigdor Lieberman. It creates a committee tasked with drafting, within about two months, a framework that regulates both military service and exemptions from it for full-time yeshiva students, and it freezes arrests of Haredi draft evaders in the meantime by changing enforcement policy.\n\nThe move fulfills a commitment made to the Haredi parties during this month's coalition talks: in exchange for joining the government, they were promised progress on a law exempting yeshiva students from conscription, an issue that has destabilized Israeli governments for two decades. Inside United Torah Judaism, officials reportedly believe the move pays off politically either way, since the party's electoral exposure is judged limited even if the process ultimately fails.\n\nCritics, including an IDF source and commentators, argue the step avoids the underlying problem of the military's manpower shortage and entrenches a split between citizens who serve and citizens who receive exemptions and benefits. The attorney general's office has separately told the High Court the state cannot keep funding yeshiva studies for men liable for the draft, and a deputy attorney general told ministers no framework that fails to advance enlistment will be allowed to stand. Watch for the committee's recommendations, due in about two months.",
+        "deep": "## Background\nFor decades, Haredi (ultra-Orthodox) men studying full-time in yeshivas have received a blanket exemption from Israel's mandatory military service, an arrangement that has survived repeated High Court petitions and more than one coalition crisis. Israel's Supreme Court struck down the previous legal basis for the exemption, the so-called Tal Law, in 2012 for failing to meet constitutional equality standards, and struck down a successor framework again in 2017, forcing the Knesset back to the drawing board each time. No government since has passed a framework the court has accepted, so the arrangement has run for years on temporary extensions. The issue became especially charged after the war that began in October 2023, when reservists carried a disproportionate burden while Haredi enlistment stayed minimal. The four Haredi-aligned parties joined Prime Minister Gadi Eizenkot's government on condition that a legislative solution to the exemption question would move forward.\n\n## The decision\nOn Sunday, the government unanimously approved a decision drafted jointly by Eizenkot and Defense Minister Avigdor Lieberman, titled \"Regulating Service.\" It does two things: it sets up a committee charged with producing, within roughly two months, a framework that regulates both military service and exemptions for yeshiva students; and it changes enforcement policy so that arrests of Haredi draft evaders are frozen while the committee works. The decision follows through on a commitment made during this month's coalition negotiations with the Haredi parties, and legal advisers reportedly signed off on it before it reached the cabinet.\n\n## Political calculus\nInside United Torah Judaism, the Haredi party most associated with the issue, officials are said to view the move as a win either way: if the process produces an acceptable exemption law, the party can claim the achievement it joined the government to secure; if it collapses, the party's electoral exposure is judged to be limited, since much of the Haredi public already backs the move regardless of outcome. That calculation helps explain why the decision passed without dissent in a government spanning a wide political range.\n\n## Second-order effects\nThe legal establishment has already signaled this will not be settled easily. The attorney general's office has told the High Court of Justice that the state is not permitted to keep funding Torah studies for men who are liable for the draft, and a deputy attorney general told ministers directly that no framework failing to actually advance enlistment will be approved. An IDF source, separately, said solutions for Haredi enlistment already exist and that the real problem is the military's overall manpower shortage, not the status of yeshiva students specifically.\n\nCritics argue the decision sidesteps rather than solves that shortage, warning it hardens a two-tier system: one set of obligations and rights for citizens who serve and risk their lives, another for citizens who receive exemptions and state benefits. One widely read commentary framed the army's chief of staff as the only remaining figure able to halt what it called a \"collapse.\"\n\n## What to watch\nWatch for the committee's recommendations, due within about two months, whether they survive the legal scrutiny that has already been signaled, and whether the immediate freeze on draft-dodger arrests itself becomes a flashpoint, since it takes effect now while the harder legislative work is still ahead. Given that the two previous frameworks were both struck down by the Supreme Court, the committee's central challenge is less drafting language the coalition can live with than drafting language the court will not strike down a third time."
+      },
+      "he": {
+        "headline": "הממשלה אישרה פה אחד: צעד ראשון לקראת חוק פטור מגיוס לחרדים",
+        "scroll": "הממשלה אישרה פה אחד תוכנית לגיבוש חוק פטור מגיוס לישיבות ולהקפאת מעצרי עריקים חרדים, בהתאם להבטחה שניתנה למפלגות החרדיות בהסכמים הקואליציוניים.",
+        "coffee": "ממשלת איזנקוט אישרה אתמול (ראשון) פה אחד את ההחלטה \"הסדרת השירות\", שהגישו ראש הממשלה גדי איזנקוט ושר הביטחון אביגדור ליברמן. ההחלטה מקימה ועדה שתגבש בתוך כחודשיים מתווה להסדרת השירות הצבאי והפטור ממנו עבור לומדי תורה, ובמקביל מקפיאה, באמצעות שינוי מדיניות האכיפה, את מעצרי העריקים החרדים עד שהוועדה תסיים את עבודתה.\n\nהצעד מממש הבטחה שניתנה למפלגות החרדיות במסגרת המשא ומתן הקואליציוני החודש: בתמורה להצטרפותן לממשלה, הובטח להן קידום חוק שיפטור לומדי תורה משירות צבאי - סוגיה שמערערת ממשלות בישראל כבר כעשרים שנה. בתוך יהדות התורה, כך דווח, מעריכים שהמהלך משתלם פוליטית כך או כך, שכן ההצטרפות לקואליציה כמעט ואינה כרוכה בסיכון אלקטורלי.\n\nמבקרים, ובהם גורם בצה\"ל ופרשנים, מזהירים שהצעד עוקף את הבעיה האמיתית - מצוקת כוח האדם בצבא - ומנציח מציאות של שתי מערכות זכויות וחובות. היועצת המשפטית לממשלה כבר הודיעה לבג\"ץ שהמדינה אינה רשאית להמשיך ולממן לימודי תורה למי שחייבים בגיוס, והמשנה שלה אמרה לשרים שלא יאושר מתווה שאינו מקדם גיוס בפועל. כדאי לעקוב אחרי המלצות הוועדה בעוד כחודשיים.",
+        "deep": "## רקע\nכבר עשרות שנים זוכים גברים חרדים הלומדים בישיבות במשרה מלאה לפטור גורף משירות צבאי חובה, הסדר ששרד עתירות חוזרות לבג\"ץ ולא מעט משברים קואליציוניים. בג\"ץ פסל את הבסיס המשפטי הקודם לפטור, \"חוק טל\", כבר ב-2012 בטענה שאינו עומד בעקרון השוויון, ופסל ב-2017 גם את המתווה שבא בעקבותיו, וכך הכנסת נאלצה שוב ושוב לחזור לשולחן השרטוטים. אף ממשלה מאז לא העבירה מתווה שעמד במבחן בג\"ץ, כך שההסדר נמשך שנים על בסיס הארכות זמניות. הסוגיה נעשתה רגישה במיוחד מאז המלחמה שפרצה באוקטובר 2023, כשחיילי המילואים נשאו בנטל כבד בעוד הגיוס בציבור החרדי נותר זניח. ארבע המפלגות החרדיות הצטרפו לממשלתו של ראש הממשלה גדי איזנקוט בתנאי שיקודם פתרון חקיקתי לסוגיית הפטור.\n\n## ההחלטה\nאתמול (ראשון) אישרה הממשלה פה אחד החלטה שגיבשו יחד איזנקוט ושר הביטחון אביגדור ליברמן, תחת הכותרת \"הסדרת השירות\". ההחלטה כוללת שני מרכיבים: הקמת ועדה שתגבש, תוך כחודשיים, מתווה שיסדיר גם את השירות הצבאי וגם את הפטור ממנו עבור לומדי תורה; ושינוי מדיניות האכיפה כך שמעצרי העריקים החרדים יוקפאו בזמן שהוועדה פועלת. ההחלטה מממשת סיכום שהושג החודש במשא ומתן הקואליציוני עם המפלגות החרדיות, ולפי הדיווחים הייעוץ המשפטי אישר אותה עוד לפני שהגיעה לשולחן הממשלה.\n\n## החישוב הפוליטי\nבתוך יהדות התורה, המפלגה החרדית שנמצאת במרכז הסוגיה, מעריכים כי ההימור משתלם כך או כך: אם התהליך יניב חוק פטור מקובל, תוכל המפלגה לטעון להישג שלשמו הצטרפה לממשלה; ואם ייכשל, הפגיעה האלקטורלית צפויה להיות מוגבלת, שכן חלק ניכר מהציבור החרדי תומך במהלך בלי קשר לתוצאתו. חישוב זה הוא חלק מהסיבה שההחלטה עברה ללא מתנגדים בממשלה המורכבת מטווח פוליטי רחב.\n\n## השלכות\nהממסד המשפטי כבר איתת שהסוגיה לא תיסגר בקלות: היועצת המשפטית לממשלה הודיעה לבג\"ץ שהמדינה אינה רשאית להמשיך ולממן לימודים תורניים של מי שחייבים בגיוס, והמשנה שלה אמרה לשרים במפורש כי לא יאושר מתווה שאינו מקדם גיוס בפועל. גורם בצה\"ל, מצדו, ציין כי פתרונות לחרדים קיימים ממילא, וכי הבעיה המרכזית היא מצוקת כוח האדם הכוללת בצבא - לא מעמדם של לומדי התורה בפני עצמו.\n\nמבקרי ההחלטה טוענים שהיא עוקפת ולא פותרת את הבעיה: הצבתה כעובדה מוגמרת, לדבריהם, מנציחה מצב של שתי מערכות זכויות וחובות - אחת למי שמשרתים, נלחמים ומסכנים את חייהם, ואחרת למי שמקבלים פטור והטבות כלכליות. פרשנות אחת תיארה את הרמטכ\"ל כגורם היחיד שעדיין יכול לעצור את מה שהיא כינתה \"הקריסה\".\n\n## מה לעקוב אחריו\nכדאי לעקוב אחרי המלצות הוועדה שצפויות בעוד כחודשיים, אחרי השאלה האם יתגבש בעקבותיהן הצעת חוק בפועל, ואחרי האופן שבו יגיב הממסד המשפטי - שכבר סימן קווים אדומים - למתווה שיתגבש. מכיוון ששני המתווים הקודמים נפסלו על ידי בג\"ץ, האתגר המרכזי של הוועדה הוא פחות לנסח טקסט שהקואליציה תחיה איתו ויותר לנסח טקסט שבג\"ץ לא יפסול בפעם השלישית."
+      },
+      "tags": [
+        "haredi-draft",
+        "eizenkot-government",
+        "knesset",
+        "coalition"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שבוע למינוי הוועדה, חודשיים להמלצות: מתווה הפטור גיוס שאושר - והביקורת",
+          "url": "https://www.walla.co.il/news/politics/383966851"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הפטור מגיוס לחרדים יוצא לדרך: הממשלה אישרה פה אחד את הסדר השירות",
+          "url": "https://www.walla.co.il/news/politics/383966731"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הקפאת מעצרי עריקים והתנעת חוק הפטור מגיוס: ההחלטה שתובא ביום ראשון לממשלה",
+          "url": "https://www.walla.co.il/news/politics/383966541"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ההימור של יהדות התורה: גם ב\"כישלון מוחלט\" - לא מפסידים",
+          "url": "https://www.walla.co.il/news/politics/383966621"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "היועמ\"שית לבג\"ץ: המדינה לא רשאית לממן לימודים תורניים של חייבי גיוס - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYTRaY0ZBSGZZUFM4NzFPY05ZeFNKcXlJVWtwdWMyZ04wNjhSVllGYm9uM0FjNzl4RlZaZU90d19nbXE1X2t0NnlXUE9Qd0RhemphYlUtbV9ZcVZCVUNCdkFEYWxfSGM?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "המשנה ליועמ\"שית לשרים: \"לא נאפשר מתווה שלא יקדם גיוס\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WTVdYdFFwTXppUVpJczZqNFF3R2JsNWM0U0hCVngyVDRfNGNVSmE1ekg5S1ZkMm94aGxJSU5vOGU0ZktnWDMwcU9TZnU4VmJGa2JDbmkycjZGbVM4RF84bXIyTW9IdEk?oc=5"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "גורם בצה\"ל על החלטת הממשלה: \"המענים לחרדים קיימים, יש לטפל בבעיית כוח האדם\" - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJc29hV1hQbFNkUG1uN2FpWlFQaW9tQ3JmVUI1NU5nSlZyVmVfOHNtRGEwUzJrQTJmRzh1elB0eVp1ZXdmLS1sajROZExTaGlESEJTcGxjV1ItdHg5SGJsZ3dFSTBjcmc?oc=5"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "היחיד שיכול לעצור את הקריסה הוא הרמטכ\"ל",
+          "url": "https://www.ynet.co.il/news/article/by6la00rw7x"
+        }
+      ]
+    },
+    {
+      "id": "protest-violence-netanyahu-hq",
+      "kind": "news",
+      "en": {
+        "headline": "Weekend Protests Against Israel's Government Turn Violent as Netanyahu Builds Operation to Topple It",
+        "scroll": "Right-wing protests against Israel's government turned violent over the weekend - rioters tried to reach a minister's home and attacked an Arab bus driver - as opposition leader Netanyahu quietly built a campaign to bring the coalition down.",
+        "coffee": "Protests against Prime Minister Gadi Eizenkot's government turned violent over the weekend. On Tel Aviv's Ayalon highway, police arrested 51 people Saturday night; at least 24 were minors, and a senior police commander said he hadn't seen violence like it in years. On Sunday, protesters near Public Security Minister Yair Golan's home in Rosh HaAyin tried to breach a police line, set a tree and a trash bin on fire, and attacked an Arab bus driver passing through; three people, including two teenagers, were arrested. Online incitement called for Golan's death and compared him to a Hamas leader, while separate posts demanded a Haredi rabbi be put \"before a firing squad.\"\n\nEizenkot condemned the violence at Sunday's cabinet meeting and, days earlier, had warned that attempts to \"set Israel's streets on fire\" could \"cost blood.\" Golan proposed a ministerial committee with the Shin Bet, chaired by Eizenkot, to address the unrest; Likud called it a step toward a \"minister of the Interior dictatorship.\" Separately, opposition leader Benjamin Netanyahu has quietly assembled a campaign operation - including a retired general, protest organizers and a businessman - aimed at bringing the government down. A new poll found a majority both support the planned state inquiry into October 7 and support the protests against the government.",
+        "deep": "## Background\nBenjamin Netanyahu, now the opposition leader, gave way to Prime Minister Gadi Eizenkot, whose government includes Defense Minister Avigdor Lieberman, Foreign Minister Yair Lapid and Public Security Minister Yair Golan. Since taking office, the new government has faced a sustained wave of right-wing street protests. Over the past weekend, those protests turned violent on two fronts nearly at once: a mass confrontation with police on Tel Aviv's Ayalon highway, and a separate attempt to reach Golan's private home in Rosh HaAyin.\n\n## The weekend's events\nOn Saturday night, rioters on the Ayalon clashed with police; a senior Tel Aviv police commander said he could not recall violence of that scale \"in years\" and credited his officers with preventing a \"mass disaster.\" Fifty-one people were arrested; 31 were released under restrictions without being brought before a judge, about 20 more faced remand hearings, and at least 24 of those detained were minors. A former deputy police commissioner said in a published interview that the Ayalon rioters \"should be jailed.\"\n\nOn Sunday, protesters gathered near Golan's home, tried to break through a police line, set fire to a tree and a trash bin, and attacked an Arab bus driver passing by; police pushed the crowd back. Three people were arrested, including two teenagers. Police are also checking whether a bullet found near Golan's home days earlier, after an separate protest there, had been deliberately placed as a threat.\n\n## Response and escalation\nAt Sunday's cabinet meeting, Eizenkot condemned the violence against police and said the right to protest would keep being protected, but that \"whoever pushes toward violence in the streets to advance a political agenda is doing something dangerous; this cannot be allowed to happen.\" Days earlier, in a message ahead of the Sabbath, he had warned that attempts \"to set Israel's streets on fire\" could \"cost blood,\" and pledged the government \"will not stand idly by in the face of a violent hunting campaign against Israel's Arab citizens.\"\n\nOnline, the unrest was accompanied by explicit incitement: posts called for Golan to be hanged and compared him to a Hamas leader; other posts, aimed at a Haredi rabbi tied to the coalition, called for him to be put \"before a firing squad.\" Separately, protest organizers Berale Crombie and Roi Kirshberg rejected responsibility for the violence, accused police of selective enforcement and the media of ignoring peaceful demonstrators, while insisting \"we must not be dragged into these events, it will cost us.\"\n\nGolan responded by proposing a ministerial committee, including the Shin Bet and chaired by Eizenkot, to address what he called attempted lynchings, incitement and racism threatening democracy. Likud rejected the idea outright, branding it a step toward a \"minister of the Interior dictatorship.\"\n\n## Second-order effects and what to watch\nAway from the streets, opposition leader Netanyahu has quietly assembled a campaign operation aimed at toppling the Eizenkot government, built around fundraising, grassroots organizing and a political arm. Reported members include Brig. Gen. (res.) Amir Avivi, right-wing protest organizer Berale Crombie, Omer Rahamim - who resigned this week as director-general of the Yesha settler council - and businessman Avi Gross.\n\nA new poll by the Lazar Research Institute, commissioned by Maariv, found public opinion doesn't split along the usual lines: a majority supports the government's decision to set up a state commission of inquiry into October 7, and a majority also backs the right-wing protests against the government, including the road blockages involved. That overlap suggests the unrest reflects something broader than a simple coalition-versus-opposition divide.\n\nWatch for whether Golan's ministerial-committee proposal advances despite Likud's opposition, whether further violence follows if the weekend's pattern repeats, and how Netanyahu's formal campaign operation intersects with the more loosely organized street protests going forward."
+      },
+      "he": {
+        "headline": "סוף שבוע של אלימות בהפגנות הימין, ונתניהו מקים מטה להפלת הממשלה",
+        "scroll": "הפגנות הימין נגד ממשלת איזנקוט הסלימו לאלימות בסוף השבוע - ניסיון להגיע לבית השר גולן ותקיפת נהג אוטובוס ערבי - בעוד נתניהו מקים בשקט מטה להפלת הקואליציה.",
+        "coffee": "ההפגנות נגד ממשלת ראש הממשלה גדי איזנקוט הסלימו בסוף השבוע לאלימות של ממש. בנתיבי איילון בתל אביב עצרה המשטרה בליל שבת 51 בני אדם, לפחות 24 מהם קטינים, ומפקד משטרתי בכיר אמר שלא זכר אלימות כזאת שנים. ביום ראשון ניסו מפגינים ליד ביתו של השר לביטחון הפנים יאיר גולן בראש העין לפרוץ מחסום משטרתי, הציתו עץ ופח אשפה ותקפו נהג אוטובוס ערבי שעבר במקום; שלושה נעצרו, בהם שני קטינים. ברשתות החברתיות נקראו קריאות למותו של גולן, שהושווה למנהיג חמאס, וקריאות נפרדות נגד רב חרדי לנקוט בו \"כיתת יורים\".\n\nאיזנקוט גינה את האלימות בישיבת הממשלה, ובמסר קודם, לפני שבת, הזהיר שניסיונות \"להבעיר את רחובות ישראל\" עלולים \"לגבות מחיר דמים\". גולן הציע להקים ועדת שרים בשיתוף השב\"כ, בראשות איזנקוט, להתמודדות עם האלימות; בליכוד תקפו את ההצעה וכינו אותה צעד לעבר \"דיקטטורת הפנים\". במקביל, יו\"ר האופוזיציה בנימין נתניהו הקים בשקט מטה - שכולל אלוף במיל', מארגני הפגנות ואיש עסקים - שמטרתו להפיל את הממשלה. סקר חדש מצא שרוב הציבור תומך גם בוועדת החקירה הממלכתית לאירועי 7 באוקטובר וגם בהפגנות נגד הממשלה.",
+        "deep": "## רקע\nבנימין נתניהו, כיום יו\"ר האופוזיציה, פינה את ראשות הממשלה לגדי איזנקוט, שבממשלתו מכהנים גם שר הביטחון אביגדור ליברמן, שר החוץ יאיר לפיד והשר לביטחון הפנים יאיר גולן. מאז כניסתה לתפקיד מתמודדת הממשלה החדשה עם גל מתמשך של הפגנות ימין ברחובות. בסוף השבוע האחרון הסלימו ההפגנות לאלימות בשתי חזיתות כמעט בבת אחת: עימות המוני עם המשטרה בנתיבי איילון בתל אביב, וניסיון נפרד להגיע לביתו הפרטי של גולן בראש העין.\n\n## אירועי סוף השבוע\nבליל שבת התעמתו מפגינים עם שוטרים בנתיבי איילון; מפקד משטרתי בכיר בתל אביב אמר שלא זכר אלימות בהיקף כזה \"שנים\", וטען שהצליח למנוע \"אסון המוני\" בירידה לכביש. חמישים ואחד בני אדם נעצרו; 31 שוחררו בתנאים מגבילים מבלי שהובאו בפני שופט, כ-20 נוספים הובאו לדיוני הארכת מעצר, ולפחות 24 מהעצורים היו קטינים. סגן מפכ\"ל לשעבר אמר בראיון שפורסם כי \"המתפרעים באיילון צריכים להיכלא\".\n\nביום ראשון התכנסו מפגינים ליד ביתו של גולן, ניסו לפרוץ מחסום משטרתי, הציתו עץ ופח אשפה, ותקפו נהג אוטובוס ערבי שעבר באזור; המשטרה הדפה את הקהל. שלושה נעצרו, בהם שני נערים. המשטרה בודקת גם האם קליע שנמצא ליד ביתו של גולן, בעקבות הפגנה קודמת מול ביתו, הונח שם במכוון כאיום.\n\n## תגובות והסלמה\nבישיבת הממשלה ביום ראשון גינה איזנקוט את האלימות כלפי השוטרים ואמר שזכות המחאה תמשיך להישמר, אך ש\"מי שדוחף לאלימות ברחובות כדי לקדם אג'נדה פוליטית עושה דבר מסוכן, לא ניתן לזה לקרות\". כמה ימים קודם לכן, במסר לקראת שבת, הזהיר שניסיונות \"להבעיר את רחובות ישראל\" עלולים \"לגבות מחיר דמים\", והתחייב שהממשלה \"לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד אזרחי ישראל הערבים\".\n\nברשת ליוותה את האלימות הסתה גלויה: קריאות לתלות את גולן, השוואות בינו למנהיג חמאס, וקריאות נפרדות, שכוונו נגד רב חרדי המזוהה עם הקואליציה, להעמידו \"מול כיתת יורים\". מארגני ההפגנה ברל'ה קרומבי ורועי קירשברג דחו את האחריות לאלימות, טענו שהמשטרה אוכפת את החוק באופן בררני ושהתקשורת מתעלמת ממפגינים שקטים, אך הוסיפו: \"אסור לנו להיגרר לאירועים האלה, זה יגרום לנו להפסיד\".\n\nגולן, מצדו, הציע להקים ועדת שרים בשיתוף השב\"כ, בראשות איזנקוט, להתמודדות עם מה שכינה ניסיונות לינץ', הסתה וגזענות המאיימים על הדמוקרטיה. בליכוד דחו את ההצעה על הסף וכינו אותה צעד לעבר \"דיקטטורת הפנים\".\n\n## השלכות ומה לעקוב אחריו\nהרחק מהרחוב, יו\"ר האופוזיציה נתניהו הקים בשקט מערך שמטרתו להפיל את ממשלת איזנקוט, המבוסס על גיוס כספים, פעילות שטח וזרוע פוליטית. בין החברים המדווחים: תא\"ל במיל' אמיר אביבי, מארגן הפגנות הימין ברל'ה קרומבי, עומר רחמים - שהתפטר השבוע מתפקיד מנכ\"ל מועצת יש\"ע - ואיש העסקים אבי גרוס.\n\nסקר חדש של מכון \"לזר מחקרים\" עבור מעריב מצא שדעת הציבור אינה נחלקת לפי הקווים הרגילים: רוב תומך בהחלטת הממשלה להקים ועדת חקירה ממלכתית ל-7 באוקטובר, ורוב תומך גם בהפגנות הימין נגד הממשלה, כולל חסימות הכבישים הכרוכות בהן. החפיפה הזאת מרמזת שהמהומה משקפת משהו רחב יותר מהתחלקות פשוטה בין קואליציה לאופוזיציה.\n\nכדאי לעקוב אחרי השאלה האם הצעתו של גולן לוועדת השרים תתקדם חרף התנגדות הליכוד, האם סוף השבוע הבא יחזור על אותה תבנית אלימה, והאופן שבו יצטלבו המערך הפוליטי המאורגן של נתניהו עם ההפגנות הרחוביות הספונטניות יותר."
+      },
+      "tags": [
+        "protests",
+        "yair-golan",
+        "netanyahu",
+        "public-security"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "גיוס כספים, פעילות שטח וזרוע פוליטית: נתניהו מקים מטה להפלת ממשלת איזנקוט",
+          "url": "https://www.walla.co.il/news/politics/383966888"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "סגן המפכ\"ל לשעבר: \"המתפרעים באיילון צריכים להיכלא\" | הריאיון המלא - וכמה מהעצורים שוחררו?",
+          "url": "https://www.walla.co.il/news/politics/383966834"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "לאחר המהומות - איזנקוט דוחה את הטענות: \"אלה המצאות כדי לדרבן את ההמון\"",
+          "url": "https://www.walla.co.il/news/politics/383966805"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט מזהיר: \"הניסיונות להבעיר את רחובות ישראל עלולים לגבות מחיר דמים\"",
+          "url": "https://www.walla.co.il/news/politics/383966649"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הציבור מבולבל? הסקר שמערער את החלוקה המסורתית בין ימין לשמאל",
+          "url": "https://www.walla.co.il/news/politics/383966590"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "הפגנות הימין מסלימות: מי יוצא לרחוב ומה המטרה של המחאה",
+          "url": "https://www.ynet.co.il/news/theheadline/article/bj8pam21h"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "מפגינים ניסו להגיע לבית של גולן והציתו אש; קריאות קשות בהסתה לרציחתו: \"לתלות בקפלן\"",
+          "url": "https://www.ynet.co.il/news/article/bjsnios11xx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"אי אפשר לטפל בזה רק עם המשטרה\": ההצעה החדשה של גולן - והמתקפה בליכוד",
+          "url": "https://www.ynet.co.il/news/article/h1avasszqx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "מפקד המשטרה בשטח: \"מנענו אסון המוני בירידה לאיילון. לא זוכר אלימות כזו שנים\"",
+          "url": "https://www.ynet.co.il/news/article/bjdc0ir11ml"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "עשרות תקפו נהג אוטובוס ערבי בהפגנה ליד ביתו של יאיר גולן בראש העין",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-94fc-d329-a1a6-bffefe6b0000"
+        },
+        {
+          "outlet": "כאן חדשות (via Google News)",
+          "title": "מפגינים חסמו נהג אוטובוס ערבי ליד ביתו של השר גולן, מחאה מול ביתה של ח\"כ אוחנה - כאן 11",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vemdqMklUN3ZYV1ZFZ0ZCU3R6MGIzc3RJTkFNRExHNFlmWVVwamhJaDNqUUItaEJWS19RR3pVV0xqOGFYWV92ZlpQeHByQ2RtcTdyLTAwYmU0eVR6YVd6TE9JRUFxN1E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "shin-bet-surveils-arab-parties",
+      "kind": "news",
+      "en": {
+        "headline": "Haaretz: Shin Bet Chief Ordered Surveillance of Arab-Led Parties",
+        "scroll": "Haaretz reported that Shin Bet chief David Zini and his deputy directed surveillance this year of Hadash, Balad and Maki, prompting Arab lawmakers to call for his dismissal.",
+        "coffee": "Haaretz reported that Shin Bet director David Zini and his deputy instructed the agency this year to monitor the Arab-Jewish party Hadash, along with Balad and Maki, on the grounds that the parties were \"increasing nationalism.\" According to the report, the two have for months treated Arab citizens of Israel as a potential security concern more broadly, including viewing the movement of Arab citizens into Jewish-majority cities as something to track. They justified the surveillance directive internally by arguing the parties' activity could provoke violence against Jews.\n\nThe report drew an immediate response from lawmakers affiliated with the monitored parties. MK Ofer Jabareen said that had Zini applied the same scrutiny to Jewish Zionist parties, \"he would already have been fired,\" and called for his dismissal. He accused Zini of being \"willing to cross every line in an attempt to bring us back to the days of military rule\" - a reference to the military administration that governed Arab citizens' movement and civil rights until 1966.\n\nWatch for whether lawmakers beyond the directly affected parties respond, and whether the Shin Bet issues any on-record reply - it stayed silent as of Sunday.",
+        "deep": "## Background\nIsrael's Shin Bet is the domestic security agency responsible for counter-terrorism and internal security. It operates under a 2002 law that is supposed to confine its mandate to protecting state security, and its activity is formally overseen by a ministerial committee and a Knesset subcommittee, both of which work mostly behind closed doors given the sensitivity of the material involved. Its director is currently David Zini. Arab citizens of Israel, roughly a fifth of the population, are represented in the Knesset mainly by Hadash (a Jewish-Arab party), Balad and Ta'al, which have run in various configurations as a joint list, alongside the separate Islamist party Ra'am. Until 1966, Arab citizens of the state lived for nearly two decades under a military administration that restricted their movement and civil rights; the memory of that period remains a touchstone in Arab-Israeli political discourse whenever state security bodies are seen as treating Arab citizens as a bloc to monitor.\n\n## The report\nAccording to Haaretz, Shin Bet director David Zini and his deputy this year instructed the agency to surveil three parties associated with Arab citizens - Hadash, Balad and Maki, the Israeli Communist Party that forms Hadash's core - on the stated grounds that the parties were \"increasing nationalism.\" The report said the two have for months flagged Arab citizens of Israel more broadly as a security concern, including treating the movement of Arab citizens into Jewish-majority cities, and the social mixing that results, as something to track. The internal justification, per the report, was that the parties' political activity could trigger violence against Jews.\n\n## Reaction\nThe report prompted an immediate, sharp response from the parties named. MK Ofer Jabareen, from the list described in the report as \"Bemeshutefet\" (a joint Hadash-Ta'al ticket), said that had Zini applied the same level of monitoring to Jewish Zionist parties, \"he would already have been fired,\" and called for his dismissal. He added that Zini \"proves he is willing to cross every line in an attempt to bring us back to the days of military rule\" - a direct reference to the pre-1966 military administration.\n\n## Second-order effects\nThe episode surfaced amid a tense period for how the state treats its Arab citizens: the same days saw violent right-wing protests in which an Arab bus driver was attacked near a minister's home, alongside online rhetoric treating Arab citizens' presence in Jewish areas as a grievance. A domestic intelligence agency's leadership publicly tying a party's \"nationalism\" to a security threat - rather than a specific criminal or terror plot - raises the question of where the Shin Bet draws the line between monitoring incitement to violence and monitoring the lawful political activity of a minority community's elected representatives.\n\n## What to watch\nWatch for whether lawmakers outside the directly affected parties comment, whether Knesset oversight committees take up the report, and whether Zini or the Shin Bet issue any on-record response - both stayed silent as of Sunday. Also watch whether the report prompts any formal inquiry by the ministerial or parliamentary bodies that oversee the Shin Bet, since their mandate is precisely to police the line between legitimate security monitoring and surveillance of lawful political activity that this report puts in question."
+      },
+      "he": {
+        "headline": "חשיפת \"הארץ\": ראש השב\"כ הנחה לעקוב אחר מפלגות ערביות",
+        "scroll": "\"הארץ\" חשף שראש השב\"כ דוד זיני וסגנו הנחו השנה לעקוב אחר חד\"ש, בל\"ד ומק\"י, וחברי כנסת ערבים קוראים להדיחו.",
+        "coffee": "לפי חשיפת \"הארץ\", ראש השב\"כ דוד זיני וסגנו הנחו השנה את השירות לעקוב אחר חד\"ש, בל\"ד ומק\"י, בנימוק שהמפלגות \"מגבירות לאומנות\". לפי הדיווח, השניים מסמנים כבר חודשים את האזרחים הערבים כאיום ביטחוני באופן רחב יותר, ובכלל זה רואים במעבר אזרחים ערבים לערים יהודיות ובתערובת החברתית הנובעת מכך נושא למעקב. את ההנחייה הצדיקו פנימית בטענה שפעילות המפלגות עלולה לגרום לאלימות כלפי יהודים.\n\nהחשיפה עוררה תגובה חריפה מצד חברי הכנסת של המפלגות הנוגעות בדבר. ח\"כ ג'בארין, מהרשימה המתוארת בדיווח כ\"במשותפת\", אמר שאילו זיני היה עוקב באותה מידה אחרי מפלגות ציוניות, \"כבר היה מפוטר\", וקרא להדיחו. הוא הוסיף שזיני \"מוכיח שהוא מוכן לחצות כל גבול בניסיון להחזיר אותנו לימי הממשל הצבאי\" - התייחסות ישירה לממשל הצבאי שהוטל על אזרחי ישראל הערבים עד 1966.\n\nכדאי לעקוב אחרי השאלה האם חברי כנסת נוספים יגיבו, ואחרי תגובת השב\"כ עצמו, ששתק עד כה.",
+        "deep": "## רקע\nהשב\"כ הוא שירות הביטחון הפנימי של ישראל, האחראי בין היתר על מניעת טרור וריגול. פעילותו מוסדרת בחוק משנת 2002 שאמור להגביל את סמכויותיו להגנה על ביטחון המדינה, והיא כפופה פיקוחית לוועדת שרים ולוועדת משנה בכנסת, שתי ועדות הפועלות על פי רוב בדלתיים סגורות נוכח רגישות החומר. בראשו עומד כיום דוד זיני. האזרחים הערבים, כחמישית מאוכלוסיית ישראל, מיוצגים בכנסת בעיקר באמצעות חד\"ש (מפלגה יהודית-ערבית), בל\"ד ותע\"ל, שרצו לאורך השנים בהרכבים שונים כרשימה משותפת, ולצדן מפלגת רע\"ם הנפרדת. עד 1966 חיו אזרחי ישראל הערבים כמעט שני עשורים תחת ממשל צבאי שהגביל את תנועתם וזכויותיהם האזרחיות; הזיכרון של אותה תקופה נותר נקודת ייחוס מרכזית בשיח הפוליטי הערבי-ישראלי בכל פעם שגופי ביטחון המדינה נתפסים כמתייחסים לאזרחים הערבים כגוש שיש לעקוב אחריו.\n\n## החשיפה\nלפי \"הארץ\", ראש השב\"כ דוד זיני וסגנו הנחו השנה את השירות לעקוב אחר שלוש מפלגות הקשורות לציבור הערבי - חד\"ש, בל\"ד ומק\"י (המפלגה הקומוניסטית הישראלית, הגרעין של חד\"ש) - בנימוק שהן \"מגבירות לאומנות\". לפי הדיווח, השניים מסמנים כבר חודשים את האזרחים הערבים כאיום ביטחוני באופן רחב יותר, ובכלל זה את מעבר האזרחים הערבים לערים יהודיות ואת התערובת החברתית הנובעת מכך. ההצדקה הפנימית למהלך, לפי הדיווח, הייתה שפעילות המפלגות עלולה לגרום לאלימות כלפי יהודים.\n\n## התגובות\nהחשיפה עוררה תגובה מיידית וחריפה מצד חברי הכנסת של המפלגות הנוגעות בדבר. ח\"כ ג'בארין, מהרשימה המתוארת בדיווח כ\"במשותפת\", אמר שאילו זיני היה מפעיל אותה רמת מעקב על מפלגות ציוניות, \"כבר היה מפוטר\", וקרא להדיחו. הוא הוסיף שזיני \"מוכיח שהוא מוכן לחצות כל גבול בניסיון להחזיר אותנו לימי הממשל הצבאי\" - רמיזה ישירה לממשל הצבאי שהוטל על האזרחים הערבים עד 1966.\n\n## השלכות\nהפרשה מתפרסמת על רקע תקופה מתוחה ביחס המדינה לאזרחיה הערבים: באותם ימים ממש התרחשו הפגנות ימין אלימות שבמהלכן הותקף נהג אוטובוס ערבי ליד ביתו של שר, ולצדן שיח ברשת שמתייחס לנוכחות אזרחים ערבים בערים יהודיות כאל עילה לתלונה. כאשר הנהגת שירות ביטחון פנימי מקשרת בפומבי בין \"לאומנות\" של מפלגה לבין איום ביטחוני - ולא בין תכנון קונקרטי של פשע או טרור לבין איום כזה - עולה השאלה היכן השב\"כ מותח את הגבול בין מעקב אחר הסתה לאלימות לבין מעקב אחר פעילות פוליטית חוקית של נציגים נבחרים של ציבור מיעוט.\n\n## מה לעקוב אחריו\nכדאי לעקוב אחרי השאלה האם חברי כנסת נוספים, מעבר למפלגות שנפגעו ישירות, יגיבו לחשיפה, האם ועדות הכנסת הרלוונטיות יעלו את הנושא לדיון, והאם זיני או השב\"כ יגיבו באופן רשמי - שניהם שתקו נכון ליום ראשון. כדאי לעקוב גם אחרי השאלה האם החשיפה תוביל לבירור פורמלי מצד הגופים המפקחים על השב\"כ, שתפקידם בדיוק הוא לשמור על הגבול בין מעקב ביטחוני לגיטימי לבין מעקב אחר פעילות פוליטית חוקית - הגבול שהחשיפה הזאת מערערת."
+      },
+      "tags": [
+        "shin-bet",
+        "arab-israeli-politics",
+        "civil-rights"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "במשותפת תוקפים את זיני אחרי חשיפת \"הארץ\": \"אם היה עוקב אחרי הדמוקרטים כבר היה מפוטר\"",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-9523-d329-a1a6-bfab80640000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "זיני וסגנו הנחו השנה את שב\"כ לעקוב אחר חד\"ש, בל\"ד ומק\"י: \"הן מגבירות לאומנות\"",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-835a-de8a-abe2-9b5ab7e40000"
+        }
+      ]
+    }
+  ]
+}

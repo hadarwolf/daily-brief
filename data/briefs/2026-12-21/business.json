@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-21",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-21T03:46:40+00:00",
+  "stories": [
+    {
+      "id": "manchester-united-production-function",
+      "kind": "analysis",
+      "en": {
+        "headline": "Manchester United's Slump Is a Case Study in Broken Production Functions",
+        "scroll": "The Financial Times frames Manchester United's decline as an economics lesson: pouring in more spending can't fix a club whose production function — how money converts into results — is broken.",
+        "coffee": "Economists describe a firm's \"production function\" as the relationship between what it puts in — capital, labor, raw materials — and what it gets out. A well-run organization squeezes more output from the same inputs over time; a poorly run one needs ever more input just to stand still. The Financial Times argues Manchester United is now the textbook case of the second kind: spending on transfer fees and wages has kept climbing while results have kept sliding.\n\nThat gap matters because in professional football, spending is supposed to be the easiest lever to pull. Clubs can hire better players and coaches almost on demand, unlike firms that need years to build know-how. When money stops translating into performance, the usual culprits are decision-making and governance failures further up the chain — scouting misjudged, incentives misaligned between executives chasing short-term headlines and a squad that needs a long-term plan, or a principal-agent problem where those who spend the money don't bear the consequences when it fails.\n\nWhat to watch: whether any restructuring of Manchester United's football operations changes the ratio of spending to results, and whether rival clubs with similar wage bills but better governance keep outperforming them — the clearest sign the problem is organizational, not financial.",
+        "deep": "## Background\n\nIn economics, a production function describes how an organization turns inputs — capital, labor, technology, raw materials — into output. It is one of the oldest concepts in the field, used to explain everything from factory efficiency to national growth. Two firms can have identical budgets and still produce wildly different results if one has a better production function: smarter processes, clearer decision rights, people who know what they're doing. Economists call the gap \"total factor productivity\" — the part of output that spending alone can't explain.\n\nDiminishing returns is the usual first complication: beyond a point, pouring more of one input (say, cash) into a fixed process yields smaller and smaller gains. But a production function can also simply be broken — misconfigured in a way that no amount of extra input fixes, because the problem is upstream, in how decisions get made.\n\n## The story\n\nThe Financial Times picks Manchester United as its case study for this second, more severe problem. The club has for years been one of the highest spenders in English football on transfer fees and wages, yet its on-field results have kept sliding — a gap between input and output that is hard to explain with bad luck alone. Framing it as a \"broken production function\" is itself the point of the piece: it moves the conversation away from any single bad signing or managerial appointment, and toward the system that keeps producing them.\n\nThat system, in professional football, usually comes down to a small number of levers: recruitment (who identifies and signs players), coaching continuity (how much time a style of play gets before it's scrapped), and the incentives facing the executives who make those calls. When a club changes managers and sporting directors frequently, each new regime tends to recruit for its own philosophy, discard its predecessor's purchases, and reset the clock — multiplying spend without compounding any of it.\n\n## Second-order effects\n\nThe lesson generalizes well beyond football. Any organization that treats spending as a substitute for a working process — more marketing budget without a better product, more headcount without clearer ownership of decisions, more compute without a model that improves — risks the same trap: a line item that keeps growing next to a result that doesn't.\n\nFor a publicly traded club like Manchester United, the framing also has a market angle: investors and sponsors increasingly look past gross spend to wage-to-revenue ratios and spend-to-points efficiency, the same ratios analysts use to judge whether a company's R&D budget is actually buying innovation. A club whose production function is broken is, in financial terms, running at falling marginal productivity on its biggest cost line — and that is a governance problem the balance sheet alone won't reveal.\n\nThere is also a reputational feedback loop: fans and sponsors forgive a bad season, but a multi-year pattern of spend without results erodes the trust that gives executives room to make unpopular long-term calls, pushing them toward more of the short-term fixes that caused the problem in the first place.\n\n## What to watch next\n\nThree things would show whether the \"broken production function\" is being fixed rather than patched: whether recruitment and coaching decisions get insulated from short-term results pressure; whether the club's wage-to-performance ratio starts converging back toward its rivals rather than diverging further; and whether leadership changes, if they come, target the decision-making process itself rather than simply the names at the top. Absent that, the FT's framing suggests more spending will keep buying less."
+      },
+      "he": {
+        "headline": "הידרדרותה של מנצ'סטר יונייטד: שיעור בכלכלה על פונקציית ייצור שבורה",
+        "scroll": "ה-Financial Times טוען שהידרדרות מנצ'סטר יונייטד ממחישה עיקרון כלכלי: אי אפשר לתקן בכסף מועדון שבו פונקציית הייצור (production function) - האופן שבו כסף הופך לתוצאות - פשוט שבורה.",
+        "coffee": "כלכלנים מגדירים את \"פונקציית הייצור\" (production function) של ארגון כיחס בין מה שהוא מכניס – הון, עבודה, חומרי גלם – למה שהוא מוציא. ארגון מנוהל היטב סוחט עם הזמן יותר תפוקה מאותן תשומות; ארגון מנוהל גרוע צריך תשומות הולכות וגדלות רק כדי לשמור על מקומו. ה-Financial Times טוען שמנצ'סטר יונייטד הפכה כעת למקרה לדוגמה מהסוג השני: ההוצאה על דמי העברה ושכר ממשיכה לטפס, בעוד התוצאות על המגרש ממשיכות לרדת.\n\nהפער הזה חשוב כי בכדורגל המקצועני, הוצאה כספית אמורה להיות המנוף הקל ביותר להפעלה. מועדונים יכולים לגייס שחקנים ומאמנים טובים יותר כמעט לפי דרישה, בניגוד לחברות שצריכות שנים לבנות ידע וניסיון. כשכסף מפסיק להתרגם לביצועים, החשודים המיידיים הם כשלי קבלת החלטות וממשל תאגידי בדרג הגבוה יותר – סקאוטינג שגוי, תמריצים לא מיושרים בין מנהלים שרודפים אחרי כותרות לטווח קצר לבין סגל שזקוק לתוכנית ארוכת טווח, או \"בעיית נציג\" (principal-agent problem) שבה מי שמוציא את הכסף לא נושא בתוצאות כאשר הדבר נכשל.\n\nמה לעקוב אחריו: האם שינוי מבני בפעילות הכדורגל של מנצ'סטר יונייטד ישנה את היחס בין ההוצאה לתוצאות, והאם מועדונים מתחרים עם תקציבי שכר דומים אך ממשל טוב יותר ימשיכו להציג ביצועים טובים יותר – הסימן הברור ביותר לכך שהבעיה ארגונית ולא כספית.",
+        "deep": "## רקע\n\nבכלכלה, פונקציית ייצור (production function) מתארת כיצד ארגון הופך תשומות – הון, עבודה, טכנולוגיה, חומרי גלם – לתפוקה. זהו אחד המושגים הוותיקים בתחום, שמשמש להסביר הכל מיעילות של מפעל ועד צמיחה לאומית. לשני ארגונים יכול להיות תקציב זהה ועדיין להגיע לתוצאות שונות בתכלית, אם לאחד מהם יש פונקציית ייצור טובה יותר: תהליכים חכמים יותר, חלוקת סמכויות ברורה יותר, אנשים שיודעים מה הם עושים. כלכלנים מכנים את הפער הזה \"פריון כולל של גורמי הייצור\" (total factor productivity) – החלק בתפוקה שהוצאה כספית בלבד לא יכולה להסביר.\n\nתשואה פוחתת (diminishing returns) היא הסיבוך הראשון והנפוץ: מעבר לנקודה מסוימת, הזרמת עוד ועוד מתשומה אחת (למשל כסף) לתוך תהליך קבוע מניבה תוספת תפוקה קטנה והולכת. אבל פונקציית ייצור יכולה גם להיות פשוט שבורה – מכוונת בצורה לא נכונה כך שאף כמות נוספת של תשומה לא תתקן אותה, כי הבעיה נמצאת במקום גבוה יותר, באופן שבו מתקבלות ההחלטות.\n\n## הסיפור\n\nה-Financial Times בוחר במנצ'סטר יונייטד כמקרה הבוחן לבעיה השנייה והחמורה יותר. המועדון נמנה כבר שנים עם המוציאים הגדולים ביותר בכדורגל האנגלי על דמי העברה ושכר, ועדיין התוצאות שלו על המגרש ממשיכות לרדת – פער בין תשומה לתפוקה שקשה להסביר רק במזל רע. עצם המסגור כ\"פונקציית ייצור שבורה\" הוא הנקודה המרכזית של הכתבה: הוא מזיז את השיחה מרכישה כושלת בודדת או מינוי מאמן אחד, אל עבר המערכת שממשיכה להפיק אותם.\n\nהמערכת הזו, בכדורגל המקצועני, מצטמצמת בדרך כלל למספר קטן של מנופים: גיוס שחקנים (מי מזהה וחותם על שחקנים), רציפות אימונית (כמה זמן נותנים לסגנון משחק לפני שזונחים אותו), והתמריצים שעומדים בפני המנהלים שמקבלים את ההחלטות האלה. כשמועדון מחליף מאמנים ומנהלי כדורגל בתדירות גבוהה, כל הנהלה חדשה נוטה לגייס בהתאם לפילוסופיה שלה, לזנוח את הרכישות של קודמתה, ולאפס את השעון – מה שמכפיל את ההוצאה בלי לצבור ממנה דבר.\n\n## אפקטים מסדר שני\n\nהלקח הזה מתרחב הרבה מעבר לכדורגל. כל ארגון שמתייחס להוצאה כתחליף לתהליך עבודה תקין – עוד תקציב שיווק בלי מוצר טוב יותר, עוד כוח אדם בלי בעלות ברורה יותר על החלטות, עוד כוח חישוב בלי מודל שמשתפר – חשוף לאותה מלכודת: סעיף הוצאה שממשיך לגדול לצד תוצאה שלא.\n\nעבור מועדון נסחר כמו מנצ'סטר יונייטד, למסגור הזה יש גם זווית שוק: משקיעים וספונסרים בוחנים יותר ויותר לא את ההוצאה הגולמית אלא את היחס בין שכר להכנסות ואת יעילות ההוצאה ביחס לנקודות – אותם יחסים שאנליסטים משתמשים בהם כדי לשפוט אם תקציב מחקר ופיתוח של חברה אכן קונה חדשנות. מועדון שפונקציית הייצור שלו שבורה מריץ, במונחים פיננסיים, פריון שולי יורד על סעיף ההוצאה הגדול ביותר שלו – וזו בעיית ממשל תאגידי שהמאזן לבדו לא יחשוף.\n\nקיימת גם לולאת משוב מוניטינית: אוהדים וספונסרים סולחים על עונה גרועה, אבל דפוס רב-שנתי של הוצאה בלי תוצאות שוחק את האמון שמאפשר למנהלים לקבל החלטות ארוכות טווח שאינן פופולריות, ודוחף אותם דווקא לעוד פתרונות קצרי טווח – אלה שיצרו את הבעיה מלכתחילה.\n\n## מה לעקוב אחריו הלאה\n\nשלושה דברים יראו אם \"פונקציית הייצור השבורה\" באמת מתוקנת ולא רק מטופלת: האם החלטות הגיוס והאימון מתבודדות מלחץ תוצאות קצר-טווח; האם היחס בין שכר לביצועים של המועדון מתחיל להתכנס בחזרה לכיוון המתחרים במקום להמשיך ולהתרחק מהם; והאם שינויי הנהלה, אם יגיעו, יכוונו לתהליך קבלת ההחלטות עצמו ולא רק לשמות בראש הפירמידה. בהיעדר זה, המסגור של ה-FT מרמז שעוד הוצאה תמשיך לקנות פחות."
+      },
+      "tags": [
+        "manchester-united",
+        "sports-economics",
+        "corporate-governance",
+        "production-function"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "The economics of Manchester United’s decline",
+          "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4259.4502,
+      "prev_close": 4255.3701,
+      "change_pct": 0.1,
+      "as_of": "2026-12-18"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7301.3301,
+      "prev_close": 7196.6001,
+      "change_pct": 1.46,
+      "as_of": "2026-12-18"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3163,
+      "prev_close": 3.3317,
+      "change_pct": -0.46,
+      "as_of": "2026-12-21"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 87.99,
+      "prev_close": 90.02,
+      "change_pct": -2.26,
+      "as_of": "2026-12-20"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 45561.8906,
+      "prev_close": 47046.8398,
+      "change_pct": -3.16,
+      "as_of": "2026-12-21"
+    }
+  }
+}

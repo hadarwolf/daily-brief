@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-21",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-21T03:46:40+00:00",
+  "stories": [
+    {
+      "id": "word-soft-landing",
+      "kind": "word",
+      "en": {
+        "headline": "Soft landing (נחיתה רכה)",
+        "scroll": "A soft landing is when a central bank cools inflation with higher rates without tipping the economy into recession.",
+        "coffee": "A soft landing describes the rare outcome where a central bank raises interest rates enough to bring inflation down without causing a recession or a sharp rise in unemployment. It sits between two failure modes: doing too little, which lets inflation run; and doing too much, which causes a \"hard landing\" — a recession triggered by overly aggressive tightening.\n\nEconomists disagree on how often soft landings actually happen, and some argue you can only confirm one in hindsight, once growth has clearly held up for several quarters without a downturn.\n\nExample: \"The central bank is trying to thread the needle and engineer a soft landing without crushing the job market.\"",
+        "deep": "Use \"soft landing\" when talking about monetary policy, not fiscal policy or business strategy — it specifically describes a central bank's attempt to slow an overheating economy just enough to tame inflation, without pushing it into a recession. The phrase is borrowed from aviation, where a soft landing means touching down smoothly rather than crashing.\n\nA common confusion: people sometimes use it loosely for any outcome that avoids disaster, but strictly it refers to the inflation-vs-recession tradeoff a central bank is managing when it raises or lowers interest rates. The opposite, a \"hard landing,\" means the tightening went too far and the economy contracted.\n\nMore examples: \"Markets rallied on hopes of a soft landing after the jobs report came in stronger than expected.\" \"Skeptics say a soft landing is historically rare — most hiking cycles end in recession.\"\n\nIn Hebrew: נחיתה רכה."
+      },
+      "he": {
+        "headline": "Soft landing (נחיתה רכה)",
+        "scroll": "נחיתה רכה היא מצב שבו הבנק המרכזי מצנן את האינפלציה בלי לדחוף את המשק למיתון.",
+        "coffee": "נחיתה רכה מתארת את התוצאה הנדירה שבה בנק מרכזי מעלה ריבית מספיק כדי להוריד את האינפלציה, בלי לגרום למיתון או לזינוק באבטלה. היא נמצאת בין שני כשלים אפשריים: לעשות מעט מדי ולתת לאינפלציה לדהור, או לעשות יותר מדי ולגרום ל\"נחיתה קשה\" — מיתון שנגרם מהידוק יתר.\n\nכלכלנים חלוקים בשאלה כמה פעמים נחיתה רכה אכן קרתה בפועל, ויש הטוענים שאפשר לאשר אותה רק בדיעבד, אחרי שהצמיחה נשמרה במשך כמה רבעונים בלי האטה חדה.\n\nדוגמה: \"The central bank is trying to thread the needle and engineer a soft landing without crushing the job market.\"",
+        "deep": "המונח \"soft landing\" מתאים לדיונים על מדיניות מוניטרית, לא על מדיניות פיסקלית או אסטרטגיה עסקית — הוא מתאר באופן ספציפי ניסיון של בנק מרכזי להאט משק שמתחמם יתר על המידה, בדיוק כדי לרסן אינפלציה בלי לדחוף אותו למיתון. הביטוי שאול מעולם התעופה, שם נחיתה רכה פירושה נגיעה חלקה בקרקע במקום התרסקות.\n\nבלבול נפוץ: לפעמים משתמשים בביטוי באופן רופף לכל תוצאה שנמנעת מאסון, אך במובן המדויק הוא מתייחס לפשרה בין אינפלציה למיתון שבנק מרכזי מנהל כשהוא מעלה או מוריד ריבית. ההפך, \"נחיתה קשה\", פירושו שההידוק היה חזק מדי והמשק נכנס לכיווץ.\n\nדוגמאות נוספות: \"Markets rallied on hopes of a soft landing after the jobs report came in stronger than expected.\" \"Skeptics say a soft landing is historically rare — most hiking cycles end in recession.\"\n\nבעברית: נחיתה רכה."
+      },
+      "tags": [
+        "vocabulary",
+        "monetary-policy",
+        "economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-mark-to-market",
+      "kind": "word",
+      "en": {
+        "headline": "Mark-to-market (הערכה לפי שווי שוק)",
+        "scroll": "Mark-to-market means valuing an asset on your books at its current market price, not what you paid for it.",
+        "coffee": "Mark-to-market (often shortened to \"marking\" an asset) is an accounting approach where you value a holding at its current market price rather than its original purchase price. A bond bought at face value but now trading lower, or a stock portfolio, gets re-priced constantly, and those gains or losses show up on the balance sheet even before anything is sold.\n\nThe upside is an accurate, real-time picture of what something is actually worth. The downside is volatility: in a falling or illiquid market, mark-to-market losses can look much worse than they will turn out to be if the asset is held to maturity.\n\nExample: \"After the bond selloff, the bank had to mark its holdings to market, revealing a large paper loss.\"",
+        "deep": "Use mark-to-market when discussing how financial assets — securities, derivatives, trading positions — are valued on a balance sheet or for margin purposes, as opposed to \"historical cost\" accounting, which keeps an asset valued at what you originally paid.\n\nA common confusion: mark-to-market losses are not the same as realized losses. If you haven't sold the asset, the loss is only on paper — but it can still force real consequences, like a margin call from a broker or a bank needing more capital, because regulators and counterparties treat the marked value as real for their own risk calculations.\n\nMore examples: \"The hedge fund's mark-to-market losses triggered a margin call long before it had to actually sell anything.\" \"Regulators eased mark-to-market rules during the crisis so banks wouldn't have to book paper losses as capital shortfalls.\"\n\nIn Hebrew: הערכה לפי שווי שוק."
+      },
+      "he": {
+        "headline": "Mark-to-market (הערכה לפי שווי שוק)",
+        "scroll": "Mark-to-market פירושו להעריך נכס בספרים לפי מחיר השוק הנוכחי שלו, ולא לפי המחיר ששילמתם עבורו.",
+        "coffee": "Mark-to-market היא שיטת חשבונאות שבה מעריכים נכס לפי מחיר השוק העדכני שלו, ולא לפי מחיר הרכישה המקורי. אג\"ח שנקנתה לפי ערך נקוב אך כעת נסחרת נמוך יותר, או תיק מניות, מתומחרים מחדש כל הזמן, והרווחים או ההפסדים הללו מופיעים במאזן עוד לפני שנמכר דבר.\n\nהיתרון הוא תמונה מדויקת ועדכנית של השווי האמיתי. החיסרון הוא תנודתיות: בשוק יורד או לא נזיל, הפסדי mark-to-market יכולים להיראות גרועים בהרבה ממה שיתברר בפועל אם הנכס יוחזק עד לפדיון.\n\nדוגמה: \"After the bond selloff, the bank had to mark its holdings to market, revealing a large paper loss.\"",
+        "deep": "משתמשים ב-mark-to-market כשמדברים על איך נכסים פיננסיים — ניירות ערך, נגזרים, פוזיציות מסחר — מוערכים במאזן או לצורכי בטוחות, בניגוד לחשבונאות לפי \"עלות היסטורית\", ששומרת על ערך הנכס כפי ששולם במקור.\n\nבלבול נפוץ: הפסד mark-to-market אינו זהה להפסד ממומש. אם לא מכרתם את הנכס, ההפסד הוא רק על הנייר — אך הוא עדיין יכול לגרור השלכות אמיתיות, כמו דרישת בטוחות נוספת (margin call) מברוקר, או צורך של בנק בהון נוסף, כי רגולטורים וצדדים נגדיים מתייחסים לערך המוערך כאמיתי לצורכי ניהול הסיכונים שלהם.\n\nדוגמאות נוספות: \"The hedge fund's mark-to-market losses triggered a margin call long before it had to actually sell anything.\" \"Regulators eased mark-to-market rules during the crisis so banks wouldn't have to book paper losses as capital shortfalls.\"\n\nבעברית: הערכה לפי שווי שוק."
+      },
+      "tags": [
+        "vocabulary",
+        "accounting",
+        "finance"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-eating-your-lunch",
+      "kind": "word",
+      "en": {
+        "headline": "Eating someone's lunch (לאכול למישהו את ארוחת הצהריים)",
+        "scroll": "To \"eat someone's lunch\" is to aggressively take their market share or customers, usually faster than they can respond.",
+        "coffee": "This idiom describes a competitor winning business away from you so effectively that it feels like they're taking something that was \"yours.\" It's usually said about a sharper, faster, or cheaper rival encroaching on an incumbent's turf — a startup undercutting an established player, or one company's new product cannibalizing a competitor's core business.\n\nIt carries a tone of urgency or alarm: the phrase is rarely used calmly, and usually signals that the losing side needs to respond quickly or keep losing ground.\n\nExample: \"If we don't ship this feature by Q2, the new entrant is going to eat our lunch in the enterprise segment.\"",
+        "deep": "Use this idiom informally — in strategy meetings, pitch decks, or analyst commentary — to describe competitive pressure that's already happening, not a hypothetical risk. It implies the threat is concrete and the losses are measurable (customers, revenue, market share), as opposed to vaguer phrases like \"facing headwinds.\"\n\nA common confusion: it's about losing ground to a competitor, not about a company's own internal struggles or cost overruns — don't use it for a business simply burning cash or missing its own targets.\n\nMore examples: \"Legacy carriers warned that low-cost airlines were eating their lunch on short-haul routes.\" \"The incumbent dismissed the startup for years — until it started eating their lunch in the mid-market.\"\n\nIn Hebrew: לאכול למישהו את ארוחת הצהריים."
+      },
+      "he": {
+        "headline": "Eating someone's lunch (לאכול למישהו את ארוחת הצהריים)",
+        "scroll": "\"לאכול למישהו את ארוחת הצהריים\" פירושו לקחת ממנו באגרסיביות נתח שוק או לקוחות, מהר יותר משהוא מספיק להגיב.",
+        "coffee": "הביטוי מתאר מתחרה שגוזל ממך עסקים ביעילות כזו שמרגישים כאילו הוא לוקח משהו ש\"היה שלך\". בדרך כלל אומרים זאת על יריב חד, מהיר או זול יותר שחודר לשטח של שחקן ותיק — סטארט-אפ שמוזיל מחיר מתחת לשחקן מבוסס, או מוצר חדש של חברה אחת שמכרסם בליבת העסק של מתחרה.\n\nיש בביטוי טון של דחיפות או התרעה: כמעט אף פעם לא אומרים אותו ברוגע, והוא בדרך כלל מאותת שהצד המפסיד צריך להגיב מהר, אחרת ימשיך לאבד קרקע.\n\nדוגמה: \"If we don't ship this feature by Q2, the new entrant is going to eat our lunch in the enterprise segment.\"",
+        "deep": "משתמשים בביטוי הזה בצורה לא רשמית — בישיבות אסטרטגיה, במצגות למשקיעים או בפרשנות אנליסטים — כדי לתאר לחץ תחרותי שכבר קורה בפועל, לא סיכון היפותטי. הוא מרמז שהאיום קונקרטי וההפסדים ניתנים למדידה (לקוחות, הכנסות, נתח שוק), בניגוד לביטויים מעורפלים יותר כמו \"רוחות נגד\".\n\nבלבול נפוץ: הביטוי מתאר אובדן קרקע מול מתחרה, לא קשיים פנימיים של חברה או חריגה בעלויות — לא נכון להשתמש בו על חברה ששורפת מזומן או מחטיאה יעדים משלה.\n\nדוגמאות נוספות: \"Legacy carriers warned that low-cost airlines were eating their lunch on short-haul routes.\" \"The incumbent dismissed the startup for years — until it started eating their lunch in the mid-market.\"\n\nבעברית: לאכול למישהו את ארוחת הצהריים."
+      },
+      "tags": [
+        "vocabulary",
+        "competition",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects",
+        "scroll": "A network effect is when a product gets more valuable to every user as more people join it — the core engine behind platform dominance.",
+        "coffee": "A network effect exists when each new user makes a product more valuable to all existing users, not just to themselves. A phone network is the classic example: one phone is useless, two phones let two people call each other, and a million phones create a million times more possible connections. The value doesn't grow linearly with users — it grows with the number of possible connections between them.\n\nThis is why platforms chase scale so aggressively, often at a loss early on: once a network effect kicks in, it becomes self-reinforcing, and a leader's advantage can compound until a market tips decisively toward one winner.",
+        "deep": "## The idea\nA network effect means a product's value to each user rises as more users join. This is distinct from ordinary economies of scale, which lower a seller's costs as it grows — a network effect raises the buyer's value as the user base grows, independent of cost.\n\n## A worked example\nConsider a ride-hailing app. With 10 drivers and 10 riders in a city, wait times are long and coverage is patchy — the product is barely usable. Grow to 10,000 drivers and 10,000 riders, and wait times drop, coverage improves, and both sides get more value from the same app, without the company changing the product at all. More riders attract more drivers (more fares to pick up), and more drivers attract more riders (shorter waits) — a two-sided network effect reinforcing itself in both directions.\n\nContrast this with a word processor: one person using it gets full value alone; a million more users don't make your own documents more useful. That's a product with no meaningful network effect, however good it is.\n\n## Second-order effects\nNetwork effects create winner-take-most dynamics: once one platform pulls ahead, new users rationally prefer it over smaller rivals, which starves the rivals of the growth they'd need to catch up. This is also why early-stage networked products subsidize growth so heavily — a ride-hailing app losing money on every ride, or a social app with no ads yet, is often buying network density that will become very hard for competitors to dislodge later.\n\nIt also explains the economic-moat concept of \"switching costs\" compounding with network effects: leaving a dominant messaging app doesn't just mean learning new software, it means persuading everyone you talk to to leave with you.\n\n## What to watch\nThe effect can run in reverse too — a network that loses critical mass can unravel quickly, as users leave because other users are leaving (seen in some social platforms and marketplaces). Regulators increasingly scrutinize dominant networks precisely because the same dynamic that makes them valuable also makes them hard to compete against through ordinary market entry."
+      },
+      "he": {
+        "headline": "אפקט הרשת (network effect)",
+        "scroll": "אפקט רשת הוא מצב שבו מוצר נעשה בעל ערך רב יותר לכל משתמש ככל שיותר אנשים מצטרפים אליו — המנוע המרכזי מאחורי שליטת פלטפורמות בשוק.",
+        "coffee": "אפקט רשת קיים כאשר כל משתמש חדש הופך את המוצר לבעל ערך רב יותר עבור כל המשתמשים הקיימים, לא רק עבור עצמו. רשת טלפונים היא הדוגמה הקלאסית: טלפון אחד חסר תועלת, שני טלפונים מאפשרים לשני אנשים להתקשר זה לזה, ומיליון טלפונים יוצרים מספר עצום יותר של חיבורים אפשריים. הערך לא גדל באופן ליניארי עם מספר המשתמשים — הוא גדל עם מספר החיבורים האפשריים ביניהם.\n\nזו הסיבה שפלטפורמות רודפות אחרי קנה מידה בצורה אגרסיבית כל כך, לעיתים תוך הפסד בשלבים המוקדמים: ברגע שאפקט הרשת מתחיל לפעול, הוא מתחזק את עצמו, והיתרון של השחקן המוביל יכול להצטבר עד שהשוק נוטה בבירור לכיוון מנצח אחד.",
+        "deep": "## הרעיון\nאפקט רשת פירושו שהערך של מוצר עבור כל משתמש עולה ככל שיותר משתמשים מצטרפים אליו. זה שונה מ\"כלכלת קנה מידה\" (economies of scale) הרגילה, שמורידה את עלויות המוכר ככל שהוא גדל — אפקט רשת מעלה את הערך של הקונה ככל שבסיס המשתמשים גדל, בלי קשר לעלות.\n\n## דוגמה מספרית\nקחו אפליקציית הזמנת נסיעות. עם 10 נהגים ו-10 נוסעים בעיר, זמני ההמתנה ארוכים והכיסוי דליל — המוצר כמעט לא שמיש. כשגדלים ל-10,000 נהגים ו-10,000 נוסעים, זמני ההמתנה יורדים, הכיסוי משתפר, ושני הצדדים מקבלים יותר ערך מאותה אפליקציה בדיוק, בלי שהחברה שינתה בה דבר. יותר נוסעים מושכים יותר נהגים (יותר נסיעות לאסוף), ויותר נהגים מושכים יותר נוסעים (המתנה קצרה יותר) — אפקט רשת דו-צדדי שמחזק את עצמו בשני הכיוונים.\n\nלעומת זאת, בתוכנת עיבוד תמלילים: אדם אחד שמשתמש בה מקבל ערך מלא לבדו; מיליון משתמשים נוספים לא יהפכו את המסמכים שלכם לשימושיים יותר. זהו מוצר בלי אפקט רשת משמעותי, כמה שלא יהיה טוב.\n\n## השלכות מסדר שני\nאפקט רשת יוצר דינמיקה של \"המנצח לוקח כמעט הכול\": ברגע ששחקן אחד מתקדם, משתמשים חדשים מעדיפים אותו באופן רציונלי על פני מתחרים קטנים יותר, וזה מרעיב את המתחרים מהצמיחה שהם היו צריכים כדי להדביק את הפער. זו גם הסיבה שמוצרים רשתיים בשלב מוקדם מסבסדים צמיחה בצורה כה אגרסיבית — אפליקציית הזמנות שמפסידה כסף על כל נסיעה, או אפליקציה חברתית בלי פרסומות עדיין, לעיתים קרובות \"קונה\" צפיפות רשת שתהיה קשה מאוד למתחרים לערער עליה בהמשך.\n\nזה גם מסביר איך \"עלויות מעבר\" (switching costs) — אחד מרכיבי החפיר הכלכלי (economic moat) — מצטברים יחד עם אפקט הרשת: לעזוב אפליקציית מסרים דומיננטית לא אומר רק ללמוד תוכנה חדשה, אלא גם לשכנע כל מי שאתם מדברים איתו לעזוב יחד איתכם.\n\n## מה לעקוב אחריו\nהאפקט יכול לפעול גם בכיוון ההפוך — רשת שמאבדת מסה קריטית יכולה להתפרק במהירות, כשמשתמשים עוזבים כי משתמשים אחרים עוזבים (תופעה שנראתה בכמה פלטפורמות חברתיות ושווקים). רגולטורים בוחנים ביתר שאת רשתות דומיננטיות בדיוק בגלל שאותה דינמיקה שהופכת אותן לבעלות ערך הופכת אותן גם לקשות מאוד להתחרות בהן בכניסה שוקית רגילה."
+      },
+      "tags": [
+        "concept",
+        "economics",
+        "platforms"
+      ],
+      "sources": []
+    },
+    {
+      "id": "otd-apollo-8",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1968: Apollo 8 launches, sending humans to the Moon for the first time",
+        "scroll": "On this day in 1968, Apollo 8 launched, carrying the first humans ever to leave Earth orbit and reach the Moon.",
+        "coffee": "On December 21, 1968, Apollo 8 launched from Kennedy Space Center carrying astronauts Frank Borman, Jim Lovell, and William Anders. It was the first crewed spacecraft to leave Earth's gravitational sphere of influence and travel to another celestial body, orbiting the Moon ten times before returning safely to Earth.\n\nThe mission came together on a compressed schedule, reassigned from a planned Earth-orbit test to a lunar mission after concerns that the Soviet Union might send cosmonauts to the Moon first. The crew became the first humans to see the Moon's far side with their own eyes and to witness an \"Earthrise\" — Earth rising over the lunar horizon — a photograph that became one of the most reproduced images in history.\n\nApollo 8 proved the hardware and navigation needed for a lunar landing worked, clearing the path for Apollo 11's landing seven months later.",
+        "deep": "## Background\nBy 1968, NASA's Apollo program was racing to fulfil President Kennedy's 1961 goal of landing a man on the Moon before the decade was out, while also racing an unseen but keenly felt Cold War competitor: the Soviet Union, which had scored the first satellite, first man in space, and first spacewalk.\n\n## The mission\nApollo 8 was originally planned as a test of the lunar module in low Earth orbit. When the lunar module wasn't ready in time, NASA made the bold decision to re-purpose the mission: send the command module alone, with three astronauts, all the way to the Moon. It was an enormous risk — the Saturn V rocket had only flown twice before, both uncrewed, and one of those flights had suffered serious problems.\n\nFrank Borman, Jim Lovell, and William Anders launched on December 21, 1968, reached lunar orbit on December 24, and circled the Moon ten times, broadcasting a Christmas Eve reading from the Book of Genesis to what was then the largest television audience in history. On one of the orbits, Anders captured \"Earthrise,” widely credited with reshaping public perception of Earth as a fragile, shared planet, and later cited as an influence on the early environmental movement.\n\n## Second-order effects\nThe mission's success — proving the Saturn V could safely carry humans to the Moon and back — compressed the remaining Apollo timeline. Rather than requiring further incremental lunar-orbit tests, NASA moved more quickly toward an actual landing attempt, which Apollo 11 achieved in July 1969.\n\nApollo 8 also marked a shift in how the public related to the space race: it was the first mission to make the Moon feel reachable rather than theoretical, driving a surge in public and congressional support for the remaining Apollo missions.\n\n## What to remember\nApollo 8 is often overshadowed by Apollo 11's landing, but it carried the larger first: the first time humans left Earth's gravity well entirely. Borman, Lovell, and Anders took that risk with hardware that had barely been tested, seven months before anyone walked on the Moon."
+      },
+      "he": {
+        "headline": "1968: אפולו 8 משוגר, לראשונה בני אדם מגיעים לירח",
+        "scroll": "בתאריך זה ב-1968 שוגר אפולו 8, שנשא את בני האדם הראשונים שיצאו ממסלול כדור הארץ והגיעו לירח.",
+        "coffee": "ב-21 בדצמבר 1968 שוגר אפולו 8 ממרכז קנדי בפלורידה, עם האסטרונאוטים פרנק בורמן, ג'ים לוֹוֶל וויליאם אנדרס על סיפונו. זו הייתה החללית המאוישת הראשונה שיצאה משדה הכבידה של כדור הארץ והגיעה לגרם שמיים אחר, כשהיא מקיפה את הירח עשר פעמים לפני שחזרה בשלום לכדור הארץ.\n\nהמשימה גובשה בלוח זמנים דחוס, לאחר שהוסבה ממבחן מתוכנן במסלול כדור הארץ למשימה ירחית, מתוך חשש שברית המועצות עשויה לשלוח קוסמונאוטים לירח ראשונה. הצוות היה הראשון שראה במו עיניו את הצד הרחוק של הירח, ושעד לרגע ה\"זריחת כדור ארץ\" (Earthrise) — כדור הארץ עולה מעל אופק הירח — תמונה שהפכה לאחת התמונות המשוכפלות ביותר בהיסטוריה.\n\nאפולו 8 הוכיחה שהציוד והניווט הנדרשים לנחיתה על הירח עובדים, ופינתה את הדרך לנחיתת אפולו 11 כעבור שבעה חודשים.",
+        "deep": "## רקע\nעד 1968 תוכנית אפולו של נאס\"א מיהרה להגשים את יעדו של הנשיא קנדי משנת 1961 — להנחית אדם על הירח עד סוף העשור — תוך כדי תחרות בלתי נראית אך מורגשת מאוד מול ברית המועצות, שכבר רשמה לזכותה את הלוויין הראשון, האדם הראשון בחלל וההליכה הראשונה בחלל.\n\n## המשימה\nאפולו 8 תוכננה במקור כמבחן למודול הירחי במסלול נמוך סביב כדור הארץ. כשהמודול הירחי לא היה מוכן בזמן, נאס\"א קיבלה החלטה נועזת לשנות את ייעוד המשימה: לשלוח את מודול הפיקוד לבדו, עם שלושה אסטרונאוטים, כל הדרך לירח. זה היה סיכון עצום — טיל הסאטורן 5 טס עד אז רק פעמיים, שתיהן ללא אנשי צוות, ובאחת מהן התרחשו תקלות חמורות.\n\nפרנק בורמן, ג'ים לוֹוֶל וויליאם אנדרס שוגרו ב-21 בדצמבר 1968, הגיעו למסלול סביב הירח ב-24 בדצמבר, והקיפו אותו עשר פעמים, כשהם משדרים בערב חג המולד קריאה מספר בראשית לקהל הטלוויזיה הגדול ביותר בהיסטוריה עד אז. באחד המסלולים צילם אנדרס את \"זריחת כדור הארץ\", תמונה שמיוחסת לה השפעה רחבה על שינוי התפיסה הציבורית של כדור הארץ כפלנטה שבריר ומשותפת, ומאוחר יותר צוינה כהשפעה על התנועה הסביבתית המוקדמת.\n\n## השלכות מסדר שני\nהצלחת המשימה — שהוכיחה שהסאטורן 5 יכול לשאת בני אדם בבטחה לירח ובחזרה — קיצרה את לוח הזמנים הנותר של אפולו. במקום לדרוש בדיקות נוספות הדרגתיות במסלול הירח, נאס\"א התקדמה מהר יותר לעבר ניסיון נחיתה אמיתי, שהתממש באפולו 11 ביולי 1969.\n\nאפולו 8 גם סימנה שינוי באופן שבו הציבור התייחס למירוץ החלל: זו הייתה המשימה הראשונה שגרמה לירח להרגיש בר-השגה ולא תיאורטי בלבד, מה שהוביל לגידול בתמיכה הציבורית והקונגרסיונלית ביתר משימות אפולו.\n\n## מה חשוב לזכור\nאפולו 8 מוצלת לעיתים קרובות על ידי נחיתת אפולו 11, אך היא נשאה את ה\"ראשון\" הגדול יותר: הפעם הראשונה שבה בני אדם יצאו לגמרי מבאר הכבידה של כדור הארץ. בורמן, לוֹוֶל ואנדרס לקחו את הסיכון הזה עם ציוד שכמעט לא נבדק, שבעה חודשים לפני שמישהו הלך על הירח."
+      },
+      "tags": [
+        "on-this-day",
+        "space",
+        "apollo"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1968: Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+          "url": "https://en.wikipedia.org/wiki/Apollo_8"
+        }
+      ]
+    }
+  ]
+}
