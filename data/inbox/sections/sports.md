@@ -53,42 +53,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Eredivisie",
      "kickoff_utc": "2026-12-20T13:30:00Z",
-     "home": "Feyenoord",
-     "away": "Twente",
-     "status": "FINISHED",
-     "score": "1-4"
-    },
-    {
-     "competition": "Eredivisie",
-     "kickoff_utc": "2026-12-20T13:30:00Z",
      "home": "Cambuur",
      "away": "Groningen",
      "status": "FINISHED",
      "score": "1-2"
     },
     {
-     "competition": "Serie A",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Venezia FC",
-     "away": "Monza",
+     "competition": "Eredivisie",
+     "kickoff_utc": "2026-12-20T13:30:00Z",
+     "home": "Feyenoord",
+     "away": "Twente",
      "status": "FINISHED",
-     "score": "1-2"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Nottingham",
-     "away": "Everton",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-20T14:00:00Z",
-     "home": "Brighton Hove",
-     "away": "Ipswich Town",
-     "status": "FINISHED",
-     "score": "4-0"
+     "score": "1-4"
     },
     {
      "competition": "Premier League",
@@ -105,6 +81,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Cagliari",
      "status": "FINISHED",
      "score": "1-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Brighton Hove",
+     "away": "Ipswich Town",
+     "status": "FINISHED",
+     "score": "4-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Nottingham",
+     "away": "Everton",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Serie A",
+     "kickoff_utc": "2026-12-20T14:00:00Z",
+     "home": "Venezia FC",
+     "away": "Monza",
+     "status": "FINISHED",
+     "score": "1-2"
     },
     {
      "competition": "Bundesliga",
@@ -165,18 +165,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-20T17:30:00Z",
-     "home": "Getafe",
-     "away": "Levante",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
-     "competition": "Primera Division",
-     "kickoff_utc": "2026-12-20T17:30:00Z",
      "home": "Alavés",
      "away": "Elche",
      "status": "FINISHED",
      "score": "2-0"
+    },
+    {
+     "competition": "Primera Division",
+     "kickoff_utc": "2026-12-20T17:30:00Z",
+     "home": "Getafe",
+     "away": "Levante",
+     "status": "FINISHED",
+     "score": "1-0"
     },
     {
      "competition": "Primeira Liga",
@@ -237,18 +237,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-21T20:00:00Z",
-     "home": "Chelsea",
-     "away": "Aston Villa",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Primera Division",
      "kickoff_utc": "2026-12-21T20:00:00Z",
      "home": "Athletic",
      "away": "Real Betis",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-21T20:00:00Z",
+     "home": "Chelsea",
+     "away": "Aston Villa",
      "status": "TIMED",
      "score": null
     },
@@ -758,27 +758,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Pocognoli on love for 'a good project' and not being 'rigid' with tactics",
+     "published": "2026-12-21T09:20:06+00:00",
+     "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
      "published": "2026-12-21T08:00:00+00:00",
      "summary": "Celtic ease past Aberdeen, Rangers rip through Hearts, and what happened to Hibs?"
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "O'Neill plays down McGregor injury fears - gossip",
      "published": "2026-12-21T07:51:59+00:00",
      "summary": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-21T07:18:55+00:00",
      "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser."
-    },
-    {
-     "ref": "bbc_football#3",
-     "title": "'I felt I was representing all girls' - life as a female Premier League official",
-     "published": "2026-12-21T06:49:31+00:00",
-     "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave."
     },
     {
      "ref": "bbc_football#4",
@@ -788,117 +788,117 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#5",
+     "title": "'I felt I was representing all girls' - life as a female Premier League official",
+     "published": "2026-12-21T06:49:31+00:00",
+     "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave."
+    },
+    {
+     "ref": "bbc_football#6",
      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
      "published": "2026-12-21T00:00:44+00:00",
      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
      "published": "2026-12-20T23:17:20+00:00",
      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Ipswich sack manager O'Neil after just six months",
      "published": "2026-12-20T22:54:58+00:00",
      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
      "published": "2026-12-20T22:48:41+00:00",
      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
      "published": "2026-12-20T22:21:59+00:00",
      "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "State of play as European football enters winter break",
      "published": "2026-12-20T22:18:55+00:00",
      "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
      "published": "2026-12-20T21:30:14+00:00",
      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
      "published": "2026-12-20T21:04:39+00:00",
      "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "'It became a basketball game' - Arteta dissatisfied despite Arsenal win",
      "published": "2026-12-20T20:49:44+00:00",
      "summary": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in their 3-2 win over Manchester United, which restores Arsenal's six-point lead at the top of the Premier League."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "'The team is alive' - Pochettino on Arsenal defeat",
      "published": "2026-12-20T20:40:39+00:00",
      "summary": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Forest withstand nervy finish to earn win over Everton",
      "published": "2026-12-20T20:30:09+00:00",
      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "Birmingham beat West Ham to end five-game losing run",
      "published": "2026-12-20T20:17:05+00:00",
      "summary": "Chancelle Effa Effa scores the pick of the goals to help Birmingham City end their five-match losing streak, with a 2-1 win over West Ham United in the Women's Super League."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Palace earn draw at Liverpool but drop into relegation play-off spot",
      "published": "2026-12-20T20:05:15+00:00",
      "summary": "Crystal Palace come from behind to earn a point in an entertaining 1-1 draw away to Liverpool, but drop into the Women's Super League relegation play-off zone."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
      "published": "2026-12-20T20:03:21+00:00",
      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
      "published": "2026-12-20T20:03:18+00:00",
      "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
      "published": "2026-12-20T20:02:26+00:00",
      "summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
      "published": "2026-12-20T19:13:16+00:00",
      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
      "published": "2026-12-20T18:53:52+00:00",
      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-     "published": "2026-12-20T18:43:07+00:00",
-     "summary": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?"
     },
     {
      "ref": "bbc_football#24",
@@ -915,7 +915,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "ref": "gnews_inter_miami#0",
      "title": "'Absolutely stunning' - Lionel Messi's wife Antonela goes braless as she stuns in plunging dress - The Irish Sun",
-     "published": "2026-12-21T08:52:48+00:00",
+     "published": "2026-12-21T08:54:03+00:00",
      "summary": "'Absolutely stunning' - Lionel Messi's wife Antonela goes braless as she stuns in plunging dress The Irish Sun"
     },
     {
@@ -1010,21 +1010,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#16",
+     "title": "Lionel Messi opens up on life without Argentina after retirement: ‘That’s something I will always miss’ - World Soccer Talk",
+     "published": "2026-12-20T23:19:58+00:00",
+     "summary": "Lionel Messi opens up on life without Argentina after retirement: ‘That’s something I will always miss’ World Soccer Talk"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
      "title": "New York City FC (NAVY) v Inter Miami CF (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-20T22:35:28+00:00",
      "summary": "New York City FC (NAVY) v Inter Miami CF (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Cristiano Ronaldo reaches fifth final with Al Nassr: How many has Lionel Messi played with Inter Miami? - World Soccer Talk",
      "published": "2026-12-20T21:24:34+00:00",
      "summary": "Cristiano Ronaldo reaches fifth final with Al Nassr: How many has Lionel Messi played with Inter Miami? World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
-     "title": "CONFIRMED: Exequiel Palacios signs for Bayer Leverkusen - www.footballtransfers.com",
-     "published": "2026-12-20T20:45:32+00:00",
-     "summary": "CONFIRMED: Exequiel Palacios signs for Bayer Leverkusen www.footballtransfers.com"
     },
     {
      "ref": "gnews_inter_miami#19",
@@ -1052,15 +1052,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases - Sports Illustrated",
-     "published": "2026-12-20T16:15:00+00:00",
-     "summary": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases Sports Illustrated"
+     "title": "Who is Diego Gómez? Brighton's Paraguayan midfielder scores twice in 4-0 win over Ipswich - Nacionale",
+     "published": "2026-12-20T16:27:41+00:00",
+     "summary": "Who is Diego Gómez? Brighton's Paraguayan midfielder scores twice in 4-0 win over Ipswich Nacionale"
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Inter Miami Leads the Race for Cristian Medina Following Botafogo's Relegation - Soy Futbol",
-     "published": "2026-12-20T15:35:08+00:00",
-     "summary": "Inter Miami Leads the Race for Cristian Medina Following Botafogo's Relegation Soy Futbol"
+     "title": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases - Sports Illustrated",
+     "published": "2026-12-20T16:15:00+00:00",
+     "summary": "2026 Panini Flawless FIFA World Cup Soccer: Premium World Cup Chases Sports Illustrated"
     }
    ]
   },
