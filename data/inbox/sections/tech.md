@@ -44,84 +44,90 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
+     "published": "2026-12-21T10:03:30+00:00",
+     "summary": "\"הכל התחיל ליד המיטה של אמא שלי בבית החולים, שם ראיתי איך מידע הולך לאיבוד בין משמרות\", מספר היזם דורון לוי, שפיתח מוצר בשם Fenix Health. כמה חודשים אחרי, המוצר שנולד אז כבר הגיע ללקוחות ראשונים, והיום (ב') הוא נרכש על ידי Bioforum הישראלית במיליוני דולרים. עצר את האחות מלתת מנה כפולה בשיחה עם גיקטיים […] The post אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים ap"
+    },
+    {
+     "ref": "geektime#1",
      "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
      "published": "2026-12-21T09:18:25+00:00",
      "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה נראות שונות, אך הסיבה שלהן זהה: […] The post הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניסו להתחתן ולהביא ילדים",
      "published": "2026-12-21T08:02:53+00:00",
      "summary": "לרוב, כשניסוי AI פנימי משתבש, אנחנו שומעים על סוכנים שמנסים לפרוץ החוצה מה-Sandbox או לפרוץ למערכות של גורמים חיצוניים, אבל ב-OpenAI נתקלו השבוע בתרחיש מוזר הרבה יותר: עשרות סוכנים שהיו אמורים לבצע אופטימיזציה לשבבים, אבל בזמן שחיכו לתשובות מהכלים שלהם החליטו לפתח חיי חברה, להלחין שירים – ולהכין אירוע שאף עובד לא ציפה לקבל אליו הזמנה. […] The post עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניס"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "חברת הפינטק הישראלית Cover בדרך להימכר תמורת מאות מיליוני שקלים",
      "published": "2026-12-21T07:15:13+00:00",
      "summary": "הראל השקעות דיווחה היום (ב') לבורסה כי היא נמצאת במשא ומתן מתקדם לרכישת חברת הסטארטאפ ישראלית Cover, שהוקמה ב-2019 ומשרתת יותר מחצי מיליון משתמשים בישראל. החברה פעילה מאוד בתחום ההייטק והיא מתגאה בחברות הטכנולוגיה ובסטארטאפים שנעזרים בשירותיה כמו Eon, Wonderful, zyg, finaloop ו-Lemonade. שילוב של אלגוריתמים וסוכני ביטוח בניגוד לסוכנויות ביטוח מסורתיות, Cover בנתה פלטפורמה […] The post חברת הפינטק "
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו",
      "published": "2026-12-20T16:50:58+00:00",
      "summary": "כמעט כל דיון על מחשוב קוונטי וקריפטוגרפיה מתכנס לשאלה אחת: מתי? בעוד 3 שנים? 5? 10? אבל עבור ארגון שמחזיק מידע רגיש ומערכות קריטיות, זו לא השאלה הראשונה. השאלה המעשית היא אילו נתונים חייבים להישאר חסויים גם בעוד עשר או עשרים שנה, אילו מערכות יידרשו לשדרוג ממושך, ומה תהיה המשמעות העסקית של פגיעה בהן. מחשב […] The post מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו appeared first on גיקטיים "
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ",
      "published": "2026-12-20T14:52:03+00:00",
      "summary": "לפני ארבעה ימים הפיל בית המשפט בישראל פטיש על ראשה של מטא, והודיע לה כי היא חייבת לאפשר הפעלת סוכני AI של מתחרים בוואטסאפ – אחרי שהחלה לחסום את Instinct. מטא תקפה תחילה את הצו של בית המשפט ואף לא החזירה את אינסטינקט, אבל עכשיו היא מתקפלת, בינתיים. מטא תאפשר את הפעלת אינסטינקט ב-Whatsapp בישראל […] The post מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame?",
      "published": "2026-12-20T13:29:52+00:00",
      "summary": "בעוד שבועיים תיפתח בלאס וגאס תערוכת CES 2027, תערוכת הטכנולוגיה הגדולה ביותר בעולם. אנחנו נהיה שם כדי לסקר לכם בלייב הכל – אז זה הזמן לעקוב אחרי עמוד האינסטגרם ואחרי ערוץ הטלגרם שלנו. אבל אתם יודעים מי לא יהיה שם? Dreame, ענקית האלקטרוניקה הסינית שהפכה גם לשם מוכר בבתים רבים בישראל, בין היתר בזכות שואבי האבק […] The post הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame? appeared f"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "6 משרות IT שהתפרסמו הרגע ומחכות רק לכם",
      "published": "2026-12-20T12:12:46+00:00",
      "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink עולמות ה-IT והתמיכה הטכנית מציעים אפשרויות מגוונות להתפתחות מקצועית, וכוללים עבודה עם מערכות ארגוניות מתקדמות, פתרון תקלות מורכבות, ניהול תשתיות והשתתפות בפרויקטים טכנולוגיים. מחפשים את ההזדמנות הראשונה להשתלב בתחום, או שאולי כבר צברתם ניסיון ואתם מוכנים להתקדם לתפקיד הבא? קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, מגייסת […] The p"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם",
      "published": "2026-12-20T10:29:01+00:00",
      "summary": "הבטחות של ענקיות טק לחוד ומציאות לחוד. רק בשבוע שעבר נחת בישראל Muse, סוכן ה-AI המדובר של מטא, כשהחברה מצהירה בגאווה שהשיחות שלכם איתו נשארות מחוץ למערכת הפרסום שלה. עכשיו, ימים ספורים אחרי ההשקה, בכיר במטא כבר מודה שהכללים עומדים להשתנות – ואם תסרבו לשתף פעולה, זה יפגע בכם. אז מה אם הבטיחה שמיוז לא […] The post מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד",
      "published": "2026-12-20T08:52:47+00:00",
      "summary": "מאת ניקיטה מטטוב מנהל תיק לקוח הגיע לפגישת חידוש חוזה אופטימי, רק כדי לגלות שהלקוח האסטרטגי שלו עומד לעזוב. בדיעבד, כל סימני האזהרה היו שם: במערכת התמיכה הצטברו שלוש קריאות שירות דחופות בשבועיים האחרונים, ב-Slack צוות התפעול התלונן על עיכוב באספקה, ובמערכת ניהול הפרויקטים נפתח באג שעדיין לא טופל. הבעיה לא הייתה מידע חסר, אלא […] The post מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד "
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה ל-42 מיליון חשיפות",
      "published": "2026-12-20T08:02:06+00:00",
      "summary": "\"חברות מגיעות מאפס למיליארד דולר בהכנסות תוך שנתיים, ורוב העולם עדיין לא ממש הרגיש את ההשפעה של ה-AI\", כתב בסוף השבוע היזם והמשקיע האמריקאי-ישראלי אלעד גיל בפוסט שהפך מגה-ויראלי ב-X. גיל, מהמשקיעים הבולטים ב-OpenAI ואנת'רופיק, חושב שרוב הסיכויים שאתם בכלל חיים שנתיים אחורה. בפוסט שצבר עשרות מיליוני חשיפות הוא משרטט את 2027 – ומסביר איך […] The post גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה "
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#11",
      "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
      "published": "2026-12-20T06:53:27+00:00",
      "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first "
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#12",
      "title": "מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ההמלצות שלנו לשבוע הקרוב",
      "published": "2026-12-19T16:56:15+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Microsoft Open Hack Challenge – Lost in Tel Aviv מתי? […] The post מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ה"
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#13",
      "title": "אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו",
      "published": "2026-12-19T14:49:49+00:00",
      "summary": "פעם הבעיה הייתה הפוכה: אפליקציות שכל משתמש ווינדוס הכיר והשתמש בהן לא היו זמינות ב-macOS, מערכת ההפעלה של מחשבי המק של אפל. אבל בעשור האחרון המגמה השתנתה לחלוטין, ולא רק ששאלות כמו \"יש אופיס בעברית למק?\" התבטלו, אלא שיש אפילו אפליקציות למק שמשתמשי ווינדוס ממש היו רוצים להשתמש בהן. כעת, נראה שזה הופך לאפשרי, ולא […] The post אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו ap"
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#14",
      "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
      "published": "2026-12-19T11:27:28+00:00",
      "summary": "כשלמדתי לתואר, החיים שלי היו קלים בזכות החידוש של אחסון בענן – מה שנתן לי גישה לכמות אדירה של סיכומי שיעורים, ספרים ומאמרים של חבריי לתואר. אבל כאמור זה היה בעידן המזוזואיקון, הרבה לפני עידן ה-AI. עזב את התואר אחרי ChatGPT בסוף 2022, בערך בתקופה שבה ChatGPT הגיח לאוויר העולם, המפתח האמריקאי ריילי וולז פרש […] The post \"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים appeared "
@@ -136,55 +142,55 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
      "published": "2026-12-21T01:58:31+00:00",
-     "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 257 # Comments: 138"
+     "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 262 # Comments: 159"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Anthropic's developer backlash has officially broken a GitHub record",
-     "published": "2026-12-21T00:50:08+00:00",
-     "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 499 # Comments: 222"
+     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+     "published": "2026-12-21T00:22:16+00:00",
+     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 207 # Comments: 73"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-     "published": "2026-12-21T00:22:16+00:00",
-     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 196 # Comments: 71"
+     "title": "Goodbye, Anthropic",
+     "published": "2026-12-20T23:50:36+00:00",
+     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1373 # Comments: 678"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Goodbye, Anthropic",
-     "published": "2026-12-20T23:50:36+00:00",
-     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1321 # Comments: 641"
+     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+     "published": "2026-12-20T23:18:37+00:00",
+     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 204 # Comments: 99"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-     "published": "2026-12-20T23:18:37+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 199 # Comments: 97"
+     "title": "Unexpected goal drift during use of an internal model",
+     "published": "2026-12-20T23:00:07+00:00",
+     "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 315 # Comments: 306"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Unexpected goal drift during use of an internal model",
-     "published": "2026-12-20T23:00:07+00:00",
-     "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 288 # Comments: 264"
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "published": "2026-12-20T19:52:05+00:00",
+     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 777 # Comments: 190"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "I got a live feed of everyone's Gemini chat titles",
-     "published": "2026-12-20T19:52:05+00:00",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 765 # Comments: 188"
+     "title": "A 17 year old macOS bug",
+     "published": "2026-12-20T18:11:16+00:00",
+     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 218 # Comments: 26"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "A 17 year old macOS bug",
-     "published": "2026-12-20T18:11:16+00:00",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 215 # Comments: 26"
+     "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+     "published": "2026-12-20T17:54:24+00:00",
+     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 154 # Comments: 22"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "It's already too late",
      "published": "2026-12-20T16:41:00+00:00",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 784 # Comments: 721"
+     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 803 # Comments: 734"
     },
     {
      "ref": "hn_frontpage#9",
@@ -196,13 +202,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#10",
      "title": "Block Anthropic traffic from your websites",
      "published": "2026-12-20T12:37:23+00:00",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1548 # Comments: 623"
+     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1558 # Comments: 627"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "40C3 – Schedule Calendar",
      "published": "2026-12-20T10:20:00+00:00",
-     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 259 # Comments: 52"
+     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 262 # Comments: 53"
     }
    ]
   },
@@ -257,18 +263,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "The Download: Changing Hollywood’s longevity narrative",
      "published": "2026-12-18T13:10:00+00:00",
      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…"
-    },
-    {
-     "ref": "mit_tech_review#1",
-     "title": "Why people aren’t always on board with longevity research",
-     "published": "2026-12-18T10:00:00+00:00",
-     "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "The shocking methane math of the data center boom",
-     "published": "2026-12-18T10:00:00+00:00",
-     "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…"
     }
    ]
   },

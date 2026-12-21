@@ -18,27 +18,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Number killed in Russian strike on Ukraine’s Zaporizhzhia rises - AP News",
-     "published": "2026-12-21T09:14:00+00:00",
-     "summary": "Number killed in Russian strike on Ukraine’s Zaporizhzhia rises AP News"
+     "title": "Germ-on-germ warfare is saving a U.S. man’s leg from amputation - AP News",
+     "published": "2026-12-21T10:04:00+00:00",
+     "summary": "Germ-on-germ warfare is saving a U.S. man’s leg from amputation AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Latest news - AP News",
-     "published": "2026-12-21T09:06:48+00:00",
-     "summary": "Latest news AP News"
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-21T09:44:51+00:00",
+     "summary": "College football | Latest News & Updates AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "General news - AP News",
-     "published": "2026-12-21T09:06:48+00:00",
-     "summary": "General news AP News"
+     "title": "Condon leads No. 7 Florida against Florida A&M after 22-point showing - AP News",
+     "published": "2026-12-21T09:42:00+00:00",
+     "summary": "Condon leads No. 7 Florida against Florida A&M after 22-point showing AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Asia Pacific - AP News",
-     "published": "2026-12-21T09:06:47+00:00",
-     "summary": "Asia Pacific AP News"
+     "title": "Number killed in Russian strike on Ukraine’s Zaporizhzhia rises - AP News",
+     "published": "2026-12-21T09:14:00+00:00",
+     "summary": "Number killed in Russian strike on Ukraine’s Zaporizhzhia rises AP News"
     },
     {
      "ref": "ap_world#4",
@@ -48,39 +48,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#5",
-     "title": "College Football Full FBS Schedule - AP News",
-     "published": "2026-12-21T09:02:46+00:00",
-     "summary": "College Football Full FBS Schedule AP News"
+     "title": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025 - AP News",
+     "published": "2026-12-21T08:59:00+00:00",
+     "summary": "World shares advance after US stocks rallied to their best 3-day stretch since April 2025 AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "New York - AP News",
-     "published": "2026-12-21T09:02:45+00:00",
-     "summary": "New York AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-21T08:28:10+00:00",
-     "summary": "College football | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#8",
      "title": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86 - AP News",
      "published": "2026-12-21T08:21:00+00:00",
      "summary": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86 AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#7",
      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 - AP News",
      "published": "2026-12-21T08:16:00+00:00",
      "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#8",
      "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 - AP News",
      "published": "2026-12-21T08:13:00+00:00",
      "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Latest news - AP News",
+     "published": "2026-12-21T07:35:13+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "Philippine president names senator ally to replace ousted vice president - AP News",
+     "published": "2026-12-21T07:19:00+00:00",
+     "summary": "Philippine president names senator ally to replace ousted vice president AP News"
     },
     {
      "ref": "ap_world#11",
@@ -96,75 +96,75 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#13",
-     "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025 - AP News",
-     "published": "2026-12-21T07:14:00+00:00",
-     "summary": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025 AP News"
-    },
-    {
-     "ref": "ap_world#14",
      "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice president - AP News",
      "published": "2026-12-21T07:02:00+00:00",
      "summary": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice president AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#14",
      "title": "WHO’s chief visits eastern Congo as violence disrupts Ebola response - AP News",
      "published": "2026-12-21T06:25:00+00:00",
      "summary": "WHO’s chief visits eastern Congo as violence disrupts Ebola response AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#15",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-12-21T06:08:09+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#16",
      "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana - AP News",
      "published": "2026-12-21T06:05:00+00:00",
      "summary": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#17",
      "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship - AP News",
      "published": "2026-12-21T06:02:00+00:00",
      "summary": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship AP News"
     },
     {
-     "ref": "ap_world#19",
-     "title": "Philippine president names senator ally to replace ousted vice president - AP News",
-     "published": "2026-12-21T05:57:00+00:00",
-     "summary": "Philippine president names senator ally to replace ousted vice president AP News"
-    },
-    {
-     "ref": "ap_world#20",
+     "ref": "ap_world#18",
      "title": "College sports - AP News",
      "published": "2026-12-21T05:43:34+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#19",
      "title": "New York City - AP News",
      "published": "2026-12-21T05:35:55+00:00",
      "summary": "New York City AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#20",
      "title": "Women’s college basketball - AP News",
      "published": "2026-12-21T05:35:33+00:00",
      "summary": "Women’s college basketball AP News"
     },
     {
-     "ref": "ap_world#23",
-     "title": "Ancient mounds in Indiana make for a winter solstice treat - AP News",
-     "published": "2026-12-21T05:19:00+00:00",
-     "summary": "Ancient mounds in Indiana make for a winter solstice treat AP News"
-    },
-    {
-     "ref": "ap_world#24",
+     "ref": "ap_world#21",
      "title": "Paul McCartney gets real about his post-Beatles era in Grammy-nominated documentary 'Man on the Run' - AP News",
      "published": "2026-12-21T05:12:00+00:00",
      "summary": "Paul McCartney gets real about his post-Beatles era in Grammy-nominated documentary 'Man on the Run' AP News"
+    },
+    {
+     "ref": "ap_world#22",
+     "title": "Christmas - AP News",
+     "published": "2026-12-21T05:03:42+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#23",
+     "title": "Key partner in Malaysia Anwar’s government pulls support, ministers to resign in major blow - AP News",
+     "published": "2026-12-21T05:02:00+00:00",
+     "summary": "Key partner in Malaysia Anwar’s government pulls support, ministers to resign in major blow AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Portuguese feel the pinch of rising costs during the holidays - AP News",
+     "published": "2026-12-21T05:02:00+00:00",
+     "summary": "Portuguese feel the pinch of rising costs during the holidays AP News"
     }
    ]
   },
@@ -174,21 +174,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+     "published": "2026-12-21T09:41:29+00:00",
+     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
      "published": "2026-12-21T09:28:34+00:00",
      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
      "published": "2026-12-21T07:25:04+00:00",
      "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014."
-    },
-    {
-     "ref": "bbc_world#2",
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "published": "2026-12-21T06:32:34+00:00",
-     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
      "ref": "bbc_world#3",
@@ -204,7 +204,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#5",
-     "title": "Four Seasons singer Frankie Valli has died aged 92",
+     "title": "Four Seasons singer Frankie Valli dies aged 92",
      "published": "2026-12-21T05:35:00+00:00",
      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
     },
@@ -240,7 +240,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#11",
-     "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+     "title": "Many at Stanford want to know why a student charged with rape returned to class",
      "published": "2026-12-21T02:48:47+00:00",
      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
     },
@@ -414,153 +414,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "China's Liaoning carrier returns after record two-month combat training mission - Reuters",
-     "published": "2026-12-21T09:29:24+00:00",
-     "summary": "China's Liaoning carrier returns after record two-month combat training mission Reuters"
+     "title": "Flooding stalls recovery of missing miners after India coal mine blast - Reuters",
+     "published": "2026-12-21T10:10:39+00:00",
+     "summary": "Flooding stalls recovery of missing miners after India coal mine blast Reuters"
     },
     {
      "ref": "reuters_world#1",
+     "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike - Reuters",
+     "published": "2026-12-21T10:09:46+00:00",
+     "summary": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Egypt's iconic singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 - Reuters",
+     "published": "2026-12-21T09:39:43+00:00",
+     "summary": "Egypt's iconic singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72 Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "China's Liaoning carrier returns after record two-month combat training mission - Reuters",
+     "published": "2026-12-21T09:39:29+00:00",
+     "summary": "China's Liaoning carrier returns after record two-month combat training mission Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Poland foils Russian-ordered arson plot in Gdansk - Reuters",
+     "published": "2026-12-21T09:22:35+00:00",
+     "summary": "Poland foils Russian-ordered arson plot in Gdansk Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
+     "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92 - Reuters",
+     "published": "2026-12-21T09:21:23+00:00",
+     "summary": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92 Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
      "title": "How migration pushed Europe to cut deals with Libya's Haftars - Reuters",
      "published": "2026-12-21T09:17:18+00:00",
      "summary": "How migration pushed Europe to cut deals with Libya's Haftars Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#7",
      "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port - Reuters",
      "published": "2026-12-21T09:16:22+00:00",
      "summary": "Saudi Arabia says one killed, two wounded in attack on Jazan port Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#8",
      "title": "Rakesh Gangwal helped build India's IndiGo. Now he may help Adani rival it - Reuters",
      "published": "2026-12-21T09:15:26+00:00",
      "summary": "Rakesh Gangwal helped build India's IndiGo. Now he may help Adani rival it Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#9",
      "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD - Reuters",
      "published": "2026-12-21T09:13:13+00:00",
      "summary": "Sibanye-Stillwater to sell some gold assets to DRDGOLD Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#10",
+     "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring - Reuters",
+     "published": "2026-12-21T09:11:19+00:00",
+     "summary": "Thailand rescues 240 migrants from island camps, probes human trafficking ring Reuters"
+    },
+    {
+     "ref": "reuters_world#11",
      "title": "Explainer: Is Malaysia headed for an early election? - Reuters",
      "published": "2026-12-21T09:10:19+00:00",
      "summary": "Explainer: Is Malaysia headed for an early election? Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#12",
      "title": "Pope Leo urges Vatican cardinals to act decisively on sexual abuse by clergy - Reuters",
      "published": "2026-12-21T09:09:55+00:00",
      "summary": "Pope Leo urges Vatican cardinals to act decisively on sexual abuse by clergy Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#13",
      "title": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high - Reuters",
      "published": "2026-12-21T09:05:58+00:00",
      "summary": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#14",
      "title": "EU allocates €61.2 million to finance defence projects - Reuters",
      "published": "2026-12-21T09:01:41+00:00",
      "summary": "EU allocates €61.2 million to finance defence projects Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#15",
      "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say - Reuters",
      "published": "2026-12-21T08:47:21+00:00",
      "summary": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say Reuters"
     },
     {
-     "ref": "reuters_world#10",
-     "title": "Poland foils Russian-ordered arson plot in Gdansk - Reuters",
-     "published": "2026-12-21T08:46:16+00:00",
-     "summary": "Poland foils Russian-ordered arson plot in Gdansk Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#16",
      "title": "Foreign films blocked or censored in China - Reuters",
      "published": "2026-12-21T08:44:37+00:00",
      "summary": "Foreign films blocked or censored in China Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#17",
      "title": "Most Gulf markets retreat on Houthi attacks and maritime risks - Reuters",
      "published": "2026-12-21T08:36:07+00:00",
      "summary": "Most Gulf markets retreat on Houthi attacks and maritime risks Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#18",
      "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president - Reuters",
      "published": "2026-12-21T08:29:59+00:00",
      "summary": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#19",
      "title": "Philippine central bank governor sees 2027 recovery, rate pause hinges on inflation - Reuters",
      "published": "2026-12-21T07:35:26+00:00",
      "summary": "Philippine central bank governor sees 2027 recovery, rate pause hinges on inflation Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#20",
      "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar - Reuters",
      "published": "2026-12-21T07:27:43+00:00",
      "summary": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar Reuters"
     },
     {
-     "ref": "reuters_world#16",
-     "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring - Reuters",
-     "published": "2026-12-21T07:14:50+00:00",
-     "summary": "Thailand rescues 240 migrants from island camps, probes human trafficking ring Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#21",
      "title": "South Korean university students plan march against impeachment of top judge - Reuters",
      "published": "2026-12-21T07:04:56+00:00",
      "summary": "South Korean university students plan march against impeachment of top judge Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#22",
      "title": "South African rand treads water as holiday season sets in - Reuters",
      "published": "2026-12-21T06:50:22+00:00",
      "summary": "South African rand treads water as holiday season sets in Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#23",
      "title": "Bangladesh tightens security ahead of Hasina's possible return - Reuters",
      "published": "2026-12-21T06:39:43+00:00",
      "summary": "Bangladesh tightens security ahead of Hasina's possible return Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#24",
      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
      "published": "2026-12-21T06:32:37+00:00",
      "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Nigeria's reform-driven revival faces election test - Reuters",
-     "published": "2026-12-21T06:20:17+00:00",
-     "summary": "Nigeria's reform-driven revival faces election test Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Gold holds steady as markets await inflation data for Fed rate clues - Reuters",
-     "published": "2026-12-21T06:17:49+00:00",
-     "summary": "Gold holds steady as markets await inflation data for Fed rate clues Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge - Reuters",
-     "published": "2026-12-21T05:59:21+00:00",
-     "summary": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs - Reuters",
-     "published": "2026-12-21T05:47:04+00:00",
-     "summary": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs Reuters"
     }
    ]
   }
