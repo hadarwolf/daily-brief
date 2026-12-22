@@ -144,76 +144,71 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "*The Race for Rare Earths*",
+     "published": "2026-12-22T06:11:18+00:00",
+     "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […] The post *The Race for Rare Earths* appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
      "title": "Who Benefits from U.S. Permitting Reform?",
      "published": "2026-12-21T19:50:48+00:00",
      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using […] The post Who "
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#2",
      "title": "Monday assorted links",
      "published": "2026-12-21T17:11:59+00:00",
      "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI like it is 1999. 8. The new regulations […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#3",
      "title": "Germany fact of the day",
      "published": "2026-12-21T09:57:30+00:00",
      "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […] The post Germany fact of the day appeared fir"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#4",
      "title": "The Lucas Museum of Narrative Art, Los Angeles",
      "published": "2026-12-21T06:00:30+00:00",
      "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal ",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#5",
      "title": "Toward a theory of which countries have good food",
      "published": "2026-12-20T19:09:13+00:00",
      "summary": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and desire for excellence in the culture Access to a wide variety of ingredients Whether the country is […] The post Toward a theory of which countries have good food appeared first on"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#6",
      "title": "Sunday assorted links",
      "published": "2026-12-20T17:21:40+00:00",
      "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […] The post Sunday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#7",
      "title": "The economics of restaurant evaluation",
      "published": "2026-12-20T08:41:46+00:00",
      "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […] The post"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#8",
      "title": "The Effects of Teacher-Facing Generative AI",
      "published": "2026-12-20T05:49:53+00:00",
      "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing […] The post The Effects of Teacher-Facin"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#9",
      "title": "Debt information and legal institutions in ancient Greece",
      "published": "2026-12-19T19:42:27+00:00",
      "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to […] The post Debt i"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#10",
      "title": "Saturday assorted links",
      "published": "2026-12-19T16:51:01+00:00",
      "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what […] The post Saturday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "The Great Recession and fertility",
-     "published": "2026-12-19T07:40:01+00:00",
-     "summary": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates […] The post The Great Recession and fer"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "One big reason why crime rates are falling",
-     "published": "2026-12-19T05:41:17+00:00",
-     "summary": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve […] The post One big reason why crime rates are falli"
     }
    ]
   },
@@ -223,16 +218,16 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "psyche#0",
-     "title": "Afterimages",
+     "title": "Still attached",
      "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
      "full_text_file": "essays/psyche_0.txt"
     },
     {
      "ref": "psyche#1",
-     "title": "Still attached",
+     "title": "Afterimages",
      "published": "2026-12-21T11:00:00+00:00",
-     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
      "full_text_file": "essays/psyche_1.txt"
     },
     {
@@ -255,15 +250,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "How to become dirtbag rich",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "Why catharsis isn’t the answer to anger",
      "published": "2026-12-16T11:00:00+00:00",
      "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "How to become dirtbag rich",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
     },
     {
      "ref": "psyche#7",

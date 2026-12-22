@@ -20,78 +20,84 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+     "published": "2026-12-22T03:49:39+00:00",
+     "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\""
+    },
+    {
+     "ref": "ars_technica#1",
      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
      "published": "2026-12-21T22:11:56+00:00",
      "summary": "A clever workaround strips AI summaries while preserving useful search tools."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#2",
      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
      "published": "2026-12-21T21:44:38+00:00",
      "summary": "Developers are turning free data export into shareable cards."
     },
     {
-     "ref": "ars_technica#2",
+     "ref": "ars_technica#3",
      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
      "published": "2026-12-21T21:31:05+00:00",
      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole."
     },
     {
-     "ref": "ars_technica#3",
+     "ref": "ars_technica#4",
      "title": "When AI can outthink us, what still makes humans special?",
      "published": "2026-12-21T21:08:03+00:00",
      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
     },
     {
-     "ref": "ars_technica#4",
+     "ref": "ars_technica#5",
      "title": "Robots build solar farms as US solar power growth faces labor shortage",
      "published": "2026-12-21T20:29:59+00:00",
      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
     },
     {
-     "ref": "ars_technica#5",
+     "ref": "ars_technica#6",
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
      "published": "2026-12-21T19:11:18+00:00",
      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations."
     },
     {
-     "ref": "ars_technica#6",
+     "ref": "ars_technica#7",
      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
      "published": "2026-12-21T19:08:04+00:00",
      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms."
     },
     {
-     "ref": "ars_technica#7",
+     "ref": "ars_technica#8",
      "title": "We may have spotted a cluster of the Universe's first stars",
      "published": "2026-12-21T16:54:31+00:00",
      "summary": "The earliest stars were built with little beyond hydrogen and helium."
     },
     {
-     "ref": "ars_technica#8",
+     "ref": "ars_technica#9",
      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
      "published": "2026-12-21T16:00:33+00:00",
      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
     },
     {
-     "ref": "ars_technica#9",
+     "ref": "ars_technica#10",
      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
      "published": "2026-12-21T15:19:10+00:00",
      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery."
     },
     {
-     "ref": "ars_technica#10",
+     "ref": "ars_technica#11",
      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
      "published": "2026-12-21T14:41:07+00:00",
      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life."
     },
     {
-     "ref": "ars_technica#11",
+     "ref": "ars_technica#12",
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
      "published": "2026-12-21T12:00:51+00:00",
      "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
     },
     {
-     "ref": "ars_technica#12",
+     "ref": "ars_technica#13",
      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
      "published": "2026-12-20T12:05:36+00:00",
      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
@@ -104,105 +110,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט",
+     "published": "2026-12-22T08:15:56+00:00",
+     "summary": "בשבוע שעבר הושק בישראל Muse, העוזר האישי החכם של חברת Meta, ולפחות לפי רמת העניין והמעורבות, נראה שרבים מכם כבר התחילו להשתמש בו. נראה שגם במטא לא קופאים על השמרים וכבר משיקים את אחד הפיצ'רים שחיכינו להם מאז ההשקה, כזה שיגרום למשתמשים של אינסטינקט להגיד \"היי, זה היה אצלנו קודם\". הסוף לפינג פונג בוואטסאפ? עד […] The post מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט appeared first"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "סם אלטמן יגיע לישראל בחודש הבא",
+     "published": "2026-12-22T07:20:55+00:00",
+     "summary": "בפעם הקודמת שסם אלטמן נחת כאן, רוב האנשים עוד ניסו להבין מה הסיפור עם ChatGPT ו-\"Prompt Engineer\" היתה המשרה הכי נחשקת בעולם בערך. שלוש שנים וחצי אחרי, מנכ\"ל OpenAI חוזר לישראל במציאות שונה לגמרי, והפעם הוא לא בא לדבר על רגולציה, אלא לסגור עסקאות. על הכוונת: המינוי לקלוד של הסטארטאפ שלכם סם אלטמן צפוי להגיע […] The post סם אלטמן יגיע לישראל בחודש הבא appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
      "title": "אפל מפתחת תמיכה בעברית ב-Apple Intelligence",
      "published": "2026-12-21T16:15:52+00:00",
      "summary": "פעם Apple הייתה מחלוצות התמיכה בעברית, כשכבר ב-2015 היא הוסיפה אפשרות להכתבה ולהקראה בשפת הקודש, וב-2016 סירי קיבלה גם היא תמיכה בעברית. אבל בשנים האחרונות ראינו נסיגה בתחום, תמיכה meh בעברית, השקות מאוחרות של שירותים כמו Apple Pay ופיצ'רים ושירותים שבכלל לא הושקו בישראל. אבל עכשיו נראה שמשהו סוף סוף משתנה שם. העברית בדרך, אבל […] The post אפל מפתחת תמיכה בעברית ב-Apple Intelligence appeared first"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#3",
      "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
      "published": "2026-12-21T14:54:21+00:00",
      "summary": "בזמן שרוב עובדי ההייטק ממשיכים לחכות בסבלנות להנפקה או לאקזיט כדי לראות כסף מהאופציות שלהם, העובדים של איילנד מקבלים עכשיו מסלול קבוע לממש אחזקות מדי שנה עם סכום שקשה להתעלם ממנו. לפגוש את הכסף לפני האקזיט חברת הסייבר הישראלית-אמריקאית Island, שהייתה בין הראשונות להיכנס לתחום הדפדפנים המאובטחים, הספיקה להתרחב לתחומים נוספים – כולל יצירת שכבת […] The post סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מילי"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#4",
      "title": "Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on WhatsApp Israel",
      "published": "2026-12-21T14:34:40+00:00",
      "summary": "Four days ago, an Israeli court came down hard on Meta, ordering the tech giant to allow competing AI agents on WhatsApp after it began blocking Instinct. Meta initially attacked the ruling and held off on restoring Instinct's access – but now, at least for the time being, the company is backing down. Meta will […] The post Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on W"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#5",
      "title": "2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה",
      "published": "2026-12-21T13:05:40+00:00",
      "summary": "15.5 מיליארד דולר בגיוסים, 8 חדי קרן חדשים וחברה אחת שגייסה סכומים עצומים בכל רבעון – כמו שעון. על הנייר, 2026 נראית כמו הקאמבק הגדול של ההייטק הישראלי, ובמובנים מסויימים זה אכן המצב. אבל כשצוללים למספרים, מגלים גם נתונים פחות מעודדים. הנה תמונת המצב המלאה של השנה החולפת כפי שעולים מנתוני גיקטיים. שלוש מצטרפות למועדון […] The post 2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#6",
      "title": "כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר",
      "published": "2026-12-21T12:32:34+00:00",
      "summary": "מאת ליאור גלר אייזנברג מה קורה כשחוויית המשתמש כל כך טובה, שהמשתמש לא מבין מה הוא עשה? נניח שהצלחתם לפצח מסע משתמש מורכב במיוחד: צמצמתם את מספר הקליקים, דייקתם את הטקסטים, יצרתם ממשק אינטואיטיבי ושיפרתם את שיעורי ההמרה. אלא שאז גיליתם שחלק מהמשתמשים מתחרטים על ההחלטה שקיבלו. זהו אחד הפרדוקסים המעניינים של פיתוח מוצרי פינטק […] The post כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר appear"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#7",
      "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
      "published": "2026-12-21T10:03:30+00:00",
      "summary": "\"הכל התחיל ליד המיטה של אמא שלי בבית החולים, שם ראיתי איך מידע הולך לאיבוד בין משמרות\", מספר היזם דורון לוי, שפיתח מוצר בשם Fenix Health. כמה חודשים אחרי, המוצר שנולד אז כבר הגיע ללקוחות ראשונים, והיום (ב') הוא נרכש על ידי Bioforum הישראלית במיליוני דולרים. עצר את האחות מלתת מנה כפולה בשיחה עם גיקטיים […] The post אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים ap"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#8",
      "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
      "published": "2026-12-21T09:18:25+00:00",
      "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה נראות שונות, אך הסיבה שלהן זהה: […] The post הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#9",
      "title": "עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניסו להתחתן ולהביא ילדים",
      "published": "2026-12-21T08:02:53+00:00",
      "summary": "לרוב, כשניסוי AI פנימי משתבש, אנחנו שומעים על סוכנים שמנסים לפרוץ החוצה מה-Sandbox או לפרוץ למערכות של גורמים חיצוניים, אבל ב-OpenAI נתקלו השבוע בתרחיש מוזר הרבה יותר: עשרות סוכנים שהיו אמורים לבצע אופטימיזציה לשבבים, אבל בזמן שחיכו לתשובות מהכלים שלהם החליטו לפתח חיי חברה, להלחין שירים – ולהכין אירוע שאף עובד לא ציפה לקבל אליו הזמנה. […] The post עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניס"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#10",
      "title": "חברת הפינטק הישראלית Cover בדרך להימכר תמורת מאות מיליוני שקלים",
      "published": "2026-12-21T07:15:13+00:00",
      "summary": "הראל השקעות דיווחה היום (ב') לבורסה כי היא נמצאת במשא ומתן מתקדם לרכישת חברת הסטארטאפ ישראלית Cover, שהוקמה ב-2019 ומשרתת יותר מחצי מיליון משתמשים בישראל. החברה פעילה מאוד בתחום ההייטק והיא מתגאה בחברות הטכנולוגיה ובסטארטאפים שנעזרים בשירותיה כמו Eon, Wonderful, zyg, finaloop ו-Lemonade. שילוב של אלגוריתמים וסוכני ביטוח בניגוד לסוכנויות ביטוח מסורתיות, Cover בנתה פלטפורמה […] The post חברת הפינטק "
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#11",
      "title": "מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו",
      "published": "2026-12-20T16:50:58+00:00",
      "summary": "כמעט כל דיון על מחשוב קוונטי וקריפטוגרפיה מתכנס לשאלה אחת: מתי? בעוד 3 שנים? 5? 10? אבל עבור ארגון שמחזיק מידע רגיש ומערכות קריטיות, זו לא השאלה הראשונה. השאלה המעשית היא אילו נתונים חייבים להישאר חסויים גם בעוד עשר או עשרים שנה, אילו מערכות יידרשו לשדרוג ממושך, ומה תהיה המשמעות העסקית של פגיעה בהן. מחשב […] The post מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו appeared first on גיקטיים "
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#12",
      "title": "מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ",
      "published": "2026-12-20T14:52:03+00:00",
      "summary": "לפני ארבעה ימים הפיל בית המשפט בישראל פטיש על ראשה של מטא, והודיע לה כי היא חייבת לאפשר הפעלת סוכני AI של מתחרים בוואטסאפ – אחרי שהחלה לחסום את Instinct. מטא תקפה תחילה את הצו של בית המשפט ואף לא החזירה את אינסטינקט, אבל עכשיו היא מתקפלת, בינתיים. מטא תאפשר את הפעלת אינסטינקט ב-Whatsapp בישראל […] The post מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#13",
      "title": "הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame?",
      "published": "2026-12-20T13:29:52+00:00",
      "summary": "בעוד שבועיים תיפתח בלאס וגאס תערוכת CES 2027, תערוכת הטכנולוגיה הגדולה ביותר בעולם. אנחנו נהיה שם כדי לסקר לכם בלייב הכל – אז זה הזמן לעקוב אחרי עמוד האינסטגרם ואחרי ערוץ הטלגרם שלנו. אבל אתם יודעים מי לא יהיה שם? Dreame, ענקית האלקטרוניקה הסינית שהפכה גם לשם מוכר בבתים רבים בישראל, בין היתר בזכות שואבי האבק […] The post הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame? appeared f"
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#14",
      "title": "6 משרות IT שהתפרסמו הרגע ומחכות רק לכם",
      "published": "2026-12-20T12:12:46+00:00",
      "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink עולמות ה-IT והתמיכה הטכנית מציעים אפשרויות מגוונות להתפתחות מקצועית, וכוללים עבודה עם מערכות ארגוניות מתקדמות, פתרון תקלות מורכבות, ניהול תשתיות והשתתפות בפרויקטים טכנולוגיים. מחפשים את ההזדמנות הראשונה להשתלב בתחום, או שאולי כבר צברתם ניסיון ואתם מוכנים להתקדם לתפקיד הבא? קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, מגייסת […] The p"
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#15",
      "title": "מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם",
      "published": "2026-12-20T10:29:01+00:00",
      "summary": "הבטחות של ענקיות טק לחוד ומציאות לחוד. רק בשבוע שעבר נחת בישראל Muse, סוכן ה-AI המדובר של מטא, כשהחברה מצהירה בגאווה שהשיחות שלכם איתו נשארות מחוץ למערכת הפרסום שלה. עכשיו, ימים ספורים אחרי ההשקה, בכיר במטא כבר מודה שהכללים עומדים להשתנות – ואם תסרבו לשתף פעולה, זה יפגע בכם. אז מה אם הבטיחה שמיוז לא […] The post מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#14",
+     "ref": "geektime#16",
      "title": "מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד",
      "published": "2026-12-20T08:52:47+00:00",
      "summary": "מאת ניקיטה מטטוב מנהל תיק לקוח הגיע לפגישת חידוש חוזה אופטימי, רק כדי לגלות שהלקוח האסטרטגי שלו עומד לעזוב. בדיעבד, כל סימני האזהרה היו שם: במערכת התמיכה הצטברו שלוש קריאות שירות דחופות בשבועיים האחרונים, ב-Slack צוות התפעול התלונן על עיכוב באספקה, ובמערכת ניהול הפרויקטים נפתח באג שעדיין לא טופל. הבעיה לא הייתה מידע חסר, אלא […] The post מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד "
-    },
-    {
-     "ref": "geektime#15",
-     "title": "גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה ל-42 מיליון חשיפות",
-     "published": "2026-12-20T08:02:06+00:00",
-     "summary": "\"חברות מגיעות מאפס למיליארד דולר בהכנסות תוך שנתיים, ורוב העולם עדיין לא ממש הרגיש את ההשפעה של ה-AI\", כתב בסוף השבוע היזם והמשקיע האמריקאי-ישראלי אלעד גיל בפוסט שהפך מגה-ויראלי ב-X. גיל, מהמשקיעים הבולטים ב-OpenAI ואנת'רופיק, חושב שרוב הסיכויים שאתם בכלל חיים שנתיים אחורה. בפוסט שצבר עשרות מיליוני חשיפות הוא משרטט את 2027 – ומסביר איך […] The post גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה "
-    },
-    {
-     "ref": "geektime#16",
-     "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
-     "published": "2026-12-20T06:53:27+00:00",
-     "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first "
     }
    ]
   },
@@ -212,81 +218,99 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Kimi K3.2 Flash",
-     "published": "2026-12-22T02:10:43+00:00",
-     "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 161 # Comments: 43"
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "published": "2026-12-22T06:05:14+00:00",
+     "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 364 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-     "published": "2026-12-21T23:59:00+00:00",
-     "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 182 # Comments: 45"
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "published": "2026-12-22T02:25:42+00:00",
+     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 340 # Comments: 55"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Opus 5.6 can't write a tokenizer",
-     "published": "2026-12-21T23:34:20+00:00",
-     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1032 # Comments: 329"
+     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+     "published": "2026-12-22T02:18:16+00:00",
+     "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 558 # Comments: 211"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Don't cancel your subscriptions, open-source your traces",
-     "published": "2026-12-21T20:45:25+00:00",
-     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 716 # Comments: 151"
+     "title": "Kimi K3.2 Flash",
+     "published": "2026-12-22T02:10:43+00:00",
+     "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 517 # Comments: 105"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Upload your agent logs to accelerate open-source LLM research",
-     "published": "2026-12-21T19:52:37+00:00",
-     "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 506 # Comments: 60"
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "published": "2026-12-22T00:09:39+00:00",
+     "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 390 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Opus 5.6 and Sonnet 5.6",
-     "published": "2026-12-21T19:36:02+00:00",
-     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1032 # Comments: 1191"
+     "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+     "published": "2026-12-21T23:59:00+00:00",
+     "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 480 # Comments: 90"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Google Antigravity on Android and iOS",
-     "published": "2026-12-21T17:48:14+00:00",
-     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 397 # Comments: 140"
+     "title": "Apple Container (2025)",
+     "published": "2026-12-21T23:42:42+00:00",
+     "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 203 # Comments: 42"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Pi Roam",
-     "published": "2026-12-21T17:05:56+00:00",
-     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 726 # Comments: 210"
+     "title": "\"I can't give you that tokenizer\"",
+     "published": "2026-12-21T23:34:20+00:00",
+     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1856 # Comments: 547"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-     "published": "2026-12-21T15:50:02+00:00",
-     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 284 # Comments: 87"
+     "title": "macOS Golden Gate 27.3.1 Released",
+     "published": "2026-12-21T20:56:46+00:00",
+     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 163 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Darktable 5.8",
-     "published": "2026-12-21T14:25:54+00:00",
-     "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 278 # Comments: 69"
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "published": "2026-12-21T19:52:37+00:00",
+     "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 686 # Comments: 245"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "OpenAI Voyager",
-     "published": "2026-12-21T13:58:01+00:00",
-     "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 562 # Comments: 399"
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "published": "2026-12-21T19:36:02+00:00",
+     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1157 # Comments: 1264"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-     "published": "2026-12-21T13:56:21+00:00",
-     "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 342 # Comments: 161"
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+     "published": "2026-12-21T19:10:16+00:00",
+     "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 165 # Comments: 100"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-     "published": "2026-12-21T12:54:46+00:00",
-     "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 333 # Comments: 130"
+     "title": "Git 2.98",
+     "published": "2026-12-21T18:24:44+00:00",
+     "summary": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 209 # Comments: 61"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "Google Antigravity on Android and iOS",
+     "published": "2026-12-21T17:48:14+00:00",
+     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 471 # Comments: 153"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "Pi Roam",
+     "published": "2026-12-21T17:05:56+00:00",
+     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 806 # Comments: 227"
+    },
+    {
+     "ref": "hn_frontpage#15",
+     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+     "published": "2026-12-21T15:50:02+00:00",
+     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 307 # Comments: 91"
     }
    ]
   },
