@@ -1,0 +1,81 @@
+{
+  "section": "business",
+  "date": "2026-12-22",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-22T03:43:03+00:00",
+  "stories": [
+    {
+      "id": "israel-vat-defense-budget-hole",
+      "kind": "analysis",
+      "en": {
+        "headline": "Israel's Finance Minister Reveals Defense Budget Hole, Reviving Talk of a 25% VAT",
+        "scroll": "Israel's finance minister says a defense-budget overrun blew a hole in the state budget, reviving talk of a seven-point VAT hike to 25%, with Greece's experience as a warning.",
+        "coffee": "Finance Minister Liran Avishar Ben-Horin told the Knesset plenum that her first review of the budget at the Treasury turned up a large hole caused by a defense-spending overrun, calling it \"dangerous conduct for the Israeli economy\" and \"a violation of the Budget Law, as if we were a third-world country.\"\n\nThe size of the shortfall has pushed a previously unthinkable idea into public debate: raising value-added tax (VAT) — the consumption tax added at each stage of production and ultimately paid by shoppers at checkout — by seven percentage points, to 25%, equivalent to tens of billions of shekels. The governor of the Bank of Israel warned against it directly, pointing to Greece's experience: pushing VAT that high didn't close its budget gap. It mostly pushed transactions into the informal economy, eroded tax collection, and deepened the crisis instead of easing it.\n\nWatch whether the Treasury leans on VAT, spending cuts, or new borrowing to cover the hole, and whether the defense ministry's overrun gets reined in or becomes the new baseline heading into the 2027 budget.",
+        "deep": "## Background: how a VAT works, and why governments lean on it\n\nValue-added tax (VAT) is collected in small increments at every stage a product moves through — from raw material to factory to retailer — with each business paying tax only on the value it added, and the final consumer effectively bearing the full cost at the register. Governments like it because it's broad-based (almost every transaction is taxed), hard to avoid entirely, and administratively simple to raise: unlike income tax, a VAT hike doesn't require tracking who earns what, just updating the rate charged at checkout. That's why, when a government needs a large amount of money quickly, VAT is usually the first lever anyone reaches for.\n\n## The hole in the budget\n\nThat's the backdrop to what Finance Minister Liran Avishar Ben-Horin described to the Knesset plenum this week: her first look at the Treasury's books, she said, turned up a large budgetary hole tied to a defense-spending overrun — spending beyond what the state budget had approved. She called it \"dangerous conduct for the Israeli economy\" and said it amounted to \"a violation of the Budget Law, as if we were a third-world country,\" language that signals how far outside normal fiscal process the overrun fell in her view.\n\nThe scale of the gap is large enough that it has pushed into open discussion an idea that, until recently, was treated as unrealistic: raising VAT by seven percentage points, to 25%, a move worth tens of billions of shekels in additional annual revenue.\n\n## Why a VAT hike is the easy — and dangerous — answer\n\nA seven-point VAT increase would be one of the largest single tax hikes in Israel's recent history, and the Bank of Israel's governor used that scale to warn against it, invoking Greece's experience with high VAT rates. Greece pushed its VAT up sharply during its debt crisis in the 2010s hoping to raise revenue quickly; instead, at a high enough rate, VAT stops just being \"a tax that's hard to avoid\" and starts changing behavior. Cash transactions go unreported, businesses under-declare sales, and the gap between the official and informal economy — the \"black economy\" — widens. The practical result, per the governor's warning, was a lower effective take than expected, continued strain on collection, and a crisis that didn't actually improve.\n\nThis is the dilemma at the heart of VAT policy: the same rate hike that looks mathematically simple on a spreadsheet — \"7 points times total consumption equals X new shekels\" — assumes people keep transacting exactly as before. Push the rate high enough and that assumption breaks.\n\n## Second-order effects\n\nA VAT hike this size doesn't land evenly. Because VAT applies to spending rather than income, it falls hardest, as a share of income, on lower earners who spend most of what they make, making it one of the more regressive ways to raise revenue available to a government — the opposite of a progressive income-tax increase. It also hits consumer-facing businesses first: retailers and anyone selling directly to households would need to decide how much of the increase to pass on to prices versus absorb in margins, at a moment when overall price levels and household budgets are already strained.\n\nThere's also a credibility dimension. A finance minister publicly describing a defense-spending overrun as a violation of budget law raises the political temperature around the defense ministry's own accountability, and the comparison to \"a third-world country\" is pointed: it frames the issue not as a one-off slip but as a breakdown in the ordinary mechanism — legislature approves a budget, government sticks to it — that gives investors and the public confidence in state finances in the first place.\n\n## What to watch next\n\nThe Treasury has at least three levers to close a hole like this: raise VAT, cut spending elsewhere, or borrow more — each with different political and economic costs. Watch whether Finance Minister Avishar Ben-Horin's framing leads to actual legislation on VAT or is used mainly as pressure on the defense ministry to absorb its own overrun; whether the Bank of Israel governor's warning is heeded or overridden; and whether the overrun becomes a one-time embarrassment or a structural feature of the 2027 state budget process now getting underway."
+      },
+      "he": {
+        "headline": "שרת האוצר חושפת בור בתקציב הביטחון, מחזירה לשולחן מע\"מ של 25%",
+        "scroll": "שרת האוצר לירן אבישר בן חורין אומרת שחריגה בתקציב הביטחון פערה בור בתקציב המדינה, ומחזירה לדיון העלאת מע\"מ של 7 נקודות ל-25%, כשניסיון יוון משמש אזהרה.",
+        "coffee": "שרת האוצר לירן אבישר בן חורין סיפרה במליאת הכנסת שבדיון הראשון שלה על תקציב המדינה באוצר היא גילתה בור תקציבי גדול, שנפער בעקבות חריגה בתקציב הביטחון. לדבריה, מדובר ב\"התנהלות מסוכנת לכלכלה הישראלית\" ו\"עבירה על חוק התקציב, משל היינו מדינת עולם שלישי\".\n\nהיקף החריגה הכניס לשיח הציבורי רעיון שעד לאחרונה נחשב דמיוני: העלאת מע\"מ (VAT) ב-7 נקודות אחוז, ל-25%, מהלך ששווה עשרות מיליארדי שקלים בהכנסות שנתיות. נגיד בנק ישראל הזהיר מפני הצעד, והצביע על הניסיון של יוון: העלאת מע\"מ לרמה כזו לא סגרה שם את הפער התקציבי, אלא בעיקר דחפה עסקאות אל הכלכלה השחורה (informal economy), שחקה את יכולת הגבייה והעמיקה את המשבר הפיסקלי במקום לפתור אותו.\n\nכדאי לעקוב אחרי השאלה אם האוצר יפנה למע\"מ, לקיצוצי תקציב אחרים, או לגיוס חוב נוסף כדי לסתום את הבור, ואם החריגה בתקציב הביטחון תרוסן או תהפוך לבסיס קבוע לקראת תקציב 2027.",
+        "deep": "## רקע: למה מדינות אוהבות להישען על מע\"מ\n\nמע\"מ (VAT - value added tax) הוא מס הנגבה בשלבים קטנים לאורך כל שרשרת הייצור - מחומר הגלם, דרך היצרן, ועד הקמעונאי - כשכל עסק משלם מס רק על הערך שהוא הוסיף, והצרכן הסופי הוא זה שבפועל נושא בעלות המלאה בקופה. ממשלות אוהבות את המס הזה כי הוא רחב (כמעט כל עסקה ממוסה), קשה להתחמק ממנו לגמרי, ופשוט להעלות אותו מבחינה מנהלית: בשונה ממס הכנסה, העלאת מע\"מ לא דורשת לעקוב אחרי מי מרוויח כמה - רק לעדכן את השיעור שנגבה בקופה. זו הסיבה שכאשר ממשלה זקוקה לסכום גדול של כסף במהירות, מע\"מ הוא בדרך כלל המנוף הראשון שפונים אליו.\n\n## הבור בתקציב\n\nזהו הרקע לסיפור שתיארה שרת האוצר לירן אבישר בן חורין במליאת הכנסת השבוע: במבט הראשון שלה בספרי האוצר, היא אמרה, היא גילתה בור תקציבי גדול שקשור לחריגה בהוצאות הביטחון - הוצאה מעבר למה שאושר בתקציב המדינה. היא כינתה זאת \"התנהלות מסוכנת לכלכלה הישראלית\" ואמרה שמדובר ב\"עבירה על חוק התקציב, משל היינו מדינת עולם שלישי\" - ניסוח שמסמן עד כמה החריגה חרגה, לדעתה, מהתהליך התקציבי הרגיל.\n\nהיקף הפער גדול מספיק כדי שדחף לדיון פומבי רעיון שעד לאחרונה נחשב לא מציאותי: העלאת מע\"מ ב-7 נקודות אחוז, ל-25%, מהלך ששווה עשרות מיליארדי שקלים בהכנסה שנתית נוספת.\n\n## למה העלאת מע\"מ היא הפתרון הקל - והמסוכן\n\nהעלאת מע\"מ של 7 נקודות תהיה אחת מהעלאות המס הבודדות הגדולות ביותר בהיסטוריה הישראלית העדכנית, ונגיד בנק ישראל השתמש בהיקף הזה כדי להזהיר מפניה, תוך שהוא מצביע על הניסיון של יוון עם מע\"מ גבוה. יוון העלתה את המע\"מ שלה בחדות במהלך משבר החוב שלה בשנות ה-2010 בתקווה לגייס הכנסות במהירות; אלא שמעבר לשיעור מסוים, מע\"מ מפסיק להיות רק \"מס שקשה להתחמק ממנו\" ומתחיל לשנות התנהגות. עסקאות במזומן מפסיקות להיות מדווחות, עסקים מדווחים על מחזור נמוך מהאמיתי, והפער בין הכלכלה הרשמית לכלכלה השחורה (informal economy) מתרחב. התוצאה בפועל, לפי אזהרת הנגיד, הייתה גבייה בפועל נמוכה מהצפוי, המשך לחץ על מערכת הגבייה, ומשבר שלא ממש השתפר.\n\nזו בדיוק הדילמה שבבסיס מדיניות המע\"מ: אותה העלאת שיעור שנראית פשוטה מתמטית על דף אקסל - \"7 נקודות כפול סך הצריכה שווה X שקלים חדשים\" - מניחה שאנשים ימשיכו לבצע עסקאות בדיוק כמו קודם. מעבר לשיעור מסוים, ההנחה הזו נשברת.\n\n## אפקטים מסדר שני\n\nהעלאת מע\"מ בהיקף הזה לא פוגעת באופן אחיד. מכיוון שמע\"מ חל על הוצאה ולא על הכנסה, הוא פוגע ביחס להכנסה בעיקר במשקי בית בעלי הכנסה נמוכה, שמוציאים את רוב מה שהם מרוויחים - מה שהופך אותו לאחת הדרכים הרגרסיביות יותר (regressive) לגייס הכנסות, בניגוד להעלאת מס הכנסה פרוגרסיבית. הוא גם פוגע ראשונים בעסקים הפונים ישירות לצרכנים: קמעונאים וכל מי שמוכר ישירות למשקי בית יצטרכו להחליט כמה מההעלאה לגלגל למחירים וכמה לספוג ברווחיות, ברגע שבו רמות המחירים ותקציבי משקי הבית כבר נמצאים תחת לחץ.\n\nיש גם ממד של אמינות. שרת אוצר שמתארת בפומבי חריגה בתקציב הביטחון כעבירה על חוק התקציב מעלה את הטמפרטורה הפוליטית סביב האחריותיות של משרד הביטחון עצמו, וההשוואה ל\"מדינת עולם שלישי\" ממוקדת: היא ממסגרת את הנושא לא כפליטת פה חד-פעמית אלא כתקלה במנגנון הבסיסי - הכנסת מאשרת תקציב, הממשלה עומדת בו - שמעניק למשקיעים ולציבור ביטחון בניהול הפיננסי של המדינה מלכתחילה.\n\n## מה לעקוב אחריו עכשיו\n\nלאוצר יש לפחות שלושה מנופים לסגור בור כזה: להעלות מע\"מ, לקצץ בהוצאות במקום אחר, או לגייס חוב נוסף - לכל אחד עלות פוליטית וכלכלית שונה. כדאי לעקוב אם המסגור של אבישר בן חורין יוביל לחקיקה בפועל על מע\"מ או ישמש בעיקר כלחץ על משרד הביטחון לספוג את החריגה שלו; אם אזהרת נגיד בנק ישראל תישמע או תידחה; ואיך החריגה הזו תשפיע על תהליך גיבוש תקציב 2027 שמתחיל כעת."
+      },
+      "tags": [
+        "israel",
+        "budget",
+        "vat",
+        "fiscal-policy"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "מע\"מ של 25%? תלמדו מהניסיון המר של יוון",
+          "url": "https://www.themarker.com/agents/2026-12-21/ty-article/.premium/000001a2-985f-d9ee-afe3-985f09570000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "אבישר בן חורין: בדיון הראשון באוצר גיליתי בור תקציבי גדול שפרץ בחוסר אחריות את תקציב המדינה",
+          "url": "https://www.themarker.com/news/macroeconomics/2026-12-21/ty-article/.premium/000001a2-9974-d4c9-a3ef-9d7434f70000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4231.96,
+      "prev_close": 4259.4502,
+      "change_pct": -0.65,
+      "as_of": "2026-12-21"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7349.1602,
+      "prev_close": 7301.3301,
+      "change_pct": 0.66,
+      "as_of": "2026-12-21"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3205,
+      "prev_close": 3.3207,
+      "change_pct": -0.0,
+      "as_of": "2026-12-22"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.38,
+      "prev_close": 90.02,
+      "change_pct": -1.82,
+      "as_of": "2026-12-21"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 45595.4688,
+      "prev_close": 46406.3281,
+      "change_pct": -1.75,
+      "as_of": "2026-12-22"
+    }
+  }
+}

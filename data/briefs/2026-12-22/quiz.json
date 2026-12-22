@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "questions": [
+    {
+      "id": "quiz-arsenal-table",
+      "section": "sports",
+      "story_id": "arsenal-top-of-table",
+      "answer_index": 3,
+      "en": {
+        "question": "Arsenal head into Christmas on top of the Premier League. Who is right behind them in second place?",
+        "options": [
+          "Liverpool, two points back",
+          "Brighton, two points back",
+          "Manchester United, two points back",
+          "Manchester City, two points back"
+        ],
+        "explanation": "Arsenal lead on 37 points from 16 games, with Manchester City two points behind in second and Brighton five points back in third."
+      },
+      "he": {
+        "question": "ארסנל נכנסת לחג המולד במקום הראשון בפרמייר ליג. מי נמצאת מיד אחריה, במקום השני?",
+        "options": [
+          "ליברפול, שתי נקודות מאחור",
+          "ברייטון, שתי נקודות מאחור",
+          "מנצ'סטר יונייטד, שתי נקודות מאחור",
+          "מנצ'סטר סיטי, שתי נקודות מאחור"
+        ],
+        "explanation": "ארסנל מובילה עם 37 נקודות מ-16 משחקים, כשמנצ'סטר סיטי במקום השני בפער של שתי נקודות וברייטון שלישית בפער של חמש."
+      }
+    },
+    {
+      "id": "quiz-iran-strike-dispute",
+      "section": "israeli_politics",
+      "story_id": "iran-strike-order-dispute",
+      "answer_index": 0,
+      "en": {
+        "question": "In the dispute over a reported order to strike Iran, what does Defense Minister Avigdor Liberman say he did with the order Netanyahu issued?",
+        "options": [
+          "Canceled it in writing, calling it manifestly illegal",
+          "Carried it out immediately with US support",
+          "Delayed it until after the government handover",
+          "Forwarded it to the IDF Chief of Staff for approval"
+        ],
+        "explanation": "Liberman says he canceled the order in writing, calling it \"manifestly illegal\" because carrying it out would have meant killing thousands of civilians and soldiers."
+      },
+      "he": {
+        "question": "בוויכוח סביב פקודה מדווחת לתקיפת איראן, מה שר הביטחון אביגדור ליברמן אומר שעשה עם הפקודה שהוציא נתניהו?",
+        "options": [
+          "ביטל אותה בכתב, בטענה שהיא בלתי חוקית בעליל",
+          "ביצע אותה מיידית בתמיכת ארצות הברית",
+          "דחה את ביצועה עד לאחר חילופי הממשלה",
+          "העביר אותה לרמטכ\"ל לאישור נוסף"
+        ],
+        "explanation": "ליברמן אומר שביטל את הפקודה בכתב וכינה אותה \"פקודה בלתי חוקית בעליל\", שביצועה היה גורם להרג אלפי אזרחים וחיילים."
+      }
+    },
+    {
+      "id": "quiz-israeli-tech-record",
+      "section": "tech",
+      "story_id": "israeli-tech-2026-record-year",
+      "answer_index": 1,
+      "en": {
+        "question": "What made 2026 a record year for Israeli tech, according to Geektime's data?",
+        "options": [
+          "A single company accounted for every unicorn created that year",
+          "Startups raised $15.5 billion and the sector minted eight new unicorns",
+          "Average deal size tripled compared to 2025",
+          "The government doubled its tax incentives for venture investors"
+        ],
+        "explanation": "Israeli startups raised a record $15.5 billion over 2026 and the sector produced eight new unicorns, according to Geektime."
+      },
+      "he": {
+        "question": "מה הפך את 2026 לשנת שיא עבור ההייטק הישראלי, לפי נתוני גיקטיים?",
+        "options": [
+          "חברה אחת בלבד הייתה אחראית לכל חדי הקרן שנוצרו באותה שנה",
+          "הסטארטאפים גייסו 15.5 מיליארד דולר והענף הוליד שמונה חדי קרן חדשים",
+          "גודל העסקה הממוצע שולש בהשוואה ל-2025",
+          "הממשלה הכפילה את הטבות המס למשקיעי הון סיכון"
+        ],
+        "explanation": "הסטארטאפים הישראלים גייסו שיא של 15.5 מיליארד דולר במהלך 2026, והענף הוליד שמונה חדי קרן חדשים, לפי גיקטיים."
+      }
+    }
+  ]
+}

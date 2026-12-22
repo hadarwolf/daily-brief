@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-22",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-22T03:43:03+00:00",
+  "stories": [
+    {
+      "id": "word-run-rate",
+      "kind": "word",
+      "en": {
+        "headline": "Run rate (קצב שנתי משוער)",
+        "scroll": "Run rate takes a short period of revenue or costs and multiplies it out to estimate the full year's number.",
+        "coffee": "A run rate projects a short period of financial performance forward across a full year, as if the recent pace held steady. A company that earns $500,000 in a single quarter has a $2 million annual run rate — even though it hasn't actually made $2 million yet.\n\nFounders use it to describe growth before a full year of real numbers exists, e.g.: 'We hit a $10 million run rate last month, up from $6 million in June.' It's handy shorthand, but it assumes the recent period is typical, which breaks down for seasonal businesses or one-off spikes.",
+        "deep": "Run rate matters most at early-stage companies, where a full year of actual revenue doesn't exist yet, and at any company whose growth is accelerating or decelerating fast enough that last year's results undersell or oversell what's happening now.\n\nThe most common confusion: run rate is not the same as actual annual revenue. A SaaS company that signs one huge one-time deal in December will show an inflated run rate that the other eleven months don't support. The opposite also happens: a seasonal retailer's run rate, calculated from a slow summer month, badly understates its real annual revenue, most of which lands at year-end.\n\nMore examples: 'Marketing spend is running at a $3M/year rate after the new campaign launched' (a cost run rate, not revenue). 'The company has a negative run rate problem — it's burning cash faster than it's bringing it in.'\n\nIn Hebrew: קצב שנתי משוער, literally 'estimated annual pace.'"
+      },
+      "he": {
+        "headline": "Run rate (קצב שנתי משוער)",
+        "scroll": "run rate לוקח ביצועים של תקופה קצרה ומכפיל אותם כדי להעריך את התוצאה השנתית המלאה.",
+        "coffee": "run rate מקרין תקופה קצרה של ביצועים פיננסיים על פני שנה שלמה, כאילו הקצב הנוכחי יישמר לאורך כל הדרך. חברה שמרוויחה 500 אלף דולר ברבעון בודד נמצאת ב-run rate שנתי של 2 מיליון דולר - למרות שבפועל היא עדיין לא הרוויחה את הסכום הזה.\n\nיזמים משתמשים במונח כדי לתאר צמיחה לפני שיש נתונים שנתיים אמיתיים, למשל: 'הגענו ל-run rate של 10 מיליון דולר בחודש שעבר, עלייה מ-6 מיליון ביוני.' זהו קיצור דרך שימושי, אבל הוא מניח שהתקופה האחרונה מייצגת את השאר - הנחה שמתמוטטת אצל עסקים עונתיים או בעקבות קפיצה חד-פעמית.",
+        "deep": "ה-run rate הכי שימושי בחברות בשלב מוקדם, שבהן עדיין אין שנה שלמה של הכנסות אמיתיות, ובכל חברה שהצמיחה שלה מואצת או מואטת מספיק מהר כך שתוצאות השנה שעברה כבר לא משקפות את המצב הנוכחי.\n\nהבלבול הנפוץ ביותר: run rate הוא לא אותו דבר כמו הכנסה שנתית בפועל. חברת SaaS שחותמת על עסקה חד-פעמית וגדולה בדצמבר תציג run rate מנופח, שלא מייצג את אחד-עשר החודשים האחרים. ההפך גם קורה: קמעונאי עונתי שמחשב run rate מחודש קיץ חלש יזלזל משמעותית בהכנסה השנתית האמיתית שלו, שרובה מגיעה בסוף השנה.\n\nדוגמאות נוספות: 'הוצאות השיווק רצות בקצב של 3 מיליון דולר בשנה אחרי השקת הקמפיין החדש' (run rate של הוצאות, לא רק הכנסות). 'לחברה יש בעיית run rate שלילי - היא שורפת מזומנים מהר יותר משהיא מכניסה.'\n\nבאנגלית: run rate."
+      },
+      "tags": [
+        "business",
+        "finance",
+        "startups"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-golden-handshake",
+      "kind": "word",
+      "en": {
+        "headline": "Golden handshake (לחיצת יד זהובה)",
+        "scroll": "A golden handshake is a large one-off payment given to a senior executive when they leave a company, whether pushed out or retiring.",
+        "coffee": "A golden handshake is a lump-sum payout — often months or years of salary, bonuses and vested equity — given to a senior executive on departure. It differs from ordinary severance mainly in size, and because it's frequently negotiated in advance as part of the executive's contract, not decided after the fact.\n\nExample: 'The outgoing CEO walked away with a $40 million golden handshake, even though the board had just forced her resignation over the earnings miss.'",
+        "deep": "The term is often confused with two cousins. A golden parachute is a package triggered specifically by a change of control — it activates if the company is acquired and the executive is let go as a result, designed to make takeovers less personally threatening to management so they don't block a deal that's good for shareholders. Golden handcuffs run the opposite direction: incentives, usually unvested stock, designed to make leaving expensive and keep an executive in place. A golden handshake is the payout itself when someone actually walks out the door, for almost any reason.\n\nMore examples: 'Her contract included a golden handshake clause guaranteeing two years' pay if she were terminated without cause.' 'Shareholders criticized the golden handshake as a reward for failure, since the executive left right after the stock collapsed.'\n\nIn Hebrew: לחיצת יד זהובה."
+      },
+      "he": {
+        "headline": "Golden handshake (לחיצת יד זהובה)",
+        "scroll": "לחיצת יד זהובה (golden handshake) היא תשלום חד-פעמי וגדול שמקבל בכיר בעת עזיבתו את החברה, בין אם פוטר ובין אם פרש.",
+        "coffee": "לחיצת יד זהובה היא תשלום חד-פעמי - לעיתים קרובות שווה-ערך למשכורות של חודשים או שנים, בונוסים ומניות שהבשילו - שמקבל בכיר בעת עזיבתו. בשונה מפיצויי פיטורין רגילים, מדובר בסכום גדול בהרבה, ולרוב הוא מוסכם מראש כחלק מחוזה ההעסקה של הבכיר, ולא נקבע בדיעבד.\n\nדוגמה: 'המנכ\"לית היוצאת עזבה עם לחיצת יד זהובה של 40 מיליון דולר, למרות שהדירקטוריון בעצם אילץ אותה להתפטר בעקבות פספוס ברווחים.'",
+        "deep": "המונח מתבלבל לעיתים קרובות עם שני מושגים קרובים. מצנח זהב (golden parachute) מופעל ספציפית כשיש שינוי בעלות בחברה - הוא נכנס לתוקף אם החברה נרכשת והבכיר מפוטר כתוצאה מכך, והמטרה שלו להפוך רכישות לפחות מאיימות אישית על ההנהלה, כדי שלא יחסמו עסקה שטובה לבעלי המניות. אזיקי זהב (golden handcuffs) פועלים בכיוון ההפוך: תמריצים, בדרך כלל מניות שטרם הבשילו, שנועדו להפוך עזיבה ליקרה ולהשאיר בכיר במקומו. לחיצת יד זהובה היא התשלום עצמו כשמישהו בפועל עוזב, כמעט מכל סיבה שהיא.\n\nדוגמאות נוספות: 'החוזה שלה כלל סעיף של לחיצת יד זהובה שהבטיח שכר של שנתיים במקרה של פיטורים ללא עילה.' 'בעלי המניות ביקרו את לחיצת היד הזהובה כפרס על כישלון, מכיוון שהבכיר עזב מיד אחרי קריסת מניית החברה.'\n\nבאנגלית: golden handshake."
+      },
+      "tags": [
+        "business",
+        "executive-pay",
+        "finance"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-moving-the-goalposts",
+      "kind": "word",
+      "en": {
+        "headline": "Moving the goalposts (להזיז את עמודי השער)",
+        "scroll": "Moving the goalposts means changing the criteria for success after the fact, usually so a result that would have counted as a win no longer does.",
+        "coffee": "The idiom comes from football: imagine the other team quietly shifting the goal after you've already kicked the ball. In business it describes changing the terms of a deal, a target, or an evaluation after work has already started — or after someone has already met the original bar.\n\nExample: 'We hit every KPI in the contract, but the client is moving the goalposts and now wants a 20% discount on top of that.'",
+        "deep": "Watch for it especially in negotiations and performance reviews: a vendor delivers on the agreed spec, and the client suddenly adds new requirements before paying; an employee hits their sales target, and management raises the quota retroactively instead of paying the bonus. It's related to, but distinct from, 'scope creep' — scope creep is new requirements added gradually and often unintentionally over time, while moving the goalposts is usually a deliberate shift in the standard used to judge a result that's already been delivered.\n\nMore examples: 'Regulators kept moving the goalposts on the merger approval, adding new conditions each time the company complied with the last one.' 'The investors said they'd fund the next round once we hit $1M ARR — we hit it, and they said they meant $2M.'\n\nHebrew: להזיז את עמודי השער."
+      },
+      "he": {
+        "headline": "Moving the goalposts (להזיז את עמודי השער)",
+        "scroll": "להזיז את עמודי השער (moving the goalposts) פירושו לשנות את קריטריוני ההצלחה בדיעבד, כך שתוצאה שהייתה נחשבת ניצחון כבר לא נחשבת כזו.",
+        "coffee": "הביטוי מגיע מכדורגל: תארו לעצמכם שהקבוצה היריבה מזיזה בשקט את השער אחרי שכבר בעטתם בכדור. בעולם העסקים הוא מתאר שינוי בתנאים של עסקה, יעד או הערכה אחרי שהעבודה כבר התחילה - או אחרי שמישהו כבר עמד ברף המקורי.\n\nדוגמה: 'עמדנו בכל מדד ביצוע (KPI) שהוגדר בחוזה, אבל הלקוח מזיז את עמודי השער ועכשיו רוצה הנחה נוספת של 20%.'",
+        "deep": "כדאי לשים לב לזה בעיקר במשא ומתן ובהערכות ביצועים: ספק עומד במפרט המוסכם, והלקוח פתאום מוסיף דרישות חדשות לפני התשלום; עובד מגיע ליעד המכירות שלו, וההנהלה מעלה את היעד רטרואקטיבית במקום לשלם את הבונוס. הביטוי קרוב אך שונה מ'זחילת היקף' (scope creep) - זחילת היקף היא תוספת הדרגתית ולרוב לא מכוונת של דרישות לאורך זמן, בעוד שהזזת עמודי השער היא בדרך כלל שינוי מכוון בסטנדרט שלפיו שופטים תוצאה שכבר נמסרה.\n\nדוגמאות נוספות: 'הרגולטורים המשיכו להזיז את עמודי השער באישור המיזוג, והוסיפו תנאים חדשים בכל פעם שהחברה עמדה בקודם.' 'המשקיעים אמרו שימנו את הסבב הבא כשנגיע למיליון דולר הכנסה שנתית (ARR) - הגענו, ואז הם אמרו שהתכוונו לשני מיליון.'\n\nבאנגלית: moving the goalposts."
+      },
+      "tags": [
+        "business",
+        "negotiation",
+        "idioms"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects",
+        "scroll": "A network effect is when a product gets more valuable to every user as more people use it, which is why winners in these markets tend to win big.",
+        "coffee": "A product has network effects when each additional user makes it more valuable to everyone already using it — not just to the company, but to the users themselves. A phone network with one subscriber is useless; with a billion, it's indispensable, because the value comes from who else you can reach through it.\n\nThis is why markets with strong network effects often tip toward one or two dominant winners: once a social network, marketplace, or operating system pulls ahead on users, new users rationally prefer it too, since that's where everyone else already is. It also explains why early versions of these products can look weak even when the underlying idea is sound — the product only becomes genuinely useful once it crosses a critical mass of users.",
+        "deep": "## The idea\nMost products get more valuable the better they are: a sharper knife, a faster car. Network effects are different — the product can stay exactly the same, and it still gets more valuable simply because more people are using it. The classic illustration is Metcalfe's Law: in a network of n users, the number of possible connections grows roughly with n², so value can scale much faster than the user count itself.\n\n## A worked example\nTake a ride-hailing app. A city with 10 drivers and 10 riders isn't twice as useful as a city with 5 and 5 — it's dramatically more useful, because riders wait less (more drivers nearby) and drivers earn more (more rides per hour). Each new driver makes the app better for every existing rider, and each new rider makes it better for every existing driver. This is a *two-sided* network effect, distinct from a *direct* one like a phone network or WhatsApp, where new users benefit other users of the same type directly.\n\n## Why it matters strategically\nNetwork effects create a flywheel: more users lead to more value, which leads to more users. That flywheel is also why these markets are prone to \"winner-take-most\" outcomes — once one platform pulls meaningfully ahead, it becomes individually irrational for a new user to pick the smaller rival, even if that rival's product is technically better. This is part of the mechanism behind the dominance of platforms like Facebook, eBay, or the SWIFT banking network: the core product hasn't necessarily remained the best-engineered option, but switching away means leaving behind everyone else already there.\n\n## Second-order effects\nNetwork effects create a brutal cold-start problem: a product with no users yet offers no value, so winning the first users is the hardest and most expensive part of the business, often requiring subsidies or targeting one small, dense market before expanding. They also create lock-in that can curdle into complacency: once users are trapped by the network rather than won by quality, a platform faces less pressure to keep improving.\n\n## What to watch for\nNot every large user base is a network effect — a product can have millions of users and none at all if those users don't benefit from each other (most productivity software, for instance). The test is simple: does the product get better for existing users specifically because new users joined? If yes, that's a network effect, and it's one of the few economic moats that tends to get stronger, not weaker, with scale."
+      },
+      "he": {
+        "headline": "אפקטי רשת (network effects)",
+        "scroll": "אפקט רשת הוא מצב שבו מוצר נהיה שימושי יותר לכל משתמש ככל שיותר אנשים משתמשים בו - ולכן שווקים כאלה נוטים להסתיים בניצחון גדול למעטים.",
+        "coffee": "למוצר יש אפקטי רשת (network effects) כשכל משתמש נוסף הופך אותו לבעל ערך רב יותר עבור כל מי שכבר משתמש בו - לא רק עבור החברה, אלא עבור המשתמשים עצמם. רשת טלפונים עם מנוי אחד חסרת תועלת; עם מיליארד מנויים היא הכרחית, כי הערך נובע ממי שאפשר להגיע אליו דרכה.\n\nזו הסיבה ששווקים עם אפקטי רשת חזקים נוטים להיסגר סביב מנצח דומיננטי אחד או שניים: ברגע שרשת חברתית, זירת מסחר או מערכת הפעלה מתרחקת קדימה במספר המשתמשים, גם משתמשים חדשים מעדיפים אותה באופן רציונלי, כי שם כבר נמצאים כולם. זה גם מסביר למה גרסאות מוקדמות של מוצרים כאלה יכולות להיראות חלשות גם כשהרעיון הבסיסי טוב - המוצר נהיה שימושי באמת רק אחרי שהוא חוצה מסה קריטית של משתמשים.",
+        "deep": "## הרעיון\nרוב המוצרים נהיים בעלי ערך רב יותר ככל שהם טובים יותר: סכין חדה יותר, מכונית מהירה יותר. אפקטי רשת שונים - המוצר יכול להישאר בדיוק אותו דבר, ועדיין להפוך לבעל ערך רב יותר רק בגלל שיותר אנשים משתמשים בו. הדוגמה הקלאסית היא חוק מטקאלף (Metcalfe's Law): ברשת של n משתמשים, מספר החיבורים האפשריים גדל בערך לפי n², כך שהערך יכול לגדול הרבה יותר מהר ממספר המשתמשים עצמו.\n\n## דוגמה מחושבת\nקחו אפליקציית הזמנת נסיעות. עיר עם 10 נהגים ו-10 נוסעים אינה שימושית פי 2 מעיר עם 5 ו-5 - היא שימושית בצורה דרמטית יותר, כי הנוסעים מחכים פחות (יותר נהגים בקרבת מקום) והנהגים מרוויחים יותר (יותר נסיעות לשעה). כל נהג חדש משפר את האפליקציה עבור כל נוסע קיים, וכל נוסע חדש משפר אותה עבור כל נהג קיים. זהו אפקט רשת דו-צדדי, בשונה מאפקט ישיר כמו רשת טלפונים או WhatsApp, שבו משתמשים חדשים מועילים ישירות למשתמשים אחרים מאותו סוג.\n\n## למה זה חשוב אסטרטגית\nאפקטי רשת יוצרים גלגל תנופה (flywheel): יותר משתמשים מובילים ליותר ערך, שמוביל ליותר משתמשים. אותו גלגל תנופה גם מסביר למה שווקים כאלה נוטים לתוצאות של 'מנצח לוקח כמעט הכול' - ברגע שפלטפורמה אחת מתרחקת קדימה באופן משמעותי, זה הופך ללא-רציונלי עבור משתמש חדש לבחור במתחרה הקטן יותר, גם אם המוצר שלו טוב יותר מבחינה טכנית. זה חלק מהמנגנון מאחורי הדומיננטיות של פלטפורמות כמו פייסבוק, eBay או רשת הבנקאות SWIFT: המוצר המרכזי שלהן לא בהכרח נשאר האופציה המהונדסת ביותר, אבל מעבר לפלטפורמה אחרת אומר להשאיר מאחור את כל מי שכבר שם.\n\n## השלכות מסדר שני\nאפקטי רשת יוצרים בעיית התנעה (cold start) אכזרית - מוצר בלי משתמשים עדיין לא מציע ערך, אז לשכנע את המשתמשים הראשונים להצטרף הוא החלק הקשה והיקר ביותר בעסק, ולעיתים קרובות דורש סבסוד או מיקוד בשוק קטן וצפוף אחד לפני התרחבות. הם גם יוצרים נעילה (lock-in) שיכולה להתקלקל לשאננות: ברגע שמשתמשים לכודים ברשת ולא נכבשים באיכות, לפלטפורמה יש פחות לחץ תחרותי להמשיך להשתפר.\n\n## למה לשים לב\nלא כל בסיס משתמשים גדול הוא אפקט רשת - למוצר יכולים להיות מיליוני משתמשים בלי שום אפקט רשת אם המשתמשים האלה לא מרוויחים זה מזה (כמו רוב תוכנות הפרודוקטיביות). המבחן פשוט: האם המוצר נהיה טוב יותר עבור משתמשים קיימים ספציפית בגלל שמשתמשים חדשים הצטרפו? אם כן - זהו אפקט רשת, ואחד מהחפירים הכלכליים הבודדים שדווקא מתחזק, ולא נחלש, עם קנה המידה."
+      },
+      "tags": [
+        "economics",
+        "tech",
+        "platforms"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-monkey-selfie-copyright",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "2014: US Copyright Office rules a monkey's selfie can't be copyrighted",
+        "scroll": "In 2014 the US Copyright Office said works without a human author, like a photo a monkey took of itself, can't be copyrighted — a rule now central to fights over AI-generated content.",
+        "coffee": "On this day in 2014, the US Copyright Office stated that works lacking human authorship — its own example was literally a photograph taken by a monkey — cannot be registered for copyright in the United States. The case behind the ruling involved a wildlife photographer whose camera was used by a crested macaque in Indonesia to take a striking self-portrait; when the photographer tried to claim ownership, the Office made clear that copyright protection requires a human creator.\n\nThe ruling mattered well beyond the monkey. It cemented a foundational principle of US copyright law — that authorship, not mere causation of an image, is what earns legal protection — which courts and the Copyright Office have since leaned on directly when deciding whether images and text generated by AI systems can be copyrighted at all.",
+        "deep": "## The story\nIn 2011, wildlife photographer David Slater set up his camera in an Indonesian nature reserve, where a crested macaque picked it up and took several photos of herself, including one striking, grinning self-portrait that went viral online. A dispute followed over who, if anyone, owned the copyright: Slater argued he owned it because it was his camera and his expedition; Wikimedia and others argued the image was in the public domain because a non-human animal pressed the shutter, and animals cannot hold copyright.\n\n## The ruling\nOn 22 December 2014, the US Copyright Office issued guidance settling the matter as a matter of US policy (not a court ruling, but formal agency guidance): works produced by non-human agents — naming a photograph taken by a monkey as its own example — cannot be registered for copyright, because the Copyright Act protects only \"original works of authorship,\" and the Office interprets authorship as inherently human. It listed other examples in the same category: a mural painted by an elephant, driftwood shaped by the ocean, or a book claimed to be authored by a divine being.\n\n## Why it mattered at the time\nThe decision meant the macaque selfie entered the public domain in the US — anyone could use it freely, which effectively ended Slater's ability to license or sell the image domestically, a real financial loss for him. He spent years in related litigation afterward, including a bizarre suit brought on the monkey's behalf by PETA, which US courts ultimately dismissed for lack of standing.\n\n## Second-order effects\nThe case established, well before generative AI existed, a clean legal test that regulators would later reach for by analogy: copyright requires a human author, not merely a device or process that produces an image. When AI image and text generators exploded in the 2020s, the US Copyright Office repeatedly cited the human-authorship requirement — the same principle behind the monkey selfie ruling — to deny copyright registration to purely AI-generated works, while allowing copyright for the human-authored elements of works that combine AI output with substantial human creative input (selection, arrangement, editing).\n\n## What to watch next\nThe human-authorship line is being tested constantly as AI tools get more capable and more embedded in creative workflows: courts and copyright offices worldwide are still drawing the boundary between \"a human used a tool to make this\" (copyrightable) and \"a tool made this with minimal human input\" (not), and the answer will shape who, if anyone, owns a huge and growing share of generated media."
+      },
+      "he": {
+        "headline": "2014: לשכת זכויות היוצרים האמריקאית קובעת שאי אפשר לרשום זכויות יוצרים על סלפי של קוף",
+        "scroll": "ב-2014 קבעה לשכת זכויות היוצרים האמריקאית שיצירות ללא יוצר אנושי, כמו תמונה שצילם קוף את עצמו, לא ניתנות לרישום זכויות יוצרים - כלל שעומד כיום במרכז הוויכוח על תוכן שנוצר בבינה מלאכותית.",
+        "coffee": "ב-22 בדצמבר 2014 קבעה לשכת זכויות היוצרים האמריקאית (US Copyright Office) שיצירות שחסר להן יוצר אנושי - הדוגמה שהיא עצמה נתנה הייתה תצלום שצילם קוף - לא ניתנות לרישום זכויות יוצרים בארצות הברית. מאחורי הקביעה עמד מקרה של צלם חיות בר שהמצלמה שלו שימשה קוף מקרטה מצוייץ באינדונזיה לצילום תצלום עצמי מרשים; כשהצלם ניסה לטעון לבעלות על התמונה, הלשכה הבהירה שהגנת זכויות יוצרים דורשת יוצר אנושי.\n\nלקביעה הייתה חשיבות שחורגת הרחק מעבר לקוף עצמו. היא ביססה עיקרון יסוד בדיני זכויות היוצרים האמריקאיים - שמה שמזכה בהגנה משפטית הוא יצירה אנושית, לא רק הגורם שגרם לתמונה להיווצר - עיקרון שבתי משפט ולשכת זכויות היוצרים נשענים עליו ישירות כיום כשהם מכריעים האם תמונות וטקסטים שנוצרו על ידי מערכות בינה מלאכותית ניתנים בכלל לרישום זכויות יוצרים.",
+        "deep": "## הסיפור\nב-2011 הציב צלם חיות הבר דייוויד סלייטר (David Slater) את מצלמתו בשמורת טבע באינדונזיה, שם קוף מקרטה מצוייץ נקבה הרימה אותה וצילמה כמה תמונות של עצמה, כולל תצלום עצמי מחייך ומרשים שהתפרסם ברשת. בעקבות כך התעורר ויכוח על מי, אם בכלל, מחזיק בזכויות היוצרים: סלייטר טען שהוא הבעלים כי זו הייתה מצלמתו והמשלחת הייתה שלו; ויקימדיה וגורמים נוספים טענו שהתמונה נמצאת בנחלת הכלל כי חיה שאינה אנושית לחצה על הכפתור, וחיות אינן יכולות להחזיק בזכויות יוצרים.\n\n## הקביעה\nב-22 בדצמבר 2014 פרסמה לשכת זכויות היוצרים האמריקאית הנחיה רשמית (לא פסק דין, אלא מדיניות רשמית של הרשות) שהכריעה בסוגיה לפי המדיניות האמריקאית: יצירות שהופקו על ידי גורמים לא-אנושיים - והלשכה נקבה במפורש בדוגמה של תצלום שצילם קוף - אינן ניתנות לרישום זכויות יוצרים, מכיוון שחוק זכויות היוצרים מגן רק על \"יצירות מקוריות של יוצר\", והלשכה מפרשת 'יוצר' כמשהו שחייב להיות אנושי במהותו. הלשכה ציינה דוגמאות נוספות באותה קטגוריה: ציור קיר שציירה פילה, עץ סחף שעוצב על ידי האוקיינוס, או ספר שנטען שנכתב על ידי ישות אלוהית.\n\n## למה זה היה חשוב אז\nהקביעה משמעה שתצלום הקוף נכנס לנחלת הכלל בארצות הברית - כל אחד יכול להשתמש בו בחופשיות, מה שלמעשה סיים את היכולת של סלייטר למכור או לרשות שימוש בתמונה בארה\"ב, הפסד כלכלי ממשי עבורו. הוא בילה שנים בהתדיינות משפטית סביב המקרה לאחר מכן, כולל תביעה מוזרה שהגישה ארגון PETA בשם הקוף, שבתי המשפט האמריקאיים דחו בסופו של דבר בשל חוסר מעמד משפטי.\n\n## השלכות מסדר שני\nהמקרה ביסס, עוד לפני שבינה מלאכותית גנרטיבית הייתה קיימת, מבחן משפטי נקי שרגולטורים יפנו אליו מאוחר יותר באנלוגיה: זכויות יוצרים דורשות יוצר אנושי, לא רק מכשיר או תהליך שמפיק תמונה. כשכלי יצירת תמונות וטקסט מבוססי בינה מלאכותית התפוצצו בשנות ה-2020, לשכת זכויות היוצרים האמריקאית ציטטה שוב ושוב את דרישת היצירה האנושית - אותו עיקרון שעמד מאחורי קביעת הסלפי של הקוף - כדי לדחות רישום זכויות יוצרים על יצירות שנוצרו כולן על ידי בינה מלאכותית, בעוד שהיא מאפשרת זכויות יוצרים על הרכיבים האנושיים ביצירות המשלבות פלט של בינה מלאכותית עם תרומה יצירתית אנושית משמעותית (בחירה, סידור, עריכה).\n\n## למה לשים לב בהמשך\nהקו של 'יצירה אנושית' נבחן כל הזמן ככל שכלי בינה מלאכותית נהיים מתוחכמים יותר ומשולבים יותר בתהליכי יצירה: בתי משפט ורשויות זכויות יוצרים ברחבי העולם עדיין מציירים את הגבול בין 'בן אדם השתמש בכלי כדי ליצור את זה' (ניתן להגנת זכויות יוצרים) לבין 'כלי יצר את זה עם מעורבות אנושית מינימלית' (לא), והתשובה תעצב מי, אם בכלל, מחזיק בבעלות על נתח עצום וגדל של מדיה שנוצרת באופן אוטומטי."
+      },
+      "tags": [
+        "ai",
+        "copyright",
+        "law"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "2014: The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
+          "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office"
+        }
+      ]
+    }
+  ]
+}
