@@ -218,99 +218,117 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-     "published": "2026-12-22T06:05:14+00:00",
-     "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 399 # Comments: 115"
+     "title": "I'm canceling my Anthropic Max subscription",
+     "published": "2026-12-22T07:34:38+00:00",
+     "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 176 # Comments: 20"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-     "published": "2026-12-22T02:25:42+00:00",
-     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 354 # Comments: 57"
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "published": "2026-12-22T07:21:28+00:00",
+     "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 215 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-     "published": "2026-12-22T02:18:16+00:00",
-     "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 578 # Comments: 225"
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "published": "2026-12-22T06:05:14+00:00",
+     "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 484 # Comments: 136"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Kimi K3.2 Flash",
-     "published": "2026-12-22T02:10:43+00:00",
-     "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 531 # Comments: 110"
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "published": "2026-12-22T02:25:42+00:00",
+     "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 379 # Comments: 62"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-     "published": "2026-12-22T00:09:39+00:00",
-     "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 399 # Comments: 65"
+     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+     "published": "2026-12-22T02:18:16+00:00",
+     "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 618 # Comments: 254"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-     "published": "2026-12-21T23:59:00+00:00",
-     "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 495 # Comments: 92"
+     "title": "Kimi K3.2 Flash",
+     "published": "2026-12-22T02:10:43+00:00",
+     "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 555 # Comments: 112"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Apple Container (2025)",
-     "published": "2026-12-21T23:42:42+00:00",
-     "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 204 # Comments: 42"
+     "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+     "published": "2026-12-22T00:48:53+00:00",
+     "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 154 # Comments: 29"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "\"I can't give you that tokenizer\"",
-     "published": "2026-12-21T23:34:20+00:00",
-     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1893 # Comments: 554"
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "published": "2026-12-22T00:09:39+00:00",
+     "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 420 # Comments: 69"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "macOS Golden Gate 27.3.1 Released",
-     "published": "2026-12-21T20:56:46+00:00",
-     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 164 # Comments: 95"
+     "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+     "published": "2026-12-21T23:59:00+00:00",
+     "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 518 # Comments: 97"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Upload your agent logs to accelerate open-source LLM research",
-     "published": "2026-12-21T19:52:37+00:00",
-     "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 694 # Comments: 246"
+     "title": "Apple Container (2025)",
+     "published": "2026-12-21T23:42:42+00:00",
+     "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 206 # Comments: 43"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Opus 5.6 and Sonnet 5.6",
-     "published": "2026-12-21T19:36:02+00:00",
-     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1159 # Comments: 1265"
+     "title": "\"I can't give you that tokenizer\"",
+     "published": "2026-12-21T23:34:20+00:00",
+     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1969 # Comments: 568"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-     "published": "2026-12-21T19:10:16+00:00",
-     "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 167 # Comments: 100"
+     "title": "macOS Golden Gate 27.3.1 Released",
+     "published": "2026-12-21T20:56:46+00:00",
+     "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 165 # Comments: 95"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Git 2.98",
-     "published": "2026-12-21T18:24:44+00:00",
-     "summary": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 210 # Comments: 62"
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "published": "2026-12-21T19:52:37+00:00",
+     "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 716 # Comments: 247"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Google Antigravity on Android and iOS",
-     "published": "2026-12-21T17:48:14+00:00",
-     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 474 # Comments: 155"
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "published": "2026-12-21T19:36:02+00:00",
+     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1168 # Comments: 1270"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Pi Roam",
-     "published": "2026-12-21T17:05:56+00:00",
-     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 809 # Comments: 227"
+     "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+     "published": "2026-12-21T19:10:16+00:00",
+     "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 171 # Comments: 101"
     },
     {
      "ref": "hn_frontpage#15",
+     "title": "Git 2.98",
+     "published": "2026-12-21T18:24:44+00:00",
+     "summary": "https://lwn.net/Articles/1115628/ Comments URL: https://news.ycombinator.com/item?id=50994523 Points: 216 # Comments: 69"
+    },
+    {
+     "ref": "hn_frontpage#16",
+     "title": "Google Antigravity on Android and iOS",
+     "published": "2026-12-21T17:48:14+00:00",
+     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 477 # Comments: 157"
+    },
+    {
+     "ref": "hn_frontpage#17",
+     "title": "Pi Roam",
+     "published": "2026-12-21T17:05:56+00:00",
+     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 812 # Comments: 229"
+    },
+    {
+     "ref": "hn_frontpage#18",
      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
      "published": "2026-12-21T15:50:02+00:00",
-     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 308 # Comments: 91"
+     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 309 # Comments: 91"
     }
    ]
   },

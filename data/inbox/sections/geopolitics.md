@@ -30,21 +30,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#2",
-     "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain - AP News",
-     "published": "2026-12-22T06:34:58+00:00",
-     "summary": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain AP News"
-    },
-    {
-     "ref": "ap_world#3",
      "title": "Latest news - AP News",
      "published": "2026-12-22T06:32:31+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#3",
      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks - AP News",
      "published": "2026-12-22T06:15:00+00:00",
      "summary": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Patrick Mahomes has one of his worst games ever as Patriots rally for 23-20 victory over Chiefs - AP News",
+     "published": "2026-12-22T06:03:00+00:00",
+     "summary": "Patrick Mahomes has one of his worst games ever as Patriots rally for 23-20 victory over Chiefs AP News"
     },
     {
      "ref": "ap_world#5",
@@ -54,117 +54,117 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#6",
+     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
+     "published": "2026-12-22T05:44:20+00:00",
+     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Red Cross says it will meet with White House following report its headquarters will be sold - AP News",
      "published": "2026-12-22T05:43:00+00:00",
      "summary": "Red Cross says it will meet with White House following report its headquarters will be sold AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#8",
      "title": "Associated Press News: Breaking News | Latest News Today - AP News",
      "published": "2026-12-22T05:05:51+00:00",
      "summary": "Associated Press News: Breaking News | Latest News Today AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#9",
      "title": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident - AP News",
      "published": "2026-12-22T05:04:00+00:00",
      "summary": "Mykonos celebrates the enduring legacy of Petros the Pelican, its most famous resident AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#10",
      "title": "Coal in his stocking? SantaCon boss accused of looting $1.4M in donations is set to plead guilty - AP News",
      "published": "2026-12-22T05:01:00+00:00",
      "summary": "Coal in his stocking? SantaCon boss accused of looting $1.4M in donations is set to plead guilty AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#11",
+     "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain - AP News",
+     "published": "2026-12-22T05:01:00+00:00",
+     "summary": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "Civil rights leader and his wife still inspire 75 years after their Christmas assassination - AP News",
      "published": "2026-12-22T05:00:00+00:00",
      "summary": "Civil rights leader and his wife still inspire 75 years after their Christmas assassination AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole - AP News",
      "published": "2026-12-22T04:57:00+00:00",
      "summary": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback - AP News",
      "published": "2026-12-22T04:37:59+00:00",
      "summary": "Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport - AP News",
      "published": "2026-12-22T04:24:00+00:00",
      "summary": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump - AP News",
      "published": "2026-12-22T03:45:00+00:00",
      "summary": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time - AP News",
      "published": "2026-12-22T03:39:00+00:00",
      "summary": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 - AP News",
      "published": "2026-12-22T03:33:00+00:00",
      "summary": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#19",
      "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests - AP News",
      "published": "2026-12-22T03:28:00+00:00",
      "summary": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#20",
      "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates - AP News",
      "published": "2026-12-22T02:49:00+00:00",
      "summary": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#21",
      "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship - AP News",
      "published": "2026-12-22T02:35:00+00:00",
      "summary": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#22",
      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children - AP News",
      "published": "2026-12-22T02:07:00+00:00",
      "summary": "2 SpaceX shares arrive in millions of Trump Accounts for children AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#23",
      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race - AP News",
      "published": "2026-12-22T01:42:00+00:00",
      "summary": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#24",
      "title": "Research says China’s labor programs in Tibet use coercion - AP News",
      "published": "2026-12-22T01:26:00+00:00",
      "summary": "Research says China’s labor programs in Tibet use coercion AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 - AP News",
-     "published": "2026-12-22T01:21:00+00:00",
-     "summary": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92 AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
-     "published": "2026-12-22T01:08:00+00:00",
-     "summary": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns AP News"
     }
    ]
   },
@@ -396,153 +396,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+     "published": "2026-12-22T09:04:36+00:00",
+     "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Malaysia PM says he has the backing to advance reform agenda after ally's exit - Reuters",
+     "published": "2026-12-22T08:55:02+00:00",
+     "summary": "Malaysia PM says he has the backing to advance reform agenda after ally's exit Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Thai authorities arrest suspect tied to island trafficking camps - Reuters",
+     "published": "2026-12-22T08:30:36+00:00",
+     "summary": "Thai authorities arrest suspect tied to island trafficking camps Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash - Reuters",
+     "published": "2026-12-22T08:26:35+00:00",
+     "summary": "Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "ASML to continue expansion plans despite new US bill on China sales - Reuters",
+     "published": "2026-12-22T08:24:45+00:00",
+     "summary": "ASML to continue expansion plans despite new US bill on China sales Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "Iran's security chief promises revenge for 'hasty assassinations' - Reuters",
      "published": "2026-12-22T08:12:14+00:00",
      "summary": "Iran's security chief promises revenge for 'hasty assassinations' Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#6",
      "title": "UK economic growth revised down in Q3 as slowdown signs mount - Reuters",
      "published": "2026-12-22T07:52:53+00:00",
      "summary": "UK economic growth revised down in Q3 as slowdown signs mount Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#7",
      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
      "published": "2026-12-22T07:50:52+00:00",
      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
     },
     {
-     "ref": "reuters_world#3",
-     "title": "ASML to continue expansion plans despite US 'Match Act' - Reuters",
-     "published": "2026-12-22T07:43:22+00:00",
-     "summary": "ASML to continue expansion plans despite US 'Match Act' Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#8",
      "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
      "published": "2026-12-22T06:58:37+00:00",
      "summary": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#9",
      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
      "published": "2026-12-22T06:56:09+00:00",
      "summary": "US House approves broad chips export-control legislation, sends bill to Trump Reuters"
     },
     {
-     "ref": "reuters_world#6",
-     "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-     "published": "2026-12-22T06:49:53+00:00",
-     "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters"
-    },
-    {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#10",
      "title": "Nigeria shuts some Niger border crossings over refugee influx - Reuters",
      "published": "2026-12-22T06:43:12+00:00",
      "summary": "Nigeria shuts some Niger border crossings over refugee influx Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#11",
      "title": "Asian shares weaken as US chip curb sours AI mood - Reuters",
      "published": "2026-12-22T06:11:56+00:00",
      "summary": "Asian shares weaken as US chip curb sours AI mood Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#12",
      "title": "IMF approves $2 billion Senegal programme, waives 'deliberate' misreporting - Reuters",
      "published": "2026-12-22T06:00:49+00:00",
      "summary": "IMF approves $2 billion Senegal programme, waives 'deliberate' misreporting Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#13",
      "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
      "published": "2026-12-22T06:00:44+00:00",
      "summary": "US military holds drills near Guantanamo Bay in Cuba as tension rises Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#14",
      "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
      "published": "2026-12-22T05:56:44+00:00",
      "summary": "Gold hits near three-week low; US inflation data in focus Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#15",
      "title": "Dollar steadies ahead of key US inflation reading - Reuters",
      "published": "2026-12-22T05:41:16+00:00",
      "summary": "Dollar steadies ahead of key US inflation reading Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#16",
      "title": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook - Reuters",
      "published": "2026-12-22T05:36:19+00:00",
      "summary": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#17",
      "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
      "published": "2026-12-22T05:35:48+00:00",
      "summary": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#18",
      "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
      "published": "2026-12-22T05:34:49+00:00",
      "summary": "Morning Bid: Congress turns up the heat on the AI trade Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#19",
      "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
      "published": "2026-12-22T05:29:24+00:00",
      "summary": "China summons chipmakers over threat from new US export controls, FT reports Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#20",
      "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters",
      "published": "2026-12-22T05:29:16+00:00",
      "summary": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says - Reuters",
      "published": "2026-12-22T05:24:26+00:00",
      "summary": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters",
      "published": "2026-12-22T05:21:02+00:00",
      "summary": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#23",
      "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
      "published": "2026-12-22T05:18:04+00:00",
      "summary": "Megadeals to drive global M&A surge into 2027, bankers say Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#24",
      "title": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters",
      "published": "2026-12-22T04:40:53+00:00",
      "summary": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Indian shares extend losses as investors book profits, oil stays above $90 - Reuters",
-     "published": "2026-12-22T04:40:21+00:00",
-     "summary": "Indian shares extend losses as investors book profits, oil stays above $90 Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Australia's central bank says policy needs to stay restrictive for a time - Reuters",
-     "published": "2026-12-22T04:38:18+00:00",
-     "summary": "Australia's central bank says policy needs to stay restrictive for a time Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Thai authorities arrest suspect tied to island trafficking camps - Reuters",
-     "published": "2026-12-22T04:22:01+00:00",
-     "summary": "Thai authorities arrest suspect tied to island trafficking camps Reuters"
     }
    ]
   }
