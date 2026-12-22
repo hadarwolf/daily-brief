@@ -174,21 +174,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "India bans foreigners from joining anti-government protests",
+     "published": "2026-12-22T07:46:08+00:00",
+     "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
      "published": "2026-12-22T06:54:51+00:00",
      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
      "published": "2026-12-22T06:00:17+00:00",
      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
-    },
-    {
-     "ref": "bbc_world#2",
-     "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-     "published": "2026-12-22T03:36:05+00:00",
-     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
     },
     {
      "ref": "bbc_world#3",
@@ -264,63 +264,63 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#15",
-     "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-     "published": "2026-12-21T15:23:05+00:00",
-     "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
-    },
-    {
-     "ref": "bbc_world#16",
      "title": "Four Seasons singer Frankie Valli dies aged 92",
      "published": "2026-12-21T13:26:08+00:00",
      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#16",
      "title": "European investigators to help Serbia establish cause of deadly explosion",
      "published": "2026-12-21T13:08:30+00:00",
      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#17",
      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
      "published": "2026-12-21T13:01:36+00:00",
      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#18",
      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
      "published": "2026-12-21T12:47:35+00:00",
      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#19",
      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
      "published": "2026-12-21T12:31:25+00:00",
      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons."
     },
     {
-     "ref": "bbc_world#21",
-     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-     "published": "2026-12-21T12:15:31+00:00",
-     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-     "published": "2026-12-21T10:43:28+00:00",
-     "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
-    },
-    {
-     "ref": "bbc_world#23",
+     "ref": "bbc_world#20",
      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
      "published": "2026-12-21T09:41:29+00:00",
      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
+     "ref": "bbc_world#21",
+     "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+     "published": "2026-12-21T06:24:40+00:00",
+     "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border."
+    },
+    {
+     "ref": "bbc_world#22",
+     "title": "Many at Stanford want to know why a student charged with rape returned to class",
+     "published": "2026-12-21T02:48:47+00:00",
+     "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
+    },
+    {
+     "ref": "bbc_world#23",
+     "title": "We're optimistic about the new Spanish government",
+     "published": "2026-12-21T00:27:51+00:00",
+     "summary": "Some think the new administration will be good for the economy, but others say it is too right wing."
+    },
+    {
      "ref": "bbc_world#24",
-     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-     "published": "2026-12-21T09:28:34+00:00",
-     "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+     "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+     "published": "2026-12-21T00:12:22+00:00",
+     "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose."
     }
    ]
   },
@@ -396,153 +396,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Iran's security chief promises revenge for 'hasty assassinations' - Reuters",
+     "published": "2026-12-22T08:12:14+00:00",
+     "summary": "Iran's security chief promises revenge for 'hasty assassinations' Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "UK economic growth revised down in Q3 as slowdown signs mount - Reuters",
      "published": "2026-12-22T07:52:53+00:00",
      "summary": "UK economic growth revised down in Q3 as slowdown signs mount Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
      "published": "2026-12-22T07:50:52+00:00",
      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
     },
     {
-     "ref": "reuters_world#2",
-     "title": "Iran's security chief promises revenge for 'hasty assassinations' - Reuters",
-     "published": "2026-12-22T07:13:43+00:00",
-     "summary": "Iran's security chief promises revenge for 'hasty assassinations' Reuters"
+     "ref": "reuters_world#3",
+     "title": "ASML to continue expansion plans despite US 'Match Act' - Reuters",
+     "published": "2026-12-22T07:43:22+00:00",
+     "summary": "ASML to continue expansion plans despite US 'Match Act' Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
      "published": "2026-12-22T06:58:37+00:00",
      "summary": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
      "published": "2026-12-22T06:56:09+00:00",
      "summary": "US House approves broad chips export-control legislation, sends bill to Trump Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#6",
      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
      "published": "2026-12-22T06:49:53+00:00",
      "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Nigeria shuts some Niger border crossings over refugee influx - Reuters",
      "published": "2026-12-22T06:43:12+00:00",
      "summary": "Nigeria shuts some Niger border crossings over refugee influx Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "Asian shares weaken as US chip curb sours AI mood - Reuters",
      "published": "2026-12-22T06:11:56+00:00",
      "summary": "Asian shares weaken as US chip curb sours AI mood Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "IMF approves $2 billion Senegal programme, waives 'deliberate' misreporting - Reuters",
      "published": "2026-12-22T06:00:49+00:00",
      "summary": "IMF approves $2 billion Senegal programme, waives 'deliberate' misreporting Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
      "published": "2026-12-22T06:00:44+00:00",
      "summary": "US military holds drills near Guantanamo Bay in Cuba as tension rises Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "Gold hits near three-week low; US inflation data in focus - Reuters",
      "published": "2026-12-22T05:56:44+00:00",
      "summary": "Gold hits near three-week low; US inflation data in focus Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Dollar steadies ahead of key US inflation reading - Reuters",
      "published": "2026-12-22T05:41:16+00:00",
      "summary": "Dollar steadies ahead of key US inflation reading Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook - Reuters",
      "published": "2026-12-22T05:36:19+00:00",
      "summary": "Rupee drifts as traders turn focus to year-end flows, gauge 2027 outlook Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
      "published": "2026-12-22T05:35:48+00:00",
      "summary": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Morning Bid: Congress turns up the heat on the AI trade - Reuters",
      "published": "2026-12-22T05:34:49+00:00",
      "summary": "Morning Bid: Congress turns up the heat on the AI trade Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
      "published": "2026-12-22T05:29:24+00:00",
      "summary": "China summons chipmakers over threat from new US export controls, FT reports Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount - Reuters",
      "published": "2026-12-22T05:29:16+00:00",
      "summary": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
+     "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says - Reuters",
+     "published": "2026-12-22T05:24:26+00:00",
+     "summary": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
      "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation - Reuters",
      "published": "2026-12-22T05:21:02+00:00",
      "summary": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
      "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
      "published": "2026-12-22T05:18:04+00:00",
      "summary": "Megadeals to drive global M&A surge into 2027, bankers say Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#21",
      "title": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say - Reuters",
      "published": "2026-12-22T04:40:53+00:00",
      "summary": "GIC-backed Bandhan Financial Services eyes 2027 IPO after shelving stake sale plans, sources say Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#22",
      "title": "Indian shares extend losses as investors book profits, oil stays above $90 - Reuters",
      "published": "2026-12-22T04:40:21+00:00",
      "summary": "Indian shares extend losses as investors book profits, oil stays above $90 Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#23",
      "title": "Australia's central bank says policy needs to stay restrictive for a time - Reuters",
      "published": "2026-12-22T04:38:18+00:00",
      "summary": "Australia's central bank says policy needs to stay restrictive for a time Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#24",
      "title": "Thai authorities arrest suspect tied to island trafficking camps - Reuters",
      "published": "2026-12-22T04:22:01+00:00",
      "summary": "Thai authorities arrest suspect tied to island trafficking camps Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-     "published": "2026-12-22T04:21:34+00:00",
-     "summary": "Trump announces 100% tariff on US anthracite coal imports on national security grounds Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Families' patience wears thin as India coal mine rescue enters 10th day - Reuters",
-     "published": "2026-12-22T04:10:14+00:00",
-     "summary": "Families' patience wears thin as India coal mine rescue enters 10th day Reuters"
     }
    ]
   }

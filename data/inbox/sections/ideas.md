@@ -250,15 +250,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "Why catharsis isn’t the answer to anger",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "How to become dirtbag rich",
      "published": "2026-12-16T11:00:00+00:00",
      "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "Why catharsis isn’t the answer to anger",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
     },
     {
      "ref": "psyche#7",
