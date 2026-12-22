@@ -524,153 +524,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Which Premier League players are close to yellow-card suspensions?",
+     "published": "2026-12-22T09:54:29+00:00",
+     "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+     "published": "2026-12-22T09:37:14+00:00",
+     "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "What's on Scottish Premiership managers' Christmas lists?",
      "published": "2026-12-22T09:15:18+00:00",
      "summary": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?"
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#3",
      "title": "Neymar extends contract with Santos",
      "published": "2026-12-22T08:34:53+00:00",
      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#4",
      "title": "Top for Christmas but will 2027 deliver for Boro?",
      "published": "2026-12-22T08:33:12+00:00",
      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?"
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#5",
      "title": "Rangers rule out Raskin sale in January - gossip",
      "published": "2026-12-22T08:04:15+00:00",
      "summary": "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management..."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#6",
      "title": "Rooney to star in new BBC football quiz show",
      "published": "2026-12-22T08:00:07+00:00",
      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?"
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#7",
      "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
      "published": "2026-12-22T08:00:00+00:00",
      "summary": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#8",
      "title": "The teenager capped by three countries and tipped to replace Kane",
      "published": "2026-12-22T07:31:03+00:00",
      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#9",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-22T07:18:25+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#10",
      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
      "published": "2026-12-22T00:07:19+00:00",
      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#11",
      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
      "published": "2026-12-22T00:06:14+00:00",
      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#12",
      "title": "Who has made Troy's Premier League team of the week?",
      "published": "2026-12-21T23:59:48+00:00",
      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#13",
      "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
      "published": "2026-12-21T23:30:04+00:00",
      "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview"
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#14",
      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
      "published": "2026-12-21T23:11:28+00:00",
      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#15",
      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
      "published": "2026-12-21T22:52:40+00:00",
      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#16",
      "title": "Football Daily",
      "published": "2026-12-21T21:12:00+00:00",
      "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?"
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#17",
      "title": "Man City appeal hearing concludes with outcome expected in January",
      "published": "2026-12-21T21:09:37+00:00",
      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#18",
      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
      "published": "2026-12-21T20:47:06+00:00",
      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#19",
      "title": "Burnley under transfer embargo for late accounts",
      "published": "2026-12-21T19:03:41+00:00",
      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late."
     },
     {
-     "ref": "bbc_football#18",
-     "title": "BBC Women's Football Weekly",
-     "published": "2026-12-21T18:34:00+00:00",
-     "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?"
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "BBC Women's Football Weekly",
-     "published": "2026-12-21T18:34:00+00:00",
-     "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?"
-    },
-    {
      "ref": "bbc_football#20",
+     "title": "BBC Women's Football Weekly",
+     "published": "2026-12-21T18:34:00+00:00",
+     "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?"
+    },
+    {
+     "ref": "bbc_football#21",
+     "title": "BBC Women's Football Weekly",
+     "published": "2026-12-21T18:34:00+00:00",
+     "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?"
+    },
+    {
+     "ref": "bbc_football#22",
      "title": "Swansea agree fee for winger Ronald's Mexico move",
      "published": "2026-12-21T18:02:51+00:00",
      "summary": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#23",
      "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
      "published": "2026-12-21T15:18:02+00:00",
      "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2."
     },
     {
-     "ref": "bbc_football#22",
-     "title": "No doubt Celtic still need McGregor, says Jackson",
-     "published": "2026-12-21T15:06:43+00:00",
-     "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "No doubt Celtic still need McGregor, says Jackson",
-     "published": "2026-12-21T15:06:43+00:00",
-     "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson."
-    },
-    {
      "ref": "bbc_football#24",
-     "title": "Martinez confirmed as new USA manager",
-     "published": "2026-12-21T14:52:15+00:00",
-     "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager."
+     "title": "No doubt Celtic still need McGregor, says Jackson",
+     "published": "2026-12-21T15:06:43+00:00",
+     "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson."
     }
    ]
   },
@@ -686,9 +686,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "Historic double in Buenos Aires! Messi and Paredes share Argentina's footballer of the year award - Dailysports",
-     "published": "2026-12-22T08:10:00+00:00",
-     "summary": "Historic double in Buenos Aires! Messi and Paredes share Argentina's footballer of the year award Dailysports"
+     "title": "Rwandan footballer set to join Lionel Messi at Inter Miami - Umunota.com",
+     "published": "2026-12-22T07:38:43+00:00",
+     "summary": "Rwandan footballer set to join Lionel Messi at Inter Miami Umunota.com"
     },
     {
      "ref": "gnews_inter_miami#2",
@@ -824,9 +824,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Messi Says Father’s Death Diminished His Love For Football - LEADERSHIP Newspapers",
-     "published": "2026-12-22T01:20:13+00:00",
-     "summary": "Messi Says Father’s Death Diminished His Love For Football LEADERSHIP Newspapers"
+     "title": "2027 Concacaf Champions Cup draw: Matchups, bracket for MLS teams - MLSsoccer.com",
+     "published": "2026-12-22T01:17:26+00:00",
+     "summary": "2027 Concacaf Champions Cup draw: Matchups, bracket for MLS teams MLSsoccer.com"
     }
    ]
   },
@@ -920,69 +920,69 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#14",
+     "title": "Portland vs Brooklyn: Rebounds - Coinbase",
+     "published": "2026-12-21T09:26:00+00:00",
+     "summary": "Portland vs Brooklyn: Rebounds Coinbase"
+    },
+    {
+     "ref": "gnews_israeli_nba#15",
      "title": "December 21, 2026: Brooklyn vs Portland: Double-doubles Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-21T08:14:42+00:00",
      "summary": "December 21, 2026: Brooklyn vs Portland: Double-doubles Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "From rock bottom to a late turnaround: Deni Avdija lifts Portland - The Jerusalem Post",
      "published": "2026-12-21T07:25:07+00:00",
      "summary": "From rock bottom to a late turnaround: Deni Avdija lifts Portland The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "December 21, 2026: Brooklyn vs Portland: Total Assists Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-21T07:14:30+00:00",
      "summary": "December 21, 2026: Brooklyn vs Portland: Total Assists Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - KSDK",
      "published": "2026-12-21T04:48:21+00:00",
      "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks KSDK"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - WHAS11",
      "published": "2026-12-21T04:45:00+00:00",
      "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks WHAS11"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - KREM",
      "published": "2026-12-21T04:45:00+00:00",
      "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks KREM"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - WLTX",
      "published": "2026-12-21T04:45:00+00:00",
      "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks WLTX"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - 11Alive.com",
      "published": "2026-12-21T04:45:00+00:00",
      "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks 11Alive.com"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Trail Blazers Should Not Mistake Deni Avdija’s Lower Scoring for Lesser Impact - Yahoo Sports",
      "published": "2026-12-21T03:07:00+00:00",
      "summary": "Trail Blazers Should Not Mistake Deni Avdija’s Lower Scoring for Lesser Impact Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Nets 114-96 Vipers (Dec 20, 2026) Play-by-Play - ESPN",
      "published": "2026-12-21T00:02:44+00:00",
      "summary": "Nets 114-96 Vipers (Dec 20, 2026) Play-by-Play ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks - Central Oregon Daily",
-     "published": "2026-12-20T23:45:31+00:00",
-     "summary": "Trail Blazers Get Past Hornets in OT | The Ja Morant, Deni Avdija Balancing Act | NBA Punishes Bucks Central Oregon Daily"
     }
    ]
   }

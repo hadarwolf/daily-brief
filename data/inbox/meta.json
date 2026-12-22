@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "prepared_at": "2026-12-22T09:30:58+00:00",
+ "prepared_at": "2026-12-22T09:56:51+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -27,7 +27,7 @@
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4216.8198,
+   "last": 4216.79,
    "prev_close": 4231.96,
    "change_pct": -0.36,
    "as_of": "2026-12-22"
@@ -41,23 +41,23 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3266,
+   "last": 3.3281,
    "prev_close": 3.3207,
-   "change_pct": 0.18,
+   "change_pct": 0.22,
    "as_of": "2026-12-22"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 89.41,
+   "last": 89.48,
    "prev_close": 90.61,
-   "change_pct": -1.32,
+   "change_pct": -1.25,
    "as_of": "2026-12-22"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 45599.2109,
+   "last": 45323.6719,
    "prev_close": 44984.3203,
-   "change_pct": 1.37,
+   "change_pct": 0.75,
    "as_of": "2026-12-22"
   }
  },
