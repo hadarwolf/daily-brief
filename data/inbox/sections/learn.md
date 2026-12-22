@@ -25,173 +25,144 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   {
    "ref": "wikipedia#0",
    "year": 2018,
-   "text": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+   "text": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
    "context": [
-    "The Special Boat Service (SBS) is the special forces unit of the United Kingdom's Royal Navy. The SBS can trace its origins back to the Second World War when the Army Special Boat Section was formed in 1940. After the Second World War, the Royal Navy formed special forces with several name changes—Special Boat Company was adopted in 1951 and re-designated as the Special Boat Squadron in 1974—until on 28 July 1987 when the unit was renamed as the Special Boat Service after assuming responsibility for maritime counter-terrorism. Most of the operations conducted by the SBS are highly classified, and are rarely commented on by the British government or the Ministry of Defence, owing to their sensitive nature."
+    "The 2018 Sunda Strait tsunami occurred on 22 December 2018 at around 21:38 local time after large parts of the southwestern side of Anak Krakatoa collapsed onto its caldera. The landslide spawned a tsunami wave that struck multiple coastal regions in Banten and Lampung, including the tourist destination of Anyer."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2012,
-   "text": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+   "year": 2014,
+   "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
    "context": [
-    "The Maya civilization was a Mesoamerican civilization that existed from antiquity to the early modern period. Known by its ancient temples and glyphs (script), the civilization is also noted for its art, architecture, mathematics, calendar, and astronomical system. The Maya script is the most sophisticated and highly developed writing system in the pre-Columbian Americas."
+    "The United States Copyright Office (USCO) is a United States federal government agency within the executive branch. The office registers copyright claims, records information about copyright ownership, provides information to the public, and assists Congress and other parts of the government on a wide range of copyright issues. It maintains online records of copyright registration and recorded documents within the copyright catalog, which is used by copyright title researchers who are attempting to clear a chain of title for copyrighted works."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1995,
-   "text": "In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+   "year": 2010,
+   "text": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
    "context": [
-    "The Interim Agreement on the West Bank and the Gaza Strip, commonly known as Oslo II or Oslo 2, was a key and complex agreement in the Israeli–Palestinian peace process. Because it was signed in Taba, Egypt, it is sometimes called the Taba Agreement. The Oslo Accords envisioned the establishment of a Palestinian interim self-government in the Palestinian territories. Oslo II created the Areas A, B and C in the West Bank. The Palestinian Authority was given some limited powers and responsibilities in the Areas A and B and a prospect of negotiations on a final settlement based on Security Council Resolutions 242 and 338. The Accord was officially signed on 28 September 1995."
+    "The Don't Ask, Don't Tell Repeal Act of 2010 is a landmark United States federal statute enacted in December 2010 that established a process for ending the \"don't ask, don't tell\" (DADT) policy, thus allowing gay, lesbian, and bisexual people to serve openly in the United States Armed Forces. It ended the policy in place since 1993 that allowed them to serve only if they kept their sexual orientation secret and the military did not learn of their sexual orientation, which was controversial."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1994,
-   "text": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+   "year": 2008,
+   "text": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
    "context": [
-    "Popocatépetl is an active stratovolcano located in the states of Puebla, Morelos, and Mexico in central Mexico. It lies in the eastern half of the Trans-Mexican Volcanic Belt. At 5,393 m (17,694 ft) it is the second highest peak in Mexico, after Citlaltépetl at 5,636 m (18,491 ft). Popocatépetl is ranked 89th by prominence."
+    "The Kingston Fossil Plant Spill was an environmental and industrial disaster that occurred on December 22, 2008, when a dike ruptured at a coal ash pond at the Tennessee Valley Authority's Kingston Fossil Plant in Roane County, Tennessee, releasing 1.2 billion US gallons of coal fly ash slurry. The coal-fired power plant, located across the Clinch River from the city of Kingston, used a series of ponds to store and dewater the fly ash, a byproduct of coal combustion. The spill released a slurry of fly ash and water which traveled across the Emory River and its Swan Pond embayment onto the opposite shore, covering up to 300 acres (1.2 km2) of the surrounding land. The spill damaged multiple homes and flowed into nearby waterways including the Emory River and Clinch River, both tributaries of the Tennessee River. It was the largest industrial spill in United States history."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1988,
-   "text": "A bomb on board Pan Am Flight 103 detonated over Lockerbie, Scotland, killing 270 people.",
+   "year": 2001,
+   "text": "Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
    "context": [
-    "Pan Am Flight 103 was a regularly scheduled Pan Am flight from Frankfurt to Detroit, with stopovers in London and New York City. Shortly after 19:00 GMT on 21 December 1988, the Boeing 747 Clipper Maid of the Seas operating the transatlantic leg of the flight was destroyed by a bomb while flying over the Scottish town of Lockerbie. The attack killed 270 people: all 243 passengers, the 16 crew members, and 11 residents of Lockerbie who were killed by fire and falling debris. The Lockerbie Bombing is the deadliest terrorist attack in the history of the United Kingdom and one of the deadliest terrorist attacks in European history."
+    "Burhanuddin Rabbani was an Afghan politician and teacher who served as the sixth president of Afghanistan from 1992 to 1996, and again from November to December 2001."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1988,
-   "text": "The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
+   "year": 2001,
+   "text": "British Islamic terrorist Richard Reid unsuccessfully attempted to detonate explosives hidden inside his shoes (pictured) on a transatlantic flight from Paris to Miami.",
    "context": [
-    "The Antonov An-225 Mriya was a large strategic airlift cargo aircraft designed and produced by the Antonov Design Bureau in the Soviet Union."
+    "Islamic terrorism, or Islamic political violence, is a form of religious terrorism, or religion-based political violence or militancy, carried out by fundamentalist militant Islamists and Islamic extremists with the aim of achieving various political or religious objectives, such as jihad and caliphate."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1976,
-   "text": "The sale of the Year-end Jumbo Lottery in Japan caused widespread unrest in major cities, resulting in two deaths and more than 40 injuries.",
+   "year": 1997,
+   "text": "Hussein Farrah Aidid relinquished the disputed title of President of Somalia.",
    "context": [
-    "On December 21, 1976, the sale of the Year-end Jumbo Lottery in Japan caused widespread unrest and chaos in major cities such as Tokyo, Osaka, Fukuoka and Matsumoto, resulting in two deaths and more than 40 injuries."
+    "Hussein Mohamed Farrah Aidid is a Somali politician."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1968,
-   "text": "Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
+   "year": 1988,
+   "text": "Brazilian unionist and environmental activist Chico Mendes was murdered at his home in Xapuri.",
    "context": [
-    "Apollo 8 was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth. The three astronauts—Frank Borman, Jim Lovell, and William Anders—were the first humans to see and photograph the far side of the Moon and an Earthrise."
+    "A trade union or labor/labour union, often simply referred to as a union, is an organization of workers whose purpose is to maintain or improve the conditions of their employment, such as attaining better wages and benefits, improving working conditions and safety standards, establishing complaint procedures, developing rules governing the status of employees, and protecting and increasing the bargaining power of workers."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1965,
-   "text": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
+   "year": 1984,
+   "text": "While riding a New York City Subway train, Bernhard Goetz shot four African-American youths who had attempted to rob him, sparking a nationwide debate on vigilantism, racism, and the legal limits of self-defense.",
    "context": [
-    "The United Nations (UN) is an international intergovernmental organization established by the signing of the Charter of the United Nations on 26 June 1945 with the articulated mission of maintaining international peace and security, developing friendly relations among nations, achieving international cooperation, promoting respect for fundamental human rights and freedoms for all, and serving as a center for harmonizing the actions of states in achieving these common goals. With 193 member states, the UN is the largest international organization in the world."
+    "The New York City Subway is a rapid transit system in New York City, serving four of the city's five boroughs: Manhattan, Brooklyn, Queens, and the Bronx. It is owned by the government of New York City and leased to the New York City Transit Authority, an affiliate agency of the state-run Metropolitan Transportation Authority (MTA). Opened on October 27, 1904, the New York City Subway is one of the world's oldest public transit systems, and the one with the most stations, with 423 stations in operation."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1963,
-   "text": "An attempt by Greek Cypriot police to search certain Turkish Cypriot women in Nicosia escalated into island-wide violence, leading to 538 deaths and the displacement of nearly 27,000 people.",
+   "year": 1948,
+   "text": "Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
    "context": [
-    "Greek Cypriots are the ethnic Greek population of Cyprus, forming the island's largest ethnolinguistic community. According to the 2023 census, 719,252 respondents recorded their ethnicity as Greek, forming almost 99% of the 737,196 Cypriot citizens and over 77.9% of the 923,381 total residents of the area controlled by the Republic of Cyprus. These figures do not include the 29,321 citizens of Greece residing in Cyprus, ethnic Greeks recorded as citizens of other countries, or the population of the occupied Northern Cyprus."
+    "Sjafruddin Prawiranegara was an Indonesian statesman and economist. He served in various roles during his career, including as head of government in the Emergency Government of the Republic of Indonesia, as Minister of Finance in several cabinets, and as the first Governor of Bank Indonesia. Sjafruddin later became the prime minister of the Revolutionary Government of the Republic of Indonesia, a shadow government set up in opposition to the country's central government."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1937,
-   "text": "Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
+   "year": 1939,
+   "text": "Members of the All-India Muslim League observed a \"Day of Deliverance\" to celebrate the resignations of members of the Indian National Congress over the decision to enter the Second World War at the request of the United Kingdom.",
    "context": [
-    "Snow White and the Seven Dwarfs is a 1937 American animated musical fantasy film produced by Walt Disney and released by RKO Radio Pictures, based on the 1812 German fairy tale \"Snow White\" by the Brothers Grimm. The film was supervised by David Hand and a team of five sequence directors: Perce Pearce, William Cottrell, Larry Morey, Wilfred Jackson, and Ben Sharpsteen. It is the first animated feature film produced in the United States and the first cel animated feature film."
+    "The All-India Muslim League was a political party in British India active between 1906 and 1947 that advocated for Muslim interests. The party emerged from the Aligarh Movement and the broader Islamic modernist and communalist traditions, which sought to preserve the distinct social and political identity of Muslims against the more secular policies of the Indian National Congress. In December 1906, following the successful Simla Deputation in October, the All-India Muslim League was founded in the 20th session of the All-India Muhammadan Educational Conference in Dacca. It created and spearheaded the movement for the creation of Pakistan based upon the two-nation theory of the Indian scholar Syed Ahmad Khan."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1934,
-   "text": "Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
+   "year": 1937,
+   "text": "The Lincoln Tunnel, connecting New York City to Weehawken, New Jersey, opened.",
    "context": [
-    "Sergei Prokofiev's Lieutenant Kijé music was originally written to accompany the film of the same name, produced by the Belgoskino film studios in Leningrad in 1933–34 and released in March 1934. It was Prokofiev's first attempt at film music, and his first commission."
+    "The Lincoln Tunnel is an approximately 1.5-mile-long (2.4 km) tunnel under the Hudson River, connecting Weehawken, New Jersey, to the west with Midtown Manhattan in New York City to the east. It carries New Jersey Route 495 on the New Jersey side and the unsigned New York State Route 495 on the New York side. It was designed by Ole Singstad and named after Abraham Lincoln. The tunnel consists of three vehicular tubes of varying lengths, with two traffic lanes in each tube. The center tube contains reversible lanes, while the northern and southern tubes exclusively carry westbound and eastbound traffic, respectively."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1923,
-   "text": "Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
+   "year": 1920,
+   "text": "The Congress of Soviets approved the GOELRO plan, the first Soviet plan for national economic recovery and development.",
    "context": [
-    "The Nepal–Britain Treaty was first discussed in 1921 and the final treaty was signed on 21 December 1923 in Singha Durbar. The 1923 Treaty of Friendship between Nepal and Great Britain formally affirmed the independent status of both countries. Article 1 stated that “the two Governments agree mutually to acknowledge and respect each other's independence, both internal and external.” Although the treaty is often described as Britain’s reaffirmation of Nepalese independence, its wording was explicitly reciprocal, with both governments acknowledging and respecting each other’s internal and external independence.The treaty was recorded in 1925 in the League of Nations."
+    "The Congress of Soviets was the supreme governing body of the Russian Soviet Federative Socialist Republic and several other Soviet republics and national autonomies in the Russian SFSR and the Soviet Union from 1917 to 1936 and a somewhat similar Congress of People's Deputies from 1989 to 1991. After the creation of the Soviet Union, the Congress of Soviets of the Soviet Union functioned as its legislative branch until its dissolution in 1936. Its initial full name was the \"Congress of Soviets of Workers', Soldiers' and Peasants' Deputies\". It was also sometimes known as the \"Congress of People's Deputies.\" A similar name also applied in communist-held China in the Republican era."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1919,
-   "text": "After serving two years in prison for encouraging people to resist military conscription, anarchist Emma Goldman was deported from the United States to Russia.",
+   "year": 1885,
+   "text": "Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.",
    "context": [
-    "Draft evasion or conscription evasion is avoiding a government-imposed obligation to serve in the military forces. Sometimes draft evasion involves refusing to comply with the military draft laws. Illegal draft evasion is said to have characterized every military conflict of the 20th and 21st centuries, in which at least one party of such conflict has enforced conscription. Such evasion is generally considered to be a criminal offense, and laws against it go back thousands of years."
+    "Prince Itō Hirobumi was a Japanese statesman who served as the first prime minister of Japan from 1885 to 1888. Itō held office again as prime minister three times between 1892 and 1901. He was also a member of the genrō, a group of senior statesmen who effectively dictated policy for the Empire of Japan during the Meiji era. A key figure in the making of modern Japan, Itō played a central role in the drafting of the 1889 Meiji Constitution as well as the establishment of the National Diet and Japanese cabinet system."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1911,
-   "text": "Moscow's Cathedral of the Immaculate Conception was consecrated.",
+   "year": 1807,
+   "text": "In an effort to avoid engaging in the Napoleonic Wars, the United States Congress passed the Embargo Act, forbidding American ships from engaging in trade with foreign nations.",
    "context": [
-    "The Cathedral of the Immaculate Conception of the Holy Virgin Mary is a neo-Gothic Catholic church in the center of Moscow, Russia. It serves as the cathedral of the Archdiocese of Moscow. Located in the Central Administrative Okrug, it is one of three Catholic churches in Moscow and the largest in Russia."
+    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1879,
-   "text": "Henrik Ibsen's play A Doll's House premiered at the Royal Danish Theatre in Copenhagen, Denmark, with Betty Hennings in the role of Nora Helmer (pictured).",
+   "year": 856,
+   "text": "An earthquake with an estimated magnitude of 7.9 struck the eastern Alborz mountains in Persia, causing an estimated 200,000 deaths.",
    "context": [
-    "Henrik Johan Ibsen was a Norwegian playwright. He is considered one of the world's pre-eminent writers of the 19th century and is often referred to as \"the father of modern drama\". He pioneered theatrical realism but also wrote lyrical epic works. His major works include Brand, Peer Gynt, Emperor and Galilean, A Doll's House, Ghosts, An Enemy of the People, The Wild Duck, Rosmersholm, Hedda Gabler, The Master Builder, and When We Dead Awaken. In 2014, Ibsen was considered the most frequently performed dramatist in the world after Shakespeare. Store norske leksikon describes him as \"the center of the Norwegian literary canon\"."
+    "The Damghan earthquake or the Qumis earthquake occurred on 22 December 856 in Khorasan province, then in the Abbasid Caliphate. The earthquake had an estimated magnitude of 7.9, and a maximum intensity of X (Extreme) on the Mercalli intensity scale. The meizoseismal area extended for about 350 kilometres (220 mi) along the southern edge of the eastern Alborz mountains of present-day Iran including parts of Tabaristan and Gorgan. The earthquake's epicenter is estimated to be close to the city of Damghan, which was then the capital of the Persian province of Qumis. It caused approximately 200,000 deaths and is listed by the United States Geological Survey as the sixth deadliest earthquake in recorded history. This death toll has been debated."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1872,
-   "text": "HMS Challenger departed Portsmouth on a scientific expedition that laid the foundations of oceanography.",
+   "year": 401,
+   "text": "Pope Innocent I began his papacy, succeeding Anastasius I.",
    "context": [
-    "HMS Challenger was a Pearl-class corvette of the Royal Navy, launched on 13 February 1858 at Woolwich Dockyard. She carried the first global marine survey, organised by the Royal Society in the 1870s."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1844,
-   "text": "The Rochdale Pioneers opened their store (pictured) in Rochdale, England, forming the basis for the modern co-operative movement.",
-   "context": [
-    "\nThe Rochdale Society of Equitable Pioneers, founded in 1844, was an early consumers' co-operative, and one of the first to pay a patronage dividend, forming the basis for the modern co-operative movement.\nAlthough other co-operatives preceded it, the Rochdale Pioneers co-operative became the prototype for societies in Great Britain. The Rochdale Pioneers are most famous for designing the Rochdale Principles, a set of principles of co-operation, which provide the foundation for the principles on which co-ops around the world operate to this day. The model the Rochdale Pioneers used is a focus of study within co-operative economics."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1826,
-   "text": "Settlers from the United States in Mexican Texas made the first attempt to secede from Mexico, establishing the short-lived Republic of Fredonia.",
-   "context": [
-    "Mexican Texas is the historiographical name used to refer to the era of Texan history between 1821 and 1836, when it was part of Mexico. Mexico gained independence in 1821 after winning its war against Spain, which began in 1810. Initially, Mexican Texas operated similarly to Spanish Texas. Ratification of the 1824 Constitution of Mexico created a federal structure, and what is now Texas was joined with the province of Coahuila to form the state of Coahuila y Tejas."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1620,
-   "text": "The Pilgrims aboard the Mayflower landed at present-day Plymouth, Massachusetts, to establish the Plymouth Colony.",
-   "context": [
-    "The Pilgrims, also known as the Pilgrim Fathers, were the English colonists who traveled to North America on the ship Mayflower and established the Plymouth Colony at what now is Plymouth, Massachusetts, United States. John Smith named this territory New Plymouth in 1614, sharing the name of the Pilgrims' final departure port of Plymouth, Devon, England. The Pilgrims' leadership came from religious congregations of Separatist Puritans who had fled religious persecution in England for the tolerance of 17th-century Holland in the Netherlands."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 1124,
-   "text": "Lamberto Scannabecchi was elected pope, taking the name Honorius II.",
-   "context": [
-    "A papal election was held from 16 to 21 December 1124, after the death of Pope Callixtus II on 13 December 1124. The election was characterised by a power struggle between Italian cardinals supported by the Pierleoni family and northern cardinals supported by the Frangipani family. On 16 December the cardinals elected Theobaldo Boccapecci, the cardinal-priest of Sant'Anastasia. He chose the name Celestine II. Before his consecration, however, an armed party of the Frangipani attacked and wounded the newly elected pope. In the following confusion, Lamberto Scannabecchi was proclaimed pope under the name Honorius II. After several days of factional fighting Celestine was abandoned by his supporters. However, Honorius would not accept the throne in this manner and resigned as well. He was immediately re-elected and consecrated on 21 December 1124."
+    "Pope Innocent I was the bishop of Rome from 401 to his death on 12 March 417. From the beginning of his papacy, he was seen as the general arbitrator of ecclesiastical disputes in both the East and the West. He confirmed the prerogatives of the Archbishop of Thessalonica, and issued a decretal on disciplinary matters referred to him by the Bishop of Rouen. He defended the exiled John Chrysostom and consulted with the bishops of Africa concerning the Pelagian controversy, confirming the decisions of the African synods."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Soft landing (נחיתה רכה)",
+  "Mark-to-market (הערכה לפי שווי שוק)",
+  "Eating someone's lunch (לאכול למישהו את ארוחת הצהריים)",
   "Flywheel effect (אפקט הגלגל התנופה)",
   "Priced in (מתומחר כבר במחיר)",
   "Throwing good money after bad (לזרוק כסף טוב אחרי רע)",
@@ -278,10 +249,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Burn the boats (לשרוף את הסירות)",
   "Haircut (תספורת)",
   "Death by a thousand cuts (מיתה באלף חתכים)",
-  "Playing with house money (לשחק בכסף של הבית)",
-  "Golden parachute (מצנח זהב)",
-  "Sandbagging (הערכה שמרנית מכוונת)",
-  "Bake-off (תחרות ספקים)"
+  "Playing with house money (לשחק בכסף של הבית)"
  ]
 }
 </input>

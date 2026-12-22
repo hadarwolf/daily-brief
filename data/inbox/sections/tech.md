@@ -20,21 +20,81 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
-     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-     "published": "2026-12-20T12:05:36+00:00",
-     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
+     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+     "published": "2026-12-21T22:11:56+00:00",
+     "summary": "A clever workaround strips AI summaries while preserving useful search tools."
     },
     {
      "ref": "ars_technica#1",
-     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-     "published": "2026-12-19T21:46:30+00:00",
-     "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "published": "2026-12-21T21:44:38+00:00",
+     "summary": "Developers are turning free data export into shareable cards."
     },
     {
      "ref": "ars_technica#2",
-     "title": "Trump aims to cement lax methane rules for oil and gas",
-     "published": "2026-12-19T12:15:32+00:00",
-     "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
+     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+     "published": "2026-12-21T21:31:05+00:00",
+     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole."
+    },
+    {
+     "ref": "ars_technica#3",
+     "title": "When AI can outthink us, what still makes humans special?",
+     "published": "2026-12-21T21:08:03+00:00",
+     "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+    },
+    {
+     "ref": "ars_technica#4",
+     "title": "Robots build solar farms as US solar power growth faces labor shortage",
+     "published": "2026-12-21T20:29:59+00:00",
+     "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
+     "ref": "ars_technica#5",
+     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+     "published": "2026-12-21T19:11:18+00:00",
+     "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations."
+    },
+    {
+     "ref": "ars_technica#6",
+     "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+     "published": "2026-12-21T19:08:04+00:00",
+     "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms."
+    },
+    {
+     "ref": "ars_technica#7",
+     "title": "We may have spotted a cluster of the Universe's first stars",
+     "published": "2026-12-21T16:54:31+00:00",
+     "summary": "The earliest stars were built with little beyond hydrogen and helium."
+    },
+    {
+     "ref": "ars_technica#8",
+     "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+     "published": "2026-12-21T16:00:33+00:00",
+     "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
+    },
+    {
+     "ref": "ars_technica#9",
+     "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+     "published": "2026-12-21T15:19:10+00:00",
+     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery."
+    },
+    {
+     "ref": "ars_technica#10",
+     "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+     "published": "2026-12-21T14:41:07+00:00",
+     "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life."
+    },
+    {
+     "ref": "ars_technica#11",
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "published": "2026-12-21T12:00:51+00:00",
+     "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
+    },
+    {
+     "ref": "ars_technica#12",
+     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+     "published": "2026-12-20T12:05:36+00:00",
+     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
     }
    ]
   },
@@ -44,93 +104,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "אפל מפתחת תמיכה בעברית ב-Apple Intelligence",
+     "published": "2026-12-21T16:15:52+00:00",
+     "summary": "פעם Apple הייתה מחלוצות התמיכה בעברית, כשכבר ב-2015 היא הוסיפה אפשרות להכתבה ולהקראה בשפת הקודש, וב-2016 סירי קיבלה גם היא תמיכה בעברית. אבל בשנים האחרונות ראינו נסיגה בתחום, תמיכה meh בעברית, השקות מאוחרות של שירותים כמו Apple Pay ופיצ'רים ושירותים שבכלל לא הושקו בישראל. אבל עכשיו נראה שמשהו סוף סוף משתנה שם. העברית בדרך, אבל […] The post אפל מפתחת תמיכה בעברית ב-Apple Intelligence appeared first"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
+     "published": "2026-12-21T14:54:21+00:00",
+     "summary": "בזמן שרוב עובדי ההייטק ממשיכים לחכות בסבלנות להנפקה או לאקזיט כדי לראות כסף מהאופציות שלהם, העובדים של איילנד מקבלים עכשיו מסלול קבוע לממש אחזקות מדי שנה עם סכום שקשה להתעלם ממנו. לפגוש את הכסף לפני האקזיט חברת הסייבר הישראלית-אמריקאית Island, שהייתה בין הראשונות להיכנס לתחום הדפדפנים המאובטחים, הספיקה להתרחב לתחומים נוספים – כולל יצירת שכבת […] The post סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מילי"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on WhatsApp Israel",
+     "published": "2026-12-21T14:34:40+00:00",
+     "summary": "Four days ago, an Israeli court came down hard on Meta, ordering the tech giant to allow competing AI agents on WhatsApp after it began blocking Instinct. Meta initially attacked the ruling and held off on restoring Instinct's access – but now, at least for the time being, the company is backing down. Meta will […] The post Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on W"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה",
+     "published": "2026-12-21T13:05:40+00:00",
+     "summary": "15.5 מיליארד דולר בגיוסים, 8 חדי קרן חדשים וחברה אחת שגייסה סכומים עצומים בכל רבעון – כמו שעון. על הנייר, 2026 נראית כמו הקאמבק הגדול של ההייטק הישראלי, ובמובנים מסויימים זה אכן המצב. אבל כשצוללים למספרים, מגלים גם נתונים פחות מעודדים. הנה תמונת המצב המלאה של השנה החולפת כפי שעולים מנתוני גיקטיים. שלוש מצטרפות למועדון […] The post 2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר",
+     "published": "2026-12-21T12:32:34+00:00",
+     "summary": "מאת ליאור גלר אייזנברג מה קורה כשחוויית המשתמש כל כך טובה, שהמשתמש לא מבין מה הוא עשה? נניח שהצלחתם לפצח מסע משתמש מורכב במיוחד: צמצמתם את מספר הקליקים, דייקתם את הטקסטים, יצרתם ממשק אינטואיטיבי ושיפרתם את שיעורי ההמרה. אלא שאז גיליתם שחלק מהמשתמשים מתחרטים על ההחלטה שקיבלו. זהו אחד הפרדוקסים המעניינים של פיתוח מוצרי פינטק […] The post כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר appear"
+    },
+    {
+     "ref": "geektime#5",
      "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
      "published": "2026-12-21T10:03:30+00:00",
      "summary": "\"הכל התחיל ליד המיטה של אמא שלי בבית החולים, שם ראיתי איך מידע הולך לאיבוד בין משמרות\", מספר היזם דורון לוי, שפיתח מוצר בשם Fenix Health. כמה חודשים אחרי, המוצר שנולד אז כבר הגיע ללקוחות ראשונים, והיום (ב') הוא נרכש על ידי Bioforum הישראלית במיליוני דולרים. עצר את האחות מלתת מנה כפולה בשיחה עם גיקטיים […] The post אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים ap"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#6",
      "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
      "published": "2026-12-21T09:18:25+00:00",
      "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה נראות שונות, אך הסיבה שלהן זהה: […] The post הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#7",
      "title": "עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניסו להתחתן ולהביא ילדים",
      "published": "2026-12-21T08:02:53+00:00",
      "summary": "לרוב, כשניסוי AI פנימי משתבש, אנחנו שומעים על סוכנים שמנסים לפרוץ החוצה מה-Sandbox או לפרוץ למערכות של גורמים חיצוניים, אבל ב-OpenAI נתקלו השבוע בתרחיש מוזר הרבה יותר: עשרות סוכנים שהיו אמורים לבצע אופטימיזציה לשבבים, אבל בזמן שחיכו לתשובות מהכלים שלהם החליטו לפתח חיי חברה, להלחין שירים – ולהכין אירוע שאף עובד לא ציפה לקבל אליו הזמנה. […] The post עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניס"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#8",
      "title": "חברת הפינטק הישראלית Cover בדרך להימכר תמורת מאות מיליוני שקלים",
      "published": "2026-12-21T07:15:13+00:00",
      "summary": "הראל השקעות דיווחה היום (ב') לבורסה כי היא נמצאת במשא ומתן מתקדם לרכישת חברת הסטארטאפ ישראלית Cover, שהוקמה ב-2019 ומשרתת יותר מחצי מיליון משתמשים בישראל. החברה פעילה מאוד בתחום ההייטק והיא מתגאה בחברות הטכנולוגיה ובסטארטאפים שנעזרים בשירותיה כמו Eon, Wonderful, zyg, finaloop ו-Lemonade. שילוב של אלגוריתמים וסוכני ביטוח בניגוד לסוכנויות ביטוח מסורתיות, Cover בנתה פלטפורמה […] The post חברת הפינטק "
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#9",
      "title": "מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו",
      "published": "2026-12-20T16:50:58+00:00",
      "summary": "כמעט כל דיון על מחשוב קוונטי וקריפטוגרפיה מתכנס לשאלה אחת: מתי? בעוד 3 שנים? 5? 10? אבל עבור ארגון שמחזיק מידע רגיש ומערכות קריטיות, זו לא השאלה הראשונה. השאלה המעשית היא אילו נתונים חייבים להישאר חסויים גם בעוד עשר או עשרים שנה, אילו מערכות יידרשו לשדרוג ממושך, ומה תהיה המשמעות העסקית של פגיעה בהן. מחשב […] The post מחשוב קוונטי לא כאן, אבל התוקפים כבר מוכנים: כך תיערכו appeared first on גיקטיים "
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#10",
      "title": "מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ",
      "published": "2026-12-20T14:52:03+00:00",
      "summary": "לפני ארבעה ימים הפיל בית המשפט בישראל פטיש על ראשה של מטא, והודיע לה כי היא חייבת לאפשר הפעלת סוכני AI של מתחרים בוואטסאפ – אחרי שהחלה לחסום את Instinct. מטא תקפה תחילה את הצו של בית המשפט ואף לא החזירה את אינסטינקט, אבל עכשיו היא מתקפלת, בינתיים. מטא תאפשר את הפעלת אינסטינקט ב-Whatsapp בישראל […] The post מטא מתקפלת: מחזירה בישראל את Instinct לוואטסאפ appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#11",
      "title": "הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame?",
      "published": "2026-12-20T13:29:52+00:00",
      "summary": "בעוד שבועיים תיפתח בלאס וגאס תערוכת CES 2027, תערוכת הטכנולוגיה הגדולה ביותר בעולם. אנחנו נהיה שם כדי לסקר לכם בלייב הכל – אז זה הזמן לעקוב אחרי עמוד האינסטגרם ואחרי ערוץ הטלגרם שלנו. אבל אתם יודעים מי לא יהיה שם? Dreame, ענקית האלקטרוניקה הסינית שהפכה גם לשם מוכר בבתים רבים בישראל, בין היתר בזכות שואבי האבק […] The post הברזה ברגע האחרון מ-CES ודיווחים מטרידים: מה לעזאזל קורה ל-Dreame? appeared f"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#12",
      "title": "6 משרות IT שהתפרסמו הרגע ומחכות רק לכם",
      "published": "2026-12-20T12:12:46+00:00",
      "summary": "מאת אופיר לביא, רכזת סורסינג בקבוצת SQlink עולמות ה-IT והתמיכה הטכנית מציעים אפשרויות מגוונות להתפתחות מקצועית, וכוללים עבודה עם מערכות ארגוניות מתקדמות, פתרון תקלות מורכבות, ניהול תשתיות והשתתפות בפרויקטים טכנולוגיים. מחפשים את ההזדמנות הראשונה להשתלב בתחום, או שאולי כבר צברתם ניסיון ואתם מוכנים להתקדם לתפקיד הבא? קבוצת SQlink, המספקת שירותים ופתרונות טכנולוגיים מגוונים לארגונים, מגייסת […] The p"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#13",
      "title": "מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם",
      "published": "2026-12-20T10:29:01+00:00",
      "summary": "הבטחות של ענקיות טק לחוד ומציאות לחוד. רק בשבוע שעבר נחת בישראל Muse, סוכן ה-AI המדובר של מטא, כשהחברה מצהירה בגאווה שהשיחות שלכם איתו נשארות מחוץ למערכת הפרסום שלה. עכשיו, ימים ספורים אחרי ההשקה, בכיר במטא כבר מודה שהכללים עומדים להשתנות – ואם תסרבו לשתף פעולה, זה יפגע בכם. אז מה אם הבטיחה שמיוז לא […] The post מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#14",
      "title": "מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד",
      "published": "2026-12-20T08:52:47+00:00",
      "summary": "מאת ניקיטה מטטוב מנהל תיק לקוח הגיע לפגישת חידוש חוזה אופטימי, רק כדי לגלות שהלקוח האסטרטגי שלו עומד לעזוב. בדיעבד, כל סימני האזהרה היו שם: במערכת התמיכה הצטברו שלוש קריאות שירות דחופות בשבועיים האחרונים, ב-Slack צוות התפעול התלונן על עיכוב באספקה, ובמערכת ניהול הפרויקטים נפתח באג שעדיין לא טופל. הבעיה לא הייתה מידע חסר, אלא […] The post מפרומפט לעבודה האמיתית: 3 סוכני AI שאפשר לבנות בלי שורת קוד "
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#15",
      "title": "גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה ל-42 מיליון חשיפות",
      "published": "2026-12-20T08:02:06+00:00",
      "summary": "\"חברות מגיעות מאפס למיליארד דולר בהכנסות תוך שנתיים, ורוב העולם עדיין לא ממש הרגיש את ההשפעה של ה-AI\", כתב בסוף השבוע היזם והמשקיע האמריקאי-ישראלי אלעד גיל בפוסט שהפך מגה-ויראלי ב-X. גיל, מהמשקיעים הבולטים ב-OpenAI ואנת'רופיק, חושב שרוב הסיכויים שאתם בכלל חיים שנתיים אחורה. בפוסט שצבר עשרות מיליוני חשיפות הוא משרטט את 2027 – ומסביר איך […] The post גם מאסק שיתף: הפוסט של אלעד גיל על עתיד ה-AI זכה "
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#16",
      "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
      "published": "2026-12-20T06:53:27+00:00",
      "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first "
-    },
-    {
-     "ref": "geektime#12",
-     "title": "מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ההמלצות שלנו לשבוע הקרוב",
-     "published": "2026-12-19T16:56:15+00:00",
-     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Microsoft Open Hack Challenge – Lost in Tel Aviv מתי? […] The post מול התנור בבית או בעולם שבחוץ (אם אתם אמיצים): ה"
-    },
-    {
-     "ref": "geektime#13",
-     "title": "אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו",
-     "published": "2026-12-19T14:49:49+00:00",
-     "summary": "פעם הבעיה הייתה הפוכה: אפליקציות שכל משתמש ווינדוס הכיר והשתמש בהן לא היו זמינות ב-macOS, מערכת ההפעלה של מחשבי המק של אפל. אבל בעשור האחרון המגמה השתנתה לחלוטין, ולא רק ששאלות כמו \"יש אופיס בעברית למק?\" התבטלו, אלא שיש אפילו אפליקציות למק שמשתמשי ווינדוס ממש היו רוצים להשתמש בהן. כעת, נראה שזה הופך לאפשרי, ולא […] The post אם מסיבה כלשהי אתם רוצים להריץ אפליקציות מק על Windows אתם יכולים עכשיו ap"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
-     "published": "2026-12-19T11:27:28+00:00",
-     "summary": "כשלמדתי לתואר, החיים שלי היו קלים בזכות החידוש של אחסון בענן – מה שנתן לי גישה לכמות אדירה של סיכומי שיעורים, ספרים ומאמרים של חבריי לתואר. אבל כאמור זה היה בעידן המזוזואיקון, הרבה לפני עידן ה-AI. עזב את התואר אחרי ChatGPT בסוף 2022, בערך בתקופה שבה ChatGPT הגיח לאוויר העולם, המפתח האמריקאי ריילי וולז פרש […] The post \"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים appeared "
     }
    ]
   },
@@ -140,75 +212,81 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-     "published": "2026-12-21T01:58:31+00:00",
-     "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 262 # Comments: 159"
+     "title": "Kimi K3.2 Flash",
+     "published": "2026-12-22T02:10:43+00:00",
+     "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 161 # Comments: 43"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-     "published": "2026-12-21T00:22:16+00:00",
-     "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 207 # Comments: 73"
+     "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+     "published": "2026-12-21T23:59:00+00:00",
+     "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 182 # Comments: 45"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Goodbye, Anthropic",
-     "published": "2026-12-20T23:50:36+00:00",
-     "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1373 # Comments: 678"
+     "title": "Opus 5.6 can't write a tokenizer",
+     "published": "2026-12-21T23:34:20+00:00",
+     "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1032 # Comments: 329"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-     "published": "2026-12-20T23:18:37+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 204 # Comments: 99"
+     "title": "Don't cancel your subscriptions, open-source your traces",
+     "published": "2026-12-21T20:45:25+00:00",
+     "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 716 # Comments: 151"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Unexpected goal drift during use of an internal model",
-     "published": "2026-12-20T23:00:07+00:00",
-     "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 315 # Comments: 306"
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "published": "2026-12-21T19:52:37+00:00",
+     "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 506 # Comments: 60"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "I got a live feed of everyone's Gemini chat titles",
-     "published": "2026-12-20T19:52:05+00:00",
-     "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 777 # Comments: 190"
+     "title": "Opus 5.6 and Sonnet 5.6",
+     "published": "2026-12-21T19:36:02+00:00",
+     "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1032 # Comments: 1191"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "A 17 year old macOS bug",
-     "published": "2026-12-20T18:11:16+00:00",
-     "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 218 # Comments: 26"
+     "title": "Google Antigravity on Android and iOS",
+     "published": "2026-12-21T17:48:14+00:00",
+     "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 397 # Comments: 140"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-     "published": "2026-12-20T17:54:24+00:00",
-     "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 154 # Comments: 22"
+     "title": "Pi Roam",
+     "published": "2026-12-21T17:05:56+00:00",
+     "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 726 # Comments: 210"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "It's already too late",
-     "published": "2026-12-20T16:41:00+00:00",
-     "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 803 # Comments: 734"
+     "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+     "published": "2026-12-21T15:50:02+00:00",
+     "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 284 # Comments: 87"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Ask HN: What are your predictions for 2027?",
-     "published": "2026-12-20T15:06:01+00:00",
-     "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020"
+     "title": "Darktable 5.8",
+     "published": "2026-12-21T14:25:54+00:00",
+     "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 278 # Comments: 69"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Block Anthropic traffic from your websites",
-     "published": "2026-12-20T12:37:23+00:00",
-     "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1558 # Comments: 627"
+     "title": "OpenAI Voyager",
+     "published": "2026-12-21T13:58:01+00:00",
+     "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 562 # Comments: 399"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "40C3 – Schedule Calendar",
-     "published": "2026-12-20T10:20:00+00:00",
-     "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 262 # Comments: 53"
+     "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+     "published": "2026-12-21T13:56:21+00:00",
+     "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 342 # Comments: 161"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+     "published": "2026-12-21T12:54:46+00:00",
+     "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 333 # Comments: 130"
     }
    ]
   },
@@ -218,39 +296,51 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ieee_spectrum#0",
+     "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+     "published": "2026-12-21T19:00:02+00:00",
+     "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them. To address the challenge, IEEE held its first virtual Gl"
+    },
+    {
+     "ref": "ieee_spectrum#1",
+     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+     "published": "2026-12-21T15:00:02+00:00",
+     "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the glob"
+    },
+    {
+     "ref": "ieee_spectrum#2",
+     "title": "Companies Race to Make Their Cochlear Implants Invisible",
+     "published": "2026-12-21T14:00:01+00:00",
+     "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electr"
+    },
+    {
+     "ref": "ieee_spectrum#3",
      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
      "published": "2026-12-19T14:00:01+00:00",
      "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other"
     },
     {
-     "ref": "ieee_spectrum#1",
+     "ref": "ieee_spectrum#4",
      "title": "Powering Progress With Renewable Energy",
      "published": "2026-12-18T19:00:01+00:00",
      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma mat"
     },
     {
-     "ref": "ieee_spectrum#2",
+     "ref": "ieee_spectrum#5",
      "title": "Why Tonga Is Betting on Underwater Volcano Power",
      "published": "2026-12-18T14:00:01+00:00",
      "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a su"
     },
     {
-     "ref": "ieee_spectrum#3",
+     "ref": "ieee_spectrum#6",
      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
      "published": "2026-12-16T19:00:01+00:00",
      "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year. It sought hands-on, accessible, interactive learning resources des"
     },
     {
-     "ref": "ieee_spectrum#4",
+     "ref": "ieee_spectrum#7",
      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
      "published": "2026-12-15T09:00:02+00:00",
      "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied inte"
-    },
-    {
-     "ref": "ieee_spectrum#5",
-     "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
-     "published": "2026-12-14T19:00:01+00:00",
-     "summary": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities , with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity students and educators. What began as a website featuring 22 lesson plans has grown into a global ecosystem of educational resources, volunteer programs, student experiences, and professional developme"
     }
    ]
   },
@@ -260,9 +350,21 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
-     "title": "The Download: Changing Hollywood’s longevity narrative",
-     "published": "2026-12-18T13:10:00+00:00",
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…"
+     "title": "Why biologists sense an AI reckoning ahead",
+     "published": "2026-12-21T19:26:41+00:00",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…"
+    },
+    {
+     "ref": "mit_tech_review#1",
+     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+     "published": "2026-12-21T13:10:00+00:00",
+     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…"
+    },
+    {
+     "ref": "mit_tech_review#2",
+     "title": "The six worst technologies of 2026",
+     "published": "2026-12-21T10:00:00+00:00",
+     "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…"
     }
    ]
   },
@@ -272,51 +374,39 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "Quoting Artificial Analysis",
+     "published": "2026-12-21T23:59:32+00:00",
+     "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher"
+    },
+    {
+     "ref": "simon_willison#1",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "published": "2026-12-21T23:47:39+00:00",
+     "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent anno"
+    },
+    {
+     "ref": "simon_willison#2",
+     "title": "Datasette Files (Datasette Advent Day 21)",
+     "published": "2026-12-21T20:27:51+00:00",
+     "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your b"
+    },
+    {
+     "ref": "simon_willison#3",
      "title": "The Web Component (Datasette Advent Day 20)",
      "published": "2026-12-20T22:50:17+00:00",
      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reus"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#4",
      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
      "published": "2026-12-19T23:56:01+00:00",
      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube "
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#5",
      "title": "Quoting Maciej Cegłowski",
      "published": "2026-12-19T21:53:24+00:00",
      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh"
-    },
-    {
-     "ref": "simon_willison#3",
-     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-     "published": "2026-12-18T21:31:00+00:00",
-     "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. Y"
-    },
-    {
-     "ref": "simon_willison#4",
-     "title": "datasette-import-from-url 0.1a1",
-     "published": "2026-12-18T19:58:31+00:00",
-     "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
-    },
-    {
-     "ref": "simon_willison#5",
-     "title": "datasette-open-data-search 0.1a0",
-     "published": "2026-12-18T19:54:46+00:00",
-     "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
-    },
-    {
-     "ref": "simon_willison#6",
-     "title": "ijson-pyodide 3.6.0.post1",
-     "published": "2026-12-18T17:30:39+00:00",
-     "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that D"
-    },
-    {
-     "ref": "simon_willison#7",
-     "title": "datasette-unsafe-root-for-all 0.1a0",
-     "published": "2026-12-18T15:33:37+00:00",
-     "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all dat"
     }
    ]
   },
@@ -326,33 +416,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-     "published": "2026-12-21T02:03:04+00:00",
-     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]"
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "published": "2026-12-21T23:05:26+00:00",
+     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]"
     },
     {
      "ref": "the_verge#1",
-     "title": "The Verge’s 2026 holiday gift guide",
-     "published": "2026-12-20T18:00:00+00:00",
-     "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]"
+     "title": "Congress approves warrantless surveillance — but swears change is coming",
+     "published": "2026-12-21T22:37:01+00:00",
+     "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]"
     },
     {
      "ref": "the_verge#2",
-     "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-     "published": "2026-12-20T14:00:00+00:00",
-     "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]"
+     "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+     "published": "2026-12-21T21:42:20+00:00",
+     "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]"
     },
     {
      "ref": "the_verge#3",
-     "title": "The US is supercharging car dependency",
-     "published": "2026-12-20T13:00:00+00:00",
-     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]"
+     "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+     "published": "2026-12-21T20:50:41+00:00",
+     "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including […]"
     },
     {
      "ref": "the_verge#4",
-     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-     "published": "2026-12-20T11:59:15+00:00",
-     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]"
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "published": "2026-12-21T19:00:00+00:00",
+     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]"
+    },
+    {
+     "ref": "the_verge#5",
+     "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+     "published": "2026-12-21T17:57:29+00:00",
+     "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when […]"
+    },
+    {
+     "ref": "the_verge#6",
+     "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+     "published": "2026-12-21T17:22:16+00:00",
+     "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]"
+    },
+    {
+     "ref": "the_verge#7",
+     "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+     "published": "2026-12-21T15:45:26+00:00",
+     "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates […]"
+    },
+    {
+     "ref": "the_verge#8",
+     "title": "The AirPods Max 2 are still down to their lowest price",
+     "published": "2026-12-21T15:42:24+00:00",
+     "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]"
+    },
+    {
+     "ref": "the_verge#9",
+     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+     "published": "2026-12-21T15:00:00+00:00",
+     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]"
     }
    ]
   }
