@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-23",
+  "questions": [
+    {
+      "id": "q-arsenal-lead",
+      "section": "sports",
+      "story_id": "arsenal-premier-league-lead",
+      "answer_index": 3,
+      "en": {
+        "question": "How far clear of second place is Arsenal at the top of the Premier League table?",
+        "options": [
+          "Ten points",
+          "They're tied on points with second place",
+          "Two points",
+          "Six points"
+        ],
+        "explanation": "Arsenal have 37 points from 16 games, six clear of second-placed Manchester City."
+      },
+      "he": {
+        "question": "בכמה נקודות ארסנל מובילה על המקום השני בטבלת הפרמייר ליג?",
+        "options": [
+          "עשר נקודות",
+          "היא מאוחדת בנקודות עם המקום השני",
+          "שתי נקודות",
+          "שש נקודות"
+        ],
+        "explanation": "לארסנל 37 נקודות מתוך 16 משחקים, שש נקודות יותר ממנצ'סטר סיטי שבמקום השני."
+      }
+    },
+    {
+      "id": "q-ai-frontier",
+      "section": "tech",
+      "story_id": "ai-frontier-race",
+      "answer_index": 2,
+      "en": {
+        "question": "Which company's new model took the #1 spot on the Artificial Analysis Intelligence Index this week?",
+        "options": [
+          "Mistral",
+          "A startup called Fable",
+          "Anthropic",
+          "Google"
+        ],
+        "explanation": "Anthropic's new Claude Opus 5.6 took the top spot, edging out the previous leader, Fable 5.2."
+      },
+      "he": {
+        "question": "איזו חברה תפסה את המקום הראשון במדד Artificial Analysis Intelligence Index השבוע, עם מודל חדש?",
+        "options": [
+          "מיסטרל",
+          "סטארטאפ בשם Fable",
+          "אנתרופיק",
+          "גוגל"
+        ],
+        "explanation": "המודל Claude Opus 5.6 של אנתרופיק תפס את המקום הראשון, ועקף את המנהיג הקודם, Fable 5.2."
+      }
+    },
+    {
+      "id": "q-nvidia-downgrade",
+      "section": "business",
+      "story_id": "nvidia-chip-curbs-credit-downgrade",
+      "answer_index": 1,
+      "en": {
+        "question": "Why did S&P downgrade Nvidia's credit rating this week?",
+        "options": [
+          "A cybersecurity breach at the company",
+          "Weaknesses in senior-management oversight",
+          "The new export controls on chips to China",
+          "A drop in quarterly chip sales"
+        ],
+        "explanation": "S&P cited weaknesses in senior-management oversight and a failure to escalate internal concerns - a governance issue separate from that same week's export-control news."
+      },
+      "he": {
+        "question": "מדוע S&P הורידה השבוע את דירוג האשראי של אנבידיה?",
+        "options": [
+          "פריצת סייבר לחברה",
+          "חולשות בפיקוח ההנהלה הבכירה",
+          "הגבלות היצוא החדשות על שבבים לסין",
+          "ירידה במכירות השבבים הרבעוניות"
+        ],
+        "explanation": "S&P ציינה חולשות בפיקוח ההנהלה הבכירה וכישלון בהעלאת חששות פנימיים לדיון - סוגיית ממשל תאגידי נפרדת מהגבלות היצוא שפורסמו באותו שבוע."
+      }
+    }
+  ]
+}

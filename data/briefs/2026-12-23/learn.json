@@ -1,0 +1,127 @@
+{
+  "section": "learn",
+  "date": "2026-12-23",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-23T03:52:53+00:00",
+  "stories": [
+    {
+      "id": "word-sandbagging",
+      "kind": "word",
+      "en": {
+        "headline": "Sandbagging (הערכה נמוכה בכוונה)",
+        "scroll": "Sandbagging means intentionally lowballing a forecast or estimate so it's easy to beat later and look good.",
+        "coffee": "Sandbagging is when someone deliberately underestimates a number — a sales target, a project timeline, a quarterly guidance figure — so that the actual result comes in ahead of expectations. It's a classic move in corporate forecasting and negotiation: setting the bar low protects you if things go wrong and makes you look like an overachiever if they don't.\n\nExample: \"The sales team is sandbagging their Q1 targets again; they'll blow past them in March and take the credit.\"",
+        "deep": "Sandbagging shows up most often in sales forecasting, corporate guidance, and salary negotiations. A sales rep sandbags a quota by predicting modest numbers despite a full pipeline, so missing is unlikely and beating it looks heroic. A company might sandbag earnings guidance, telling investors to expect flat growth while privately expecting more, so that the earnings beat moves the stock. Managers sometimes accuse teams of sandbagging project estimates, padding a two-week task into a one-month quote to create slack.\n\nThe common confusion is mixing it up with simple caution or conservative planning, which is honest risk management. Sandbagging is specifically strategic and often deceptive: the forecaster knows the real number and hides it. Another mix-up is with \"underpromise and overdeliver,\" a related but more acceptable version of the same instinct, framed as good customer service rather than manipulation.\n\nMore examples: \"Analysts suspect the CFO is sandbagging next quarter's guidance after two beats in a row.\" \"Don't sandbag your estimate just to look good at review time.\"\n\nIn Hebrew: הערכה נמוכה בכוונה."
+      },
+      "he": {
+        "headline": "הערכה נמוכה בכוונה (Sandbagging)",
+        "scroll": "המונח מתאר הצגת תחזית או הערכה נמוכה בכוונה, כדי שיהיה קל לעבור אותה מאוחר יותר ולהיראות טוב.",
+        "coffee": "Sandbagging הוא מצב שבו מישהו מעריך בכוונה למטה מספר כלשהו - יעד מכירות, לוח זמנים לפרויקט, תחזית רבעונית - כדי שהתוצאה בפועל תצא טובה מהצפוי. זהו מהלך קלאסי בתחזיות תאגידיות ובמשא ומתן: הצבת רף נמוך מגנה עליך אם דברים משתבשים, וגורמת לך להיראות כמי שחרג מהציפיות אם הם לא.\n\nדוגמה באנגלית: \"The sales team is sandbagging their Q1 targets again; they'll blow past them in March and take the credit.\"",
+        "deep": "Sandbagging מופיע לרוב בתחזיות מכירות, בהנחיות תוצאות כספיות (guidance) ובמשא ומתן על שכר. נציג מכירות עושה sandbagging ליעד שלו כשהוא חוזה מספרים צנועים למרות צינור עסקאות (pipeline) מלא, כך שהסיכוי לפספס נמוך וההישג נראה מרשים. חברה עשויה לעשות את אותו הדבר עם תחזית לרבעון הבא - לספר למשקיעים לצפות לצמיחה שטוחה בזמן שבפועל מצפים ליותר, כך שחריגה חיובית תזיז את המניה. לפעמים מנהלי צוותים מאשימים עובדים ב-sandbagging של הערכות זמן לפרויקט - ניפוח משימה של שבועיים להערכה של חודש כדי ליצור מרווח ביטחון.\n\nהבלבול הנפוץ הוא בין sandbagging לבין תכנון זהיר וכן, שהוא ניהול סיכונים לגיטימי. sandbagging הוא אסטרטגי ולעיתים מטעה במכוון: מי שמעריך יודע את המספר האמיתי ומסתיר אותו. בלבול נוסף הוא עם הביטוי \"underpromise and overdeliver\" - גרסה דומה אך מקובלת יותר של אותו אינסטינקט, המוצגת כשירות לקוחות טוב ולא כמניפולציה.\n\nדוגמאות נוספות: \"Analysts suspect the CFO is sandbagging next quarter's guidance after two beats in a row.\" \"Don't sandbag your estimate just to look good at review time.\"\n\nבאנגלית: Sandbagging."
+      },
+      "tags": [
+        "business",
+        "forecasting",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-death-by-a-thousand-cuts",
+      "kind": "word",
+      "en": {
+        "headline": "Death by a thousand cuts (מוות מאלף חתכים)",
+        "scroll": "A business or strategy failing not from one big blow, but from many small problems accumulating over time.",
+        "coffee": "Death by a thousand cuts describes a company, product, or deal that doesn't collapse from a single disaster but is slowly worn down by many minor issues: a feature delay here, a lost customer there, a regulatory fine, a key hire leaving. No single cut is fatal, but together they bleed the business dry.\n\nExample: \"It wasn't one bad decision that killed the startup, it was death by a thousand cuts: missed deadlines, churn, and a slow leak of talent.\"",
+        "deep": "The phrase is useful whenever a decline has no single clear cause, which makes it easy to miss until it's far along: each individual cut looks survivable, so nobody sounds the alarm. It's commonly used for product quality, company culture, or market position: a retailer losing share not to one competitor but to a dozen small disruptors nibbling at different categories; a codebase degrading not from one bad decision but from years of small shortcuts, or technical debt, each reasonable on its own.\n\nThe main confusion is with a single root cause dressed up as many symptoms. If one underlying problem — say, a toxic manager — is producing all the small issues, that's not really death by a thousand cuts, it's one wound with many symptoms. The phrase fits best when the causes are genuinely independent and additive.\n\nMore examples: \"Regulatory death by a thousand cuts is pushing smaller banks to merge.\" \"The app didn't crash, it just lost users to death by a thousand cuts: slow updates, bugs, and better competitors.\"\n\nIn Hebrew: מוות מאלף חתכים."
+      },
+      "he": {
+        "headline": "מוות מאלף חתכים (Death by a thousand cuts)",
+        "scroll": "ביטוי לעסק או אסטרטגיה שקורסים לא ממכה אחת גדולה, אלא מהצטברות של הרבה בעיות קטנות לאורך זמן.",
+        "coffee": "מוות מאלף חתכים מתאר חברה, מוצר או עסקה שלא קורסים מאסון בודד, אלא נשחקים לאט מהמון בעיות קטנות: עיכוב בפיצ'ר כאן, לקוח שאבד שם, קנס רגולטורי, עובד מפתח שעוזב. אף חתך בודד אינו קטלני, אבל יחד הם מרוקנים את העסק.\n\nדוגמה באנגלית: \"It wasn't one bad decision that killed the startup, it was death by a thousand cuts: missed deadlines, churn, and a slow leak of talent.\"",
+        "deep": "הביטוי שימושי כשלירידה אין סיבה ברורה אחת, מה שהופך אותו לקל לפספוס עד שהנזק כבר נרחב: כל חתך בנפרד נראה הישרדותי, ולכן אף אחד לא מצלצל בפעמון האזעקה. הוא נפוץ לתיאור ירידה באיכות מוצר, בתרבות ארגונית או במעמד שוק: קמעונאי שמאבד נתח שוק לא למתחרה אחד אלא לתריסר שחקנים קטנים שנוגסים בקטגוריות שונות; קוד תוכנה שמתדרדר לא מהחלטה גרועה אחת אלא משנים של קיצורי דרך, או חוב טכני (technical debt), שכל אחד מהם נראה סביר בפני עצמו.\n\nהבלבול המרכזי הוא עם סיבת-שורש בודדת המחופשת לתסמינים רבים: אם בעיה אחת בבסיס - למשל מנהל רעיל - מייצרת את כל הבעיות הקטנות, זה לא באמת מוות מאלף חתכים אלא פצע אחד עם תסמינים רבים. הביטוי מתאים ביותר כשהסיבות עצמאיות באמת ומצטברות.\n\nדוגמאות נוספות: \"Regulatory death by a thousand cuts is pushing smaller banks to merge.\" \"The app didn't crash, it just lost users to death by a thousand cuts: slow updates, bugs, and better competitors.\"\n\nבאנגלית: Death by a thousand cuts."
+      },
+      "tags": [
+        "business",
+        "strategy",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-low-hanging-fruit",
+      "kind": "word",
+      "en": {
+        "headline": "Low-hanging fruit (הפרי הנמוך)",
+        "scroll": "The easiest, quickest wins to go after first, before tackling harder, more valuable problems.",
+        "coffee": "Low-hanging fruit refers to the tasks, customers, or improvements that require the least effort for a decent return — the obvious opportunities sitting right in front of you. Teams often tackle these first to build momentum or show quick results before taking on bigger, harder projects.\n\nExample: \"Before redesigning the whole checkout flow, let's grab the low-hanging fruit: fixing the broken coupon code and the slow loading image.\"",
+        "deep": "Low-hanging fruit is most useful when prioritizing a backlog: it separates quick, high-leverage fixes from the deep, slow-moving work that takes real investment. Startups chase low-hanging fruit customers, the easiest segment to sell to, before expanding into harder markets. Product teams fix low-hanging fruit bugs, the obvious, cheap-to-patch ones, before attempting a full rewrite.\n\nThe common confusion: low-hanging fruit isn't the same as the most important fruit. A team can spend months perfecting a minor feature because it's easy, low-hanging fruit, while ignoring a harder but far more valuable problem. Used carelessly, \"let's just grab the low-hanging fruit\" becomes an excuse to avoid the hard, necessary work.\n\nMore examples: \"The audit found so much low-hanging fruit in cost-cutting that it paid for itself in month one.\" \"We've picked all the low-hanging fruit in this market; growth from here requires real investment.\"\n\nIn Hebrew: הפרי הנמוך."
+      },
+      "he": {
+        "headline": "הפרי הנמוך (Low-hanging fruit)",
+        "scroll": "המשימות, הלקוחות או השיפורים הקלים והמהירים ביותר להשגה, שכדאי לטפל בהם לפני בעיות קשות ויקרות יותר.",
+        "coffee": "הפרי הנמוך הוא הכינוי למשימות, ללקוחות או לשיפורים שדורשים הכי פחות מאמץ תמורת תועלת סבירה - ההזדמנויות הברורות שנמצאות ממש מול העיניים. צוותים נוטים לטפל בהן קודם כדי לבנות תאוצה או להראות תוצאות מהירות לפני שהם ניגשים לפרויקטים גדולים וקשים יותר.\n\nדוגמה באנגלית: \"Before redesigning the whole checkout flow, let's grab the low-hanging fruit: fixing the broken coupon code and the slow loading image.\"",
+        "deep": "הפרי הנמוך שימושי בעיקר כשממיינים רשימת משימות (backlog): הוא מפריד בין תיקונים מהירים בעלי תועלת גבוהה לבין עבודה עמוקה ואיטית שדורשת השקעה אמיתית. סטארטאפים רודפים אחרי לקוחות שהם פרי נמוך - הפלח הקל ביותר למכור לו - לפני שהם מתרחבים לשווקים קשים יותר. צוותי מוצר מתקנים קודם באגים שהם פרי נמוך, כאלה שזולים וקלים לתיקון, לפני שהם מנסים שכתוב מלא.\n\nהבלבול הנפוץ: פרי נמוך הוא לא בהכרח הפרי הכי חשוב. צוות יכול לבזבז חודשים על שכלול פיצ'ר שולי רק כי הוא קל - פרי נמוך - ובינתיים להתעלם מבעיה קשה יותר אך הרבה יותר משמעותית. בשימוש רשלני, \"בואו פשוט ניקח את הפרי הנמוך\" הופך לתירוץ להימנע מהעבודה הקשה וההכרחית.\n\nדוגמאות נוספות: \"The audit found so much low-hanging fruit in cost-cutting that it paid for itself in month one.\" \"We've picked all the low-hanging fruit in this market; growth from here requires real investment.\"\n\nבאנגלית: Low-hanging fruit."
+      },
+      "tags": [
+        "business",
+        "productivity",
+        "vocabulary"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why winners take most",
+        "scroll": "Network effects make a product more valuable as more people use it, which is why winners in social media, marketplaces and messaging apps tend to dominate.",
+        "coffee": "Network effects occur when a product or platform becomes more valuable to each user as more people join it. A phone network with one subscriber is useless; with a billion, it's indispensable, because value comes from who else is connected, not just the product itself. The same logic drives WhatsApp, Instagram, Uber, and eBay: each new user makes the platform more useful for everyone already on it, creating a self-reinforcing loop — more users, more value, more users.\n\nThis is why so many tech markets tip toward one or two winners: once a network pulls ahead, switching away becomes costly for users because of switching costs, since leaving means losing access to the people or liquidity already there. Investors prize strong network effects because they create a durable competitive advantage, or economic moat, that's hard for competitors to copy with a better product alone; they also need to copy the network.\n\nWhat to watch: not all growth is a true network effect. If value comes from the company improving the product itself rather than from more users joining, that's just a better product, not a network effect.",
+        "deep": "## What a network effect is\n\nA network effect exists when each additional user of a product makes it more valuable to every other user, not just to the company. The classic illustration is the telephone: one phone is worthless, two create one possible connection, but a network of a million phones creates hundreds of billions of possible connections. Value scales with the number of possible connections, often described loosely by Metcalfe's Law, which holds that a network's value grows roughly with the square of its number of users.\n\n## The mechanism\n\nNetwork effects come in direct and indirect flavors. A direct network effect is what messaging apps like WhatsApp have: you join because your friends are already there, and your joining makes it more attractive for the next friend to join too. An indirect network effect is what marketplaces like eBay or ride-hailing apps like Uber have: more riders attract more drivers, and more drivers make the service faster and cheaper for riders — two different user groups reinforcing each other rather than the same group reinforcing itself.\n\n## A worked example\n\nPicture a new food delivery app launching in a city with 10 restaurants and 100 customers. Each customer sees only 10 choices, not very useful, so few sign up, and restaurants see barely any demand, so few join. The app is stuck. If, instead, the company subsidizes delivery fees to get to 200 restaurants fast (a loss leader strategy), customers suddenly find a real selection, more customers join, which then attracts more restaurants chasing that demand, and the flywheel effect takes hold. The same app, with the same code, becomes genuinely more valuable purely because more people are using it.\n\n## Why it matters for strategy and investing\n\nA business with strong network effects is hard to dislodge even by a technically superior competitor, because a rival has to convince an entire ecosystem — users and suppliers, drivers and riders, buyers and sellers — to move at once. That's a much higher bar than just building a better app. This is part of why some platforms can tolerate a worse user experience for years without losing share: the network itself, not the product polish, is the moat.\n\n## What to watch next\n\nThe flip side is that network effects can reverse: if enough users leave, the platform becomes less valuable for those who remain, accelerating more departures. Watch for signs of a network weakening, such as falling engagement among existing power users, before the broader numbers show it, since by the time growth stalls, the reversal may already be underway."
+      },
+      "he": {
+        "headline": "אפקט הרשת (Network effects): למה המנצח לוקח הכל",
+        "scroll": "אפקט הרשת הופך מוצר ליותר שימושי ככל שיותר אנשים משתמשים בו, ולכן בשווקי רשתות חברתיות, מרקטפלייסים ואפליקציות מסרים נוטים לנצח שחקן אחד או שניים.",
+        "coffee": "אפקט הרשת (network effects) מתרחש כשמוצר או פלטפורמה הופכים ליותר בעלי ערך עבור כל משתמש ככל שיותר אנשים מצטרפים אליהם. רשת טלפונים עם מנוי אחד חסרת תועלת; עם מיליארד מנויים, היא הכרחית, כי הערך נובע ממי שמחובר, לא רק מהמוצר עצמו. אותה לוגיקה מניעה את WhatsApp, אינסטגרם, אובר ואיביי: כל משתמש חדש הופך את הפלטפורמה ליותר שימושית לכל מי שכבר נמצא בה, מה שיוצר לולאה מחזקת את עצמה - יותר משתמשים, יותר ערך, יותר משתמשים.\n\nזו הסיבה שכל כך הרבה שווקי טכנולוגיה נוטים להתכנס לזוכה אחד או שניים: ברגע שרשת מושכת קדימה, המעבר ממנה הופך ליקר למשתמשים בגלל עלויות מעבר (switching costs), כי עזיבה פירושה אובדן גישה לאנשים או לנזילות שכבר קיימים שם. משקיעים מעריכים אפקטי רשת חזקים כי הם יוצרים יתרון תחרותי בר-קיימא, או חפיר כלכלי (economic moat), שקשה למתחרים להעתיק רק באמצעות מוצר טוב יותר; הם צריכים להעתיק גם את הרשת.\n\nמה לעקוב אחריו: לא כל צמיחה היא אפקט רשת אמיתי - אם הערך נובע מכך שהחברה משפרת את המוצר עצמו ולא מהצטרפות משתמשים נוספים, זהו פשוט מוצר טוב יותר, לא אפקט רשת.",
+        "deep": "## מהו אפקט רשת\n\nאפקט רשת קיים כאשר כל משתמש נוסף במוצר הופך אותו ליותר בעל ערך עבור כל משתמש אחר, לא רק עבור החברה. הדוגמה הקלאסית היא הטלפון: טלפון בודד חסר ערך, שני טלפונים יוצרים חיבור אפשרי אחד, אבל רשת של מיליון טלפונים יוצרת מאות מיליארדי חיבורים אפשריים. הערך גדל עם מספר החיבורים האפשריים, מה שמתואר באופן גס בחוק מטקאלף (Metcalfe's Law), לפיו ערך הרשת גדל בקירוב ביחס לריבוע מספר המשתמשים בה.\n\n## המנגנון\n\nאפקטי רשת מגיעים בשתי צורות: ישירה ועקיפה. אפקט רשת ישיר הוא מה שיש לאפליקציות מסרים כמו וואטסאפ - מצטרפים כי החברים כבר שם, וההצטרפות שלך הופכת את זה ליותר אטרקטיבי עבור החבר הבא. אפקט רשת עקיף הוא מה שיש למרקטפלייסים כמו איביי או לאפליקציות הסעה כמו אובר: יותר נוסעים מושכים יותר נהגים, ויותר נהגים הופכים את השירות למהיר וזול יותר עבור הנוסעים - שתי קבוצות משתמשים שונות שמחזקות זו את זו, במקום אותה קבוצה שמחזקת את עצמה.\n\n## דוגמה מספרית\n\nדמיינו אפליקציית משלוחי מזון חדשה שמשיקה בעיר עם 10 מסעדות ו-100 לקוחות. כל לקוח רואה רק 10 אפשרויות, לא מספיק כדי להיות שימושי, אז מעטים נרשמים, והמסעדות רואות ביקוש זניח, אז מעטות מצטרפות. האפליקציה תקועה. אם, במקום זאת, החברה מסבסדת דמי משלוח כדי להגיע מהר ל-200 מסעדות (אסטרטגיית מוצר מושך הפסד, loss leader), פתאום לקוחות מוצאים מבחר אמיתי, יותר לקוחות מצטרפים, מה שמושך יותר מסעדות שרודפות אחרי הביקוש הזה, ואפקט הגלגל התנופה (flywheel effect) תופס. אותה אפליקציה, עם אותו קוד, הופכת ליותר בעלת ערך רק בגלל שיותר אנשים משתמשים בה.\n\n## למה זה חשוב לאסטרטגיה ולהשקעות\n\nעסק עם אפקטי רשת חזקים קשה להזיז ממקומו גם על ידי מתחרה טכנולוגית עדיפה, כי המתחרה צריך לשכנע מערכת שלמה - משתמשים וספקים, נהגים ונוסעים, קונים ומוכרים - לעבור בבת אחת. זה רף גבוה בהרבה מסתם לבנות אפליקציה טובה יותר. זו חלק מהסיבה שפלטפורמות מסוימות יכולות לסבול חוויית משתמש גרועה יותר במשך שנים בלי לאבד נתח שוק: הרשת עצמה, לא ליטוש המוצר, היא החפיר.\n\n## מה לעקוב אחריו הלאה\n\nהצד השני הוא שאפקטי רשת יכולים להתהפך: אם מספיק משתמשים עוזבים, הפלטפורמה הופכת לפחות בעלת ערך עבור מי שנשאר, מה שמאיץ עוד עזיבות. כדאי לעקוב אחר סימני היחלשות ברשת, כמו ירידה במעורבות בקרב המשתמשים המובילים, עוד לפני שהמספרים הכוללים מראים את זה, כי עד שהצמיחה נעצרת, ההיפוך עשוי להיות כבר בעיצומו."
+      },
+      "tags": [
+        "network-effects",
+        "economics",
+        "tech",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-kidney-transplant",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1954: Surgeons in Boston perform the first successful kidney transplant",
+        "scroll": "In 1954, surgeons in Boston performed the world's first successful kidney transplant, a breakthrough that launched the entire field of organ transplantation.",
+        "coffee": "On 23 December 1954, Dr. Joseph E. Murray, Dr. J. Hartwell Harrison and their team at Peter Bent Brigham Hospital in Boston performed the first successful kidney transplant, moving an organ from one living person into another and having it actually survive and function. The operation worked where earlier attempts around the world had failed because the donor and recipient were identical twins, Richard and Ronald Herrick, so the recipient's immune system did not recognize the new kidney as foreign and reject it.\n\nAt the time, transplant surgery was held back less by surgical technique than by immunology: the body's immune system attacks transplanted tissue the same way it attacks an infection. The identical-twin case sidestepped that problem entirely, proving a transplanted organ could work long-term and giving the field a concrete reason to chase the next challenge: suppressing rejection in non-identical donors and recipients.\n\nMurray was later awarded the 1990 Nobel Prize in Physiology or Medicine for his work on organ and cell transplantation. The operation is now considered the founding moment of modern transplant medicine, a field that today saves tens of thousands of lives a year through kidney, liver, heart and other organ transplants.",
+        "deep": "## The operation\n\nOn 23 December 1954, a surgical team led by Dr. Joseph E. Murray and Dr. J. Hartwell Harrison at Peter Bent Brigham Hospital in Boston transplanted a kidney from Ronald Herrick into his identical twin brother Richard, who was dying of kidney disease. Richard recovered and lived another eight years with the transplanted kidney, an outcome unthinkable just a few years earlier.\n\n## Why earlier attempts had failed\n\nSurgeons had been technically capable of connecting blood vessels and transplanting a kidney for years before 1954; the surgery itself was not the obstacle. The obstacle was the immune system: a transplanted organ from a genetically different donor triggers rejection, the recipient's immune cells attack it as foreign tissue, much as they would a virus. Every prior transplant attempt had eventually failed this way. Murray's team solved the problem, for one specific case, by choosing a donor and recipient who were genetically identical, monozygotic twins, so there was no foreign tissue to reject.\n\n## Why it mattered\n\nThe Herrick twins' case proved, for the first time, that a transplanted organ could function normally in a human body indefinitely. That single data point reframed the entire problem: the barrier to transplantation was now clearly identified as immunological rather than surgical, which told researchers exactly where to focus. Within a decade, the development of immunosuppressive drugs extended transplantation to non-identical donors, and the field expanded to livers, hearts, lungs and more.\n\n## The legacy\n\nJoseph Murray shared the 1990 Nobel Prize in Physiology or Medicine for this work. Today, kidney transplants are routine, with hundreds of thousands performed worldwide, and the Herrick twins' operation is remembered as the moment organ transplantation went from theoretical to real."
+      },
+      "he": {
+        "headline": "1954: מנתחים בבוסטון מבצעים את השתלת הכליה המוצלחת הראשונה",
+        "scroll": "ב-1954 ביצעו מנתחים בבוסטון את השתלת הכליה המוצלחת הראשונה בעולם, פריצת דרך שהניעה את כל תחום השתלות האיברים.",
+        "coffee": "ב-23 בדצמבר 1954 ביצעו ד\"ר ג'וזף א. מאריי (Joseph E. Murray), ד\"ר ג'יי הארטוול הריסון (J. Hartwell Harrison) וצוותם בבית החולים פיטר בנט בריגהאם בבוסטון את השתלת הכליה המוצלחת הראשונה - העברת איבר מאדם חי אחד לאדם חי אחר, כך שהאיבר אכן שרד ותפקד. הניתוח הצליח במקום שניסיונות קודמים ברחבי העולם נכשלו, מכיוון שהתורם והמקבל היו תאומים זהים, ריצ'רד ורונלד הריק, כך שמערכת החיסון של המקבל לא זיהתה את הכליה החדשה כגוף זר ולא דחתה אותה.\n\nבאותה תקופה, ניתוחי השתלות לא היו מוגבלים כל כך בגלל הטכניקה הכירורגית אלא בגלל האימונולוגיה: מערכת החיסון תוקפת רקמה מושתלת באותו אופן שהיא תוקפת זיהום. המקרה של התאומים הזהים עקף את הבעיה הזו לחלוטין, והוכיח שאיבר מושתל יכול לתפקד לטווח ארוך, מה שנתן לתחום סיבה קונקרטית לרדוף אחרי האתגר הבא - דיכוי הדחייה אצל תורמים ומקבלים שאינם זהים גנטית.\n\nמאריי זכה מאוחר יותר בפרס נובל לרפואה לשנת 1990 על עבודתו בתחום השתלות איברים ותאים. הניתוח נחשב כיום לרגע המכונן של רפואת ההשתלות המודרנית - תחום שמציל כיום עשרות אלפי חיים בשנה באמצעות השתלות כליה, כבד, לב ואיברים נוספים.",
+        "deep": "## הניתוח\n\nב-23 בדצמבר 1954, צוות כירורגי בראשות ד\"ר ג'וזף א. מאריי וד\"ר ג'יי הארטוול הריסון בבית החולים פיטר בנט בריגהאם בבוסטון השתיל כליה מרונלד הריק לאחיו התאום הזהה ריצ'רד, שהיה גוסס ממחלת כליות. ריצ'רד התאושש וחי שמונה שנים נוספות עם הכליה המושתלת - תוצאה שהייתה בלתי נתפסת רק כמה שנים קודם לכן.\n\n## למה ניסיונות קודמים נכשלו\n\nמנתחים היו מסוגלים מבחינה טכנית לחבר כלי דם ולהשתיל כליה כבר שנים לפני 1954; הניתוח עצמו לא היה המכשול. המכשול היה מערכת החיסון: איבר מושתל מתורם שונה גנטית מעורר דחייה - תאי החיסון של המקבל תוקפים אותו כרקמה זרה, בדומה לאופן שבו הם היו תוקפים נגיף. כל ניסיון השתלה קודם נכשל בסופו של דבר בדרך הזו. צוותו של מאריי פתר את הבעיה, במקרה ספציפי אחד, על ידי בחירת תורם ומקבל זהים גנטית לחלוטין - תאומים זהים - כך שלא הייתה רקמה זרה לדחות.\n\n## למה זה היה משמעותי\n\nהמקרה של תאומי הריק הוכיח, בפעם הראשונה, שאיבר מושתל יכול לתפקד כרגיל בגוף אדם ללא הגבלת זמן. נקודת מידע בודדת זו שינתה את המסגרת של כל הבעיה: המכשול להשתלות הוגדר כעת בבירור כאימונולוגי ולא כירורגי, מה שהראה לחוקרים בדיוק לאן להפנות את המאמץ. בתוך עשור, פיתוח תרופות מדכאות חיסון (immunosuppressive drugs) הרחיב את ההשתלות לתורמים שאינם זהים, והתחום התרחב לכבד, לב, ריאות ועוד.\n\n## המורשת\n\nג'וזף מאריי חלק בפרס נובל לפיזיולוגיה או רפואה לשנת 1990 על עבודה זו. כיום, השתלות כליה הן שגרתיות, עם מאות אלפי ניתוחים בשנה ברחבי העולם, וניתוח תאומי הריק נזכר כרגע שבו השתלת איברים עברה מתאוריה למציאות."
+      },
+      "tags": [
+        "medicine",
+        "science",
+        "history"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1954: Drs. Joseph E. Murray, J. Hartwell Harrison and others at the  Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+          "url": "https://en.wikipedia.org/wiki/Joseph_E._Murray"
+        }
+      ]
+    }
+  ]
+}

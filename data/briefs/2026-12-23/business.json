@@ -1,0 +1,111 @@
+{
+  "section": "business",
+  "date": "2026-12-23",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-23T03:52:53+00:00",
+  "stories": [
+    {
+      "id": "nvidia-chip-curbs-credit-downgrade",
+      "kind": "analysis",
+      "en": {
+        "headline": "Congress Tightens AI Chip Export Curbs as S&P Cuts Nvidia's Credit Rating",
+        "scroll": "Congress passed tougher curbs on AI chip exports to China and S&P downgraded Nvidia's debt a notch, sending Nvidia, Marvell and the Nasdaq 100 lower.",
+        "coffee": "Congress approved legislation tightening export controls on AI chips sold to China, and the bill now awaits President Trump's signature. Trump has voiced skepticism, warning the restrictions could harm the US chip industry if they become law. China, Europe and Japan all pushed back against the new curbs, calling them unnecessary.\n\nMarkets reacted immediately. The Nasdaq 100 snapped a four-day rally, Nvidia fell 4% and Marvell lost 7%, and broader Asian stocks slid on the same worry, even as European equities closed higher. The same day, S&P Global Ratings downgraded Nvidia's debt by one notch, citing weaknesses in senior-management oversight - including failures to escalate internal concerns to the right people inside the company.\n\nWhy it matters: Nvidia is now facing two separate kinds of risk at once - a policy risk from export rules that could cut off a major market, and a governance risk flagged by a rating agency that raises its cost of borrowing regardless of how the policy fight ends. What to watch: whether Trump signs the bill, and how Beijing responds.",
+        "deep": "## Background\n\nExport controls are restrictions a government places on selling certain technology abroad, usually for national-security reasons. For several years, advanced AI chips have been the main battleground in this area, because the same processors that train large language models can also be repurposed for military and intelligence applications. Nvidia, as the dominant maker of the chips that power the AI boom, sits at the center of that fight: almost every new US restriction on chip exports to China lands directly on its business, and the stock has become a bellwether for how investors price geopolitical risk in the AI trade.\n\nA credit rating, issued by agencies like S&P Global Ratings, is an independent assessment of how likely a borrower is to repay its debt. A downgrade doesn't just signal pessimism - it typically raises the interest rate a company has to pay when it borrows money, because lenders demand more compensation for perceived risk. Crucially, ratings agencies look beyond revenue and profit: they also assess the quality of a company's internal controls and governance, since weak oversight can eventually produce costly surprises for creditors.\n\n## The story\n\nCongress passed legislation tightening export restrictions on AI chips bound for China, and the bill now sits with President Trump awaiting his signature. Trump has publicly expressed skepticism about the measure, warning it could harm the US chip industry if it becomes law - an unusual split between a Republican Congress and a Republican president on a China-hawk policy. China, Europe and Japan all pushed back against the tightened rules, calling them \"not necessary and not smart,\" a reminder that effective export controls often depend on cooperation from allies who don't want to be squeezed out of Chinese markets themselves.\n\nThe market reaction was immediate and broad. The Nasdaq 100 snapped a four-day rally as the restriction news broke, with Nvidia and other big semiconductor names leading the decline. On Wall Street, Nvidia fell 4% and smaller rival Marvell lost 7%, while Asian stock benchmarks fell on the same concern even as European markets managed to close higher. Oil prices also moved higher the same day, though that appears to be a separate, Middle East-driven story rather than a direct consequence of the chip news.\n\nLayered on top of the export-control headline, S&P Global Ratings downgraded Nvidia's debt by one notch. The agency's reasoning was notable: it pointed to weaknesses in senior-management oversight, including failures to escalate internal concerns to the appropriate people within the company. That is a governance critique, distinct from the trade-policy story - it's about how Nvidia is run internally, not about what Washington or Beijing decide to do.\n\n## Second-order effects\n\nThe two shocks compound each other but work through different channels. The export-control fight is a demand-side risk: it determines how much of the Chinese market Nvidia and its peers can legally serve, and whether Beijing retaliates in ways that squeeze US chip makers' access to Chinese customers or supply chains. Bloomberg's reporting specifically flagged the risk of reprisal from Beijing as a reason investors sold the stock, not just the loss of sales.\n\nThe credit downgrade is a cost-of-capital risk: it doesn't change what Nvidia is allowed to sell, but it makes future borrowing marginally more expensive and signals to bond investors that the company's internal controls deserve scrutiny, independent of the chip-export fight entirely. Marvell's 7% drop - a steeper fall than Nvidia's own 4% - shows how tightly the whole AI-chip supply chain now trades as a single basket: policy news aimed at one company moves the valuations of several others that sell into the same end markets.\n\nThere's also a political dimension worth watching: a Republican Congress passing export curbs that a Republican president is hesitant to sign is a sign that the chip-export debate no longer splits cleanly along party lines. Industry lobbying, concerns about ceding AI leadership, and national-security hawkishness are now pulling policymakers in different directions within the same party.\n\n## What to watch\n\nThe immediate question is whether Trump signs the bill despite his stated reservations, or if it stalls. If signed, watch for Beijing's formal response and whether it takes retaliatory steps against US chip makers or their suppliers. On the corporate side, watch whether other rating agencies follow S&P's lead on Nvidia's governance concerns, and whether the company moves to address the escalation failures S&P cited - a governance fix would be a very different story from a trade-policy resolution, but both now sit on Nvidia's plate at once.\n"
+      },
+      "he": {
+        "headline": "הקונגרס מהדק את הגבלות היצוא של שבבי AI לסין; S&P מורידה את דירוג האשראי של אנבידיה",
+        "scroll": "הקונגרס האמריקאי אישר הגבלות יצוא (export controls) מחמירות על שבבי בינה מלאכותית לסין, ו-S&P הורידה את דירוג האשראי (credit rating) של אנבידיה - מניות השבבים צנחו בעקבות שתי החדשות.",
+        "coffee": "הקונגרס האמריקאי אישר חקיקה שמחמירה את הגבלות היצוא (export controls) על שבבי בינה מלאכותית לסין, והחוק ממתין כעת לחתימתו של הנשיא טראמפ. טראמפ הביע ספקנות לגבי החוק, והזהיר כי ההגבלות עלולות לפגוע בתעשיית השבבים האמריקאית אם ייכנס לתוקף. סין, אירופה ויפן יצאו נגד ההחמרה וכינו אותה \"לא הכרחית ולא חכמה\".\n\nהשווקים הגיבו מיד. מדד הנאסד\"ק 100 שבר רצף עליות של ארבעה ימים, אנבידיה צנחה ב-4% ומארוול איבדה 7%, ומדדים אסייתיים רחבים ירדו על רקע אותו חשש - זאת בעוד הבורסות באירופה דווקא ננעלו בעליות. באותו היום, סוכנות הדירוג S&P Global Ratings הורידה את דירוג האשראי של חוב אנבידיה בדרגה אחת, ובין הסיבות שציינה: חולשות בפיקוח של ההנהלה הבכירה (senior management oversight), לרבות כשלים בהעברת חששות פנימיים לגורמים המתאימים בחברה.\n\nלמה זה חשוב: אנבידיה ניצבת כעת מול שני סוגי סיכון נפרדים בו-זמנית - סיכון מדיניות הנובע מהגבלות היצוא שעלולות לחסום שוק משמעותי, וסיכון ממשל תאגידי (corporate governance) שסימנה סוכנות הדירוג, שמייקר את עלות גיוס החוב שלה בלי קשר לתוצאת המאבק המדיני. מה לעקוב אחריו: האם טראמפ יחתום על החוק, וכיצד תגיב בייג'ינג.",
+        "deep": "## רקע\n\nהגבלות יצוא (export controls) הן מגבלות שמטילה ממשלה על מכירת טכנולוגיה מסוימת לחו\"ל, בדרך כלל מטעמי ביטחון לאומי. בשנים האחרונות שבבי בינה מלאכותית מתקדמים הפכו לזירת החיכוך המרכזית בתחום, מכיוון שאותם מעבדים שמאמנים מודלי שפה גדולים (LLM) יכולים לשמש גם ליישומים צבאיים ומודיעיניים. אנבידיה, כיצרנית הדומיננטית של השבבים שמניעים את גל ה-AI, נמצאת במוקד המאבק הזה: כמעט כל הגבלה אמריקאית חדשה על יצוא שבבים לסין פוגעת ישירות בעסקיה, והמניה הפכה לסוג של ברומטר לאופן שבו המשקיעים מתמחרים סיכון גיאופוליטי במניות ה-AI.\n\nדירוג אשראי (credit rating), שמנפיקות סוכנויות כמו S&P Global Ratings, הוא הערכה בלתי תלויה לסיכוי שלווה יחזיר את חובו. הורדת דירוג אינה רק איתות פסימי - היא בדרך כלל מייקרת את הריבית שחברה נדרשת לשלם כשהיא מגייסת חוב, כי המלווים דורשים פיצוי גבוה יותר על הסיכון הנתפס. חשוב להבין שסוכנויות הדירוג לא מסתכלות רק על הכנסות ורווח: הן בוחנות גם את איכות הבקרות הפנימיות והממשל התאגידי (corporate governance) של החברה, כי פיקוח רופף עלול בסופו של דבר להוליד הפתעות יקרות עבור הנושים.\n\n## הסיפור\n\nהקונגרס אישר חקיקה שמחמירה את הגבלות היצוא על שבבי AI המיועדים לסין, והחוק ממתין כעת לחתימתו של הנשיא טראמפ. טראמפ הביע באופן פומבי ספקנות לגבי הצעד, והזהיר כי הוא עלול לפגוע בתעשיית השבבים האמריקאית אם ייהפך לחוק - פיצול חריג בין קונגרס רפובליקני לנשיא רפובליקני סביב מדיניות נוקשה כלפי סין. סין, אירופה ויפן יצאו כולן נגד ההחמרה וכינו אותה \"לא הכרחית ולא חכמה\", תזכורת לכך שהגבלות יצוא אפקטיביות תלויות לרוב בשיתוף פעולה של בעלות ברית שלא מעוניינות להידחק החוצה מהשוק הסיני בעצמן.\n\nהתגובה בשווקים הייתה מיידית ורחבה. מדד הנאסד\"ק 100 שבר רצף של ארבעה ימי עליות עם היוודע החדשות על ההחמרה, כאשר אנבידיה ויצרניות שבבים גדולות אחרות הובילו את הירידה. בוול סטריט אנבידיה צנחה ב-4% ומתחרה קטנה יותר, מארוול, איבדה 7%, ומדדי המניות באסיה ירדו על רקע אותו חשש - זאת בעוד שבורסות אירופה דווקא הצליחו להיסגר בעליות. מחירי הנפט עלו באותו יום, אך נראה שזה סיפור נפרד שמקורו במזרח התיכון, ולא תוצאה ישירה של חדשות השבבים.\n\nמעבר לכותרת הגבלות היצוא, S&P Global Ratings הורידה את דירוג חוב אנבידיה בדרגה אחת. הנימוק של הסוכנות היה ייחודי: היא הצביעה על חולשות בפיקוח ההנהלה הבכירה, לרבות כשלים בהעברת חששות פנימיים לגורמים המתאימים בחברה. זו ביקורת על ממשל תאגידי, נפרדת מסיפור מדיניות הסחר - היא עוסקת באופן שבו אנבידיה מנוהלת מבפנים, לא בהחלטות של וושינגטון או בייג'ינג.\n\n## השלכות מדרגה שנייה\n\nשני הזעזועים מזינים זה את זה אך פועלים בערוצים שונים. מאבק הגבלות היצוא הוא סיכון מצד הביקוש: הוא קובע כמה מהשוק הסיני אנבידיה ומתחרותיה מורשות לשרת באופן חוקי, והאם בייג'ינג תגיב בצעדי תגמול שיצמצמו את הגישה של יצרניות השבבים האמריקאיות ללקוחות או לשרשראות אספקה סיניות. סוכנות בלומברג ציינה במפורש את הסיכון לתגמול מצד בייג'ינג כסיבה למכירת המניה על ידי המשקיעים, ולא רק את אובדן המכירות עצמו.\n\nהורדת הדירוג היא סיכון מסוג אחר - סיכון עלות הון: היא לא משנה מה מותר לאנבידיה למכור, אבל היא מייקרת מעט את גיוס החוב העתידי שלה ומאותתת למשקיעי אג\"ח שכדאי לבחון מקרוב את הבקרות הפנימיות של החברה, גם בלי קשר למאבק הגבלות היצוא. הירידה החדה יותר של מארוול (7%, לעומת 4% אצל אנבידיה עצמה) ממחישה עד כמה כל שרשרת האספקה של שבבי ה-AI נסחרת כיום כסל אחד: חדשות מדיניות שמכוונות לחברה אחת מזיזות את השווי של כמה אחרות שמוכרות לאותם שווקי קצה.\n\nיש גם ממד פוליטי שראוי לעקוב אחריו: קונגרס רפובליקני שמאשר הגבלות יצוא שנשיא רפובליקני מהסס לחתום עליהן מעיד על כך שהוויכוח סביב יצוא שבבים כבר לא מתפצל בצורה נקייה לפי קווים מפלגתיים. שדולת התעשייה, החשש מאובדן הובלה בתחום ה-AI, והקו הנוקשה בנושאי ביטחון לאומי - כל אלה מושכים כעת קברניטי מדיניות בכיוונים שונים בתוך אותה מפלגה.\n\n## מה לעקוב אחריו\n\nהשאלה המיידית היא האם טראמפ יחתום על החוק חרף הסתייגויותיו המוצהרות, או שהוא ייתקע. אם ייחתם, כדאי לעקוב אחר התגובה הרשמית של בייג'ינג ואם תנקוט צעדי תגמול נגד יצרניות שבבים אמריקאיות או ספקיהן. בצד התאגידי, כדאי לבדוק האם סוכנויות דירוג נוספות ילכו בעקבות S&P בנוגע לחששות הממשל התאגידי של אנבידיה, והאם החברה תפעל לתקן את כשלי ההעברה שעליהם הצביעה S&P - תיקון ממשלי יהיה סיפור שונה מאוד מפתרון במישור מדיניות הסחר, אך שניהם מונחים כעת יחד על שולחנה של אנבידיה."
+      },
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "credit-rating",
+        "semiconductors"
+      ],
+      "sources": [
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+          "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "וול סטריט ננעלה בירידות: אנבידה נחלשה ב-4%; מארוול איבדה 7%",
+          "url": "https://www.themarker.com/wallstreet/2026-12-22/ty-article-live/000001a2-9314-d329-a1a6-bb9ed7a30000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "סוכנות דירוג האשראי S&P הורידה את דירוג האשראי של אנבידיה",
+          "url": "https://www.themarker.com/wallstreet/2026-12-22/ty-article/.premium/000001a2-9f3a-da8c-a9e3-dffe60af0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "\"לא הכרחי ולא חכם\": התגובות בעולם להחמרת הגבלות יצוא השבבים מארה\"ב",
+          "url": "https://www.themarker.com/wallstreet/2026-12-22/ty-article/.premium/000001a2-9e04-df84-a5a6-be0de9db0000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4231.96,
+      "prev_close": 4259.4502,
+      "change_pct": -0.65,
+      "as_of": "2026-12-21"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7318.0698,
+      "prev_close": 7349.1602,
+      "change_pct": -0.42,
+      "as_of": "2026-12-22"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3322,
+      "prev_close": 3.3149,
+      "change_pct": 0.52,
+      "as_of": "2026-12-23"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.93,
+      "prev_close": 90.61,
+      "change_pct": 0.35,
+      "as_of": "2026-12-22"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 47079.3711,
+      "prev_close": 44984.3203,
+      "change_pct": 4.66,
+      "as_of": "2026-12-23"
+    }
+  }
+}
