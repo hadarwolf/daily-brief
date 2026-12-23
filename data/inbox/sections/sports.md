@@ -690,75 +690,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
+     "title": "Shall Lionel Messi Go Back to Barcelona? 39-YO Opens Up Upon His Plans with Inter Miami - MensXP",
+     "published": "2026-12-23T06:13:17+00:00",
+     "summary": "Shall Lionel Messi Go Back to Barcelona? 39-YO Opens Up Upon His Plans with Inter Miami MensXP"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "MLS Cup ratings dip in U.S., but Whitecaps' win drives big Canadian audience - Miami Herald",
      "published": "2026-12-23T05:25:06+00:00",
      "summary": "MLS Cup ratings dip in U.S., but Whitecaps' win drives big Canadian audience Miami Herald"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Messi and Inter Miami cause a sensation in the first round of the CONCACAF Champions Cup: Opponents hope to rake in big money. - Vietnam.vn",
      "published": "2026-12-23T04:13:55+00:00",
      "summary": "Messi and Inter Miami cause a sensation in the first round of the CONCACAF Champions Cup: Opponents hope to rake in big money. Vietnam.vn"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "New York City FC (GLORY) v Inter Miami CF (FORCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T02:18:31+00:00",
      "summary": "New York City FC (GLORY) v Inter Miami CF (FORCE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "LA Galaxy (UNLEASHED) v Inter Miami CF (FORCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T02:06:30+00:00",
      "summary": "LA Galaxy (UNLEASHED) v Inter Miami CF (FORCE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "MLS Cup averages nearly 1.3M viewers in U.S. and Canada, highest in 4 years - NBC New York",
      "published": "2026-12-23T01:52:58+00:00",
      "summary": "MLS Cup averages nearly 1.3M viewers in U.S. and Canada, highest in 4 years NBC New York"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Vancouver Lifts Their First MLS Cup with Müller: What’s Next for the League? - Soy Futbol",
      "published": "2026-12-23T00:25:07+00:00",
      "summary": "Vancouver Lifts Their First MLS Cup with Müller: What’s Next for the League? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Inter Miami CF (EXECUTIONER) v LA Galaxy (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T00:10:12+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v LA Galaxy (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Atlanta United (DANTE) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T00:10:11+00:00",
      "summary": "Atlanta United (DANTE) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "MLS Cup linear viewership dips on Fox, up big in Canada for Vancouver win - Yahoo Sports",
      "published": "2026-12-23T00:00:00+00:00",
      "summary": "MLS Cup linear viewership dips on Fox, up big in Canada for Vancouver win Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "💸How much does it cost to see Messi? Inter-River ticket prices - OneFootball",
      "published": "2026-12-22T23:36:26+00:00",
      "summary": "💸How much does it cost to see Messi? Inter-River ticket prices OneFootball"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "💸How much does it cost to see Messi? Inter-River ticket prices - Yahoo Sports",
      "published": "2026-12-22T23:33:00+00:00",
      "summary": "💸How much does it cost to see Messi? Inter-River ticket prices Yahoo Sports"
-    },
-    {
-     "ref": "gnews_inter_miami#12",
-     "title": "New England vs. Nashville (17 Feb, 2027) Live Score - ESPN",
-     "published": "2026-12-22T23:13:40+00:00",
-     "summary": "New England vs. Nashville (17 Feb, 2027) Live Score ESPN"
     },
     {
      "ref": "gnews_inter_miami#13",
@@ -846,51 +846,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
-     "title": "Portland Trail Blazers @ Boston Celtics Odds - FanDuel Sportsbook",
-     "published": "2026-12-23T06:49:58+00:00",
-     "summary": "Portland Trail Blazers @ Boston Celtics Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_israeli_nba#2",
      "title": "ESPN ranks Deni Avdija among the NBA’s most underpaid players - Ynetnews",
      "published": "2026-12-23T05:37:19+00:00",
      "summary": "ESPN ranks Deni Avdija among the NBA’s most underpaid players Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#2",
      "title": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-23T03:15:52+00:00",
      "summary": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#3",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - kens5.com",
      "published": "2026-12-22T22:13:39+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles kens5.com"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#4",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - firstcoastnews.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles firstcoastnews.com"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#5",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - localmemphis.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles localmemphis.com"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#6",
      "title": "Deni Avdija Remains a Huge Value in the NBA - Blazer's Edge",
      "published": "2026-12-22T18:45:36+00:00",
      "summary": "Deni Avdija Remains a Huge Value in the NBA Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#7",
      "title": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers - AOL.co.uk",
      "published": "2026-12-22T17:22:24+00:00",
      "summary": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers AOL.co.uk"
+    },
+    {
+     "ref": "gnews_israeli_nba#8",
+     "title": "Despite recent slump, Deni Avdija climbs in NBA player rankings - Israel National News",
+     "published": "2026-12-22T16:19:00+00:00",
+     "summary": "Despite recent slump, Deni Avdija climbs in NBA player rankings Israel National News"
     },
     {
      "ref": "gnews_israeli_nba#9",

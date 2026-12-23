@@ -221,12 +221,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Sunday assorted links",
      "published": "2026-12-20T17:21:40+00:00",
      "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […] The post Sunday assorted links appeared first on Mar"
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "The economics of restaurant evaluation",
-     "published": "2026-12-20T08:41:46+00:00",
-     "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […] The post"
     }
    ]
   },

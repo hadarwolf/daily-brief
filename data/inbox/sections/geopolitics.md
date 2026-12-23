@@ -18,27 +18,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Violence - AP News",
+     "published": "2026-12-23T08:26:49+00:00",
+     "summary": "Violence AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed - AP News",
      "published": "2026-12-23T07:44:00+00:00",
      "summary": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#2",
      "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 - AP News",
      "published": "2026-12-23T07:01:00+00:00",
      "summary": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "South America - AP News",
      "published": "2026-12-23T06:19:40+00:00",
      "summary": "South America AP News"
-    },
-    {
-     "ref": "ap_world#3",
-     "title": "Bomb kills a marine and wounds a second outside a southern Philippines church - AP News",
-     "published": "2026-12-23T06:11:10+00:00",
-     "summary": "Bomb kills a marine and wounds a second outside a southern Philippines church AP News"
     },
     {
      "ref": "ap_world#4",
@@ -48,9 +48,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#5",
-     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
-     "published": "2026-12-23T05:43:12+00:00",
-     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
+     "title": "Bomb kills a marine and wounds a second outside a southern Philippines church - AP News",
+     "published": "2026-12-23T05:45:00+00:00",
+     "summary": "Bomb kills a marine and wounds a second outside a southern Philippines church AP News"
     },
     {
      "ref": "ap_world#6",
@@ -78,93 +78,93 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#10",
+     "title": "Families grieving Ebola deaths in Congo wish for a little Christmas joy - AP News",
+     "published": "2026-12-23T04:02:00+00:00",
+     "summary": "Families grieving Ebola deaths in Congo wish for a little Christmas joy AP News"
+    },
+    {
+     "ref": "ap_world#11",
      "title": "A list of notable films directed by and starring Clint Eastwood - AP News",
      "published": "2026-12-23T03:46:00+00:00",
      "summary": "A list of notable films directed by and starring Clint Eastwood AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#12",
      "title": "Durant attorney slams Nike's decision, saying shoe giant must explain why it terminated deal - AP News",
      "published": "2026-12-23T03:38:00+00:00",
      "summary": "Durant attorney slams Nike's decision, saying shoe giant must explain why it terminated deal AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#13",
      "title": "US military kills 2 in strike on alleged drug boat in Caribbean - AP News",
      "published": "2026-12-23T03:32:34+00:00",
      "summary": "US military kills 2 in strike on alleged drug boat in Caribbean AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#14",
      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran - AP News",
      "published": "2026-12-23T03:03:00+00:00",
      "summary": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
+     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season - AP News",
+     "published": "2026-12-23T02:48:00+00:00",
+     "summary": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season AP News"
+    },
+    {
+     "ref": "ap_world#16",
      "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
      "published": "2026-12-23T01:44:00+00:00",
      "summary": "See the world in vertical: Top photos by AP photojournalists AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "NCAA says new law clears way for athletes to play a fifth year and perhaps end spate of lawsuits - AP News",
      "published": "2026-12-23T01:37:00+00:00",
      "summary": "NCAA says new law clears way for athletes to play a fifth year and perhaps end spate of lawsuits AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker - AP News",
      "published": "2026-12-23T01:34:00+00:00",
      "summary": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#19",
+     "title": "Golf - AP News",
+     "published": "2026-12-23T00:47:13+00:00",
+     "summary": "Golf AP News"
+    },
+    {
+     "ref": "ap_world#20",
      "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions - AP News",
      "published": "2026-12-23T00:33:00+00:00",
      "summary": "US and Brazil recognize each other’s ambassadors, easing recent tensions AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#21",
      "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt - AP News",
      "published": "2026-12-23T00:18:00+00:00",
      "summary": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#22",
      "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees - AP News",
      "published": "2026-12-23T00:02:00+00:00",
      "summary": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#23",
      "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme - AP News",
      "published": "2026-12-22T23:46:00+00:00",
      "summary": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#24",
      "title": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount - AP News",
      "published": "2026-12-22T23:30:00+00:00",
      "summary": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98 - AP News",
-     "published": "2026-12-22T23:27:00+00:00",
-     "summary": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98 AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "What to know about the toxic spills in Chile’s Mapocho River - AP News",
-     "published": "2026-12-22T23:26:00+00:00",
-     "summary": "What to know about the toxic spills in Chile’s Mapocho River AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Federal judge blocks Trump administration conditions for Title X grant funding - AP News",
-     "published": "2026-12-22T23:26:00+00:00",
-     "summary": "Federal judge blocks Trump administration conditions for Title X grant funding AP News"
     }
    ]
   },
@@ -180,7 +180,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#1",
-     "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
      "published": "2026-12-23T08:03:46+00:00",
      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     },
@@ -390,9 +390,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
-     "published": "2026-12-23T08:22:29+00:00",
-     "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
+     "title": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast - Reuters",
+     "published": "2026-12-23T08:27:08+00:00",
+     "summary": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast Reuters"
     },
     {
      "ref": "reuters_world#1",
@@ -402,21 +402,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#2",
+     "title": "German minister urges TikTok to open European ownership talks - Reuters",
+     "published": "2026-12-23T07:33:09+00:00",
+     "summary": "German minister urges TikTok to open European ownership talks Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election - Reuters",
      "published": "2026-12-23T07:23:56+00:00",
      "summary": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters",
      "published": "2026-12-23T07:15:50+00:00",
      "summary": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
-     "title": "Serbia's Student List names former central banker as PM-designate, N1 news says - Reuters",
-     "published": "2026-12-23T07:03:44+00:00",
-     "summary": "Serbia's Student List names former central banker as PM-designate, N1 news says Reuters"
     },
     {
      "ref": "reuters_world#5",
@@ -456,39 +456,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#11",
+     "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+     "published": "2026-12-23T06:02:23+00:00",
+     "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
      "title": "Morning Bid: The good, the bad and the AI - Reuters",
      "published": "2026-12-23T05:39:03+00:00",
      "summary": "Morning Bid: The good, the bad and the AI Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "US military says it struck vessel in Caribbean, killing two - Reuters",
      "published": "2026-12-23T05:33:43+00:00",
      "summary": "US military says it struck vessel in Caribbean, killing two Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Dollar holds just shy of 21-month high as traders eye inflation - Reuters",
      "published": "2026-12-23T05:24:34+00:00",
      "summary": "Dollar holds just shy of 21-month high as traders eye inflation Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
      "published": "2026-12-23T05:21:37+00:00",
      "summary": "Europe bets on factory know-how in AI robot race against US, China Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "South Korean students to march on parliament over chief justice's impeachment - Reuters",
      "published": "2026-12-23T05:13:42+00:00",
      "summary": "South Korean students to march on parliament over chief justice's impeachment Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
-     "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment? - Reuters",
-     "published": "2026-12-23T05:01:31+00:00",
-     "summary": "Explainer: Why are South Korean university students protesting a chief justice's impeachment? Reuters"
     },
     {
      "ref": "reuters_world#17",

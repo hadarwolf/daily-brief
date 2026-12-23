@@ -260,69 +260,75 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Clint Eastwood has died",
-     "published": "2026-12-23T01:42:43+00:00",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 623 # Comments: 148"
+     "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+     "published": "2026-12-23T04:44:21+00:00",
+     "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 154 # Comments: 8"
     },
     {
      "ref": "hn_frontpage#1",
+     "title": "Clint Eastwood has died",
+     "published": "2026-12-23T01:42:43+00:00",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 641 # Comments: 150"
+    },
+    {
+     "ref": "hn_frontpage#2",
      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
      "published": "2026-12-23T00:28:03+00:00",
      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon"
     },
     {
-     "ref": "hn_frontpage#2",
+     "ref": "hn_frontpage#3",
      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
      "published": "2026-12-22T22:02:33+00:00",
-     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 295 # Comments: 67"
-    },
-    {
-     "ref": "hn_frontpage#3",
-     "title": "The Blood programming language",
-     "published": "2026-12-22T20:37:35+00:00",
-     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 463 # Comments: 232"
+     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 300 # Comments: 71"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Verified ZDR",
-     "published": "2026-12-22T20:33:31+00:00",
-     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 464 # Comments: 210"
+     "title": "The Blood programming language",
+     "published": "2026-12-22T20:37:35+00:00",
+     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 469 # Comments: 238"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Google got Gemini back to the frontier",
-     "published": "2026-12-22T19:47:35+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 398 # Comments: 183"
+     "title": "Verified ZDR",
+     "published": "2026-12-22T20:33:31+00:00",
+     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 467 # Comments: 211"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Starship Caught",
-     "published": "2026-12-22T19:46:26+00:00",
-     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1417 # Comments: 750"
+     "title": "Google got Gemini back to the frontier",
+     "published": "2026-12-22T19:47:35+00:00",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 402 # Comments: 185"
     },
     {
      "ref": "hn_frontpage#7",
+     "title": "Starship Caught",
+     "published": "2026-12-22T19:46:26+00:00",
+     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1436 # Comments: 754"
+    },
+    {
+     "ref": "hn_frontpage#8",
      "title": "Tell HN: Upvote interesting stories on /newest",
      "published": "2026-12-22T16:16:01+00:00",
      "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider s"
     },
     {
-     "ref": "hn_frontpage#8",
+     "ref": "hn_frontpage#9",
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
      "published": "2026-12-22T15:58:09+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1472 # Comments: 304"
-    },
-    {
-     "ref": "hn_frontpage#9",
-     "title": "Ask HN: Best book you read in 2026?",
-     "published": "2026-12-22T15:24:53+00:00",
-     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 370 # Comments: 522"
+     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1478 # Comments: 304"
     },
     {
      "ref": "hn_frontpage#10",
+     "title": "Ask HN: Best book you read in 2026?",
+     "published": "2026-12-22T15:24:53+00:00",
+     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 371 # Comments: 532"
+    },
+    {
+     "ref": "hn_frontpage#11",
      "title": "New York governor vetoes threat to the open web",
      "published": "2026-12-21T22:11:36+00:00",
-     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 429 # Comments: 105"
+     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 431 # Comments: 106"
     }
    ]
   },
