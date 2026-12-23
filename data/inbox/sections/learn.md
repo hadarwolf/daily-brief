@@ -24,142 +24,129 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2018,
-   "text": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+   "year": 2008,
+   "text": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
    "context": [
-    "The 2018 Sunda Strait tsunami occurred on 22 December 2018 at around 21:38 local time after large parts of the southwestern side of Anak Krakatoa collapsed onto its caldera. The landslide spawned a tsunami wave that struck multiple coastal regions in Banten and Lampung, including the tourist destination of Anyer."
+    "The  Guinean Armed Forces are the armed forces of Guinea. They are responsible for the territorial security of Guinea's border and the defence of the country against external attack and aggression."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2014,
-   "text": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
+   "year": 1997,
+   "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
    "context": [
-    "The United States Copyright Office (USCO) is a United States federal government agency within the executive branch. The office registers copyright claims, records information about copyright ownership, provides information to the public, and assists Congress and other parts of the government on a wide range of copyright issues. It maintains online records of copyright registration and recorded documents within the copyright catalog, which is used by copyright title researchers who are attempting to clear a chain of title for copyrighted works."
+    "The Pioneer Helmet, is an Anglo-Saxon helmet from the late seventh century found in Wollaston, Northamptonshire, United Kingdom. The boar-crested helmet was discovered during a March 1997 excavation before the land was to be mined for gravel and was part of the grave of a young man. Other objects in the grave, such as a hanging bowl and a pattern welded sword, suggest that it was the burial mound of a high-status warrior."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2010,
-   "text": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
+   "year": 1990,
+   "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
    "context": [
-    "The Don't Ask, Don't Tell Repeal Act of 2010 is a landmark United States federal statute enacted in December 2010 that established a process for ending the \"don't ask, don't tell\" (DADT) policy, thus allowing gay, lesbian, and bisexual people to serve openly in the United States Armed Forces. It ended the policy in place since 1993 that allowed them to serve only if they kept their sexual orientation secret and the military did not learn of their sexual orientation, which was controversial."
+    "An independence referendum was held in the Republic of Slovenia on 23 December 1990. Both the ruling center-right coalition and the left-wing opposition supported the referendum and called on voters to support Slovenian independence."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2008,
-   "text": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
+   "year": 1984,
+   "text": "An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.",
    "context": [
-    "The Kingston Fossil Plant Spill was an environmental and industrial disaster that occurred on December 22, 2008, when a dike ruptured at a coal ash pond at the Tennessee Valley Authority's Kingston Fossil Plant in Roane County, Tennessee, releasing 1.2 billion US gallons of coal fly ash slurry. The coal-fired power plant, located across the Clinch River from the city of Kingston, used a series of ponds to store and dewater the fly ash, a byproduct of coal combustion. The spill released a slurry of fly ash and water which traveled across the Emory River and its Swan Pond embayment onto the opposite shore, covering up to 300 acres (1.2 km2) of the surrounding land. The spill damaged multiple homes and flowed into nearby waterways including the Emory River and Clinch River, both tributaries of the Tennessee River. It was the largest industrial spill in United States history."
+    "Aeroflot Flight 3519 was a scheduled flight operated by a Tupolev Tu-154 from Krasnoyarsk Airport in Krasnoyarsk, Soviet Union, to Irkutsk Airport in Irkutsk, Soviet Union. On December 23, 1984, the aircraft flying this route crashed due to an engine failure. 110 occupants died; one passenger survived the accident."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 2001,
-   "text": "Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
+   "year": 1958,
+   "text": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
    "context": [
-    "Burhanuddin Rabbani was an Afghan politician and teacher who served as the sixth president of Afghanistan from 1992 to 1996, and again from November to December 2001."
+    "Tokyo Tower , also known by its official name Japan Radio Tower is a communications and observation tower in the district of Shiba-koen in Minato, Tokyo, Japan, completed in 1958. At 332.9 meters, it was the tallest tower in Japan until the construction of Tokyo Skytree in 2012. It is a lattice tower inspired by the Eiffel Tower, and is painted white and international orange to comply with air safety regulations."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 2001,
-   "text": "British Islamic terrorist Richard Reid unsuccessfully attempted to detonate explosives hidden inside his shoes (pictured) on a transatlantic flight from Paris to Miami.",
+   "year": 1957,
+   "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
    "context": [
-    "Islamic terrorism, or Islamic political violence, is a form of religious terrorism, or religion-based political violence or militancy, carried out by fundamentalist militant Islamists and Islamic extremists with the aim of achieving various political or religious objectives, such as jihad and caliphate."
+    "The Australia men's national cricket team represents Australia in international cricket. Along with England, it is the joint oldest team in Test cricket history, playing and winning the first ever Test match in 1877; the team also plays One-Day International and Twenty20 International cricket, participating in both the first ODI, against England in the 1970–71 season and the first T20I, against New Zealand in the 2004–05 season, winning both games. The team draws its players from teams playing in the Australian domestic competitions – the Sheffield Shield, the Australian domestic limited-overs cricket tournament and the Big Bash League. Australia are the current ICC Cricket World Cup champions. They are generally regarded as the most successful national team in the history of cricket."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1997,
-   "text": "Hussein Farrah Aidid relinquished the disputed title of President of Somalia.",
+   "year": 1954,
+   "text": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the  Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
    "context": [
-    "Hussein Mohamed Farrah Aidid is a Somali politician."
+    "Joseph Edward Murray was an American plastic surgeon who was awarded the Nobel Prize in Physiology or Medicine in 1990 with E. Donnall Thomas for \"their discoveries concerning organ and cell transplantation in the treatment of human disease.\""
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1988,
-   "text": "Brazilian unionist and environmental activist Chico Mendes was murdered at his home in Xapuri.",
+   "year": 1919,
+   "text": "The Sex Disqualification (Removal) Act was enacted, lifting most of the existing common-law restrictions on women in the United Kingdom.",
    "context": [
-    "A trade union or labor/labour union, often simply referred to as a union, is an organization of workers whose purpose is to maintain or improve the conditions of their employment, such as attaining better wages and benefits, improving working conditions and safety standards, establishing complaint procedures, developing rules governing the status of employees, and protecting and increasing the bargaining power of workers."
+    "The Sex Disqualification (Removal) Act 1919 was an act of the Parliament of the United Kingdom. It became law when it received royal assent on 23 December 1919. The act enabled women to join the professions and professional bodies, to sit on juries and be awarded degrees. It was a government compromise, a replacement for a more radical private members' bill, the Women's Emancipation Bill."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1984,
-   "text": "While riding a New York City Subway train, Bernhard Goetz shot four African-American youths who had attempted to rob him, sparking a nationwide debate on vigilantism, racism, and the legal limits of self-defense.",
+   "year": 1916,
+   "text": "First World War: Allied forces gained a strategic victory at the Battle of Magdhaba on the Sinai Peninsula.",
    "context": [
-    "The New York City Subway is a rapid transit system in New York City, serving four of the city's five boroughs: Manhattan, Brooklyn, Queens, and the Bronx. It is owned by the government of New York City and leased to the New York City Transit Authority, an affiliate agency of the state-run Metropolitan Transportation Authority (MTA). Opened on October 27, 1904, the New York City Subway is one of the world's oldest public transit systems, and the one with the most stations, with 423 stations in operation."
+    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1948,
-   "text": "Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
+   "year": 1888,
+   "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
    "context": [
-    "Sjafruddin Prawiranegara was an Indonesian statesman and economist. He served in various roles during his career, including as head of government in the Emergency Government of the Republic of Indonesia, as Minister of Finance in several cabinets, and as the first Governor of Bank Indonesia. Sjafruddin later became the prime minister of the Revolutionary Government of the Republic of Indonesia, a shadow government set up in opposition to the country's central government."
+    "Vincent Willem van Gogh was a Dutch Post-Impressionist painter who is among the most famous and influential figures in the history of Western art. In just over a decade he created about 2,100 artworks, including around 860 oil paintings, most of them in the last two years of his life. They include landscapes, still lifes, portraits and self-portraits, and are characterised by bold colours and dramatic, impulsive and expressive brushwork that contributed to the foundations of modern art. His suicide at age 37 followed years of mental illness and poverty."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1939,
-   "text": "Members of the All-India Muslim League observed a \"Day of Deliverance\" to celebrate the resignations of members of the Indian National Congress over the decision to enter the Second World War at the request of the United Kingdom.",
+   "year": 1823,
+   "text": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
    "context": [
-    "The All-India Muslim League was a political party in British India active between 1906 and 1947 that advocated for Muslim interests. The party emerged from the Aligarh Movement and the broader Islamic modernist and communalist traditions, which sought to preserve the distinct social and political identity of Muslims against the more secular policies of the Indian National Congress. In December 1906, following the successful Simla Deputation in October, the All-India Muslim League was founded in the 20th session of the All-India Muhammadan Educational Conference in Dacca. It created and spearheaded the movement for the creation of Pakistan based upon the two-nation theory of the Indian scholar Syed Ahmad Khan."
+    "\"A Visit from St. Nicholas\" is a poem, first published anonymously under the title \"Account of a Visit from St. Nicholas\", in 1823. Authorship has been attributed to Clement Clarke Moore, who claimed authorship in 1837; but it has also been suggested that Henry Livingston Jr. wrote it."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1937,
-   "text": "The Lincoln Tunnel, connecting New York City to Weehawken, New Jersey, opened.",
+   "year": 1815,
+   "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
    "context": [
-    "The Lincoln Tunnel is an approximately 1.5-mile-long (2.4 km) tunnel under the Hudson River, connecting Weehawken, New Jersey, to the west with Midtown Manhattan in New York City to the east. It carries New Jersey Route 495 on the New Jersey side and the unsigned New York State Route 495 on the New York side. It was designed by Ole Singstad and named after Abraham Lincoln. The tunnel consists of three vehicular tubes of varying lengths, with two traffic lanes in each tube. The center tube contains reversible lanes, while the northern and southern tubes exclusively carry westbound and eastbound traffic, respectively."
+    "Jane Austen was an English writer known primarily for her six novels, which implicitly interpret, critique, and comment on the English landed gentry at the end of the 18th century."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1920,
-   "text": "The Congress of Soviets approved the GOELRO plan, the first Soviet plan for national economic recovery and development.",
+   "year": 1783,
+   "text": "George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown).",
    "context": [
-    "The Congress of Soviets was the supreme governing body of the Russian Soviet Federative Socialist Republic and several other Soviet republics and national autonomies in the Russian SFSR and the Soviet Union from 1917 to 1936 and a somewhat similar Congress of People's Deputies from 1989 to 1991. After the creation of the Soviet Union, the Congress of Soviets of the Soviet Union functioned as its legislative branch until its dissolution in 1936. Its initial full name was the \"Congress of Soviets of Workers', Soldiers' and Peasants' Deputies\". It was also sometimes known as the \"Congress of People's Deputies.\" A similar name also applied in communist-held China in the Republican era."
+    "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797. As commander of the Continental Army, Washington led Patriot forces to victory in the American Revolutionary War against the British Empire. He is commonly known as the Father of His Country for his role in bringing about American independence."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1885,
-   "text": "Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.",
+   "year": 1776,
+   "text": "American Revolutionary War: American troops, overwhelmed by British reinforcements, retreated from the Battle of Iron Works Hill.",
    "context": [
-    "Prince Itō Hirobumi was a Japanese statesman who served as the first prime minister of Japan from 1885 to 1888. Itō held office again as prime minister three times between 1892 and 1901. He was also a member of the genrō, a group of senior statesmen who effectively dictated policy for the Empire of Japan during the Meiji era. A key figure in the making of modern Japan, Itō played a central role in the drafting of the 1889 Meiji Constitution as well as the establishment of the National Diet and Japanese cabinet system."
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1807,
-   "text": "In an effort to avoid engaging in the Napoleonic Wars, the United States Congress passed the Embargo Act, forbidding American ships from engaging in trade with foreign nations.",
+   "year": 583,
+   "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
    "context": [
-    "The Napoleonic Wars (1803–1815) were a global series of conflicts fought by shared European coalitions against the French First Republic (1803–1804) under the First Consul followed by the First French Empire (1804–1815) under the Emperor of the French, Napoleon I. The wars originated in political forces arising from the French Revolution (1789–1799) and French Revolutionary Wars (1792–1802) and produced a period of French domination over continental Europe. The wars are categorised as seven conflicts, five named after the coalitions that fought Napoleon, plus two named for their respective theatres : the War of the Third Coalition, War of the Fourth Coalition, War of the Fifth Coalition, War of the Sixth Coalition, War of the Seventh Coalition, the Peninsular War, and the French invasion of Russia."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 856,
-   "text": "An earthquake with an estimated magnitude of 7.9 struck the eastern Alborz mountains in Persia, causing an estimated 200,000 deaths.",
-   "context": [
-    "The Damghan earthquake or the Qumis earthquake occurred on 22 December 856 in Khorasan province, then in the Abbasid Caliphate. The earthquake had an estimated magnitude of 7.9, and a maximum intensity of X (Extreme) on the Mercalli intensity scale. The meizoseismal area extended for about 350 kilometres (220 mi) along the southern edge of the eastern Alborz mountains of present-day Iran including parts of Tabaristan and Gorgan. The earthquake's epicenter is estimated to be close to the city of Damghan, which was then the capital of the Persian province of Qumis. It caused approximately 200,000 deaths and is listed by the United States Geological Survey as the sixth deadliest earthquake in recorded history. This death toll has been debated."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 401,
-   "text": "Pope Innocent I began his papacy, succeeding Anastasius I.",
-   "context": [
-    "Pope Innocent I was the bishop of Rome from 401 to his death on 12 March 417. From the beginning of his papacy, he was seen as the general arbitrator of ecclesiastical disputes in both the East and the West. He confirmed the prerogatives of the Archbishop of Thessalonica, and issued a decretal on disciplinary matters referred to him by the Bishop of Rouen. He defended the exiled John Chrysostom and consulted with the bishops of Africa concerning the Pelagian controversy, confirming the decisions of the African synods."
+    "Yohl Ikʼnal, also known as Lady Kan Ik, Lady Kʼanal Ikʼnal, and sometimes rendered as Ix Yohl Ikʼnal, was queen regnant of the Maya city-state of Palenque. She acceded to the throne on 23 December 583 CE and ruled until her death in 604."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Run rate (קצב שנתי משוער)",
+  "Golden handshake (לחיצת יד זהובה)",
+  "Moving the goalposts (להזיז את עמודי השער)",
   "Soft landing (נחיתה רכה)",
   "Mark-to-market (הערכה לפי שווי שוק)",
   "Eating someone's lunch (לאכול למישהו את ארוחת הצהריים)",
@@ -246,10 +233,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Punching above your weight (להילחם מעל המשקל שלך)",
   "Zombie company (חברת זומבי)",
   "Sweat equity (הון יזע)",
-  "Burn the boats (לשרוף את הסירות)",
-  "Haircut (תספורת)",
-  "Death by a thousand cuts (מיתה באלף חתכים)",
-  "Playing with house money (לשחק בכסף של הבית)"
+  "Burn the boats (לשרוף את הסירות)"
  ]
 }
 </input>

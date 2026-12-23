@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -28,89 +28,89 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "aeon#0",
-     "title": "Lost and found",
-     "published": "2026-12-21T11:01:00+00:00",
-     "summary": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
+     "title": "Mapping our dynamic minds",
+     "published": "2026-12-22T11:00:00+00:00",
+     "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
      "full_text_file": "essays/aeon_0.txt"
     },
     {
      "ref": "aeon#1",
-     "title": "The hominin in the mirror",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon",
+     "title": "Lost and found",
+     "published": "2026-12-21T11:01:00+00:00",
+     "summary": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
      "full_text_file": "essays/aeon_1.txt"
     },
     {
      "ref": "aeon#2",
+     "title": "The hominin in the mirror",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon"
+    },
+    {
+     "ref": "aeon#3",
      "title": "Doulas at the threshold",
      "published": "2026-12-18T11:00:00+00:00",
      "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon"
     },
     {
-     "ref": "aeon#3",
+     "ref": "aeon#4",
      "title": "The search for dark matter",
      "published": "2026-12-17T11:01:00+00:00",
      "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#4",
+     "ref": "aeon#5",
      "title": "The afterlife of certainty",
      "published": "2026-12-17T11:00:00+00:00",
      "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon"
     },
     {
-     "ref": "aeon#5",
+     "ref": "aeon#6",
      "title": "Plato’s ship of state",
      "published": "2026-12-16T11:01:00+00:00",
      "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#6",
+     "ref": "aeon#7",
      "title": "Structural limits",
      "published": "2026-12-15T11:00:00+00:00",
      "summary": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon"
     },
     {
-     "ref": "aeon#7",
+     "ref": "aeon#8",
      "title": "Do forests feel?",
      "published": "2026-12-14T11:01:00+00:00",
      "summary": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#8",
+     "ref": "aeon#9",
      "title": "Liberal absolutism",
      "published": "2026-12-14T11:00:00+00:00",
      "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon"
     },
     {
-     "ref": "aeon#9",
+     "ref": "aeon#10",
      "title": "The vindication of Ernst Mach?",
      "published": "2026-12-11T11:00:00+00:00",
      "summary": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon"
     },
     {
-     "ref": "aeon#10",
+     "ref": "aeon#11",
      "title": "Ani",
      "published": "2026-12-10T11:01:00+00:00",
      "summary": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon"
     },
     {
-     "ref": "aeon#11",
+     "ref": "aeon#12",
      "title": "Our vital systems",
      "published": "2026-12-10T11:00:00+00:00",
      "summary": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon"
     },
     {
-     "ref": "aeon#12",
+     "ref": "aeon#13",
      "title": "The mystery of ‘Green Arabia’",
      "published": "2026-12-09T11:01:00+00:00",
      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon"
-    },
-    {
-     "ref": "aeon#13",
-     "title": "The whole of capitalism",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon"
     }
    ]
   },
@@ -144,71 +144,84 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
-     "title": "*The Race for Rare Earths*",
-     "published": "2026-12-22T06:11:18+00:00",
-     "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […] The post *The Race for Rare Earths* appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_0.txt"
+     "title": "Clint Eastwood, RIP",
+     "published": "2026-12-23T02:28:59+00:00",
+     "summary": "The post Clint Eastwood, RIP appeared first on Marginal REVOLUTION ."
     },
     {
      "ref": "marginal_revolution#1",
+     "title": "A Theory of Complexity Aversion",
+     "published": "2026-12-22T19:07:54+00:00",
+     "summary": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. […] The post A Theory of Complexity Aversio",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "Tuesday assorted links",
+     "published": "2026-12-22T16:58:35+00:00",
+     "summary": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza need buttons?) Seven-minute video. 4. Some history of LDS assimilation. 5. Updates on Fermi, and simulation. 6. Geneviève Bujold, […] The post Tuesday assorted links appeared first on "
+    },
+    {
+     "ref": "marginal_revolution#3",
+     "title": "The Rise of Non-Employment Among Prime-Aged Men",
+     "published": "2026-12-22T10:52:02+00:00",
+     "summary": "From a recent paper by Brian Curran, Bruce D. Meyer, Derek Wu: The non-employment rate of prime-aged men (ages 25-54) nearly quadrupled from 2.9% in 1965 to 11.1% in 2023. Using more than five decades of survey and Census data, we examine the nature and determinants of this rise and what it implies for welfare. […] The post The Rise of Non-Employment Among Prime-Aged Men appeared first on Marginal",
+     "full_text_file": "essays/marginal_revolution_3.txt"
+    },
+    {
+     "ref": "marginal_revolution#4",
+     "title": "*The Race for Rare Earths*",
+     "published": "2026-12-22T06:11:18+00:00",
+     "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […] The post *The Race for Rare Earths* appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_4.txt"
+    },
+    {
+     "ref": "marginal_revolution#5",
      "title": "Who Benefits from U.S. Permitting Reform?",
      "published": "2026-12-21T19:50:48+00:00",
      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using […] The post Who "
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#6",
      "title": "Monday assorted links",
      "published": "2026-12-21T17:11:59+00:00",
      "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI like it is 1999. 8. The new regulations […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#7",
      "title": "Germany fact of the day",
      "published": "2026-12-21T09:57:30+00:00",
      "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […] The post Germany fact of the day appeared fir"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#8",
      "title": "The Lucas Museum of Narrative Art, Los Angeles",
      "published": "2026-12-21T06:00:30+00:00",
-     "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal ",
-     "full_text_file": "essays/marginal_revolution_4.txt"
+     "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#9",
      "title": "Toward a theory of which countries have good food",
      "published": "2026-12-20T19:09:13+00:00",
      "summary": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and desire for excellence in the culture Access to a wide variety of ingredients Whether the country is […] The post Toward a theory of which countries have good food appeared first on"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#10",
      "title": "Sunday assorted links",
      "published": "2026-12-20T17:21:40+00:00",
      "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities […] The post Sunday assorted links appeared first on Mar"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#11",
      "title": "The economics of restaurant evaluation",
      "published": "2026-12-20T08:41:46+00:00",
      "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple […] The post"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#12",
      "title": "The Effects of Teacher-Facing Generative AI",
      "published": "2026-12-20T05:49:53+00:00",
      "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing […] The post The Effects of Teacher-Facin"
-    },
-    {
-     "ref": "marginal_revolution#9",
-     "title": "Debt information and legal institutions in ancient Greece",
-     "published": "2026-12-19T19:42:27+00:00",
-     "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to […] The post Debt i"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "Saturday assorted links",
-     "published": "2026-12-19T16:51:01+00:00",
-     "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what […] The post Saturday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -218,107 +231,107 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "psyche#0",
-     "title": "Still attached",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+     "title": "Grinding is making you worse",
+     "published": "2026-12-22T11:01:00+00:00",
+     "summary": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
      "full_text_file": "essays/psyche_0.txt"
     },
     {
      "ref": "psyche#1",
-     "title": "Afterimages",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+     "title": "There is a transformative power in learning how to pause",
+     "published": "2026-12-22T11:00:00+00:00",
+     "summary": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman Read on Psyche",
      "full_text_file": "essays/psyche_1.txt"
     },
     {
      "ref": "psyche#2",
+     "title": "Still attached",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
+    },
+    {
+     "ref": "psyche#3",
+     "title": "Afterimages",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
+    },
+    {
+     "ref": "psyche#4",
      "title": "The happiest people in the world?",
      "published": "2026-12-18T11:01:00+00:00",
      "summary": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche"
     },
     {
-     "ref": "psyche#3",
+     "ref": "psyche#5",
      "title": "Notes on lucidity",
      "published": "2026-12-18T11:00:00+00:00",
      "summary": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche"
     },
     {
-     "ref": "psyche#4",
+     "ref": "psyche#6",
      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
      "published": "2026-12-17T11:00:00+00:00",
      "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche"
     },
     {
-     "ref": "psyche#5",
-     "title": "How to become dirtbag rich",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
+     "ref": "psyche#7",
      "title": "Why catharsis isn’t the answer to anger",
      "published": "2026-12-16T11:00:00+00:00",
      "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
     },
     {
-     "ref": "psyche#7",
+     "ref": "psyche#8",
+     "title": "How to become dirtbag rich",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
+    },
+    {
+     "ref": "psyche#9",
      "title": "I think about birds",
      "published": "2026-12-15T11:01:00+00:00",
      "summary": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche"
     },
     {
-     "ref": "psyche#8",
+     "ref": "psyche#10",
      "title": "Horseback spirituality",
      "published": "2026-12-15T11:00:00+00:00",
      "summary": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche"
     },
     {
-     "ref": "psyche#9",
+     "ref": "psyche#11",
      "title": "Are bedtime sounds actually helpful for getting to sleep?",
      "published": "2026-12-14T11:00:00+00:00",
      "summary": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche"
     },
     {
-     "ref": "psyche#10",
+     "ref": "psyche#12",
      "title": "Matrescence",
      "published": "2026-12-11T11:01:00+00:00",
      "summary": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche"
     },
     {
-     "ref": "psyche#11",
+     "ref": "psyche#13",
      "title": "The ride of his life",
      "published": "2026-12-11T11:00:00+00:00",
      "summary": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen Read on Psyche"
     },
     {
-     "ref": "psyche#12",
+     "ref": "psyche#14",
      "title": "How to find your way through a cancer diagnosis",
      "published": "2026-12-10T11:00:00+00:00",
      "summary": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche"
     },
     {
-     "ref": "psyche#13",
+     "ref": "psyche#15",
      "title": "Karl Ove Knausgård: writing for myself",
      "published": "2026-12-09T11:01:00+00:00",
      "summary": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche"
     },
     {
-     "ref": "psyche#14",
+     "ref": "psyche#16",
      "title": "What an ancient Chinese parable tells us about caring well",
      "published": "2026-12-09T11:00:00+00:00",
      "summary": "From infants to animals, many of those we care for can’t tell us what they need. So we need a ‘know-how of not-knowing’ - by Lucas Tse Read on Psyche"
-    },
-    {
-     "ref": "psyche#15",
-     "title": "Your daydreams are stranger than you think",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche"
-    },
-    {
-     "ref": "psyche#16",
-     "title": "Someone else’s war",
-     "published": "2026-12-08T11:00:00+00:00",
-     "summary": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche"
     }
    ]
   },
@@ -361,6 +374,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   }
  ],
  "recently_featured": [
+  "Neanderthals Are a Mirror, Not a Fossil Record",
   "How Online Sleuths Traced China's Hidden Nvidia Blackwell Chips",
   "Why the same equations keep turning up across unrelated parts of physics",
   "What Two Decades of Lucid Dreaming Taught One Writer About Surrender",
@@ -389,8 +403,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "The Hunt for Dark Matter Goes Ultralight",
   "Can Culture Rewire the Brain Behind Mental Illness?",
   "The DNA Repair Machinery That Secretly Powers Gene Editing",
-  "Will AI Growth Reach the Developing World? An Economist Pushes Back on a Pessimistic Model",
-  "Two Researchers Found the Only Four Things That Can Break a 'Perfectly Resilient' Network"
+  "Will AI Growth Reach the Developing World? An Economist Pushes Back on a Pessimistic Model"
  ]
 }
 </input>
