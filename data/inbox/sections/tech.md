@@ -146,108 +146,114 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב",
+     "published": "2026-12-23T09:00:29+00:00",
+     "summary": "אחד המוקדים הכי חשובים של קהילות טכנולוגיות הוא מיטאפים – ושם במיוחד, התוכן הוא המלך. כשמדברים על AI, קל ליפול במלכודות ריקות של הייפ ומומחים-בין-לילה. אבל מובילי AI אמיתיים לא יספרו לכם שהם כאלה – אתם כבר תראו את זה בעצמכם. קחו לדוגמה את חברת NiCE, שהפכה את עקרון ה-AI first לחלק בלתי נפרד מהמערכות […] The post מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב appeared firs"
+    },
+    {
+     "ref": "geektime#1",
      "title": "על הכוונת של האוצר: קלוד ו-ChatGPT, נטפליקס, הרכב החשמלי והקניות בעלי אקספרס ואילת",
      "published": "2026-12-23T08:32:10+00:00",
      "summary": "גיקים, הכינו את הארנקים, כי תקציב המדינה החדש עשוי להכאיב במיוחד לאוהבי טכנולוגיה והמשתמשים הכבדים בשירותים טכנולוגיים בינלאומיים. מדיווח חדש עולה כי בכירי משרד האוצר שמים על הכוונת את כל מה שאנחנו אוהבים: מהרכבים החשמליים, דרך הגאדג'טים באילת והחבילות מחו\"ל – ועד למינויים שלכם לשירותי ה-AI הפופולריים. גם הקלוד שלכם יתייקר קודם כול, אנחנו שמים […] The post על הכוונת של האוצר: קלוד ו-ChatGPT, נטפלי"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "אחרי ההתקפלות של מטא: אינסטינקט שוב זמין בוואטסאפ בישראל",
      "published": "2026-12-23T06:59:48+00:00",
      "summary": "אחרי שרשות התחרות יצאה נגד הצעד של מטא, והגישה בקשה לצו מניעה נגד חסימת הסוכן Instinct בוואטסאפ על ידי מטא, ואחרי הגיבוי מבית המשפט, נאלצת מטא לציית לצו המניעה הזמני. ואם התגעגעתם לאינסטינקט שלכם בוואטסאפ, זה הזמן לשלוח לו הודעת \"ער?\". לכו לחבק את האינסטינקט שלכם אחרי כמה ימים שהאינסטינקט לא היה זמין בוואטסאפ (גם […] The post אחרי ההתקפלות של מטא: אינסטינקט שוב זמין בוואטסאפ בישראל appeared first "
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "מעכשיו אפשר לשלוח את אינסטינקט לקנות בשבילכם באמזון",
      "published": "2026-12-22T13:48:12+00:00",
      "summary": "האם נגמרו הימים שבהם היינו צריכים לחרוש את אמזון שעות כדי למצוא מוצר נכון במחיר נורמלי שגם מגיע במשלוח לארץ?… בקרוב אולי זו תהיה משימה לסוכן ה-AI, שרק לפני שבוע נחסם בוואטסאפ, ומקבל עכשיו גישה ישירה למאות מיליוני מוצרים. יש כוכבית אמזון ואינסטינקט הכריזו על שיתוף פעולה שבמסגרתו יהפוך אינסטינקט לסוכן ה-AI האישי הראשון שאינו […] The post מעכשיו אפשר לשלוח את אינסטינקט לקנות בשבילכם באמזון appeared f"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "עובדי איילנד יקבלו 100 מיליון דולר, אבל כמה מזה באמת יישאר להם?",
      "published": "2026-12-22T12:32:20+00:00",
      "summary": "עובד בחברת הייטק מקבל אופציות או מניות כחלק מתנאי ההעסקה שלו. האופציות ניתנות לו במסלול רווח הון והוא יודע שהמס עליהן, אם יוחזקו שנתיים אצל הנאמן, יהיה 25% (ובתוספת \"מס יסף\" שנקרא לעיתים \"מס עשירים\" – עד 30%). הוא עובד, החברה צומחת, המניות שוות יותר, ויום אחד מגיעה סוף סוף הזדמנות למכור חלק מהן בעסקת […] The post עובדי איילנד יקבלו 100 מיליון דולר, אבל כמה מזה באמת יישאר להם? appeared first on גיק"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים",
      "published": "2026-12-22T12:02:14+00:00",
      "summary": "מאת אורי אליש השאלה הארכיטקטונית המרכזית שמטרידה כיום צוותי הנדסה ומוצר היא מתי נכון להשתמש ב-LLMs, ומתי עדיף להסתמך על קוד מסורתי, דטרמיניסטי ואמין? זאת השאלה שהובילה גם אותנו כשהחלטנו לבנות סוכנים אוטונומיים שעובדים על ניהול תקציבי קמפיינים ב-Meta, ועל פענוח קריאייטיבים מורכבים במודלים מולטי-מודאליים. בהרצאה שהעברנו במיטאפ משותף של פאפאיה גיימינג וגיקטיים, הצגנו את […] The post לא כל דבר צריך LL"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "ראיתם חבילות גלישה בחו\"ל \"ללא הגבלה\"? עכשיו תראו את האותיות הקטנות",
      "published": "2026-12-22T11:20:40+00:00",
      "summary": "למרות שעונת החגים מאחורינו, נראה שבחברות הסלולר רוצים לגרום לכם לחזור ולרכוש חבילות גלישה לחו\"ל דרכן, ולהפסיק לעשות את זה דרך Airalo ושאר השירותים שהפסיקו את מחירי השחיטה שלהן. כעת, רק זמן קצר אחרי שהחזירה את \"החו\"ל כלול\", אותה ספקית סלולר משיקה גם חבילות גלישה נפרדות לחו\"ל עם הבטחה מאוד נוצצת שלא שמענו כבר זמן […] The post ראיתם חבילות גלישה בחו\"ל \"ללא הגבלה\"? עכשיו תראו את האותיות הקטנות appeare"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית",
      "published": "2026-12-22T10:36:47+00:00",
      "summary": "מרגישים שביליתם השנה יותר זמן בפקקים מאשר במשרד? סיכום 2026 של Waze בישראל מאשר שהתחושה שלכם נכונה… בין שיאי עומס מפתיעים, פיצ'ר אחד שמשתיק את ההנחיות הקוליות ונתוני שימוש שמגלים איזה סמארטפון באמת שולט על הדשבורד הישראלי – הנה כל מה שצריך לדעת על השנה שלנו על הכביש. מתי לבוא למשרד? על פי נתוני ווייז […] The post הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית appeared first o"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#8",
      "title": "רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות ומשקיעים בינלאומיים",
      "published": "2026-12-22T09:38:41+00:00",
      "summary": "סטארטאפים בתחילת דרכם מחפשים כל הזמן דרכים להגיע ללקוחות גדולים ולחדור לשווקים חדשים. לצד פיתוח הטכנולוגיה וגיוס ההון, זהו אחד האתגרים המרכזיים שעליהם לפצח. בישראל, האתגר הזה מקבל גוון ייחודי: עבור יזמים ישראליים, השוק הגלובלי הוא לא יעד להתרחבות בהמשך הדרך, אלא נקודת המוצא כבר בשלב בניית המוצר. אם אתם מזהים את עצמכם בתוך זה, […] The post רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#9",
      "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה",
      "published": "2026-12-22T08:55:58+00:00",
      "summary": "המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר הודיעו היום (ג') שחתמו על הסכם רב-שנתי עם חברת תשתיות הענן Nebius לאספקת כוח מחשוב AI מתקדם למשק הישראלי. היקף העסקה עומד על כ-2.59 מיליארד ש\"ח לתקופה של שש שנים, כלומר ממוצע של כ-430 מיליון ש\"ח בשנה. גישה ל-GPUs המתקדמים של אנבידיה במסגרת ההסכם, Nebius תספק […] The post המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה appeared"
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#10",
      "title": "מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט",
      "published": "2026-12-22T08:15:56+00:00",
      "summary": "בשבוע שעבר הושק בישראל Muse, העוזר האישי החכם של חברת Meta, ולפחות לפי רמת העניין והמעורבות, נראה שרבים מכם כבר התחילו להשתמש בו. נראה שגם במטא לא קופאים על השמרים וכבר משיקים את אחד הפיצ'רים שחיכינו להם מאז ההשקה, כזה שיגרום למשתמשים של אינסטינקט להגיד \"היי, זה היה אצלנו קודם\". הסוף לפינג פונג בוואטסאפ? עד […] The post מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט appeared first"
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#11",
      "title": "סם אלטמן יגיע לישראל בחודש הבא",
      "published": "2026-12-22T07:20:55+00:00",
      "summary": "בפעם הקודמת שסם אלטמן נחת כאן, רוב האנשים עוד ניסו להבין מה הסיפור עם ChatGPT ו-\"Prompt Engineer\" היתה המשרה הכי נחשקת בעולם בערך. שלוש שנים וחצי אחרי, מנכ\"ל OpenAI חוזר לישראל במציאות שונה לגמרי, והפעם הוא לא בא לדבר על רגולציה, אלא לסגור עסקאות. על הכוונת: המינוי לקלוד של הסטארטאפ שלכם סם אלטמן צפוי להגיע […] The post סם אלטמן יגיע לישראל בחודש הבא appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#12",
      "title": "אפל מפתחת תמיכה בעברית ב-Apple Intelligence",
      "published": "2026-12-21T16:15:52+00:00",
      "summary": "פעם Apple הייתה מחלוצות התמיכה בעברית, כשכבר ב-2015 היא הוסיפה אפשרות להכתבה ולהקראה בשפת הקודש, וב-2016 סירי קיבלה גם היא תמיכה בעברית. אבל בשנים האחרונות ראינו נסיגה בתחום, תמיכה meh בעברית, השקות מאוחרות של שירותים כמו Apple Pay ופיצ'רים ושירותים שבכלל לא הושקו בישראל. אבל עכשיו נראה שמשהו סוף סוף משתנה שם. העברית בדרך, אבל […] The post אפל מפתחת תמיכה בעברית ב-Apple Intelligence appeared first"
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#13",
      "title": "סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מיליון דולר בלי לחכות לאקזיט",
      "published": "2026-12-21T14:54:21+00:00",
      "summary": "בזמן שרוב עובדי ההייטק ממשיכים לחכות בסבלנות להנפקה או לאקזיט כדי לראות כסף מהאופציות שלהם, העובדים של איילנד מקבלים עכשיו מסלול קבוע לממש אחזקות מדי שנה עם סכום שקשה להתעלם ממנו. לפגוש את הכסף לפני האקזיט חברת הסייבר הישראלית-אמריקאית Island, שהייתה בין הראשונות להיכנס לתחום הדפדפנים המאובטחים, הספיקה להתרחב לתחומים נוספים – כולל יצירת שכבת […] The post סטארטאפ ישראלי מאפשר לעובדים לפגוש 100 מילי"
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#14",
      "title": "Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on WhatsApp Israel",
      "published": "2026-12-21T14:34:40+00:00",
      "summary": "Four days ago, an Israeli court came down hard on Meta, ordering the tech giant to allow competing AI agents on WhatsApp after it began blocking Instinct. Meta initially attacked the ruling and held off on restoring Instinct's access – but now, at least for the time being, the company is backing down. Meta will […] The post Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on W"
     },
     {
-     "ref": "geektime#14",
+     "ref": "geektime#15",
      "title": "2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה",
      "published": "2026-12-21T13:05:40+00:00",
      "summary": "15.5 מיליארד דולר בגיוסים, 8 חדי קרן חדשים וחברה אחת שגייסה סכומים עצומים בכל רבעון – כמו שעון. על הנייר, 2026 נראית כמו הקאמבק הגדול של ההייטק הישראלי, ובמובנים מסויימים זה אכן המצב. אבל כשצוללים למספרים, מגלים גם נתונים פחות מעודדים. הנה תמונת המצב המלאה של השנה החולפת כפי שעולים מנתוני גיקטיים. שלוש מצטרפות למועדון […] The post 2026 היתה שנת שיא להייטק הישראלי, אבל חברה אחת שיחקה בליגה משל עצמה"
     },
     {
-     "ref": "geektime#15",
+     "ref": "geektime#16",
      "title": "כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר",
      "published": "2026-12-21T12:32:34+00:00",
      "summary": "מאת ליאור גלר אייזנברג מה קורה כשחוויית המשתמש כל כך טובה, שהמשתמש לא מבין מה הוא עשה? נניח שהצלחתם לפצח מסע משתמש מורכב במיוחד: צמצמתם את מספר הקליקים, דייקתם את הטקסטים, יצרתם ממשק אינטואיטיבי ושיפרתם את שיעורי ההמרה. אלא שאז גיליתם שחלק מהמשתמשים מתחרטים על ההחלטה שקיבלו. זהו אחד הפרדוקסים המעניינים של פיתוח מוצרי פינטק […] The post כשה-UX טוב מדי: הגיע הזמן לשבור כמה מוסכמות בעולם המוצר appear"
     },
     {
-     "ref": "geektime#16",
+     "ref": "geektime#17",
      "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
      "published": "2026-12-21T10:03:30+00:00",
      "summary": "\"הכל התחיל ליד המיטה של אמא שלי בבית החולים, שם ראיתי איך מידע הולך לאיבוד בין משמרות\", מספר היזם דורון לוי, שפיתח מוצר בשם Fenix Health. כמה חודשים אחרי, המוצר שנולד אז כבר הגיע ללקוחות ראשונים, והיום (ב') הוא נרכש על ידי Bioforum הישראלית במיליוני דולרים. עצר את האחות מלתת מנה כפולה בשיחה עם גיקטיים […] The post אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים ap"
     },
     {
-     "ref": "geektime#17",
+     "ref": "geektime#18",
      "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
      "published": "2026-12-21T09:18:25+00:00",
      "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה נראות שונות, אך הסיבה שלהן זהה: […] The post הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור appeared first on גיקטיים ."
@@ -262,73 +268,79 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
      "published": "2026-12-23T04:44:21+00:00",
-     "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 154 # Comments: 8"
+     "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 164 # Comments: 11"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Clint Eastwood has died",
-     "published": "2026-12-23T01:42:43+00:00",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 641 # Comments: 150"
+     "title": "The bitter lesson is still upon us",
+     "published": "2026-12-23T02:59:09+00:00",
+     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 152 # Comments: 75"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "Clint Eastwood has died",
+     "published": "2026-12-23T01:42:43+00:00",
+     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 655 # Comments: 151"
+    },
+    {
+     "ref": "hn_frontpage#3",
      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
      "published": "2026-12-23T00:28:03+00:00",
      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#4",
      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
      "published": "2026-12-22T22:02:33+00:00",
-     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 300 # Comments: 71"
-    },
-    {
-     "ref": "hn_frontpage#4",
-     "title": "The Blood programming language",
-     "published": "2026-12-22T20:37:35+00:00",
-     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 469 # Comments: 238"
+     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 306 # Comments: 75"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Verified ZDR",
-     "published": "2026-12-22T20:33:31+00:00",
-     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 467 # Comments: 211"
+     "title": "The Blood programming language",
+     "published": "2026-12-22T20:37:35+00:00",
+     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 475 # Comments: 239"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Google got Gemini back to the frontier",
-     "published": "2026-12-22T19:47:35+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 402 # Comments: 185"
+     "title": "Verified ZDR",
+     "published": "2026-12-22T20:33:31+00:00",
+     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 472 # Comments: 211"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Starship Caught",
-     "published": "2026-12-22T19:46:26+00:00",
-     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1436 # Comments: 754"
+     "title": "Google got Gemini back to the frontier",
+     "published": "2026-12-22T19:47:35+00:00",
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 403 # Comments: 193"
     },
     {
      "ref": "hn_frontpage#8",
+     "title": "Starship Caught",
+     "published": "2026-12-22T19:46:26+00:00",
+     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1450 # Comments: 757"
+    },
+    {
+     "ref": "hn_frontpage#9",
      "title": "Tell HN: Upvote interesting stories on /newest",
      "published": "2026-12-22T16:16:01+00:00",
      "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider s"
     },
     {
-     "ref": "hn_frontpage#9",
+     "ref": "hn_frontpage#10",
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
      "published": "2026-12-22T15:58:09+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1478 # Comments: 304"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "Ask HN: Best book you read in 2026?",
-     "published": "2026-12-22T15:24:53+00:00",
-     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 371 # Comments: 532"
+     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1481 # Comments: 304"
     },
     {
      "ref": "hn_frontpage#11",
+     "title": "Ask HN: Best book you read in 2026?",
+     "published": "2026-12-22T15:24:53+00:00",
+     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 379 # Comments: 540"
+    },
+    {
+     "ref": "hn_frontpage#12",
      "title": "New York governor vetoes threat to the open web",
      "published": "2026-12-21T22:11:36+00:00",
-     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 431 # Comments: 106"
+     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 435 # Comments: 110"
     }
    ]
   },

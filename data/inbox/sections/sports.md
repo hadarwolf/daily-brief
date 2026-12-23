@@ -846,51 +846,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
+     "title": "Portland Trail Blazers @ Boston Celtics Odds - FanDuel Sportsbook",
+     "published": "2026-12-23T06:49:58+00:00",
+     "summary": "Portland Trail Blazers @ Boston Celtics Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "ESPN ranks Deni Avdija among the NBA’s most underpaid players - Ynetnews",
      "published": "2026-12-23T05:37:19+00:00",
      "summary": "ESPN ranks Deni Avdija among the NBA’s most underpaid players Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-23T03:15:52+00:00",
      "summary": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - kens5.com",
      "published": "2026-12-22T22:13:39+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles kens5.com"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - firstcoastnews.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles firstcoastnews.com"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - localmemphis.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles localmemphis.com"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Remains a Huge Value in the NBA - Blazer's Edge",
      "published": "2026-12-22T18:45:36+00:00",
      "summary": "Deni Avdija Remains a Huge Value in the NBA Blazer's Edge"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers - AOL.co.uk",
      "published": "2026-12-22T17:22:24+00:00",
      "summary": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers AOL.co.uk"
-    },
-    {
-     "ref": "gnews_israeli_nba#8",
-     "title": "Despite recent slump, Deni Avdija climbs in NBA player rankings - Israel National News",
-     "published": "2026-12-22T16:19:00+00:00",
-     "summary": "Despite recent slump, Deni Avdija climbs in NBA player rankings Israel National News"
     },
     {
      "ref": "gnews_israeli_nba#9",

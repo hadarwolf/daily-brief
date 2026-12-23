@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "International News - AP News",
+     "published": "2026-12-23T08:50:48+00:00",
+     "summary": "International News AP News"
+    },
+    {
+     "ref": "ap_world#1",
      "title": "Violence - AP News",
      "published": "2026-12-23T08:26:49+00:00",
      "summary": "Violence AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#2",
      "title": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed - AP News",
      "published": "2026-12-23T07:44:00+00:00",
      "summary": "Afghan officials say new Pakistani airstrikes killed 12 civilians; Pakistan says 19 militants killed AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#3",
      "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 - AP News",
      "published": "2026-12-23T07:01:00+00:00",
      "summary": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#4",
      "title": "South America - AP News",
      "published": "2026-12-23T06:19:40+00:00",
      "summary": "South America AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#5",
      "title": "Clint Eastwood fell in love with golf and Pebble Beach and they loved him back - AP News",
      "published": "2026-12-23T05:46:00+00:00",
      "summary": "Clint Eastwood fell in love with golf and Pebble Beach and they loved him back AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#6",
      "title": "Bomb kills a marine and wounds a second outside a southern Philippines church - AP News",
      "published": "2026-12-23T05:45:00+00:00",
      "summary": "Bomb kills a marine and wounds a second outside a southern Philippines church AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#7",
      "title": "A commuter train derails in morning rush hour in Tokyo, injuring 5 - AP News",
      "published": "2026-12-23T05:20:00+00:00",
      "summary": "A commuter train derails in morning rush hour in Tokyo, injuring 5 AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#8",
      "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel - AP News",
      "published": "2026-12-23T05:16:00+00:00",
      "summary": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#9",
      "title": "Obituaries: Notable people who died - AP News",
      "published": "2026-12-23T05:10:40+00:00",
      "summary": "Obituaries: Notable people who died AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#10",
      "title": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis tribute to Clint Eastwood after his death at 96 - AP News",
      "published": "2026-12-23T04:57:00+00:00",
      "summary": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis tribute to Clint Eastwood after his death at 96 AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#11",
      "title": "Families grieving Ebola deaths in Congo wish for a little Christmas joy - AP News",
      "published": "2026-12-23T04:02:00+00:00",
      "summary": "Families grieving Ebola deaths in Congo wish for a little Christmas joy AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#12",
      "title": "A list of notable films directed by and starring Clint Eastwood - AP News",
      "published": "2026-12-23T03:46:00+00:00",
      "summary": "A list of notable films directed by and starring Clint Eastwood AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#13",
      "title": "Durant attorney slams Nike's decision, saying shoe giant must explain why it terminated deal - AP News",
      "published": "2026-12-23T03:38:00+00:00",
      "summary": "Durant attorney slams Nike's decision, saying shoe giant must explain why it terminated deal AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#14",
      "title": "US military kills 2 in strike on alleged drug boat in Caribbean - AP News",
      "published": "2026-12-23T03:32:34+00:00",
      "summary": "US military kills 2 in strike on alleged drug boat in Caribbean AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#15",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-23T03:10:04+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#16",
      "title": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran - AP News",
      "published": "2026-12-23T03:03:00+00:00",
      "summary": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season - AP News",
-     "published": "2026-12-23T02:48:00+00:00",
-     "summary": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season AP News"
-    },
-    {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "See the world in vertical: Top photos by AP photojournalists - AP News",
      "published": "2026-12-23T01:44:00+00:00",
      "summary": "See the world in vertical: Top photos by AP photojournalists AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "NCAA says new law clears way for athletes to play a fifth year and perhaps end spate of lawsuits - AP News",
      "published": "2026-12-23T01:37:00+00:00",
      "summary": "NCAA says new law clears way for athletes to play a fifth year and perhaps end spate of lawsuits AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker - AP News",
      "published": "2026-12-23T01:34:00+00:00",
      "summary": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "Golf - AP News",
      "published": "2026-12-23T00:47:13+00:00",
      "summary": "Golf AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions - AP News",
      "published": "2026-12-23T00:33:00+00:00",
      "summary": "US and Brazil recognize each other’s ambassadors, easing recent tensions AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt - AP News",
      "published": "2026-12-23T00:18:00+00:00",
      "summary": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees - AP News",
      "published": "2026-12-23T00:02:00+00:00",
      "summary": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme - AP News",
      "published": "2026-12-22T23:46:00+00:00",
      "summary": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount - AP News",
-     "published": "2026-12-22T23:30:00+00:00",
-     "summary": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount AP News"
     }
    ]
   },
@@ -375,12 +375,6 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
      "title": "An Even Bigger War in the Horn of Africa",
      "published": "2026-12-17T09:00:01+00:00",
      "summary": "The conflicts in Sudan and Ethiopia are merging."
-    },
-    {
-     "ref": "foreign_affairs#6",
-     "title": "Only AI Can Govern AI",
-     "published": "2026-12-16T09:00:00+00:00",
-     "summary": "Why existing tech regulations fall short."
     }
    ]
   },
@@ -390,153 +384,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
+     "published": "2026-12-23T08:57:58+00:00",
+     "summary": "Europe bets on factory know-how in AI robot race against US, China Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast - Reuters",
      "published": "2026-12-23T08:27:08+00:00",
      "summary": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
+     "title": "Greenland wants prosperity payoff from US and Danish military buildup - Reuters",
+     "published": "2026-12-23T08:10:09+00:00",
+     "summary": "Greenland wants prosperity payoff from US and Danish military buildup Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
      "published": "2026-12-23T07:39:44+00:00",
      "summary": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "German minister urges TikTok to open European ownership talks - Reuters",
      "published": "2026-12-23T07:33:09+00:00",
      "summary": "German minister urges TikTok to open European ownership talks Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election - Reuters",
      "published": "2026-12-23T07:23:56+00:00",
      "summary": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters",
      "published": "2026-12-23T07:15:50+00:00",
      "summary": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "Israel open to Syria dialogue, Israeli PM says after meeting Trump - Reuters",
      "published": "2026-12-23T07:01:15+00:00",
      "summary": "Israel open to Syria dialogue, Israeli PM says after meeting Trump Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#8",
      "title": "Philippine Congress approves Vicente Sotto as vice president - Reuters",
      "published": "2026-12-23T06:59:47+00:00",
      "summary": "Philippine Congress approves Vicente Sotto as vice president Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
      "published": "2026-12-23T06:45:40+00:00",
      "summary": "Hezbollah steps up anti-government protests in Lebanon Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD - Reuters",
      "published": "2026-12-23T06:41:01+00:00",
      "summary": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "Stocks stumble as sweeping US chip curbs revive AI doubts - Reuters",
      "published": "2026-12-23T06:36:54+00:00",
      "summary": "Stocks stumble as sweeping US chip curbs revive AI doubts Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
+     "title": "South African rand under pressure as focus turns to US inflation - Reuters",
+     "published": "2026-12-23T06:19:43+00:00",
+     "summary": "South African rand under pressure as focus turns to US inflation Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
      "title": "Gold muted as markets await US inflation data - Reuters",
      "published": "2026-12-23T06:05:55+00:00",
      "summary": "Gold muted as markets await US inflation data Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#14",
      "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
      "published": "2026-12-23T06:02:23+00:00",
      "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#15",
      "title": "Morning Bid: The good, the bad and the AI - Reuters",
      "published": "2026-12-23T05:39:03+00:00",
      "summary": "Morning Bid: The good, the bad and the AI Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#16",
      "title": "US military says it struck vessel in Caribbean, killing two - Reuters",
      "published": "2026-12-23T05:33:43+00:00",
      "summary": "US military says it struck vessel in Caribbean, killing two Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#17",
      "title": "Dollar holds just shy of 21-month high as traders eye inflation - Reuters",
      "published": "2026-12-23T05:24:34+00:00",
      "summary": "Dollar holds just shy of 21-month high as traders eye inflation Reuters"
     },
     {
-     "ref": "reuters_world#15",
-     "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
-     "published": "2026-12-23T05:21:37+00:00",
-     "summary": "Europe bets on factory know-how in AI robot race against US, China Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "South Korean students to march on parliament over chief justice's impeachment - Reuters",
      "published": "2026-12-23T05:13:42+00:00",
      "summary": "South Korean students to march on parliament over chief justice's impeachment Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
      "title": "Trump names energy official Jarrod Agen as White House communications director - Reuters",
      "published": "2026-12-23T04:21:32+00:00",
      "summary": "Trump names energy official Jarrod Agen as White House communications director Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
      "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
      "published": "2026-12-23T04:09:26+00:00",
      "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#21",
      "title": "India coal mine recovery stalls as flooded tunnels pose fresh challenge - Reuters",
      "published": "2026-12-23T03:30:58+00:00",
      "summary": "India coal mine recovery stalls as flooded tunnels pose fresh challenge Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#22",
      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
      "published": "2026-12-23T03:08:08+00:00",
      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#23",
      "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades - Reuters",
      "published": "2026-12-23T02:49:13+00:00",
      "summary": "Israeli-occupied south Lebanon on edge as UN force exits after decades Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#24",
      "title": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa - Reuters",
      "published": "2026-12-23T01:53:48+00:00",
      "summary": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Australia's securities regulator to suspend online services until January 4 - Reuters",
-     "published": "2026-12-23T01:25:43+00:00",
-     "summary": "Australia's securities regulator to suspend online services until January 4 Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Five facts about the American Red Cross headquarters building in Washington - Reuters",
-     "published": "2026-12-23T01:09:23+00:00",
-     "summary": "Five facts about the American Red Cross headquarters building in Washington Reuters"
     }
    ]
   }
