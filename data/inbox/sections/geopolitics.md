@@ -18,15 +18,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "International News - AP News",
-     "published": "2026-12-23T08:50:48+00:00",
-     "summary": "International News AP News"
+     "title": "Violence - AP News",
+     "published": "2026-12-23T09:25:54+00:00",
+     "summary": "Violence AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Violence - AP News",
-     "published": "2026-12-23T08:26:49+00:00",
-     "summary": "Violence AP News"
+     "title": "International News - AP News",
+     "published": "2026-12-23T08:50:48+00:00",
+     "summary": "International News AP News"
     },
     {
      "ref": "ap_world#2",
@@ -60,15 +60,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#7",
-     "title": "A commuter train derails in morning rush hour in Tokyo, injuring 5 - AP News",
-     "published": "2026-12-23T05:20:00+00:00",
-     "summary": "A commuter train derails in morning rush hour in Tokyo, injuring 5 AP News"
+     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel - AP News",
+     "published": "2026-12-23T05:42:00+00:00",
+     "summary": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel - AP News",
-     "published": "2026-12-23T05:16:00+00:00",
-     "summary": "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel AP News"
+     "title": "A commuter train derails in morning rush hour in Tokyo, injuring 5 - AP News",
+     "published": "2026-12-23T05:20:00+00:00",
+     "summary": "A commuter train derails in morning rush hour in Tokyo, injuring 5 AP News"
     },
     {
      "ref": "ap_world#9",
@@ -138,33 +138,33 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#20",
-     "title": "Golf - AP News",
-     "published": "2026-12-23T00:47:13+00:00",
-     "summary": "Golf AP News"
-    },
-    {
-     "ref": "ap_world#21",
      "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions - AP News",
      "published": "2026-12-23T00:33:00+00:00",
      "summary": "US and Brazil recognize each other’s ambassadors, easing recent tensions AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#21",
      "title": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt - AP News",
      "published": "2026-12-23T00:18:00+00:00",
      "summary": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#22",
      "title": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees - AP News",
      "published": "2026-12-23T00:02:00+00:00",
      "summary": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees AP News"
     },
     {
-     "ref": "ap_world#24",
+     "ref": "ap_world#23",
      "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme - AP News",
      "published": "2026-12-22T23:46:00+00:00",
      "summary": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme AP News"
+    },
+    {
+     "ref": "ap_world#24",
+     "title": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount - AP News",
+     "published": "2026-12-22T23:30:00+00:00",
+     "summary": "Chileans brace for a lean Christmas as unemployment rises and recession fears mount AP News"
     }
    ]
   },
@@ -174,21 +174,21 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "published": "2026-12-23T09:23:59+00:00",
+     "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
      "published": "2026-12-23T08:04:26+00:00",
      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
      "published": "2026-12-23T08:03:46+00:00",
      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
-     "ref": "bbc_world#2",
-     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-     "published": "2026-12-23T07:21:26+00:00",
-     "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
     },
     {
      "ref": "bbc_world#3",
@@ -384,153 +384,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Dollar holds near 21-month high ahead of final US inflation reading of the year - Reuters",
+     "published": "2026-12-23T09:22:33+00:00",
+     "summary": "Dollar holds near 21-month high ahead of final US inflation reading of the year Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters",
+     "published": "2026-12-23T09:18:54+00:00",
+     "summary": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
      "published": "2026-12-23T08:57:58+00:00",
      "summary": "Europe bets on factory know-how in AI robot race against US, China Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#3",
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+     "published": "2026-12-23T08:49:57+00:00",
+     "summary": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast - Reuters",
      "published": "2026-12-23T08:27:08+00:00",
      "summary": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#5",
+     "title": "Israel agrees to Syria dialogue, PM says after meeting Trump - Reuters",
+     "published": "2026-12-23T08:20:22+00:00",
+     "summary": "Israel agrees to Syria dialogue, PM says after meeting Trump Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
      "title": "Greenland wants prosperity payoff from US and Danish military buildup - Reuters",
      "published": "2026-12-23T08:10:09+00:00",
      "summary": "Greenland wants prosperity payoff from US and Danish military buildup Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#7",
+     "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
+     "published": "2026-12-23T08:02:44+00:00",
+     "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
+     "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+     "published": "2026-12-23T07:59:34+00:00",
+     "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
      "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
      "published": "2026-12-23T07:39:44+00:00",
      "summary": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#10",
      "title": "German minister urges TikTok to open European ownership talks - Reuters",
      "published": "2026-12-23T07:33:09+00:00",
      "summary": "German minister urges TikTok to open European ownership talks Reuters"
     },
     {
-     "ref": "reuters_world#5",
-     "title": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election - Reuters",
-     "published": "2026-12-23T07:23:56+00:00",
-     "summary": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election Reuters"
+     "ref": "reuters_world#11",
+     "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike - Reuters",
+     "published": "2026-12-23T07:25:43+00:00",
+     "summary": "Nepal receives bodies of four peacekeepers killed in Israeli strike Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#12",
      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Reuters",
      "published": "2026-12-23T07:15:50+00:00",
      "summary": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on Reuters"
     },
     {
-     "ref": "reuters_world#7",
-     "title": "Israel open to Syria dialogue, Israeli PM says after meeting Trump - Reuters",
-     "published": "2026-12-23T07:01:15+00:00",
-     "summary": "Israel open to Syria dialogue, Israeli PM says after meeting Trump Reuters"
+     "ref": "reuters_world#13",
+     "title": "Chastened by the US midterms, data center industry tries to win over wary Americans - Reuters",
+     "published": "2026-12-23T07:03:02+00:00",
+     "summary": "Chastened by the US midterms, data center industry tries to win over wary Americans Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#14",
      "title": "Philippine Congress approves Vicente Sotto as vice president - Reuters",
      "published": "2026-12-23T06:59:47+00:00",
      "summary": "Philippine Congress approves Vicente Sotto as vice president Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#15",
      "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
      "published": "2026-12-23T06:45:40+00:00",
      "summary": "Hezbollah steps up anti-government protests in Lebanon Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#16",
      "title": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD - Reuters",
      "published": "2026-12-23T06:41:01+00:00",
      "summary": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#17",
      "title": "Stocks stumble as sweeping US chip curbs revive AI doubts - Reuters",
      "published": "2026-12-23T06:36:54+00:00",
      "summary": "Stocks stumble as sweeping US chip curbs revive AI doubts Reuters"
     },
     {
-     "ref": "reuters_world#12",
-     "title": "South African rand under pressure as focus turns to US inflation - Reuters",
-     "published": "2026-12-23T06:19:43+00:00",
-     "summary": "South African rand under pressure as focus turns to US inflation Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#18",
      "title": "Gold muted as markets await US inflation data - Reuters",
      "published": "2026-12-23T06:05:55+00:00",
      "summary": "Gold muted as markets await US inflation data Reuters"
     },
     {
-     "ref": "reuters_world#14",
-     "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
-     "published": "2026-12-23T06:02:23+00:00",
-     "summary": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#19",
      "title": "Morning Bid: The good, the bad and the AI - Reuters",
      "published": "2026-12-23T05:39:03+00:00",
      "summary": "Morning Bid: The good, the bad and the AI Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#20",
      "title": "US military says it struck vessel in Caribbean, killing two - Reuters",
      "published": "2026-12-23T05:33:43+00:00",
      "summary": "US military says it struck vessel in Caribbean, killing two Reuters"
     },
     {
-     "ref": "reuters_world#17",
-     "title": "Dollar holds just shy of 21-month high as traders eye inflation - Reuters",
-     "published": "2026-12-23T05:24:34+00:00",
-     "summary": "Dollar holds just shy of 21-month high as traders eye inflation Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#21",
      "title": "South Korean students to march on parliament over chief justice's impeachment - Reuters",
      "published": "2026-12-23T05:13:42+00:00",
      "summary": "South Korean students to march on parliament over chief justice's impeachment Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#22",
      "title": "Trump names energy official Jarrod Agen as White House communications director - Reuters",
      "published": "2026-12-23T04:21:32+00:00",
      "summary": "Trump names energy official Jarrod Agen as White House communications director Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#23",
      "title": "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
      "published": "2026-12-23T04:09:26+00:00",
      "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban government says Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#24",
      "title": "India coal mine recovery stalls as flooded tunnels pose fresh challenge - Reuters",
      "published": "2026-12-23T03:30:58+00:00",
      "summary": "India coal mine recovery stalls as flooded tunnels pose fresh challenge Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-     "published": "2026-12-23T03:08:08+00:00",
-     "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades - Reuters",
-     "published": "2026-12-23T02:49:13+00:00",
-     "summary": "Israeli-occupied south Lebanon on edge as UN force exits after decades Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa - Reuters",
-     "published": "2026-12-23T01:53:48+00:00",
-     "summary": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa Reuters"
     }
    ]
   }

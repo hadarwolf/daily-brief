@@ -251,12 +251,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים",
      "published": "2026-12-21T10:03:30+00:00",
      "summary": "\"הכל התחיל ליד המיטה של אמא שלי בבית החולים, שם ראיתי איך מידע הולך לאיבוד בין משמרות\", מספר היזם דורון לוי, שפיתח מוצר בשם Fenix Health. כמה חודשים אחרי, המוצר שנולד אז כבר הגיע ללקוחות ראשונים, והיום (ב') הוא נרכש על ידי Bioforum הישראלית במיליוני דולרים. עצר את האחות מלתת מנה כפולה בשיחה עם גיקטיים […] The post אקזיט של איש אחד: עצר טעות רפואית אצל אמו – ומוכר עכשיו את הפיתוח במיליוני דולרים ap"
-    },
-    {
-     "ref": "geektime#18",
-     "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
-     "published": "2026-12-21T09:18:25+00:00",
-     "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה נראות שונות, אך הסיבה שלהן זהה: […] The post הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור appeared first on גיקטיים ."
     }
    ]
   },
@@ -268,19 +262,19 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
      "published": "2026-12-23T04:44:21+00:00",
-     "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 164 # Comments: 11"
+     "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 177 # Comments: 14"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "The bitter lesson is still upon us",
      "published": "2026-12-23T02:59:09+00:00",
-     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 152 # Comments: 75"
+     "summary": "Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/ Comments URL: https://news.ycombinator.com/item?id=51017768 Points: 165 # Comments: 85"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Clint Eastwood has died",
      "published": "2026-12-23T01:42:43+00:00",
-     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 655 # Comments: 151"
+     "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 684 # Comments: 154"
     },
     {
      "ref": "hn_frontpage#3",
@@ -292,31 +286,31 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#4",
      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
      "published": "2026-12-22T22:02:33+00:00",
-     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 306 # Comments: 75"
+     "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 315 # Comments: 80"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "The Blood programming language",
      "published": "2026-12-22T20:37:35+00:00",
-     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 475 # Comments: 239"
+     "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 481 # Comments: 247"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Verified ZDR",
      "published": "2026-12-22T20:33:31+00:00",
-     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 472 # Comments: 211"
+     "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 474 # Comments: 212"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Google got Gemini back to the frontier",
      "published": "2026-12-22T19:47:35+00:00",
-     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 403 # Comments: 193"
+     "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 411 # Comments: 200"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Starship Caught",
      "published": "2026-12-22T19:46:26+00:00",
-     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1450 # Comments: 757"
+     "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1474 # Comments: 765"
     },
     {
      "ref": "hn_frontpage#9",
@@ -328,19 +322,19 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#10",
      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
      "published": "2026-12-22T15:58:09+00:00",
-     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1481 # Comments: 304"
+     "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1492 # Comments: 307"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Ask HN: Best book you read in 2026?",
      "published": "2026-12-22T15:24:53+00:00",
-     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 379 # Comments: 540"
+     "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 387 # Comments: 556"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "New York governor vetoes threat to the open web",
      "published": "2026-12-21T22:11:36+00:00",
-     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 435 # Comments: 110"
+     "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 441 # Comments: 113"
     }
    ]
   },

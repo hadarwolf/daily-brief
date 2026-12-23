@@ -528,129 +528,129 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Celtic's Trusty attracting MLS interest - gossip",
+     "published": "2026-12-23T09:08:01+00:00",
+     "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "Podcast: A manager isn't just for Christmas",
+     "published": "2026-12-23T08:00:00+00:00",
+     "summary": "Hired, Fired and Under Pressure: management in the Scottish Premiership."
+    },
+    {
+     "ref": "bbc_football#2",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-23T07:07:41+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#3",
      "title": "'What happened to us can happen today' - Man Utd's relegation warning",
      "published": "2026-12-23T06:57:24+00:00",
      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
     },
     {
-     "ref": "bbc_football#2",
-     "title": "Ruiz leaves Brighton after only four months",
-     "published": "2026-12-23T00:14:21+00:00",
-     "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
-    },
-    {
-     "ref": "bbc_football#3",
-     "title": "Ruiz leaves Brighton after only four months",
-     "published": "2026-12-23T00:14:21+00:00",
-     "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
-    },
-    {
      "ref": "bbc_football#4",
+     "title": "Ruiz leaves Brighton after only four months",
+     "published": "2026-12-23T00:14:21+00:00",
+     "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    },
+    {
+     "ref": "bbc_football#5",
+     "title": "Ruiz leaves Brighton after only four months",
+     "published": "2026-12-23T00:14:21+00:00",
+     "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    },
+    {
+     "ref": "bbc_football#6",
      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
      "published": "2026-12-22T21:29:19+00:00",
      "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#7",
      "title": "Sunderland want Amad return - Wednesday's gossip",
      "published": "2026-12-22T21:18:22+00:00",
      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#8",
      "title": "Ipswich close to appointing England assistant Barry",
      "published": "2026-12-22T20:19:51+00:00",
      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#9",
      "title": "Man Utd consider move for England striker Toney",
      "published": "2026-12-22T19:46:42+00:00",
      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window."
     },
     {
-     "ref": "bbc_football#8",
-     "title": "Kerr to rejoin Chelsea - just six months after leaving",
-     "published": "2026-12-22T19:28:20+00:00",
-     "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
-    },
-    {
-     "ref": "bbc_football#9",
-     "title": "Kerr to rejoin Chelsea - just six months after leaving",
-     "published": "2026-12-22T19:28:20+00:00",
-     "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
-    },
-    {
      "ref": "bbc_football#10",
+     "title": "Kerr to rejoin Chelsea - just six months after leaving",
+     "published": "2026-12-22T19:28:20+00:00",
+     "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
+    },
+    {
+     "ref": "bbc_football#11",
+     "title": "Kerr to rejoin Chelsea - just six months after leaving",
+     "published": "2026-12-22T19:28:20+00:00",
+     "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
+    },
+    {
+     "ref": "bbc_football#12",
      "title": "Six members of Maradona's medical team guilty of contributing to his death",
      "published": "2026-12-22T17:58:06+00:00",
      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#13",
      "title": "Bellingham takes nan as he is honoured by hometown",
      "published": "2026-12-22T17:29:46+00:00",
      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#14",
      "title": "Court upholds Rubiales conviction over World Cup kiss",
      "published": "2026-12-22T16:41:08+00:00",
      "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#15",
      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
      "published": "2026-12-22T16:41:08+00:00",
      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#16",
      "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
      "published": "2026-12-22T16:23:49+00:00",
      "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
     },
     {
-     "ref": "bbc_football#15",
-     "title": "Rangers hit with ticket sanctions over fans' pyro use",
-     "published": "2026-12-22T15:42:35+00:00",
-     "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
-    },
-    {
-     "ref": "bbc_football#16",
-     "title": "Rangers hit with ticket sanctions over fans' pyro use",
-     "published": "2026-12-22T15:42:35+00:00",
-     "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
-    },
-    {
      "ref": "bbc_football#17",
+     "title": "Rangers hit with ticket sanctions over fans' pyro use",
+     "published": "2026-12-22T15:42:35+00:00",
+     "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
+    },
+    {
+     "ref": "bbc_football#18",
+     "title": "Rangers hit with ticket sanctions over fans' pyro use",
+     "published": "2026-12-22T15:42:35+00:00",
+     "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
+    },
+    {
+     "ref": "bbc_football#19",
      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
      "published": "2026-12-22T15:33:06+00:00",
      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#20",
      "title": "Blackburn post loss of £15.8m despite player sales",
      "published": "2026-12-22T15:06:09+00:00",
      "summary": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales."
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "Scotland forward Davidson to join Tottenham",
-     "published": "2026-12-22T14:43:21+00:00",
-     "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
-    },
-    {
-     "ref": "bbc_football#20",
-     "title": "Scotland forward Davidson to join Tottenham",
-     "published": "2026-12-22T14:43:21+00:00",
-     "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
     },
     {
      "ref": "bbc_football#21",
@@ -660,21 +660,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#22",
-     "title": "Richarlison agrees to join Trabzonspor from Tottenham",
-     "published": "2026-12-22T13:27:14+00:00",
-     "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side."
+     "title": "Scotland forward Davidson to join Tottenham",
+     "published": "2026-12-22T14:43:21+00:00",
+     "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
     },
     {
      "ref": "bbc_football#23",
-     "title": "Legia Warsaw fans sentenced over Villa clashes",
-     "published": "2026-12-22T12:59:55+00:00",
-     "summary": "The eight were given suspended prison terms over clashes in 2023 in Birmingham."
+     "title": "Scotland forward Davidson to join Tottenham",
+     "published": "2026-12-22T14:43:21+00:00",
+     "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
     },
     {
      "ref": "bbc_football#24",
-     "title": "Imps lost £1.9m in League One title-winning season",
-     "published": "2026-12-22T11:21:29+00:00",
-     "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title."
+     "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+     "published": "2026-12-22T13:27:14+00:00",
+     "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side."
     }
    ]
   },
