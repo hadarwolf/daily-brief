@@ -1,0 +1,92 @@
+{
+  "section": "geopolitics",
+  "date": "2026-12-24",
+  "title_en": "Geopolitics",
+  "title_he": "גיאופוליטיקה",
+  "default_lang": "en",
+  "generated_at": "2026-12-24T03:51:36+00:00",
+  "stories": [
+    {
+      "id": "us-china-trade-truce-extension",
+      "kind": "analysis",
+      "en": {
+        "headline": "US and China extend trade truce by six months, but the chip fight underneath hasn't gone away",
+        "scroll": "The US and China agreed to extend their trade truce to July 2027, buying time on tariffs even as a new chip-export bill and Chinese threats to curb rare-earth exports keep the deeper conflict alive.",
+        "coffee": "The US and China agreed to push the expiration of their tariff truce — the Busan Agreement — from its original deadline to July 2027, Treasury Secretary Scott Bessent said, and markets took it as good news: Asian and US stocks rallied, and shares in rare-earth miners actually fell as the threat of a near-term supply disruption eased. Oil and gold also moved on the news.\n\nBut the extension papers over, rather than resolves, the fight that matters most: semiconductors. Congress has just passed what it calls the \"strongest package of export controls of all time\" on chips and chipmaking equipment, which China calls \"coercion,\" and Beijing is reportedly weighing broader rare-earth export curbs in response — the same leverage it used to force earlier concessions, since China dominates global processing of the minerals needed for everything from EVs to missiles. Whether President Trump signs or vetoes the chip bill is now the bigger swing factor than the truce extension itself.",
+        "deep": "## What was actually extended\n\nThe US and China agreed to move the expiration of their tariff truce — reached earlier under what's being called the Busan Agreement — out to July 2027, according to Treasury Secretary Scott Bessent. A truce extension is not a resolution: it's an agreement to keep existing tariff levels in place rather than let them snap back up, giving both sides more time to negotiate without immediate economic pain. Markets reacted accordingly, with US and Asian stocks rising and both oil and rare-earth mining stocks easing off recent highs as the near-term disruption risk fell.\n\n## The real fight is over chips, not tariffs\n\nThe tariff truce is the visible, easily-announced part of the US-China relationship. The harder, less visible fight is over semiconductors and the rare-earth minerals needed to make them and a wide range of other technology. The US Congress has passed a chip-export bill that it describes as the toughest package of controls ever assembled, aimed at restricting the flow of advanced chips and chipmaking equipment to China. Beijing has called this \"coercion\" and, according to Reuters sourcing, is weighing a broader crackdown on rare-earth exports — the same tool it has used before to extract concessions, since China controls the large majority of global processing capacity for these minerals, not just mining.\n\n## Why this matters beyond the headline\n\nThis is a textbook case of asymmetric leverage: the US has chip design and manufacturing equipment that China badly wants, and China has near-monopoly control over the refined minerals that chipmaking — and much of modern manufacturing — depends on. Each side's strongest card is the other's biggest vulnerability, which is why neither a trade truce nor an export-control bill ends the underlying standoff; they just set the terms under which it continues.\n\n## What changes next\n\nThe immediate variable is whether President Trump signs or vetoes the congressional chip bill — WSJ reporting suggests even his own administration has sent mixed signals, and markets have been swinging on exactly that uncertainty. If he signs it, expect China's rare-earth response to escalate quickly; if he vetoes or waters it down, expect it to be read in Beijing as leverage for further concessions elsewhere, including on the rare-earth front. Either way, the six-month truce extension buys calendar time, not resolution — markets should expect this fight to resurface well before July 2027."
+      },
+      "he": {
+        "headline": "ארה\"ב וסין מאריכות את שביתת הנשק הסחרית בחצי שנה, אך מלחמת השבבים מתחתיה לא נעלמה",
+        "scroll": "ארה\"ב וסין הסכימו להאריך את שביתת הנשק הסחרית עד יולי 2027, אך הצעת חוק חדשה להגבלת ייצוא שבבים ואיום סיני להגביל יצוא אדמות נדירות משאירים את העימות האמיתי פעיל.",
+        "coffee": "ארה\"ב וסין הסכימו לדחות את מועד פקיעת שביתת הנשק הסחרית ביניהן — המכונה הסכם בוסאן — עד יולי 2027, כך אמר שר האוצר האמריקאי סקוט בסנט, והשווקים קיבלו זאת כבשורה טובה: המניות באסיה ובארה\"ב עלו, ומניות של חברות כרייה לאדמות נדירות דווקא ירדו לאחר שהאיום על שיבוש אספקה קרוב נחלש. גם מחירי הנפט והזהב הגיבו לידיעה.\n\nאבל ההארכה מטשטשת, ולא פותרת, את העימות שבאמת חשוב: שבבים. הקונגרס האמריקאי העביר לאחרונה את מה שהוא מכנה \"חבילת הגבלות היצוא החזקה ביותר אי פעם\" על שבבים וציוד לייצורם, מהלך שסין מכנה \"כפייה\", ולפי דיווחים בייג'ינג שוקלת הגבלות רחבות יותר על יצוא אדמות נדירות בתגובה — אותו מנוף שבו השתמשה בעבר כדי לסחוט ויתורים, שכן סין שולטת ברוב הגלובלי של עיבוד המינרלים הדרושים לכל דבר, מרכבים חשמליים ועד טילים. השאלה אם הנשיא טראמפ יחתום על הצעת החוק לשבבים או יטיל וטו היא כעת גורם משמעותי יותר מהארכת שביתת הנשק עצמה.",
+        "deep": "## מה בעצם הוארך\n\nארה\"ב וסין הסכימו לדחות את מועד פקיעת שביתת הנשק הסחרית ביניהן — שהושגה קודם לכן במה שמכונה הסכם בוסאן — עד יולי 2027, לפי שר האוצר סקוט בסנט. הארכת שביתת נשק אינה פתרון: זו הסכמה לשמר את רמות המכסים הקיימות במקום לאפשר להן לקפוץ בחזרה, וזה מעניק לשני הצדדים זמן נוסף למשא ומתן בלי כאב כלכלי מיידי. השווקים הגיבו בהתאם, עם עליות במניות בארה\"ב ובאסיה, ונסיגה קלה במניות נפט וכרייה לאדמות נדירות לאחר שסיכון השיבוש הקרוב ירד.\n\n## העימות האמיתי הוא על שבבים, לא מכסים\n\nשביתת הנשק הסחרית היא החלק הגלוי והקל להכרזה ביחסי ארה\"ב-סין. המאבק הקשה והפחות גלוי הוא על מוליכים למחצה (שבבים) ועל המינרלים הנדירים הדרושים לייצורם ולמגוון רחב של טכנולוגיות נוספות. הקונגרס האמריקאי העביר הצעת חוק להגבלת יצוא שבבים שהוא מתאר כחבילת ההגבלות הקשה ביותר שהורכבה אי פעם, שמטרתה להגביל את זרימת השבבים המתקדמים וציוד הייצור שלהם לסין. בייג'ינג כינתה זאת \"כפייה\" ולפי מקורות של רויטרס שוקלת מהלך רחב יותר להגבלת יצוא אדמות נדירות — אותו כלי שבו השתמשה בעבר כדי לסחוט ויתורים, שכן סין שולטת ברוב הגדול של יכולת העיבוד הגלובלית של מינרלים אלה, לא רק בכרייה שלהם.\n\n## למה זה חשוב מעבר לכותרת\n\nזהו מקרה קלאסי של מינוף אסימטרי: לארה\"ב יש עיצוב שבבים וציוד ייצור שסין מאוד רוצה, ולסין יש שליטה כמעט מונופוליסטית במינרלים המזוקקים שעליהם מתבססים ייצור השבבים וחלק גדול מהייצור המודרני. הקלף החזק ביותר של כל צד הוא נקודת התורפה הגדולה ביותר של הצד השני, וזו הסיבה שלא שביתת נשק סחרית ולא חוק הגבלות יצוא מסיימים את העימות הבסיסי; הם רק קובעים את התנאים שבהם הוא ממשיך.\n\n## מה ישתנה בהמשך\n\nהמשתנה המיידי הוא האם הנשיא טראמפ יחתום על הצעת החוק לשבבים שאישר הקונגרס או יטיל עליה וטו — דיווחי ה-WSJ מצביעים על כך שאפילו הממשל שלו עצמו שידר סימנים מעורבים, והשווקים התנדנדו בדיוק סביב אי-הוודאות הזו. אם יחתום, סביר שהתגובה הסינית בתחום אדמות נדירות תסלים במהירות; אם יטיל וטו או ירכך את החוק, סביר שבבייג'ינג יקראו זאת כמינוף לוויתורים נוספים, כולל בחזית אדמות הנדירות. בכל מקרה, הארכת שביתת הנשק בחצי שנה קונה זמן לוח שנה, לא פתרון — והשווקים צריכים לצפות שהעימות הזה יצוץ שוב הרבה לפני יולי 2027."
+      },
+      "tags": [
+        "us-china",
+        "trade-truce",
+        "chips",
+        "rare-earths"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News — World",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-christmas-ceasefire-strikes",
+      "kind": "analysis",
+      "en": {
+        "headline": "Russia strikes Ukraine hours before a Christmas truce it just agreed to extend",
+        "scroll": "Russian missile strikes killed at least 20 people across Ukraine hours before a two-day Christmas ceasefire, even as Zelenskiy says Kyiv is ready to extend the truce beyond the holidays.",
+        "coffee": "Russian missile attacks killed at least 20 people across Ukraine, including a mother and her two daughters in Zaporizhzhia, in the hours before a two-day Christmas ceasefire brokered as part of the broader diplomatic push led by Trump. Kyiv's power grid took further damage from strikes on the capital, and a kindergarten and homes were hit, even as President Zelenskiy told Axios that Ukraine is ready to extend the ceasefire past the holidays.\n\nThe pattern — a surge in strikes right before a pause takes effect — is a familiar one in this war, and it says something about how fragile any ceasefire architecture remains. Finland's claim that it shot down an unmanned object crossing from Russia adds a separate data point about how the conflict keeps testing boundaries well beyond Ukraine itself.",
+        "deep": "## What happened\n\nRussian missile strikes killed at least 20 people across Ukraine in the hours before a two-day Christmas ceasefire took effect, with casualties including a mother and her two daughters in Zaporizhzhia and further damage to Kyiv's power grid, homes and a kindergarten from strikes on the capital. The timing — a last push of strikes immediately before a truce — has recurred through the war whenever a pause has been negotiated, whether for political cover, military positioning, or both.\n\n## The diplomatic backdrop\n\nThe ceasefire sits inside a broader push associated with President Trump, and President Zelenskiy has told Axios that Ukraine is ready to extend the truce beyond the holiday period — a signal that Kyiv wants to be seen as the side offering to extend calm, even as it absorbs the pre-truce strikes. Whether Russia reciprocates that openness, or treats the holiday pause as a tactical breather before resuming strikes, is the question that will define whether this becomes a real diplomatic opening or just a 48-hour pause.\n\n## A wider pattern of escalation at the edges\n\nSeparately, Finland said it shot down an unmanned object after it crossed its eastern border with Russia, without confirming whether it had been launched from Russian territory. Serbia, meanwhile, is investigating suspected Russian sabotage behind deadly blasts at an explosives plant. Neither incident is proof of direct escalation, but together they describe a war whose effects keep reaching beyond Ukraine's own borders, into the wider security environment of NATO's eastern flank.\n\n## What to watch\n\nThe real test is not the two-day pause itself but what happens immediately after it lapses: whether strikes resume at the pre-truce tempo, whether Zelenskiy's offer to extend gets a Russian answer, and whether incidents like Finland's intercepted object or Serbia's suspected sabotage multiply into something that draws in actors beyond Russia and Ukraine directly."
+      },
+      "he": {
+        "headline": "רוסיה תוקפת את אוקראינה שעות לפני הפסקת האש לחג המולד שהיא עצמה הסכימה להאריך",
+        "scroll": "תקיפות טילים רוסיות הרגו לפחות 20 בני אדם ברחבי אוקראינה שעות לפני הפסקת אש דו-יומית לחג המולד, גם כשזלנסקי אומר שקייב מוכנה להאריך אותה מעבר לחגים.",
+        "coffee": "תקיפות טילים רוסיות הרגו לפחות 20 בני אדם ברחבי אוקראינה, ובהם אם ושתי בנותיה בזאפוריז'יה, בשעות שלפני תחילתה של הפסקת אש דו-יומית לחג המולד שגובשה כחלק מהמהלך הדיפלומטי הרחב יותר שמוביל טראמפ. רשת החשמל של קייב ספגה נזק נוסף מתקיפות על הבירה, וגן ילדים ובתי מגורים נפגעו, גם כשהנשיא זלנסקי אמר ל-Axios שאוקראינה מוכנה להאריך את הפסקת האש מעבר לתקופת החגים.\n\nהדפוס — גל תקיפות ממש לפני כניסת הפסקה לתוקף — מוכר במלחמה הזו, והוא אומר משהו על עד כמה שברירית נותרת כל מתכונת של הפסקת אש. הטענה הפינית שהיא יירטה עצם בלתי מאויש שחצה אליה מרוסיה מוסיפה נתון נפרד על כך שהסכסוך ממשיך לבחון גבולות הרבה מעבר לאוקראינה עצמה.",
+        "deep": "## מה קרה\n\nתקיפות טילים רוסיות הרגו לפחות 20 בני אדם ברחבי אוקראינה בשעות שלפני כניסתה לתוקף של הפסקת אש דו-יומית לחג המולד, כשההרוגים כוללים אם ושתי בנותיה בזאפוריז'יה, ונזק נוסף לרשת החשמל של קייב, לבתי מגורים ולגן ילדים מתקיפות על הבירה. התזמון — גל אחרון של תקיפות ממש לפני כניסת הפסקה לתוקף — חזר על עצמו לאורך המלחמה בכל פעם שגובשה הפסקה, בין אם מטעמים פוליטיים, מיקום צבאי, או שניהם.\n\n## הרקע הדיפלומטי\n\nהפסקת האש נמצאת בתוך מהלך רחב יותר הקשור לנשיא טראמפ, והנשיא זלנסקי אמר ל-Axios שאוקראינה מוכנה להאריך את ההפסקה מעבר לתקופת החגים — סימן לכך שקייב רוצה להיתפס כצד שמציע להאריך את הרגיעה, גם כשהיא סופגת את התקיפות שלפני ההפסקה. האם רוסיה תגמול בפתיחות דומה, או תתייחס להפסקת החגים כהפוגה טקטית לפני חידוש התקיפות, זו השאלה שתקבע אם זה ייפתח להזדמנות דיפלומטית אמיתית או יישאר רק הפסקה של 48 שעות.\n\n## דפוס רחב יותר של הסלמה בשוליים\n\nבנפרד, פינלנד אמרה שהיא יירטה עצם בלתי מאויש לאחר שחצה את גבולה המזרחי מול רוסיה, בלי לאשר אם שוגר משטח רוסי. סרביה, בינתיים, חוקרת חשד לחבלה רוסית מאחורי פיצוצים קטלניים במפעל חומרי נפץ. אף אחד מהאירועים אינו הוכחה להסלמה ישירה, אבל יחד הם מתארים מלחמה שההשפעות שלה ממשיכות להגיע הרבה מעבר לגבולות אוקראינה עצמה, אל תוך סביבת הביטחון הרחבה יותר של האגף המזרחי של נאט\"ו.\n\n## מה לעקוב אחריו\n\nהמבחן האמיתי הוא לא ההפסקה הדו-יומית עצמה אלא מה קורה מיד אחרי שהיא פגה: האם התקיפות יתחדשו בקצב שלפני ההפסקה, האם ההצעה של זלנסקי להאריך תזכה לתשובה רוסית, והאם אירועים כמו העצם המיורט בפינלנד או החבלה החשודה בסרביה יתרבו לכדי משהו שמושך מעורבים מעבר לרוסיה ואוקראינה ישירות."
+      },
+      "tags": [
+        "ukraine",
+        "russia",
+        "ceasefire"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News — World",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}

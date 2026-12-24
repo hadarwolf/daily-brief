@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-24",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-24T03:51:36+00:00",
+  "stories": [
+    {
+      "id": "ai-robotics-unicorn-boom",
+      "kind": "analysis",
+      "en": {
+        "headline": "277 new unicorns in 2026 — and why a herd this size worries even the bulls",
+        "scroll": "A record 277 startups joined the $1bn-valuation 'unicorn' club in 2026, nearly 50 times the count from 2013, with almost a quarter in AI — a pace that's making even enthusiastic investors nervous about overstretched valuations.",
+        "coffee": "277 startups crossed the $1 billion valuation mark in 2026 to become new \"unicorns\" — companies private investors have valued at $1bn or more — including 170 in the US, with roughly a quarter in artificial intelligence. That's nearly 50 times the number of unicorns that existed back in 2013, when the term was coined precisely because a billion-dollar private company was rare enough to need a mythical name.\n\nThe worry on Wall Street isn't that AI and robotics companies are growing fast — many genuinely are — it's that a private-market valuation is an estimate, not a market-tested price, and estimates can inflate faster than the underlying businesses do when every investor is chasing the same narrow set of hot sectors. A valuation only gets tested for real at the next funding round, an IPO, or a sale — which is exactly when an overstretched unicorn's valuation can snap back down.",
+        "deep": "## What actually happened\n\n277 startups became unicorns in 2026 — private companies valued at $1 billion or more in a funding round — with 170 of them American and close to a quarter in artificial intelligence specifically. For context, when the term \"unicorn\" was popularized in 2013 by venture capitalist Aileen Lee, it described a genuinely rare class of company; the number of unicorns created in a single year has since grown nearly 50-fold.\n\n## Why a private valuation isn't a market price\n\nA public company's share price is set continuously by anyone willing to trade it, which means it reflects a constant stream of buy and sell decisions. A private \"unicorn\" valuation, by contrast, is typically set by a single funding round: one investor agrees to buy a small slice of the company at a price that implies a headline valuation for the whole thing. That price can be heavily influenced by how much an investor wants into a hot sector, rather than by the kind of continuous price discovery public markets provide — which is exactly why private valuations can run ahead of a company's actual revenue or profit.\n\n## The specific worry this time\n\nWhen close to a quarter of a year's new unicorns sit in one sector — AI — it means a large slice of recent valuation gains rests on a shared belief that the sector's growth will keep compounding. That's not unprecedented (the dot-com era had a similar concentration in internet companies), but concentration raises the stakes if sentiment toward the sector turns: a slowdown in AI spending or a disappointing model release doesn't just hurt the companies directly affected, it can reprice an entire cohort of startups that were valued on the assumption the boom continues uninterrupted.\n\n## Where the real test happens\n\nA private valuation is only tested for real at specific moments: the next funding round (where a lower price is a \"down round\"), an IPO, or an acquisition. Until one of those events happens, a unicorn's billion-dollar tag is really a statement of investor confidence rather than a verified market price — which is precisely the gap Wall Street is watching nervously as the 2026 unicorn count sets a new record."
+      },
+      "he": {
+        "headline": "277 חדי-קרן חדשים ב-2026 — ולמה עדר כזה מדאיג גם את האופטימיים",
+        "scroll": "277 סטארט-אפים הצטרפו ב-2026 למועדון חדי-הקרן ששוויים מעל מיליארד דולר, כמעט פי 50 מהמספר ב-2013, וכרבע מהם בתחום הבינה המלאכותית — קצב שמדאיג גם משקיעים נלהבים לגבי שווי מנופח מדי.",
+        "coffee": "277 סטארט-אפים חצו ב-2026 את רף השווי של מיליארד דולר והפכו ל\"חדי-קרן\" חדשים — חברות שמשקיעים פרטיים העריכו בשווי של מיליארד דולר ומעלה — מתוכם 170 בארה\"ב, וכרבע מהם בתחום הבינה המלאכותית. זה כמעט פי 50 ממספר חדי-הקרן שהתקיימו ב-2013, כשהמונח נטבע בדיוק כי חברה פרטית בשווי מיליארד דולר הייתה נדירה מספיק כדי להצדיק כינוי אגדי.\n\nהחשש בוול סטריט אינו שחברות AI ורובוטיקה צומחות מהר — רבות באמת צומחות — אלא ששווי בשוק הפרטי הוא הערכה, לא מחיר שנבחן בשוק, והערכות יכולות להתנפח מהר יותר מהעסק שמתחתן כשכל המשקיעים רודפים אחרי אותו מגזר חם וצר. שווי נבחן באמת רק בסבב הגיוס הבא, בהנפקה, או במכירה — ובדיוק אז שווי מנופח מדי של חד-קרן עלול לקרוס בחזרה למטה.",
+        "deep": "## מה בעצם קרה\n\n277 סטארט-אפים הפכו לחדי-קרן ב-2026 — חברות פרטיות ששוויין הוערך במיליארד דולר ומעלה בסבב גיוס — מתוכם 170 אמריקאיות וכמעט רבע בתחום הבינה המלאכותית באופן ספציפי. לשם השוואה, כשהמונח \"חד-קרן\" הפך פופולרי ב-2013 בזכות המשקיעה אילין לי, הוא תיאר מחלקה נדירה באמת של חברות; מספר חדי-הקרן שנוצרים בשנה בודדת גדל מאז כמעט פי 50.\n\n## למה שווי פרטי הוא לא מחיר שוק\n\nמחיר המניה של חברה ציבורית נקבע באופן רציף על ידי כל מי שמוכן לסחור בה, כך שהוא משקף זרם מתמיד של החלטות קנייה ומכירה. לעומת זאת, שווי של \"חד-קרן\" פרטי נקבע בדרך כלל בסבב גיוס בודד: משקיע אחד מסכים לרכוש פרוסה קטנה מהחברה במחיר שמשתמע ממנו שווי כולל לחברה. מחיר כזה יכול להיות מושפע מאוד מכמה שמשקיע רוצה להיכנס למגזר חם, ולא מתהליך גילוי מחיר רציף כפי שמספקים שווקים ציבוריים — וזו בדיוק הסיבה ששוויים פרטיים יכולים להקדים את ההכנסות או הרווחים האמיתיים של חברה.\n\n## החשש הספציפי הפעם\n\nכשכרבע מחדי-הקרן החדשים של שנה שלמה נמצאים במגזר אחד — AI — זה אומר שחלק גדול מעליות השווי האחרונות נשען על אמונה משותפת שהצמיחה של המגזר תמשיך להצטבר. זה לא חסר תקדים (בעידן הדוט-קום הייתה ריכוזיות דומה בחברות אינטרנט), אבל ריכוזיות מגדילה את הסיכון אם הסנטימנט כלפי המגזר יתהפך: האטה בהוצאות על AI או מודל מאכזב לא פוגעים רק בחברות שמושפעות ישירות, הם יכולים לתמחר מחדש קבוצה שלמה של סטארט-אפים ששוויים הוערך בהנחה שהבום ימשיך בלי הפרעה.\n\n## איפה המבחן האמיתי קורה\n\nשווי פרטי נבחן באמת רק ברגעים ספציפיים: סבב הגיוס הבא (שבו מחיר נמוך יותר הוא \"סבב גיוס במחיר נמוך\" — down round), הנפקה, או רכישה. עד שאחד מהאירועים הללו קורה, תווית מיליארד הדולר של חד-קרן היא בעצם הצהרת ביטחון של משקיעים ולא מחיר שוק מאומת — וזה בדיוק הפער שוול סטריט עוקב אחריו בחשש ככל שמספר חדי-הקרן של 2026 שובר שיא."
+      },
+      "tags": [
+        "unicorns",
+        "venture-capital",
+        "ai-bubble",
+        "valuations"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "חדי־הקרן דוהרים קדימה: השווי של חברות AI ורובוטיקה זינק ב-2026",
+          "url": "https://www.themarker.com/wallstreet/2026-12-23/ty-article/.premium/000001a2-a203-da8c-a9e3-faff12c10000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4231.52,
+      "prev_close": 4231.96,
+      "change_pct": -0.01,
+      "as_of": "2026-12-22"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7378.4399,
+      "prev_close": 7318.0698,
+      "change_pct": 0.82,
+      "as_of": "2026-12-23"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2985,
+      "prev_close": 3.3371,
+      "change_pct": -1.16,
+      "as_of": "2026-12-24"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.13,
+      "prev_close": 93.9,
+      "change_pct": -6.14,
+      "as_of": "2026-12-23"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 46970.1289,
+      "prev_close": 47983.5195,
+      "change_pct": -2.11,
+      "as_of": "2026-12-24"
+    }
+  }
+}

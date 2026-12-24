@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-24",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-24T03:51:36+00:00",
+  "stories": [
+    {
+      "id": "word-bellwether",
+      "kind": "word",
+      "en": {
+        "headline": "Bellwether (מבשר מגמה)",
+        "scroll": "A company, stock or indicator whose movement is taken as an early sign of a wider trend.",
+        "coffee": "A bellwether is something small enough to watch closely but representative enough that its direction tells you where a bigger group is heading — the term originally described the lead sheep in a flock, which wore a bell so shepherds could track the whole herd by listening to it. In business, people use it for a company or data point whose results are read as a signal for an entire sector or the economy. Example: \"Nvidia's earnings are treated as a bellwether for the whole AI trade, so traders watch its numbers more closely than almost any other stock's.\"",
+        "deep": "Use \"bellwether\" when a single data point is being read as predictive of something larger than itself — a company whose results move an entire sector's stocks, an early-reporting state in an election, or a client whose buying pattern hints at broader demand. The common confusion is treating any big or important company as a bellwether; the word specifically implies predictive or leading value, not just size. A huge company that lags the rest of its industry, rather than leading it, is not a good bellwether even if it's the biggest name in the room.\n\nMore examples: \"Copper prices are often called an economic bellwether because industrial demand for the metal tends to rise and fall with the broader economy.\" \"Retail investors watched the bank's earnings as a bellwether for how badly rising defaults would hit the wider lending industry.\"\n\nHebrew: מבשר מגמה — פשוטו כמשמעו, סימן שמבשר לאן מגמה רחבה יותר הולכת."
+      },
+      "he": {
+        "headline": "Bellwether (מבשר מגמה)",
+        "scroll": "חברה, מניה או מדד שהתנהגותם נתפסת כסימן מוקדם למגמה רחבה יותר.",
+        "coffee": "מבשר מגמה (bellwether) הוא משהו קטן מספיק כדי לעקוב אחריו מקרוב, אבל מייצג מספיק כדי שהכיוון שלו יגיד לך לאן קבוצה גדולה יותר הולכת — המונח במקור תיאר את הכבש המוביל בעדר, שענד פעמון כדי שרועים יוכלו לעקוב אחרי העדר כולו לפי הצליל שלו. בעולם העסקים משתמשים בו לתיאור חברה או נתון שתוצאותיו נקראות כאיתות למגזר שלם או לכלכלה כולה. דוגמה: \"הדוחות של אנבידיה נתפסים כמבשר מגמה לכל עסקת ה-AI, ולכן סוחרים עוקבים אחרי המספרים שלה בקפדנות רבה יותר מכמעט כל מניה אחרת.\"",
+        "deep": "השתמשו ב-\"bellwether\" כשנתון בודד נקרא כמנבא משהו גדול ממנו — חברה שתוצאותיה מניעות מניות של מגזר שלם, מדינה שמדווחת מוקדם בבחירות, או לקוח שדפוס הקנייה שלו מרמז על ביקוש רחב יותר. הבלבול הנפוץ הוא להתייחס לכל חברה גדולה או חשובה כאל מבשר מגמה; המילה מרמזת באופן ספציפי על ערך מנבא או מוביל, לא רק על גודל. חברה ענקית שמפגרת אחרי שאר התעשייה שלה, במקום להוביל אותה, אינה מבשר מגמה טוב גם אם היא השם הגדול ביותר בחדר.\n\nעוד דוגמאות: \"מחירי הנחושת נקראים לעיתים קרובות מבשר מגמה כלכלי כי הביקוש התעשייתי למתכת נוטה לעלות ולרדת יחד עם הכלכלה הרחבה יותר.\" \"משקיעים קמעונאיים עקבו אחרי דוחות הבנק כמבשר מגמה לכמה יפגעו כשלי פירעון עולים בתעשיית ההלוואות הרחבה יותר.\"\n\nבעברית: מבשר מגמה — פשוטו כמשמעו, סימן שמבשר לאן מגמה רחבה יותר הולכת."
+      },
+      "tags": [
+        "vocabulary",
+        "markets",
+        "indicators"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-haircut",
+      "kind": "word",
+      "en": {
+        "headline": "Haircut (תספורת)",
+        "scroll": "The percentage by which the stated value of an asset or debt is reduced, usually when it's used as collateral or restructured.",
+        "coffee": "A \"haircut\" is the discount applied to an asset's face value to reflect risk — lenders apply a haircut to collateral so they're not fully exposed if its market price drops, and creditors \"take a haircut\" when a borrower in distress repays less than it originally owed. Example: \"The bondholders agreed to take a 40% haircut on their debt rather than push the company into a messier bankruptcy.\"",
+        "deep": "Use \"haircut\" for any situation where a stated or face value gets reduced rather than paid or honored in full — a bank applying a haircut to the collateral backing a loan, or creditors accepting a haircut as part of a debt restructuring instead of risking a full default. The common confusion is mixing it up with a simple price decline: a haircut specifically describes a deliberate, negotiated or risk-based reduction applied to a value, not just an asset losing value in open trading.\n\nMore examples: \"Repo lenders typically apply a 2% haircut to Treasury bonds used as collateral, reflecting how little price risk they carry.\" \"Greece's creditors eventually accepted a haircut on their government bond holdings during the debt crisis.\" \"If the fund can't find a buyer, investors may have to accept a haircut on their redemption requests.\"\n\nHebrew: תספורת — השימוש בעברית כבר מקביל כמעט אחד לאחד למונח האנגלי, ונפוץ בדיוק באותם הקשרים של חובות והסדרי חוב."
+      },
+      "he": {
+        "headline": "Haircut (תספורת)",
+        "scroll": "האחוז שבו מוקטן השווי המוצהר של נכס או חוב, בדרך כלל כשהוא משמש כבטוחה או עובר הסדר.",
+        "coffee": "\"תספורת\" (haircut) הוא ההנחה שמופעלת על הערך הנקוב של נכס כדי לשקף סיכון — מלווים מפעילים תספורת על בטוחות כדי שלא יהיו חשופים באופן מלא אם מחיר השוק שלהן יירד, ונושים \"עושים תספורת\" כשלווה במצוקה מחזיר פחות ממה שהיה חייב במקור. דוגמה: \"מחזיקי האג\"ח הסכימו לתספורת של 40% על החוב שלהם במקום לדחוף את החברה לפשיטת רגל מבולגנת יותר.\"",
+        "deep": "השתמשו ב-\"haircut\" לכל מצב שבו ערך מוצהר או נקוב מוקטן ולא משולם או מכובד במלואו — בנק שמפעיל תספורת על הבטוחה שמאחורי הלוואה, או נושים שמקבלים תספורת כחלק מהסדר חוב במקום לקחת סיכון של כשל פירעון מלא. הבלבול הנפוץ הוא לערבב את זה עם ירידת מחיר פשוטה: תספורת מתארת באופן ספציפי הפחתה מכוונת, מתואמת או מבוססת-סיכון שמופעלת על ערך, ולא סתם נכס שמאבד שווי במסחר חופשי.\n\nעוד דוגמאות: \"מלווי ריפו בדרך כלל מפעילים תספורת של 2% על אג\"ח ממשלתיות המשמשות כבטוחה, מה שמשקף כמה מעט סיכון מחיר הן נושאות.\" \"נושיה של יוון בסופו של דבר הסכימו לתספורת על אחזקות האג\"ח הממשלתיות שלהם במהלך משבר החוב.\" \"אם הקרן לא תמצא קונה, משקיעים עשויים להידרש לקבל תספורת על בקשות הפדיון שלהם.\"\n\nבעברית: תספורת — השימוש בעברית כבר מקביל כמעט אחד לאחד למונח האנגלי, ונפוץ בדיוק באותם הקשרים של חובות והסדרי חוב."
+      },
+      "tags": [
+        "vocabulary",
+        "debt",
+        "finance"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-caught-flat-footed",
+      "kind": "word",
+      "en": {
+        "headline": "Caught flat-footed (נתפס לא מוכן)",
+        "scroll": "To be caught unprepared for a sudden change, usually one a more attentive player should have seen coming.",
+        "coffee": "\"Caught flat-footed\" describes a company, investor or institution that gets blindsided by a shift it arguably should have anticipated — the image is of an athlete standing flat on their feet instead of on their toes, unable to react quickly. It carries a mild implication of avoidable fault, not just bad luck. Example: \"Legacy automakers were caught flat-footed by how fast Chinese EV makers scaled up, having assumed they had years, not months, to respond.\"",
+        "deep": "Use this phrase when the failure to react is the point, not just the bad outcome itself — it implies the surprised party had some ability to prepare and didn't, which distinguishes it from a phrase like \"blindsided,\" which carries less judgment about whether the shock was foreseeable. It fits well for competitive or strategic situations: a company caught by a rival's move, a regulator caught by a new technology, a trader caught by a sudden policy shift.\n\nMore examples: \"Retailers were caught flat-footed by the speed of the shift to online shopping during the pandemic.\" \"The central bank was caught flat-footed when inflation accelerated faster than its models predicted.\" \"Rivals who dismissed the startup's technology were caught flat-footed once it signed its first major enterprise client.\"\n\nHebrew: נתפס לא מוכן — ביטוי טבעי ונפוץ בעברית עסקית, בדיוק באותה משמעות של הפתעה שהיה אפשר למנוע."
+      },
+      "he": {
+        "headline": "Caught flat-footed (נתפס לא מוכן)",
+        "scroll": "להיתפס לא מוכן לשינוי פתאומי, בדרך כלל כזה ששחקן קשוב יותר היה צריך לראות מגיע.",
+        "coffee": "\"Caught flat-footed\" מתאר חברה, משקיע או מוסד שנתפס לא מוכן לשינוי שהוא, ניתן לטעון, היה צריך לצפות מראש — הדימוי הוא של ספורטאי שעומד שטוח על כפות רגליו במקום על בהונותיו, ולא מסוגל להגיב מהר. יש בביטוי רמז עדין לאשמה שאפשר היה להימנע ממנה, לא רק למזל רע. דוגמה: \"יצרניות הרכב הוותיקות נתפסו לא מוכנות למהירות שבה יצרניות הרכב החשמלי הסיניות הגדילו את הייצור שלהן, בהנחה שיש להן שנים, לא חודשים, להגיב.\"",
+        "deep": "השתמשו בביטוי הזה כשחוסר ההיערכות הוא העניין, לא רק התוצאה הרעה עצמה — הוא מרמז שלצד המופתע הייתה יכולת מסוימת להתכונן ולא ניצל אותה, מה שמבדיל אותו מביטוי כמו \"הופתע לגמרי\" (blindsided), שנושא פחות שיפוטיות לגבי האם ההלם היה צפוי. הביטוי מתאים היטב למצבים תחרותיים או אסטרטגיים: חברה שנתפסה על ידי מהלך של מתחרה, רגולטור שנתפס על ידי טכנולוגיה חדשה, סוחר שנתפס על ידי שינוי מדיניות פתאומי.\n\nעוד דוגמאות: \"קמעונאים נתפסו לא מוכנים למהירות המעבר לקניות אונליין בתקופת המגפה.\" \"הבנק המרכזי נתפס לא מוכן כשהאינפלציה האיצה מהר יותר ממה שהמודלים שלו חזו.\" \"מתחרים שזלזלו בטכנולוגיה של הסטארטאפ נתפסו לא מוכנים ברגע שהוא חתם על הלקוח הארגוני הגדול הראשון שלו.\"\n\nבעברית: נתפס לא מוכן — ביטוי טבעי ונפוץ בעברית עסקית, בדיוק באותה משמעות של הפתעה שהיה אפשר למנוע."
+      },
+      "tags": [
+        "vocabulary",
+        "idiom",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-economic-moat",
+      "kind": "concept",
+      "en": {
+        "headline": "Economic moat (חפיר כלכלי)",
+        "scroll": "A durable advantage that protects a company's profits from competitors, the way a castle's moat keeps attackers out.",
+        "coffee": "An economic moat is whatever makes it hard for competitors to take a company's customers and profits even when those profits look attractive enough to invite competition. Warren Buffett popularized the term, and investors use it to separate companies that can keep earning high returns for years from companies whose current success is likely to attract copycats who compete the profits away.",
+        "deep": "An economic moat is a structural reason a company can keep earning above-average profits without rivals eroding them, borrowing its name from the water-filled trench that protected a castle from being easily stormed. Moats come in a few recognizable forms: network effects (a product gets more valuable as more people use it, like a marketplace or social platform), switching costs (it's expensive or disruptive for a customer to leave, like enterprise software deeply embedded in a company's workflows), cost advantages from scale (a company can produce more cheaply than smaller rivals simply because it's bigger), brand power (customers pay more simply because of trust or prestige built over decades), and regulatory or legal barriers (patents, licenses, or government approval that's hard for a new entrant to obtain).\n\nA worked example: imagine a cloud storage startup grows quickly and becomes highly profitable. If it has no real moat — customers could switch to a competitor with one afternoon of setup work, and there's no cost advantage from its scale — those high profits are themselves the signal that invites five well-funded competitors to enter and undercut its prices until margins collapse to a normal level. Now imagine instead that the same company's storage is deeply wired into thousands of its customers' internal software systems, such that switching providers would mean months of costly re-engineering. That switching cost is a moat: even if a competitor offers a lower price, the cost of actually leaving is higher than the savings, so the company can keep charging premium prices without losing customers.\n\nThis is directly relevant to how investors think about 2026's wave of newly minted unicorns: a billion-dollar valuation reflects a bet that a company has, or will build, a moat wide enough to keep competitors out long enough to earn back that valuation. A startup with fast growth but no credible moat is a bet on momentum, not on durable profits — which is exactly the distinction that separates a company likely to justify its valuation over time from one whose profits a competitor can compete away within a year or two of it becoming visible."
+      },
+      "he": {
+        "headline": "Economic moat (חפיר כלכלי)",
+        "scroll": "יתרון עמיד שמגן על הרווחים של חברה מפני מתחרים, בדיוק כמו חפיר מים שמגן על טירה מפני תוקפים.",
+        "coffee": "חפיר כלכלי (economic moat) הוא כל מה שהופך את זה לקשה עבור מתחרים לקחת את הלקוחות והרווחים של חברה, גם כשהרווחים האלה נראים אטרקטיביים מספיק כדי להזמין תחרות. וורן באפט הפך את המונח לפופולרי, ומשקיעים משתמשים בו כדי להפריד בין חברות שיכולות להמשיך להרוויח תשואות גבוהות במשך שנים לבין חברות שההצלחה הנוכחית שלהן צפויה למשוך חקיינים שיתחרו את הרווחים שלהן למטה.",
+        "deep": "חפיר כלכלי הוא סיבה מבנית לכך שחברה יכולה להמשיך להרוויח רווחים מעל הממוצע בלי שמתחרים ישחקו אותם, והשם שאול מהתעלה המלאה במים שהגנה על טירה מפני כיבוש קל. חפירים מגיעים בכמה צורות מוכרות: אפקטי רשת (מוצר נעשה בעל ערך רב יותר ככל שיותר אנשים משתמשים בו, כמו שוק מסחר מקוון או פלטפורמה חברתית), עלויות מעבר (יקר או משבש ללקוח לעזוב, כמו תוכנה ארגונית שמוטמעת עמוק בתהליכי העבודה של חברה), יתרונות עלות מגודל (חברה יכולה לייצר בזול יותר ממתחרות קטנות פשוט בגלל שהיא גדולה יותר), כוח מותג (לקוחות משלמים יותר פשוט בגלל אמון או יוקרה שנבנו לאורך עשורים), ומחסומים רגולטוריים או משפטיים (פטנטים, רישיונות, או אישור ממשלתי שקשה לשחקן חדש להשיג).\n\nדוגמה מפורטת: דמיינו סטארטאפ לאחסון ענן שצומח מהר והופך לרווחי מאוד. אם אין לו חפיר אמיתי — לקוחות יכולים לעבור למתחרה עם אחר צהריים אחד של עבודת הקמה, ואין לו יתרון עלות מהגודל שלו — אותם רווחים גבוהים הם בעצמם האות שמזמין חמישה מתחרים ממומנים היטב להיכנס ולהוריד את המחירים שלהם עד שהשוליים קורסים לרמה נורמלית. עכשיו דמיינו במקום זאת שהאחסון של אותה חברה מחווט עמוק לתוך אלפי מערכות התוכנה הפנימיות של לקוחותיה, כך שמעבר לספק אחר יידרוש חודשים של הנדסה מחדש יקרה. עלות המעבר הזו היא חפיר: גם אם מתחרה מציע מחיר נמוך יותר, עלות העזיבה בפועל גבוהה יותר מהחיסכון, כך שהחברה יכולה להמשיך לגבות מחירי פרמיה בלי לאבד לקוחות.\n\nזה רלוונטי ישירות לאופן שבו משקיעים חושבים על גל חדי-הקרן החדשים של 2026: שווי של מיליארד דולר משקף הימור שלחברה יש, או שהיא תבנה, חפיר רחב מספיק כדי להרחיק מתחרים מספיק זמן כדי להחזיר את אותו שווי. סטארטאפ עם צמיחה מהירה אבל בלי חפיר אמין הוא הימור על מומנטום, לא על רווחים עמידים — וזו בדיוק ההבחנה שמפרידה בין חברה שסביר שתצדיק את שוויה לאורך זמן לבין חברה שמתחרה יכול לשחק את הרווחים שלה בתוך שנה או שנתיים מהרגע שהם נעשים גלויים."
+      },
+      "tags": [
+        "concept",
+        "economics",
+        "competitive-advantage"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-apollo-8",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1968: Apollo 8 becomes the first crewed spacecraft to orbit the Moon",
+        "scroll": "On this day in 1968, astronauts Frank Borman, Jim Lovell and William Anders became the first humans to leave Earth's gravitational pull and orbit the Moon, photographing the famous 'Earthrise' image along the way.",
+        "coffee": "On December 24, 1968, Apollo 8 became the first crewed spacecraft to leave Earth's gravitational sphere of influence and reach the Moon, with astronauts Frank Borman, Jim Lovell and William Anders orbiting it ten times without landing before returning safely to Earth. The mission made them the first humans to see the Moon's far side with their own eyes, and during one of the orbits Anders captured the photograph that came to be known as \"Earthrise\" — Earth rising over the lunar horizon — one of the most reproduced photographs in history.\n\nThe mission mattered well beyond the technical milestone. It came during a turbulent year, and the crew's live Christmas Eve broadcast back to Earth, with the astronauts reading from the Book of Genesis, was watched by thousands of millions of people and is still remembered as one of the most-viewed television broadcasts of its era. Apollo 8 proved the hardware and trajectory needed for a lunar landing worked, setting up Apollo 11's landing seven months later.",
+        "deep": "## The mission\n\nApollo 8 launched on December 21, 1968, and three days later, on December 24, astronauts Frank Borman, Jim Lovell and William Anders became the first humans to leave Earth's gravitational sphere of influence and travel to another celestial body. They orbited the Moon ten times without landing, a deliberate choice: the mission's purpose was to test the trajectory, navigation and life-support systems needed for a landing, not to attempt one directly.\n\n## Why it was a bigger deal than a dress rehearsal\n\nNASA had originally planned Apollo 8 as an Earth-orbit test of the lunar module, but when that hardware wasn't ready in time, the mission was redesigned on short notice into a far riskier lunar-orbit flight — a decision made with full awareness that the crew would be the first humans ever beyond low Earth orbit, with no lunar module to serve as a lifeboat if the main spacecraft failed en route. The gamble paid off, and it meant the US beat the Soviet Union to crewed lunar orbit, at a moment in the Space Race when that order of achievements carried real political weight.\n\n## Earthrise and the Christmas Eve broadcast\n\nDuring the fourth lunar orbit, William Anders photographed Earth rising over the Moon's horizon, producing the image now known as \"Earthrise\" — widely credited with changing how many people perceived Earth itself: not as an infinite backdrop, but as a small, finite, fragile object suspended in the dark, a framing that several historians link to the environmental movement's growing momentum in the years that followed. That same night, the crew gave a live television broadcast watched by an enormous global audience, taking turns reading the opening verses of the Book of Genesis before Borman closed with, \"And from the crew of Apollo 8, we close with good night, good luck, a Merry Christmas, and God bless all of you — all of you on the good Earth.\"\n\n## What it set up\n\nApollo 8 proved out the Saturn V rocket, the navigation to and from the Moon, and the crew procedures a landing would require, clearing the way for Apollo 11's landing a little over seven months later. It remains one of the clearest examples in the history of spaceflight of a single mission doing double duty: a genuine technical proving ground, and a moment that reshaped how people on Earth understood their own planet."
+      },
+      "he": {
+        "headline": "1968: אפולו 8 הופכת לחללית המאוישת הראשונה שמקיפה את הירח",
+        "scroll": "ביום הזה ב-1968 הפכו האסטרונאוטים פרנק בורמן, ג'ים לאבל ווויליאם אנדרס לבני האדם הראשונים שיצאו ממשיכת הכבידה של כדור הארץ והקיפו את הירח, וצילמו בדרך את התמונה המפורסמת \"זריחת כדור הארץ\".",
+        "coffee": "ב-24 בדצמבר 1968 הפכה אפולו 8 לחללית המאוישת הראשונה שיצאה מתחום הכבידה של כדור הארץ והגיעה לירח, כשהאסטרונאוטים פרנק בורמן, ג'ים לאבל ווויליאם אנדרס הקיפו אותו עשר פעמים בלי לנחות, לפני שחזרו בשלום לכדור הארץ. המשימה הפכה אותם לבני האדם הראשונים שראו את הצד הרחוק של הירח במו עיניהם, ובמהלך אחד ההקפות צילם אנדרס את התמונה שנודעה בשם \"זריחת כדור הארץ\" (Earthrise) — כדור הארץ עולה מעל אופק הירח — אחת התמונות המשוכפלות ביותר בהיסטוריה.\n\nהמשימה הייתה חשובה הרבה מעבר לציון הדרך הטכני. היא הגיעה בשנה סוערת, והשידור החי של הצוות בחזרה לכדור הארץ בערב חג המולד, שבו האסטרונאוטים קראו מתוך ספר בראשית, נצפה על ידי אלפי מיליוני אנשים ועדיין נזכר כאחד השידורים הנצפים ביותר בתקופתו. אפולו 8 הוכיחה שהחומרה והמסלול הדרושים לנחיתה על הירח עובדים, וסללה את הדרך לנחיתת אפולו 11 כשבעה חודשים אחר כך.",
+        "deep": "## המשימה\n\nאפולו 8 שוגרה ב-21 בדצמבר 1968, ושלושה ימים אחר כך, ב-24 בדצמבר, הפכו האסטרונאוטים פרנק בורמן, ג'ים לאבל ווויליאם אנדרס לבני האדם הראשונים שיצאו מתחום הכבידה של כדור הארץ ונסעו לגוף שמיימי אחר. הם הקיפו את הירח עשר פעמים בלי לנחות — בחירה מכוונת: מטרת המשימה הייתה לבחון את המסלול, הניווט ומערכות קיום החיים הדרושים לנחיתה, לא לנסות נחיתה ישירות.\n\n## למה זה היה גדול יותר מחזרה גנרלית\n\nנאס\"א תכננה במקור את אפולו 8 כמבחן בהקפת כדור הארץ למודול הירח, אך כשהחומרה הזו לא הייתה מוכנה בזמן, המשימה עוצבה מחדש בהתראה קצרה לטיסת הקפת ירח מסוכנת הרבה יותר — החלטה שהתקבלה מתוך מודעות מלאה לכך שהצוות יהיה האנושי הראשון אי פעם מעבר למסלול נמוך סביב כדור הארץ, בלי מודול ירח שישמש כסירת הצלה אם החללית הראשית תתקלקל בדרך. ההימור הצליח, והוא גם פירושו שארצות הברית הקדימה את ברית המועצות להקפת ירח מאוישת, ברגע במרוץ החלל שבו סדר ההישגים הזה נשא משקל פוליטי ממשי.\n\n## זריחת כדור הארץ והשידור בערב חג המולד\n\nבמהלך ההקפה הרביעית סביב הירח, צילם וויליאם אנדרס את כדור הארץ עולה מעל אופק הירח, והפיק את התמונה שנודעת כיום בשם \"זריחת כדור הארץ\" — תמונה שמיוחס לה באופן נרחב שינוי באופן שבו אנשים רבים תפסו את כדור הארץ עצמו: לא כרקע אינסופי, אלא כעצם קטן, סופי ושביר התלוי בחושך, מסגור שכמה היסטוריונים מקשרים לתנופה הגוברת של התנועה הסביבתית בשנים שלאחר מכן. באותו הלילה, הצוות העביר שידור טלוויזיה חי שנצפה על ידי קהל עולמי עצום, וקרא לסירוגין את הפסוקים הפותחים של ספר בראשית, לפני שבורמן סיים במילים: \"ומצוות אפולו 8, אנו מסיימים עם לילה טוב, בהצלחה, חג מולד שמח, וברכת האל לכולכם — לכל מי שנמצא על כדור הארץ הטוב.\"\n\n## מה זה סלל\n\nאפולו 8 הוכיחה את טיל הסאטורן 5, את הניווט אל הירח וממנו, ואת נהלי הצוות שנחיתה תדרוש, ופינתה את הדרך לנחיתת אפולו 11 כשבעה חודשים וקצת אחר כך. היא נשארת אחת הדוגמאות הברורות בתולדות טיסות החלל למשימה בודדת שממלאת תפקיד כפול: שדה ניסוי טכני אמיתי, ורגע שעיצב מחדש את האופן שבו אנשים על כדור הארץ הבינו את כוכב הלכת שלהם עצמם."
+      },
+      "tags": [
+        "space",
+        "apollo",
+        "history"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1968: Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+          "url": "https://en.wikipedia.org/wiki/Apollo_8"
+        }
+      ]
+    }
+  ]
+}
