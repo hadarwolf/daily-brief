@@ -131,9 +131,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Asian Stocks Gain on Trade Truce, Oil Declines: Markets Wrap",
+     "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
      "published": "2026-12-23T22:23:07+00:00",
-     "summary": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs. Oil fell."
+     "summary": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a recovery in artificial intelligence stocks holds up in the run-up to Christmas."
     }
    ]
   },
@@ -203,21 +203,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "המסחר באסיה ננעל בעליות קלות בעקבות הארכת הבנות הסחר בין סין לארה\"ב",
+     "published": "2026-12-24T08:40:00+00:00",
+     "summary": "עליות בפתחו של יום המסחר המקוצר באירופה ■ לקראת עסקת ענק בענף הטבק: מניית אימפריאל ברנדס מתחזקת בכמעט 5% ■ היואן הסיני מתחזק בכמעט 0.5% מול הדולר ■ הנפט נסחר מעט מתחת ל-90 דולר לחבית ■ המסחר בוול סטריט נסגר אמש בעליות, ונאסד\"ק הוסיף 1.1%"
+    },
+    {
+     "ref": "themarker#1",
      "title": "כהונתה של מנכ\"לית החברה הממשלתית נתיבי איילון אורלי שטרן תוארך בשנה נוספת",
      "published": "2026-12-24T08:22:17+00:00",
      "summary": "ההחלטה על הארכת כהונתה של שטרן תובא לאישור הדירקטוריון ביום רביעי הבא ■ שטרן נחשבת בענף תשתיות התחבורה כמנכ\"לית מקצועית ■ היא עמדה בשנה החולפת מול ניסיונות להדיחה מתפקידה מצד יו\"ר נתיבי איילון לשעבר, עידן דוד, שהודח בעצמו מתפקידו בידי רשות החברות לאחר שהתברר כי זייף פרטים מהותיים בקורות החיים שלו"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "סוף ל\"משפט הגירושים של המאה\": הטייקון הקוריאני ישלם 700 מיליון דולר",
      "published": "2026-12-24T08:14:49+00:00",
      "summary": "בית המשפט העליון בסיאול דחה את ערעורו של צ'יי טאי־וון — יו\"ר הקבוצה המחזיקה בחברת השבבים SK הייניקס — על הסכום שנקבע כי עליו לשלם לאשתו לשעבר, שאביה כיהן בעבר כנשיא דרום קוריאה ■ ההחלטה סותמת את הגולל על מאבק משפטי בן עשור"
-    },
-    {
-     "ref": "themarker#2",
-     "title": "המסחר באסיה ננעל בעליות קלות בעקבות הארכת הבנות הסחר בין סין לארה\"ב",
-     "published": "2026-12-24T08:09:00+00:00",
-     "summary": "היואן הסיני מתחזק בכמעט 0.5% מול הדולר ■ הנפט נסחר מעט מתחת ל-90 דולר לחבית ■ המסחר בוול סטריט נסגר אמש בעליות, ונאסד\"ק הוסיף 1.1%"
     },
     {
      "ref": "themarker#3",
@@ -357,39 +357,39 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "European Stock Indexes Rise as Stoxx 600 Extends Winning Streak",
+     "published": "2026-12-24T08:34:00+00:00",
+     "summary": "European stock indexes rose a open in holiday-shortened trading, extending a winning run for the continent as banking and tech stocks gain."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal",
      "published": "2026-12-24T07:32:00+00:00",
      "summary": "The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
      "published": "2026-12-24T05:29:00+00:00",
      "summary": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
      "published": "2026-12-24T02:29:00+00:00",
      "summary": "Gold edged lower in thin pre-holiday trading. Tighter monetary policy across major economies could keep global yields elevated and continue to favor interest-bearing assets over gold, Kudo.com said."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
      "published": "2026-12-24T01:58:00+00:00",
      "summary": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
      "published": "2026-12-24T01:07:00+00:00",
      "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets."
-    },
-    {
-     "ref": "wsj_markets#5",
-     "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
-     "published": "2026-12-24T00:58:00+00:00",
-     "summary": "Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S. technology shares."
     },
     {
      "ref": "wsj_markets#6",
@@ -511,9 +511,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4231.9102,
+   "last": 4232.8701,
    "prev_close": 4228.27,
-   "change_pct": 0.09,
+   "change_pct": 0.11,
    "as_of": "2026-12-24"
   },
   "SP500": {
@@ -525,23 +525,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3068,
+   "last": 3.301,
    "prev_close": 3.3371,
-   "change_pct": -0.91,
+   "change_pct": -1.08,
    "as_of": "2026-12-24"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 87.9,
+   "last": 87.94,
    "prev_close": 90.65,
-   "change_pct": -3.03,
+   "change_pct": -2.99,
    "as_of": "2026-12-24"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48134.7109,
+   "last": 48007.4219,
    "prev_close": 46998.7852,
-   "change_pct": 2.42,
+   "change_pct": 2.15,
    "as_of": "2026-12-24"
   }
  },
