@@ -469,153 +469,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Serie A interest in Hibs forward Elding - gossip",
+     "published": "2026-12-24T08:57:43+00:00",
+     "summary": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move..."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "EFL preview: Boro going up? McClaren going down?",
      "published": "2026-12-24T08:26:09+00:00",
      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
+     "title": "Podcast: Previewing the festive fixtures",
+     "published": "2026-12-24T08:00:00+00:00",
+     "summary": "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure."
+    },
+    {
+     "ref": "bbc_football#3",
      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
      "published": "2026-12-24T07:57:18+00:00",
      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#4",
      "title": "Triumph, heartache & towels - Welsh football's year",
      "published": "2026-12-24T07:40:37+00:00",
      "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#5",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-24T06:22:07+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#6",
      "title": "Premier League cult heroes - tell us your stories",
      "published": "2026-12-24T06:20:16+00:00",
      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#7",
      "title": "Rogers joins Bellingham in receiving council's highest honour",
      "published": "2026-12-23T21:40:37+00:00",
      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#8",
      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
      "published": "2026-12-23T21:39:20+00:00",
      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#9",
      "title": "West Brom 'great escape' hero Hoult dies aged 54",
      "published": "2026-12-23T21:14:42+00:00",
      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#10",
      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
      "published": "2026-12-23T19:20:34+00:00",
      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup."
     },
     {
-     "ref": "bbc_football#9",
-     "title": "Who is in Ballon d'Or contention at halfway point?",
-     "published": "2026-12-23T17:45:27+00:00",
-     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
-    },
-    {
-     "ref": "bbc_football#10",
-     "title": "Who is in Ballon d'Or contention at halfway point?",
-     "published": "2026-12-23T17:45:27+00:00",
-     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
-    },
-    {
      "ref": "bbc_football#11",
+     "title": "Who is in Ballon d'Or contention at halfway point?",
+     "published": "2026-12-23T17:45:27+00:00",
+     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
+    },
+    {
+     "ref": "bbc_football#12",
+     "title": "Who is in Ballon d'Or contention at halfway point?",
+     "published": "2026-12-23T17:45:27+00:00",
+     "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
+    },
+    {
+     "ref": "bbc_football#13",
      "title": "Oxford given January transfer fee restriction",
      "published": "2026-12-23T16:07:33+00:00",
      "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#14",
      "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
      "published": "2026-12-23T16:00:36+00:00",
      "summary": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#15",
      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
      "published": "2026-12-23T15:59:43+00:00",
      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#16",
      "title": "Palmer's mansion burgled as Chelsea played Villa",
      "published": "2026-12-23T15:58:56+00:00",
      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#17",
      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
      "published": "2026-12-23T15:53:52+00:00",
      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#18",
      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
      "published": "2026-12-23T15:34:40+00:00",
      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#19",
      "title": "Promes drug smuggling sentence extended",
      "published": "2026-12-23T15:32:59+00:00",
      "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#20",
      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
      "published": "2026-12-23T15:07:09+00:00",
      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#21",
      "title": "Celtic to 'robustly' defend O'Neill over SFA charge",
      "published": "2026-12-23T15:07:09+00:00",
      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#22",
      "title": "Northampton sign son of former Arsenal midfielder Edu",
      "published": "2026-12-23T15:02:17+00:00",
      "summary": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#23",
      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
      "published": "2026-12-23T13:37:35+00:00",
      "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#24",
      "title": "Maresca happy with Donnarumma despite mistakes",
      "published": "2026-12-23T13:06:21+00:00",
      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Bolton defender Taylor charged with rape",
-     "published": "2026-12-23T12:40:52+00:00",
-     "summary": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-     "published": "2026-12-23T11:26:55+00:00",
-     "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
     }
    ]
   },
@@ -709,21 +709,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#14",
+     "title": "Chicago Fire FC officially sign Noah Allen to permanent transfer from Inter Miami - On Tap Sports Net",
+     "published": "2026-12-23T21:03:33+00:00",
+     "summary": "Chicago Fire FC officially sign Noah Allen to permanent transfer from Inter Miami On Tap Sports Net"
+    },
+    {
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (RESISTANCE) v Atlanta United (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T20:52:06+00:00",
      "summary": "Inter Miami CF (RESISTANCE) v Atlanta United (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "LA Galaxy (STORM) v Inter Miami CF (RESISTANCE) Odds - FanDuel Sportsbook",
      "published": "2026-12-23T20:51:50+00:00",
      "summary": "LA Galaxy (STORM) v Inter Miami CF (RESISTANCE) Odds FanDuel Sportsbook"
-    },
-    {
-     "ref": "gnews_inter_miami#16",
-     "title": "Chicago Fire FC officially sign Noah Allen to permanent transfer from Inter Miami - On Tap Sports Net",
-     "published": "2026-12-23T20:44:59+00:00",
-     "summary": "Chicago Fire FC officially sign Noah Allen to permanent transfer from Inter Miami On Tap Sports Net"
     },
     {
      "ref": "gnews_inter_miami#17",
