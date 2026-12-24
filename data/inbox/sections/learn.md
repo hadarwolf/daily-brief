@@ -24,126 +24,161 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2008,
-   "text": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
+   "year": 2021,
+   "text": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
    "context": [
-    "The  Guinean Armed Forces are the armed forces of Guinea. They are responsible for the territorial security of Guinea's border and the defence of the country against external attack and aggression."
+    "Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force. The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services. Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units. From 1960s to 1990s, the full official name was the Pyithu Tatmadaw or People's Defence Services. The neutral term for military without the royal connotation is Sit-Tat, and the general term for armed forces is Letnetkai-Tat."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 1997,
-   "text": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+   "year": 2008,
+   "text": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
    "context": [
-    "The Pioneer Helmet, is an Anglo-Saxon helmet from the late seventh century found in Wollaston, Northamptonshire, United Kingdom. The boar-crested helmet was discovered during a March 1997 excavation before the land was to be mined for gravel and was part of the grave of a young man. Other objects in the grave, such as a hanging bowl and a pattern welded sword, suggest that it was the burial mound of a high-status warrior."
+    "The Lord's Resistance Army (LRA) is a Christian extremist and Acholi nationalist organization operating in Central and East Africa. Its origins were in the Ugandan insurgency (1986–1994) against Yoweri Museveni, during which Joseph Kony founded the LRA in 1987. The group relied heavily on the abduction of pre-teens to fill its ranks, utilizing child soldiers as both frontline combatants and forced porters."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1990,
-   "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+   "year": 1999,
+   "text": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
    "context": [
-    "An independence referendum was held in the Republic of Slovenia on 23 December 1990. Both the ruling center-right coalition and the left-wing opposition supported the referendum and called on voters to support Slovenian independence."
+    "Jihadism is the ideology of modern, armed militant Islamic movements that seek to establish states based on Islamic principles. In a narrower sense, it refers to the idea that armed confrontation is an efficient and theologically legitimate method of sociopolitical change towards an Islamic system of governance. The term \"jihadism\" has been applied to various Islamic extremist and/or Islamist individuals and organizations with militant ideologies based on the classical Islamic notion of lesser jihad."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1984,
-   "text": "An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.",
+   "year": 1979,
+   "text": "The Soviet government deployed troops in Afghanistan, starting the Soviet–Afghan War.",
    "context": [
-    "Aeroflot Flight 3519 was a scheduled flight operated by a Tupolev Tu-154 from Krasnoyarsk Airport in Krasnoyarsk, Soviet Union, to Irkutsk Airport in Irkutsk, Soviet Union. On December 23, 1984, the aircraft flying this route crashed due to an engine failure. 110 occupants died; one passenger survived the accident."
+    "The Soviet–Afghan War took place in Afghanistan from December 1979 to February 1989. Marking the beginning of the ongoing Afghan conflict, it saw the Soviet Union and the Afghan Armed Forces fight against the rebelling Afghan mujahideen. While backed by various countries and organizations, the majority of the mujahideen's external support came from Pakistan, the United States, the United Kingdom, China, Iran, and the Arab states of the Persian Gulf, in addition to a large influx of foreign fighters who came to be known as the Afghan Arabs. American and British involvement in support of the mujahideen re-escalated the Cold War by bringing an end to the brief détente period."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1958,
-   "text": "Tokyo Tower, then the world's tallest freestanding tower, opened.",
+   "year": 1973,
+   "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
    "context": [
-    "Tokyo Tower , also known by its official name Japan Radio Tower is a communications and observation tower in the district of Shiba-koen in Minato, Tokyo, Japan, completed in 1958. At 332.9 meters, it was the tallest tower in Japan until the construction of Tokyo Skytree in 2012. It is a lattice tower inspired by the Eiffel Tower, and is painted white and international orange to comply with air safety regulations."
+    "The United States Congress is the legislative branch of the federal government of the United States. It is a bicameral legislature, including a lower body, the U.S. House of Representatives, and an upper body, the U.S. Senate. They both meet in the United States Capitol in Washington, D.C."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1957,
-   "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+   "year": 1968,
+   "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
    "context": [
-    "The Australia men's national cricket team represents Australia in international cricket. Along with England, it is the joint oldest team in Test cricket history, playing and winning the first ever Test match in 1877; the team also plays One-Day International and Twenty20 International cricket, participating in both the first ODI, against England in the 1970–71 season and the first T20I, against New Zealand in the 2004–05 season, winning both games. The team draws its players from teams playing in the Australian domestic competitions – the Sheffield Shield, the Australian domestic limited-overs cricket tournament and the Big Bash League. Australia are the current ICC Cricket World Cup champions. They are generally regarded as the most successful national team in the history of cricket."
+    "Apollo 8 was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth. The three astronauts—Frank Borman, Jim Lovell, and William Anders—were the first humans to see and photograph the far side of the Moon and an Earthrise."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1954,
-   "text": "Drs. Joseph E. Murray, J. Hartwell Harrison and others at the  Peter Bent Brigham Hospital in Boston performed the first successful case of kidney transplantation.",
+   "year": 1964,
+   "text": "The Viet Cong bombed the Brinks Hotel in Saigon, killing two U.S. Army officers and raising fears of an escalation of the Vietnam War.",
    "context": [
-    "Joseph Edward Murray was an American plastic surgeon who was awarded the Nobel Prize in Physiology or Medicine in 1990 with E. Donnall Thomas for \"their discoveries concerning organ and cell transplantation in the treatment of human disease.\""
+    "The Viet Cong (VC) was an epithet and umbrella term to refer to the communist-led armed movement and united front organization in South Vietnam. In 1960, it was formally organized as the National Liberation Front of South Vietnam, and conducted military operations under the name of the Liberation Army of South Vietnam (LASV). The movement fought under the direction of North Vietnam against the South Vietnamese and United States governments during the Vietnam War. The organization had guerrilla and regular army units, as well as a network of cadres who organized and mobilized peasants in the territory the VC controlled. During the war, communist fighters and some anti-war activists claimed that the VC was an insurgency indigenous to the South that represented the legitimate rights of people in South Vietnam, while the U.S. and South Vietnamese governments portrayed the group as a tool of North Vietnam. It was later conceded by the Vietnamese communist leadership that the movement was actually under the North Vietnamese political and military leadership, aiming to unify Vietnam under communist rule."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1919,
-   "text": "The Sex Disqualification (Removal) Act was enacted, lifting most of the existing common-law restrictions on women in the United Kingdom.",
+   "year": 1955,
+   "text": "According to legend, the NORAD Tracks Santa program began after children began calling the Continental Air Defense Command Center to inquire about Santa Claus's whereabouts due to a misprinted phone number in an advertisement.",
    "context": [
-    "The Sex Disqualification (Removal) Act 1919 was an act of the Parliament of the United Kingdom. It became law when it received royal assent on 23 December 1919. The act enabled women to join the professions and professional bodies, to sit on juries and be awarded degrees. It was a government compromise, a replacement for a more radical private members' bill, the Women's Emancipation Bill."
+    "NORAD Tracks Santa, also called NORAD Santa Tracker, is an annual program in which the North American Aerospace Defense Command (NORAD) purports to track Santa Claus as he leaves the North Pole and travels around the world on his mission to deliver presents to children on Christmas Eve. The program starts on December 1, but the actual Santa-tracking starts at midnight annually on December 24. It is a community outreach function of NORAD, and has been held annually since 1955. Although NORAD claims to use radar and other technologies to track Santa, the website merely simulates the tracking of Santa."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1916,
-   "text": "First World War: Allied forces gained a strategic victory at the Battle of Magdhaba on the Sinai Peninsula.",
+   "year": 1953,
+   "text": "A railway bridge at Tangiwai on New Zealand's North Island was damaged by a lahar and collapsed beneath a passenger train (wreckage pictured), killing 151 people.",
+   "context": [
+    "The North Island is one of the two main islands of New Zealand, separated from the larger but less populous South Island by Cook Strait. With an area of 113,729 km2 (43,911 sq mi), it is the world's 14th-largest island, constituting 43% of New Zealand's land area. It has a population of 4,095,100, which is 76% of New Zealand's residents, making it the most populous island in Polynesia and the 28th-most-populous island in the world."
+   ]
+  },
+  {
+   "ref": "wikipedia#9",
+   "year": 1925,
+   "text": "Winnie-the-Pooh first appeared by name in a children's story in the London Evening News.",
+   "context": [
+    "Winnie-the-Pooh is a fictional anthropomorphic teddy bear created by the English author A. A. Milne and the English illustrator E. H. Shepard. Winnie-the-Pooh first appeared by name in a children's story commissioned by London's Evening News for Christmas Eve 1925. The character is inspired by a stuffed toy that Milne had bought for his son Christopher Robin in Harrods department store, and a bear named Winnie they had viewed at London Zoo."
+   ]
+  },
+  {
+   "ref": "wikipedia#10",
+   "year": 1918,
+   "text": "Forces united in the Kingdom of Serbs, Croats and Slovenes defeated Hungarian forces to end the occupation of Međimurje.",
+   "context": [
+    "The Kingdom of Yugoslavia was a country in Southeast and Central Europe that existed from 1918 until 1941. From 1918 to 1929, it was officially called the Kingdom of Serbs, Croats, and Slovenes and was colloquially known as Yugoslavia due to its origins."
+   ]
+  },
+  {
+   "ref": "wikipedia#11",
+   "year": 1914,
+   "text": "World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning the Christmas truce.",
    "context": [
     "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
    ]
   },
   {
-   "ref": "wikipedia#9",
-   "year": 1888,
-   "text": "Dutch painter Vincent van Gogh (pictured), during a bout of mental illness, severed part of his left ear and gave it to a woman in a brothel in Arles, France.",
-   "context": [
-    "Vincent Willem van Gogh was a Dutch Post-Impressionist painter who is among the most famous and influential figures in the history of Western art. In just over a decade he created about 2,100 artworks, including around 860 oil paintings, most of them in the last two years of his life. They include landscapes, still lifes, portraits and self-portraits, and are characterised by bold colours and dramatic, impulsive and expressive brushwork that contributed to the foundations of modern art. His suicide at age 37 followed years of mental illness and poverty."
-   ]
-  },
-  {
-   "ref": "wikipedia#10",
-   "year": 1823,
-   "text": "A Visit from St. Nicholas, also known as The Night Before Christmas, was first published anonymously; authorship was later attributed to Clement Clarke Moore.",
-   "context": [
-    "\"A Visit from St. Nicholas\" is a poem, first published anonymously under the title \"Account of a Visit from St. Nicholas\", in 1823. Authorship has been attributed to Clement Clarke Moore, who claimed authorship in 1837; but it has also been suggested that Henry Livingston Jr. wrote it."
-   ]
-  },
-  {
-   "ref": "wikipedia#11",
-   "year": 1815,
-   "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
-   "context": [
-    "Jane Austen was an English writer known primarily for her six novels, which implicitly interpret, critique, and comment on the English landed gentry at the end of the 18th century."
-   ]
-  },
-  {
    "ref": "wikipedia#12",
-   "year": 1783,
-   "text": "George Washington resigned as commander-in-chief of the Continental Army at the Maryland State House in Annapolis (painting shown).",
+   "year": 1913,
+   "text": "Seventy-three people were crushed to death in a stampede after someone falsely yelled \"fire\" at a crowded Christmas party in Calumet, Michigan, U.S.",
    "context": [
-    "George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797. As commander of the Continental Army, Washington led Patriot forces to victory in the American Revolutionary War against the British Empire. He is commonly known as the Father of His Country for his role in bringing about American independence."
+    "The Italian Hall disaster was a tragedy that occurred on Wednesday, December 24, 1913, at Italian Hall in Calumet, Michigan, United States. Seventy-three people—mostly striking mine workers and their families—were crushed to death in a stampede when someone falsely shouted \"fire\" at a crowded Christmas party."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1776,
-   "text": "American Revolutionary War: American troops, overwhelmed by British reinforcements, retreated from the Battle of Iron Works Hill.",
+   "year": 1871,
+   "text": "Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.",
    "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
+    "Aida is a tragic opera in four acts by Giuseppe Verdi to an Italian libretto by Antonio Ghislanzoni. Set in the Old Kingdom of Egypt, it was commissioned by Cairo's Khedivial Opera House and had its première there on 24 December 1871, in a performance conducted by Giovanni Bottesini. Today the work holds a central place in the operatic canon, receiving performances every year around the world. At New York's Metropolitan Opera alone, Aida has been sung more than 1,100 times since 1886. Ghislanzoni's scheme follows a scenario often attributed to the French Egyptologist Auguste Mariette, but Verdi biographer Mary Jane Phillips-Matz argues that the source is actually Temistocle Solera."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 583,
-   "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
+   "year": 1865,
+   "text": "Six Confederate veterans of the American Civil War founded a social club they named the Ku Klux Klan, which later became a white supremacist group.",
    "context": [
-    "Yohl Ikʼnal, also known as Lady Kan Ik, Lady Kʼanal Ikʼnal, and sometimes rendered as Ix Yohl Ikʼnal, was queen regnant of the Maya city-state of Palenque. She acceded to the throne on 23 December 583 CE and ruled until her death in 604."
+    "The Confederate States Army (CSA), also called the Confederate army or the Southern army, was the military land force of the Confederate States of America during the American Civil War (1861–1865), fighting against the United States forces to support the rebellion of the Southern states. On February 28, 1861, the Provisional Confederate Congress established a provisional volunteer army and gave control over military operations and authority for mustering state forces and volunteers to the newly chosen Confederate States president, Jefferson Davis (1808–1889). Davis was a graduate of the United States Military Academy, on the Hudson River at West Point, New York, and colonel of a volunteer regiment during the Mexican–American War (1846–1848). He had also been a United States senator from Mississippi and served as U.S. Secretary of War under 14th president Franklin Pierce. On March 1, 1861, on behalf of the new Confederate States government, Davis assumed control of the military situation at Charleston Harbor in Charleston, South Carolina, where South Carolina state militia had besieged the longtime Federal Fort Sumter in Charleston harbor, held by a small U.S. Army garrison under the command of Major Robert Anderson (1805–1871). By March 1861, the Provisional Congress of the Confederate States meeting in the temporary capital of Montgomery, Alabama, expanded the provisional military forces and established a more permanent regular Confederate States Army."
+   ]
+  },
+  {
+   "ref": "wikipedia#15",
+   "year": 1846,
+   "text": "The Sultanate of Brunei ceded the island of Labuan to the British Empire.",
+   "context": [
+    "The Sultanate of Brunei or simply Brunei, also known as the Bruneian Empire, was a Malay sultanate centred around Brunei on the northern coast of Borneo in Southeast Asia. Brunei became a sovereign state around the 15th century, when it substantially expanded after the fall of Malacca to the Portuguese, extending throughout coastal areas of Borneo and the Philippines, before it declined in the 17th and 18th centuries. It became a British protectorate in the 19th century."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1826,
+   "text": "U.S. Military Academy cadets in West Point, New York, rioted after consuming eggnog with whiskey during a Christmas party.",
+   "context": [
+    "The United States Military Academy (USMA), commonly known as West Point, is a United States service academy in West Point, New York, that educates cadets for service as commissioned officers in the United States Army. The academy was founded in 1802, and it is the oldest of the five American service academies. The Army has occupied the site since establishing a fort there in 1780 during the American Revolutionary War, as it sits on strategic high ground overlooking the Hudson River 50 miles (80 km) north of New York City."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1818,
+   "text": "The Christmas carol \"Silent Night\" (audio featured) by Joseph Mohr and Franz Gruber was first performed in a church in Oberndorf bei Salzburg, Austria.",
+   "context": [
+    "A Christmas carol is a carol (a song or hymn) on the theme of Christmas, traditionally sung at Christmas itself or during the surrounding Christmas and holiday season. The term noel has sometimes been used, especially for carols of French origin. Christmas carols may be regarded as a subset of the broader category of Christmas music."
+   ]
+  },
+  {
+   "ref": "wikipedia#18",
+   "year": 1814,
+   "text": "The United Kingdom and the United States signed a peace treaty in Ghent, present-day Belgium, ending the War of 1812.",
+   "context": [
+    "The Treaty of Ghent was the peace treaty that ended the War of 1812 between the United States and the United Kingdom. It took effect in February 1815. Both sides signed it on December 24, 1814, in the city of Ghent, United Netherlands. The treaty restored relations between the two parties to status quo ante bellum by restoring the pre-war borders of June 1812. Both sides were eager to end the war. It ended when the treaty arrived in Washington and was immediately ratified unanimously by the United States Senate and exchanged with British officials the next day."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Sandbagging (הערכה נמוכה בכוונה)",
+  "Death by a thousand cuts (מוות מאלף חתכים)",
+  "Low-hanging fruit (הפרי הנמוך)",
   "Run rate (קצב שנתי משוער)",
   "Golden handshake (לחיצת יד זהובה)",
   "Moving the goalposts (להזיז את עמודי השער)",
@@ -230,10 +265,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Scorched-earth strategy (אסטרטגיית אדמה חרוכה)",
   "Bootstrapping (מיזם ממומן בכוחות עצמיים)",
   "Dead cat bounce (קפיצת החתול המת)",
-  "Punching above your weight (להילחם מעל המשקל שלך)",
-  "Zombie company (חברת זומבי)",
-  "Sweat equity (הון יזע)",
-  "Burn the boats (לשרוף את הסירות)"
+  "Punching above your weight (להילחם מעל המשקל שלך)"
  ]
 }
 </input>
