@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-24T09:53:08+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-24T09:48:11+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Crime - AP News",
+     "published": "2026-12-24T09:48:10+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "War and unrest - AP News",
+     "published": "2026-12-24T09:41:11+00:00",
+     "summary": "War and unrest AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "International News - AP News",
+     "published": "2026-12-24T09:41:11+00:00",
+     "summary": "International News AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Latest news - AP News",
+     "published": "2026-12-24T09:39:19+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-12-24T09:39:18+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "Soccer - AP News",
+     "published": "2026-12-24T09:33:12+00:00",
+     "summary": "Soccer AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Shares advance on US-China trade truce extension and oil prices fall - AP News",
+     "published": "2026-12-24T09:22:00+00:00",
+     "summary": "Shares advance on US-China trade truce extension and oil prices fall AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Afghanistan News: Latest Afghanistan News Today - AP News",
+     "published": "2026-12-24T09:19:09+00:00",
+     "summary": "Afghanistan News: Latest Afghanistan News Today AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "South America - AP News",
+     "published": "2026-12-24T09:19:08+00:00",
+     "summary": "South America AP News"
+    },
+    {
+     "ref": "ap_world#11",
      "title": "Women’s hockey - AP News",
      "published": "2026-12-24T09:17:13+00:00",
      "summary": "Women’s hockey AP News"
     },
     {
-     "ref": "ap_world#1",
-     "title": "Christmas - AP News",
-     "published": "2026-12-24T09:17:13+00:00",
-     "summary": "Christmas AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-24T09:15:15+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#3",
+     "ref": "ap_world#12",
      "title": "Russia - AP News",
      "published": "2026-12-24T09:13:06+00:00",
      "summary": "Russia AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#13",
      "title": "Africa News Reports | Latest News in Africa - AP News",
      "published": "2026-12-24T08:58:46+00:00",
      "summary": "Africa News Reports | Latest News in Africa AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#14",
      "title": "Golf - AP News",
      "published": "2026-12-24T08:58:44+00:00",
      "summary": "Golf AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "Crime - AP News",
-     "published": "2026-12-24T08:48:49+00:00",
-     "summary": "Crime AP News"
+     "ref": "ap_world#15",
+     "title": "US and China agree to extend their trade truce for 6 months - AP News",
+     "published": "2026-12-24T08:53:00+00:00",
+     "summary": "US and China agree to extend their trade truce for 6 months AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "Latest news - AP News",
-     "published": "2026-12-24T08:40:46+00:00",
-     "summary": "Latest news AP News"
+     "ref": "ap_world#16",
+     "title": "Sports - AP News",
+     "published": "2026-12-24T07:50:09+00:00",
+     "summary": "Sports AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Violence - AP News",
-     "published": "2026-12-24T08:20:45+00:00",
-     "summary": "Violence AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "South America - AP News",
-     "published": "2026-12-24T08:18:54+00:00",
-     "summary": "South America AP News"
-    },
-    {
-     "ref": "ap_world#10",
-     "title": "College football - AP News",
-     "published": "2026-12-24T07:57:06+00:00",
-     "summary": "College football AP News"
-    },
-    {
-     "ref": "ap_world#11",
+     "ref": "ap_world#17",
      "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan - AP News",
      "published": "2026-12-24T07:48:00+00:00",
      "summary": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#18",
      "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects - AP News",
      "published": "2026-12-24T07:44:00+00:00",
      "summary": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#19",
      "title": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people - AP News",
      "published": "2026-12-24T07:16:00+00:00",
      "summary": "Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "Sports - AP News",
-     "published": "2026-12-24T06:34:03+00:00",
-     "summary": "Sports AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#20",
      "title": "Stephen Curry becomes 15th player in NBA history with 27,000 career points - AP News",
      "published": "2026-12-24T06:32:00+00:00",
      "summary": "Stephen Curry becomes 15th player in NBA history with 27,000 career points AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#21",
      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
      "published": "2026-12-24T06:06:00+00:00",
      "summary": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#22",
      "title": "3 killed, 3 injured in Texas after warehouse under construction collapses - AP News",
      "published": "2026-12-24T05:52:00+00:00",
      "summary": "3 killed, 3 injured in Texas after warehouse under construction collapses AP News"
     },
     {
-     "ref": "ap_world#18",
-     "title": "US and China agree to extend their trade truce for 6 months until July - AP News",
-     "published": "2026-12-24T05:05:00+00:00",
-     "summary": "US and China agree to extend their trade truce for 6 months until July AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks - AP News",
-     "published": "2026-12-24T05:03:00+00:00",
-     "summary": "Asian shares advance on US-China trade truce extension and a rally by US stocks AP News"
-    },
-    {
-     "ref": "ap_world#20",
+     "ref": "ap_world#23",
      "title": "Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid - AP News",
      "published": "2026-12-24T05:02:00+00:00",
      "summary": "Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#24",
      "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US - AP News",
      "published": "2026-12-24T05:01:00+00:00",
      "summary": "Christmas Eve travelers can expect heavy rain and snow across the eastern US AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "In rare accounts, freed prisoners tell AP that Sudan's paramilitary group tortured and starved them - AP News",
-     "published": "2026-12-24T05:00:00+00:00",
-     "summary": "In rare accounts, freed prisoners tell AP that Sudan's paramilitary group tortured and starved them AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "A chemical plant explosion rips through northern China, leaving 5 missing - AP News",
-     "published": "2026-12-24T04:43:00+00:00",
-     "summary": "A chemical plant explosion rips through northern China, leaving 5 missing AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "LeBron stays with Nike, divests interest in youth league; Durant says relationship isn’t over - AP News",
-     "published": "2026-12-24T04:22:00+00:00",
-     "summary": "LeBron stays with Nike, divests interest in youth league; Durant says relationship isn’t over AP News"
     }
    ]
   },
@@ -342,42 +342,54 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "foreign_affairs#0",
+     "title": "Russia’s Endless Conflict With the West",
+     "published": "2026-12-24T09:00:00+00:00",
+     "summary": "Confrontation will outlast Putin and the war in Ukraine."
+    },
+    {
+     "ref": "foreign_affairs#1",
+     "title": "The Real Threat of Chinese Car Dominance",
+     "published": "2026-12-24T09:00:00+00:00",
+     "summary": "Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold, claiming market share from Latin America to Southeast Asia. China’s largest carmaker, BYD, boasts a stock market valuation worth as much as Ford and Volkswagen’s co"
+    },
+    {
+     "ref": "foreign_affairs#2",
      "title": "How Iran Made America Pay",
      "published": "2026-12-23T09:00:00+00:00",
      "summary": "A war that ended decades of cost-free U.S. pressure."
     },
     {
-     "ref": "foreign_affairs#1",
+     "ref": "foreign_affairs#3",
      "title": "The Myth of Chinese Tech Imperialism",
      "published": "2026-12-23T09:00:00+00:00",
      "summary": "Why a powerful China will likely share innovations."
     },
     {
-     "ref": "foreign_affairs#2",
+     "ref": "foreign_affairs#4",
      "title": "Don’t Squander America’s Greatest Strategic Advantage",
      "published": "2026-12-22T09:00:00+00:00",
      "summary": "The irreplaceable military value of allies and partners."
     },
     {
-     "ref": "foreign_affairs#3",
+     "ref": "foreign_affairs#5",
      "title": "What Eisenkot Must Do",
      "published": "2026-12-21T14:32:00+00:00",
      "summary": "Israel is poised to move past Netanyahu’s failed security strategy."
     },
     {
-     "ref": "foreign_affairs#4",
+     "ref": "foreign_affairs#6",
      "title": "What If Europe Abandons Ukraine?",
      "published": "2026-12-21T09:00:00+00:00",
      "summary": "How Russia would exploit a divided continent."
     },
     {
-     "ref": "foreign_affairs#5",
+     "ref": "foreign_affairs#7",
      "title": "為科技社群主義一辯",
      "published": "2026-12-18T09:00:00+00:00",
      "summary": "2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。Read in English (閱讀英文版)然而，面對如此重大的時刻，檯面上的政治對策卻遠遠不足以因應。一方面，抵制 AI 的政治主張簡單明瞭、深得民心，卻恐怕注定失敗，畢竟這項科技攸關地緣政治競爭。這種主張也流於表面，忽略了一個事實：AI 可能帶來的社群崩"
     },
     {
-     "ref": "foreign_affairs#6",
+     "ref": "foreign_affairs#8",
      "title": "The Case for Technocommunitarianism",
      "published": "2026-12-18T09:00:00+00:00",
      "summary": "How AI can rebuild community and reimagine politics."
@@ -390,153 +402,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+     "published": "2026-12-24T09:38:11+00:00",
+     "summary": "US, China agree to extend trade truce for six months despite chip tensions Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Christmas truce takes effect in war-weary Ukraine - Reuters",
+     "published": "2026-12-24T09:31:29+00:00",
+     "summary": "Christmas truce takes effect in war-weary Ukraine Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "India presents bill to hike FDI limit in state-run banks to 49% - Reuters",
+     "published": "2026-12-24T09:28:17+00:00",
+     "summary": "India presents bill to hike FDI limit in state-run banks to 49% Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters",
+     "published": "2026-12-24T09:17:09+00:00",
+     "summary": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Gold rises as dollar eases; Fed rate hike concerns linger - Reuters",
+     "published": "2026-12-24T08:59:02+00:00",
+     "summary": "Gold rises as dollar eases; Fed rate hike concerns linger Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
      "title": "At least 13 killed in bombing in northwest Pakistan, police say - Reuters",
      "published": "2026-12-24T08:51:25+00:00",
      "summary": "At least 13 killed in bombing in northwest Pakistan, police say Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#6",
      "title": "China calls for stronger military ties as Saudi defence minister visits Beijing - Reuters",
      "published": "2026-12-24T08:47:00+00:00",
      "summary": "China calls for stronger military ties as Saudi defence minister visits Beijing Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#7",
      "title": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
      "published": "2026-12-24T08:45:36+00:00",
      "summary": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#8",
      "title": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks - Reuters",
      "published": "2026-12-24T08:42:48+00:00",
      "summary": "Most Gulf shares fall as investors retreat from regional risk; ENBD boosts Dubai stocks Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#9",
      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
      "published": "2026-12-24T08:13:36+00:00",
      "summary": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#10",
      "title": "Air India expands Mumbai international operations to offset Pakistan airspace closure - Reuters",
      "published": "2026-12-24T08:01:52+00:00",
      "summary": "Air India expands Mumbai international operations to offset Pakistan airspace closure Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#11",
      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks - Reuters",
      "published": "2026-12-24T07:58:18+00:00",
      "summary": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#12",
      "title": "Carlsberg India sparkles on debut, boosts interest in liquor IPOs - Reuters",
      "published": "2026-12-24T07:57:50+00:00",
      "summary": "Carlsberg India sparkles on debut, boosts interest in liquor IPOs Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#13",
      "title": "Anglo American CEO appears before prosecutors over Los Bronces mine spill - Reuters",
      "published": "2026-12-24T07:56:20+00:00",
      "summary": "Anglo American CEO appears before prosecutors over Los Bronces mine spill Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#14",
      "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai - Reuters",
      "published": "2026-12-24T07:56:16+00:00",
      "summary": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai Reuters"
     },
     {
-     "ref": "reuters_world#10",
-     "title": "US to monitor Christmas ceasefire in Ukraine, Kyiv says - Reuters",
-     "published": "2026-12-24T07:52:18+00:00",
-     "summary": "US to monitor Christmas ceasefire in Ukraine, Kyiv says Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
-     "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-     "published": "2026-12-24T07:46:59+00:00",
-     "summary": "US, China agree to extend trade truce for six months despite chip tensions Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#15",
      "title": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says - Reuters",
      "published": "2026-12-24T07:25:31+00:00",
      "summary": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#16",
      "title": "South African rand inches up in thin holiday trade - Reuters",
      "published": "2026-12-24T07:16:33+00:00",
      "summary": "South African rand inches up in thin holiday trade Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#17",
      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
      "published": "2026-12-24T07:14:38+00:00",
      "summary": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom Reuters"
     },
     {
-     "ref": "reuters_world#15",
-     "title": "Gold drifts higher as dollar rally pauses - Reuters",
-     "published": "2026-12-24T07:03:17+00:00",
-     "summary": "Gold drifts higher as dollar rally pauses Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "US, China trade truce lends Christmas lift to stocks - Reuters",
      "published": "2026-12-24T06:36:06+00:00",
      "summary": "US, China trade truce lends Christmas lift to stocks Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
      "title": "India rupee on track for weekly fall, troubled by dollar, corporate flows - Reuters",
      "published": "2026-12-24T06:33:59+00:00",
      "summary": "India rupee on track for weekly fall, troubled by dollar, corporate flows Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
      "title": "Two dead in Ukrainian drone strikes on Russia, governors say - Reuters",
      "published": "2026-12-24T06:18:05+00:00",
      "summary": "Two dead in Ukrainian drone strikes on Russia, governors say Reuters"
     },
     {
-     "ref": "reuters_world#19",
-     "title": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say - Reuters",
-     "published": "2026-12-24T06:02:30+00:00",
-     "summary": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Honda has approached Nissan on ties, including capital tie-up, NHK reports - Reuters",
      "published": "2026-12-24T05:29:18+00:00",
      "summary": "Honda has approached Nissan on ties, including capital tie-up, NHK reports Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
      "published": "2026-12-24T05:25:09+00:00",
      "summary": "US judge temporarily blocks Trump effort to deport Somali refugees Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Indian shares subdued as US inflation data reinforces rate hike bets - Reuters",
      "published": "2026-12-24T04:53:34+00:00",
      "summary": "Indian shares subdued as US inflation data reinforces rate hike bets Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Malaysia's king orders cabinet ministers who quit to remain in government - Reuters",
      "published": "2026-12-24T04:51:11+00:00",
      "summary": "Malaysia's king orders cabinet ministers who quit to remain in government Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "US, China trade truce lends Christmas lift to stocks - Reuters",
-     "published": "2026-12-24T04:48:52+00:00",
-     "summary": "US, China trade truce lends Christmas lift to stocks Reuters"
     }
    ]
   }

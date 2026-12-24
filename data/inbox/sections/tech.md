@@ -245,12 +245,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית",
      "published": "2026-12-22T10:36:47+00:00",
      "summary": "מרגישים שביליתם השנה יותר זמן בפקקים מאשר במשרד? סיכום 2026 של Waze בישראל מאשר שהתחושה שלכם נכונה… בין שיאי עומס מפתיעים, פיצ'ר אחד שמשתיק את ההנחיות הקוליות ונתוני שימוש שמגלים איזה סמארטפון באמת שולט על הדשבורד הישראלי – הנה כל מה שצריך לדעת על השנה שלנו על הכביש. מתי לבוא למשרד? על פי נתוני ווייז […] The post הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית appeared first o"
-    },
-    {
-     "ref": "geektime#17",
-     "title": "רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות ומשקיעים בינלאומיים",
-     "published": "2026-12-22T09:38:41+00:00",
-     "summary": "סטארטאפים בתחילת דרכם מחפשים כל הזמן דרכים להגיע ללקוחות גדולים ולחדור לשווקים חדשים. לצד פיתוח הטכנולוגיה וגיוס ההון, זהו אחד האתגרים המרכזיים שעליהם לפצח. בישראל, האתגר הזה מקבל גוון ייחודי: עבור יזמים ישראליים, השוק הגלובלי הוא לא יעד להתרחבות בהמשך הדרך, אלא נקודת המוצא כבר בשלב בניית המוצר. אם אתם מזהים את עצמכם בתוך זה, […] The post רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות"
     }
    ]
   },
@@ -262,79 +256,91 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
      "published": "2026-12-24T06:01:58+00:00",
-     "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 243 # Comments: 81"
+     "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 294 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "A sonnet for another machine",
      "published": "2026-12-24T02:13:48+00:00",
-     "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 365 # Comments: 368"
+     "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 376 # Comments: 375"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-     "published": "2026-12-23T23:53:32+00:00",
-     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 451 # Comments: 229"
+     "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+     "published": "2026-12-24T01:38:28+00:00",
+     "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be acc"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-     "published": "2026-12-23T23:51:07+00:00",
-     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 320 # Comments: 114"
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "published": "2026-12-23T23:53:32+00:00",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 462 # Comments: 233"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-     "published": "2026-12-23T21:18:15+00:00",
-     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 205 # Comments: 110"
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "published": "2026-12-23T23:51:07+00:00",
+     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 341 # Comments: 118"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Paged Out Issue #10 [pdf]",
-     "published": "2026-12-23T20:57:30+00:00",
-     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 228 # Comments: 17"
+     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+     "published": "2026-12-23T21:18:15+00:00",
+     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 212 # Comments: 114"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-     "published": "2026-12-23T20:02:11+00:00",
-     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 175 # Comments: 43"
+     "title": "Paged Out Issue #10 [pdf]",
+     "published": "2026-12-23T20:57:30+00:00",
+     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 229 # Comments: 17"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-     "published": "2026-12-23T19:56:25+00:00",
-     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 168 # Comments: 78"
+     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+     "published": "2026-12-23T20:02:11+00:00",
+     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 176 # Comments: 44"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "What happened to SkyMall's IP addresses?",
-     "published": "2026-12-23T17:58:39+00:00",
-     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 169 # Comments: 52"
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "published": "2026-12-23T19:56:25+00:00",
+     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 170 # Comments: 79"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "published": "2026-12-23T17:46:50+00:00",
-     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 433 # Comments: 195"
+     "title": "What happened to SkyMall's IP addresses?",
+     "published": "2026-12-23T17:58:39+00:00",
+     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 170 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Shellvetica",
-     "published": "2026-12-23T17:13:48+00:00",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1101 # Comments: 150"
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "published": "2026-12-23T17:46:50+00:00",
+     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 437 # Comments: 198"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Beating optimized CUDA with ordinary Rust",
-     "published": "2026-12-23T16:29:20+00:00",
-     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 360 # Comments: 134"
+     "title": "Shellvetica",
+     "published": "2026-12-23T17:13:48+00:00",
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1118 # Comments: 151"
     },
     {
      "ref": "hn_frontpage#12",
+     "title": "Beating optimized CUDA with ordinary Rust",
+     "published": "2026-12-23T16:29:20+00:00",
+     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 361 # Comments: 142"
+    },
+    {
+     "ref": "hn_frontpage#13",
      "title": "Moonshot Kimi 3.2 Flash",
      "published": "2026-12-23T06:27:34+00:00",
-     "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 515 # Comments: 177"
+     "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 517 # Comments: 177"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "The PalmPilot was a software wonderland–no app store required",
+     "published": "2026-12-22T17:40:08+00:00",
+     "summary": "Article URL: https://www.fastcompany.com/91648185/palmpilot-apps Comments URL: https://news.ycombinator.com/item?id=51010247 Points: 151 # Comments: 96"
     }
    ]
   },

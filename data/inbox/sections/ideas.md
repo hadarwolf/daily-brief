@@ -226,12 +226,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Monday assorted links",
      "published": "2026-12-21T17:11:59+00:00",
      "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI like it is 1999. 8. The new regulations […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Germany fact of the day",
-     "published": "2026-12-21T09:57:30+00:00",
-     "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […] The post Germany fact of the day appeared fir"
     }
    ]
   },

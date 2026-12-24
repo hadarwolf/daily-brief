@@ -913,21 +913,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#22",
+     "title": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers - Yahoo Sports",
+     "published": "2026-12-22T17:22:24+00:00",
+     "summary": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers Yahoo Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#23",
      "title": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers - AOL.co.uk",
      "published": "2026-12-22T17:22:24+00:00",
      "summary": "3 Nets takeaways from 112-95 win over Deni Avdija, Trail Blazers AOL.co.uk"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - Central Oregon Daily",
      "published": "2026-12-22T15:59:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles Central Oregon Daily"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Nets' Ben Saraf: Summoned by Brooklyn - CBS Sports",
-     "published": "2026-12-22T15:46:35+00:00",
-     "summary": "Nets' Ben Saraf: Summoned by Brooklyn CBS Sports"
     }
    ]
   }
