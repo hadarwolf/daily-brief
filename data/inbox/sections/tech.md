@@ -141,176 +141,80 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "אפליקציית Robotaxi של טסלה זמינה בישראל ואף אחד לא יודע למה",
-     "published": "2026-12-23T15:36:42+00:00",
-     "summary": "בשבוע שעבר הושבעה ממשלת ישראל ה-38, ואנחנו כבר כתבנו את ה-Wishlist הטכנולוגי שלנו, שכללה גם כמה בקשות משרת התחבורה החדשה. אחרי יותר מדי הבטחות שלא התממשו בנוגע לכניסתה של התחבורה השיתופית לישראל, להפעלת פונקציות הנהיגה האוטונומיות של טסלה בישראל (FSD) וכמובן גם להשתתפותה של ישראל בפיילוט להפעלת שירותי Robotaxi של טסלה, כבר אין לנו יותר […] The post אפליקציית Robotaxi של טסלה זמינה בישראל ואף אחד ל"
-    },
-    {
-     "ref": "geektime#1",
-     "title": "פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים",
-     "published": "2026-12-23T14:23:11+00:00",
-     "summary": "שמישהו יגזור ל-Palo Alto Networks את כרטיס האשראי, כי נראה שזה יוצא משליטה. היום (ד') מודיעה פאלו אלטו על כוונתה לרכוש את הסטארטאפ הישראלי Terra Security – הסטארטאפ השביעי שהחברה רוכשת השנה בישראל והחמישי בשבועיים האחרונים בלבד. החברה לא פרסמה את סכום הרכישה אולם על פי הערכות מדובר בכמה מאות מיליוני דולרים עד חצי מיליארד […] The post פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים appeared"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "\"יישארו לך רק הגאונים שהקרנות מחו\"ל באות וחוטפות\"",
-     "published": "2026-12-23T13:55:59+00:00",
-     "summary": "ההייטק הישראלי עדיין רושם אקזיטים של מיליארדי דולרים, אבל מתחת לפני השטח מתחולל תהליך שקט יותר: מספר קרנות ההון סיכון הישראליות שמשקיעות באופן פעיל הולך ומצטמצם, והכסף הגדול זורם לקרנות האמריקאיות. אבי אייל, שותף מייסד באנטרי קפיטל (Entrée Capital), רואה את התהליך הזה מקרוב. הקרן שלו מנהלת כ-1.5 מיליארד דולר, ומהפורטפוליו שלה יצאו בין היתר […] The post \"יישארו לך רק הגאונים שהקרנות מחו\"ל באות וחוט"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק מתכוננות ל-2027",
-     "published": "2026-12-23T12:57:57+00:00",
-     "summary": "אם אתם יועצים משפטיים או מזכירי חברות, אתם בטח מכירים את הניסיון להחזיק את כל הכדורים באוויר, ובמקביל לחשוב גם על מה שמחכה מעבר לפינה: ישיבות דירקטוריון, דרישות רגולטוריות, החלטות שצריך לעקוב אחריהן, תוכניות עבודה שצריך לגבש ומשימות שלא תמיד ברור מתי יגיעו לסיומן. במקביל, כלים דיגיטליים ויכולות AI פותחים אפשרויות חדשות לייעול העבודה. אבל […] The post רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו",
-     "published": "2026-12-23T12:48:09+00:00",
-     "summary": "מפעל הפיס עדכן היום (ד') חלק מהמנויים של תוכנית ההטבות שלו בעקבות גישה בלתי מורשית לשרת של ספק חיצוני, והודיע כי הפעיל תוכנית תגובה לאירוע אבטחת מידע. על פי הממצאים בשלב זה, האירוע נוגע למאגר מידע שכולל פרטים על עסקאות שבוצעו במסגרת מועדון ההטבות של מנוי פיס במהלך 2026. מההודעה של מפעל הפיס עולה שהמידע […] The post עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "מרכז מחשוב קוונטי חדש יוקם ולא יוקם בהשקעה של 250 מיליון שקל",
-     "published": "2026-12-23T12:12:23+00:00",
-     "summary": "ישראל מנסה לסגור את הפער מול מדינות מתקדמות אחרות בתחום המחשוב הקוונטי, ומקימה מרכז לאומי חדש בירושלים בהשקעה של 250 מיליון שקל. מתוך הסכום, 20 מיליון שקל מגיעים מהרשות לפיתוח ירושלים וממשרד ירושלים ומסורת ישראל, ומימון נוסף מהמגזר הפרטי ומהאקדמיה. התקווה היא שחברות ישראליות יאפשרו \"קפיצה קוונטית\". כמעט כל הסטארטאפים הישראלים בתחום – בפנים המרכז […] The post מרכז מחשוב קוונטי חדש יוקם ולא יוקם בהש"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק",
-     "published": "2026-12-23T09:59:33+00:00",
-     "summary": "בשנים האחרונות נשמעו לא מעט אזהרות מצד אתרי תוכן, בעלי אתרים ויוצרים ברשת שהזהירו שסיכומי ה-AI של גוגל פוגעים קשות בתנועת הגולשים אליהם. גם אנחנו הזהרנו מזה לא פעם, כולל הפגיעה שגוגל תספוג בעצמה. אבל בגוגל הקפידו שוב ושוב להכחיש את הטענות, להתעלם מהמחקרים שהצביעו על ירידה בקליקים ממנוע החיפוש שלה, וטענו שהתנועה שמגיעה מפיצ'רי […] The post גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק app"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב",
-     "published": "2026-12-23T09:00:29+00:00",
-     "summary": "אחד המוקדים הכי חשובים של קהילות טכנולוגיות הוא מיטאפים – ושם במיוחד, התוכן הוא המלך. כשמדברים על AI, קל ליפול במלכודות ריקות של הייפ ומומחים-בין-לילה. אבל מובילי AI אמיתיים לא יספרו לכם שהם כאלה – אתם כבר תראו את זה בעצמכם. קחו לדוגמה את חברת NiCE, שהפכה את עקרון ה-AI first לחלק בלתי נפרד מהמערכות […] The post מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב appeared firs"
-    },
-    {
-     "ref": "geektime#8",
-     "title": "על הכוונת של האוצר: קלוד ו-ChatGPT, נטפליקס, הרכב החשמלי והקניות בעלי אקספרס ואילת",
-     "published": "2026-12-23T08:32:10+00:00",
-     "summary": "גיקים, הכינו את הארנקים, כי תקציב המדינה החדש עשוי להכאיב במיוחד לאוהבי טכנולוגיה והמשתמשים הכבדים בשירותים טכנולוגיים בינלאומיים. מדיווח חדש עולה כי בכירי משרד האוצר שמים על הכוונת את כל מה שאנחנו אוהבים: מהרכבים החשמליים, דרך הגאדג'טים באילת והחבילות מחו\"ל – ועד למינויים שלכם לשירותי ה-AI הפופולריים. גם הקלוד שלכם יתייקר קודם כול, אנחנו שמים […] The post על הכוונת של האוצר: קלוד ו-ChatGPT, נטפלי"
-    },
-    {
-     "ref": "geektime#9",
-     "title": "אחרי ההתקפלות של מטא: אינסטינקט שוב זמין בוואטסאפ בישראל",
-     "published": "2026-12-23T06:59:48+00:00",
-     "summary": "אחרי שרשות התחרות יצאה נגד הצעד של מטא, והגישה בקשה לצו מניעה נגד חסימת הסוכן Instinct בוואטסאפ על ידי מטא, ואחרי הגיבוי מבית המשפט, נאלצת מטא לציית לצו המניעה הזמני. ואם התגעגעתם לאינסטינקט שלכם בוואטסאפ, זה הזמן לשלוח לו הודעת \"ער?\". לכו לחבק את האינסטינקט שלכם אחרי כמה ימים שהאינסטינקט לא היה זמין בוואטסאפ (גם […] The post אחרי ההתקפלות של מטא: אינסטינקט שוב זמין בוואטסאפ בישראל appeared first "
-    },
-    {
-     "ref": "geektime#10",
-     "title": "מעכשיו אפשר לשלוח את אינסטינקט לקנות בשבילכם באמזון",
-     "published": "2026-12-22T13:48:12+00:00",
-     "summary": "האם נגמרו הימים שבהם היינו צריכים לחרוש את אמזון שעות כדי למצוא מוצר נכון במחיר נורמלי שגם מגיע במשלוח לארץ?… בקרוב אולי זו תהיה משימה לסוכן ה-AI, שרק לפני שבוע נחסם בוואטסאפ, ומקבל עכשיו גישה ישירה למאות מיליוני מוצרים. יש כוכבית אמזון ואינסטינקט הכריזו על שיתוף פעולה שבמסגרתו יהפוך אינסטינקט לסוכן ה-AI האישי הראשון שאינו […] The post מעכשיו אפשר לשלוח את אינסטינקט לקנות בשבילכם באמזון appeared f"
-    },
-    {
-     "ref": "geektime#11",
-     "title": "עובדי איילנד יקבלו 100 מיליון דולר, אבל כמה מזה באמת יישאר להם?",
-     "published": "2026-12-22T12:32:20+00:00",
-     "summary": "עובד בחברת הייטק מקבל אופציות או מניות כחלק מתנאי ההעסקה שלו. האופציות ניתנות לו במסלול רווח הון והוא יודע שהמס עליהן, אם יוחזקו שנתיים אצל הנאמן, יהיה 25% (ובתוספת \"מס יסף\" שנקרא לעיתים \"מס עשירים\" – עד 30%). הוא עובד, החברה צומחת, המניות שוות יותר, ויום אחד מגיעה סוף סוף הזדמנות למכור חלק מהן בעסקת […] The post עובדי איילנד יקבלו 100 מיליון דולר, אבל כמה מזה באמת יישאר להם? appeared first on גיק"
-    },
-    {
-     "ref": "geektime#12",
-     "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים",
-     "published": "2026-12-22T12:02:14+00:00",
-     "summary": "מאת אורי אליש השאלה הארכיטקטונית המרכזית שמטרידה כיום צוותי הנדסה ומוצר היא מתי נכון להשתמש ב-LLMs, ומתי עדיף להסתמך על קוד מסורתי, דטרמיניסטי ואמין? זאת השאלה שהובילה גם אותנו כשהחלטנו לבנות סוכנים אוטונומיים שעובדים על ניהול תקציבי קמפיינים ב-Meta, ועל פענוח קריאייטיבים מורכבים במודלים מולטי-מודאליים. בהרצאה שהעברנו במיטאפ משותף של פאפאיה גיימינג וגיקטיים, הצגנו את […] The post לא כל דבר צריך LL"
-    },
-    {
-     "ref": "geektime#13",
-     "title": "ראיתם חבילות גלישה בחו\"ל \"ללא הגבלה\"? עכשיו תראו את האותיות הקטנות",
-     "published": "2026-12-22T11:20:40+00:00",
-     "summary": "למרות שעונת החגים מאחורינו, נראה שבחברות הסלולר רוצים לגרום לכם לחזור ולרכוש חבילות גלישה לחו\"ל דרכן, ולהפסיק לעשות את זה דרך Airalo ושאר השירותים שהפסיקו את מחירי השחיטה שלהן. כעת, רק זמן קצר אחרי שהחזירה את \"החו\"ל כלול\", אותה ספקית סלולר משיקה גם חבילות גלישה נפרדות לחו\"ל עם הבטחה מאוד נוצצת שלא שמענו כבר זמן […] The post ראיתם חבילות גלישה בחו\"ל \"ללא הגבלה\"? עכשיו תראו את האותיות הקטנות appeare"
-    },
-    {
-     "ref": "geektime#14",
-     "title": "הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית",
-     "published": "2026-12-22T10:36:47+00:00",
-     "summary": "מרגישים שביליתם השנה יותר זמן בפקקים מאשר במשרד? סיכום 2026 של Waze בישראל מאשר שהתחושה שלכם נכונה… בין שיאי עומס מפתיעים, פיצ'ר אחד שמשתיק את ההנחיות הקוליות ונתוני שימוש שמגלים איזה סמארטפון באמת שולט על הדשבורד הישראלי – הנה כל מה שצריך לדעת על השנה שלנו על הכביש. מתי לבוא למשרד? על פי נתוני ווייז […] The post הנתונים של Waze חושפים: מתי לצאת לעבודה ובאילו ימים עדיף לעבוד מהבית appeared first o"
-    },
-    {
-     "ref": "geektime#15",
-     "title": "רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות ומשקיעים בינלאומיים",
-     "published": "2026-12-22T09:38:41+00:00",
-     "summary": "סטארטאפים בתחילת דרכם מחפשים כל הזמן דרכים להגיע ללקוחות גדולים ולחדור לשווקים חדשים. לצד פיתוח הטכנולוגיה וגיוס ההון, זהו אחד האתגרים המרכזיים שעליהם לפצח. בישראל, האתגר הזה מקבל גוון ייחודי: עבור יזמים ישראליים, השוק הגלובלי הוא לא יעד להתרחבות בהמשך הדרך, אלא נקודת המוצא כבר בשלב בניית המוצר. אם אתם מזהים את עצמכם בתוך זה, […] The post רבע מיליון דולר למקום הראשון: התחרות הזאת תחבר אתכם ללקוחות"
-    },
-    {
-     "ref": "geektime#16",
-     "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה",
-     "published": "2026-12-22T08:55:58+00:00",
-     "summary": "המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר הודיעו היום (ג') שחתמו על הסכם רב-שנתי עם חברת תשתיות הענן Nebius לאספקת כוח מחשוב AI מתקדם למשק הישראלי. היקף העסקה עומד על כ-2.59 מיליארד ש\"ח לתקופה של שש שנים, כלומר ממוצע של כ-430 מיליון ש\"ח בשנה. גישה ל-GPUs המתקדמים של אנבידיה במסגרת ההסכם, Nebius תספק […] The post המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה appeared"
-    },
-    {
-     "ref": "geektime#17",
-     "title": "מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט",
-     "published": "2026-12-22T08:15:56+00:00",
-     "summary": "בשבוע שעבר הושק בישראל Muse, העוזר האישי החכם של חברת Meta, ולפחות לפי רמת העניין והמעורבות, נראה שרבים מכם כבר התחילו להשתמש בו. נראה שגם במטא לא קופאים על השמרים וכבר משיקים את אחד הפיצ'רים שחיכינו להם מאז ההשקה, כזה שיגרום למשתמשים של אינסטינקט להגיד \"היי, זה היה אצלנו קודם\". הסוף לפינג פונג בוואטסאפ? עד […] The post מיוז מקבל את Muse Network, אחד הפיצ'רים הכי אהובים של אינסטינקט appeared first"
-    },
-    {
-     "ref": "geektime#18",
-     "title": "סם אלטמן יגיע לישראל בחודש הבא",
-     "published": "2026-12-22T07:20:55+00:00",
-     "summary": "בפעם הקודמת שסם אלטמן נחת כאן, רוב האנשים עוד ניסו להבין מה הסיפור עם ChatGPT ו-\"Prompt Engineer\" היתה המשרה הכי נחשקת בעולם בערך. שלוש שנים וחצי אחרי, מנכ\"ל OpenAI חוזר לישראל במציאות שונה לגמרי, והפעם הוא לא בא לדבר על רגולציה, אלא לסגור עסקאות. על הכוונת: המינוי לקלוד של הסטארטאפ שלכם סם אלטמן צפוי להגיע […] The post סם אלטמן יגיע לישראל בחודש הבא appeared first on גיקטיים ."
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-     "published": "2026-12-23T23:53:32+00:00",
-     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 281 # Comments: 169"
+     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+     "published": "2026-12-24T06:01:58+00:00",
+     "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 184 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Paged Out Issue #10 [pdf]",
-     "published": "2026-12-23T20:57:30+00:00",
-     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 156 # Comments: 12"
+     "title": "A sonnet for another machine",
+     "published": "2026-12-24T02:13:48+00:00",
+     "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 354 # Comments: 358"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-     "published": "2026-12-23T19:26:21+00:00",
-     "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryp"
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "published": "2026-12-23T23:53:32+00:00",
+     "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 432 # Comments: 223"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-     "published": "2026-12-23T17:46:50+00:00",
-     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 364 # Comments: 175"
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "published": "2026-12-23T23:51:07+00:00",
+     "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 303 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Shellvetica",
-     "published": "2026-12-23T17:13:48+00:00",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 969 # Comments: 135"
+     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+     "published": "2026-12-23T21:18:15+00:00",
+     "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 199 # Comments: 107"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Beating optimized CUDA with ordinary Rust",
-     "published": "2026-12-23T16:29:20+00:00",
-     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 317 # Comments: 127"
+     "title": "Paged Out Issue #10 [pdf]",
+     "published": "2026-12-23T20:57:30+00:00",
+     "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 220 # Comments: 17"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-     "published": "2026-12-23T13:43:24+00:00",
-     "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 312 # Comments: 95"
+     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+     "published": "2026-12-23T20:02:11+00:00",
+     "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 170 # Comments: 42"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Moonshot Kimi 3.2 Flash",
-     "published": "2026-12-23T06:27:34+00:00",
-     "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 489 # Comments: 169"
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "published": "2026-12-23T19:56:25+00:00",
+     "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 161 # Comments: 77"
+    },
+    {
+     "ref": "hn_frontpage#8",
+     "title": "What happened to SkyMall's IP addresses?",
+     "published": "2026-12-23T17:58:39+00:00",
+     "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 166 # Comments: 51"
+    },
+    {
+     "ref": "hn_frontpage#9",
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "published": "2026-12-23T17:46:50+00:00",
+     "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 425 # Comments: 193"
+    },
+    {
+     "ref": "hn_frontpage#10",
+     "title": "Shellvetica",
+     "published": "2026-12-23T17:13:48+00:00",
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1087 # Comments: 148"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "Beating optimized CUDA with ordinary Rust",
+     "published": "2026-12-23T16:29:20+00:00",
+     "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 350 # Comments: 130"
     }
    ]
   },
@@ -497,12 +401,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Datasette Files (Datasette Advent Day 21)",
      "published": "2026-12-21T20:27:51+00:00",
      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your b"
-    },
-    {
-     "ref": "simon_willison#9",
-     "title": "Fetching and streaming user-provided URLs with safehttpx",
-     "published": "2026-12-21T04:55:00+00:00",
-     "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. Y"
     }
    ]
   },

@@ -119,18 +119,25 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "lesswrong_curated#0",
+     "title": "Elasticity of substitution: an extremely underrated concept",
+     "published": "2026-12-24T04:31:51+00:00",
+     "summary": "I learned about the definition of elasticity of substitution early this year, and it is my favorite concept that almost no-one I talk to knows (except for the many people who have endured me talking about it). The basic idea is: suppose you have an input that could be spent on two different resources, and there’s some function converting those resources into output. For example, maybe you have mon",
+     "full_text_file": "essays/lesswrong_curated_0.txt"
+    },
+    {
+     "ref": "lesswrong_curated#1",
      "title": "Are Alibaba's B300s in China?",
      "published": "2026-12-19T19:43:14+00:00",
      "summary": "I was messing around with a bunch of data I had downloaded, when I accidentally noticed something funny: certain Chinese repositories kept referring to a GPU called the “L20D”. Now, an L20 is, nominally, a mild-mannered GPU: similar to the L40 you can get in the US, [1] but with one-third less throughput. Now, you might wonder, in that case, what is an L20D? A more powerful variant of the L20, aki"
     },
     {
-     "ref": "lesswrong_curated#1",
+     "ref": "lesswrong_curated#2",
      "title": "Probably Set Up Security Keys",
      "published": "2026-12-17T06:19:48+00:00",
      "summary": "A lot of people are recommending setting up \"security keys\", which are small electronic devices that act like keys to protect your accounts. I've also recommended this , and as AI continues to make it easier to hack software I think it's increasingly important. A security key (or \"Yubikey\", \"Fido2 key\", \"U2F\", etc) plugs into your computer or you tap it on your phone. When you log in you enter you"
     },
     {
-     "ref": "lesswrong_curated#2",
+     "ref": "lesswrong_curated#3",
      "title": "Distributed AI training is less scary than I thought",
      "published": "2026-12-10T22:22:28+00:00",
      "summary": "Existing power-grid infrastructure can tell us what we need to know Right now, almost all AI training takes place in enormous datacenters; tracking it all down is an important component of 'verification', the nascent technology that would let us reliably make agreements about how AI is used, so we could pace the frontier, or even pause it . Each server rack keeps part of the model in memory [1] , "
@@ -143,82 +150,88 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Economic Development and the Production of Eminent Individuals",
+     "published": "2026-12-24T07:08:45+00:00",
+     "summary": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of 77 countries and 594 birth-decade cells holding roughly 730,000 matched individuals. When countries are compared within the same world region and birth cohort, […] The post Economic"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Conduct in U.S. Labor Markets",
+     "published": "2026-12-24T06:00:32+00:00",
+     "summary": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic […] The post Conduct in U.S. Labor",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "The market is pricing AI for drug discovery",
      "published": "2026-12-23T19:54:09+00:00",
      "summary": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A basket of 115 global life sciences technology companies added 33 per cent to their market values between the start […] The post The market is pricing AI for drug discovery appeared fir"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Wednesday assorted links",
      "published": "2026-12-23T16:48:47+00:00",
      "summary": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly excellent, I am now subscribed (for free). Here is GPT on them, sounds great! 5. There is […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Australia fact of the day",
      "published": "2026-12-23T08:02:58+00:00",
      "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. “It’s a homegrown downturn,” Bloxham said, pointing to the need to […] The post Australia fact of the day appeared first on Marginal REVOLUTION"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Matt Clifford on where the food is good and why",
      "published": "2026-12-23T05:43:19+00:00",
      "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own. TasteAtlas […] The post Matt Clifford on where "
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Clint Eastwood, RIP",
      "published": "2026-12-23T02:28:59+00:00",
      "summary": "The post Clint Eastwood, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "A Theory of Complexity Aversion",
      "published": "2026-12-22T19:07:54+00:00",
-     "summary": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. […] The post A Theory of Complexity Aversio",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "summary": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action. […] The post A Theory of Complexity Aversio"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Tuesday assorted links",
      "published": "2026-12-22T16:58:35+00:00",
      "summary": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza need buttons?) Seven-minute video. 4. Some history of LDS assimilation. 5. Updates on Fermi, and simulation. 6. Geneviève Bujold, […] The post Tuesday assorted links appeared first on "
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "The Rise of Non-Employment Among Prime-Aged Men",
      "published": "2026-12-22T10:52:02+00:00",
      "summary": "From a recent paper by Brian Curran, Bruce D. Meyer, Derek Wu: The non-employment rate of prime-aged men (ages 25-54) nearly quadrupled from 2.9% in 1965 to 11.1% in 2023. Using more than five decades of survey and Census data, we examine the nature and determinants of this rise and what it implies for welfare. […] The post The Rise of Non-Employment Among Prime-Aged Men appeared first on Marginal"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "*The Race for Rare Earths*",
      "published": "2026-12-22T06:11:18+00:00",
      "summary": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has plenty of (good) economic reasoning. The reader also learns how much of the rare […] The post *The Race for Rare Earths* appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Who Benefits from U.S. Permitting Reform?",
      "published": "2026-12-21T19:50:48+00:00",
      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using […] The post Who "
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Monday assorted links",
      "published": "2026-12-21T17:11:59+00:00",
      "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI like it is 1999. 8. The new regulations […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "Germany fact of the day",
      "published": "2026-12-21T09:57:30+00:00",
      "summary": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a ban under the country’s 1949 constitution. Only the country’s constitutional court, based in Karlsruhe, can impose a ban on a party. […] The post Germany fact of the day appeared fir"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "The Lucas Museum of Narrative Art, Los Angeles",
-     "published": "2026-12-21T06:00:30+00:00",
-     "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That […] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal "
     }
    ]
   },
@@ -244,8 +257,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "psyche#2",
      "title": "Grinding is making you worse",
      "published": "2026-12-22T11:01:00+00:00",
-     "summary": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
-     "full_text_file": "essays/psyche_2.txt"
+     "summary": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche"
     },
     {
      "ref": "psyche#3",
@@ -255,15 +267,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#4",
-     "title": "Still attached",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
-    },
-    {
-     "ref": "psyche#5",
      "title": "Afterimages",
      "published": "2026-12-21T11:00:00+00:00",
      "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
+    },
+    {
+     "ref": "psyche#5",
+     "title": "Still attached",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
     },
     {
      "ref": "psyche#6",
