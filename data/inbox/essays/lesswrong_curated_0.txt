@@ -34,14 +34,46 @@ Substitutability is more broadly the generalization of ideas like “necessary�
 
 A related idea is the Jevons paradox: when the efficiency of using a resource rises, you might use more of it—the classic example is that improved efficiency of coal-powered machines caused more coal rather than less to be consumed. In general, if a good becomes cheaper, you might spend less on that good (e.g. housing or food) or more (e.g. vacations in Honolulu), depending on the elasticity of demand. Substitutability is the version of this concept for a pair of resources.
 
-I'm worried that your definition of elasticity of substitution didn't mention substitution at all? In fact it looks identical to the definition of the price elasticity of demand?
-
-You're totally right, I messed it up; thanks. Corrected now.
-
 Curated. Agreed, this is neat concept. What strikes me about this is that there can be "new concepts" not just for novel phenomena you haven't encountered before, but actually for thinking about basic things you encounter and experience all the time. I look at this and wonder how many "ordinary" things I encounter am I missing useful concepts for understand. Kudos for the write up.Also, we've been thinking about more affordances for authors including widgets and the like in their posts, so here's an experiment in trying that out here.
 
 Using a widget was a brilliant idea! (I didn't know we could do that). It clarified the entire topic in my head within a few min of tinkering.
 
+And here I was thinking that the widget was useless for anyone that didn't already understand the concept by dint of illustrating nothing extra... clearly Ruby is wiser than me, here.
+
+By chance, do you happen to remember any other diagrams or interactive widgets (for pretty much anything else, as long as it's vaguely mathy or mechanically) that you thought did a really good job?
+
+Oh boy, do you like simple economics that isn't much mentioned? Check out the notions of compensating and equivalent variation, though it took me a while of staring at those plots to understand what was happening. Consider a change that affects someone. Compensating variation (CV) asks how much you'd need to pay them/charge them after you make the change for them to be just as well off as they were before the change - that is, how much you'd need to compensate them to make them indifferent after the change. Equivalent variation (EV) asks how much you'd need to pay/charge them before you make the change for them to be just as well off as they would be after the change - that is, how much money right now is equivalent to making the change. In other words, CV measures the welfare change in money at new prices, EV values the welfare change at the old prices. If there is no income effect (that is, no change in how much of the product you demand when your income goes up, where for normal or luxury goods you buy more when you get richer while for inferior goods you buy less) then these are the same.
+
+Okay okay here's another: you may have heard that it's possible to have a 'Condorcet cycle' where three candidates A, B, and C such that in the majority prefer B to A, C to A, ... and then also A to C[1]. One interesting example is standard parliamentary procedure: suppose that the legislature prefers a bill to doing nothing, prefers an amended bill to the bill, ...and prefers doing nothing to the amended bill. Therefore, if you want a popular bill to fail, one strategy you have is to try to engineer a popular amendment that will make the amended bill unpopular - what a sentence!
+
+This sort of stuff is what makes economics cool to me.
+
+For the same reason you can label three cubical dice such that which one 'wins' (as in, is more than 50% likely to show the bigger number when both are rolled) in a head to head matchup with another die goes in a cycle. This was a puzzle at a math club once, that I managed to finally figure out right at the end - so you might want to try it yourself for an hour before looking at the solution.
+
+I'm worried that your definition of elasticity of substitution didn't mention substitution at all? In fact it looks identical to the definition of the price elasticity of demand?
+
+You're totally right, I messed it up; thanks. Corrected now.
+
 Does this mean that more money in AI safety implies that fewer people should be grantmakers? Being a grantmaker and doing direct work seems complementary, and the vast amount of money available is making grantmakers more efficient. So the framework suggest that fewer people should be grantmakers and more should do direct work.
 
 What do you mean by "efficient"? Isn't the vast amount of money available making grantmakers less efficient, since they're yoloing huge grants with lower confidence than before, now that there is so much money to move and so little time?
+
+I think the meaning of 'efficient' that David has in mind is 'impact per hour of grantmaker time'[1], whereas what you have in mind is 'impact per dollar'.
+
+I think you're right that impact per dollar should go down if grantmakers make grants faster with lower confidence, but presumably impact per hour of grantmaker time (and hence total impact produced) goes up, and that's what justifies following the strategy.
+
+Holding the set of grant opportunities fixed.
+
+please please please everyone use mathematical syntax for defining terms.
+
+instead of using qualitative prose like this:
+
+The elasticity of substitution is how much you shift the ratio of what you buy, per 1% change in the ratio of prices.
+
+EoS := ∆quantity(B)/∆price(A) where ∆ represents percentage change in the parameter
+
+also, a minor nitpick: in the case of EoS 1, countering a 1% price hike in A with a 1% sales quantity increase in B won't preserve budget, but reduce it by 0.01% (99% × 101% = 99.99%).
+
+I usually would agree, but in this particular case that verbal description seems easier to understand. I think both would be better, though with one relegated to a parenthetical or a footnote. It's fine here because the expression is simply a ratio of percentage change. Also, don't use Δ for percentage change, because that will be automatically read by me as absolute change. If your audience already knew about elasticity you could just write that or alternatively use the logarithm, but both are indeed terrible choices if they don't. Perhaps economics should have a percentage change symbol?
+
+...is this a reference to the elasticity of intertemporal substitution (EoS of consumption at time t+1 vs time t, which ends up being (where u(c) is the utility at consumption level c) if you assume you can invest in stuff, and is denoted on wikipedia as σ(c))?

@@ -24,158 +24,185 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2021,
-   "text": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
+   "year": 2024,
+   "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
    "context": [
-    "Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force. The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services. Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units. From 1960s to 1990s, the full official name was the Pyithu Tatmadaw or People's Defence Services. The neutral term for military without the royal connotation is Sit-Tat, and the general term for armed forces is Letnetkai-Tat."
+    "Aircraft systems are those required to operate an aircraft efficiently and safely. Their complexity varies with the type of aircraft."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2008,
-   "text": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
+   "year": 2016,
+   "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
    "context": [
-    "The Lord's Resistance Army (LRA) is a Christian extremist and Acholi nationalist organization operating in Central and East Africa. Its origins were in the Ugandan insurgency (1986–1994) against Yoweri Museveni, during which Joseph Kony founded the LRA in 1987. The group relied heavily on the abduction of pre-teens to fill its ranks, utilizing child soldiers as both frontline combatants and forced porters."
+    "The Tupolev Tu-154 is a three-engined, medium-range, narrow-body airliner designed in the mid-1960s and manufactured by Tupolev. A workhorse of Soviet and (subsequently) Russian airlines for several decades, it carried half of all passengers flown by Aeroflot and its subsidiaries, remaining the standard domestic-route airliner of Russia and former Soviet states until the mid-2000s. It was exported to 17 non-Russian airlines and used as a head-of-state transport by the air forces of several countries."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1999,
-   "text": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
+   "year": 2009,
+   "text": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
    "context": [
-    "Jihadism is the ideology of modern, armed militant Islamic movements that seek to establish states based on Islamic principles. In a narrower sense, it refers to the idea that armed confrontation is an efficient and theologically legitimate method of sociopolitical change towards an Islamic system of governance. The term \"jihadism\" has been applied to various Islamic extremist and/or Islamist individuals and organizations with militant ideologies based on the classical Islamic notion of lesser jihad."
+    "The attempted bombing of Northwest Airlines Flight 253 occurred on December 25, 2009, aboard an Airbus A330 as it prepared to land at Detroit Metropolitan Airport following a transatlantic flight from Amsterdam. Attributed to the terrorist organization al-Qaeda in the Arabian Peninsula (AQAP), the act was undertaken by 23-year-old Nigerian national Umar Farouk Abdulmutallab using chemical explosives sewn to his underwear. These circumstances, including the date, led to Abdulmutallab being commonly nicknamed either the \"Underwear bomber\" or \"Christmas Day bomber\" by American media outlets. If successful, it could have been the deadliest plane crash in the history of Michigan, surpassing Northwest Airlines Flight 255."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1979,
-   "text": "The Soviet government deployed troops in Afghanistan, starting the Soviet–Afghan War.",
+   "year": 2009,
+   "text": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
    "context": [
-    "The Soviet–Afghan War took place in Afghanistan from December 1979 to February 1989. Marking the beginning of the ongoing Afghan conflict, it saw the Soviet Union and the Afghan Armed Forces fight against the rebelling Afghan mujahideen. While backed by various countries and organizations, the majority of the mujahideen's external support came from Pakistan, the United States, the United Kingdom, China, Iran, and the Arab states of the Persian Gulf, in addition to a large influx of foreign fighters who came to be known as the Afghan Arabs. American and British involvement in support of the mujahideen re-escalated the Cold War by bringing an end to the brief détente period."
+    "Longford is the county town of County Longford in Ireland. It had a population of 10,952 at the 2022 census. It is the biggest town in the county and about one third of the county's population lives there. Longford lies at the meeting of Ireland's N4 and N5 roads, which means that traffic travelling between Dublin and County Mayo, or north County Roscommon passes around the town. Longford railway station, on the Dublin-Sligo line, is used heavily by commuters."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1973,
-   "text": "The U.S. Congress granted home rule to Washington, D.C., allowing the residents to elect their own mayor and a city council.",
+   "year": 2007,
+   "text": "A tiger at the San Francisco Zoo escaped from its enclosure and attacked three patrons before it was shot and killed.",
    "context": [
-    "The United States Congress is the legislative branch of the federal government of the United States. It is a bicameral legislature, including a lower body, the U.S. House of Representatives, and an upper body, the U.S. Senate. They both meet in the United States Capitol in Washington, D.C."
+    "The San Francisco Zoo and Gardens is a 100-acre (40 ha) zoo located on the West Side of San Francisco, in the southwestern corner of the city between Lake Merced and the Pacific Ocean along the Great Highway. The zoo's main entrance is to the west, on the ocean side. The SF Zoo is owned by the San Francisco Recreation & Parks Department, and managed by the San Francisco Zoological Society, a non-profit 501(c)(3) organization. under a public-private partnership since 1993, receives $4.2 million annually from the city."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1968,
-   "text": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+   "year": 2000,
+   "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
    "context": [
-    "Apollo 8 was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth. The three astronauts—Frank Borman, Jim Lovell, and William Anders—were the first humans to see and photograph the far side of the Moon and an Earthrise."
+    "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1964,
-   "text": "The Viet Cong bombed the Brinks Hotel in Saigon, killing two U.S. Army officers and raising fears of an escalation of the Vietnam War.",
+   "year": 1991,
+   "text": "In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
    "context": [
-    "The Viet Cong (VC) was an epithet and umbrella term to refer to the communist-led armed movement and united front organization in South Vietnam. In 1960, it was formally organized as the National Liberation Front of South Vietnam, and conducted military operations under the name of the Liberation Army of South Vietnam (LASV). The movement fought under the direction of North Vietnam against the South Vietnamese and United States governments during the Vietnam War. The organization had guerrilla and regular army units, as well as a network of cadres who organized and mobilized peasants in the territory the VC controlled. During the war, communist fighters and some anti-war activists claimed that the VC was an insurgency indigenous to the South that represented the legitimate rights of people in South Vietnam, while the U.S. and South Vietnamese governments portrayed the group as a tool of North Vietnam. It was later conceded by the Vietnamese communist leadership that the movement was actually under the North Vietnamese political and military leadership, aiming to unify Vietnam under communist rule."
+    "Mikhail Sergeyevich Gorbachev was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991. He served as General Secretary of the Communist Party from 1985, and additionally as head of state from 1988. Ideologically, he initially adhered to Marxism–Leninism, but moved towards social democracy by the 1980s."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1955,
-   "text": "According to legend, the NORAD Tracks Santa program began after children began calling the Continental Air Defense Command Center to inquire about Santa Claus's whereabouts due to a misprinted phone number in an advertisement.",
+   "year": 1990,
+   "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
    "context": [
-    "NORAD Tracks Santa, also called NORAD Santa Tracker, is an annual program in which the North American Aerospace Defense Command (NORAD) purports to track Santa Claus as he leaves the North Pole and travels around the world on his mission to deliver presents to children on Christmas Eve. The program starts on December 1, but the actual Santa-tracking starts at midnight annually on December 24. It is a community outreach function of NORAD, and has been held annually since 1955. Although NORAD claims to use radar and other technologies to track Santa, the website merely simulates the tracking of Santa."
+    "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP. He is a professorial research fellow at the University of Oxford and a professor emeritus at the Massachusetts Institute of Technology (MIT)."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1953,
-   "text": "A railway bridge at Tangiwai on New Zealand's North Island was damaged by a lahar and collapsed beneath a passenger train (wreckage pictured), killing 151 people.",
+   "year": 1989,
+   "text": "Romanian Revolution: Communist dictator Nicolae Ceaușescu and his wife Elena were condemned to death on a wide range of charges and executed.",
    "context": [
-    "The North Island is one of the two main islands of New Zealand, separated from the larger but less populous South Island by Cook Strait. With an area of 113,729 km2 (43,911 sq mi), it is the world's 14th-largest island, constituting 43% of New Zealand's land area. It has a population of 4,095,100, which is 76% of New Zealand's residents, making it the most populous island in Polynesia and the 28th-most-populous island in the world."
+    "The Romanian Revolution, also known as the Christmas Revolution, was a period of violent civil unrest in the Socialist Republic of Romania during December 1989 as a part of the revolutions of 1989 that occurred in several countries around the world, primarily within the Eastern Bloc. The Romanian revolution started in the city of Timișoara and soon spread throughout the country, ultimately culminating in the drumhead trial and execution of longtime Romanian Communist Party (PCR) General Secretary Nicolae Ceaușescu and his wife Elena, and the end of 42 years of Communist rule in Romania. It was also the last removal of a Marxist–Leninist government in a Warsaw Pact country during the events of 1989, and the only one that violently overthrew a country's leadership and executed its leader; according to estimates, over one thousand people died and thousands more were injured."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1925,
-   "text": "Winnie-the-Pooh first appeared by name in a children's story in the London Evening News.",
+   "year": 1968,
+   "text": "Families of striking Dalit workers were massacred by a gang in Kilvenmani, India, allegedly led by their landlords.",
    "context": [
-    "Winnie-the-Pooh is a fictional anthropomorphic teddy bear created by the English author A. A. Milne and the English illustrator E. H. Shepard. Winnie-the-Pooh first appeared by name in a children's story commissioned by London's Evening News for Christmas Eve 1925. The character is inspired by a stuffed toy that Milne had bought for his son Christopher Robin in Harrods department store, and a bear named Winnie they had viewed at London Zoo."
+    "Dalit, also called Harijans, is a term used for untouchables and outcasts, who represent the lowest stratum of the castes in the Indian subcontinent. Dalits were excluded from the fourfold varna of the caste hierarchy in Hinduism and were seen as forming a fifth varna, also known by the name of Panchama."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1918,
-   "text": "Forces united in the Kingdom of Serbs, Croats and Slovenes defeated Hungarian forces to end the occupation of Međimurje.",
+   "year": 1927,
+   "text": "The Việt Nam Quốc Dân Đảng, a revolutionary socialist political party that sought Vietnamese independence from French colonial rule, was formed in Hanoi.",
    "context": [
-    "The Kingdom of Yugoslavia was a country in Southeast and Central Europe that existed from 1918 until 1941. From 1918 to 1929, it was officially called the Kingdom of Serbs, Croats, and Slovenes and was colloquially known as Yugoslavia due to its origins."
+    "The Việt Nam Quốc Dân Đảng, also known as the Vietnamese Nationalist Party and abbreviated VNQDĐ, was a nationalist and democratic socialist political group that sought independence from French colonial rule in Vietnam during the early 20th century. Its origins lie in a group of young Hanoi-based intellectuals who began publishing revolutionary material in the mid-1920s. In 1927, after the publishing house failed because of French harassment and censorship, the VNQDĐ was formed under the leadership of Nguyễn Thái Học. Modelling itself on the Kuomintang of Nationalist China the VNQDĐ gained a small following among northerners, particularly teachers and intellectuals. The party, which was less successful among peasants and industrial workers, was organised in small clandestine cells."
    ]
   },
   {
    "ref": "wikipedia#11",
    "year": 1914,
-   "text": "World War I: British and German soldiers interrupted fighting to celebrate Christmas, beginning the Christmas truce.",
+   "text": "The Royal Navy armed trawler Night Hawk sank after striking a mine, with the loss of six of her crew.",
    "context": [
-    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+    "Night Hawk was an armed trawler of the Royal Navy that served in the First World War. She was built in 1911 as a fishing trawler but was requisitioned by the Navy at the start of the war. While working to clear a minefield laid by the Germans during the raid on Scarborough, Hartlepool and Whitby Night Hawk struck a mine and sank on Christmas Day 1914, with the loss of six of her crew."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1913,
-   "text": "Seventy-three people were crushed to death in a stampede after someone falsely yelled \"fire\" at a crowded Christmas party in Calumet, Michigan, U.S.",
+   "year": 1831,
+   "text": "Samuel Sharpe, a Baptist preacher, began an unsuccessful eleven-day slave revolt in Jamaica.",
    "context": [
-    "The Italian Hall disaster was a tragedy that occurred on Wednesday, December 24, 1913, at Italian Hall in Calumet, Michigan, United States. Seventy-three people—mostly striking mine workers and their families—were crushed to death in a stampede when someone falsely shouted \"fire\" at a crowded Christmas party."
+    "Samuel Sharpe, or Sharp, also known as Sam Sharpe, was an enslaved Jamaican who was the leader of the widespread 1831–32 Baptist War slave rebellion in Jamaica."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1871,
-   "text": "Aida, an opera by Giuseppe Verdi, made its debut in Cairo, Egypt.",
+   "year": 1809,
+   "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
    "context": [
-    "Aida is a tragic opera in four acts by Giuseppe Verdi to an Italian libretto by Antonio Ghislanzoni. Set in the Old Kingdom of Egypt, it was commissioned by Cairo's Khedivial Opera House and had its première there on 24 December 1871, in a performance conducted by Giovanni Bottesini. Today the work holds a central place in the operatic canon, receiving performances every year around the world. At New York's Metropolitan Opera alone, Aida has been sung more than 1,100 times since 1886. Ghislanzoni's scheme follows a scenario often attributed to the French Egyptologist Auguste Mariette, but Verdi biographer Mary Jane Phillips-Matz argues that the source is actually Temistocle Solera."
+    "Ephraim McDowell was an American medical doctor and pioneer surgeon. The first person to successfully remove an ovarian tumor, he has been called \"the father of ovariotomy\" as well as founding father of abdominal surgery."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1865,
-   "text": "Six Confederate veterans of the American Civil War founded a social club they named the Ku Klux Klan, which later became a white supremacist group.",
+   "year": 1758,
+   "text": "Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.",
    "context": [
-    "The Confederate States Army (CSA), also called the Confederate army or the Southern army, was the military land force of the Confederate States of America during the American Civil War (1861–1865), fighting against the United States forces to support the rebellion of the Southern states. On February 28, 1861, the Provisional Confederate Congress established a provisional volunteer army and gave control over military operations and authority for mustering state forces and volunteers to the newly chosen Confederate States president, Jefferson Davis (1808–1889). Davis was a graduate of the United States Military Academy, on the Hudson River at West Point, New York, and colonel of a volunteer regiment during the Mexican–American War (1846–1848). He had also been a United States senator from Mississippi and served as U.S. Secretary of War under 14th president Franklin Pierce. On March 1, 1861, on behalf of the new Confederate States government, Davis assumed control of the military situation at Charleston Harbor in Charleston, South Carolina, where South Carolina state militia had besieged the longtime Federal Fort Sumter in Charleston harbor, held by a small U.S. Army garrison under the command of Major Robert Anderson (1805–1871). By March 1861, the Provisional Congress of the Confederate States meeting in the temporary capital of Montgomery, Alabama, expanded the provisional military forces and established a more permanent regular Confederate States Army."
+    "Edmond Halley was an English astronomer, mathematician and physicist. He was the second astronomer royal in Britain, succeeding John Flamsteed in 1720."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1846,
-   "text": "The Sultanate of Brunei ceded the island of Labuan to the British Empire.",
+   "year": 1725,
+   "text": "J. S. Bach led the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
    "context": [
-    "The Sultanate of Brunei or simply Brunei, also known as the Bruneian Empire, was a Malay sultanate centred around Brunei on the northern coast of Borneo in Southeast Asia. Brunei became a sovereign state around the 15th century, when it substantially expanded after the fall of Malacca to the Portuguese, extending throughout coastal areas of Borneo and the Philippines, before it declined in the 17th and 18th centuries. It became a British protectorate in the 19th century."
+    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1826,
-   "text": "U.S. Military Academy cadets in West Point, New York, rioted after consuming eggnog with whiskey during a Christmas party.",
+   "year": 1724,
+   "text": "Johann Sebastian Bach led the first performance of Gelobet seist du, Jesu Christ, based on the Christmas hymn written by Martin Luther in 1524.",
    "context": [
-    "The United States Military Academy (USMA), commonly known as West Point, is a United States service academy in West Point, New York, that educates cadets for service as commissioned officers in the United States Army. The academy was founded in 1802, and it is the oldest of the five American service academies. The Army has occupied the site since establishing a fort there in 1780 during the American Revolutionary War, as it sits on strategic high ground overlooking the Hudson River 50 miles (80 km) north of New York City."
+    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
    ]
   },
   {
    "ref": "wikipedia#17",
-   "year": 1818,
-   "text": "The Christmas carol \"Silent Night\" (audio featured) by Joseph Mohr and Franz Gruber was first performed in a church in Oberndorf bei Salzburg, Austria.",
+   "year": 1100,
+   "text": "Baldwin I was crowned the first king of Jerusalem (depicted) in the Church of the Nativity in Bethlehem.",
    "context": [
-    "A Christmas carol is a carol (a song or hymn) on the theme of Christmas, traditionally sung at Christmas itself or during the surrounding Christmas and holiday season. The term noel has sometimes been used, especially for carols of French origin. Christmas carols may be regarded as a subset of the broader category of Christmas music."
+    "Baldwin I was the first count of Edessa from 1098 to 1100 and king of Jerusalem from 1100 to his death in 1118. He was the youngest son of Count Eustace II of Boulogne and Ida of Lorraine and married a Norman noblewoman, Godehilde of Tosny. He received the County of Verdun in 1096, but he soon joined the crusader army of his brother Godfrey of Bouillon and became one of the most successful commanders of the First Crusade."
    ]
   },
   {
    "ref": "wikipedia#18",
-   "year": 1814,
-   "text": "The United Kingdom and the United States signed a peace treaty in Ghent, present-day Belgium, ending the War of 1812.",
+   "year": 1066,
+   "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
    "context": [
-    "The Treaty of Ghent was the peace treaty that ended the War of 1812 between the United States and the United Kingdom. It took effect in February 1815. Both sides signed it on December 24, 1814, in the city of Ghent, United Netherlands. The treaty restored relations between the two parties to status quo ante bellum by restoring the pre-war borders of June 1812. Both sides were eager to end the war. It ended when the treaty arrived in Washington and was immediately ratified unanimously by the United States Senate and exchanged with British officials the next day."
+    "The Norman Conquest of England was an 11th-century invasion by an army made up of thousands of Norman, French, Flemish, and Breton troops, all led by the Duke of Normandy, later styled William the Conqueror."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1046,
+   "text": "Henry III was crowned Holy Roman Emperor by Pope Clement II.",
+   "context": [
+    "Henry III, called Heinrich the Pious, was Holy Roman Emperor from 1046 until his death in 1056. A member of the Salian dynasty, he was the eldest son of Conrad II and Gisela of Swabia."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 800,
+   "text": "In Rome's St. Peter's Basilica, Frankish King Charlemagne was crowned Imperator Augustus by Pope Leo III} as a rival of the Byzantine Emperor in Constantinople.",
+   "context": [
+    "Rome is the capital and largest city of Italy. It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome. A special municipality named Roma Capitale with a population of 2.7 million in an area of 1,287.36 km2 (497.1 mi2), Rome is the third most populous city in the European Union by population within city limits. The Metropolitan City of Rome Capital, with a population of 4.2 million, is the most populous metropolitan city in Italy. Its metropolitan area is the third-most populous within Italy. Rome is located in the central-western portion of the Italian Peninsula, within Lazio (Latium), along the shores of the Tiber Valley. Vatican City—the smallest country in the world and headquarters of the worldwide Catholic Church under the governance of the Holy See—is an independent country within Rome's municipal boundaries, the only existing example of a country within a city. Rome is often referred to as the \"City of Seven Hills\" due to its geography, and also as the \"Eternal City\". Rome is generally considered to be one of the cradles of Western civilization and Western Christian culture."
+   ]
+  },
+  {
+   "ref": "wikipedia#21",
+   "year": 36,
+   "text": "After the death of Emperor Gongsun Shu of Chengjia, the empire was conquered by the Eastern Han dynasty.",
+   "context": [
+    "The 30s decade ran from January 1, AD 30, to December 31, AD 39."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Bellwether (מבשר מגמה)",
+  "Haircut (תספורת)",
+  "Caught flat-footed (נתפס לא מוכן)",
   "Sandbagging (הערכה נמוכה בכוונה)",
   "Death by a thousand cuts (מוות מאלף חתכים)",
   "Low-hanging fruit (הפרי הנמוך)",
@@ -262,10 +289,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Herding cats (לרכז חתולים)",
   "Shrinkflation (כיווץ אינפלציוני)",
   "Due diligence (בדיקת נאותות)",
-  "Scorched-earth strategy (אסטרטגיית אדמה חרוכה)",
-  "Bootstrapping (מיזם ממומן בכוחות עצמיים)",
-  "Dead cat bounce (קפיצת החתול המת)",
-  "Punching above your weight (להילחם מעל המשקל שלך)"
+  "Scorched-earth strategy (אסטרטגיית אדמה חרוכה)"
  ]
 }
 </input>
