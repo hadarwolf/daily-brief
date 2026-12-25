@@ -18,75 +18,75 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+     "published": "2026-12-25T09:00:27+00:00",
+     "summary": "A conversation with the founder of Union Square Hospitality Group."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+     "published": "2026-12-25T09:00:00+00:00",
+     "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of his career in hospitality in his new book, What Could Possibly Go Right?: The Essential Journey to Scale an Enduring Cu"
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
      "published": "2026-12-25T08:04:38+00:00",
      "summary": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#3",
      "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
      "published": "2026-12-25T05:20:41+00:00",
      "summary": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this year."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#4",
      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
      "published": "2026-12-25T05:08:12+00:00",
      "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#5",
      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
      "published": "2026-12-25T00:22:02+00:00",
      "summary": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#6",
      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
      "published": "2026-12-24T23:31:33+00:00",
      "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#7",
      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
      "published": "2026-12-24T22:48:39+00:00",
      "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#8",
      "title": "Bloomberg News Now",
      "published": "2026-12-24T20:00:49+00:00",
      "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Christmas Ceasefire with Violations (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#9",
      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
      "published": "2026-12-24T19:06:12+00:00",
      "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#10",
      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
      "published": "2026-12-24T18:14:50+00:00",
      "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#11",
      "title": "‘Dunesday’ Boosts Holiday Box Office",
      "published": "2026-12-24T17:54:07+00:00",
      "summary": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Company, joins Bloomberg TV and Radio to discuss the industry’s recovery and outlook for 2027. (Source: B"
-    },
-    {
-     "ref": "bloomberg_markets#10",
-     "title": "Stocks edge higher following US-China trade truce extension",
-     "published": "2026-12-24T16:16:58+00:00",
-     "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-     "published": "2026-12-24T15:54:45+00:00",
-     "summary": "Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that Chelsea Clock, which has been operating for over a hundred years, is still training clockmakers, including Gen Y and Gen Z e"
     },
     {
      "ref": "bloomberg_markets#12",
@@ -168,7 +168,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "ft_home#4",
-     "title": "Can Oxford’s great library adapt to the AI era?",
+     "title": "‘Technologies come and go’: inside Oxford’s great library",
      "published": "2026-12-25T05:00:09+00:00",
      "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community"
     },
@@ -204,9 +204,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "themarker#1",
-     "title": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; חיסכון של מאות מיליוני שקלים",
+     "title": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; העובדים מאיימים בשביתה",
      "published": "2026-12-25T08:23:12+00:00",
-     "summary": "עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת תכנון של 770 עד סוף 2028 ■ החיסכון המצטבר צפוי להסתכם בכ־400 מיליון שקל לפני מס במונחי שנה מלאה"
+     "summary": "עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת תכנון של 770 עד סוף 2028 ■ החיסכון המצטבר צפוי להסתכם בכ-400 מיליון שקל לפני מס במונחי שנה מלאה ■ יו\"ר ארגון העובדים: \"לא ניתן יד לפיטורי עובדים. נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק\""
     },
     {
      "ref": "themarker#2",
@@ -222,7 +222,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "themarker#4",
-     "title": "מגמה שלילית בפתיחת המסחר: מניית הפועלים יורדת ב-0.5%",
+     "title": "מגמה שלילית בפתיחת המסחר: מניית הפועלים יורדת ב-0.7%",
      "published": "2026-12-25T07:08:38+00:00",
      "summary": "בורסות אירופה וארה\"ב סגורות היום לרגל חג המולד ■ מניות חברות הבנייה וחברות השבבים צפויות לרכז עניין"
     },
@@ -508,9 +508,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4231.6099,
+   "last": 4237.3901,
    "prev_close": 4267.71,
-   "change_pct": -0.85,
+   "change_pct": -0.71,
    "as_of": "2026-12-25"
   },
   "SP500": {
@@ -536,9 +536,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49906.4609,
+   "last": 49957.7695,
    "prev_close": 49187.4961,
-   "change_pct": 1.46,
+   "change_pct": 1.57,
    "as_of": "2026-12-25"
   }
  },
