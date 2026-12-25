@@ -36,57 +36,57 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#3",
-     "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-     "published": "2026-12-25T05:20:41+00:00",
-     "summary": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this year."
-    },
-    {
-     "ref": "bloomberg_markets#4",
      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
      "published": "2026-12-25T05:08:12+00:00",
      "summary": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#4",
      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
      "published": "2026-12-25T00:22:02+00:00",
      "summary": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#5",
      "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
      "published": "2026-12-24T23:31:33+00:00",
      "summary": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum."
     },
     {
-     "ref": "bloomberg_markets#7",
-     "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
-     "published": "2026-12-24T22:48:39+00:00",
-     "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid."
-    },
-    {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#6",
      "title": "Bloomberg News Now",
      "published": "2026-12-24T20:00:49+00:00",
      "summary": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine Reports Calm Start to Christmas Ceasefire with Violations (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#7",
      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
      "published": "2026-12-24T19:06:12+00:00",
      "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#8",
      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
      "published": "2026-12-24T18:14:50+00:00",
      "summary": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#9",
      "title": "‘Dunesday’ Boosts Holiday Box Office",
      "published": "2026-12-24T17:54:07+00:00",
      "summary": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Company, joins Bloomberg TV and Radio to discuss the industry’s recovery and outlook for 2027. (Source: B"
+    },
+    {
+     "ref": "bloomberg_markets#10",
+     "title": "Stocks edge higher following US-China trade truce extension",
+     "published": "2026-12-24T16:16:58+00:00",
+     "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#11",
+     "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
+     "published": "2026-12-24T15:54:45+00:00",
+     "summary": "Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that Chelsea Clock, which has been operating for over a hundred years, is still training clockmakers, including Gen Y and Gen Z e"
     },
     {
      "ref": "bloomberg_markets#12",
@@ -222,7 +222,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "themarker#4",
-     "title": "מגמה שלילית בפתיחת המסחר: מניית הפועלים יורדת ב-0.7%",
+     "title": "הירידות בבורסה התמתנו; מניית בנק הפועלים מטפסת אחרי ההודעה על פיטורים",
      "published": "2026-12-25T07:08:38+00:00",
      "summary": "בורסות אירופה וארה\"ב סגורות היום לרגל חג המולד ■ מניות חברות הבנייה וחברות השבבים צפויות לרכז עניין"
     },
@@ -508,9 +508,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4247.3999,
+   "last": 4241.8198,
    "prev_close": 4267.71,
-   "change_pct": -0.48,
+   "change_pct": -0.61,
    "as_of": "2026-12-25"
   },
   "SP500": {
@@ -536,9 +536,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49999.1094,
+   "last": 50351.6094,
    "prev_close": 49187.4961,
-   "change_pct": 1.65,
+   "change_pct": 2.37,
    "as_of": "2026-12-25"
   }
  },

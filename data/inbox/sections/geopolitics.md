@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Immigration - AP News",
-     "published": "2026-12-25T09:25:54+00:00",
-     "summary": "Immigration AP News"
+     "title": "New York City - AP News",
+     "published": "2026-12-25T09:53:53+00:00",
+     "summary": "New York City AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Law enforcement - AP News",
-     "published": "2026-12-25T09:25:53+00:00",
-     "summary": "Law enforcement AP News"
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-25T09:53:52+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
      "ref": "ap_world#2",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2026-12-25T09:53:50+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Christmas - AP News",
+     "published": "2026-12-25T09:50:01+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Crime - AP News",
+     "published": "2026-12-25T09:43:34+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Texas - AP News",
+     "published": "2026-12-25T09:43:34+00:00",
+     "summary": "Texas AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "South Asia - AP News",
+     "published": "2026-12-25T09:43:32+00:00",
+     "summary": "South Asia AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "College Football Full FBS Schedule - AP News",
+     "published": "2026-12-25T09:43:32+00:00",
+     "summary": "College Football Full FBS Schedule AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "New York - AP News",
+     "published": "2026-12-25T09:33:36+00:00",
+     "summary": "New York AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Military and defense - AP News",
+     "published": "2026-12-25T09:33:35+00:00",
+     "summary": "Military and defense AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-12-25T09:33:34+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "General news - AP News",
+     "published": "2026-12-25T09:31:40+00:00",
+     "summary": "General news AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "California - AP News",
+     "published": "2026-12-25T09:31:40+00:00",
+     "summary": "California AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "War and unrest - AP News",
+     "published": "2026-12-25T09:31:38+00:00",
+     "summary": "War and unrest AP News"
+    },
+    {
+     "ref": "ap_world#14",
+     "title": "Latest news - AP News",
+     "published": "2026-12-25T09:31:35+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#15",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-25T09:31:32+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "Europe News | Breaking European News Today - AP News",
+     "published": "2026-12-25T09:31:32+00:00",
+     "summary": "Europe News | Breaking European News Today AP News"
+    },
+    {
+     "ref": "ap_world#17",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-25T09:31:31+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#18",
      "title": "Domestic News - AP News",
      "published": "2026-12-25T09:25:50+00:00",
      "summary": "Domestic News AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#19",
      "title": "Soccer - AP News",
      "published": "2026-12-25T09:25:49+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#20",
      "title": "College sports - AP News",
      "published": "2026-12-25T09:25:49+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#5",
-     "title": "Christmas - AP News",
-     "published": "2026-12-25T09:23:47+00:00",
-     "summary": "Christmas AP News"
+     "ref": "ap_world#21",
+     "title": "Mexico - AP News",
+     "published": "2026-12-25T09:11:45+00:00",
+     "summary": "Mexico AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-25T09:23:45+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#7",
+     "ref": "ap_world#22",
      "title": "Minnesota - AP News",
      "published": "2026-12-25T09:09:49+00:00",
      "summary": "Minnesota AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Georgia - AP News",
-     "published": "2026-12-25T09:06:45+00:00",
-     "summary": "Georgia AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-12-25T08:51:55+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
-    },
-    {
-     "ref": "ap_world#10",
-     "title": "New York City - AP News",
-     "published": "2026-12-25T08:51:54+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#11",
-     "title": "Shares fall in Japan and China after US stocks finish a second straight winning week - AP News",
-     "published": "2026-12-25T08:47:00+00:00",
-     "summary": "Shares fall in Japan and China after US stocks finish a second straight winning week AP News"
-    },
-    {
-     "ref": "ap_world#12",
-     "title": "Crime - AP News",
-     "published": "2026-12-25T08:43:40+00:00",
-     "summary": "Crime AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "Texas - AP News",
-     "published": "2026-12-25T08:43:40+00:00",
-     "summary": "Texas AP News"
-    },
-    {
-     "ref": "ap_world#14",
-     "title": "South Asia - AP News",
-     "published": "2026-12-25T08:43:39+00:00",
-     "summary": "South Asia AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "College Football Full FBS Schedule - AP News",
-     "published": "2026-12-25T08:43:39+00:00",
-     "summary": "College Football Full FBS Schedule AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Iran war - AP News",
-     "published": "2026-12-25T08:41:38+00:00",
-     "summary": "Iran war AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Military and defense - AP News",
-     "published": "2026-12-25T08:33:42+00:00",
-     "summary": "Military and defense AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-12-25T08:33:41+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "New York - AP News",
-     "published": "2026-12-25T08:33:41+00:00",
-     "summary": "New York AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Latest news - AP News",
-     "published": "2026-12-25T08:29:41+00:00",
-     "summary": "Latest news AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "War and unrest - AP News",
-     "published": "2026-12-25T08:29:41+00:00",
-     "summary": "War and unrest AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "General news - AP News",
-     "published": "2026-12-25T08:29:41+00:00",
-     "summary": "General news AP News"
-    },
-    {
      "ref": "ap_world#23",
-     "title": "Europe News | Breaking European News Today - AP News",
-     "published": "2026-12-25T08:29:37+00:00",
-     "summary": "Europe News | Breaking European News Today AP News"
+     "title": "Women’s hockey - AP News",
+     "published": "2026-12-25T09:06:45+00:00",
+     "summary": "Women’s hockey AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Russia - AP News",
-     "published": "2026-12-25T08:05:55+00:00",
-     "summary": "Russia AP News"
+     "title": "Georgia - AP News",
+     "published": "2026-12-25T09:06:45+00:00",
+     "summary": "Georgia AP News"
     }
    ]
   },
@@ -175,7 +175,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "bbc_world#0",
      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "published": "2026-12-25T09:02:53+00:00",
+     "published": "2026-12-25T09:57:25+00:00",
      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
     },
     {
@@ -342,42 +342,48 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "foreign_affairs#0",
+     "title": "How to Open the Strait of Hormuz",
+     "published": "2026-12-25T09:00:00+00:00",
+     "summary": "The Montreux model and the path to a deal."
+    },
+    {
+     "ref": "foreign_affairs#1",
      "title": "The Real Threat of Chinese Car Dominance",
      "published": "2026-12-24T09:00:00+00:00",
      "summary": "Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold, claiming market share from Latin America to Southeast Asia. China’s largest carmaker, BYD, boasts a stock market valuation worth as much as Ford and Volkswagen’s co"
     },
     {
-     "ref": "foreign_affairs#1",
+     "ref": "foreign_affairs#2",
      "title": "Russia’s Endless Conflict With the West",
      "published": "2026-12-24T09:00:00+00:00",
      "summary": "Confrontation will outlast Putin and the war in Ukraine."
     },
     {
-     "ref": "foreign_affairs#2",
+     "ref": "foreign_affairs#3",
      "title": "The Myth of Chinese Tech Imperialism",
      "published": "2026-12-23T09:00:00+00:00",
      "summary": "Why a powerful China will likely share innovations."
     },
     {
-     "ref": "foreign_affairs#3",
+     "ref": "foreign_affairs#4",
      "title": "How Iran Made America Pay",
      "published": "2026-12-23T09:00:00+00:00",
      "summary": "A war that ended decades of cost-free U.S. pressure."
     },
     {
-     "ref": "foreign_affairs#4",
+     "ref": "foreign_affairs#5",
      "title": "Don’t Squander America’s Greatest Strategic Advantage",
      "published": "2026-12-22T09:00:00+00:00",
      "summary": "The irreplaceable military value of allies and partners."
     },
     {
-     "ref": "foreign_affairs#5",
+     "ref": "foreign_affairs#6",
      "title": "What Eisenkot Must Do",
      "published": "2026-12-21T14:32:00+00:00",
      "summary": "Israel is poised to move past Netanyahu’s failed security strategy."
     },
     {
-     "ref": "foreign_affairs#6",
+     "ref": "foreign_affairs#7",
      "title": "What If Europe Abandons Ukraine?",
      "published": "2026-12-21T09:00:00+00:00",
      "summary": "How Russia would exploit a divided continent."
@@ -390,153 +396,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Pope Leo sounds alarm about AI in Christmas sermon - Reuters",
+     "published": "2026-12-25T09:43:52+00:00",
+     "summary": "Pope Leo sounds alarm about AI in Christmas sermon Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+     "published": "2026-12-25T09:26:50+00:00",
+     "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say - Reuters",
      "published": "2026-12-25T08:50:42+00:00",
      "summary": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#3",
+     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
+     "published": "2026-12-25T08:41:43+00:00",
+     "summary": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
      "published": "2026-12-25T08:39:43+00:00",
      "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#5",
      "title": "Explainer: Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
      "published": "2026-12-25T08:32:50+00:00",
      "summary": "Explainer: Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#6",
      "title": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
      "published": "2026-12-25T08:19:43+00:00",
      "summary": "Limited traffic resumes on Crimea bridge, Russia says Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#7",
      "title": "Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters",
      "published": "2026-12-25T07:47:41+00:00",
      "summary": "Floods kill 115 in Congo's capital this week, health ministry report shows Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#8",
      "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues - Reuters",
      "published": "2026-12-25T07:30:52+00:00",
      "summary": "Sudan's military says RSF crossed border from Ethiopia and fighting continues Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#9",
      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
      "published": "2026-12-25T06:37:13+00:00",
      "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters"
     },
     {
-     "ref": "reuters_world#7",
-     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
-     "published": "2026-12-25T06:29:47+00:00",
-     "summary": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite Reuters"
-    },
-    {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "Detained former Ugandan military chief and opposition leader released - Reuters",
      "published": "2026-12-25T05:51:47+00:00",
      "summary": "Detained former Ugandan military chief and opposition leader released Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "EQT-backed AI services firm Straive files for IPO in India - Reuters",
      "published": "2026-12-25T05:43:31+00:00",
      "summary": "EQT-backed AI services firm Straive files for IPO in India Reuters"
     },
     {
-     "ref": "reuters_world#10",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-     "published": "2026-12-25T04:54:35+00:00",
-     "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
      "published": "2026-12-25T03:49:10+00:00",
      "summary": "Japan agrees record $10 bln in US troop hosting payment Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters",
      "published": "2026-12-25T03:16:35+00:00",
      "summary": "Japan's record budget rides tax windfall, but long-term fiscal risks loom Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
      "published": "2026-12-25T03:03:01+00:00",
      "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties - Reuters",
      "published": "2026-12-25T02:56:53+00:00",
      "summary": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
      "published": "2026-12-25T02:17:43+00:00",
      "summary": "Taiwan condemns China maritime drills, urges ships to disregard orders Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
      "published": "2026-12-25T00:32:37+00:00",
      "summary": "Cuba on edge as rumors of potential US military action rattle island Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "KPMG global bosses approve bailout of Australian business, FT reports - Reuters",
      "published": "2026-12-25T00:25:34+00:00",
      "summary": "KPMG global bosses approve bailout of Australian business, FT reports Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
      "published": "2026-12-25T00:17:18+00:00",
      "summary": "Meta ordered to halt sales of smart glasses in the Netherlands Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
      "published": "2026-12-25T00:12:09+00:00",
      "summary": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Five killed in Iraq militia incident, cause disputed - Reuters",
      "published": "2026-12-24T23:42:21+00:00",
      "summary": "Five killed in Iraq militia incident, cause disputed Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
      "published": "2026-12-24T23:03:13+00:00",
      "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
      "published": "2026-12-24T21:39:47+00:00",
      "summary": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband - Reuters",
      "published": "2026-12-24T21:20:04+00:00",
      "summary": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
-     "published": "2026-12-24T20:52:38+00:00",
-     "summary": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters"
     }
    ]
   }
