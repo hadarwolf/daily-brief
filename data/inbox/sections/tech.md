@@ -214,103 +214,115 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
      "published": "2026-12-25T05:34:38+00:00",
-     "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 446 # Comments: 130"
+     "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 509 # Comments: 158"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "A full 0-click AirDrop chain from a TLS bug",
-     "published": "2026-12-24T21:42:31+00:00",
-     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 287 # Comments: 79"
+     "title": "What's New in Ruby 4.1",
+     "published": "2026-12-25T02:58:54+00:00",
+     "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 151 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Backdoor in upstream anacron since Dec 2025",
-     "published": "2026-12-24T19:48:05+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 513 # Comments: 157"
+     "title": "A full 0-click AirDrop chain from a TLS bug",
+     "published": "2026-12-24T21:42:31+00:00",
+     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 297 # Comments: 82"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-     "published": "2026-12-24T17:05:01+00:00",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 250 # Comments: 122"
+     "title": "Backdoor in upstream anacron since Dec 2025",
+     "published": "2026-12-24T19:48:05+00:00",
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 527 # Comments: 165"
     },
     {
      "ref": "hn_frontpage#4",
+     "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+     "published": "2026-12-24T17:05:01+00:00",
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 254 # Comments: 123"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Tell HN: Merry Christmas",
      "published": "2026-12-24T15:58:26+00:00",
      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 01"
     },
     {
-     "ref": "hn_frontpage#5",
+     "ref": "hn_frontpage#6",
      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
      "published": "2026-12-24T15:42:51+00:00",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 492 # Comments: 224"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-     "published": "2026-12-24T11:33:09+00:00",
-     "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1195 # Comments: 720"
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 496 # Comments: 226"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-     "published": "2026-12-24T11:23:22+00:00",
-     "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 817 # Comments: 1075"
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "published": "2026-12-24T11:33:09+00:00",
+     "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1203 # Comments: 722"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-     "published": "2026-12-24T11:07:04+00:00",
-     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 264 # Comments: 92"
+     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "published": "2026-12-24T11:23:22+00:00",
+     "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 832 # Comments: 1081"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "I built a live commentator for my kids' table hockey game",
-     "published": "2026-12-24T10:33:33+00:00",
-     "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 156 # Comments: 26"
+     "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+     "published": "2026-12-24T11:07:04+00:00",
+     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 268 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "The IBM mainframe: How it runs and why it survives (2023)",
-     "published": "2026-12-24T03:58:11+00:00",
-     "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 170 # Comments: 82"
+     "title": "I built a live commentator for my kids' table hockey game",
+     "published": "2026-12-24T10:33:33+00:00",
+     "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 157 # Comments: 26"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "The hard problem of consciousness doesn't correlate with anything",
-     "published": "2026-12-23T23:50:16+00:00",
-     "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 258 # Comments: 447"
+     "title": "The IBM mainframe: How it runs and why it survives (2023)",
+     "published": "2026-12-24T03:58:11+00:00",
+     "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 172 # Comments: 82"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-     "published": "2026-12-23T20:50:59+00:00",
-     "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 176 # Comments: 87"
+     "title": "The hard problem of consciousness doesn't correlate with anything",
+     "published": "2026-12-23T23:50:16+00:00",
+     "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 264 # Comments: 451"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "Show HN: Say Sans – see how English sounds",
-     "published": "2026-12-23T20:34:29+00:00",
-     "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 226 # Comments: 110"
+     "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+     "published": "2026-12-23T20:50:59+00:00",
+     "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 178 # Comments: 88"
     },
     {
      "ref": "hn_frontpage#14",
-     "title": "Open-source AI backers are organizing for a Washington fight",
-     "published": "2026-12-23T19:17:45+00:00",
-     "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1493 # Comments: 522"
+     "title": "Show HN: Say Sans – see how English sounds",
+     "published": "2026-12-23T20:34:29+00:00",
+     "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 230 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#15",
-     "title": "Shellvetica",
-     "published": "2026-12-23T17:13:48+00:00",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1380 # Comments: 166"
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "published": "2026-12-23T19:17:45+00:00",
+     "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1518 # Comments: 526"
     },
     {
      "ref": "hn_frontpage#16",
+     "title": "Shellvetica",
+     "published": "2026-12-23T17:13:48+00:00",
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1382 # Comments: 166"
+    },
+    {
+     "ref": "hn_frontpage#17",
      "title": "I spent three months investigating Pangram's false positives",
      "published": "2026-12-23T14:39:11+00:00",
-     "summary": "Article URL: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ Comments URL: https://news.ycombinator.com/item?id=51023662 Points: 154 # Comments: 84"
+     "summary": "Article URL: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ Comments URL: https://news.ycombinator.com/item?id=51023662 Points: 155 # Comments: 84"
+    },
+    {
+     "ref": "hn_frontpage#18",
+     "title": "The Langlands Lab",
+     "published": "2026-12-23T09:36:47+00:00",
+     "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 206 # Comments: 88"
     }
    ]
   },
@@ -545,12 +557,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
      "published": "2026-12-23T21:40:44+00:00",
      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]"
-    },
-    {
-     "ref": "the_verge#9",
-     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-     "published": "2026-12-23T21:09:22+00:00",
-     "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]"
     }
    ]
   }

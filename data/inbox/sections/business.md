@@ -508,9 +508,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4237.3901,
+   "last": 4247.3999,
    "prev_close": 4267.71,
-   "change_pct": -0.71,
+   "change_pct": -0.48,
    "as_of": "2026-12-25"
   },
   "SP500": {
@@ -536,9 +536,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49957.7695,
+   "last": 49999.1094,
    "prev_close": 49187.4961,
-   "change_pct": 1.57,
+   "change_pct": 1.65,
    "as_of": "2026-12-25"
   }
  },

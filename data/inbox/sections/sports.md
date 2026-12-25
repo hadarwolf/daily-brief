@@ -571,33 +571,33 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
+     "title": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... - Pasión Fútbol",
+     "published": "2026-12-24T23:32:00+00:00",
+     "summary": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly - 懂球帝",
      "published": "2026-12-24T22:10:00+00:00",
      "summary": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule - World Soccer Talk",
      "published": "2026-12-24T18:57:52+00:00",
      "summary": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? - Bolavip US",
      "published": "2026-12-24T18:57:13+00:00",
      "summary": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? - Pasión Fútbol",
      "published": "2026-12-24T16:50:00+00:00",
      "summary": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#5",
-     "title": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone - Pasión Fútbol",
-     "published": "2026-12-24T16:45:00+00:00",
-     "summary": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#6",
@@ -721,153 +721,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
-     "title": "Ben Saraf 2026-27 Advanced Stats - ESPN",
-     "published": "2026-12-25T01:54:27+00:00",
-     "summary": "Ben Saraf 2026-27 Advanced Stats ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#1",
      "title": "Ben Saraf recalled by Brooklyn Nets, earning praise in the US - The Jerusalem Post",
      "published": "2026-12-24T18:30:00+00:00",
      "summary": "Ben Saraf recalled by Brooklyn Nets, earning praise in the US The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#1",
      "title": "Deni Avdija flirts with triple-double in Wednesday's loss to Celtics - FantasyPros",
      "published": "2026-12-24T13:37:11+00:00",
      "summary": "Deni Avdija flirts with triple-double in Wednesday's loss to Celtics FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#2",
      "title": "Deni Avdija flirts with triple double in OT loss - NBC Sports",
      "published": "2026-12-24T10:45:37+00:00",
      "summary": "Deni Avdija flirts with triple double in OT loss NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#3",
      "title": "Deni Avdija skies for big slam dunk - ESPN",
      "published": "2026-12-24T04:13:16+00:00",
      "summary": "Deni Avdija skies for big slam dunk ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija Rises to No. 18 in The Ringer’s Latest NBA Player Rankings - gadget.qoo10.co.id",
      "published": "2026-12-24T04:05:35+00:00",
      "summary": "Deni Avdija Rises to No. 18 in The Ringer’s Latest NBA Player Rankings gadget.qoo10.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija Records Near Triple Double Against Celtics - Demokratis.co.id",
      "published": "2026-12-24T04:00:39+00:00",
      "summary": "Deni Avdija Records Near Triple Double Against Celtics Demokratis.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#6",
      "title": "Highlights From Deni Avdija 27-Point Game - NBA.com",
      "published": "2026-12-24T04:00:38+00:00",
      "summary": "Highlights From Deni Avdija 27-Point Game NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Reaches 18th in Latest NBA Player Rankings - bsinews.id",
      "published": "2026-12-24T03:58:53+00:00",
      "summary": "Deni Avdija Reaches 18th in Latest NBA Player Rankings bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija Nearly Records Triple Double Against Boston - bsinews.id",
      "published": "2026-12-24T03:56:58+00:00",
      "summary": "Deni Avdija Nearly Records Triple Double Against Boston bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#9",
      "title": "Tech Executives Hire Witches for Business Guidance - bsinews.id",
      "published": "2026-12-24T03:53:57+00:00",
      "summary": "Tech Executives Hire Witches for Business Guidance bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#10",
      "title": "Celtics 107-104 Trail Blazers (24 Dec, 2026) Play-by-Play - ESPN India",
      "published": "2026-12-24T03:53:04+00:00",
      "summary": "Celtics 107-104 Trail Blazers (24 Dec, 2026) Play-by-Play ESPN India"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#11",
      "title": "Trail Blazers' Deni Avdija: Bounces back with near triple-double - CBS Sports",
      "published": "2026-12-24T03:36:48+00:00",
      "summary": "Trail Blazers' Deni Avdija: Bounces back with near triple-double CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija News: Bounces back with near triple-double - RotoWire",
      "published": "2026-12-24T03:36:48+00:00",
      "summary": "Deni Avdija News: Bounces back with near triple-double RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija with the big dunk, 12/23/2026 - Yahoo Sports",
      "published": "2026-12-24T03:26:30+00:00",
      "summary": "Deni Avdija with the big dunk, 12/23/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija Earns All-Value Honors as Portland Benefits From Bargain Deal - gadget.qoo10.co.id",
      "published": "2026-12-24T03:24:37+00:00",
      "summary": "Deni Avdija Earns All-Value Honors as Portland Benefits From Bargain Deal gadget.qoo10.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija Fantasy Outlook & Stats - FantasySP",
      "published": "2026-12-24T00:03:37+00:00",
      "summary": "Deni Avdija Fantasy Outlook & Stats FantasySP"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "Portland Trail Blazers @ Boston Celtics Odds - FanDuel Sportsbook",
      "published": "2026-12-23T09:25:04+00:00",
      "summary": "Portland Trail Blazers @ Boston Celtics Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija Scores 27 in Trail Blazers' Loss at Celtics on Wednesday - knup.com",
      "published": "2026-12-23T08:00:00+00:00",
      "summary": "Deni Avdija Scores 27 in Trail Blazers' Loss at Celtics on Wednesday knup.com"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#18",
      "title": "'His worst game of the season': Portland concerned over Avdija - The Jerusalem Post",
      "published": "2026-12-23T07:24:04+00:00",
      "summary": "'His worst game of the season': Portland concerned over Avdija The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#19",
      "title": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market - Robinhood",
      "published": "2026-12-23T03:15:52+00:00",
      "summary": "December 23, 2026: Boston vs Portland: Total Assists Men's Pro Basketball Prediction Market Robinhood"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#20",
      "title": "Trail Blazers Outlook: Finding Balance with Ja Morant and Deni Avdija + Trade Season Beckons - Central Oregon Daily",
      "published": "2026-12-23T00:31:43+00:00",
      "summary": "Trail Blazers Outlook: Finding Balance with Ja Morant and Deni Avdija + Trade Season Beckons Central Oregon Daily"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#21",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - kens5.com",
      "published": "2026-12-22T22:13:39+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles kens5.com"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#22",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - firstcoastnews.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles firstcoastnews.com"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#23",
      "title": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles - localmemphis.com",
      "published": "2026-12-22T22:06:00+00:00",
      "summary": "Trail Blazers Get Bullied in Brooklyn | A Simple Solution for Deni Avdija's Recent Struggles localmemphis.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "ESPN ranks Deni Avdija among the NBA’s most underpaid players - Ynetnews",
+     "published": "2026-12-22T19:37:00+00:00",
+     "summary": "ESPN ranks Deni Avdija among the NBA’s most underpaid players Ynetnews"
     }
    ]
   }
