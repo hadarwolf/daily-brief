@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-25",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-25T03:48:39+00:00",
+  "stories": [
+    {
+      "id": "maytronics-caesarstone-success-trap",
+      "kind": "analysis",
+      "en": {
+        "headline": "Maytronics and Caesarstone Run Into Trouble, and Economists See a Classic 'Success Trap'",
+        "scroll": "Maytronics is ceding control to private equity fund Fimi and Caesarstone is seeking court protection from creditors, reviving the question of whether their kibbutz-era strengths became liabilities.",
+        "coffee": "Two of Israel's best-known industrial exporters are in trouble at once. According to TheMarker, control of Maytronics, the robotic pool-cleaner maker, is expected to pass to the Israeli private equity fund Fimi, while Caesarstone, the engineered-quartz countertop manufacturer, is asking a court for protection from its creditors. Both companies trace their roots to the same moment: the kibbutz debt crisis of the 1980s, when struggling kibbutzim pushed into industry to survive, and both went on to become global leaders in their niches, enriching the kibbutzim that founded them.\n\nThat shared origin is what makes the question TheMarker raises interesting: did the very features that made these companies work - a cooperative ownership structure, patient capital, and collective decision-making rooted in kibbutz culture - become harder to unwind once markets, competition or capital needs shifted? It's a real-world case of what economists and management theorists call a \"success trap\" (or competency trap): the routines and incentives that produce a winning formula can calcify, making a business slower to change course once conditions stop rewarding that formula.\n\nWhat to watch: whether Fimi's takeover reshapes Maytronics' governance and strategy, and what shape Caesarstone's creditor-protection process takes - since both outcomes will also determine how much the founding kibbutzim still collect from companies they built four decades ago.",
+        "deep": "## Background: When Kibbutzim Became Industrialists\n\nIn the 1980s, Israel's kibbutz movement was hit by a severe debt crisis, the product of years of over-investment, triple-digit inflation, and a sharp stabilization program late in the decade that suddenly made that debt far more expensive to service. Agriculture alone could no longer support many communities, so dozens of kibbutzim pushed into manufacturing, using collective labor, pooled capital, and a willingness to take a long view that few private entrepreneurs could match. A handful of these industrial ventures didn't just survive the crisis - they became global category leaders. Maytronics, founded by Kibbutz Yizre'el, turned robotic pool-cleaning into a worldwide export business. Caesarstone, founded by Kibbutz Sdot Yam, did the same with engineered quartz surfaces for kitchens and bathrooms. For decades, both were held up as proof that the kibbutz model - cooperative ownership, shared risk, patient capital - could compete on a global industrial stage, and both funneled real wealth back into the communities that built them.\n\n## The Story: Two Exits From the Same Script\n\nBoth companies are now facing moments that look like the end of a chapter, according to TheMarker. Control of Maytronics is reportedly set to pass to Fimi, an Israeli private equity fund - a classic ownership transition in which a financial sponsor takes the wheel from a legacy or founding shareholder base. Caesarstone, meanwhile, is asking a court for protection from its creditors: a formal process that lets a financially distressed company pause debt collection and attempt to reorganize, rather than being forced into disorderly liquidation. TheMarker frames the two developments together and poses a pointed question: were the very traits that let these companies succeed - the cooperative decision-making, the loyalty to the founding kibbutz, the patient, non-quarterly-earnings mindset - the same traits that made it harder for them to pivot once their markets or capital structures changed?\n\n## Second-Order Effects: The Success Trap, and Who Else Feels It\n\nThis is a real-world illustration of a concept organizational economists call the \"success trap\" or competency trap: a business becomes very good at the routines that made it win in one environment, and those routines - reinforced by past success - become harder to unwind even after the environment moves on. A cooperative ownership structure that let Maytronics and Caesarstone invest patiently for decades can, in a faster-moving or more capital-intensive competitive landscape, turn into slower decision-making, less access to outside capital, and governance less suited to rapid restructuring than a conventional corporate board would offer.\n\nThe practical consequences ripple beyond the two companies themselves. A private equity takeover of Maytronics typically brings a new capital structure, tighter performance targets, and often leadership and strategy changes - sometimes paired with layoffs or divestitures as the new owner works to generate the returns its own investors expect. Caesarstone's creditor-protection process, if it proceeds, will determine how suppliers, employees, and lenders get paid, and whether the business is restructured as a going concern or sold off in pieces. For Kibbutz Yizre'el and Kibbutz Sdot Yam, both outcomes matter well beyond headlines: these companies have long been financial pillars for their founding communities, and a change of control or a creditor-led restructuring can directly affect the dividends, royalties or profit-sharing arrangements that have flowed back to kibbutz members for years.\n\nThere's also a broader signal here for Israel's industrial export base. Niche manufacturers that scaled a single product category globally - rather than sprawling tech platforms - have long been a quieter, less celebrated part of Israel's economic story than its startup sector. If two of the most prominent examples of that model are simultaneously under strain, it raises a question for other similarly structured companies: does the cooperative, kibbutz-rooted ownership model that enabled their early growth now need to evolve toward more conventional corporate governance to survive the next competitive cycle?\n\n## What to Watch Next\n\nThe most concrete near-term markers are procedural: whether Fimi's control of Maytronics is finalized, and what changes in management or strategy follow once it is; and what Caesarstone proposes in its creditor-protection filing - a debt-restructuring plan, an asset sale, or a search for new ownership. Watch also for how the two founding kibbutzim respond publicly, since any shift in control or in the economic terms attached to these companies' profits is, for them, not an abstract governance story but a direct hit to household income. And for anyone tracking Israel's industrial sector more broadly, watch whether other kibbutz-founded manufacturers face similar pressure in the months ahead - that would turn this from two isolated corporate stories into a trend worth naming."
+      },
+      "he": {
+        "headline": "מיטרוניקס ואבן קיסר נקלעות לצרות, וכלכלנים רואים בכך 'מלכודת הצלחה' קלאסית",
+        "scroll": "מיטרוניקס עוברת לשליטת קרן ההשקעות פימי ואבן קיסר מבקשת הגנה מבית המשפט מפני נושים - וזה מעלה שוב את השאלה אם התכונות שהביאו להצלחתן הפכו למכשול.",
+        "coffee": "שניים מהיצואנים התעשייתיים הישראליים המוכרים ביותר נקלעים לקשיים במקביל. לפי דיווח ב-TheMarker, השליטה במיטרוניקס, יצרנית שואבי הבריכה הרובוטיים, צפויה לעבור לידי פימי, קרן הון פרטי (private equity) ישראלית, ואילו אבן קיסר, יצרנית משטחי הקוורץ המהונדס, פנתה לבית המשפט בבקשה להגנה מפני נושים (creditor protection). לשתי החברות שורשים משותפים: הן צמחו מתוך משבר החובות הקיבוצי של שנות ה-80, כאשר קיבוצים במצוקה פנו לתעשייה כדי לשרוד, והפכו למובילות עולמיות בנישות שלהן - תוך העשרת הקיבוצים שהקימו אותן.\n\nדווקא המוצא המשותף הזה הופך את השאלה שמעלה TheMarker למעניינת: האם התכונות שהפכו את החברות למצליחות - מבנה בעלות שיתופי, הון סבלני והחלטות קולקטיביות שמקורן בתרבות הקיבוצית - הן אלה שמקשות עליהן כיום להסתגל, כשהשוק, התחרות או הצרכים התזרימיים משתנים? זהו מקרה מוחשי של מה שכלכלנים וחוקרי ניהול מכנים 'מלכודת ההצלחה' (success trap, או competency trap): השגרות והתמריצים שיוצרים נוסחת ניצחון עלולים להתאבן, והופכים את העסק לאיטי מדי בשינוי כיוון כשהתנאים כבר לא מתגמלים את אותה נוסחה.\n\nמה לעקוב אחריו: האם השתלטות פימי תשנה את הממשל התאגידי והאסטרטגיה של מיטרוניקס, ואיזו צורה יקבל הליך ההגנה מפני נושים של אבן קיסר - שכן שתי התוצאות יקבעו גם כמה הקיבוצים המייסדים עוד יקבלו מחברות שהקימו לפני כארבעה עשורים.",
+        "deep": "## רקע: כשקיבוצים הפכו לתעשיינים\n\nבשנות ה-80 נקלעה התנועה הקיבוצית בישראל למשבר חובות חמור, שנבע משנים של השקעת יתר, אינפלציה תלת-ספרתית ותוכנית ייצוב כלכלית בסוף העשור שהפכה את שירות אותו חוב ליקר בהרבה, כמעט בן לילה. החקלאות לבדה כבר לא יכלה לפרנס קהילות רבות, ועשרות קיבוצים פנו לתעשייה, תוך שימוש בעבודה קולקטיבית, הון משותף ונכונות לראייה ארוכת טווח שלמעט יזמים פרטיים הייתה. חלק קטן מהמיזמים התעשייתיים האלה לא רק שרדו את המשבר - הם הפכו למובילים עולמיים בתחומם. מיטרוניקס, שהוקמה על ידי קיבוץ יזרעאל, הפכה את ניקוי הבריכות הרובוטי לעסק יצוא גלובלי. אבן קיסר, שהוקמה על ידי קיבוץ שדות ים, עשתה את אותו הדבר עם משטחי קוורץ מהונדס למטבחים ולחדרי אמבטיה. במשך עשורים שתי החברות הוצגו כהוכחה לכך שהמודל הקיבוצי - בעלות שיתופית, סיכון משותף והון סבלני - יכול להתחרות בזירה התעשייתית הגלובלית, ושתיהן זרמו עושר ממשי חזרה לקהילות שהקימו אותן.\n\n## הסיפור: שתי יציאות מאותו תסריט\n\nכעת, לפי TheMarker, שתי החברות ניצבות ברגעים שנראים כסיום של פרק. השליטה במיטרוניקס צפויה, על פי הדיווח, לעבור לידי פימי, קרן הון פרטי ישראלית - מעבר בעלות קלאסי שבו גוף פיננסי לוקח את ההגה מידי בסיס בעלי המניות המייסד או הוותיק. אבן קיסר, מצידה, פנתה לבית המשפט בבקשה להגנה מפני נושים: הליך פורמלי שמאפשר לחברה שנקלעה לקשיים כלכליים להקפיא זמנית את גביית החובות ממנה ולנסות להבריא, במקום להיגרר לפירוק לא מסודר. TheMarker מציב את שני המהלכים זה לצד זה ושואל שאלה ממוקדת: האם בדיוק התכונות שאיפשרו לחברות האלה להצליח - קבלת ההחלטות הקולקטיבית, הנאמנות לקיבוץ המייסד, החשיבה הסבלנית שלא מתמקדת ברווח רבעוני - הן אותן תכונות שהקשו עליהן להסתגל כשהשוק או מבנה ההון שלהן השתנו?\n\n## אפקטים מסדר שני: מלכודת ההצלחה, ומי עוד מרגיש אותה\n\nזהו מקרה מוחשי של מושג שכלכלני ארגונים מכנים 'מלכודת ההצלחה' (success trap), הידוע גם כ-competency trap: עסק נעשה טוב מאוד בשגרות שהביאו אותו לניצחון בסביבה מסוימת, ואותן שגרות - בדיוק בגלל שההצלחה בעבר מחזקת אותן - נעשות קשות יותר לפירוק גם אחרי שהסביבה השתנתה. מבנה בעלות שיתופי שאיפשר למיטרוניקס ולאבן קיסר להשקיע בסבלנות במשך עשורים, יכול בזירה תחרותית שמשתנה מהר יותר או דורשת הון רב יותר, להפוך לתהליך קבלת החלטות איטי, לגישה מצומצמת יותר להון חיצוני ולממשל תאגידי שפחות מתאים לארגון מחדש מהיר בהשוואה לדירקטוריון של חברה רגילה.\n\nההשלכות המעשיות חורגות משתי החברות עצמן. השתלטות של קרן הון פרטי על מיטרוניקס מביאה בדרך כלל מבנה הון חדש, יעדי ביצוע מחמירים יותר, ולעיתים קרובות גם שינויים בהנהלה ובאסטרטגיה - לפעמים בשילוב פיטורים או מכירת נכסים, ככל שהבעלים החדש פועל להניב את התשואות שהמשקיעים שלו עצמו מצפים להן. הליך ההגנה מפני נושים של אבן קיסר, אם יתקדם, יקבע כיצד ישולם לספקים, לעובדים ולמלווים, ואם העסק ישוקם כ'עסק חי' (going concern) או יפורק לחלקים וימכר. עבור קיבוץ יזרעאל וקיבוץ שדות ים, שתי התוצאות משמעותיות הרבה מעבר לכותרות: החברות האלה היו במשך שנים עמודי תווך פיננסיים של הקהילות שהקימו אותן, ושינוי שליטה או ארגון מחדש בהובלת נושים עלולים להשפיע ישירות על הדיבידנדים, התמלוגים או הסדרי חלוקת הרווחים שזרמו לחברי הקיבוץ לאורך שנים.\n\nיש כאן גם איתות רחב יותר לבסיס היצוא התעשייתי של ישראל. יצרנים נישתיים שהצליחו להפוך קטגוריית מוצר בודדת לעסק גלובלי - בניגוד לפלטפורמות טכנולוגיה שמתפרשות על פני תחומים רבים - תמיד היו חלק שקט ופחות מהולל בסיפור הכלכלי הישראלי מאשר ענף הסטארטאפים. אם שתיים מהדוגמאות הבולטות ביותר למודל הזה נמצאות בקשיים בו-זמנית, זה מעלה שאלה לגבי חברות אחרות בעלות מבנה דומה: האם מודל הבעלות השיתופי, המושרש בתרבות הקיבוצית, שאיפשר את הצמיחה המוקדמת שלהן, צריך כעת להתפתח לכיוון ממשל תאגידי שמרני יותר כדי לשרוד את מחזור התחרות הבא?\n\n## מה לעקוב אחריו\n\nהסמנים הקרובים והקונקרטיים ביותר הם פרוצדורליים: האם השליטה של פימי במיטרוניקס תסתיים ותיסגר, ואילו שינויים בהנהלה או באסטרטגיה יבואו בעקבותיה; ומה אבן קיסר תציע בבקשתה להגנה מפני נושים - תוכנית לארגון מחדש של החוב, מכירת נכסים, או חיפוש אחר בעלות חדשה. כדאי לעקוב גם אחרי האופן שבו שני הקיבוצים המייסדים יגיבו בפומבי, שכן כל שינוי בשליטה או בתנאים הכלכליים הצמודים לרווחי החברות האלה הוא עבורם לא סיפור ממשל תאגידי מופשט אלא פגיעה ישירה בהכנסת משק הבית. ולכל מי שעוקב אחרי המגזר התעשייתי הישראלי בכלל, כדאי לבדוק אם יצרנים נוספים שמקורם בקיבוצים ניצבים בפני לחצים דומים בחודשים הקרובים - זה יהפוך את הסיפור משני מקרים נפרדים למגמה שראוי לתת לה שם."
+      },
+      "tags": [
+        "kibbutz-industry",
+        "private-equity",
+        "insolvency",
+        "israeli-economy"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "כשההצלחה נהפכת למלכודת: מה אפשר ללמוד מעלייתן ונפילתן של מיטרוניקס ואבן קיסר",
+          "url": "https://www.themarker.com/markets/2026-12-24/ty-article/.premium/000001a2-a78c-da91-afeb-ef9f8c1d0000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4267.71,
+      "prev_close": 4228.27,
+      "change_pct": 0.93,
+      "as_of": "2026-12-24"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7430.9302,
+      "prev_close": 7378.4399,
+      "change_pct": 0.71,
+      "as_of": "2026-12-24"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2937,
+      "prev_close": 3.3075,
+      "change_pct": -0.42,
+      "as_of": "2026-12-25"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.22,
+      "prev_close": 90.65,
+      "change_pct": -2.68,
+      "as_of": "2026-12-24"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 49226.8516,
+      "prev_close": 46998.7852,
+      "change_pct": 4.74,
+      "as_of": "2026-12-25"
+    }
+  }
+}

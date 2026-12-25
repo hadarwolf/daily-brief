@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-25",
+  "questions": [
+    {
+      "id": "q-geopolitics-chip-truce",
+      "section": "geopolitics",
+      "story_id": "us-china-chip-law-trade-truce",
+      "answer_index": 0,
+      "en": {
+        "question": "What did the US and China do even as President Trump moved to sign a law tightening China's access to advanced AI chips?",
+        "options": [
+          "Extended their trade truce by six months",
+          "Signed a new permanent bilateral free trade agreement",
+          "Suspended all tariffs between the two countries indefinitely",
+          "Agreed to jointly develop AI chips together"
+        ],
+        "explanation": "The US and China extended their trade truce by six months, even as Washington moved to tighten chip export rules, showing it is trying to manage tariffs and chip security as separate tracks."
+      },
+      "he": {
+        "question": "מה עשו ארה\"ב וסין, גם כשהנשיא טראמפ פעל לחתום על חוק שמחמיר את גישת סין לשבבי בינה מלאכותית מתקדמים?",
+        "options": [
+          "הן הסכימו להאריך את שביתת הנשק הסחרית ביניהן בחצי שנה",
+          "הן חתמו על הסכם סחר חופשי דו-צדדי קבוע",
+          "הן השעו לצמיתות את כל המכסים ביניהן",
+          "הן הסכימו לפתח יחד שבבי בינה מלאכותית"
+        ],
+        "explanation": "ארה\"ב וסין הסכימו להאריך את שביתת הנשק הסחרית בחצי שנה, גם כשוושינגטון החמירה את כללי ייצוא השבבים - מה שמראה ניסיון לנהל את נושאי המכסים ואבטחת השבבים כשני מסלולים נפרדים."
+      }
+    },
+    {
+      "id": "q-tech-anacron-backdoor",
+      "section": "tech",
+      "story_id": "anacron-upstream-backdoor",
+      "answer_index": 0,
+      "en": {
+        "question": "What made the backdoor found in anacron's source code especially dangerous?",
+        "options": [
+          "It had sat undetected in the official upstream codebase for about a year, following the same pattern as the 2024 XZ Utils attack",
+          "It only affected users who manually compiled anacron from source code",
+          "It was discovered by a major tech company's AI-based code scanner",
+          "It gave attackers physical access to any computer running Linux"
+        ],
+        "explanation": "The malicious code had reportedly been in anacron's official codebase since December 2025, exploiting the same trust-based weak spot in low-profile open-source infrastructure as the 2024 XZ Utils backdoor."
+      },
+      "he": {
+        "question": "מה הפך את הדלת האחורית שנמצאה בקוד המקור של anacron למסוכנת במיוחד?",
+        "options": [
+          "היא ישבה ללא זיהוי בקוד המקור הרשמי כשנה, לפי אותה תבנית כמו התקפת XZ Utils מ-2024",
+          "היא פגעה רק במשתמשים שהידרו בעצמם את anacron מקוד המקור",
+          "היא התגלתה על ידי כלי סריקת קוד מבוסס בינה מלאכותית של חברת טכנולוגיה גדולה",
+          "היא איפשרה לתוקפים גישה פיזית לכל מחשב שמריץ לינוקס"
+        ],
+        "explanation": "הקוד הזדוני ישב בבסיס הקוד הרשמי של anacron כבר מדצמבר 2025, וניצל את אותה נקודת תורפה מבוססת-אמון בתשתיות קוד פתוח לא בולטות שעמדה מאחורי הדלת האחורית של XZ Utils ב-2024."
+      }
+    },
+    {
+      "id": "q-business-success-trap",
+      "section": "business",
+      "story_id": "maytronics-caesarstone-success-trap",
+      "answer_index": 3,
+      "en": {
+        "question": "What economic concept does the trouble at Maytronics and Caesarstone illustrate, according to TheMarker?",
+        "options": [
+          "A currency crisis caused by a weakening shekel",
+          "A tax dispute between the companies and the Israeli government",
+          "A hostile takeover driven purely by activist investor pressure",
+          "A \"success trap,\" where the traits that built a winning business become harder to unwind once conditions change"
+        ],
+        "explanation": "Economists call it a \"success trap\" (or competency trap): the cooperative ownership and patient capital that built both companies into global leaders may now make them slower to adapt."
+      },
+      "he": {
+        "question": "איזה מושג כלכלי ממחישים הקשיים של מיטרוניקס ואבן קיסר, לפי TheMarker?",
+        "options": [
+          "משבר מטבע שנגרם מהיחלשות השקל",
+          "סכסוך מס בין החברות לממשלת ישראל",
+          "השתלטות עוינת שמקורה אך ורק בלחץ של משקיעים אקטיביסטיים",
+          "\"מלכודת הצלחה\", שבה התכונות שבנו עסק מצליח הופכות קשות יותר לפירוק כשהתנאים משתנים"
+        ],
+        "explanation": "כלכלנים מכנים זאת \"מלכודת הצלחה\" (success trap, או competency trap): מבנה הבעלות השיתופי וההון הסבלני שבנו את שתי החברות למובילות עולמיות עשויים כיום להאט את הסתגלותן."
+      }
+    }
+  ]
+}
