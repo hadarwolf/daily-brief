@@ -36,12 +36,6 @@ A related idea is the Jevons paradox: when the efficiency of using a resource ri
 
 Curated. Agreed, this is neat concept. What strikes me about this is that there can be "new concepts" not just for novel phenomena you haven't encountered before, but actually for thinking about basic things you encounter and experience all the time. I look at this and wonder how many "ordinary" things I encounter am I missing useful concepts for understand. Kudos for the write up.Also, we've been thinking about more affordances for authors including widgets and the like in their posts, so here's an experiment in trying that out here.
 
-Using a widget was a brilliant idea! (I didn't know we could do that). It clarified the entire topic in my head within a few min of tinkering.
-
-And here I was thinking that the widget was useless for anyone that didn't already understand the concept by dint of illustrating nothing extra... clearly Ruby is wiser than me, here.
-
-By chance, do you happen to remember any other diagrams or interactive widgets (for pretty much anything else, as long as it's vaguely mathy or mechanically) that you thought did a really good job?
-
 Oh boy, do you like simple economics that isn't much mentioned? Check out the notions of compensating and equivalent variation, though it took me a while of staring at those plots to understand what was happening. Consider a change that affects someone. Compensating variation (CV) asks how much you'd need to pay them/charge them after you make the change for them to be just as well off as they were before the change - that is, how much you'd need to compensate them to make them indifferent after the change. Equivalent variation (EV) asks how much you'd need to pay/charge them before you make the change for them to be just as well off as they would be after the change - that is, how much money right now is equivalent to making the change. In other words, CV measures the welfare change in money at new prices, EV values the welfare change at the old prices. If there is no income effect (that is, no change in how much of the product you demand when your income goes up, where for normal or luxury goods you buy more when you get richer while for inferior goods you buy less) then these are the same.
 
 Okay okay here's another: you may have heard that it's possible to have a 'Condorcet cycle' where three candidates A, B, and C such that in the majority prefer B to A, C to A, ... and then also A to C[1]. One interesting example is standard parliamentary procedure: suppose that the legislature prefers a bill to doing nothing, prefers an amended bill to the bill, ...and prefers doing nothing to the amended bill. Therefore, if you want a popular bill to fail, one strategy you have is to try to engineer a popular amendment that will make the amended bill unpopular - what a sentence!
@@ -49,6 +43,12 @@ Okay okay here's another: you may have heard that it's possible to have a 'Condo
 This sort of stuff is what makes economics cool to me.
 
 For the same reason you can label three cubical dice such that which one 'wins' (as in, is more than 50% likely to show the bigger number when both are rolled) in a head to head matchup with another die goes in a cycle. This was a puzzle at a math club once, that I managed to finally figure out right at the end - so you might want to try it yourself for an hour before looking at the solution.
+
+Using a widget was a brilliant idea! (I didn't know we could do that). It clarified the entire topic in my head within a few min of tinkering.
+
+And here I was thinking that the widget was useless for anyone that didn't already understand the concept by dint of illustrating nothing extra... clearly Ruby is wiser than me, here.
+
+By chance, do you happen to remember any other diagrams or interactive widgets (for pretty much anything else, as long as it's vaguely mathy or mechanically) that you thought did a really good job?
 
 I'm worried that your definition of elasticity of substitution didn't mention substitution at all? In fact it looks identical to the definition of the price elasticity of demand?
 

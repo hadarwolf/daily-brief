@@ -123,32 +123,122 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
+     "published": "2026-12-25T06:55:21+00:00",
+     "summary": "רק לפני קצת יותר משבוע הרשות להגנת הפרטיות בישראל הזהירה מפני השימוש במשקפיים חכמים, ונראה שבינתיים מדינה ראשונה בעולם כבר החליטה כי דווקא הקילר-פיצ'ר שלהם הוא בדיוק הסיבה שהיא אוסרת מעתה את המכירה, והרבה מעבר לכך. האם זוהי תחילתה של מגמה? היתרון הגדול הוביל לחסימה בעקבות תביעה שהגישו 3 ארגוני צרכנים וזכויות דיגיטליות, בית המשפט […] The post מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\" appea"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
+     "published": "2026-12-24T14:35:55+00:00",
+     "summary": "מטא השיקה לפני שבוע את Muse, הסוכן שלה, בישראל. אנחנו כבר התנסינו בו אחרי הרשמה דרך VPN, אך כעת נראה שהוא הופך לתופעה גם בשוק הישראלי, עם יותר ויותר משתמשים שמאמצים אותו. במקרה של שניים מהמשתמשים הללו, זה הפך לכאב ראש לא קטן. \"יכול לקרות לכל אחד\" \"אתם מפחדים מהסוכנים?\", פתח אתמול (ג') בצהריים אבשלום […] The post שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
+     "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
+     "published": "2026-12-24T10:24:24+00:00",
+     "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש",
+     "published": "2026-12-24T10:00:58+00:00",
+     "summary": "האם בקרוב נוכל לחבר במהירות את האוזניות המעולות והיקרות שלנו למערכת הבידור של המטוסים? אם זה תלוי בגוגל, בהחלט כן. הסמארטפון שלכם יחבר בין האוזניות למסך אם יצא לכם לטוס בשנים האחרונות באחד המטוסים החדשים יותר של יונייטד, למשל, אולי שמתם לב שלצד החיבור לאוזניות החוטיות המעפנות שמחלקים בטיסה, אפשר לחבר למערכת הבידור גם את […] The post בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
+     "published": "2026-12-24T09:11:51+00:00",
+     "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצפנה פוסט-קוונטית",
+     "published": "2026-12-24T08:03:32+00:00",
+     "summary": "אחרי שבמשך שנים וואטסאפ דאגה להזכיר לכם בכל שיחה חדשה שההודעות שלכם מוצפנות מקצה לקצה, היא מתחילה עכשיו לשדרג משמעותית את שכבת ההגנה הזאת. ובניגוד ללא מעט פיצ'רים חדשים שנוחתים באפליקציה, את השינוי הזה אתם כנראה בכלל לא תרגישו, אבל הוא אחד החשובים כנראה שלה בשנים הקרובות. ה\"שבת שלום\" של הדודה שלכם תוצפן פוסט-קוונטית אפליקציית […] The post באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצ"
+    },
+    {
+     "ref": "geektime#6",
+     "title": "אפליקציית Robotaxi של טסלה זמינה בישראל ואף אחד לא יודע למה",
+     "published": "2026-12-23T15:36:42+00:00",
+     "summary": "בשבוע שעבר הושבעה ממשלת ישראל ה-38, ואנחנו כבר כתבנו את ה-Wishlist הטכנולוגי שלנו, שכללה גם כמה בקשות משרת התחבורה החדשה. אחרי יותר מדי הבטחות שלא התממשו בנוגע לכניסתה של התחבורה השיתופית לישראל, להפעלת פונקציות הנהיגה האוטונומיות של טסלה בישראל (FSD) וכמובן גם להשתתפותה של ישראל בפיילוט להפעלת שירותי Robotaxi של טסלה, כבר אין לנו יותר […] The post אפליקציית Robotaxi של טסלה זמינה בישראל ואף אחד ל"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים",
+     "published": "2026-12-23T14:23:11+00:00",
+     "summary": "שמישהו יגזור ל-Palo Alto Networks את כרטיס האשראי, כי נראה שזה יוצא משליטה. היום (ד') מודיעה פאלו אלטו על כוונתה לרכוש את הסטארטאפ הישראלי Terra Security – הסטארטאפ השביעי שהחברה רוכשת השנה בישראל והחמישי בשבועיים האחרונים בלבד. החברה לא פרסמה את סכום הרכישה אולם על פי הערכות מדובר בכמה מאות מיליוני דולרים עד חצי מיליארד […] The post פאלו אלטו רוכשת עוד סטארטאפ ישראלי במאות מיליוני דולרים appeared"
+    },
+    {
+     "ref": "geektime#8",
+     "title": "\"יישארו לך רק הגאונים שהקרנות מחו\"ל באות וחוטפות\"",
+     "published": "2026-12-23T13:55:59+00:00",
+     "summary": "ההייטק הישראלי עדיין רושם אקזיטים של מיליארדי דולרים, אבל מתחת לפני השטח מתחולל תהליך שקט יותר: מספר קרנות ההון סיכון הישראליות שמשקיעות באופן פעיל הולך ומצטמצם, והכסף הגדול זורם לקרנות האמריקאיות. אבי אייל, שותף מייסד באנטרי קפיטל (Entrée Capital), רואה את התהליך הזה מקרוב. הקרן שלו מנהלת כ-1.5 מיליארד דולר, ומהפורטפוליו שלה יצאו בין היתר […] The post \"יישארו לך רק הגאונים שהקרנות מחו\"ל באות וחוט"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק מתכוננות ל-2027",
+     "published": "2026-12-23T12:57:57+00:00",
+     "summary": "אם אתם יועצים משפטיים או מזכירי חברות, אתם בטח מכירים את הניסיון להחזיק את כל הכדורים באוויר, ובמקביל לחשוב גם על מה שמחכה מעבר לפינה: ישיבות דירקטוריון, דרישות רגולטוריות, החלטות שצריך לעקוב אחריהן, תוכניות עבודה שצריך לגבש ומשימות שלא תמיד ברור מתי יגיעו לסיומן. במקביל, כלים דיגיטליים ויכולות AI פותחים אפשרויות חדשות לייעול העבודה. אבל […] The post רגולציה, דיגיטציה ו-AI: המחלקות המשפטיות בהייטק"
+    },
+    {
+     "ref": "geektime#10",
+     "title": "עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו",
+     "published": "2026-12-23T12:48:09+00:00",
+     "summary": "מפעל הפיס עדכן היום (ד') חלק מהמנויים של תוכנית ההטבות שלו בעקבות גישה בלתי מורשית לשרת של ספק חיצוני, והודיע כי הפעיל תוכנית תגובה לאירוע אבטחת מידע. על פי הממצאים בשלב זה, האירוע נוגע למאגר מידע שכולל פרטים על עסקאות שבוצעו במסגרת מועדון ההטבות של מנוי פיס במהלך 2026. מההודעה של מפעל הפיס עולה שהמידע […] The post עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#11",
+     "title": "מרכז מחשוב קוונטי חדש יוקם ולא יוקם בהשקעה של 250 מיליון שקל",
+     "published": "2026-12-23T12:12:23+00:00",
+     "summary": "ישראל מנסה לסגור את הפער מול מדינות מתקדמות אחרות בתחום המחשוב הקוונטי, ומקימה מרכז לאומי חדש בירושלים בהשקעה של 250 מיליון שקל. מתוך הסכום, 20 מיליון שקל מגיעים מהרשות לפיתוח ירושלים וממשרד ירושלים ומסורת ישראל, ומימון נוסף מהמגזר הפרטי ומהאקדמיה. התקווה היא שחברות ישראליות יאפשרו \"קפיצה קוונטית\". כמעט כל הסטארטאפים הישראלים בתחום – בפנים המרכז […] The post מרכז מחשוב קוונטי חדש יוקם ולא יוקם בהש"
+    },
+    {
+     "ref": "geektime#12",
+     "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק",
+     "published": "2026-12-23T09:59:33+00:00",
+     "summary": "בשנים האחרונות נשמעו לא מעט אזהרות מצד אתרי תוכן, בעלי אתרים ויוצרים ברשת שהזהירו שסיכומי ה-AI של גוגל פוגעים קשות בתנועת הגולשים אליהם. גם אנחנו הזהרנו מזה לא פעם, כולל הפגיעה שגוגל תספוג בעצמה. אבל בגוגל הקפידו שוב ושוב להכחיש את הטענות, להתעלם מהמחקרים שהצביעו על ירידה בקליקים ממנוע החיפוש שלה, וטענו שהתנועה שמגיעה מפיצ'רי […] The post גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק app"
+    },
+    {
+     "ref": "geektime#13",
+     "title": "מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב",
+     "published": "2026-12-23T09:00:29+00:00",
+     "summary": "אחד המוקדים הכי חשובים של קהילות טכנולוגיות הוא מיטאפים – ושם במיוחד, התוכן הוא המלך. כשמדברים על AI, קל ליפול במלכודות ריקות של הייפ ומומחים-בין-לילה. אבל מובילי AI אמיתיים לא יספרו לכם שהם כאלה – אתם כבר תראו את זה בעצמכם. קחו לדוגמה את חברת NiCE, שהפכה את עקרון ה-AI first לחלק בלתי נפרד מהמערכות […] The post מנהלי קהילות טכנולוגיה, בואו ללמוד איך עובדים עם AI בלי כל הסיסמאות מסביב appeared firs"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-     "published": "2026-12-24T21:58:46+00:00",
-     "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 192 # Comments: 59"
+     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+     "published": "2026-12-25T05:34:38+00:00",
+     "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 411 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "A full 0-click AirDrop chain from a TLS bug",
      "published": "2026-12-24T21:42:31+00:00",
-     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 176 # Comments: 53"
+     "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 280 # Comments: 78"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Backdoor in upstream anacron since Dec 2025",
      "published": "2026-12-24T19:48:05+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 370 # Comments: 93"
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 505 # Comments: 156"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
      "published": "2026-12-24T17:05:01+00:00",
-     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 209 # Comments: 97"
+     "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 250 # Comments: 121"
     },
     {
      "ref": "hn_frontpage#4",
@@ -160,55 +250,73 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#5",
      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
      "published": "2026-12-24T15:42:51+00:00",
-     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 443 # Comments: 211"
+     "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 489 # Comments: 224"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
      "published": "2026-12-24T11:33:09+00:00",
-     "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1111 # Comments: 680"
+     "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1190 # Comments: 718"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
      "published": "2026-12-24T11:23:22+00:00",
-     "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 705 # Comments: 1033"
+     "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 809 # Comments: 1075"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
      "published": "2026-12-24T11:07:04+00:00",
-     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 221 # Comments: 87"
+     "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 264 # Comments: 91"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-     "published": "2026-12-24T10:20:46+00:00",
-     "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 230 # Comments: 102"
+     "title": "I built a live commentator for my kids' table hockey game",
+     "published": "2026-12-24T10:33:33+00:00",
+     "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 155 # Comments: 26"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "The hard problem of consciousness doesn't correlate with anything",
-     "published": "2026-12-23T23:50:16+00:00",
-     "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 198 # Comments: 358"
+     "title": "The IBM mainframe: How it runs and why it survives (2023)",
+     "published": "2026-12-24T03:58:11+00:00",
+     "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 168 # Comments: 81"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Show HN: Say Sans – see how English sounds",
-     "published": "2026-12-23T20:34:29+00:00",
-     "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 184 # Comments: 95"
+     "title": "The hard problem of consciousness doesn't correlate with anything",
+     "published": "2026-12-23T23:50:16+00:00",
+     "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 256 # Comments: 446"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Open-source AI backers are organizing for a Washington fight",
-     "published": "2026-12-23T19:17:45+00:00",
-     "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1149 # Comments: 401"
+     "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+     "published": "2026-12-23T20:50:59+00:00",
+     "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 175 # Comments: 87"
     },
     {
      "ref": "hn_frontpage#13",
+     "title": "Show HN: Say Sans – see how English sounds",
+     "published": "2026-12-23T20:34:29+00:00",
+     "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 222 # Comments: 110"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "Open-source AI backers are organizing for a Washington fight",
+     "published": "2026-12-23T19:17:45+00:00",
+     "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1478 # Comments: 516"
+    },
+    {
+     "ref": "hn_frontpage#15",
      "title": "Shellvetica",
      "published": "2026-12-23T17:13:48+00:00",
-     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1349 # Comments: 165"
+     "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1377 # Comments: 166"
+    },
+    {
+     "ref": "hn_frontpage#16",
+     "title": "I spent three months investigating Pangram's false positives",
+     "published": "2026-12-23T14:39:11+00:00",
+     "summary": "Article URL: https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/ Comments URL: https://news.ycombinator.com/item?id=51023662 Points: 150 # Comments: 84"
     }
    ]
   },

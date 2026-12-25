@@ -169,7 +169,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   {
    "ref": "wikipedia#18",
    "year": 1066,
-   "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey, but continued to face rebellions over the following years and was not secure on the throne until after 1072.",
+   "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey.",
    "context": [
     "The Norman Conquest of England was an 11th-century invasion by an army made up of thousands of Norman, French, Flemish, and Breton troops, all led by the Duke of Normandy, later styled William the Conqueror."
    ]
