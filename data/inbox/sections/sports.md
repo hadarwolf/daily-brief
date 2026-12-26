@@ -37,8 +37,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
+     "home": "Bolton",
+     "away": "Burnley",
      "status": "SCHEDULED",
      "score": null
     },
@@ -53,65 +53,17 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Bolton",
-     "away": "Burnley",
+     "home": "Sheffield Utd",
+     "away": "Middlesbrough",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Charlton",
-     "away": "Southampton",
+     "home": "Preston NE",
+     "away": "Derby County",
      "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Stoke",
-     "away": "Wrexham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Everton",
-     "away": "Sunderland",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Lincoln City",
-     "away": "West Brom",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Swansea",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "status": "TIMED",
      "score": null
     },
     {
@@ -165,8 +117,56 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Preston NE",
-     "away": "Derby County",
+     "home": "Wolverhampton",
+     "away": "Swansea",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Fulham",
+     "away": "Brighton Hove",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Charlton",
+     "away": "Southampton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Stoke",
+     "away": "Wrexham",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Blackburn",
+     "away": "Birmingham",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Everton",
+     "away": "Sunderland",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Lincoln City",
+     "away": "West Brom",
      "status": "SCHEDULED",
      "score": null
     },
@@ -848,63 +848,63 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#15",
-     "title": "Denis Bouanga Defends Lionel Messi Against MLS Critics and Reveals He Still Has Two Unwashed Shirts - Pasión Fútbol",
-     "published": "2026-12-25T14:00:00+00:00",
-     "summary": "Denis Bouanga Defends Lionel Messi Against MLS Critics and Reveals He Still Has Two Unwashed Shirts Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#16",
-     "title": "Inter Miami Advance in Talks to Sign Uruguayan Goalkeeper Sergio Rochet - Pasión Fútbol",
-     "published": "2026-12-25T12:00:01+00:00",
-     "summary": "Inter Miami Advance in Talks to Sign Uruguayan Goalkeeper Sergio Rochet Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
      "title": "CS Cartagines vs Inter Miami CF - Elbotola",
      "published": "2026-12-25T01:44:48+00:00",
      "summary": "CS Cartagines vs Inter Miami CF Elbotola"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#16",
      "title": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... - Pasión Fútbol",
      "published": "2026-12-24T23:32:00+00:00",
      "summary": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#17",
      "title": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly - 懂球帝",
      "published": "2026-12-24T22:10:00+00:00",
      "summary": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#18",
      "title": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer - WebWire",
      "published": "2026-12-24T19:41:28+00:00",
      "summary": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer WebWire"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#19",
      "title": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule - World Soccer Talk",
      "published": "2026-12-24T18:57:52+00:00",
      "summary": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#20",
      "title": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? - Bolavip US",
      "published": "2026-12-24T18:57:13+00:00",
      "summary": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#21",
      "title": "Goldman Sachs-backed firm to acquire Messi’s advertising agency - Punch Newspapers",
      "published": "2026-12-24T17:45:03+00:00",
      "summary": "Goldman Sachs-backed firm to acquire Messi’s advertising agency Punch Newspapers"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? - Pasión Fútbol",
      "published": "2026-12-24T16:50:00+00:00",
      "summary": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone - Pasión Fútbol",
+     "published": "2026-12-24T16:45:00+00:00",
+     "summary": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Messi: Adapting in Miami was easy, and I didn't wa… | Yalla Shoot - YSscores",
+     "published": "2026-12-24T16:10:32+00:00",
+     "summary": "Messi: Adapting in Miami was easy, and I didn't wa… | Yalla Shoot YSscores"
     }
    ]
   },
@@ -920,39 +920,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
-     "title": "Relato Nets 107-103 905 (13 de Dic., 2026) - ESPN México",
-     "published": "2026-12-25T23:53:49+00:00",
-     "summary": "Relato Nets 107-103 905 (13 de Dic., 2026) ESPN México"
-    },
-    {
-     "ref": "gnews_israeli_nba#2",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - KMJ Now",
      "published": "2026-12-25T20:56:43+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards KMJ Now"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#2",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - The Daily News | Texas' Oldest Newspaper",
      "published": "2026-12-25T20:38:02+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards The Daily News | Texas' Oldest Newspaper"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#3",
      "title": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' - HoopsHype",
      "published": "2026-12-25T16:13:00+00:00",
      "summary": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#4",
      "title": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 - Jewish Telegraphic Agency",
      "published": "2026-12-25T10:20:00+00:00",
      "summary": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 Jewish Telegraphic Agency"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#5",
      "title": "Ben Saraf 2026-27 Advanced Stats - ESPN",
      "published": "2026-12-25T01:54:27+00:00",
      "summary": "Ben Saraf 2026-27 Advanced Stats ESPN"
+    },
+    {
+     "ref": "gnews_israeli_nba#6",
+     "title": "The Portland Trail Blazers Earn the Win - NBA.com",
+     "published": "2026-12-25T01:33:30+00:00",
+     "summary": "The Portland Trail Blazers Earn the Win NBA.com"
     },
     {
      "ref": "gnews_israeli_nba#7",

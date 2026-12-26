@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Christmas - AP News",
-     "published": "2026-12-26T08:59:48+00:00",
-     "summary": "Christmas AP News"
+     "title": "Texas - AP News",
+     "published": "2026-12-26T09:34:31+00:00",
+     "summary": "Texas AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Gadi Eisenkot - AP News",
-     "published": "2026-12-26T08:59:47+00:00",
-     "summary": "Gadi Eisenkot AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "Russia - AP News",
-     "published": "2026-12-26T08:55:54+00:00",
-     "summary": "Russia AP News"
-    },
-    {
-     "ref": "ap_world#3",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-12-26T08:55:54+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#4",
-     "title": "New York Knicks - AP News",
-     "published": "2026-12-26T08:51:52+00:00",
-     "summary": "New York Knicks AP News"
-    },
-    {
-     "ref": "ap_world#5",
      "title": "Trump lawsuits - AP News",
-     "published": "2026-12-26T08:35:58+00:00",
+     "published": "2026-12-26T09:34:30+00:00",
      "summary": "Trump lawsuits AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#2",
      "title": "South Asia - AP News",
-     "published": "2026-12-26T08:33:45+00:00",
+     "published": "2026-12-26T09:33:08+00:00",
      "summary": "South Asia AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#3",
      "title": "Wisconsin - AP News",
-     "published": "2026-12-26T08:33:45+00:00",
+     "published": "2026-12-26T09:33:08+00:00",
      "summary": "Wisconsin AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13 - AP News",
-     "published": "2026-12-26T08:32:00+00:00",
-     "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13 AP News"
+     "ref": "ap_world#4",
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2026-12-26T09:33:07+00:00",
+     "summary": "Gadi Eisenkot AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#5",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-26T09:33:07+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Christmas - AP News",
+     "published": "2026-12-26T09:30:37+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Military and defense - AP News",
-     "published": "2026-12-26T08:29:58+00:00",
+     "published": "2026-12-26T09:30:34+00:00",
      "summary": "Military and defense AP News"
     },
     {
-     "ref": "ap_world#10",
-     "title": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members - AP News",
-     "published": "2026-12-26T08:26:00+00:00",
-     "summary": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members AP News"
+     "ref": "ap_world#8",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-26T09:30:33+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#9",
+     "title": "New York - AP News",
+     "published": "2026-12-26T09:29:43+00:00",
+     "summary": "New York AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "China - AP News",
-     "published": "2026-12-26T08:21:45+00:00",
+     "published": "2026-12-26T09:21:46+00:00",
      "summary": "China AP News"
     },
     {
+     "ref": "ap_world#11",
+     "title": "Pennsylvania - AP News",
+     "published": "2026-12-26T09:21:45+00:00",
+     "summary": "Pennsylvania AP News"
+    },
+    {
      "ref": "ap_world#12",
-     "title": "Latest news - AP News",
-     "published": "2026-12-26T08:19:46+00:00",
-     "summary": "Latest news AP News"
+     "title": "Florida - AP News",
+     "published": "2026-12-26T09:19:50+00:00",
+     "summary": "Florida AP News"
     },
     {
      "ref": "ap_world#13",
-     "title": "California - AP News",
-     "published": "2026-12-26T08:19:46+00:00",
-     "summary": "California AP News"
+     "title": "Latest news - AP News",
+     "published": "2026-12-26T09:19:49+00:00",
+     "summary": "Latest news AP News"
     },
     {
      "ref": "ap_world#14",
-     "title": "Colorado - AP News",
-     "published": "2026-12-26T08:19:46+00:00",
-     "summary": "Colorado AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "Basketball - AP News",
-     "published": "2026-12-26T08:19:43+00:00",
-     "summary": "Basketball AP News"
-    },
-    {
-     "ref": "ap_world#16",
      "title": "War and unrest - AP News",
-     "published": "2026-12-26T08:19:42+00:00",
+     "published": "2026-12-26T09:19:49+00:00",
      "summary": "War and unrest AP News"
     },
     {
+     "ref": "ap_world#15",
+     "title": "General news - AP News",
+     "published": "2026-12-26T09:19:49+00:00",
+     "summary": "General news AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "Basketball - AP News",
+     "published": "2026-12-26T09:19:49+00:00",
+     "summary": "Basketball AP News"
+    },
+    {
      "ref": "ap_world#17",
-     "title": "Europe News | Breaking European News Today - AP News",
-     "published": "2026-12-26T08:19:41+00:00",
-     "summary": "Europe News | Breaking European News Today AP News"
+     "title": "Asia Pacific - AP News",
+     "published": "2026-12-26T09:19:48+00:00",
+     "summary": "Asia Pacific AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Illinois - AP News",
-     "published": "2026-12-26T08:15:47+00:00",
-     "summary": "Illinois AP News"
+     "title": "Europe News | Breaking European News Today - AP News",
+     "published": "2026-12-26T09:19:48+00:00",
+     "summary": "Europe News | Breaking European News Today AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "South Africa wins the toss and elects to bat against England in the second cricket test - AP News",
-     "published": "2026-12-26T08:06:00+00:00",
-     "summary": "South Africa wins the toss and elects to bat against England in the second cricket test AP News"
+     "title": "Colorado - AP News",
+     "published": "2026-12-26T09:19:48+00:00",
+     "summary": "Colorado AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow - AP News",
-     "published": "2026-12-26T08:03:00+00:00",
-     "summary": "Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow AP News"
+     "title": "California - AP News",
+     "published": "2026-12-26T09:19:47+00:00",
+     "summary": "California AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Minnesota faces Golden State, looks for 4th straight road win - AP News",
-     "published": "2026-12-26T07:42:00+00:00",
-     "summary": "Minnesota faces Golden State, looks for 4th straight road win AP News"
+     "title": "Football - AP News",
+     "published": "2026-12-26T09:15:53+00:00",
+     "summary": "Football AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand - AP News",
-     "published": "2026-12-26T07:36:00+00:00",
-     "summary": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand AP News"
+     "title": "Michigan - AP News",
+     "published": "2026-12-26T09:15:52+00:00",
+     "summary": "Michigan AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Oklahoma City takes road win streak into matchup with Houston - AP News",
-     "published": "2026-12-26T07:02:00+00:00",
-     "summary": "Oklahoma City takes road win streak into matchup with Houston AP News"
+     "title": "Ukraine - AP News",
+     "published": "2026-12-26T09:15:51+00:00",
+     "summary": "Ukraine AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks - AP News",
-     "published": "2026-12-26T06:39:00+00:00",
-     "summary": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks AP News"
+     "title": "Illinois - AP News",
+     "published": "2026-12-26T09:15:51+00:00",
+     "summary": "Illinois AP News"
     }
    ]
   },
@@ -198,7 +198,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "bbc_world#4",
-     "title": "Japan's defence minister admits communication failures in soldier's death",
+     "title": "Japan's defence minister admits communication failures over soldier's death",
      "published": "2026-12-26T05:10:00+00:00",
      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
     },
@@ -390,39 +390,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+     "published": "2026-12-26T09:04:52+00:00",
+     "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed - Reuters",
      "published": "2026-12-26T08:43:39+00:00",
      "summary": "Kyiv hit by missiles after Christmas ceasefire, one person killed Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory - Reuters",
      "published": "2026-12-26T07:59:09+00:00",
      "summary": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall - Reuters",
      "published": "2026-12-26T07:49:58+00:00",
      "summary": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#4",
      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
      "published": "2026-12-26T07:46:24+00:00",
      "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#5",
      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
      "published": "2026-12-26T07:22:14+00:00",
      "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters"
-    },
-    {
-     "ref": "reuters_world#5",
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
-     "published": "2026-12-26T07:06:23+00:00",
-     "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters"
     },
     {
      "ref": "reuters_world#6",

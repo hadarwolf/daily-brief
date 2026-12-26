@@ -18,75 +18,75 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+     "published": "2026-12-26T08:46:02+00:00",
+     "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels."
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
      "published": "2026-12-26T04:13:19+00:00",
      "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”"
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
      "published": "2026-12-26T03:42:02+00:00",
      "summary": "The ruling coalition of Malaysia’s biggest state reaffirmed its backing for Prime Minister Anwar Ibrahim until the end of his term, in a major boost for the premier days after another key partner left his government and reduced his parliamentary majority."
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
      "published": "2026-12-26T01:32:40+00:00",
      "summary": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
      "published": "2026-12-26T00:01:00+00:00",
      "summary": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
      "published": "2026-12-25T22:13:06+00:00",
      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management. (Source: Bloo"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Charley Ellis on the Power of Compounding",
      "published": "2026-12-25T22:01:32+00:00",
      "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management. (Source: Bloo"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
      "published": "2026-12-25T11:10:06+00:00",
      "summary": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves have played in keeping prices in check. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
      "published": "2026-12-25T11:06:16+00:00",
      "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
      "published": "2026-12-25T10:41:03+00:00",
      "summary": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
      "published": "2026-12-25T10:26:54+00:00",
      "summary": "How is McDonald’s restaurant decor “brilliantly designed for fast food”? On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture arrangements in the fast food giant. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
      "published": "2026-12-25T10:20:18+00:00",
      "summary": "Eleven Madison Park was featured in The World’s 50 Best Restaurants list in past years, but it was Shake Shack that kept the restaurant afloat years prior. On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about how the fast food chain saved the fine dining restaurant that he had previously owned. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
-     "published": "2026-12-25T09:00:27+00:00",
-     "summary": "A conversation with the founder of Union Square Hospitality Group."
     },
     {
      "ref": "bloomberg_markets#12",
@@ -463,9 +463,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49063.8008,
+   "last": 49083.9883,
    "prev_close": 49856.1289,
-   "change_pct": -1.59,
+   "change_pct": -1.55,
    "as_of": "2026-12-26"
   }
  },

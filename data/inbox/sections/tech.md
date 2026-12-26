@@ -95,12 +95,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש",
      "published": "2026-12-24T10:00:58+00:00",
      "summary": "האם בקרוב נוכל לחבר במהירות את האוזניות המעולות והיקרות שלנו למערכת הבידור של המטוסים? אם זה תלוי בגוגל, בהחלט כן. הסמארטפון שלכם יחבר בין האוזניות למסך אם יצא לכם לטוס בשנים האחרונות באחד המטוסים החדשים יותר של יונייטד, למשל, אולי שמתם לב שלצד החיבור לאוזניות החוטיות המעפנות שמחלקים בטיסה, אפשר לחבר למערכת הבידור גם את […] The post בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
-     "published": "2026-12-24T09:11:51+00:00",
-     "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין"
     }
    ]
   },
@@ -112,25 +106,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Evil Attractor States in LLMs",
      "published": "2026-12-25T23:17:07+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 185 # Comments: 116"
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 191 # Comments: 119"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "End of an Era",
      "published": "2026-12-25T21:29:57+00:00",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 362 # Comments: 299"
+     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 397 # Comments: 317"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "published": "2026-12-25T20:26:59+00:00",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 171 # Comments: 93"
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 173 # Comments: 94"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
      "published": "2026-12-25T19:58:31+00:00",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 359 # Comments: 228"
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 366 # Comments: 236"
     },
     {
      "ref": "hn_frontpage#4",
@@ -142,25 +136,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#5",
      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
      "published": "2026-12-25T18:32:19+00:00",
-     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 176 # Comments: 20"
+     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 177 # Comments: 21"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Challenging projects every programmer should try (2019)",
      "published": "2026-12-25T18:26:27+00:00",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 185 # Comments: 90"
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 191 # Comments: 90"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Freenet 1.0",
      "published": "2026-12-25T18:01:56+00:00",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1049 # Comments: 348"
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1076 # Comments: 360"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Inference Cooperative",
      "published": "2026-12-25T15:49:54+00:00",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 364 # Comments: 121"
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 367 # Comments: 122"
     },
     {
      "ref": "hn_frontpage#9",
@@ -172,31 +166,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#10",
      "title": "Found a backdoor on my NixOS laptop",
      "published": "2026-12-25T14:59:10+00:00",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 594 # Comments: 465"
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 598 # Comments: 467"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-     "published": "2026-12-25T14:05:26+00:00",
-     "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 185 # Comments: 58"
+     "title": "The Grug Brained Developer (2022)",
+     "published": "2026-12-25T13:35:44+00:00",
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 658 # Comments: 204"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "The Grug Brained Developer (2022)",
-     "published": "2026-12-25T13:35:44+00:00",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 647 # Comments: 203"
+     "title": "C-Portify: USB-B to USB-C conversion kit",
+     "published": "2026-12-25T09:12:35+00:00",
+     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 209 # Comments: 56"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "C-Portify: USB-B to USB-C conversion kit",
-     "published": "2026-12-25T09:12:35+00:00",
-     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 203 # Comments: 55"
-    },
-    {
-     "ref": "hn_frontpage#14",
      "title": "A proposal for a new KDE design system",
      "published": "2026-12-25T04:38:21+00:00",
-     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 190 # Comments: 101"
+     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 194 # Comments: 101"
     }
    ]
   },
