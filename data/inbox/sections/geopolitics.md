@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-26T08:39:43+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "Christmas - AP News",
+     "published": "2026-12-26T08:37:46+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Trump lawsuits - AP News",
+     "published": "2026-12-26T08:35:58+00:00",
+     "summary": "Trump lawsuits AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "South Asia - AP News",
+     "published": "2026-12-26T08:33:45+00:00",
+     "summary": "South Asia AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Wisconsin - AP News",
+     "published": "2026-12-26T08:33:45+00:00",
+     "summary": "Wisconsin AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13 - AP News",
+     "published": "2026-12-26T08:32:00+00:00",
+     "summary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13 AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Military and defense - AP News",
+     "published": "2026-12-26T08:29:58+00:00",
+     "summary": "Military and defense AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members - AP News",
+     "published": "2026-12-26T08:26:00+00:00",
+     "summary": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members AP News"
+    },
+    {
+     "ref": "ap_world#8",
      "title": "China - AP News",
      "published": "2026-12-26T08:21:45+00:00",
      "summary": "China AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#9",
      "title": "Latest news - AP News",
      "published": "2026-12-26T08:19:46+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#10",
      "title": "California - AP News",
      "published": "2026-12-26T08:19:46+00:00",
      "summary": "California AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#11",
      "title": "Colorado - AP News",
      "published": "2026-12-26T08:19:46+00:00",
      "summary": "Colorado AP News"
     },
     {
-     "ref": "ap_world#4",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-12-26T08:19:45+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#5",
-     "title": "Christmas - AP News",
-     "published": "2026-12-26T08:19:44+00:00",
-     "summary": "Christmas AP News"
-    },
-    {
-     "ref": "ap_world#6",
+     "ref": "ap_world#12",
      "title": "Basketball - AP News",
      "published": "2026-12-26T08:19:43+00:00",
      "summary": "Basketball AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#13",
      "title": "War and unrest - AP News",
      "published": "2026-12-26T08:19:42+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#14",
      "title": "Europe News | Breaking European News Today - AP News",
      "published": "2026-12-26T08:19:41+00:00",
      "summary": "Europe News | Breaking European News Today AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#15",
      "title": "Illinois - AP News",
      "published": "2026-12-26T08:15:47+00:00",
      "summary": "Illinois AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#16",
      "title": "South Africa wins the toss and elects to bat against England in the second cricket test - AP News",
      "published": "2026-12-26T08:06:00+00:00",
      "summary": "South Africa wins the toss and elects to bat against England in the second cricket test AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#17",
      "title": "Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow - AP News",
      "published": "2026-12-26T08:03:00+00:00",
      "summary": "Stephen Curry scores 23 points in Warriors' 116-108 Christmas night loss to Nuggets with hurt elbow AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#18",
      "title": "Minnesota faces Golden State, looks for 4th straight road win - AP News",
      "published": "2026-12-26T07:42:00+00:00",
      "summary": "Minnesota faces Golden State, looks for 4th straight road win AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#19",
      "title": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand - AP News",
      "published": "2026-12-26T07:36:00+00:00",
      "summary": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#20",
      "title": "Oklahoma City takes road win streak into matchup with Houston - AP News",
      "published": "2026-12-26T07:02:00+00:00",
      "summary": "Oklahoma City takes road win streak into matchup with Houston AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#21",
      "title": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks - AP News",
      "published": "2026-12-26T06:39:00+00:00",
      "summary": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#22",
      "title": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale - AP News",
      "published": "2026-12-26T06:15:00+00:00",
      "summary": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale AP News"
     },
     {
-     "ref": "ap_world#17",
-     "title": "Rhode Island - AP News",
-     "published": "2026-12-26T05:53:01+00:00",
-     "summary": "Rhode Island AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Sports Betting Line - AP News",
-     "published": "2026-12-26T05:41:00+00:00",
-     "summary": "Sports Betting Line AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race - AP News",
-     "published": "2026-12-26T05:40:00+00:00",
-     "summary": "Tribeca Loyal first out of the harbor in the annual Sydney to Hobart yacht race AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country - AP News",
-     "published": "2026-12-26T05:36:00+00:00",
-     "summary": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Donte DiVincenzo rejoins the Timberwolves for Christmas, 8 months after tearing his Achilles tendon - AP News",
-     "published": "2026-12-26T05:34:00+00:00",
-     "summary": "Donte DiVincenzo rejoins the Timberwolves for Christmas, 8 months after tearing his Achilles tendon AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Kansas City Chiefs - AP News",
-     "published": "2026-12-26T05:08:02+00:00",
-     "summary": "Kansas City Chiefs AP News"
-    },
-    {
      "ref": "ap_world#23",
-     "title": "United States - AP News",
-     "published": "2026-12-26T05:06:46+00:00",
-     "summary": "United States AP News"
+     "title": "Massachusetts - AP News",
+     "published": "2026-12-26T05:57:31+00:00",
+     "summary": "Massachusetts AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations - AP News",
-     "published": "2026-12-26T05:01:00+00:00",
-     "summary": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations AP News"
+     "title": "Sports Betting Line - AP News",
+     "published": "2026-12-26T05:41:00+00:00",
+     "summary": "Sports Betting Line AP News"
     }
    ]
   },
@@ -174,138 +174,144 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "published": "2026-12-26T08:34:20+00:00",
+     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
      "published": "2026-12-26T07:32:20+00:00",
      "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Al Jazeera network banned from operating in Pakistan",
      "published": "2026-12-26T07:05:51+00:00",
      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
      "published": "2026-12-26T05:23:39+00:00",
      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "Japan's defence minister admits communication failures in soldier's death",
      "published": "2026-12-26T05:10:00+00:00",
      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "Rescuers search for survivors after deadly Ecuador landslides",
      "published": "2026-12-26T03:50:18+00:00",
      "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
     },
     {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#6",
      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
      "published": "2026-12-26T02:46:24+00:00",
      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#7",
      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "published": "2026-12-25T21:15:05+00:00",
      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#8",
      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
      "published": "2026-12-25T19:26:38+00:00",
      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#9",
      "title": "Harry Potter fans and critics give their verdicts on new TV show",
      "published": "2026-12-25T17:42:42+00:00",
      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#10",
      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
      "published": "2026-12-25T16:09:00+00:00",
      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#11",
      "title": "Why are tensions high between the US and Cuba right now?",
      "published": "2026-12-25T14:55:53+00:00",
      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#12",
      "title": "China warns of global economic chaos over US chip law",
      "published": "2026-12-25T14:01:20+00:00",
      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#13",
      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
      "published": "2026-12-25T00:22:28+00:00",
      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#14",
      "title": "The Nairobi roundabout home to 50 churches",
      "published": "2026-12-25T00:09:13+00:00",
      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#15",
      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
      "published": "2026-12-25T00:02:53+00:00",
      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#16",
      "title": "DR Congo floods kill at least 115 in Kinshasa",
      "published": "2026-12-24T23:14:26+00:00",
      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
     },
     {
-     "ref": "bbc_world#16",
+     "ref": "bbc_world#17",
      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
      "published": "2026-12-24T22:55:49+00:00",
      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
     },
     {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#18",
      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
      "published": "2026-12-24T20:54:43+00:00",
      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#19",
      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
      "published": "2026-12-24T19:53:56+00:00",
      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#20",
      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
      "published": "2026-12-24T17:33:06+00:00",
      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
     },
     {
-     "ref": "bbc_world#20",
+     "ref": "bbc_world#21",
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "published": "2026-12-24T16:40:54+00:00",
      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-     "ref": "bbc_world#21",
+     "ref": "bbc_world#22",
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
      "published": "2026-12-24T15:31:12+00:00",
      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
     },
     {
-     "ref": "bbc_world#22",
+     "ref": "bbc_world#23",
      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
      "published": "2026-12-24T14:22:48+00:00",
      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."

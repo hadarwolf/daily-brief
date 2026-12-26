@@ -56,42 +56,48 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי?",
+     "published": "2026-12-26T08:42:37+00:00",
+     "summary": "ב-2022 עשיתי את אחת הרכישות הגדולות והמשמעותיות הראשונות בחיי, וקניתי רכב ראשון (ויחיד) מהניילונים. אבל זו לא היתה סתם קנייה של רכב. זה היה הרגע שבו החלטתי שהגיע הזמן לעשות את המעבר הגדול עוד יותר, ולעבור לרכב חשמלי. יותר מ-60 אלף קילומטרים אחרי, ולמרות שעברו כבר לא מעט שנים, יש לי לא מעט להגיד על […] The post למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי? appeared first on"
+    },
+    {
+     "ref": "geektime#1",
      "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
      "published": "2026-12-25T14:17:16+00:00",
      "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#2",
      "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
      "published": "2026-12-25T09:35:59+00:00",
      "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#3",
      "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
      "published": "2026-12-25T06:55:21+00:00",
      "summary": "רק לפני קצת יותר משבוע הרשות להגנת הפרטיות בישראל הזהירה מפני השימוש במשקפיים חכמים, ונראה שבינתיים מדינה ראשונה בעולם כבר החליטה כי דווקא הקילר-פיצ'ר שלהם הוא בדיוק הסיבה שהיא אוסרת מעתה את המכירה, והרבה מעבר לכך. האם זוהי תחילתה של מגמה? היתרון הגדול הוביל לחסימה בעקבות תביעה שהגישו 3 ארגוני צרכנים וזכויות דיגיטליות, בית המשפט […] The post מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\" appea"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#4",
      "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
      "published": "2026-12-24T14:35:55+00:00",
      "summary": "מטא השיקה לפני שבוע את Muse, הסוכן שלה, בישראל. אנחנו כבר התנסינו בו אחרי הרשמה דרך VPN, אך כעת נראה שהוא הופך לתופעה גם בשוק הישראלי, עם יותר ויותר משתמשים שמאמצים אותו. במקרה של שניים מהמשתמשים הללו, זה הפך לכאב ראש לא קטן. \"יכול לקרות לכל אחד\" \"אתם מפחדים מהסוכנים?\", פתח אתמול (ג') בצהריים אבשלום […] The post שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#5",
      "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
      "published": "2026-12-24T10:24:24+00:00",
      "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#6",
      "title": "בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש",
      "published": "2026-12-24T10:00:58+00:00",
      "summary": "האם בקרוב נוכל לחבר במהירות את האוזניות המעולות והיקרות שלנו למערכת הבידור של המטוסים? אם זה תלוי בגוגל, בהחלט כן. הסמארטפון שלכם יחבר בין האוזניות למסך אם יצא לכם לטוס בשנים האחרונות באחד המטוסים החדשים יותר של יונייטד, למשל, אולי שמתם לב שלצד החיבור לאוזניות החוטיות המעפנות שמחלקים בטיסה, אפשר לחבר למערכת הבידור גם את […] The post בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#7",
      "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
      "published": "2026-12-24T09:11:51+00:00",
      "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין"
@@ -106,25 +112,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Evil Attractor States in LLMs",
      "published": "2026-12-25T23:17:07+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 181 # Comments: 112"
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 185 # Comments: 114"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "End of an Era",
      "published": "2026-12-25T21:29:57+00:00",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 335 # Comments: 285"
+     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 349 # Comments: 296"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
      "published": "2026-12-25T20:26:59+00:00",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 165 # Comments: 91"
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 167 # Comments: 93"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
      "published": "2026-12-25T19:58:31+00:00",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 351 # Comments: 226"
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 354 # Comments: 227"
     },
     {
      "ref": "hn_frontpage#4",
@@ -134,69 +140,57 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Hy4.1 Flash",
-     "published": "2026-12-25T19:50:33+00:00",
-     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 168 # Comments: 44"
+     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+     "published": "2026-12-25T18:32:19+00:00",
+     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 172 # Comments: 20"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-     "published": "2026-12-25T18:32:19+00:00",
-     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 171 # Comments: 18"
+     "title": "Challenging projects every programmer should try (2019)",
+     "published": "2026-12-25T18:26:27+00:00",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 184 # Comments: 89"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Challenging projects every programmer should try (2019)",
-     "published": "2026-12-25T18:26:27+00:00",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 182 # Comments: 89"
+     "title": "Freenet 1.0",
+     "published": "2026-12-25T18:01:56+00:00",
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1037 # Comments: 342"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Freenet 1.0",
-     "published": "2026-12-25T18:01:56+00:00",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1026 # Comments: 339"
+     "title": "Inference Cooperative",
+     "published": "2026-12-25T15:49:54+00:00",
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 362 # Comments: 121"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Inference Cooperative",
-     "published": "2026-12-25T15:49:54+00:00",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 360 # Comments: 121"
-    },
-    {
-     "ref": "hn_frontpage#10",
      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
      "published": "2026-12-25T15:34:21+00:00",
      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problem"
     },
     {
-     "ref": "hn_frontpage#11",
+     "ref": "hn_frontpage#10",
      "title": "Found a backdoor on my NixOS laptop",
      "published": "2026-12-25T14:59:10+00:00",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 579 # Comments: 463"
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 589 # Comments: 464"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "The Grug Brained Developer (2022)",
+     "published": "2026-12-25T13:35:44+00:00",
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 644 # Comments: 201"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-     "published": "2026-12-25T14:05:26+00:00",
-     "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 173 # Comments: 57"
+     "title": "C-Portify: USB-B to USB-C conversion kit",
+     "published": "2026-12-25T09:12:35+00:00",
+     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 203 # Comments: 53"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "The Grug Brained Developer (2022)",
-     "published": "2026-12-25T13:35:44+00:00",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 641 # Comments: 201"
-    },
-    {
-     "ref": "hn_frontpage#14",
-     "title": "C-Portify: USB-B to USB-C conversion kit",
-     "published": "2026-12-25T09:12:35+00:00",
-     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 201 # Comments: 52"
-    },
-    {
-     "ref": "hn_frontpage#15",
      "title": "A proposal for a new KDE design system",
      "published": "2026-12-25T04:38:21+00:00",
-     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 183 # Comments: 99"
+     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 186 # Comments: 100"
     }
    ]
   },

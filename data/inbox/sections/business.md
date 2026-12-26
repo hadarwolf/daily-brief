@@ -24,9 +24,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#1",
-     "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+     "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
      "published": "2026-12-26T03:42:02+00:00",
-     "summary": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama cited Prime Minister Anwar Ibrahim as saying."
+     "summary": "The ruling coalition of Malaysia’s biggest state reaffirmed its backing for Prime Minister Anwar Ibrahim until the end of his term, in a major boost for the premier days after another key partner left his government and reduced his parliamentary majority."
     },
     {
      "ref": "bloomberg_markets#2",
@@ -469,9 +469,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49100.1719,
+   "last": 49061.0312,
    "prev_close": 49856.1289,
-   "change_pct": -1.52,
+   "change_pct": -1.59,
    "as_of": "2026-12-26"
   }
  },

@@ -43,14 +43,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "status": "TIMED",
-     "score": null
-    },
-    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T12:30:00Z",
      "home": "Bolton",
@@ -59,26 +51,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Stoke",
-     "away": "Wrexham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
      "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Everton",
-     "away": "Sunderland",
+     "kickoff_utc": "2026-12-26T12:30:00Z",
+     "home": "Aston Villa",
+     "away": "Leeds United",
      "status": "TIMED",
      "score": null
     },
@@ -117,24 +93,24 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Portsmouth",
-     "away": "Watford",
+     "home": "Stoke",
+     "away": "Wrexham",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Cardiff",
-     "away": "Millwall",
+     "home": "Blackburn",
+     "away": "Birmingham",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Ipswich Town",
-     "away": "Brentford",
+     "home": "Everton",
+     "away": "Sunderland",
      "status": "TIMED",
      "score": null
     },
@@ -167,6 +143,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-26T15:00:00Z",
      "home": "Tottenham",
      "away": "Bournemouth",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Portsmouth",
+     "away": "Watford",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Cardiff",
+     "away": "Millwall",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Ipswich Town",
+     "away": "Brentford",
      "status": "TIMED",
      "score": null
     },
@@ -626,117 +626,129 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Celtic keen on Gannon-Doak loan return - gossip",
+     "published": "2026-12-26T08:39:41+00:00",
+     "summary": "Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder..."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "How to follow the Premier League on the BBC this weekend",
+     "published": "2026-12-26T08:39:06+00:00",
+     "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC."
+    },
+    {
+     "ref": "bbc_football#2",
+     "title": "Why Donnarumma is struggling - and what Man City should do",
+     "published": "2026-12-26T08:28:00+00:00",
+     "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+    },
+    {
+     "ref": "bbc_football#3",
+     "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+     "published": "2026-12-26T08:27:40+00:00",
+     "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows."
+    },
+    {
+     "ref": "bbc_football#4",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-26T06:27:25+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#5",
      "title": "The reasons behind Liverpool's curious running stats",
      "published": "2026-12-26T06:25:23+00:00",
      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#6",
      "title": "Unlicensed betting sponsors to be banned from Premier League",
      "published": "2026-12-26T06:07:10+00:00",
      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#7",
      "title": "66 goals in 10 games - the most remarkable day in English football history?",
      "published": "2026-12-25T12:02:24+00:00",
      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#8",
      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
      "published": "2026-12-24T23:02:45+00:00",
      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#9",
      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
      "published": "2026-12-24T18:59:18+00:00",
      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#10",
      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
      "published": "2026-12-24T16:49:14+00:00",
      "summary": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#11",
      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
      "published": "2026-12-24T16:25:39+00:00",
      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#12",
      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
      "published": "2026-12-24T15:38:55+00:00",
      "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#13",
      "title": "The big Boxing Day Scottish Premiership questions",
      "published": "2026-12-24T15:35:15+00:00",
      "summary": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#14",
      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
      "published": "2026-12-24T13:56:24+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
     },
     {
-     "ref": "bbc_football#11",
-     "title": "Southampton have done enough talking - Scienza",
-     "published": "2026-12-24T13:49:45+00:00",
-     "summary": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form."
-    },
-    {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#15",
      "title": "Barry to remain with England as Ipswich move off",
      "published": "2026-12-24T12:59:24+00:00",
      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#16",
      "title": "Quiz: Can you guess our EFL festive footballers XI?",
      "published": "2026-12-24T12:12:02+00:00",
      "summary": "Can you guess our EFL Festive Footballer XI?"
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#17",
      "title": "Liverpool favour Fajardo as new technical director",
      "published": "2026-12-24T12:01:03+00:00",
      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#18",
      "title": "Norwich appoint Tomasson head coach in Clement's absence",
      "published": "2026-12-24T12:00:35+00:00",
      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#19",
      "title": "'Right place for me' - winger Gassama extends Rangers stay",
      "published": "2026-12-24T10:04:16+00:00",
      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#20",
      "title": "'Right place for me' - winger Gassama extends Rangers stay",
      "published": "2026-12-24T10:04:16+00:00",
      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
-    },
-    {
-     "ref": "bbc_football#18",
-     "title": "EFL preview: Boro going up? McClaren going down?",
-     "published": "2026-12-24T08:26:09+00:00",
-     "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day."
     }
    ]
   },
