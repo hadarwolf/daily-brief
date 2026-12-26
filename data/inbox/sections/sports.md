@@ -505,14 +505,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    {
     "home": "Minnesota Timberwolves",
     "away": "Oklahoma City Thunder",
-    "score": "107-112",
-    "status": "4th Qtr"
+    "score": "107-114",
+    "status": "Final"
    },
    {
     "home": "Golden State Warriors",
     "away": "Denver Nuggets",
-    "score": null,
-    "status": "2026-12-26T03:30:00Z"
+    "score": "108-116",
+    "status": "Final"
    }
   ],
   "games_today": [
@@ -626,363 +626,117 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Who am I? Plus today's other quizzes",
+     "published": "2026-12-26T06:27:25+00:00",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "The reasons behind Liverpool's curious running stats",
+     "published": "2026-12-26T06:25:23+00:00",
+     "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    },
+    {
+     "ref": "bbc_football#2",
+     "title": "Unlicensed betting sponsors to be banned from Premier League",
+     "published": "2026-12-26T06:07:10+00:00",
+     "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
+    },
+    {
+     "ref": "bbc_football#3",
      "title": "66 goals in 10 games - the most remarkable day in English football history?",
      "published": "2026-12-25T12:02:24+00:00",
      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#4",
      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
      "published": "2026-12-24T23:02:45+00:00",
      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#5",
      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
      "published": "2026-12-24T18:59:18+00:00",
      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#6",
      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
      "published": "2026-12-24T16:49:14+00:00",
      "summary": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#7",
      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
      "published": "2026-12-24T16:25:39+00:00",
      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#8",
      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
      "published": "2026-12-24T15:38:55+00:00",
      "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#9",
      "title": "The big Boxing Day Scottish Premiership questions",
      "published": "2026-12-24T15:35:15+00:00",
      "summary": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#10",
      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
      "published": "2026-12-24T13:56:24+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#11",
      "title": "Southampton have done enough talking - Scienza",
      "published": "2026-12-24T13:49:45+00:00",
      "summary": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#12",
      "title": "Barry to remain with England as Ipswich move off",
      "published": "2026-12-24T12:59:24+00:00",
      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#13",
      "title": "Quiz: Can you guess our EFL festive footballers XI?",
      "published": "2026-12-24T12:12:02+00:00",
      "summary": "Can you guess our EFL Festive Footballer XI?"
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#14",
      "title": "Liverpool favour Fajardo as new technical director",
      "published": "2026-12-24T12:01:03+00:00",
      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#15",
      "title": "Norwich appoint Tomasson head coach in Clement's absence",
      "published": "2026-12-24T12:00:35+00:00",
      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
     },
     {
-     "ref": "bbc_football#13",
-     "title": "'Right place for me' - winger Gassama extends Rangers stay",
-     "published": "2026-12-24T10:04:16+00:00",
-     "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
-    },
-    {
-     "ref": "bbc_football#14",
-     "title": "'Right place for me' - winger Gassama extends Rangers stay",
-     "published": "2026-12-24T10:04:16+00:00",
-     "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
-    },
-    {
-     "ref": "bbc_football#15",
-     "title": "EFL preview: Boro going up? McClaren going down?",
-     "published": "2026-12-24T08:26:09+00:00",
-     "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day."
-    },
-    {
      "ref": "bbc_football#16",
-     "title": "Podcast: Previewing the festive fixtures",
-     "published": "2026-12-24T08:00:00+00:00",
-     "summary": "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure."
+     "title": "'Right place for me' - winger Gassama extends Rangers stay",
+     "published": "2026-12-24T10:04:16+00:00",
+     "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
     },
     {
      "ref": "bbc_football#17",
-     "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-     "published": "2026-12-24T07:57:18+00:00",
-     "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
+     "title": "'Right place for me' - winger Gassama extends Rangers stay",
+     "published": "2026-12-24T10:04:16+00:00",
+     "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
     },
     {
      "ref": "bbc_football#18",
-     "title": "Triumph, heartache & towels - Welsh football's year",
-     "published": "2026-12-24T07:40:37+00:00",
-     "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026."
-    },
-    {
-     "ref": "bbc_football#19",
-     "title": "Who am I? Plus today's other quizzes",
-     "published": "2026-12-24T06:22:07+00:00",
-     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    },
-    {
-     "ref": "bbc_football#20",
-     "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-     "published": "2026-12-24T06:20:16+00:00",
-     "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too."
-    }
-   ]
-  },
-  {
-   "outlet": "ESPN NBA",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_nba#0",
-     "title": "En vivo: Thunder y Timberwolves, en duelo muy parejo",
-     "published": "2026-12-26T05:22:56+00:00",
-     "summary": "La Navidad sigue en la NBA y Oaklahoma City visita a Minnesota, en un duelo entre dos equipos dentro del Top-10 del Oeste en la NBA."
-    },
-    {
-     "ref": "espn_nba#1",
-     "title": "Histórico: LeBron James enfrentó a Bronny, su hijo, en el triunfo de los 76ers contra los Lakers",
-     "published": "2026-12-26T04:00:33+00:00",
-     "summary": "Nunca antes en la historia de la NBA padre e hijo se habían enfrentado en un partido."
-    },
-    {
-     "ref": "espn_nba#2",
-     "title": "¿Qué pasó con los camisetas de la NBA del Día de Navidad?",
-     "published": "2026-12-26T02:41:47+00:00",
-     "summary": "Por un breve momento, los suéteres navideños se convirtieron en camisetas de la NBA y los equipos usaron ropa navideña especial. Recordamos dicha tendencia de moda."
-    },
-    {
-     "ref": "espn_nba#3",
-     "title": "NBA en Navidad: Juegos que cumplieron con las expectativas",
-     "published": "2026-12-26T02:41:47+00:00",
-     "summary": "De Kobe contra Shaq a Warriors-Lakers, repasamos algunos de los partidos de la NBA en Navidad que no decepcionaron."
-    },
-    {
-     "ref": "espn_nba#4",
-     "title": "Trent firmará con Blazers tras ser liberado por Bucks",
-     "published": "2026-12-26T00:17:15+00:00",
-     "summary": "Bucks y los representantes de Gary Trent Jr. han acordado su desvinculación, y Trent tiene ahora la intención de firmar un contrato con Blazers, según fuentes."
-    },
-    {
-     "ref": "espn_nba#5",
-     "title": "Knicks dan a Towns extensión de 4 años y $220M",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "Los Knicks y Karl-Anthony Towns, ha acordado una extensión de contrato de cuatro años y $220 millones de dólares que se extiende hasta 2030-31"
-    },
-    {
-     "ref": "espn_nba#6",
-     "title": "Luka Doncic (cuádriceps), baja ante 76ers",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "El enfrentamiento de Navidad entre Lakers y 76ers no contará con una de las mayores estrellas del encuentro, Luka Doncic"
-    },
-    {
-     "ref": "espn_nba#7",
-     "title": "DeRozan y Nuggets exploran posible separación",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "DeMar DeRozan permanecerá alejado de los Nuggets mientras ambas partes trabajan en una posible separación"
-    },
-    {
-     "ref": "espn_nba#8",
-     "title": "Jaylen Brown se asocia con ANTA, fuentes",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "La estrella de los 76ers, Jaylen Brown, se asoció con la empresa china ANTA para impulsar a nivel global su marca 741 Performance, según fuentes a ESPN."
-    },
-    {
-     "ref": "espn_nba#9",
-     "title": "Anthony Edwards ya entrena; volvería en enero",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "Anthony Edwards comenzó a entrenar en cancha y tiene como objetivo volver a la acción con los Timberwolvles entre mediados y finales de enero"
-    },
-    {
-     "ref": "espn_nba#10",
-     "title": "Durant espera solucionar conflicto con Nike",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "Kevin Durant afirma que su \"corazón está con Nike en todo momento\", días después de que la marca rescindiera su contrato."
-    },
-    {
-     "ref": "espn_nba#11",
-     "title": "Charter y Spectrum demandan a Lakers",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "Charter Communications, Spectrum SportsNet presentaron una demanda contra Los Angeles Lakers ante un tribunal federal."
-    },
-    {
-     "ref": "espn_nba#12",
-     "title": "LeBron finaliza participación con Futures League",
-     "published": "2026-12-26T00:04:16+00:00",
-     "summary": "LeBron James reafirmó su compromiso con Nike el miércoles, al anunciar que pondrá fin a su participación en la Futures League"
-    },
-    {
-     "ref": "espn_nba#13",
-     "title": "NBA: Ranking de los juegos de Navidad 2026",
-     "published": "2026-12-25T18:16:16+00:00",
-     "summary": "Clasificamos los cinco partidos de la NBA en Navidad, incluyendo la revancha de las Finales entre Spurs-Knicks, y el regreso de LeBron James a Lakers."
-    },
-    {
-     "ref": "espn_nba#14",
-     "title": "La NBA, a pleno antes de Navidad: décimo triunfo de Celtics y alarma por Doncic",
-     "published": "2026-12-24T19:36:01+00:00",
-     "summary": "Además, los Spurs ganaron en Brooklyn, Flagg brilló con 39 puntos y 15 asistencias y perdieron los Lakers, los Knicks, los Sixers y el Heat."
-    },
-    {
-     "ref": "espn_nba#15",
-     "title": "Nuggets cambian a Aaron Gordon a los Clippers: ¿Qué equipo ganó en el traspaso?",
-     "published": "2026-12-24T16:08:36+00:00",
-     "summary": "Analizamos el acuerdo que envió a Aaron Gordon, Zeke Nnaji y selecciones a los Clippers a cambio de Rui Hachimura, Derrick Jones Jr. y Kris Dunn."
-    },
-    {
-     "ref": "espn_nba#16",
-     "title": "Las Vegas completa el póker con la llegada de la NBA",
-     "published": "2026-12-24T16:06:24+00:00",
-     "summary": "El dueño de ambos equipos forma parte del grupo que llevará el basquetbol de la NBA a Las Vegas en la temporada 2029-30."
-    }
-   ]
-  },
-  {
-   "outlet": "ESPN FC",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "espn_soccer#0",
-     "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday."
-    },
-    {
-     "ref": "espn_soccer#1",
-     "title": "Pochettino demands 'warriors' in Man United January transfer push",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around."
-    },
-    {
-     "ref": "espn_soccer#2",
-     "title": "Spurs' De Zerbi on struggling Solanke: 'I hugged him many times'",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
-    },
-    {
-     "ref": "espn_soccer#3",
-     "title": "Lammens insists Man United vs. Forest is 'most important of our lives'",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\""
-    },
-    {
-     "ref": "espn_soccer#4",
-     "title": "Maresca: City need to recover early-season form to challenge Arsenal",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours."
-    },
-    {
-     "ref": "espn_soccer#5",
-     "title": "Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "Cristiano Ronaldo scored a second-half penalty as Al Nassr beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesday."
-    },
-    {
-     "ref": "espn_soccer#6",
-     "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa."
-    },
-    {
-     "ref": "espn_soccer#7",
-     "title": "Morocco confirms 2023 WWC champion Jorge Vilda's exit two months after replacement",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "The Moroccan Football Federation announced on Thursday the end of Jorge Vilda's tenure as head coach of the Morocco women's national team."
-    },
-    {
-     "ref": "espn_soccer#8",
-     "title": "👕 Bah! Humbug! Rating 2026's ugliest Christmas soccer sweaters",
-     "published": "2026-12-25T22:48:22+00:00",
-     "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays."
-    },
-    {
-     "ref": "espn_soccer#9",
-     "title": "The 50 best women's soccer players in the world for 2026, ranked!",
-     "published": "2026-12-25T17:48:19+00:00",
-     "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts."
-    },
-    {
-     "ref": "espn_soccer#10",
-     "title": "Women's Champions League Power Rankings: Lyonnes take top spot, Arsenal fall",
-     "published": "2026-12-25T17:48:19+00:00",
-     "summary": "This season's Women's Champions League is headed to the knockout stages. So which teams stand a chance of lifting the trophy?"
-    },
-    {
-     "ref": "espn_soccer#11",
-     "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-     "published": "2026-12-25T12:47:28+00:00",
-     "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before."
-    },
-    {
-     "ref": "espn_soccer#12",
-     "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
-     "published": "2026-12-25T08:38:12+00:00",
-     "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest."
-    },
-    {
-     "ref": "espn_soccer#13",
-     "title": "Vancouver's glory, Messi MVP and Cavan Sullivan: 2026 MLS season in review",
-     "published": "2026-12-25T08:30:13+00:00",
-     "summary": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons."
-    },
-    {
-     "ref": "espn_soccer#14",
-     "title": "The MLS season is over. Now what? Inside the first days of the offseason",
-     "published": "2026-12-25T08:30:13+00:00",
-     "summary": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations."
-    },
-    {
-     "ref": "espn_soccer#15",
-     "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-     "published": "2026-12-25T08:29:37+00:00",
-     "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts."
-    },
-    {
-     "ref": "espn_soccer#16",
-     "title": "Brazil's clubs rule South America. Why is the national team so far behind Argentina?",
-     "published": "2026-12-25T05:05:52+00:00",
-     "summary": "Why can't Brazil translate its club-team success to international competitions like the World Cup?"
-    },
-    {
-     "ref": "espn_soccer#17",
-     "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-     "published": "2026-12-24T18:56:38+00:00",
-     "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas."
-    },
-    {
-     "ref": "espn_soccer#18",
-     "title": "The Premier League has a transfer market bubble ... and it's going to pop",
-     "published": "2026-12-24T14:59:28+00:00",
-     "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does."
-    },
-    {
-     "ref": "espn_soccer#19",
-     "title": "January transfer needs for all 20 Premier League teams",
-     "published": "2026-12-24T14:59:28+00:00",
-     "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?"
+     "title": "EFL preview: Boro going up? McClaren going down?",
+     "published": "2026-12-24T08:26:09+00:00",
+     "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day."
     }
    ]
   },
@@ -992,135 +746,135 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Messi is now more of a businessman than a footballer - Prothom Alo English",
+     "published": "2026-12-26T07:12:24+00:00",
+     "summary": "Messi is now more of a businessman than a footballer Prothom Alo English"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
+     "title": "Real Madrid's Vinicius names best player he ever played against - Daily Post Nigeria",
+     "published": "2026-12-26T05:40:27+00:00",
+     "summary": "Real Madrid's Vinicius names best player he ever played against Daily Post Nigeria"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
+     "title": "Inter Miami CF (DIRECTOR) v Atlanta United (DECIMATOR) Odds - FanDuel Sportsbook",
+     "published": "2026-12-26T05:18:27+00:00",
+     "summary": "Inter Miami CF (DIRECTOR) v Atlanta United (DECIMATOR) Odds FanDuel Sportsbook"
+    },
+    {
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami Could Sign Sergio Rochet and Reconsider Dayne St. Clair’s Future for 2027 - Pasión Fútbol",
      "published": "2026-12-26T00:00:00+00:00",
      "summary": "Inter Miami Could Sign Sergio Rochet and Reconsider Dayne St. Clair’s Future for 2027 Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#4",
      "title": "New York City FC (HAYMAKER) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-25T23:09:01+00:00",
      "summary": "New York City FC (HAYMAKER) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#5",
      "title": "Lionel Messi Net Worth 2026: Inter Miami Salary, Contract and MVP Record - BBN Times",
      "published": "2026-12-25T22:58:24+00:00",
      "summary": "Lionel Messi Net Worth 2026: Inter Miami Salary, Contract and MVP Record BBN Times"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#6",
      "title": "Lionel Messi’s best games of 2026: Top performances with Argentina and Inter Miami - World Soccer Talk",
      "published": "2026-12-25T22:00:00+00:00",
      "summary": "Lionel Messi’s best games of 2026: Top performances with Argentina and Inter Miami World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#7",
      "title": "LA Galaxy (GRIMACE) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-25T21:32:42+00:00",
      "summary": "LA Galaxy (GRIMACE) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#8",
      "title": "Lionel Messi sets new records with Inter Miami and Argentina in 2026 - Soy Futbol",
      "published": "2026-12-25T20:52:20+00:00",
      "summary": "Lionel Messi sets new records with Inter Miami and Argentina in 2026 Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#9",
      "title": "MLS Reschedules Inter Miami Match Against Chicago Fire Due to Concacaf Champions Cup Fixtures - Soy Futbol",
      "published": "2026-12-25T20:46:19+00:00",
      "summary": "MLS Reschedules Inter Miami Match Against Chicago Fire Due to Concacaf Champions Cup Fixtures Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#10",
      "title": "Lionel Messi stats 2026: goals, assists and appearances - VAVEL.com",
      "published": "2026-12-25T20:36:14+00:00",
      "summary": "Lionel Messi stats 2026: goals, assists and appearances VAVEL.com"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#11",
      "title": "Records broken by Lionel Messi in 2026: His year with Inter Miami and Argentina - World Soccer Talk",
      "published": "2026-12-25T18:00:00+00:00",
      "summary": "Records broken by Lionel Messi in 2026: His year with Inter Miami and Argentina World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#12",
      "title": "Lionel Messi’s 2026: Goals, titles, best and worst moments with Argentina and Inter Miami - Bolavip US",
      "published": "2026-12-25T17:00:00+00:00",
      "summary": "Lionel Messi’s 2026: Goals, titles, best and worst moments with Argentina and Inter Miami Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#13",
      "title": "Cristiano Ronaldo is more clinical from the penalty spot in finals than Lionel Messi - Bolavip US",
      "published": "2026-12-25T15:47:47+00:00",
      "summary": "Cristiano Ronaldo is more clinical from the penalty spot in finals than Lionel Messi Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#14",
+     "title": "Lionel Messi Ranks Ninth in The Guardian’s 2026 Top 100 and Returns to the World’s Top 10 - Pasión Fútbol",
+     "published": "2026-12-25T15:30:00+00:00",
+     "summary": "Lionel Messi Ranks Ninth in The Guardian’s 2026 Top 100 and Returns to the World’s Top 10 Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#15",
      "title": "Cristiano Ronaldo vs Lionel Messi’s titles in 2026: Who finishes the year with more trophies? - World Soccer Talk",
      "published": "2026-12-25T15:08:00+00:00",
      "summary": "Cristiano Ronaldo vs Lionel Messi’s titles in 2026: Who finishes the year with more trophies? World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#12",
-     "title": "Billionaire Lionel Messi now owns two Spanish clubs and six hotels - Billionaires.Africa",
-     "published": "2026-12-25T14:40:57+00:00",
-     "summary": "Billionaire Lionel Messi now owns two Spanish clubs and six hotels Billionaires.Africa"
+     "ref": "gnews_inter_miami#16",
+     "title": "CS Cartagines vs Inter Miami CF - Elbotola",
+     "published": "2026-12-25T01:44:48+00:00",
+     "summary": "CS Cartagines vs Inter Miami CF Elbotola"
     },
     {
-     "ref": "gnews_inter_miami#13",
-     "title": "Neymar’s 2026: Goals, best and toughest moments with Brazil and Santos this year - Bolavip US",
-     "published": "2026-12-25T14:00:00+00:00",
-     "summary": "Neymar’s 2026: Goals, best and toughest moments with Brazil and Santos this year Bolavip US"
+     "ref": "gnews_inter_miami#17",
+     "title": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... - Pasión Fútbol",
+     "published": "2026-12-24T23:32:00+00:00",
+     "summary": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#14",
-     "title": "Los Angeles FC (crinner) vs Inter Miami CF (Smetana) on 25 Dec, 08:12 in ESportsBattle MLS | Football.com Ghana Live Betting - Football.com",
-     "published": "2026-12-25T07:31:40+00:00",
-     "summary": "Los Angeles FC (crinner) vs Inter Miami CF (Smetana) on 25 Dec, 08:12 in ESportsBattle MLS | Football.com Ghana Live Betting Football.com"
-    },
-    {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#18",
      "title": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly - 懂球帝",
      "published": "2026-12-24T22:10:00+00:00",
      "summary": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#19",
      "title": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer - WebWire",
      "published": "2026-12-24T19:41:28+00:00",
      "summary": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer WebWire"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule - World Soccer Talk",
      "published": "2026-12-24T18:57:52+00:00",
      "summary": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#21",
      "title": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? - Bolavip US",
      "published": "2026-12-24T18:57:13+00:00",
      "summary": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? Bolavip US"
-    },
-    {
-     "ref": "gnews_inter_miami#19",
-     "title": "Israel Reyes returns to action as Club América captain despite ongoing doping investigation - Pasión Fútbol",
-     "published": "2026-12-24T17:49:00+00:00",
-     "summary": "Israel Reyes returns to action as Club América captain despite ongoing doping investigation Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#20",
-     "title": "Goldman Sachs-backed firm to acquire Messi’s advertising agency - Punch Newspapers",
-     "published": "2026-12-24T17:45:15+00:00",
-     "summary": "Goldman Sachs-backed firm to acquire Messi’s advertising agency Punch Newspapers"
-    },
-    {
-     "ref": "gnews_inter_miami#21",
-     "title": "Guess The Wikipedia Footballer: Can you name these 10 Ballon d’Or winners? - AllFootball",
-     "published": "2026-12-24T17:44:41+00:00",
-     "summary": "Guess The Wikipedia Footballer: Can you name these 10 Ballon d’Or winners? AllFootball"
     },
     {
      "ref": "gnews_inter_miami#22",
@@ -1130,9 +884,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Cristiano Ronaldo is one trophy away from another milestone after 2026 Saudi Super Cup win with Al-Nassr - Bolavip US",
-     "published": "2026-12-24T16:18:05+00:00",
-     "summary": "Cristiano Ronaldo is one trophy away from another milestone after 2026 Saudi Super Cup win with Al-Nassr Bolavip US"
+     "title": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone - Pasión Fútbol",
+     "published": "2026-12-24T16:45:00+00:00",
+     "summary": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#24",
@@ -1148,39 +902,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "December 26, 2026: Washington vs Portland: Total 3-Pointers Men's Pro Basketball Prediction Market - Robinhood",
+     "published": "2026-12-26T07:00:34+00:00",
+     "summary": "December 26, 2026: Washington vs Portland: Total 3-Pointers Men's Pro Basketball Prediction Market Robinhood"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - KMJ Now",
      "published": "2026-12-25T20:56:43+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards KMJ Now"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - The Daily News | Texas' Oldest Newspaper",
      "published": "2026-12-25T20:38:02+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards The Daily News | Texas' Oldest Newspaper"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' - HoopsHype",
      "published": "2026-12-25T16:13:00+00:00",
      "summary": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 - Jewish Telegraphic Agency",
      "published": "2026-12-25T10:20:00+00:00",
      "summary": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 Jewish Telegraphic Agency"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Ben Saraf 2026-27 Advanced Stats - ESPN",
      "published": "2026-12-25T01:54:27+00:00",
      "summary": "Ben Saraf 2026-27 Advanced Stats ESPN"
-    },
-    {
-     "ref": "gnews_israeli_nba#5",
-     "title": "The Portland Trail Blazers Earn the Win - NBA.com",
-     "published": "2026-12-25T01:33:30+00:00",
-     "summary": "The Portland Trail Blazers Earn the Win NBA.com"
     },
     {
      "ref": "gnews_israeli_nba#6",

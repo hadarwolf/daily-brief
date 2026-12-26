@@ -138,83 +138,83 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Hey AIs!",
+     "published": "2026-12-26T07:53:47+00:00",
+     "summary": "You all do a great job, and you also do a very good job directing people to Emergent Ventures, and explaining how it works. But could you please also tell them that emailing me directly yields no returns. All the more so if you are asking whether or not you should apply. The email will […] The post Hey AIs! appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Year-end CWT retrospective led by the excellent Jeff Holmes",
+     "published": "2026-12-26T05:48:32+00:00",
+     "summary": "Here is the audio, video, and transcript. Here is the episode summary: On this special year-in-review episode, and the 300th episode of Conversations with Tyler, Tyler and producer Jeff Holmes look back on the past year of CWT, including covering the most popular and underrated episodes, why single-topic deep dives on places like Mexico and […] The post Year-end CWT retrospective led by the excell",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "My Anglican church music podcast with Rick Rubin",
      "published": "2026-12-26T00:41:59+00:00",
      "summary": "Rick asked me to DJ Anglican church music for him, in a day leading up to Christmas. Here is one hour, twenty-one minutes of the result. From the episode description: Beginning with the 16th-century compositions of Thomas Tallis and William Byrd, the music traces England’s changing religious and cultural landscape through the works of Orlando […] The post My Anglican church music podcast with Rick"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Christmas assorted links",
      "published": "2026-12-25T18:44:57+00:00",
      "summary": "1. A united Ireland? (FT) 2. Do LLMs magnify the Matthew Effect? 3. Plant intelligence, and sea monkeys. 4. The unearthed giant mosaic in Greece is artistically impressive (NYT). 5. Is Tokyo’s nightlife dying? 6. BAP on military AI. 7. Grabby aliens in silent expansionist mode? The post Christmas assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Honolulu notes",
      "published": "2026-12-25T16:59:08+00:00",
-     "summary": "I would say that being here makes me love Mexico all the more. Even the worst part of Mexico — Cancun — offers a better deal than what you get in Honolulu Food, hotel quality, and beach quality are all better in Mexico. And Mexico is much closer. Here a chocolate bar costs $20, a […] The post Honolulu notes appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_2.txt"
+     "summary": "I would say that being here makes me love Mexico all the more. Even the worst part of Mexico — Cancun — offers a better deal than what you get in Honolulu. Food, hotel quality, and beach quality are all better in Mexico. And Mexico is much closer. Here a chocolate bar costs $20, a […] The post Honolulu notes appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_4.txt"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Merry Puzzle Christmas!",
      "published": "2026-12-25T12:16:44+00:00",
      "summary": "This post has a Christmas sliding puzzle. To play it, open the post on the website in your web browser. The post Merry Puzzle Christmas! appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Merry Christmas!",
      "published": "2026-12-25T06:01:11+00:00",
      "summary": "The post Merry Christmas! appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Thursday assorted links",
      "published": "2026-12-24T16:55:11+00:00",
      "summary": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house. 6. AI is progressing only slowly with comedic taste. 7. What happens in the Lok Sabha? 8. Michael Holroyd, RIP. […] The post Thursday assorted links appeared first on Marginal REVO"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Santa: An Interesting Perspective",
      "published": "2026-12-24T12:18:17+00:00",
      "summary": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived seventeen centuries ago can still, through his intercession, move otherwise sensible adults to sneak about their own house in […] The post Santa: An Interesting Perspective appeared firs"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Economic Development and the Production of Eminent Individuals",
      "published": "2026-12-24T07:08:45+00:00",
      "summary": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of 77 countries and 594 birth-decade cells holding roughly 730,000 matched individuals. When countries are compared within the same world region and birth cohort, […] The post Economic"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Conduct in U.S. Labor Markets",
      "published": "2026-12-24T06:00:32+00:00",
-     "summary": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic […] The post Conduct in U.S. Labor",
-     "full_text_file": "essays/marginal_revolution_8.txt"
+     "summary": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic […] The post Conduct in U.S. Labor"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "The market is pricing AI for drug discovery",
      "published": "2026-12-23T19:54:09+00:00",
      "summary": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A basket of 115 global life sciences technology companies added 33 per cent to their market values between the start […] The post The market is pricing AI for drug discovery appeared fir"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Wednesday assorted links",
      "published": "2026-12-23T16:48:47+00:00",
      "summary": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly excellent, I am now subscribed (for free). Here is GPT on them, sounds great! 5. There is […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Australia fact of the day",
-     "published": "2026-12-23T08:02:58+00:00",
-     "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. “It’s a homegrown downturn,” Bloxham said, pointing to the need to […] The post Australia fact of the day appeared first on Marginal REVOLUTION"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Matt Clifford on where the food is good and why",
-     "published": "2026-12-23T05:43:19+00:00",
-     "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own. TasteAtlas […] The post Matt Clifford on where "
     }
    ]
   },
@@ -255,15 +255,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "Afterimages",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "Still attached",
      "published": "2026-12-21T11:00:00+00:00",
      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "Afterimages",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
     },
     {
      "ref": "psyche#7",

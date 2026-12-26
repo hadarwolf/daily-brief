@@ -51,56 +51,152 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
+     "published": "2026-12-25T14:17:16+00:00",
+     "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
+     "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
+     "published": "2026-12-25T09:35:59+00:00",
+     "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
+     "published": "2026-12-25T06:55:21+00:00",
+     "summary": "רק לפני קצת יותר משבוע הרשות להגנת הפרטיות בישראל הזהירה מפני השימוש במשקפיים חכמים, ונראה שבינתיים מדינה ראשונה בעולם כבר החליטה כי דווקא הקילר-פיצ'ר שלהם הוא בדיוק הסיבה שהיא אוסרת מעתה את המכירה, והרבה מעבר לכך. האם זוהי תחילתה של מגמה? היתרון הגדול הוביל לחסימה בעקבות תביעה שהגישו 3 ארגוני צרכנים וזכויות דיגיטליות, בית המשפט […] The post מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\" appea"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
+     "published": "2026-12-24T14:35:55+00:00",
+     "summary": "מטא השיקה לפני שבוע את Muse, הסוכן שלה, בישראל. אנחנו כבר התנסינו בו אחרי הרשמה דרך VPN, אך כעת נראה שהוא הופך לתופעה גם בשוק הישראלי, עם יותר ויותר משתמשים שמאמצים אותו. במקרה של שניים מהמשתמשים הללו, זה הפך לכאב ראש לא קטן. \"יכול לקרות לכל אחד\" \"אתם מפחדים מהסוכנים?\", פתח אתמול (ג') בצהריים אבשלום […] The post שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#4",
+     "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
+     "published": "2026-12-24T10:24:24+00:00",
+     "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש",
+     "published": "2026-12-24T10:00:58+00:00",
+     "summary": "האם בקרוב נוכל לחבר במהירות את האוזניות המעולות והיקרות שלנו למערכת הבידור של המטוסים? אם זה תלוי בגוגל, בהחלט כן. הסמארטפון שלכם יחבר בין האוזניות למסך אם יצא לכם לטוס בשנים האחרונות באחד המטוסים החדשים יותר של יונייטד, למשל, אולי שמתם לב שלצד החיבור לאוזניות החוטיות המעפנות שמחלקים בטיסה, אפשר לחבר למערכת הבידור גם את […] The post בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש"
+    },
+    {
+     "ref": "geektime#6",
+     "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
+     "published": "2026-12-24T09:11:51+00:00",
+     "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-     "published": "2026-12-25T19:58:31+00:00",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 244 # Comments: 137"
+     "title": "Evil Attractor States in LLMs",
+     "published": "2026-12-25T23:17:07+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 181 # Comments: 112"
     },
     {
      "ref": "hn_frontpage#1",
+     "title": "End of an Era",
+     "published": "2026-12-25T21:29:57+00:00",
+     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 335 # Comments: 285"
+    },
+    {
+     "ref": "hn_frontpage#2",
+     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+     "published": "2026-12-25T20:26:59+00:00",
+     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 165 # Comments: 91"
+    },
+    {
+     "ref": "hn_frontpage#3",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "published": "2026-12-25T19:58:31+00:00",
+     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 351 # Comments: 226"
+    },
+    {
+     "ref": "hn_frontpage#4",
      "title": "Ask HN: What fiction books have you been reading in 2026?",
      "published": "2026-12-25T19:53:20+00:00",
      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the"
     },
     {
-     "ref": "hn_frontpage#2",
+     "ref": "hn_frontpage#5",
+     "title": "Hy4.1 Flash",
+     "published": "2026-12-25T19:50:33+00:00",
+     "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 168 # Comments: 44"
+    },
+    {
+     "ref": "hn_frontpage#6",
+     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+     "published": "2026-12-25T18:32:19+00:00",
+     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 171 # Comments: 18"
+    },
+    {
+     "ref": "hn_frontpage#7",
+     "title": "Challenging projects every programmer should try (2019)",
+     "published": "2026-12-25T18:26:27+00:00",
+     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 182 # Comments: 89"
+    },
+    {
+     "ref": "hn_frontpage#8",
      "title": "Freenet 1.0",
      "published": "2026-12-25T18:01:56+00:00",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 804 # Comments: 273"
+     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1026 # Comments: 339"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#9",
      "title": "Inference Cooperative",
      "published": "2026-12-25T15:49:54+00:00",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 301 # Comments: 111"
+     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 360 # Comments: 121"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#10",
      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
      "published": "2026-12-25T15:34:21+00:00",
      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problem"
     },
     {
-     "ref": "hn_frontpage#5",
+     "ref": "hn_frontpage#11",
      "title": "Found a backdoor on my NixOS laptop",
      "published": "2026-12-25T14:59:10+00:00",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 536 # Comments: 420"
+     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 579 # Comments: 463"
     },
     {
-     "ref": "hn_frontpage#6",
+     "ref": "hn_frontpage#12",
+     "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+     "published": "2026-12-25T14:05:26+00:00",
+     "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 173 # Comments: 57"
+    },
+    {
+     "ref": "hn_frontpage#13",
      "title": "The Grug Brained Developer (2022)",
      "published": "2026-12-25T13:35:44+00:00",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 590 # Comments: 193"
+     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 641 # Comments: 201"
     },
     {
-     "ref": "hn_frontpage#7",
+     "ref": "hn_frontpage#14",
      "title": "C-Portify: USB-B to USB-C conversion kit",
      "published": "2026-12-25T09:12:35+00:00",
-     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 152 # Comments: 31"
+     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 201 # Comments: 52"
+    },
+    {
+     "ref": "hn_frontpage#15",
+     "title": "A proposal for a new KDE design system",
+     "published": "2026-12-25T04:38:21+00:00",
+     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 183 # Comments: 99"
     }
    ]
   },
@@ -218,30 +314,36 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "published": "2026-12-26T05:10:47+00:00",
+     "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com"
+    },
+    {
+     "ref": "simon_willison#1",
      "title": "Pelican brass band Christmas carols",
      "published": "2026-12-25T15:45:33+00:00",
      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#2",
      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
      "published": "2026-12-25T11:31:54+00:00",
      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
      "published": "2026-12-24T22:58:15+00:00",
      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "Datasette Edit (Datasette Advent Day 23)",
      "published": "2026-12-23T23:55:15+00:00",
      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your "
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#5",
      "title": "Quoting Boris Cherny",
      "published": "2026-12-23T10:29:47+00:00",
      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months "
@@ -269,12 +371,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Volkswagen is the canary in China’s automotive coal mine",
      "published": "2026-12-25T12:00:00+00:00",
      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]"
-    },
-    {
-     "ref": "the_verge#3",
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "published": "2026-12-24T18:00:00+00:00",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
     }
    ]
   }
