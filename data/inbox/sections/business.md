@@ -90,12 +90,6 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#12",
-     "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-     "published": "2026-12-25T09:00:00+00:00",
-     "summary": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of his career in hospitality in his new book, What Could Possibly Go Right?: The Essential Journey to Scale an Enduring Cu"
-    },
-    {
-     "ref": "bloomberg_markets#13",
      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
      "published": "2026-12-25T08:04:38+00:00",
      "summary": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks."
@@ -469,7 +463,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49061.0312,
+   "last": 49063.8008,
    "prev_close": 49856.1289,
    "change_pct": -1.59,
    "as_of": "2026-12-26"

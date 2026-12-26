@@ -43,14 +43,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Bolton",
-     "away": "Burnley",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-26T12:30:00Z",
      "home": "Aston Villa",
@@ -60,26 +52,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Lincoln City",
-     "away": "West Brom",
+     "kickoff_utc": "2026-12-26T12:30:00Z",
+     "home": "Bolton",
+     "away": "Burnley",
      "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Swansea",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "status": "TIMED",
      "score": null
     },
     {
@@ -117,17 +93,25 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "West Ham",
-     "away": "Norwich",
+     "home": "Lincoln City",
+     "away": "West Brom",
      "status": "SCHEDULED",
      "score": null
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Preston NE",
-     "away": "Derby County",
+     "home": "Wolverhampton",
+     "away": "Swansea",
      "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Fulham",
+     "away": "Brighton Hove",
+     "status": "TIMED",
      "score": null
     },
     {
@@ -168,6 +152,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "home": "Ipswich Town",
      "away": "Brentford",
      "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "West Ham",
+     "away": "Norwich",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Preston NE",
+     "away": "Derby County",
+     "status": "SCHEDULED",
      "score": null
     },
     {
@@ -842,69 +842,69 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#14",
-     "title": "Lionel Messi Ranks Ninth in The Guardian’s 2026 Top 100 and Returns to the World’s Top 10 - Pasión Fútbol",
-     "published": "2026-12-25T15:30:00+00:00",
-     "summary": "Lionel Messi Ranks Ninth in The Guardian’s 2026 Top 100 and Returns to the World’s Top 10 Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#15",
      "title": "Cristiano Ronaldo vs Lionel Messi’s titles in 2026: Who finishes the year with more trophies? - World Soccer Talk",
      "published": "2026-12-25T15:08:00+00:00",
      "summary": "Cristiano Ronaldo vs Lionel Messi’s titles in 2026: Who finishes the year with more trophies? World Soccer Talk"
     },
     {
+     "ref": "gnews_inter_miami#15",
+     "title": "Denis Bouanga Defends Lionel Messi Against MLS Critics and Reveals He Still Has Two Unwashed Shirts - Pasión Fútbol",
+     "published": "2026-12-25T14:00:00+00:00",
+     "summary": "Denis Bouanga Defends Lionel Messi Against MLS Critics and Reveals He Still Has Two Unwashed Shirts Pasión Fútbol"
+    },
+    {
      "ref": "gnews_inter_miami#16",
+     "title": "Inter Miami Advance in Talks to Sign Uruguayan Goalkeeper Sergio Rochet - Pasión Fútbol",
+     "published": "2026-12-25T12:00:01+00:00",
+     "summary": "Inter Miami Advance in Talks to Sign Uruguayan Goalkeeper Sergio Rochet Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
      "title": "CS Cartagines vs Inter Miami CF - Elbotola",
      "published": "2026-12-25T01:44:48+00:00",
      "summary": "CS Cartagines vs Inter Miami CF Elbotola"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... - Pasión Fútbol",
      "published": "2026-12-24T23:32:00+00:00",
      "summary": "Lionel Messi targets Noah Allen's historic Inter Miami record after the defender's departure to Chicago Fir... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly - 懂球帝",
      "published": "2026-12-24T22:10:00+00:00",
      "summary": "River Plate set January 5 pre-season start ahead of Inter Miami CF friendly 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer - WebWire",
      "published": "2026-12-24T19:41:28+00:00",
      "summary": "Homegrown Defender Noah Allen Joins Chicago Fire FC on a Permanent Transfer WebWire"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule - World Soccer Talk",
      "published": "2026-12-24T18:57:52+00:00",
      "summary": "Lionel Messi’s Inter Miami get MLS date change for Chicago Fire game due to Concacaf Champions Cup schedule World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? - Bolavip US",
      "published": "2026-12-24T18:57:13+00:00",
      "summary": "How do Cristiano Ronaldo’s 145 Al Nassr goals compare with Lionel Messi at Inter Miami? Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#22",
-     "title": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? - Pasión Fútbol",
-     "published": "2026-12-24T16:50:00+00:00",
-     "summary": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? Pasión Fútbol"
-    },
-    {
      "ref": "gnews_inter_miami#23",
-     "title": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone - Pasión Fútbol",
-     "published": "2026-12-24T16:45:00+00:00",
-     "summary": "Cristiano Ronaldo widens the gap over Lionel Messi and moves within eight goals of a historic milestone Pasión Fútbol"
+     "title": "Goldman Sachs-backed firm to acquire Messi’s advertising agency - Punch Newspapers",
+     "published": "2026-12-24T17:45:03+00:00",
+     "summary": "Goldman Sachs-backed firm to acquire Messi’s advertising agency Punch Newspapers"
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Messi: Adapting in Miami was easy, and I didn't wa… | Yalla Shoot - YSscores",
-     "published": "2026-12-24T16:10:32+00:00",
-     "summary": "Messi: Adapting in Miami was easy, and I didn't wa… | Yalla Shoot YSscores"
+     "title": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? - Pasión Fútbol",
+     "published": "2026-12-24T16:50:00+00:00",
+     "summary": "Inter Miami closes in on Cristian Medina: What is missing for the Argentine to join Lionel Messi? Pasión Fútbol"
     }
    ]
   },
@@ -920,147 +920,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#1",
+     "title": "Relato Nets 107-103 905 (13 de Dic., 2026) - ESPN México",
+     "published": "2026-12-25T23:53:49+00:00",
+     "summary": "Relato Nets 107-103 905 (13 de Dic., 2026) ESPN México"
+    },
+    {
+     "ref": "gnews_israeli_nba#2",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - KMJ Now",
      "published": "2026-12-25T20:56:43+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards KMJ Now"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "High-scoring Deni Avdija leads Trail Blazers against Wizards - The Daily News | Texas' Oldest Newspaper",
      "published": "2026-12-25T20:38:02+00:00",
      "summary": "High-scoring Deni Avdija leads Trail Blazers against Wizards The Daily News | Texas' Oldest Newspaper"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' - HoopsHype",
      "published": "2026-12-25T16:13:00+00:00",
      "summary": "Ben Saraf Q&A: 'I respect everybody, but I'm not a fan of anybody' HoopsHype"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 - Jewish Telegraphic Agency",
      "published": "2026-12-25T10:20:00+00:00",
      "summary": "From the Olympics to ‘DWTS’: The top 10 Jewish sports moments of 2026 Jewish Telegraphic Agency"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Ben Saraf 2026-27 Advanced Stats - ESPN",
      "published": "2026-12-25T01:54:27+00:00",
      "summary": "Ben Saraf 2026-27 Advanced Stats ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Ben Saraf recalled by Brooklyn Nets, earning praise in the US - The Jerusalem Post",
      "published": "2026-12-24T18:30:00+00:00",
      "summary": "Ben Saraf recalled by Brooklyn Nets, earning praise in the US The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "Deni Avdija flirts with triple-double in Wednesday's loss to Celtics - FantasyPros",
      "published": "2026-12-24T13:37:11+00:00",
      "summary": "Deni Avdija flirts with triple-double in Wednesday's loss to Celtics FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija flirts with triple double in OT loss - NBC Sports",
      "published": "2026-12-24T10:45:37+00:00",
      "summary": "Deni Avdija flirts with triple double in OT loss NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Europeans in the NBA: Aday Mara sets career high, Deni Avdija nearly records triple-double - basketballsphere.com",
      "published": "2026-12-24T08:10:43+00:00",
      "summary": "Europeans in the NBA: Aday Mara sets career high, Deni Avdija nearly records triple-double basketballsphere.com"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Portland Trail Blazers at Boston Celtics - NBA Game Summary - Dec 23, 2026 - USA Today",
      "published": "2026-12-24T05:21:23+00:00",
      "summary": "Portland Trail Blazers at Boston Celtics - NBA Game Summary - Dec 23, 2026 USA Today"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Trail Blazers fall to Boston in overtime, 107-104 - KATU",
      "published": "2026-12-24T04:51:19+00:00",
      "summary": "Trail Blazers fall to Boston in overtime, 107-104 KATU"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija skies for big slam dunk - ESPN",
      "published": "2026-12-24T04:13:16+00:00",
      "summary": "Deni Avdija skies for big slam dunk ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija Rises to No. 18 in The Ringer’s Latest NBA Player Rankings - gadget.qoo10.co.id",
      "published": "2026-12-24T04:05:35+00:00",
      "summary": "Deni Avdija Rises to No. 18 in The Ringer’s Latest NBA Player Rankings gadget.qoo10.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija Records Near Triple Double Against Celtics - Demokratis.co.id",
      "published": "2026-12-24T04:00:39+00:00",
      "summary": "Deni Avdija Records Near Triple Double Against Celtics Demokratis.co.id"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Highlights From Deni Avdija 27-Point Game - NBA.com",
      "published": "2026-12-24T04:00:38+00:00",
      "summary": "Highlights From Deni Avdija 27-Point Game NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Deni Avdija Reaches 18th in Latest NBA Player Rankings - bsinews.id",
      "published": "2026-12-24T03:58:53+00:00",
      "summary": "Deni Avdija Reaches 18th in Latest NBA Player Rankings bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija Nearly Records Triple Double Against Boston - bsinews.id",
      "published": "2026-12-24T03:56:58+00:00",
      "summary": "Deni Avdija Nearly Records Triple Double Against Boston bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Tech Executives Hire Witches for Business Guidance - bsinews.id",
      "published": "2026-12-24T03:53:57+00:00",
      "summary": "Tech Executives Hire Witches for Business Guidance bsinews.id"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Celtics 107-104 Trail Blazers (24 Dec, 2026) Play-by-Play - ESPN India",
      "published": "2026-12-24T03:53:04+00:00",
      "summary": "Celtics 107-104 Trail Blazers (24 Dec, 2026) Play-by-Play ESPN India"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Tatum scores 26, Celtics came alive in second half to beat Trail Blazers 107-104 in OT - Bozeman Daily Chronicle",
      "published": "2026-12-24T03:43:06+00:00",
      "summary": "Tatum scores 26, Celtics came alive in second half to beat Trail Blazers 107-104 in OT Bozeman Daily Chronicle"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Trail Blazers' Deni Avdija: Bounces back with near triple-double - CBS Sports",
      "published": "2026-12-24T03:36:48+00:00",
      "summary": "Trail Blazers' Deni Avdija: Bounces back with near triple-double CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija News: Bounces back with near triple-double - RotoWire",
      "published": "2026-12-24T03:36:48+00:00",
      "summary": "Deni Avdija News: Bounces back with near triple-double RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Portland Trail Blazers at Boston Celtics - NBA Game Summary - Dec 23, 2026 - USA Today",
      "published": "2026-12-24T03:34:27+00:00",
      "summary": "Portland Trail Blazers at Boston Celtics - NBA Game Summary - Dec 23, 2026 USA Today"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Blazers Collapse Late, Lose to the Celtics in Overtime - Yahoo Sports",
-     "published": "2026-12-24T03:29:00+00:00",
-     "summary": "Blazers Collapse Late, Lose to the Celtics in Overtime Yahoo Sports"
     }
    ]
   }
