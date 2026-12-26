@@ -24,182 +24,161 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2024,
-   "text": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.",
+   "year": 2025,
+   "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
    "context": [
-    "Aircraft systems are those required to operate an aircraft efficiently and safely. Their complexity varies with the type of aircraft."
+    "On 26 December 2025, the State of Israel became the first country and UN member state to officially recognise the Republic of Somaliland as a sovereign and independent state. Somaliland regards itself as the legal successor of the State of Somaliland, whose five-day independence in 1960 was also recognised by Israel and 34 other countries. The entirety of modern Somaliland's territory is claimed but not controlled by Somalia, which does not officially recognise Israel."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2016,
-   "text": "A Tupolev Tu-154 of the Russian Ministry of Defence crashed into the Black Sea shortly after taking off from Sochi International Airport, killing all 92 people on board.",
+   "year": 2015,
+   "text": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
    "context": [
-    "The Tupolev Tu-154 is a three-engined, medium-range, narrow-body airliner designed in the mid-1960s and manufactured by Tupolev. A workhorse of Soviet and (subsequently) Russian airlines for several decades, it carried half of all passengers flown by Aeroflot and its subsidiaries, remaining the standard domestic-route airliner of Russia and former Soviet states until the mid-2000s. It was exported to 17 non-Russian airlines and used as a head-of-state transport by the air forces of several countries."
+    "On the night of December 26, 2015, a violent EF4 tornado struck the Dallas suburbs of Sunnyvale, Garland, and Rowlett, located in Texas. It caused $20–26 million in damages, killed 10 people, making it the deadliest tornado in the United States in 2015, and injured 468 others. This was the third tornado to be rated an EF4 in the United States that year and the fourth such tornado worldwide."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2009,
-   "text": "Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
+   "year": 2006,
+   "text": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
    "context": [
-    "The attempted bombing of Northwest Airlines Flight 253 occurred on December 25, 2009, aboard an Airbus A330 as it prepared to land at Detroit Metropolitan Airport following a transatlantic flight from Amsterdam. Attributed to the terrorist organization al-Qaeda in the Arabian Peninsula (AQAP), the act was undertaken by 23-year-old Nigerian national Umar Farouk Abdulmutallab using chemical explosives sewn to his underwear. These circumstances, including the date, led to Abdulmutallab being commonly nicknamed either the \"Underwear bomber\" or \"Christmas Day bomber\" by American media outlets. If successful, it could have been the deadliest plane crash in the history of Michigan, surpassing Northwest Airlines Flight 255."
+    "The 2006 Hengchun earthquakes occurred on December 26 at 20:26 and 20:34 local time off the southwest coast of Taiwan in the Luzon Strait, which connects the South China Sea with the Philippine Sea. The International Seismological Centre measured the shocks at 7.0 and 6.9 on the moment magnitude scale. The earthquakes not only caused casualties and building damage, but several submarine communications cables were cut, disrupting telecommunication services in various parts of Asia."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2009,
-   "text": "A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
+   "year": 2004,
+   "text": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
    "context": [
-    "Longford is the county town of County Longford in Ireland. It had a population of 10,952 at the 2022 census. It is the biggest town in the county and about one third of the county's population lives there. Longford lies at the meeting of Ireland's N4 and N5 roads, which means that traffic travelling between Dublin and County Mayo, or north County Roscommon passes around the town. Longford railway station, on the Dublin-Sligo line, is used heavily by commuters."
+    "On 26 December 2004, at 07:58:53 local time, a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 2007,
-   "text": "A tiger at the San Francisco Zoo escaped from its enclosure and attacked three patrons before it was shot and killed.",
+   "year": 1996,
+   "text": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
    "context": [
-    "The San Francisco Zoo and Gardens is a 100-acre (40 ha) zoo located on the West Side of San Francisco, in the southwestern corner of the city between Lake Merced and the Pacific Ocean along the Great Highway. The zoo's main entrance is to the west, on the ocean side. The SF Zoo is owned by the San Francisco Recreation & Parks Department, and managed by the San Francisco Zoological Society, a non-profit 501(c)(3) organization. under a public-private partnership since 1993, receives $4.2 million annually from the city."
+    "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 2000,
-   "text": "Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed for the anthem of the Soviet Union.",
+   "year": 1996,
+   "text": "The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.",
    "context": [
-    "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999."
+    "The Federation of Korean Trade Unions (FKTU) is a national trade union center in South Korea formed in 1960. It represents the company union tendency of the South Korean labour movement, as opposed to the more militant Korean Confederation of Trade Unions (KCTU)."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1991,
-   "text": "In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
+   "year": 1946,
+   "text": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
    "context": [
-    "Mikhail Sergeyevich Gorbachev was a Soviet and Russian politician who was the last leader of the Soviet Union from 1985 until the country's dissolution in 1991. He served as General Secretary of the Communist Party from 1985, and additionally as head of state from 1988. Ideologically, he initially adhered to Marxism–Leninism, but moved towards social democracy by the 1980s."
+    "Benjamin \"Bugsy\" Siegel was an American mobster who was a driving force behind the development of the Las Vegas Strip. Along with his childhood friend and fellow gangster Meyer Lansky, Siegel was influential within the Jewish-American mob, the Italian-American Mafia, and the largely Italian-Jewish coalition known as the National Crime Syndicate. Described as \"handsome\" and \"charismatic,\" Siegel became one of the first front-page celebrity gangsters."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1990,
-   "text": "British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
+   "year": 1943,
+   "text": "World War II: In the Battle of Cape Gloucester, American and Australian forces bombarded Japanese positions on New Britain in the Territory of New Guinea while U.S. Marines invaded from two sides of the island.",
    "context": [
-    "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web, HTML, the URL system, and HTTP. He is a professorial research fellow at the University of Oxford and a professor emeritus at the Massachusetts Institute of Technology (MIT)."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1989,
-   "text": "Romanian Revolution: Communist dictator Nicolae Ceaușescu and his wife Elena were condemned to death on a wide range of charges and executed.",
+   "year": 1943,
+   "text": "Second World War: The German battleship Scharnhorst was sunk at the Battle of the North Cape during an attempt to attack Arctic convoys.",
    "context": [
-    "The Romanian Revolution, also known as the Christmas Revolution, was a period of violent civil unrest in the Socialist Republic of Romania during December 1989 as a part of the revolutions of 1989 that occurred in several countries around the world, primarily within the Eastern Bloc. The Romanian revolution started in the city of Timișoara and soon spread throughout the country, ultimately culminating in the drumhead trial and execution of longtime Romanian Communist Party (PCR) General Secretary Nicolae Ceaușescu and his wife Elena, and the end of 42 years of Communist rule in Romania. It was also the last removal of a Marxist–Leninist government in a Warsaw Pact country during the events of 1989, and the only one that violently overthrew a country's leadership and executed its leader; according to estimates, over one thousand people died and thousands more were injured."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1968,
-   "text": "Families of striking Dalit workers were massacred by a gang in Kilvenmani, India, allegedly led by their landlords.",
+   "year": 1919,
+   "text": "American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".",
    "context": [
-    "Dalit, also called Harijans, is a term used for untouchables and outcasts, who represent the lowest stratum of the castes in the Indian subcontinent. Dalits were excluded from the fourfold varna of the caste hierarchy in Hinduism and were seen as forming a fifth varna, also known by the name of Panchama."
+    "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935. Nicknamed \"the Bambino\" and \"the Sultan of Swat\", he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging outfielder for the New York Yankees. Ruth is regarded as one of the greatest sports heroes in American culture and is considered by many to be the greatest baseball player of all time. In 1936, Ruth was elected to the Baseball Hall of Fame as one of its \"first five\" members."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1927,
-   "text": "The Việt Nam Quốc Dân Đảng, a revolutionary socialist political party that sought Vietnamese independence from French colonial rule, was formed in Hanoi.",
+   "year": 1898,
+   "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
    "context": [
-    "The Việt Nam Quốc Dân Đảng, also known as the Vietnamese Nationalist Party and abbreviated VNQDĐ, was a nationalist and democratic socialist political group that sought independence from French colonial rule in Vietnam during the early 20th century. Its origins lie in a group of young Hanoi-based intellectuals who began publishing revolutionary material in the mid-1920s. In 1927, after the publishing house failed because of French harassment and censorship, the VNQDĐ was formed under the leadership of Nguyễn Thái Học. Modelling itself on the Kuomintang of Nationalist China the VNQDĐ gained a small following among northerners, particularly teachers and intellectuals. The party, which was less successful among peasants and industrial workers, was organised in small clandestine cells."
+    "The French Academy of Sciences is a learned society, founded in 1666 by Louis XIV at the suggestion of Jean-Baptiste Colbert, to encourage and protect the spirit of French scientific research. It was at the forefront of scientific developments in Europe in the 17th and 18th centuries, and is one of the earliest Academies of Sciences."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1914,
-   "text": "The Royal Navy armed trawler Night Hawk sank after striking a mine, with the loss of six of her crew.",
+   "year": 1871,
+   "text": "Thespis, the first comic opera by Gilbert and Sullivan, premiered at the Gaiety Theatre in London.",
    "context": [
-    "Night Hawk was an armed trawler of the Royal Navy that served in the First World War. She was built in 1911 as a fishing trawler but was requisitioned by the Navy at the start of the war. While working to clear a minefield laid by the Germans during the raid on Scarborough, Hartlepool and Whitby Night Hawk struck a mine and sank on Christmas Day 1914, with the loss of six of her crew."
+    "Thespis, or The Gods Grown Old, is an operatic extravaganza that was the first collaboration between dramatist W. S. Gilbert and composer Arthur Sullivan. No musical score of Thespis was ever published, and most of the music has been lost. Gilbert and Sullivan went on to become the most famous and successful artistic partnership in Victorian England, creating a string of enduring comic opera hits, including H.M.S. Pinafore, The Pirates of Penzance and The Mikado."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1831,
-   "text": "Samuel Sharpe, a Baptist preacher, began an unsuccessful eleven-day slave revolt in Jamaica.",
+   "year": 1862,
+   "text": "American Civil War: The Battle of Chickasaw Bayou began with Confederate defenders engaging Union forces who were attempting to capture the city of Vicksburg, Mississippi.",
    "context": [
-    "Samuel Sharpe, or Sharp, also known as Sam Sharpe, was an enslaved Jamaican who was the leader of the widespread 1831–32 Baptist War slave rebellion in Jamaica."
+    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1809,
-   "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
+   "year": 1811,
+   "text": "Seventy-two people died when a theater in Richmond, Virginia, was destroyed by fire, becoming the worst urban disaster in American history at the time.",
    "context": [
-    "Ephraim McDowell was an American medical doctor and pioneer surgeon. The first person to successfully remove an ovarian tumor, he has been called \"the father of ovariotomy\" as well as founding father of abdominal surgery."
+    "Richmond is the capital city of the Commonwealth of Virginia, United States. Incorporated in 1742, Richmond has been an independent city since 1871. It is the fourth-most populous city in Virginia, with a population of 226,610 at the 2020 census. The Richmond metropolitan area, with over 1.37 million residents, is the third-most populous metropolitan area in Virginia and 44th-largest in the United States. Richmond is located at the James River's fall line."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1758,
-   "text": "Based on predictions by Edmond Halley in 1705, Johann Georg Palitzsch observed a comet that was later named Halley's Comet.",
+   "year": 1800,
+   "text": "Philip Gidley King, Governor of New South Wales, ordered the formation of the Governor's Body Guard of Light Horse, described as the first full-time military unit raised in Australia.",
    "context": [
-    "Edmond Halley was an English astronomer, mathematician and physicist. He was the second astronomer royal in Britain, succeeding John Flamsteed in 1720."
+    "Captain Philip Gidley King was a Royal Navy officer and colonial administrator who served as the governor of New South Wales from 1800 to 1806. When the First Fleet arrived in January 1788, King was detailed to colonise Norfolk Island for defence and foraging purposes. As Governor of New South Wales, he helped develop livestock farming, whaling and mining, built many schools and launched the colony's first newspaper. But conflicts with the military wore down his spirit, and they were able to force his resignation. King Street in the Sydney CBD is named in his honour."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1725,
-   "text": "J. S. Bach led the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
+   "year": 1776,
+   "text": "American Revolutionary War: George Washington led a Continental Army column across the Delaware River to launch a surprise attack against Hessian forces at the Battle of Trenton (painting shown).",
    "context": [
-    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
+    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
    "ref": "wikipedia#16",
-   "year": 1724,
-   "text": "Johann Sebastian Bach led the first performance of Gelobet seist du, Jesu Christ, based on the Christmas hymn written by Martin Luther in 1524.",
+   "year": 1723,
+   "text": "Johann Sebastian Bach (pictured) directed the premiere of Darzu ist erschienen der Sohn Gottes, his first Christmas cantata composed in Leipzig.",
    "context": [
     "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
    ]
   },
   {
    "ref": "wikipedia#17",
-   "year": 1100,
-   "text": "Baldwin I was crowned the first king of Jerusalem (depicted) in the Church of the Nativity in Bethlehem.",
+   "year": 1709,
+   "text": "The opera Agrippina, described as George Frideric Handel's first masterpiece, premiered in Venice.",
    "context": [
-    "Baldwin I was the first count of Edessa from 1098 to 1100 and king of Jerusalem from 1100 to his death in 1118. He was the youngest son of Count Eustace II of Boulogne and Ida of Lorraine and married a Norman noblewoman, Godehilde of Tosny. He received the County of Verdun in 1096, but he soon joined the crusader army of his brother Godfrey of Bouillon and became one of the most successful commanders of the First Crusade."
+    "Agrippina is an opera seria in three acts by George Frideric Handel with a libretto by Cardinal Vincenzo Grimani. Composed for the 1709–10 Venice Carnevale season, the opera tells the story of Agrippina, the mother of Nero, as she plots the downfall of the Roman emperor Claudius and the installation of her son as emperor. Grimani's libretto, considered one of the best that Handel set, is an \"anti-heroic satirical comedy\", full of topical political allusions. Some analysts believe that it reflects Grimani's political and diplomatic rivalry with Pope Clement XI."
    ]
   },
   {
    "ref": "wikipedia#18",
-   "year": 1066,
-   "text": "Norman Conquest: William the Conqueror (pictured) was crowned King of England at Westminster Abbey.",
+   "year": 1606,
+   "text": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
    "context": [
-    "The Norman Conquest of England was an 11th-century invasion by an army made up of thousands of Norman, French, Flemish, and Breton troops, all led by the Duke of Normandy, later styled William the Conqueror."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1046,
-   "text": "Henry III was crowned Holy Roman Emperor by Pope Clement II.",
-   "context": [
-    "Henry III, called Heinrich the Pious, was Holy Roman Emperor from 1046 until his death in 1056. A member of the Salian dynasty, he was the eldest son of Conrad II and Gisela of Swabia."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 800,
-   "text": "In Rome's St. Peter's Basilica, Frankish King Charlemagne was crowned Imperator Augustus by Pope Leo III} as a rival of the Byzantine Emperor in Constantinople.",
-   "context": [
-    "Rome is the capital and largest city of Italy. It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome. A special municipality named Roma Capitale with a population of 2.7 million in an area of 1,287.36 km2 (497.1 mi2), Rome is the third most populous city in the European Union by population within city limits. The Metropolitan City of Rome Capital, with a population of 4.2 million, is the most populous metropolitan city in Italy. Its metropolitan area is the third-most populous within Italy. Rome is located in the central-western portion of the Italian Peninsula, within Lazio (Latium), along the shores of the Tiber Valley. Vatican City—the smallest country in the world and headquarters of the worldwide Catholic Church under the governance of the Holy See—is an independent country within Rome's municipal boundaries, the only existing example of a country within a city. Rome is often referred to as the \"City of Seven Hills\" due to its geography, and also as the \"Eternal City\". Rome is generally considered to be one of the cradles of Western civilization and Western Christian culture."
-   ]
-  },
-  {
-   "ref": "wikipedia#21",
-   "year": 36,
-   "text": "After the death of Emperor Gongsun Shu of Chengjia, the empire was conquered by the Eastern Han dynasty.",
-   "context": [
-    "The 30s decade ran from January 1, AD 30, to December 31, AD 39."
+    "The Tragedy of King Lear, often shortened to King Lear, is a tragedy written by William Shakespeare in late 1605 or early 1606. Set in pre-Roman Britain, the play depicts the consequences of King Lear's love-test, in which he divides his power and land according to the praise of his daughters. The play is known for its dark tone, complex poetry, and prominent motifs concerning blindness, madness and human nature."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Negative externality (חיצוניות שלילית)",
+  "Sweat equity (הון עבודה)",
+  "Punching above your weight (להכות מעל המשקל שלך)",
   "Bellwether (מבשר מגמה)",
   "Haircut (תספורת)",
   "Caught flat-footed (נתפס לא מוכן)",
@@ -286,10 +265,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "A rising tide lifts all boats (גאות מרימה את כל הסירות)",
   "Poison pill (גלולת רעל)",
   "War chest (קופת מלחמה)",
-  "Herding cats (לרכז חתולים)",
-  "Shrinkflation (כיווץ אינפלציוני)",
-  "Due diligence (בדיקת נאותות)",
-  "Scorched-earth strategy (אסטרטגיית אדמה חרוכה)"
+  "Herding cats (לרכז חתולים)"
  ]
 }
 </input>

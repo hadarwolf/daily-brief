@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "prepared_at": "2026-12-25T10:02:02+00:00",
+ "date": "2026-12-26",
+ "prepared_at": "2026-12-26T03:34:06+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -12,24 +12,39 @@
  ],
  "skipped_sections": [],
  "order": [
+  "sports",
   "geopolitics",
   "israeli_politics",
   "business",
   "tech",
-  "sports",
   "ideas",
   "learn"
  ],
  "match_day": {
-  "is_match_day": false,
-  "events": []
+  "is_match_day": true,
+  "events": [
+   {
+    "sport": "nba",
+    "competition": "NBA",
+    "home": "Washington Wizards",
+    "away": "Portland Trail Blazers",
+    "kickoff_utc": "2026-12-26T18:00:00.000Z"
+   },
+   {
+    "sport": "nba",
+    "competition": "NBA",
+    "home": "Brooklyn Nets",
+    "away": "New Orleans Pelicans",
+    "kickoff_utc": "2026-12-26T23:00:00.000Z"
+   }
+  ]
  },
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4241.8198,
+   "last": 4232.3799,
    "prev_close": 4267.71,
-   "change_pct": -0.61,
+   "change_pct": -0.83,
    "as_of": "2026-12-25"
   },
   "SP500": {
@@ -41,10 +56,10 @@
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.2733,
-   "prev_close": 3.3075,
-   "change_pct": -1.03,
-   "as_of": "2026-12-25"
+   "last": 3.3075,
+   "prev_close": 3.3371,
+   "change_pct": -0.89,
+   "as_of": "2026-12-24"
   },
   "BRENT": {
    "symbol": "BZ=F",
@@ -55,11 +70,11 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 50351.6094,
+   "last": 49401.1211,
    "prev_close": 49187.4961,
-   "change_pct": 2.37,
-   "as_of": "2026-12-25"
+   "change_pct": 0.43,
+   "as_of": "2026-12-26"
   }
  },
- "essays_fetched": 6
+ "essays_fetched": 5
 }
