@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-26",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-26T04:00:27+00:00",
+  "stories": [
+    {
+      "id": "amazon-ai-shopping-agents",
+      "kind": "analysis",
+      "en": {
+        "headline": "Amazon Lets AI Agents Shop Its Store, Even Though That Threatens Its Own Ad Business",
+        "scroll": "Amazon is opening its marketplace to AI shopping agents like Instinct, and reportedly talking to Meta and OpenAI too — a bet that getting ahead of AI-mediated shopping is worth risking the advertising revenue that depends on humans browsing its site.",
+        "coffee": "Amazon is partnering with the AI agent Instinct to recommend Amazon products, and is in talks with Meta and OpenAI about similar tie-ins, the Financial Times reports. That is a bigger strategic reversal than it sounds. Amazon's retail media business — the ads and sponsored placements sellers pay for to appear higher in search results — is one of its most profitable units precisely because a human is scrolling and clicking. An AI agent doing the shopping on a customer's behalf doesn't scroll past sponsored listings out of habit or curiosity; it just picks whatever best matches the instructions it was given, which could mean far fewer paid placements get seen or clicked at all.\n\nAmazon is doing this anyway because the alternative is worse: if AI shopping agents are going to exist regardless, a retailer that refuses to integrate with them risks being the store that is never recommended at all. Better to shape how an agent is wired into your own storefront — and capture whatever fee or data advantage comes from being the default — than to leave that ground to a rival. It is a classic case of deliberately cannibalizing part of your own revenue before a competitor forces you to.",
+        "deep": "## Background\n\nMost of Amazon's retail profits come less from selling goods at thin margins than from what is called retail media: the fees sellers pay to have their listings surface higher, or appear as \"sponsored,\" when a shopper searches. It works because a human shopper's attention is a scarce, biasable resource — sellers are effectively bidding for a few seconds of notice on a results page, and Amazon, which controls that page, captures the spread. This is the same underlying mechanic that makes Google Search and Meta's apps so profitable: an attention-based advertising model layered on top of a service people use anyway.\n\n## The story\n\nThe Financial Times reports that Amazon is now partnering with the AI shopping agent Instinct to recommend Amazon products, and is discussing similar integrations with Meta and OpenAI — companies building their own AI agents that could, in theory, shop anywhere, not just on Amazon. The strategic tension is direct: an AI agent tasked with \"find me a good pair of running shoes under $80\" doesn't experience sponsored placement the way a human browsing does. It isn't swayed by a product photo's composition or a page layout that nudges attention toward paid listings; it evaluates options against the criteria it was given and picks accordingly. If AI agents become a meaningful share of how people shop, the premium Amazon currently earns from human-attention-driven advertising could compress significantly, because the thing being sold — influence over a human's split-second choice — stops being for sale in the same way.\n\n## Second-order effects\n\nThis is a textbook case of disintermediation risk: the danger that a new technology removes a company from its position between a customer and what the customer wants, even when that company built the platform the technology now runs on top of. Amazon's calculated bet is that disintermediation of its ad business is coming regardless of what Amazon itself does, because AI shopping agents are being built by multiple well-funded players (OpenAI, Meta, and dedicated startups like Instinct) with or without Amazon's cooperation. Refusing to integrate wouldn't preserve Amazon's ad revenue; it would just mean Amazon's products are less likely to be the ones an agent recommends, while some other retailer happily cooperates and wins that traffic instead.\n\nBy partnering early, Amazon can try to shape the terms: negotiating data access, placement logic, or fees with the agents it works with, rather than having those terms set unilaterally by whichever AI assistant becomes dominant. It is the same logic that makes incumbents launch a cheaper, lower-margin product to pre-empt a disruptive competitor — sometimes called constructively cannibalizing your own revenue — because a self-inflicted, controlled decline in one revenue line is preferable to an externally imposed, uncontrolled one. There is also a data angle: whichever company's products get recommended by AI agents most often may end up training those agents, directly or indirectly, on what \"a good match\" looks like, a feedback loop worth capturing early even at near-term cost.\n\n## What to watch next\n\nWatch whether Amazon's own quarterly disclosures show any drag on its advertising segment's growth rate as agent-driven shopping scales, whether competing retailers strike similar or exclusive deals with the same AI agents, and whether regulators start asking whether AI shopping agents have to disclose when a recommendation was influenced by a commercial partnership — the AI-agent equivalent of today's \"sponsored\" label."
+      },
+      "he": {
+        "headline": "אמזון פותחת את החנות שלה לסוכני AI, גם במחיר סיכון לעסק הפרסום שלה עצמה",
+        "scroll": "אמזון משתפת פעולה עם סוכן ה-AI Instinct כדי להמליץ על מוצרי אמזון, ומנהלת שיחות דומות עם מטא ו-OpenAI - הימור שכדאי לה להקדים את קניות ה-AI, גם אם זה מסכן את הכנסות הפרסום שתלויות באנשים שגולשים בעצמם.",
+        "coffee": "לפי הפייננשל טיימס, אמזון משתפת פעולה עם סוכן הבינה המלאכותית Instinct כדי שימליץ על מוצרי אמזון, ומנהלת שיחות על שיתופי פעולה דומים עם מטא ו-OpenAI. זהו מהלך אסטרטגי דרמטי יותר ממה שהוא נשמע. עסק ה\"מדיה הקמעונאית\" (retail media) של אמזון - הפרסומות והמיקומים הממומנים שמוכרים משלמים עבורם כדי להופיע גבוה יותר בתוצאות החיפוש - הוא אחד היחידות הרווחיות ביותר שלה, בדיוק משום שיש בן אדם שגולל ולוחץ. סוכן AI שעושה את הקניות במקום הלקוח לא גולל על פני מודעות ממומנות מתוך הרגל או סקרנות; הוא פשוט בוחר את מה שהכי מתאים להוראות שקיבל, מה שעלול לצמצם משמעותית את מספר המיקומים הממומנים שבכלל נצפים או נלחצים.\n\nאמזון עושה את זה בכל זאת כי החלופה גרועה יותר: אם סוכני קניות מבוססי AI הולכים להתקיים בכל מקרה, קמעונאי שמסרב להשתלב איתם מסתכן בהפיכתו לחנות שלעולם לא תומלץ. עדיף לעצב את האופן שבו סוכן משתלב בחנות שלך - ולזכות ביתרון תשלום או נתונים כלשהו מהיותך ברירת המחדל - מאשר להשאיר את השטח הזה למתחרה. זהו מקרה קלאסי של \"אכילה עצמית\" מכוונת של חלק מההכנסות שלך, לפני שמתחרה יכפה זאת עליך בכוח.",
+        "deep": "## רקע\n\nרוב הרווחים הקמעונאיים של אמזון מגיעים פחות ממכירת מוצרים ברווחיות דקה, ויותר ממה שמכונה \"מדיה קמעונאית\" (retail media): התשלומים שמוכרים משלמים כדי שהרשומות שלהם יופיעו גבוה יותר, או יסומנו כ\"ממומן\", כשקונה מחפש מוצר. זה עובד כי תשומת הלב של קונה אנושי היא משאב נדיר שניתן להטיה - מוכרים בפועל מתחרים על כמה שניות של תשומת לב בעמוד תוצאות, ואמזון, ששולטת באותו עמוד, לוכדת את הפער. זה בדיוק המנגנון שעומד מאחורי הרווחיות העצומה של חיפוש גוגל והאפליקציות של מטא: מודל פרסום מבוסס תשומת לב, שמונח מעל שירות שאנשים משתמשים בו ממילא.\n\n## הסיפור\n\nהפייננשל טיימס מדווח שאמזון משתפת כעת פעולה עם סוכן הקניות מבוסס ה-AI Instinct כדי שימליץ על מוצרי אמזון, ומנהלת שיחות על אינטגרציות דומות עם מטא ו-OpenAI - חברות שבונות סוכני AI משלהן, שבאופן תאורטי יכולות לקנות בכל מקום, לא רק באמזון. המתח האסטרטגי כאן ישיר: סוכן AI שמקבל משימה כמו \"מצא לי נעלי ריצה טובות עד 80 דולר\" לא חווה מיקום ממומן כמו שגולש אנושי חווה. הוא לא מושפע מקומפוזיציית תמונת מוצר או מעיצוב עמוד שמכוון תשומת לב לרשומות ממומנות; הוא מעריך אפשרויות מול הקריטריונים שקיבל ובוחר בהתאם. אם סוכני AI יהפכו לנתח משמעותי מאופן הקנייה של אנשים, הפרמיה שאמזון מרוויחה כיום מפרסום המבוסס על תשומת לב אנושית עלולה להצטמק משמעותית, כי הדבר שנמכר - השפעה על בחירה אנושית ברגע נתון - מפסיק להימכר באותו אופן.\n\n## אפקטים מסדר שני\n\nזהו מקרה ספר לימוד של סיכון \"דה-אינטרמדיאציה\" (disintermediation): הסכנה שטכנולוגיה חדשה מוציאה חברה מהמיקום שלה בין לקוח לבין מה שהלקוח רוצה, גם כאשר אותה חברה בנתה את הפלטפורמה שעליה הטכנולוגיה הזו רצה עכשיו. ההימור המחושב של אמזון הוא שדה-אינטרמדיאציה של עסק הפרסום שלה מגיעה בכל מקרה, משום שסוכני קניות מבוססי AI נבנים כרגע בידי כמה שחקנים ממומנים היטב (OpenAI, מטא, וסטארטאפים ייעודיים כמו Instinct) בין אם אמזון משתפת פעולה ובין אם לא. סירוב להשתלב לא היה משמר את הכנסות הפרסום של אמזון; הוא רק היה אומר שמוצרי אמזון פחות סביר שיומלצו על ידי סוכן, בעוד קמעונאי אחר משתף פעולה בשמחה וזוכה בתנועה הזו במקום.\n\nעל ידי שיתוף פעולה מוקדם, אמזון יכולה לנסות לעצב את התנאים: לנהל משא ומתן על גישה לנתונים, לוגיקת מיקום או עמלות מול הסוכנים שאיתם היא עובדת, במקום שהתנאים האלה ייקבעו באופן חד-צדדי על ידי איזה שהוא עוזר AI שיהפוך לדומיננטי. זו אותה לוגיקה שגורמת לשחקנים ותיקים להשיק מוצר זול יותר ורווחי פחות כדי להקדים מתחרה פורץ דרך - לפעמים נקרא \"אכילה עצמית בונה\" (constructive cannibalization) - כי ירידה מבוקרת ועצמית בשורת הכנסה אחת עדיפה על ירידה בלתי מבוקרת שנכפית מבחוץ. יש גם זווית של נתונים: החברה שאת מוצריה סוכני ה-AI ימליצו הכי הרבה עשויה בסופו של דבר לאמן את אותם סוכנים, במישרין או בעקיפין, על איך נראית \"התאמה טובה\" - לולאת משוב ששווה ללכוד מוקדם, גם במחיר קצר-טווח.\n\n## מה לעקוב אחריו\n\nכדאי לעקוב אחרי השאלה האם הדיווחים הרבעוניים של אמזון יראו האטה בקצב הצמיחה של מגזר הפרסום שלה ככל שהקנייה המונחית בסוכנים תתרחב, האם קמעונאים מתחרים יחתמו על עסקאות דומות או בלעדיות עם אותם סוכני AI, והאם רגולטורים יתחילו לשאול האם סוכני קניות מבוססי AI צריכים לחשוף מתי המלצה הושפעה משותפות עסקית - המקבילה, בעולם סוכני ה-AI, לתווית \"ממומן\" של היום."
+      },
+      "tags": [
+        "amazon",
+        "ai-agents",
+        "advertising",
+        "disintermediation"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4232.3799,
+      "prev_close": 4267.71,
+      "change_pct": -0.83,
+      "as_of": "2026-12-25"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7430.9302,
+      "prev_close": 7378.4399,
+      "change_pct": 0.71,
+      "as_of": "2026-12-24"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3075,
+      "prev_close": 3.3371,
+      "change_pct": -0.89,
+      "as_of": "2026-12-24"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.8,
+      "prev_close": 90.65,
+      "change_pct": 0.17,
+      "as_of": "2026-12-24"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 49401.1211,
+      "prev_close": 49187.4961,
+      "change_pct": 0.43,
+      "as_of": "2026-12-26"
+    }
+  }
+}

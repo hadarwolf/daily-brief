@@ -1,0 +1,142 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-26",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-26T04:00:27+00:00",
+  "stories": [
+    {
+      "id": "liberman-netanyahu-iran-probe",
+      "kind": "news",
+      "en": {
+        "headline": "Liberman Asks Attorney General to Investigate Netanyahu Over Alleged Iran-Strike Order Timed to the Handover",
+        "scroll": "Defense Minister Avigdor Liberman has asked Israel's attorney general to investigate former PM Benjamin Netanyahu, alleging he ordered the military to prepare an Iran strike timed to begin only after the next government was sworn in.",
+        "coffee": "Defense Minister Avigdor Liberman sent a letter to the attorney general asking her to investigate former Prime Minister Benjamin Netanyahu. According to the report, Liberman wrote that Netanyahu ordered the security establishment to prepare for a strike on Iran a day before his government was replaced, intending for the operation itself to begin only after the incoming government was sworn in. Liberman said this raised a \"serious concern of abuse of the most sensitive security powers for the purpose of achieving a personal political goal,\" and called for Netanyahu to face criminal charges.\n\nNetanyahu, now leader of the opposition, had not publicly responded to this specific demand as of the report. The complaint comes amid continuing friction between the current government, led by Gadi Eisenkot, and Netanyahu over how foreign and security policy toward Iran should be handled, and adds to a broader political argument over how power is handed off between an outgoing and incoming government.",
+        "deep": "## Background\n\nIsraeli law places few formal limits on what an outgoing government may decide in its final days before a new one is sworn in, but parliamentary and public norms generally expect an outgoing government to avoid irreversible, high-stakes decisions that are not immediately necessary, leaving them instead to the incoming government that will bear responsibility for the consequences. The use of sensitive security powers — above all, a decision to launch a military strike on another state — is considered the highest-stakes category of such decisions, given its immediate strategic and humanitarian consequences.\n\n## The story\n\nAccording to Liberman's letter, Netanyahu ordered the security establishment to prepare for a strike on Iran a day before his government was replaced, with the alleged intent that the operation itself would begin only after the next government was sworn in — meaning the strike would occur once formal responsibility had already shifted to other hands, even though the preparatory order and underlying decision were his. Liberman frames this as \"suspicion of using the most sensitive security powers to achieve a personal political goal,\" asking the attorney general to examine the matter and calling for Netanyahu to face criminal prosecution.\n\nThis is not the first time a gap has been alleged between Netanyahu's handling of security policy and the broader public interest; the central claim here is that the timing of the order — just one day before the transfer of power — suggests an intent to leave the state and the incoming government to manage the fallout of a military operation he himself initiated, without him bearing the direct political responsibility for it any longer.\n\n## Second-order effects\n\nIf the attorney general does open an inquiry, it would add to the list of legal proceedings already touching Netanyahu, alongside his ongoing trial in Cases 1000, 2000 and 4000, and would sharpen the friction between him and law-enforcement institutions — friction also visible this month in comments from his lawyer, Amit Hadad, who attacked the conduct of the trial as \"destructive.\" Politically, the complaint from Liberman, himself a minister in the Eisenkot government, positions him as a prominent voice of criticism of Netanyahu from within the sitting government, deepening the divide between the current coalition and the Netanyahu-led opposition — even as both sides have, at least partly, tried to restore regular briefing channels between them (as seen in the recent Eisenkot-Netanyahu meetings).\n\nThere is also a public-trust dimension: if it emerges that major security decisions were shaped by political timing rather than operational considerations alone, that could damage public confidence in how security decisions are made, and strengthen calls for tighter parliamentary oversight of such decisions, particularly during the handover period between governments.\n\n## What to watch next\n\nWatch for Netanyahu's own response and that of his office; whether the attorney general opens a formal review or investigation; and how the episode affects relations between Eisenkot and Netanyahu, given both sides' stated effort to maintain a regular briefing channel on Iran, Gaza and relations with the United States."
+      },
+      "he": {
+        "headline": "ליברמן דורש מהיועמ\"שית לחקור את נתניהו בחשד שניסה לקדם תקיפה באיראן ערב החלפת הממשלה",
+        "scroll": "שר הביטחון אביגדור ליברמן פנה ליועצת המשפטית לממשלה בדרישה לחקור את ראש הממשלה לשעבר בנימין נתניהו, בטענה שהורה למערכת הביטחון להתכונן לתקיפה באיראן יום לפני שהממשלה הוחלפה - כדי שהמבצע יתחיל רק אחרי השבעת הממשלה הבאה.",
+        "coffee": "שר הביטחון אביגדור ליברמן שיגר מכתב ליועצת המשפטית לממשלה ובו דרישה לחקור את ראש הממשלה לשעבר בנימין נתניהו. לפי הפרסום הראשון, ליברמן כתב כי נתניהו הורה למערכת הביטחון להתכונן לתקיפה באיראן יום אחד לפני החלפת הממשלה, מתוך כוונה שהמבצע בפועל יתחיל רק לאחר שהממשלה החדשה תושבע. ליברמן טען שקיים \"חשש כבד לשימוש לרעה בסמכויות ראש הממשלה ערב סיום כהונתו\", ושהדבר העמיד את ביטחון ישראל בסכנה, ודרש להעמיד את נתניהו לדין פלילי.\n\nנתניהו, כיום יו\"ר האופוזיציה, לא הגיב בפומבי לדרישה הספציפית הזו נכון לפרסום. הפנייה מגיעה על רקע מתיחות מתמשכת בין הממשלה הנוכחית בראשות גדי איזנקוט לבין נתניהו סביב ניהול מדיניות החוץ והביטחון מול איראן, ומצטרפת לוויכוח הפוליטי הרחב יותר על האופן שבו מתבצעת חפיפת סמכויות בין ממשלה יוצאת לממשלה נכנסת.",
+        "deep": "## רקע\n\nהחוק בישראל לא קובע מגבלות פורמליות רבות על סמכויותיה של ממשלה בימיה האחרונים לפני שממשלה חדשה מושבעת, אך נהוג מבחינה פרלמנטרית וציבורית שממשלה יוצאת נמנעת מהחלטות גורליות ובלתי הפיכות שאינן הכרחיות באופן מיידי, ומותירה החלטות כאלה לממשלה הנכנסת שתישא באחריות להשלכותיהן. השימוש בסמכויות ביטחוניות רגישות, ובפרט ההחלטה על תקיפה צבאית יזומה במדינה זרה, נחשב לרף הגבוה ביותר של החלטות כאלה, בשל ההשלכות האסטרטגיות וההומניטריות המיידיות שלו.\n\n## הסיפור\n\nלפי הפרסום של ליברמן, נתניהו הורה למערכת הביטחון להתכונן לתקיפה באיראן יום לפני שממשלתו הוחלפה, כשהכוונה המיוחסת לו הייתה שהמבצע בפועל יתחיל רק לאחר שהממשלה הבאה תושבע - כלומר שהתקיפה תתרחש בזמן שהאחריות הפורמלית כבר עברה לידיים אחרות, אך ההכנות וההחלטה המקדימה עדיין היו שלו. ליברמן מתאר זאת כ\"חשד לשימוש בסמכויות הביטחוניות הרגישות ביותר לצורך השגת תכלית פוליטית אישית\", וקורא ליועצת המשפטית לממשלה לבחון את העניין, תוך שהוא מבקש להעמיד את נתניהו לדין פלילי.\n\nזוהי לא הפעם הראשונה שעולה טענה על פער בין ניהול מדיניות הביטחון של נתניהו לבין האינטרס הציבורי הרחב: הטענה המרכזית כאן היא שעיתוי ההוראה - יום אחד בלבד לפני חילופי השלטון - מעיד על כוונה להותיר למדינה ולממשלה הבאה התמודדות עם תוצאות מבצע צבאי שהוא עצמו יזם, בלי שהוא יישא עוד באחריות הפוליטית הישירה לו.\n\n## אפקטים מסדר שני\n\nאם היועצת המשפטית לממשלה אכן תפתח בבדיקה, הצעד יצטרף לשורת ההתמודדויות המשפטיות הנוגעות לנתניהו, לצד משפטו המתמשך בתיקים 1000, 2000 ו-4000, ויחדד את החיכוך בין נתניהו לממסד אכיפת החוק - חיכוך שבא לידי ביטוי גם בדברי עורך דינו, עמית חדד, שתקף החודש את ניהול המשפט וכינה אותו \"הרסני\". מבחינה פוליטית, הדרישה של ליברמן, שהוא עצמו שר בממשלת איזנקוט, ממצבת אותו כקול בולט בביקורת על נתניהו מתוך הממשלה הנוכחית, ומעמיקה את הפילוג בין הקואליציה הנוכחית לאופוזיציה בראשות נתניהו - זאת דווקא בתקופה שבה שני הצדדים ניסו, לפחות באופן חלקי, לחדש ערוצי תקשורת ועדכון סדירים (ראו הפגישות בין איזנקוט לנתניהו).\n\nיש לכך גם השלכה על האמון הציבורי במוסדות הביטחון: אם יתברר שהחלטות ביטחוניות גורליות מתקבלות משיקולי תזמון פוליטי ולא משיקולים מבצעיים בלבד, הדבר עשוי לפגוע באמון הציבורי בתהליך קבלת ההחלטות הביטחוניות, ולחזק קולות הקוראים לפיקוח פרלמנטרי הדוק יותר על החלטות מסוג זה, בפרט בתקופות חפיפה בין ממשלות.\n\n## מה לעקוב אחריו\n\nיש לעקוב אחר התגובה הרשמית של נתניהו ושל לשכתו לדרישה, אחר ההחלטה אם היועצת המשפטית לממשלה תפתח בבדיקה או בחקירה פורמלית, ואחר האופן שבו הפרשה תשפיע על היחסים בין איזנקוט לנתניהו - בפרט לאור הניסיון המוצהר של שני הצדדים לשמר ערוץ עדכון שוטף בנושאי איראן, עזה והיחסים עם ארה\"ב."
+      },
+      "tags": [
+        "liberman",
+        "netanyahu",
+        "iran",
+        "attorney-general"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "ליברמן קרא ליועמ\"שית לחקור את נתניהו על כוונתו לתקוף באיראן ערב החלפת הממשלה",
+          "url": "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-adf5-da91-afeb-edfff7400000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "ליברמן דורש לחקור את נתניהו: \"ניסה לצאת למלחמה באיראן ערב חילופי שלטון\"",
+          "url": "https://www.ynet.co.il/news/article/hyw6qj3z7e"
+        }
+      ]
+    },
+    {
+      "id": "eisenkot-netanyahu-briefings-resume",
+      "kind": "news",
+      "en": {
+        "headline": "Eisenkot Restores Regular Briefings for Opposition Leader Netanyahu, Covering Iran and Gaza",
+        "scroll": "PM Gadi Eisenkot said he will reinstate the practice of regular briefings for opposition leader Benjamin Netanyahu, after an initial update meeting covering Iran, Gaza and Eisenkot's meeting with Trump.",
+        "coffee": "Prime Minister Gadi Eisenkot said he intends to restore the practice of regular briefings between the prime minister and the leader of the opposition, days after holding a roughly 90-minute political-security update meeting with Benjamin Netanyahu. The two discussed Iran, the situation in the Gaza Strip, and Eisenkot's meeting with US President Donald Trump at Mar-a-Lago. The meeting was held in the presence of the prime minister's military secretary. In a statement posted on X, Eisenkot wrote: \"I believe this is the right thing to do in a democratic state with effective oversight and checks and balances.\"\n\nThe invitation for the first meeting reportedly followed Eisenkot telling reporters in Florida that he intended to clarify with Netanyahu the details of an arrangement Trump had mentioned regarding a halt to US security assistance to Israel. The move signals Eisenkot's attempt to present his government as restoring institutional norms of briefing the opposition on sensitive security and diplomatic matters — a norm that various figures say had eroded in recent years.",
+        "deep": "## Background\n\nIsrael has no formal legal requirement for a sitting prime minister to brief the opposition leader on security and diplomatic matters, but such a practice existed in the past as part of an unwritten tradition meant to preserve policy continuity and keep the opposition aware of developments that could affect national security, even without giving it any direct role in decision-making. That practice eroded in recent years amid rising political tension between coalition and opposition, and reviving it is seen as carrying both symbolic and practical weight.\n\n## The story\n\nThe meeting between Eisenkot and Netanyahu, which lasted about 90 minutes and was held in the presence of the prime minister's military secretary, covered three main topics: Iran, the situation in Gaza, and Eisenkot's meeting with President Trump at Mar-a-Lago. The invitation followed Eisenkot telling reporters in Florida that he intended to clarify with Netanyahu details Trump had raised about US security assistance to Israel — a hint that the topic carries direct budgetary and security stakes.\n\nFollowing the meeting, Eisenkot said he intends to make the briefings a regular practice, explicitly framing this as a matter of principle: preserving \"effective oversight and a system of checks and balances\" in a democratic state. The statement comes alongside other steps by Eisenkot that present him as restoring institutional norms, including convening a special discussion led by the National Security Council — a body that normally handles external threats, not domestic issues — on incitement and violence against Arab citizens.\n\n## Second-order effects\n\nRestoring the briefing practice affects the political balance on several levels. First, it gives Netanyahu formal access to current security and diplomatic information, which could reinforce his standing as a relevant strategic voice even from outside government. Second, it lets Eisenkot present himself as a leader who stabilizes democratic norms, which may help him against criticism, internal and external, of how he runs the government. Third, the move stands in notable contrast to the demand from his own cabinet colleague, Defense Minister Liberman, to investigate Netanyahu — meaning the Eisenkot coalition itself contains different, at times contradictory, stances toward Netanyahu: diplomatic-security cooperation from the prime minister, alongside a call for criminal investigation from the defense minister.\n\nFinally, this has implications for Israel's international image: restoring a practice of briefing the opposition on security matters may be read abroad as a sign of institutional stability at a time when Israel is going through a transfer of power, alongside external threats (Iran) and internal processes (Gaza, incitement).\n\n## What to watch next\n\nWatch whether the briefing practice does become regular and frequent, exactly what Eisenkot shares with Netanyahu from the Trump arrangement on security assistance, and whether the gap between Eisenkot's conciliatory approach and Liberman's more confrontational one toward Netanyahu creates friction inside the coalition itself."
+      },
+      "he": {
+        "headline": "איזנקוט מחדש את נוהג העדכונים הסדירים ליו\"ר האופוזיציה נתניהו, בין איראן לעזה",
+        "scroll": "ראש הממשלה גדי איזנקוט הודיע כי יחזיר את נוהג העדכונים הקבועים ליו\"ר האופוזיציה בנימין נתניהו, אחרי פגישת עדכון ראשונה שעסקה באיראן, בעזה ובפגישתו של איזנקוט עם טראמפ.",
+        "coffee": "ראש הממשלה גדי איזנקוט הודיע כי בכוונתו להחזיר את נוהג העדכונים הקבועים בין ראש הממשלה ליו\"ר האופוזיציה, ימים ספורים אחרי שקיים עם בנימין נתניהו פגישת עדכון מדינית-ביטחונית שנמשכה כשעה וחצי. השניים שוחחו על איראן, על המצב ברצועת עזה ועל פגישתו של איזנקוט עם נשיא ארה\"ב דונלד טראמפ במאר-א-לאגו. הפגישה התקיימה בנוכחות המזכיר הצבאי של ראש הממשלה. בהודעה שפרסם ברשת X כתב איזנקוט: \"אני מאמין שכך ראוי לעשות במדינה דמוקרטית, בה יש פיקוח אפקטיבי ומערכת איזונים ובלמים\".\n\nההזמנה לפגישה הראשונה הגיעה, לפי הדיווחים, לאחר שאיזנקוט הבהיר בתדרוך לכתבים כי בכוונתו לברר עם נתניהו את פרטי הסיכום שעליו דיבר טראמפ בנוגע להפסקת הסיוע הביטחוני האמריקני לישראל. הצעד מסמן ניסיון של איזנקוט להציג את ממשלתו כמחזירה נורמות ממלכתיות של שיתוף האופוזיציה במידע ביטחוני-מדיני רגיש, נורמה שלטענת גורמים שונים נשחקה בשנים האחרונות.",
+        "deep": "## רקע\n\nבישראל אין חובה חוקית פורמלית על ראש ממשלה מכהן לעדכן את יו\"ר האופוזיציה בעניינים ביטחוניים ומדיניים, אך נוהג כזה התקיים בעבר כחלק ממסורת לא כתובה של שמירה על רצף מדיני ומודעות של האופוזיציה למצבים העלולים להשפיע על ביטחון המדינה, גם אם אין לה השפעה ישירה על קבלת ההחלטות. נוהג זה נשחק בשנים האחרונות על רקע המתיחות הפוליטית הגוברת בין קואליציה לאופוזיציה, ושחזורו נתפס כמהלך בעל ערך סמלי ומעשי כאחד.\n\n## הסיפור\n\nהפגישה בין איזנקוט לנתניהו, שנמשכה כשעה וחצי ונערכה בנוכחות המזכיר הצבאי של ראש הממשלה, עסקה בשלושה נושאים מרכזיים: איראן, המצב ברצועת עזה, ופגישתו של איזנקוט עם הנשיא טראמפ במאר-א-לאגו. ההזמנה לפגישה הגיעה לאחר שאיזנקוט, בתדרוך לכתבים בפלורידה, אמר כי בכוונתו לברר עם נתניהו פרטים שעליהם דיבר טראמפ בנוגע לסיוע הביטחוני האמריקני לישראל - רמז לכך שהנושא הוא רגיש ובעל השלכות תקציביות וביטחוניות ישירות.\n\nבעקבות הפגישה, איזנקוט הודיע שבכוונתו להפוך את העדכונים לנוהג קבוע, וציין במפורש שמדובר בעמדה ערכית: שמירה על \"פיקוח אפקטיבי ומערכת איזונים ובלמים\" במדינה דמוקרטית. ההצהרה הזו מגיעה בסמוך לפעולות נוספות של איזנקוט שמציגות אותו כמבקש להחזיר נורמות ממלכתיות, ובהן כינוס דיון מיוחד בהובלת המועצה לביטחון לאומי (המל\"ל) בנושא הסתה ואלימות נגד אזרחים ערבים - גוף שבדרך כלל עוסק באיומי חוץ, לא בסוגיות פנים.\n\n## אפקטים מסדר שני\n\nהחזרת נוהג העדכונים משפיעה על מאזן הכוחות הפוליטי בכמה מישורים. ראשית, היא מעניקה לנתניהו גישה פורמלית למידע ביטחוני-מדיני עדכני, מה שעשוי לחזק את מעמדו כגורם רלוונטי בשיח האסטרטגי גם מחוץ לממשלה. שנית, היא מאפשרת לאיזנקוט להציג את עצמו כמנהיג שמייצב נורמות דמוקרטיות, מה שעשוי לשרת אותו מול ביקורת פנימית וחיצונית על אופן ניהול הממשלה. שלישית, הצעד עומד בניגוד בולט לדרישת ליברמן, חברו לממשלה, לחקור את נתניהו - כלומר בתוך קואליציית איזנקוט עצמה קיימים יחסים שונים, ולעיתים סותרים, כלפי נתניהו: שיתוף פעולה מדיני-ביטחוני מצד ראש הממשלה, וקריאה לחקירה פלילית מצד שר הביטחון.\n\nלבסוף, יש לכך השפעה גם על תדמיתה הבינלאומית של ישראל: שחזור נוהג של שיתוף אופוזיציה במידע ביטחוני עשוי להיתפס בחו\"ל כסימן ליציבות מוסדית בתקופה שבה ישראל עוברת תהליך חילופי שלטון, לצד איומים חיצוניים (איראן) ותהליכים פנימיים (עזה, הסתה).\n\n## מה לעקוב אחריו\n\nיש לעקוב אחרי השאלה האם נוהג העדכונים אכן יהפוך לקבוע ותדיר, מה בדיוק יימסר לנתניהו מתוך הסיכום עם טראמפ בנוגע לסיוע הביטחוני, והאם הפער בין הגישה המתפייסת של איזנקוט לגישה התובענית יותר של ליברמן כלפי נתניהו ייצור מתח בתוך הקואליציה עצמה."
+      },
+      "tags": [
+        "eisenkot",
+        "netanyahu",
+        "opposition",
+        "coalition"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איזנקוט: אחזיר את נוהג העדכונים הקבועים ליו\"ר האופוזיציה",
+          "url": "https://www.walla.co.il/news/politics/383967778"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "איראן, עזה וטראמפ: פגישת העדכון של איזנקוט ונתניהו",
+          "url": "https://www.walla.co.il/news/politics/383967763"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בעקבות דבריו לוואלה: איזנקוט הזמין את נתניהו לעדכון על פגישתו עם טראמפ",
+          "url": "https://www.walla.co.il/news/politics/383967677"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "הגוף שאיזנקוט מערב במאבק בהסתה: \"ביד אחת לכבות שריפה, ובשנייה לתדלק? לא הולך ביחד\"",
+          "url": "https://www.ynet.co.il/news/article/r1kv8x2zxe"
+        }
+      ]
+    },
+    {
+      "id": "mask-ban-and-protest-policing",
+      "kind": "news",
+      "en": {
+        "headline": "Police to Detain Masked Protesters Ahead of Right-Wing Rally, as MK Yonatan Shilo Reports Threats and an Assault",
+        "scroll": "Ahead of a large right-wing protest, Israeli police plan to detain violent masked demonstrators under a law aimed at burglars, as MK Yonatan Shilo reports being threatened and physically assaulted over his coalition votes.",
+        "coffee": "Ahead of a large right-wing protest planned for the Begin-Kaplan junction in Tel Aviv, police deployed roughly 2,000 officers, including about 300 in plainclothes, to prevent unrest. Police intend to detain masked protesters who turn violent using a section of the penal code normally applied to burglary, which allows for imprisonment of anyone caught with their face covered while intending to commit an offense. Separately, Knesset Member Yonatan Shilo reported a wave of threats and harassment against him in recent days, including a physical assault in which a right-wing activist shouted \"you have no shame, going around with Arabs,\" spat on his car, and tried to kick it and force its door open. A complaint was filed and a suspect was arrested.\n\nThe tension around the protests comes amid a broader dispute over police-government relations: Public Security Minister Yair Golan has said he intends to remove the police spokesperson, who responded that \"I'm here to stay,\" while legal officials clarified any such removal must follow proper procedure. Prime Minister Gadi Eisenkot, for his part, convened a National Security Council discussion on incitement and violence against Arab citizens.",
+        "deep": "## Background\n\nThe right to protest is anchored in Israel as part of freedom of expression, but the use of face coverings at protests — whether for protection from identification or as a tool for concealing intent to commit violence — has long generated legal and public debate. A section of the penal code normally applied to burglary offenses allows, under certain conditions, for imprisonment of anyone caught wearing a face covering while intending to commit an offense — a use the police are now considering applying in the protest context, though it was not the section's original purpose.\n\n## The story\n\nAhead of the Begin-Kaplan junction protest, police built an unusually large deployment: about 2,000 officers, including roughly 300 undercover, positioned to hold high ground along the Ayalon highway to prevent stone-throwing, secure the command post that senior command was required to attend, and attempt to detain masked protesters for identification — though reports noted practical difficulties in doing so. Blocking the Ayalon itself is not treated by police as a red line, and there is a reasonable chance it will happen anyway.\n\nSeparately, MK Yonatan Shilo, who has faced threats since the current government was sworn in, reported an escalation: a physical assault in which a right-wing activist cursed him and accused him of \"going around with Arabs,\" spat on his car, and tried to kick it and force the door open. Shilo himself said he is \"not afraid for my life\" but has \"been marked as a target,\" adding that those responsible \"are taking this very lightly.\" A suspect was arrested over the incident, while another man arrested separately on suspicion of threatening Shilo had his detention extended.\n\n## Second-order effects\n\nApplying a law written for burglary offenses to masked protesters could draw legal criticism over the scope of its use, and may generate litigation if it is actually applied. Politically, the heavy police deployment and the wave of threats against MK Shilo illustrate how protests on both sides of the political divide have become an arena where physical violence and threats are directed at elected officials, not only at fellow demonstrators — a trend that could discourage lawmakers from taking public positions.\n\nAt the same time, the friction between Public Security Minister Golan and the police spokesperson, alongside the National Security Council discussion Eisenkot convened on incitement against Arab citizens, shows the government trying to address political violence on two fronts — oversight of the police itself, and tackling incitement in the wider public — though the success of both efforts depends on cooperation between actors who are currently in tension with each other.\n\n## What to watch next\n\nWatch how the protest itself unfolds — whether the Ayalon is blocked and whether the burglary-statute is actually used to detain masked protesters; the investigations into the suspects in the assault and threats against MK Shilo; and how the dispute over the police spokesperson and the outcome of the National Security Council's discussion on incitement are resolved."
+      },
+      "he": {
+        "headline": "המשטרה תבקש לעכב מפגינים רעולי פנים לקראת מחאת הימין, על רקע גל איומים נגד ח\"כ יונתן שלו",
+        "scroll": "לקראת הפגנת ימין גדולה בצומת בגין-קפלן, המשטרה מתכננת לעכב רעולי פנים אלימים על בסיס סעיף בחוק העונשין, בעוד שח\"כ יונתן שלו מדווח על איומים ותקיפה פיזית נגדו.",
+        "coffee": "לקראת הפגנת ימין גדולה שתוכננה לצומת בגין-קפלן בתל אביב, המשטרה נערכה עם כ-2,000 שוטרים, מתוכם כ-300 סמויים, כדי למנוע מהומות. בכוונת המשטרה לעכב מפגינים רעולי פנים שינהגו באלימות על בסיס סעיף בחוק העונשין שמתייחס בדרך כלל לפריצות ומאפשר הטלת מאסר על מי שנתפס בכיסוי פנים כשבכוונתו לבצע עבירה. במקביל, חבר הכנסת יונתן שלו דיווח על גל איומים והתנכלויות כלפיו בימים האחרונים, כולל תקיפה פיזית שבה תקף אותו פעיל ימין שצעק לעברו \"אין לך בושה, הולך עם ערבים\", ירק על רכבו וניסה לבעוט בו ולפתוח את דלתו בכוח. בעקבות התקיפה הוגשה תלונה למשטרה, וחשוד נעצר.\n\nהמתיחות סביב המחאות מתרחשת על רקע ויכוח רחב יותר על יחסי המשטרה והממשלה: השר לביטחון הפנים יאיר גולן הביע כוונה להדיח את דובר המשטרה, שהשיב כי \"אני פה להישאר\", וגורמים משפטיים הבהירו שהדחתו צריכה להיות בהתאם לדין. ראש הממשלה גדי איזנקוט, מצדו, כינס דיון בהובלת המל\"ל בנושא ההסתה והאלימות נגד אזרחים ערבים.",
+        "deep": "## רקע\n\nזכות ההפגנה מעוגנת בישראל כחלק מחופש הביטוי, אך השימוש בכיסויי פנים בהפגנות - בין אם למטרות הגנה מפני זיהוי ובין אם ככלי להסתרת כוונה לבצע אלימות - מעורר לאורך השנים ויכוח משפטי וציבורי. סעיף בחוק העונשין המתייחס בדרך כלל לעבירות פריצה מאפשר, בתנאים מסוימים, הטלת עונש מאסר על מי שנתפס עם כיסוי פנים כשבכוונתו לבצע עבירה - שימוש שאינו ייעודו המקורי של הסעיף, אך שהמשטרה שוקלת להפעיל כעת בהקשר ההפגנות.\n\n## הסיפור\n\nלקראת ההפגנה בצומת בגין-קפלן, המשטרה גיבשה היערכות חסרת תקדים: כ-2,000 שוטרים, מתוכם כ-300 סמויים, פריסה שמטרתה לתפוס עמדות גובה בצידי איילון כדי למנוע יידוי אבנים, אבטחת החפ\"ק שאליו נדרשה צמרת הפיקוד להגיע, וניסיון לעכב רעולי פנים לצורך זיהוי - אם כי בדיווחים צוין שיש בכך קשיים מעשיים. חסימת איילון עצמה אינה מוגדרת קו אדום מצד המשטרה, ויש אפשרות סבירה שתתרחש בכל זאת.\n\nבמקביל, חבר הכנסת יונתן שלו, שסופג איומים מאז הושבעה הממשלה הנוכחית, דיווח על החמרה: תקיפה פיזית שבה פעיל ימין קילל אותו והאשים אותו ב\"הליכה עם ערבים\", ירק על רכבו, וניסה לבעוט בו ולפתוח את דלתו בכוח. שלו עצמו אמר שהוא \"לא חושש לחייו\" אך \"כן סומן כמטרה\", והוסיף שהתוקפים \"לוקחים את זה ממש באיזי\". בעקבות האירוע נעצר חשוד, ובמקביל הוארך מעצרו של אדם נוסף שנעצר בחשד שאיים על שלו בנפרד.\n\n## אפקטים מסדר שני\n\nהשימוש בסעיף חוק שמיועד במקור לעבירות פריצה כדי להתמודד עם מפגינים רעולי פנים עשוי לעורר ביקורת משפטית על היקף הפעלתו, ולהוביל להתדיינות משפטית אם ייעשה בו שימוש בפועל. מבחינה פוליטית, ההיערכות הכבדה של המשטרה וגל האיומים נגד ח\"כ שלו ממחישים כיצד המחאות נגד הממשלה והמחאות מהימין הפכו לזירה שבה אלימות פיזית ואיומים מופנים כלפי נבחרי ציבור, לא רק כלפי קהל המפגינים עצמו - תופעה שעלולה להרתיע חברי כנסת מהבעת עמדות פומביות.\n\nבמקביל, המתיחות בין השר לביטחון הפנים גולן לבין דובר המשטרה, לצד הדיון שכינס איזנקוט במל\"ל בנושא הסתה נגד אזרחים ערבים, ממחישים שהממשלה מנסה לטפל בבעיית האלימות הפוליטית בשני מישורים - פיקוח על המשטרה עצמה, וטיפול בהסתה בציבור הרחב - אך הצלחתם של שני המהלכים תלויה בשיתוף פעולה בין גורמים שנמצאים כרגע במתיחות זה עם זה.\n\n## מה לעקוב אחריו\n\nיש לעקוב אחרי מהלך ההפגנה בפועל - האם תתרחש חסימת איילון, והאם ייעשה שימוש בסעיף החוק כדי לעכב רעולי פנים; אחרי החקירות נגד החשודים בתקיפת ואיום על ח\"כ שלו; ואחרי האופן שבו תוכרע המחלוקת סביב דובר המשטרה ותוצאות דיון המל\"ל על הסתה."
+      },
+      "tags": [
+        "protests",
+        "police",
+        "incitement",
+        "legislation"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "המשטרה מתכוונת לעכב רעולי פנים שינהגו באלימות בהפגנות על בסיס \"כוונה לבצע פשע\"",
+          "url": "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-ad32-dcd0-adbf-bd37d8c00000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "\"יתרון גובה\" באיילון, עיכוב רעולי פנים - וחשש שהחפ\"ק יותקף: כך תנסה המשטרה למנוע מהומות",
+          "url": "https://www.ynet.co.il/news/article/bkzlav2bql"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נתלים על טנדר וצועקים \"אללה אכבר, יא שרמוטות שמאלנים\" | תיעוד חריג מרחובות ת\"א",
+          "url": "https://www.ynet.co.il/news/article/hyfhpshbxe"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ח\"כ יונתן שלו שובר שתיקה בשיחה עם וואלה: \"שורפי אסמים. סומנתי כמטרה\"",
+          "url": "https://www.walla.co.il/news/politics/383967789"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "פעיל ימין תקף פיזית את ח\"כ יונתן שלו: \"אין לך בושה, הולך עם ערבים\"",
+          "url": "https://www.walla.co.il/news/politics/383967776"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נעצר חשוד בתקיפת ח\"כ יונתן שלו: \"ירק על הרכב ואמר 'אין לך בושה, הולך עם ערבים'\"",
+          "url": "https://www.ynet.co.il/news/article/b1vni1hzmx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "questions": [
+    {
+      "id": "q-ukraine-ceasefire",
+      "section": "geopolitics",
+      "story_id": "ukraine-ceasefire-ends",
+      "answer_index": 0,
+      "en": {
+        "question": "What did the US military report about the two-day Christmas ceasefire in Ukraine, before Russia struck Kyiv again?",
+        "options": [
+          "It said no major long-range attacks were recorded during the pause",
+          "It said Ukraine's air defenses had been overwhelmed during the truce",
+          "It said Russia had already resumed full-scale strikes before the ceasefire began",
+          "It said the ceasefire had been extended by another week"
+        ],
+        "explanation": "The US military said it recorded no major long-range attacks during the pause, suggesting the truce mostly held only because neither side tested it."
+      },
+      "he": {
+        "question": "מה דיווח הצבא האמריקני על שביתת הנשק בת יומיים לחג המולד באוקראינה, לפני שרוסיה שבה ותקפה את קייב?",
+        "options": [
+          "הוא מסר שלא נרשמו תקיפות טווח ארוך משמעותיות במהלך ההפוגה",
+          "הוא מסר שההגנה האווירית של אוקראינה קרסה במהלך ההפוגה",
+          "הוא מסר שרוסיה כבר חידשה תקיפות נרחבות עוד לפני תחילת ההפוגה",
+          "הוא מסר ששביתת הנשק הוארכה בשבוע נוסף"
+        ],
+        "explanation": "הצבא האמריקני מסר שלא תיעד תקיפות טווח ארוך משמעותיות בזמן ההפוגה, מה שמרמז שההפוגה החזיקה בעיקר כי אף צד לא ניסה אותה."
+      }
+    },
+    {
+      "id": "q-amazon-ai-agents",
+      "section": "business",
+      "story_id": "amazon-ai-shopping-agents",
+      "answer_index": 2,
+      "en": {
+        "question": "Why does Amazon's push into AI shopping agents put its own advertising business at risk?",
+        "options": [
+          "AI shopping agents can only purchase products that carry no advertising at all",
+          "Amazon must pay a licensing fee to every AI company for each sale an agent makes",
+          "An AI agent chooses products by matching the criteria it was given, rather than being swayed by paid placement the way a human browser is",
+          "AI agents are legally barred from ever displaying sponsored listings"
+        ],
+        "explanation": "A human scrolling past sponsored listings can be swayed by placement, but an AI agent just picks whatever best matches its instructions, which could mean far fewer paid placements get seen or clicked."
+      },
+      "he": {
+        "question": "למה הכניסה של אמזון לסוכני קניות מבוססי בינה מלאכותית מסכנת את עסק הפרסום שלה עצמה?",
+        "options": [
+          "סוכני קניות מבוססי AI יכולים לרכוש רק מוצרים שאין להם שום פרסום מצורף",
+          "אמזון חייבת לשלם דמי רישיון לכל חברת AI עבור כל מכירה שסוכן מבצע",
+          "סוכן AI בוחר מוצרים לפי התאמה לקריטריונים שקיבל, ולא מושפע ממיקום ממומן כמו שגולש אנושי מושפע",
+          "סוכני AI אסורים מבחינה חוקית מלהציג אי פעם רשומות ממומנות"
+        ],
+        "explanation": "קונה אנושי שגולל על פני רשומות ממומנות עשוי להיות מושפע מהמיקום שלהן, אבל סוכן AI פשוט בוחר את מה שהכי מתאים להוראות שקיבל, מה שעלול לצמצם משמעותית את מספר המיקומים הממומנים שבכלל נצפים או נלחצים."
+      }
+    },
+    {
+      "id": "q-nixos-backdoor",
+      "section": "tech",
+      "story_id": "nixos-backdoor",
+      "answer_index": 2,
+      "en": {
+        "question": "What made the backdoor discovered on a NixOS laptop especially hard to notice?",
+        "options": [
+          "It required the user to manually install it from an email attachment",
+          "It only ran when the laptop's battery was below 10 percent",
+          "It disguised itself as a legitimate Nix system update service",
+          "It was embedded directly into the Linux kernel's own source code"
+        ],
+        "explanation": "The malware mimicked a normal part of the system's own update tooling, so it didn't trigger the suspicion an oddly named process would."
+      },
+      "he": {
+        "question": "מה הפך את הדלת האחורית שהתגלתה במחשב הנייד עם NixOS לקשה במיוחד לזיהוי?",
+        "options": [
+          "היא דרשה מהמשתמש להתקין אותה ידנית מצירוף בדוא\"ל",
+          "היא רצה רק כשהסוללה של המחשב הייתה מתחת ל-10 אחוזים",
+          "היא התחזתה לשירות עדכון חוקי של מערכת Nix",
+          "היא הוטמעה ישירות בתוך קוד המקור של ליבת לינוקס עצמה"
+        ],
+        "explanation": "התוכנה הזדונית חיקתה חלק רגיל מכלי העדכון של המערכת עצמה, כך שהיא לא עוררה את החשד שתהליך עם שם מוזר היה מעורר."
+      }
+    }
+  ]
+}
