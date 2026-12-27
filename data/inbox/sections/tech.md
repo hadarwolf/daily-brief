@@ -32,39 +32,45 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים",
+     "published": "2026-12-27T08:24:44+00:00",
+     "summary": "אחד הטיפים של דואולינגו למי שרוצים לשמור על הסטריק – רצף ימי הלמידה שלהם באפליקציה – הוא לכוון שעון מעורר ל-23:50, למקרה שהצלחתם איכשהו להתעלם ממבול ההתראות של הינשוף הירוק לאורך היום. אבל בזמן שהחברה לא משחררת מכם לשנייה, מתברר שהעובדים שלה דווקא מקבלים הפסקה של שבועיים – ועכשיו המנכ\"ל שלה מסביר למה. מי ישלח […] The post זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל",
+     "published": "2026-12-27T07:28:22+00:00",
+     "summary": "לצד הכומתות האדומות, הסגולות, הירוקות והשחורות שכולנו מכירים מהשירות הצבאי, בקרוב נראה על הכתפיים והראשים של החיילים כומתה שנראית כאילו הורדה ישירות משרת של מיינקראפט. מדובר בכומתה החדשה, בעיצוב טורקיז בהיר מפוקסל, שתשמש את המשרתים בזרוע הרובוטיקה הנבנית בימים אלו על ידי צה\"ל. למרבה המזל הם פשוט יקבלו אותה עם הגיוס ולא יידרשו לשלם 5 […] The post נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל"
+    },
+    {
+     "ref": "geektime#2",
      "title": "פיתוח ומוצר מסרבים להיות אויבים: 3 המלצות גיקיות לשבוע הקרוב",
      "published": "2026-12-26T18:46:21+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Legal & Governance 2027 מתי? 30 בדצמבר (09:00-12:00) איפה? מתחם […] The post פיתוח ומוצר מסרבים להיות אויבים: 3 המל"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#3",
      "title": "הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות?",
      "published": "2026-12-26T14:47:28+00:00",
      "summary": "אני חובב גדול של \"המשרד\", ויש מי שיאמרו – גדול מדי. אין משפט חוכמה אחד שאפשר לקחת ממייקל סקוט (סטיב קארל בתפקידו האלמותי) – יש כנראה איפשהו באזור ה-300. אחד מהם הוא ש\"עסקים אמיתיים נעשים על נייר\". יותר מ-20 שנה אחרי שהסדרה עלתה לאוויר, ועל רקע הזינוק ביכולות ה-AI, נראה שהוא צדק – ויש מניה […] The post הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות? appeared first on גיקטי"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#4",
      "title": "למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי?",
      "published": "2026-12-26T08:42:37+00:00",
      "summary": "ב-2022 עשיתי את אחת הרכישות הגדולות והמשמעותיות הראשונות בחיי, וקניתי רכב ראשון (ויחיד) מהניילונים. אבל זו לא היתה סתם קנייה של רכב. זה היה הרגע שבו החלטתי שהגיע הזמן לעשות את המעבר הגדול עוד יותר, ולעבור לרכב חשמלי. יותר מ-60 אלף קילומטרים אחרי, ולמרות שעברו כבר לא מעט שנים, יש לי לא מעט להגיד על […] The post למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי? appeared first on"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#5",
      "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
      "published": "2026-12-25T14:17:16+00:00",
      "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#6",
      "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
      "published": "2026-12-25T09:35:59+00:00",
      "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע"
-    },
-    {
-     "ref": "geektime#5",
-     "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
-     "published": "2026-12-25T06:55:21+00:00",
-     "summary": "רק לפני קצת יותר משבוע הרשות להגנת הפרטיות בישראל הזהירה מפני השימוש במשקפיים חכמים, ונראה שבינתיים מדינה ראשונה בעולם כבר החליטה כי דווקא הקילר-פיצ'ר שלהם הוא בדיוק הסיבה שהיא אוסרת מעתה את המכירה, והרבה מעבר לכך. האם זוהי תחילתה של מגמה? היתרון הגדול הוביל לחסימה בעקבות תביעה שהגישו 3 ארגוני צרכנים וזכויות דיגיטליות, בית המשפט […] The post מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\" appea"
     }
    ]
   },
@@ -74,57 +80,69 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-     "published": "2026-12-26T17:35:31+00:00",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 153 # Comments: 75"
+     "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+     "published": "2026-12-26T21:18:28+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 161 # Comments: 37"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "published": "2026-12-26T16:19:19+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 827 # Comments: 350"
+     "title": "UK Pirate Radio – Archive of British pirate radio stations",
+     "published": "2026-12-26T20:44:20+00:00",
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 179 # Comments: 51"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "published": "2026-12-26T20:01:22+00:00",
+     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 240 # Comments: 13"
+    },
+    {
+     "ref": "hn_frontpage#3",
+     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+     "published": "2026-12-26T17:35:31+00:00",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 188 # Comments: 83"
+    },
+    {
+     "ref": "hn_frontpage#4",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "published": "2026-12-26T16:19:19+00:00",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 987 # Comments: 393"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Tell HN: Everyone is building something and no one is using anything",
      "published": "2026-12-26T15:10:46+00:00",
      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try beca"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#6",
      "title": "The bitter lesson of biology: Compute doesn’t always win",
      "published": "2026-12-26T14:51:39+00:00",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 301 # Comments: 335"
-    },
-    {
-     "ref": "hn_frontpage#4",
-     "title": "Simpler, Faster, Alternative to Nix",
-     "published": "2026-12-26T13:08:10+00:00",
-     "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 336 # Comments: 173"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-     "published": "2026-12-26T06:07:48+00:00",
-     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 185 # Comments: 47"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-     "published": "2026-12-26T00:31:37+00:00",
-     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 271 # Comments: 63"
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 369 # Comments: 388"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Roughly Here: Finds where you are from network delay alone",
-     "published": "2026-12-25T20:55:43+00:00",
-     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 239 # Comments: 102"
+     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+     "published": "2026-12-26T06:07:48+00:00",
+     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 220 # Comments: 59"
     },
     {
      "ref": "hn_frontpage#8",
+     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+     "published": "2026-12-26T00:31:37+00:00",
+     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 313 # Comments: 75"
+    },
+    {
+     "ref": "hn_frontpage#9",
+     "title": "Roughly Here: Finds where you are from network delay alone",
+     "published": "2026-12-25T20:55:43+00:00",
+     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 286 # Comments: 125"
+    },
+    {
+     "ref": "hn_frontpage#10",
      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
      "published": "2026-12-25T19:02:26+00:00",
-     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 150 # Comments: 25"
+     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 183 # Comments: 39"
     }
    ]
   },

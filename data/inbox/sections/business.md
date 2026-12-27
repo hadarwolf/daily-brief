@@ -18,51 +18,51 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-     "published": "2026-12-26T23:56:56+00:00",
-     "summary": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month."
+     "title": "Botswana Minister on De Beers and Diamond Outlook",
+     "published": "2026-12-27T05:00:32+00:00",
+     "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same, but believes the industry still has a vital role to play in the country's economic future. Speaking"
     },
     {
      "ref": "bloomberg_markets#1",
+     "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+     "published": "2026-12-27T04:15:02+00:00",
+     "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday."
+    },
+    {
+     "ref": "bloomberg_markets#2",
      "title": "Christmas Saturday Special",
      "published": "2026-12-26T17:51:31+00:00",
      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman, Swarovski CEO Alexis Nasard, People Inc. Chief Business Editor and Investopedia Editor-in-Chief Caleb Silve"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
      "published": "2026-12-26T15:56:42+00:00",
      "summary": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
      "published": "2026-12-26T14:43:11+00:00",
      "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts David Gura and Christina Ruffini, they also examine the WNBA’s growth, the New York Knicks’ title de"
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
      "published": "2026-12-26T13:49:43+00:00",
      "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
      "published": "2026-12-26T12:50:24+00:00",
      "summary": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
      "published": "2026-12-26T08:46:02+00:00",
      "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels."
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-     "published": "2026-12-26T04:13:19+00:00",
-     "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”"
     }
    ]
   },
@@ -72,45 +72,57 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+     "published": "2026-12-27T07:49:28+00:00",
+     "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv"
+    },
+    {
+     "ref": "ft_home#1",
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "published": "2026-12-27T05:00:20+00:00",
+     "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound"
+    },
+    {
+     "ref": "ft_home#2",
+     "title": "Can a bit more discipline liberate me in 2027?",
+     "published": "2026-12-27T05:00:20+00:00",
+     "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+     "published": "2026-12-27T05:00:20+00:00",
+     "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "Inside Ukraine’s $12bn scam call centre industry",
+     "published": "2026-12-27T05:00:11+00:00",
+     "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld"
+    },
+    {
+     "ref": "ft_home#5",
+     "title": "Gazans repay loans for destroyed homes",
+     "published": "2026-12-27T05:00:11+00:00",
+     "summary": "Palestinian banks are deducting payments for assets that often no longer exist"
+    },
+    {
+     "ref": "ft_home#6",
+     "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+     "published": "2026-12-27T05:00:11+00:00",
+     "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss"
+    },
+    {
+     "ref": "ft_home#7",
      "title": "Japan’s infrastructure ‘time bombs’",
      "published": "2026-12-27T02:00:10+00:00",
      "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks"
     },
     {
-     "ref": "ft_home#1",
+     "ref": "ft_home#8",
      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
      "published": "2026-12-27T02:00:10+00:00",
      "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief"
-    },
-    {
-     "ref": "ft_home#2",
-     "title": "Global real house prices suffer longest losing streak since 2008",
-     "published": "2026-12-26T14:00:09+00:00",
-     "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies"
-    },
-    {
-     "ref": "ft_home#3",
-     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-     "published": "2026-12-26T13:23:33+00:00",
-     "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
-    },
-    {
-     "ref": "ft_home#4",
-     "title": "Stop checking your phone and embrace Twixtmas",
-     "published": "2026-12-26T05:00:20+00:00",
-     "summary": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible"
-    },
-    {
-     "ref": "ft_home#5",
-     "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-     "published": "2026-12-26T05:00:20+00:00",
-     "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters"
-    },
-    {
-     "ref": "ft_home#6",
-     "title": "Amazon falls further behind Starlink in satellite internet race",
-     "published": "2026-12-26T05:00:10+00:00",
-     "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin"
     }
    ]
   },
@@ -120,152 +132,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "סין מגבילה ייצור פאנלים סולאריים וסוללות: \"התחרות פרועה ולא רציונלית\"",
+     "published": "2026-12-27T08:17:08+00:00",
+     "summary": "סין אחראית על ייצור כ-80% מהפאנלים הסולאריים וסוללות הליתיום־יון בעולם ■ אנרגיה סולארית היא המקור היחיד הגדול ביותר לכושר ייצור חשמל במדינה"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "זה נראה כמו סתם שבוע מסחר אבל יש לו מאפיינים מיוחדים. חבל לא לנצל אותם",
+     "published": "2026-12-27T05:15:42+00:00",
+     "summary": "ענתבי פותח בקרב מול עובדי בנק הפועלים, המקומות שבהם ניתן לקצץ בתקציב הביטחון, משרד האוצר ריכך את ההצעה לביטול הטבות המס על קרנות ההשתלמות — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
+    },
+    {
+     "ref": "themarker#2",
+     "title": "ממלא מקום מנהל רמ\"י יהודה אליהו יפרוש מהתפקיד ולא יתמודד על מינוי קבע",
+     "published": "2026-12-27T04:22:57+00:00",
+     "summary": "יהודה אליהו הודיע ביום חמישי על כוונתו לעזוב בקרוב את התפקיד — מהלך צפוי לאור תוצאות הבחירות, שכן הוא מונה בלחץ שר האוצר לשעבר בצלאל סמוטריץ' ■ מנכ\"ל משרד השיכון, יהודה מורגנשטרן, הוא מועמד בולט לקבלת התפקיד, אך יידרש לעבור ועדת איתור"
+    },
+    {
+     "ref": "themarker#3",
+     "title": "משרד האוצר ריכך את הצעתו לביטול הטבות המס על קרנות ההשתלמות — ופגע בסיכוי שלה לעבור",
+     "published": "2026-12-27T04:13:35+00:00",
+     "summary": "באוצר מציעים כעת למסות רק את הרווחים שיצטברו בקרנות השתלמות מהשנה השישית מתחילת ההפקדות בהן, מה שיכניס למדינה 1.7 מיליארד שקל בשנה במקום 10.7 מיליארד ■ הפשרה מחלישה את כוח המיקוח של משרד האוצר במו\"מ מול ההסתדרות עוד לפני שהתחיל"
+    },
+    {
+     "ref": "themarker#4",
+     "title": "תל אביב וכל השאר: הדשדוש בשוק המשרדים מחייב את כולם להתארגן מחדש",
+     "published": "2026-12-27T04:12:55+00:00",
+     "summary": "אחרי יותר משנתיים של האטה, חברות הנדל\"ן המניב מתאימות את עצמן לשוק משרדים זהיר ותחרותי יותר: הן מגוונות את תיקי הנכסים, משנות תכנון של פרויקטים ומנהלות באופן אקטיבי יותר את הקשר עם השוכרים ■ במקביל, עסקות גדולות מצד חברות ביטחוניות וטכנולוגיות מלמדות כי הביקוש לא נעלם"
+    },
+    {
+     "ref": "themarker#5",
+     "title": "מגלילות ועד בודפשט: כך עקפה ביג את מליסרון ומגה אור — והגיעה לשווי של 21 מיליארד שקל",
+     "published": "2026-12-27T04:12:13+00:00",
+     "summary": "השקת ביג פאשן גלילות, החבירה לצחי נחמיאס באירופה, רכישות של קניונים בהונגריה ובולגריה ופתיחה של מרכזים חדשים בפולין — כל אלה הזניקו את ביג לשווי קרוב ל–21 מיליארד שקל ■ לצד ההזדמנויות והחוזקות — מה עלול לבלום את המומנטום?"
+    },
+    {
+     "ref": "themarker#6",
+     "title": "\"לא הבנתי למה הוא פותח כל ישיבה באמירה מפוצצת, עד שהבנתי שהוא מדבר לבוט\"",
+     "published": "2026-12-27T04:09:37+00:00",
+     "summary": "כלי בינה מלאכותית מאפשרים כיום להקליט ולסכם אוטומטית פגישות עבודה ■ בחברות רבות הם עוזרים לייעל את העבודה, אבל העובדים סובלים מתופעות לוואי: מנהלים שמוותרים על נוכחות בפגישות, דיבורים ריקים לטובת התיעוד, ושחיקת האמון בין העובדים ובינם לבין המנהלים ■ \"אנשים כבר לא מדברים אחד לשני אלא לאייג'נט\""
+    },
+    {
+     "ref": "themarker#7",
+     "title": "בין חלל לסאבפריים: הסיכון האדיר של ספייס־אקס — והאותיות הקטנות בהסכם עם אנתרופיק",
+     "published": "2026-12-27T04:07:43+00:00",
+     "summary": "בדיוק כמו במפולות עבר, המשקיעים מסתנוורים מהמספרים המרשימים בשורת ההכנסות והרווח התפעולי ומתעלמים מסימני השאלה המהותיים מתחת לפני השטח ■ ספייס־אקס מתחייבת להשקעות ענק בציוד כדי לספק כוח מחשוב ללקוחת עוגן לא רווחית, תחת חוזה הכולל סעיף יציאה חריג"
+    },
+    {
+     "ref": "themarker#8",
+     "title": "על מסלול התנגשות: האם אורי יוגב יצליח לפרק את מפעל המינויים של רגב ברכבת?",
+     "published": "2026-12-27T04:06:31+00:00",
+     "summary": "שרת התחבורה רוצה למנות ליו\"ר רכבת ישראל את אורי יוגב, המזוהה עם קידום הפרטות אחרות במשק ■ יו\"ר הרכבת הנוכחי, אבנר פלור, שמונה בידי השרה הקודמת רגב, לא מתכוון לוותר בקלות על תפקידו ■ ועד העובדים, המזוהה פוליטית עם הליכוד, מאיים להחריף את המאבק נגד הרפורמה — שקודמה לפני שנה בממשלת נתניהו"
+    },
+    {
+     "ref": "themarker#9",
+     "title": "הפער בין הסכם איזנקוט־ליברמן להצעת בנק ישראל יכול לממן שתי מדינות",
+     "published": "2026-12-27T04:05:39+00:00",
+     "summary": "המחלוקת בין משרד הביטחון לאוצר התנהלה לאורך כל השנה האחרונה, אבל ההסכם הקואליציוני בין איזנקוט לליברמן שכובל רבע מתקציב המדינה לביטחון הביא להסלמה ■ הנחת היסוד בבסיס ההמלצות של בנק ישראל לממשלה החדשה היא שתקציב הביטחון יהיה 60 מיליארד שקל פחות לשנה ממה שסוכם ■ \"זה אירוע מאקרו־כלכלי שיכול להקריס את הכלכלה\""
+    },
+    {
+     "ref": "themarker#10",
+     "title": "ישראל היא מעצמת פנסיה עולמית. אז למה אין לנו מספיק כסף בגיל הפרישה?",
+     "published": "2026-12-27T04:04:55+00:00"
+    },
+    {
+     "ref": "themarker#11",
+     "title": "מכירת חיסול: רמ\"י תנסה לשווק 25 אלף דירות ב–40 מכרזים בשבוע האחרון של 2026",
+     "published": "2026-12-27T04:04:10+00:00",
+     "summary": "בתום שנה כושלת בשיווק קרקעות, הרשות מנסה לשפר ביצועים ברגע האחרון ■ 18% מהמכרזים מיועדים לציבור החרדי, ואילו המכרז הגדול ביותר יתקיים באשקלון ■ פרסום תוצאות המכרז השנוי במחלוקת שהתקיים באוקטובר בשטח E1 במעלה אדומים צפוי גם הוא השבוע"
+    },
+    {
+     "ref": "themarker#12",
+     "title": "חגיגת שכר: בנו של אבי לוי, המנכ\"ל וסמנכ\"לים — האופציות שיקבלו בכירי דלק",
+     "published": "2026-12-27T04:02:05+00:00",
+     "summary": "חברת דלק ישראל מקדמת הנפקה ושואפת לשווי של כ–2 מיליארד שקל ■ מי יהיו המרוויחים הגדולים מההנפקה אם אכן תושלם לפי שווי גבוה?"
+    },
+    {
+     "ref": "themarker#13",
+     "title": "שרת התחבורה תוקפת את ההסתדרות משלוש חזיתות. האם זהו מהלך טקטי?",
+     "published": "2026-12-27T04:01:19+00:00",
+     "summary": "קרן טרנר מקדמת בו זמנית רפורמות ענק ברכבת, בנמל אשדוד וברשות שדות התעופה ■ ההערכה היא כי המהלך נועד למיקוח מול ההסתדרות, וכי רק אחת או שתיים מהרפורמות ייצאו לפועל"
+    },
+    {
+     "ref": "themarker#14",
+     "title": "\"אין לי ברית קדושה עם אף מעסיק שצריך להתרשם מהרמה של הסטודנטים שלי\"",
+     "published": "2026-12-27T04:00:40+00:00",
+     "summary": "ד\"ר אור־אל ביילינסון חוקר ומלמד היסטוריה באוניברסיטת בר־אילן ■ הדוקטורט שלו, שעסק בבחירת מקצוע בתקופת המהפכה התעשייתית, מצא את עצמו רלוונטי גם לעידן ה-AI ■ \"דווקא המקצועות שנראים הכי מבטיחים הם אלה שהכי מסוכנים\""
+    },
+    {
+     "ref": "themarker#15",
      "title": "2 מיליארד פה, מיליארד שם: המקומות שבהם ניתן לקצץ בתקציב הביטחון",
      "published": "2026-12-26T18:19:29+00:00",
      "summary": "לוותר על רכש של מיליון רחפנים ב–2 מיליארד שקל, לרכוש משאיות באירופה ולא בארה\"ב, לקנות מטוסי תדלוק של התעשייה האווירית — ולהגדיר מחדש את מערך המילואים ■ סעיפי ההוצאות שצריך לבחון מחדש בתקציב הביטחון"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#16",
      "title": "סערה בסיר צ'יפס: היורשת שרוצה לחתוך מהעסק המשפחתי — בלי לאבד הון",
      "published": "2026-12-26T15:59:09+00:00",
      "summary": "אלינור מקיין, יורשת במשפחה שמחזיקה באחת היצרניות הגדולות בעולם של צ'יפס קפוא, טוענת שבני המשפחה מסרבים לאפשר לה למכור מניות לגורמים חיצוניים ומציעים לה במקום זאת סכום נמוך מדי"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#17",
      "title": "כדי לא להפסיד ללאומי ול-AI: ענתבי פותח בקרב מול עובדי בנק הפועלים",
      "published": "2026-12-26T15:44:40+00:00",
      "summary": "הרחבת הפעילות של הבנקים הדיגיטליים בישראל ומהפכת ה–AI שמביאה לצמצום משרות, הן בין הגורמים שגרמו לבנק הפועלים ליישם תוכנית התייעלות מסיבית ■ המתחרה הגדול, בנק לאומי, עקף את הפועלים ברווח מתחילת השנה, וגם בביצועי המניה ■ \"אם התוכנית תמומש במלואה, היא עשויה להוסיף כ–200 מיליון שקל לרווח הנקי השנתי\""
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#18",
      "title": "מנכ\"לי כמה מהחברות הידועות בעולם חושפים איך הם משתמשים ב–AI",
      "published": "2026-12-26T14:10:52+00:00",
      "summary": "מכתיבת קוד ושירות לקוחות, דרך תכנון לוח הזמנים הלחוץ ועד עזרה לילדים: בשנה וחצי ריאיין ניו יורק טיימס מנכ\"לים שסיפרו איך השימושים שלהם בבינה מלאכותית מתפתחים"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#19",
      "title": "בהימלאיה, לא הכל ורוד: הפוליטיקה מאחורי שוק המלח השווה מאות מיליונים",
      "published": "2026-12-26T10:57:14+00:00",
      "summary": "התבלין הטרנדי שכבש מסעדות ומטבחים ביתיים ברחבי העולם מגיע בכלל מפקיסטאן, והפך למצרך מבוקש גם בהודו השכנה ■ המסחר בין השתיים התגבר על סכסוך גבולות, ומושך גם נוכלים. בינתיים סטארבוקס מוכרת צנצנת בודדת של חצי ק\"ג ב–7.5 דולר"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#20",
      "title": "בקרוב ברבי תצטרך לחזור לעבודה",
      "published": "2026-12-26T05:04:30+00:00",
      "summary": "שווי השוק של ענקית הצעצועים מאטל צונח, והמנכ\"ל החדש מתכוון להפוך אותה לענקית בידור"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#21",
      "title": "במשך שנים הוא פתח את סתימות הביוב של מקסיקו סיטי. איש לא רוצה להחליף אותו",
      "published": "2026-12-25T14:55:44+00:00",
      "summary": "במשך 43 שנים צלל חוליו סזאר קו קמארה אל מערכת הביוב של בירת מקסיקו ■ כעת, כשאין יורש באופק, אין לו שום כוונה לפרוש"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#22",
      "title": "עורכת כלכליסט לשעבר: נוני מוזס דרש לנקוט קו פחות ביקורתי נגד נתניהו, וכשלא נענינו - פגע בתקציב שלנו",
      "published": "2026-12-25T11:58:26+00:00",
      "summary": "גלית חמי סיפרה בכנס באוניברסיטת רייכמן על הלחצים שקדמו לעזיבתה המפתיעה את העיתון אחרי 18 שנה ■ לדבריה, בשלב מסוים נוסף גם \"מצור כלכלי\" על העיתון: \"אם כתב עוזב, אתה לא יכול לגייס מישהו אחר. יש לך שתי ידיים קשורות\""
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#23",
      "title": "לכבוד מיליארד תועים",
      "published": "2026-12-25T11:50:56+00:00",
      "summary": "הפער בין ציבור חרדי שהופך לישראלי יותר, לבין הנהגה שעדיין מתקשה לראות בעצמה שותפה לריבונות הישראלית - הולך ומתרחב"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#24",
      "title": "פשרה עם קרנות הגידור: דורון קימלוב בעלי תומר מזון יחזיר למשקיעים מניות בשווי של כ-2.4 מיליון שקל",
      "published": "2026-12-25T08:36:18+00:00",
      "summary": "קימלוב הגיע להסכם פשרה עם קרנות הגידור שהשתתפו בגיוס ההון בהיקף של כ-14.7 מיליון שקל, שביצעה החברה במסגרת הקצאה פרטית ביוני 2026 ■ מאז שחזרה למסחר לאחר שהצהירה על דיווחים כספיים כוזבים, איבדה החברה 40% משווייה"
-    },
-    {
-     "ref": "themarker#10",
-     "title": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; העובדים מאיימים בשביתה",
-     "published": "2026-12-25T08:23:12+00:00",
-     "summary": "עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת תכנון של 770 עד סוף 2028 ■ החיסכון המצטבר צפוי להסתכם בכ-400 מיליון שקל לפני מס במונחי שנה מלאה ■ יו\"ר ארגון העובדים: \"לא ניתן יד לפיטורי עובדים. נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק\""
-    },
-    {
-     "ref": "themarker#11",
-     "title": "טוקיו ושנגחאי נסגרו בירידות; שאר בורסות העולם סגורות לרגל חג המולד",
-     "published": "2026-12-25T08:13:00+00:00",
-     "summary": "נשיא ארה\"ב דונלד טראמפ אמר כי יחתום על החוק להגבלת ייצוא השבבים מארה\"ב, מה שעלול שוב להסלים את המתיחות מול סין"
-    },
-    {
-     "ref": "themarker#12",
-     "title": "חברת OpenAI חושפת מה באמת גרם לסוכני ה-AI שלה לערוך חתונה וירטואלית",
-     "published": "2026-12-25T07:34:29+00:00",
-     "summary": "עובד OpenAI העניק לסוכני ה-AI גישה לא מורשית לאינטרנט וביטל במכוון את ההתרעות שהיו אמורות להישלח לשאר העובדים ■ בחברה ציינו כי לא נמצאו ראיות לכך שגורמים מבחוץ הושפעו מהאירוע"
-    },
-    {
-     "ref": "themarker#13",
-     "title": "שבוע המסחר ננעל בירידות: ת\"א 35 איבד 0.8%; מניית הפועלים עלתה ב-1%",
-     "published": "2026-12-25T07:08:38+00:00"
-    },
-    {
-     "ref": "themarker#14",
-     "title": "שיטת מצליח בחסות המדינה: ההזדמנות הגדולה של שרת האוצר החדשה",
-     "published": "2026-12-25T06:00:00+00:00",
-     "summary": "רגע לפני שמתחזק כוחה של רשות שוק ההון, שרת האוצר חייבת לבחון את ניגוד העניינים המובנה של הרשות ■ מצד אחד, תפקידה להגן על מבוטחים — ומצד שני עליה לשמור על יציבותן של חברות הביטוח"
-    },
-    {
-     "ref": "themarker#15",
-     "title": "1.5 מיליון שקל: 3 דירות 3 חדרים שנמכרו בחולון",
-     "published": "2026-12-25T04:35:08+00:00",
-     "summary": "וגם: בנתניה נמכר דופלקס בן 5 חדרים ומרפסת של 20 מ\"ר תמורת 2.13 מיליון שקל; ובכמה נמכרה דירת 4 חדרים עם חניה ברחוב שיינקין בתל אביב?"
-    },
-    {
-     "ref": "themarker#16",
-     "title": "טייקון על הקווים: כך נראית אימפריית הספורט של עידן עופר",
-     "published": "2026-12-25T04:34:31+00:00",
-     "summary": "עידן עופר מחזיק ברבע מאתלטיקו מדריד, ב–85% מפמליקאו הפורטוגלית ובאחזקות בקבוצות רכיבה ושיט. האם זה יתגלה כבוננזה כלכלית או רק כשיגעון של עשירים?"
-    },
-    {
-     "ref": "themarker#17",
-     "title": "לא דיור ולא ארמני: הבושם הנמכר ביותר בעולם לגברים מגיע מברזיל",
-     "published": "2026-12-25T04:34:01+00:00",
-     "summary": "מלבק, סדרת בשמים לגברים המיוצרת על ידי בוטיקריו הברזילאית, דורגה בשנה שעברה במקום הראשון במכירות הקמעוניות בעולם ■ החברה המשפחתית מתכננת להתרחב בעולם, אבל אין לה תוכניות להנפקה בבורסה"
-    },
-    {
-     "ref": "themarker#18",
-     "title": "על אדונים וצ'אטים: שליש מהמשתמשים מקללים את הצ'אט, וזה עלול לפגוע בחדשנות",
-     "published": "2026-12-25T04:33:29+00:00",
-     "summary": "האם העובדה שהצ'אטים עומדים לרשותנו בכל עת, בלי זכויות סוציאליות ובלי יכולת לענות כשאנחנו מעליבים אותם - אומרת שהם העבדים שלנו"
-    },
-    {
-     "ref": "themarker#19",
-     "title": "המיליארדר שמאבד את השלט והבורסה שהפתיעה את העולם: הסיפורים של השבוע",
-     "published": "2026-12-25T04:32:21+00:00",
-     "summary": "סוכני ה-AI יוצאים לשופינג, המיליארדר שמאבד את השליטה ב-HOT והמדינה המפתיעה שהבורסה שלה זינקה ב-95%. וגם – איך יכול להיות שההייטק הישראלי גייס 20 מיליארד דולר, אבל דווקא מעסיק פחות עובדים? הסיפורים הכלכליים המעניינים של השבוע"
-    },
-    {
-     "ref": "themarker#20",
-     "title": "\"היו כאן תקופות קשות, אבל עם השנים שדרות נהפכה לעיר מבוקשת, נעימה וירוקה, יש פה הכל מהכל — וגם הנחות במסים\"",
-     "published": "2026-12-25T04:31:56+00:00",
-     "summary": "בסוף שנות ה–90 עזב פיליפ קראון את ברור חייל לטובת בית פרטי בשדרות, ולמרות שנים קשות בצל הקסאמים והעובדה ש\"היום בקיבוץ כבר יש וילות שלא היו מביישות אף אחד\", הוא לא מצטער. מאז שנפתח קו הרכבת לשדרות — איכות החיים פה השתפרה מאוד\""
-    },
-    {
-     "ref": "themarker#21",
-     "title": "דווקא יש אחדות, ובמקום הכי מפתיע",
-     "published": "2026-12-25T04:23:29+00:00",
-     "summary": "ממשלת איזנקוט הפרה את הבטחת הבחירות לגייס את החרדים, ובמשרד האוצר מזהירים מפגיעה קשה בכלכלה ובביטחון ■ אלא שבנימין נתניהו, שתוקף את הממשלה כמעט בכל חזית אפשרית, נמנע דווקא מביקורת על הסדר הפטור ■ המלכוד הפוליטי שלו מייצר אחדות נדירה בין הקואליציה לאופוזיציה — על חשבון הציבור המשרת"
-    },
-    {
-     "ref": "themarker#22",
-     "title": "מזועזעים מאלימות ברחובות? אחרי 7 שנים רעות במערכת החינוך — זה לא מפתיע",
-     "published": "2026-12-25T04:22:29+00:00",
-     "summary": "מהקורונה ועד המלחמה, דרך ההפיכה המשטרית, מערכת החינוך החמיצה שוב ושוב את ההזדמנות להעניק למי שיסיימו השנה את התיכון כלים להתמודדות עם המציאות הישראלית ■ דווקא בשנים שבהן נזקקו יותר מכל למסגרת יציבה, לגבולות ולחינוך לערכים דמוקרטיים, המערכת הכזיבה אותם"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "עמית גל שלום, משכורתך לדצמבר אותרה בהצלחה, לפחות 65% ממנה",
-     "published": "2026-12-25T04:17:01+00:00",
-     "summary": "פרשת סלייס מלמדת שמדינה שמחייבת את אזרחיה להפריש מדי חודש חלק ממשכורתם לחיסכון פנסיוני, מעניקה רישיונות ומעסיקה פקידים שתפקידם לפקח עליהם, צריכה גם לשאת בתוצאות כשהמערכת הזאת כושלת, ולא רק לבשר שהצליחה לאתר חלק מהכסף האבוד"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "דבורה ברוך, מנכ\"לית חברת הבנייה ש. ברוך: \"אנחנו מוכרים דירות במחירי רצפה, כל ההנחות כבר מגולמות\"",
-     "published": "2026-12-25T04:16:09+00:00",
-     "summary": "דבורה ברוך, מנכ\"לית חברת הבנייה ש. ברוך, תיכננה בכלל להיות מנהלת מתנ\"ס, אבל התגלגלה לחברה המשפחתית ■ בריאיון ראשון לתקשורת היא מספרת איך משווקים דירות לחברה החרדית, מדוע החברה מתמקדת במכרזי מחיר מטרה, וגם על מה לא מדברים בארוחה של יום שישי"
     }
    ]
   },
@@ -336,16 +348,16 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 90.8,
+   "last": 87.94,
    "prev_close": 90.65,
-   "change_pct": 0.17,
+   "change_pct": -2.99,
    "as_of": "2026-12-24"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49228.2383,
-   "prev_close": 49856.1289,
-   "change_pct": -1.26,
+   "last": 49748.1094,
+   "prev_close": 49297.6445,
+   "change_pct": 0.91,
    "as_of": "2026-12-27"
   }
  },
