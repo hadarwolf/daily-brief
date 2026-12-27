@@ -41,14 +41,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
   "matches": {
    "yesterday": [
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Bolton",
-     "away": "Burnley",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-26T12:30:00Z",
      "home": "Aston Villa",
@@ -63,6 +55,70 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Middlesbrough",
      "status": "FINISHED",
      "score": "1-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T12:30:00Z",
+     "home": "Bolton",
+     "away": "Burnley",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Lincoln City",
+     "away": "West Brom",
+     "status": "FINISHED",
+     "score": "0-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Fulham",
+     "away": "Brighton Hove",
+     "status": "FINISHED",
+     "score": "0-4"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Wolverhampton",
+     "away": "Swansea",
+     "status": "FINISHED",
+     "score": "2-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Charlton",
+     "away": "Southampton",
+     "status": "FINISHED",
+     "score": "2-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Stoke",
+     "away": "Wrexham",
+     "status": "FINISHED",
+     "score": "1-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Blackburn",
+     "away": "Birmingham",
+     "status": "FINISHED",
+     "score": "0-2"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Cardiff",
+     "away": "Millwall",
+     "status": "FINISHED",
+     "score": "0-1"
     },
     {
      "competition": "Championship",
@@ -119,62 +175,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Brentford",
      "status": "FINISHED",
      "score": "0-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "status": "FINISHED",
-     "score": "0-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Lincoln City",
-     "away": "West Brom",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "status": "FINISHED",
-     "score": "0-4"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Swansea",
-     "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Charlton",
-     "away": "Southampton",
-     "status": "FINISHED",
-     "score": "2-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Stoke",
-     "away": "Wrexham",
-     "status": "FINISHED",
-     "score": "1-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "status": "FINISHED",
-     "score": "0-2"
     },
     {
      "competition": "Premier League",
@@ -1056,75 +1056,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#6",
-     "title": "Deni Avdija limited to nine points in defeat - NBC Sports",
-     "published": "2026-12-26T22:39:43+00:00",
-     "summary": "Deni Avdija limited to nine points in defeat NBC Sports"
-    },
-    {
-     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Scores 9 Points In Loss To Wizards - FanDuel",
      "published": "2026-12-26T21:30:29+00:00",
      "summary": "Deni Avdija Scores 9 Points In Loss To Wizards FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#7",
      "title": "Nets' Ben Saraf details how G League stint is improving his game - Yahoo Sports",
      "published": "2026-12-26T21:20:38+00:00",
      "summary": "Nets' Ben Saraf details how G League stint is improving his game Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#8",
      "title": "2 Winners, 4 Losers in Blazers Loss vs. Wizards - Yahoo",
      "published": "2026-12-26T20:43:39+00:00",
      "summary": "2 Winners, 4 Losers in Blazers Loss vs. Wizards Yahoo"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija finishes through contact, 12/26/2026 - Yahoo Sports",
      "published": "2026-12-26T20:42:23+00:00",
      "summary": "Deni Avdija finishes through contact, 12/26/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija opens up about personal struggles after sitting out key minutes - Israel National News",
      "published": "2026-12-26T20:36:00+00:00",
      "summary": "Deni Avdija opens up about personal struggles after sitting out key minutes Israel National News"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#11",
      "title": "Portland vs Washington: Points - Coinbase",
      "published": "2026-12-26T19:53:00+00:00",
      "summary": "Portland vs Washington: Points Coinbase"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:21:19+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:14:22+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Ben Saraf News: Heading to G League - RotoWire",
      "published": "2026-12-26T15:12:50+00:00",
      "summary": "Ben Saraf News: Heading to G League RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston - OregonLive.com",
      "published": "2026-12-26T14:00:00+00:00",
      "summary": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide - roundtable.io",
      "published": "2026-12-26T13:00:52+00:00",
      "summary": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide roundtable.io"
+    },
+    {
+     "ref": "gnews_israeli_nba#17",
+     "title": "Three Charged Matchups to Monitor in Bracing for Trail Blazers, the Team the Wizards Helped Build - Yahoo Sports",
+     "published": "2026-12-26T04:31:00+00:00",
+     "summary": "Three Charged Matchups to Monitor in Bracing for Trail Blazers, the Team the Wizards Helped Build Yahoo Sports"
     },
     {
      "ref": "gnews_israeli_nba#18",
