@@ -24,158 +24,113 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2025,
-   "text": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+   "year": 2024,
+   "text": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
    "context": [
-    "On 26 December 2025, the State of Israel became the first country and UN member state to officially recognise the Republic of Somaliland as a sovereign and independent state. Somaliland regards itself as the legal successor of the State of Somaliland, whose five-day independence in 1960 was also recognised by Israel and 34 other countries. The entirety of modern Somaliland's territory is claimed but not controlled by Somalia, which does not officially recognise Israel."
+    "The president of the Republic of Korea, also known as the president of South Korea, is the head of state and head of government of South Korea. The president directs the executive branch of the government and is the commander-in-chief of the Republic of Korea Armed Forces."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2015,
-   "text": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+   "year": 2009,
+   "text": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
    "context": [
-    "On the night of December 26, 2015, a violent EF4 tornado struck the Dallas suburbs of Sunnyvale, Garland, and Rowlett, located in Texas. It caused $20–26 million in damages, killed 10 people, making it the deadliest tornado in the United States in 2015, and injured 468 others. This was the third tornado to be rated an EF4 in the United States that year and the fourth such tornado worldwide."
+    "After incumbent president Mahmoud Ahmadinejad declared victory in the 2009 Iranian presidential election, protests broke out in major cities across Iran in support of reformist candidates Mir-Hossein Mousavi and Mehdi Karroubi. The protests continued until 2010, and were titled the Iranian Green Movement by their proponents, reflecting Mousavi's campaign theme, and Persian Awakening, Persian Spring or Green Revolution."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2006,
-   "text": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+   "year": 2007,
+   "text": "Former prime minister Benazir Bhutto was assassinated while leaving a Pakistan People's Party political rally at Liaqat National Bagh in Rawalpindi.",
    "context": [
-    "The 2006 Hengchun earthquakes occurred on December 26 at 20:26 and 20:34 local time off the southwest coast of Taiwan in the Luzon Strait, which connects the South China Sea with the Philippine Sea. The International Seismological Centre measured the shocks at 7.0 and 6.9 on the moment magnitude scale. The earthquakes not only caused casualties and building damage, but several submarine communications cables were cut, disrupting telecommunication services in various parts of Asia."
+    "Benazir Bhutto was a Pakistani stateswoman who twice served as the Prime Minister of Pakistan from 1988 to 1990 and again from 1993 to 1996. She was the first woman elected to head a democratic government in a Muslim-majority country. Ideologically a liberal and a secularist, she chaired the Pakistan People's Party (PPP) from 1982 until her assassination in 2007."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2004,
-   "text": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
+   "year": 1997,
+   "text": "Loyalist Volunteer Force leader Billy Wright was assassinated in HM Prison Maze by members of the Irish National Liberation Army.",
    "context": [
-    "On 26 December 2004, at 07:58:53 local time, a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas."
+    "The Loyalist Volunteer Force (LVF) was an Ulster loyalist paramilitary group in Northern Ireland. It was formed by Billy Wright in 1996 when he and his unit split from the Ulster Volunteer Force (UVF) after breaking its ceasefire. Most of its members came from the UVF's Mid-Ulster Brigade, which Wright had previously commanded."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1996,
-   "text": "Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
+   "year": 1985,
+   "text": "The body of murdered American primatologist Dian Fossey was discovered inside her cabin in Volcanoes National Park, Rwanda.",
    "context": [
-    "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide."
+    "Primatology is the scientific study of primates. Unlike branches of zoology focused on specific animal groups, primatology – and the primate order — includes both human and nonhuman animals. Thus, the field entails significant overlap with anthropology, the study of humans, and related sciences."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1996,
-   "text": "The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.",
+   "year": 1979,
+   "text": "Soviet–Afghan War: Soviet troops stormed Tajbeg Palace outside Kabul, killing Afghan president Hafizullah Amin (pictured) and 200 others.",
    "context": [
-    "The Federation of Korean Trade Unions (FKTU) is a national trade union center in South Korea formed in 1960. It represents the company union tendency of the South Korean labour movement, as opposed to the more militant Korean Confederation of Trade Unions (KCTU)."
+    "The Soviet–Afghan War took place in Afghanistan from December 1979 to February 1989. Marking the beginning of the ongoing Afghan conflict, it saw the Soviet Union and the Afghan Armed Forces fight against the rebelling Afghan mujahideen. While backed by various countries and organizations, the majority of the mujahideen's external support came from Pakistan, the United States, the United Kingdom, China, Iran, and the Arab states of the Persian Gulf, in addition to a large influx of foreign fighters who came to be known as the Afghan Arabs. American and British involvement in support of the mujahideen re-escalated the Cold War by bringing an end to the brief détente period."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1946,
-   "text": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
+   "year": 1939,
+   "text": "A magnitude-7.8 earthquake struck central Turkey, destroying 90 per cent of the buildings in the area and causing more than 32,000 deaths.",
    "context": [
-    "Benjamin \"Bugsy\" Siegel was an American mobster who was a driving force behind the development of the Las Vegas Strip. Along with his childhood friend and fellow gangster Meyer Lansky, Siegel was influential within the Jewish-American mob, the Italian-American Mafia, and the largely Italian-Jewish coalition known as the National Crime Syndicate. Described as \"handsome\" and \"charismatic,\" Siegel became one of the first front-page celebrity gangsters."
+    "An earthquake struck Turkey's eastern Erzincan Province at 1:57:23 a.m. on 27 December 1939 local time with a moment magnitude (Mw) of 7.8 and maximum Mercalli intensity of XII (Extreme). It is tied with the 2023 Turkey–Syria earthquakes as the most powerful earthquake in Turkey to be recorded by instruments. However, it was less powerful than estimates of the 1668 North Anatolia earthquake. This was one of the largest in a sequence of violent shocks to affect Turkey along the North Anatolian Fault between 1939 and 1999. Surface rupturing, with a horizontal displacement of up to 3.7 meters, occurred in a 360 km long segment of the North Anatolian Fault Zone. The earthquake was the most severe natural loss of life in Turkey in the 20th century, with 32,968 dead, and some 100,000 injured."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1943,
-   "text": "World War II: In the Battle of Cape Gloucester, American and Australian forces bombarded Japanese positions on New Britain in the Territory of New Guinea while U.S. Marines invaded from two sides of the island.",
+   "year": 1932,
+   "text": "New York City's Radio City Music Hall (pictured) opened with the world's largest auditorium at the time.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+    "Radio City Music Hall is an entertainment venue and theater at 1260 Avenue of the Americas, within Rockefeller Center, in the Midtown Manhattan neighborhood of New York City. Nicknamed \"The Showplace of the Nation\", it is the headquarters for the Rockettes. Radio City Music Hall was designed by Edward Durell Stone and Donald Deskey in the Art Deco style."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1943,
-   "text": "Second World War: The German battleship Scharnhorst was sunk at the Battle of the North Cape during an attempt to attack Arctic convoys.",
+   "year": 1922,
+   "text": "The Imperial Japanese Navy commissioned Hōshō, the world's first purpose-built aircraft carrier.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+    "The Imperial Japanese Navy (IJN) was the navy of the Empire of Japan from 1871 to 1945, when it was dissolved following Japan's surrender in World War II. The Japan Maritime Self-Defense Force (JMSDF) was formed between 1952 and 1954 after the dissolution of the IJN."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1919,
-   "text": "American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".",
+   "year": 1831,
+   "text": "HMS Beagle departed Plymouth, England, on a voyage to South America that later established Charles Darwin as a naturalist.",
    "context": [
-    "George Herman \"Babe\" Ruth was an American professional baseball player whose career in Major League Baseball (MLB) spanned 22 seasons, from 1914 through 1935. Nicknamed \"the Bambino\" and \"the Sultan of Swat\", he began his MLB career as a star left-handed pitcher for the Boston Red Sox, but achieved his greatest fame as a slugging outfielder for the New York Yankees. Ruth is regarded as one of the greatest sports heroes in American culture and is considered by many to be the greatest baseball player of all time. In 1936, Ruth was elected to the Baseball Hall of Fame as one of its \"first five\" members."
+    "HMS Beagle was a Cherokee-class 10-gun brig-sloop of the Royal Navy, one of more than 100 ships of this class. The vessel, constructed at a cost of £7,803, was launched on 11 May 1820 from the Woolwich Dockyard on the River Thames. Later reports say the ship took part in celebrations of the coronation of George IV, passing under the old London Bridge, and was the first rigged man-of-war afloat upriver of the bridge. There was no immediate need for Beagle, so she \"lay in ordinary\", moored afloat but without masts or rigging. She was then adapted as a survey barque and took part in three survey expeditions."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1898,
-   "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
+   "year": 1657,
+   "text": "Citizens of New Netherland presented the Flushing Remonstrance to Peter Stuyvesant, the director general of the colonial province, requesting an exemption to his ban on Quaker worship.",
    "context": [
-    "The French Academy of Sciences is a learned society, founded in 1666 by Louis XIV at the suggestion of Jean-Baptiste Colbert, to encourage and protect the spirit of French scientific research. It was at the forefront of scientific developments in Europe in the 17th and 18th centuries, and is one of the earliest Academies of Sciences."
+    "New Netherland was a colony of the Dutch Republic located on the East Coast of what is now the United States. The claimed territories extended from the Delmarva Peninsula to Cape Cod. Settlements were established in what became the states of New York, New Jersey, Delaware, and Connecticut, with small outposts in Pennsylvania and Rhode Island."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1871,
-   "text": "Thespis, the first comic opera by Gilbert and Sullivan, premiered at the Gaiety Theatre in London.",
+   "year": 1521,
+   "text": "A period of unrest in Wittenberg following the arrival of three men of the Radical Reformation, known as the Zwickau prophets, was quelled after Martin Luther's release from custody.",
    "context": [
-    "Thespis, or The Gods Grown Old, is an operatic extravaganza that was the first collaboration between dramatist W. S. Gilbert and composer Arthur Sullivan. No musical score of Thespis was ever published, and most of the music has been lost. Gilbert and Sullivan went on to become the most famous and successful artistic partnership in Victorian England, creating a string of enduring comic opera hits, including H.M.S. Pinafore, The Pirates of Penzance and The Mikado."
+    "Wittenberg, officially Lutherstadt Wittenberg, is the fourth-largest town in the state of Saxony-Anhalt, Germany. It is situated on the River Elbe, 60 kilometers (37 mi) north of Leipzig and 90 kilometers (56 mi) south-west of Berlin. It has a population of 46,008 (2018)."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1862,
-   "text": "American Civil War: The Battle of Chickasaw Bayou began with Confederate defenders engaging Union forces who were attempting to capture the city of Vicksburg, Mississippi.",
+   "year": 537,
+   "text": "The reconstructed Hagia Sophia in Constantinople was inaugurated; built as a church, it later became a mosque and a museum.",
    "context": [
-    "The American Civil War was fought in the United States between the Union and the Confederacy, which was formed in 1861 by Southern states that had seceded from the Union to preserve the institution of slavery. The South saw slavery as threatened because of the election of Abraham Lincoln as president in 1860, the abolitionist movement, and the growing electoral power of the North. The war ended with a Union victory, dissolution of the Confederacy and the national abolition of slavery, freeing four million African Americans."
-   ]
-  },
-  {
-   "ref": "wikipedia#13",
-   "year": 1811,
-   "text": "Seventy-two people died when a theater in Richmond, Virginia, was destroyed by fire, becoming the worst urban disaster in American history at the time.",
-   "context": [
-    "Richmond is the capital city of the Commonwealth of Virginia, United States. Incorporated in 1742, Richmond has been an independent city since 1871. It is the fourth-most populous city in Virginia, with a population of 226,610 at the 2020 census. The Richmond metropolitan area, with over 1.37 million residents, is the third-most populous metropolitan area in Virginia and 44th-largest in the United States. Richmond is located at the James River's fall line."
-   ]
-  },
-  {
-   "ref": "wikipedia#14",
-   "year": 1800,
-   "text": "Philip Gidley King, Governor of New South Wales, ordered the formation of the Governor's Body Guard of Light Horse, described as the first full-time military unit raised in Australia.",
-   "context": [
-    "Captain Philip Gidley King was a Royal Navy officer and colonial administrator who served as the governor of New South Wales from 1800 to 1806. When the First Fleet arrived in January 1788, King was detailed to colonise Norfolk Island for defence and foraging purposes. As Governor of New South Wales, he helped develop livestock farming, whaling and mining, built many schools and launched the colony's first newspaper. But conflicts with the military wore down his spirit, and they were able to force his resignation. King Street in the Sydney CBD is named in his honour."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1776,
-   "text": "American Revolutionary War: George Washington led a Continental Army column across the Delaware River to launch a surprise attack against Hessian forces at the Battle of Trenton (painting shown).",
-   "context": [
-    "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 1723,
-   "text": "Johann Sebastian Bach (pictured) directed the premiere of Darzu ist erschienen der Sohn Gottes, his first Christmas cantata composed in Leipzig.",
-   "context": [
-    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1709,
-   "text": "The opera Agrippina, described as George Frideric Handel's first masterpiece, premiered in Venice.",
-   "context": [
-    "Agrippina is an opera seria in three acts by George Frideric Handel with a libretto by Cardinal Vincenzo Grimani. Composed for the 1709–10 Venice Carnevale season, the opera tells the story of Agrippina, the mother of Nero, as she plots the downfall of the Roman emperor Claudius and the installation of her son as emperor. Grimani's libretto, considered one of the best that Handel set, is an \"anti-heroic satirical comedy\", full of topical political allusions. Some analysts believe that it reflects Grimani's political and diplomatic rivalry with Pope Clement XI."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1606,
-   "text": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
-   "context": [
-    "The Tragedy of King Lear, often shortened to King Lear, is a tragedy written by William Shakespeare in late 1605 or early 1606. Set in pre-Roman Britain, the play depicts the consequences of King Lear's love-test, in which he divides his power and land according to the praise of his daughters. The play is known for its dark tone, complex poetry, and prominent motifs concerning blindness, madness and human nature."
+    "Hagia Sophia, officially the Hagia Sophia Grand Mosque, is a mosque and a major cultural and historical site in Istanbul, Turkey. It was formerly a church (360–1453) and a museum (1935–2020). The last of three church buildings to be successively erected on the site by the Eastern Roman Empire, it was completed in AD 537, becoming the world's largest interior space and among the first to employ a fully pendentive dome. It is considered the epitome of Byzantine architecture and is said to have \"changed the history of architecture\". From its dedication in 360 until 1453, Hagia Sophia served as the cathedral of Constantinople in the Byzantine liturgical tradition, except for the period 1204–1261 when the Latin Crusaders installed their own hierarchy. After the fall of Constantinople in 1453, it served as a mosque, having its minarets added soon after. The site became a museum in 1935, and was redesignated as a mosque in 2020."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Zombie company (חברת זומבי)",
+  "Golden parachute (מצנח זהב)",
+  "Bite the bullet (לנשוך את הכדור)",
   "Negative externality (חיצוניות שלילית)",
   "Sweat equity (הון עבודה)",
   "Punching above your weight (להכות מעל המשקל שלך)",
@@ -262,10 +217,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Shell game (משחק הקונכיות)",
   "Arm's-length transaction (עסקה בתנאי שוק)",
   "Bear hug (חיבוק דובי)",
-  "A rising tide lifts all boats (גאות מרימה את כל הסירות)",
-  "Poison pill (גלולת רעל)",
-  "War chest (קופת מלחמה)",
-  "Herding cats (לרכז חתולים)"
+  "A rising tide lifts all boats (גאות מרימה את כל הסירות)"
  ]
 }
 </input>

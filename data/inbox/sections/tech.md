@@ -23,30 +23,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
      "published": "2026-12-25T11:00:28+00:00",
      "summary": "This holiday season, give the gift of repairability."
-    },
-    {
-     "ref": "ars_technica#1",
-     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-     "published": "2026-12-24T18:44:38+00:00",
-     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
-    },
-    {
-     "ref": "ars_technica#2",
-     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-     "published": "2026-12-24T15:00:23+00:00",
-     "summary": "Watching Earth from spacecraft to understand what living planets look like."
-    },
-    {
-     "ref": "ars_technica#3",
-     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-     "published": "2026-12-24T13:00:41+00:00",
-     "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
-    },
-    {
-     "ref": "ars_technica#4",
-     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-     "published": "2026-12-24T12:00:10+00:00",
-     "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
     }
    ]
   },
@@ -56,45 +32,39 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "פיתוח ומוצר מסרבים להיות אויבים: 3 המלצות גיקיות לשבוע הקרוב",
+     "published": "2026-12-26T18:46:21+00:00",
+     "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Legal & Governance 2027 מתי? 30 בדצמבר (09:00-12:00) איפה? מתחם […] The post פיתוח ומוצר מסרבים להיות אויבים: 3 המל"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות?",
+     "published": "2026-12-26T14:47:28+00:00",
+     "summary": "אני חובב גדול של \"המשרד\", ויש מי שיאמרו – גדול מדי. אין משפט חוכמה אחד שאפשר לקחת ממייקל סקוט (סטיב קארל בתפקידו האלמותי) – יש כנראה איפשהו באזור ה-300. אחד מהם הוא ש\"עסקים אמיתיים נעשים על נייר\". יותר מ-20 שנה אחרי שהסדרה עלתה לאוויר, ועל רקע הזינוק ביכולות ה-AI, נראה שהוא צדק – ויש מניה […] The post הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות? appeared first on גיקטי"
+    },
+    {
+     "ref": "geektime#2",
      "title": "למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי?",
      "published": "2026-12-26T08:42:37+00:00",
      "summary": "ב-2022 עשיתי את אחת הרכישות הגדולות והמשמעותיות הראשונות בחיי, וקניתי רכב ראשון (ויחיד) מהניילונים. אבל זו לא היתה סתם קנייה של רכב. זה היה הרגע שבו החלטתי שהגיע הזמן לעשות את המעבר הגדול עוד יותר, ולעבור לרכב חשמלי. יותר מ-60 אלף קילומטרים אחרי, ולמרות שעברו כבר לא מעט שנים, יש לי לא מעט להגיד על […] The post למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי? appeared first on"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#3",
      "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
      "published": "2026-12-25T14:17:16+00:00",
      "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#4",
      "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
      "published": "2026-12-25T09:35:59+00:00",
      "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#5",
      "title": "מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\"",
      "published": "2026-12-25T06:55:21+00:00",
      "summary": "רק לפני קצת יותר משבוע הרשות להגנת הפרטיות בישראל הזהירה מפני השימוש במשקפיים חכמים, ונראה שבינתיים מדינה ראשונה בעולם כבר החליטה כי דווקא הקילר-פיצ'ר שלהם הוא בדיוק הסיבה שהיא אוסרת מעתה את המכירה, והרבה מעבר לכך. האם זוהי תחילתה של מגמה? היתרון הגדול הוביל לחסימה בעקבות תביעה שהגישו 3 ארגוני צרכנים וזכויות דיגיטליות, בית המשפט […] The post מדינה ראשונה באירופה אוסרת על מכירת \"משקפי הסוטים\" appea"
-    },
-    {
-     "ref": "geektime#4",
-     "title": "שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו",
-     "published": "2026-12-24T14:35:55+00:00",
-     "summary": "מטא השיקה לפני שבוע את Muse, הסוכן שלה, בישראל. אנחנו כבר התנסינו בו אחרי הרשמה דרך VPN, אך כעת נראה שהוא הופך לתופעה גם בשוק הישראלי, עם יותר ויותר משתמשים שמאמצים אותו. במקרה של שניים מהמשתמשים הללו, זה הפך לכאב ראש לא קטן. \"יכול לקרות לכל אחד\" \"אתם מפחדים מהסוכנים?\", פתח אתמול (ג') בצהריים אבשלום […] The post שני ישראלים טוענים: מיוז מיזג על דעת עצמו את החשבונות שלנו appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
-     "published": "2026-12-24T10:24:24+00:00",
-     "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש",
-     "published": "2026-12-24T10:00:58+00:00",
-     "summary": "האם בקרוב נוכל לחבר במהירות את האוזניות המעולות והיקרות שלנו למערכת הבידור של המטוסים? אם זה תלוי בגוגל, בהחלט כן. הסמארטפון שלכם יחבר בין האוזניות למסך אם יצא לכם לטוס בשנים האחרונות באחד המטוסים החדשים יותר של יונייטד, למשל, אולי שמתם לב שלצד החיבור לאוזניות החוטיות המעפנות שמחלקים בטיסה, אפשר לחבר למערכת הבידור גם את […] The post בקרוב האוזניות המעולות והיקרות שלכם יתחברו למסך במטוס בלי כאב ראש"
     }
    ]
   },
@@ -104,87 +74,57 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Evil Attractor States in LLMs",
-     "published": "2026-12-25T23:17:07+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 191 # Comments: 119"
+     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+     "published": "2026-12-26T17:35:31+00:00",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 153 # Comments: 75"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "End of an Era",
-     "published": "2026-12-25T21:29:57+00:00",
-     "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 397 # Comments: 317"
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "published": "2026-12-26T16:19:19+00:00",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 827 # Comments: 350"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-     "published": "2026-12-25T20:26:59+00:00",
-     "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 173 # Comments: 94"
+     "title": "Tell HN: Everyone is building something and no one is using anything",
+     "published": "2026-12-26T15:10:46+00:00",
+     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try beca"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-     "published": "2026-12-25T19:58:31+00:00",
-     "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 366 # Comments: 236"
+     "title": "The bitter lesson of biology: Compute doesn’t always win",
+     "published": "2026-12-26T14:51:39+00:00",
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 301 # Comments: 335"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Ask HN: What fiction books have you been reading in 2026?",
-     "published": "2026-12-25T19:53:20+00:00",
-     "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the"
+     "title": "Simpler, Faster, Alternative to Nix",
+     "published": "2026-12-26T13:08:10+00:00",
+     "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 336 # Comments: 173"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-     "published": "2026-12-25T18:32:19+00:00",
-     "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 177 # Comments: 21"
+     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+     "published": "2026-12-26T06:07:48+00:00",
+     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 185 # Comments: 47"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Challenging projects every programmer should try (2019)",
-     "published": "2026-12-25T18:26:27+00:00",
-     "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 191 # Comments: 90"
+     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+     "published": "2026-12-26T00:31:37+00:00",
+     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 271 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Freenet 1.0",
-     "published": "2026-12-25T18:01:56+00:00",
-     "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 1076 # Comments: 360"
+     "title": "Roughly Here: Finds where you are from network delay alone",
+     "published": "2026-12-25T20:55:43+00:00",
+     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 239 # Comments: 102"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Inference Cooperative",
-     "published": "2026-12-25T15:49:54+00:00",
-     "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 367 # Comments: 122"
-    },
-    {
-     "ref": "hn_frontpage#9",
-     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-     "published": "2026-12-25T15:34:21+00:00",
-     "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problem"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "Found a backdoor on my NixOS laptop",
-     "published": "2026-12-25T14:59:10+00:00",
-     "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 598 # Comments: 467"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "The Grug Brained Developer (2022)",
-     "published": "2026-12-25T13:35:44+00:00",
-     "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 658 # Comments: 204"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "C-Portify: USB-B to USB-C conversion kit",
-     "published": "2026-12-25T09:12:35+00:00",
-     "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 209 # Comments: 56"
-    },
-    {
-     "ref": "hn_frontpage#13",
-     "title": "A proposal for a new KDE design system",
-     "published": "2026-12-25T04:38:21+00:00",
-     "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 194 # Comments: 101"
+     "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+     "published": "2026-12-25T19:02:26+00:00",
+     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 150 # Comments: 25"
     }
    ]
   },
@@ -239,12 +179,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Companies Race to Make Their Cochlear Implants Invisible",
      "published": "2026-12-21T14:00:01+00:00",
      "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electr"
-    },
-    {
-     "ref": "ieee_spectrum#8",
-     "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-     "published": "2026-12-19T14:00:01+00:00",
-     "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other"
     }
    ]
   },
@@ -263,36 +197,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "AI is giving people an extreme case of future shock",
      "published": "2026-12-24T10:00:00+00:00",
      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "The problem with crop-based jet fuel",
-     "published": "2026-12-23T17:00:00+00:00",
-     "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
-    },
-    {
-     "ref": "mit_tech_review#3",
-     "title": "See the data behind our investigation of deaths at the border",
-     "published": "2026-12-23T17:00:00+00:00",
-     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
-    },
-    {
-     "ref": "mit_tech_review#4",
-     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-     "published": "2026-12-23T17:00:00+00:00",
-     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
-    },
-    {
-     "ref": "mit_tech_review#5",
-     "title": "The Download: Science’s existential AI crisis and the right to know",
-     "published": "2026-12-23T13:10:00+00:00",
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…"
-    },
-    {
-     "ref": "mit_tech_review#6",
-     "title": "This astrophysicist’s techniques could reveal the very first stars",
-     "published": "2026-12-23T10:00:00+00:00",
-     "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral…"
     }
    ]
   },
@@ -320,21 +224,15 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
     },
     {
      "ref": "simon_willison#3",
-     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-     "published": "2026-12-24T22:58:15+00:00",
-     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera"
+     "title": "datasette-sparklines 0.1",
+     "published": "2026-12-25T08:57:27+00:00",
+     "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette"
     },
     {
      "ref": "simon_willison#4",
-     "title": "Datasette Edit (Datasette Advent Day 23)",
-     "published": "2026-12-23T23:55:15+00:00",
-     "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your "
-    },
-    {
-     "ref": "simon_willison#5",
-     "title": "Quoting Boris Cherny",
-     "published": "2026-12-23T10:29:47+00:00",
-     "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months "
+     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+     "published": "2026-12-24T22:58:15+00:00",
+     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera"
     }
    ]
   },
@@ -344,21 +242,15 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-     "published": "2026-12-25T13:00:00+00:00",
-     "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]"
+     "title": "One company says Congress just gave it a green light for deep-sea mining",
+     "published": "2026-12-26T13:00:00+00:00",
+     "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]"
     },
     {
      "ref": "the_verge#1",
-     "title": "Jensen Huang and the dark side of the founder myth",
-     "published": "2026-12-25T12:00:00+00:00",
-     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
-    },
-    {
-     "ref": "the_verge#2",
-     "title": "Volkswagen is the canary in China’s automotive coal mine",
-     "published": "2026-12-25T12:00:00+00:00",
-     "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]"
+     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+     "published": "2026-12-26T12:00:00+00:00",
+     "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]"
     }
    ]
   }
