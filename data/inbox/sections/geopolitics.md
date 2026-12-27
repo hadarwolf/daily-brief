@@ -18,141 +18,141 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Christmas - AP News",
-     "published": "2026-12-27T09:23:07+00:00",
-     "summary": "Christmas AP News"
-    },
-    {
-     "ref": "ap_world#1",
      "title": "Gadi Eisenkot - AP News",
-     "published": "2026-12-27T09:23:06+00:00",
+     "published": "2026-12-27T09:55:23+00:00",
      "summary": "Gadi Eisenkot AP News"
     },
     {
+     "ref": "ap_world#1",
+     "title": "Minnesota - AP News",
+     "published": "2026-12-27T09:55:22+00:00",
+     "summary": "Minnesota AP News"
+    },
+    {
      "ref": "ap_world#2",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-27T09:21:02+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+     "title": "New York City - AP News",
+     "published": "2026-12-27T09:45:26+00:00",
+     "summary": "New York City AP News"
     },
     {
      "ref": "ap_world#3",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2026-12-27T09:43:22+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Christmas - AP News",
+     "published": "2026-12-27T09:43:21+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "College Football Full FBS Schedule - AP News",
+     "published": "2026-12-27T09:27:06+00:00",
+     "summary": "College Football Full FBS Schedule AP News"
+    },
+    {
+     "ref": "ap_world#6",
      "title": "New York - AP News",
      "published": "2026-12-27T09:21:02+00:00",
      "summary": "New York AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#7",
      "title": "Military and defense - AP News",
      "published": "2026-12-27T09:19:04+00:00",
      "summary": "Military and defense AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#8",
      "title": "California - AP News",
      "published": "2026-12-27T09:13:04+00:00",
      "summary": "California AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#9",
      "title": "Latest news - AP News",
      "published": "2026-12-27T09:13:02+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#10",
      "title": "War and unrest - AP News",
      "published": "2026-12-27T09:13:02+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#11",
      "title": "Asia Pacific - AP News",
      "published": "2026-12-27T09:13:02+00:00",
      "summary": "Asia Pacific AP News"
     },
     {
-     "ref": "ap_world#9",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2026-12-27T09:13:01+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#10",
+     "ref": "ap_world#12",
      "title": "College football | Latest News & Updates - AP News",
      "published": "2026-12-27T09:13:01+00:00",
      "summary": "College football | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#13",
      "title": "General news - AP News",
      "published": "2026-12-27T09:13:01+00:00",
      "summary": "General news AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#14",
      "title": "Soccer - AP News",
      "published": "2026-12-27T09:07:13+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Ukraine - AP News",
      "published": "2026-12-27T09:07:12+00:00",
      "summary": "Ukraine AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "Georgia - AP News",
      "published": "2026-12-27T09:01:56+00:00",
      "summary": "Georgia AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "College sports - AP News",
      "published": "2026-12-27T09:01:54+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Women’s hockey - AP News",
      "published": "2026-12-27T08:58:57+00:00",
      "summary": "Women’s hockey AP News"
     },
     {
-     "ref": "ap_world#17",
-     "title": "Minnesota - AP News",
-     "published": "2026-12-27T08:57:06+00:00",
-     "summary": "Minnesota AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "New York City - AP News",
-     "published": "2026-12-27T08:46:58+00:00",
-     "summary": "New York City AP News"
-    },
-    {
      "ref": "ap_world#19",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-12-27T08:45:03+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-27T07:52:54+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "College Football Full FBS Schedule - AP News",
-     "published": "2026-12-27T08:27:02+00:00",
-     "summary": "College Football Full FBS Schedule AP News"
-    },
-    {
-     "ref": "ap_world#21",
      "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
      "published": "2026-12-27T07:15:00+00:00",
      "summary": "A helicopter crash on a Nepal mountain kills all 4 aboard AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#21",
      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing - AP News",
      "published": "2026-12-27T07:12:00+00:00",
      "summary": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing AP News"
+    },
+    {
+     "ref": "ap_world#22",
+     "title": "Sports - AP News",
+     "published": "2026-12-27T06:34:33+00:00",
+     "summary": "Sports AP News"
     },
     {
      "ref": "ap_world#23",
@@ -396,147 +396,147 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+     "published": "2026-12-27T09:50:46+00:00",
+     "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
+     "published": "2026-12-27T09:42:19+00:00",
+     "summary": "Israeli shelling damages water pumping station in southern Syria Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
+     "published": "2026-12-27T09:41:36+00:00",
+     "summary": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say - Reuters",
      "published": "2026-12-27T09:04:38+00:00",
      "summary": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#4",
      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
      "published": "2026-12-27T07:34:30+00:00",
      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#5",
      "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
      "published": "2026-12-27T07:27:12+00:00",
      "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#6",
      "title": "Four killed in Nepal helicopter crash - Reuters",
      "published": "2026-12-27T07:22:41+00:00",
      "summary": "Four killed in Nepal helicopter crash Reuters"
     },
     {
-     "ref": "reuters_world#4",
-     "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
-     "published": "2026-12-27T07:10:53+00:00",
-     "summary": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion Reuters"
-    },
-    {
-     "ref": "reuters_world#5",
-     "title": "Israeli military kills Hezbollah commander, group says - Reuters",
-     "published": "2026-12-27T06:09:21+00:00",
-     "summary": "Israeli military kills Hezbollah commander, group says Reuters"
-    },
-    {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#7",
      "title": "Three children, one woman stabbed to death in Florida - Reuters",
      "published": "2026-12-27T01:29:46+00:00",
      "summary": "Three children, one woman stabbed to death in Florida Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#8",
      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
      "published": "2026-12-27T00:42:33+00:00",
      "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#9",
      "title": "Iraq puts security forces on highest alert after militia threat - Reuters",
      "published": "2026-12-26T23:57:38+00:00",
      "summary": "Iraq puts security forces on highest alert after militia threat Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
      "published": "2026-12-26T21:47:31+00:00",
      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#11",
      "title": "OSCE agrees four-year plan for future chairs, Switzerland says - Reuters",
      "published": "2026-12-26T21:35:43+00:00",
      "summary": "OSCE agrees four-year plan for future chairs, Switzerland says Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#12",
      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
      "published": "2026-12-26T21:27:11+00:00",
      "summary": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
      "published": "2026-12-26T19:35:43+00:00",
      "summary": "Brazil retirement home fire kills at least 14 on Christmas Day Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
      "published": "2026-12-26T19:23:37+00:00",
      "summary": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
      "published": "2026-12-26T17:11:21+00:00",
      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
      "published": "2026-12-26T16:47:30+00:00",
      "summary": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
      "published": "2026-12-26T15:16:36+00:00",
      "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
      "published": "2026-12-26T15:02:27+00:00",
      "summary": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF - Reuters",
      "published": "2026-12-26T14:52:34+00:00",
      "summary": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
      "published": "2026-12-26T14:06:09+00:00",
      "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism - Reuters",
      "published": "2026-12-26T13:41:43+00:00",
      "summary": "Maldives reassures tourists over Christmas celebrations after ban drew criticism Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
      "published": "2026-12-26T13:18:25+00:00",
      "summary": "US warship spotted off Cuba as fears of military strike mount Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
      "published": "2026-12-26T11:35:15+00:00",
      "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
-     "published": "2026-12-26T09:26:14+00:00",
-     "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters"
     }
    ]
   }

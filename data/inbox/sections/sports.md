@@ -41,6 +41,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
   "matches": {
    "yesterday": [
     {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T12:30:00Z",
+     "home": "Sheffield Utd",
+     "away": "Middlesbrough",
+     "status": "FINISHED",
+     "score": "1-0"
+    },
+    {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-26T12:30:00Z",
      "home": "Aston Villa",
@@ -51,42 +59,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T12:30:00Z",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T12:30:00Z",
      "home": "Bolton",
      "away": "Burnley",
      "status": "FINISHED",
      "score": "2-1"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Lincoln City",
-     "away": "West Brom",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "status": "FINISHED",
-     "score": "0-4"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Wolverhampton",
-     "away": "Swansea",
-     "status": "FINISHED",
-     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -115,18 +91,26 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "Cardiff",
-     "away": "Millwall",
+     "home": "Lincoln City",
+     "away": "West Brom",
      "status": "FINISHED",
-     "score": "0-1"
+     "score": "0-0"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Fulham",
+     "away": "Brighton Hove",
+     "status": "FINISHED",
+     "score": "0-4"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-26T15:00:00Z",
-     "home": "West Ham",
-     "away": "Norwich",
+     "home": "Wolverhampton",
+     "away": "Swansea",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -175,6 +159,22 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Brentford",
      "status": "FINISHED",
      "score": "0-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "Cardiff",
+     "away": "Millwall",
+     "status": "FINISHED",
+     "score": "0-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-26T15:00:00Z",
+     "home": "West Ham",
+     "away": "Norwich",
+     "status": "FINISHED",
+     "score": "1-1"
     },
     {
      "competition": "Premier League",
@@ -864,135 +864,135 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
-     "title": "Final bows and empty thrones: 24 defining sporting icons who retired in 2026 - Dailyhunt",
-     "published": "2026-12-27T07:29:32+00:00",
-     "summary": "Final bows and empty thrones: 24 defining sporting icons who retired in 2026 Dailyhunt"
-    },
-    {
-     "ref": "gnews_inter_miami#1",
      "title": "Messi Says Father’s Death Diminished His Love For Football - LEADERSHIP Newspapers",
      "published": "2026-12-27T07:28:32+00:00",
      "summary": "Messi Says Father’s Death Diminished His Love For Football LEADERSHIP Newspapers"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#1",
      "title": "Seattle Sounders FC (crinner) vs Inter Miami CF (Smetana) on 27 Dec, 06:38 in ESportsBattle MLS | Football.com Ghana Live Betting - Football.com",
      "published": "2026-12-27T06:26:05+00:00",
      "summary": "Seattle Sounders FC (crinner) vs Inter Miami CF (Smetana) on 27 Dec, 06:38 in ESportsBattle MLS | Football.com Ghana Live Betting Football.com"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#2",
      "title": "Messi's $1.1bn empire: two Spanish clubs bought, $65m in new deals in 2026 - 懂球帝",
      "published": "2026-12-27T05:34:00+00:00",
      "summary": "Messi's $1.1bn empire: two Spanish clubs bought, $65m in new deals in 2026 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami CF (ASSASSIN) v LA Galaxy (DIRECTOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T05:13:54+00:00",
      "summary": "Inter Miami CF (ASSASSIN) v LA Galaxy (DIRECTOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#4",
      "title": "MLS Transfer news LIVE: Red Bull New York land Beavers, Rochet to Inter Miami? - https://www.transfermarkt.us/",
      "published": "2026-12-27T03:45:29+00:00",
      "summary": "MLS Transfer news LIVE: Red Bull New York land Beavers, Rochet to Inter Miami? https://www.transfermarkt.us/"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#5",
      "title": "Inter Miami CF (ASSASSIN) v Atlanta United (CHASER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T03:29:46+00:00",
      "summary": "Inter Miami CF (ASSASSIN) v Atlanta United (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#6",
      "title": "LA Galaxy (DIRECTOR) v Inter Miami CF (ASSASSIN) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T03:17:45+00:00",
      "summary": "LA Galaxy (DIRECTOR) v Inter Miami CF (ASSASSIN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#7",
      "title": "Messi's record $20.4 million salary dwarfs entire MLS teams - New Age BD",
      "published": "2026-12-27T02:13:33+00:00",
      "summary": "Messi's record $20.4 million salary dwarfs entire MLS teams New Age BD"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#8",
      "title": "Could Cruz Azul Face Inter Miami in the Round of 16? Here’s What’s on the Line! - Soy Futbol",
      "published": "2026-12-27T01:25:37+00:00",
      "summary": "Could Cruz Azul Face Inter Miami in the Round of 16? Here’s What’s on the Line! Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami CF (GREED) v Whitecaps FC (KINGSLAYER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T00:43:24+00:00",
      "summary": "Inter Miami CF (GREED) v Whitecaps FC (KINGSLAYER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#10",
      "title": "Whitecaps FC (KINGSLAYER) v Inter Miami CF (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-26T23:22:36+00:00",
      "summary": "Whitecaps FC (KINGSLAYER) v Inter Miami CF (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#11",
      "title": "MLS in Review: Six Storylines That Defined the 2026 Season - LiveScore",
      "published": "2026-12-26T23:14:28+00:00",
      "summary": "MLS in Review: Six Storylines That Defined the 2026 Season LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "Whitecaps FC (KINGSLAYER) v Inter Miami CF (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-26T22:47:11+00:00",
      "summary": "Whitecaps FC (KINGSLAYER) v Inter Miami CF (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Cristiano Ronaldo outscores Lionel Messi in 2026 club goals, but remains far behind Ivan Toney - World Soccer Talk",
      "published": "2026-12-26T22:34:00+00:00",
      "summary": "Cristiano Ronaldo outscores Lionel Messi in 2026 club goals, but remains far behind Ivan Toney World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Germán Berterame may leave Inter Miami; Club América is watching - Tu Futbolero",
      "published": "2026-12-26T22:12:01+00:00",
      "summary": "Germán Berterame may leave Inter Miami; Club América is watching Tu Futbolero"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "Mexican media: Club America interested in signing Inter Miami CF forward Germán Berterame - 懂球帝",
      "published": "2026-12-26T21:44:00+00:00",
      "summary": "Mexican media: Club America interested in signing Inter Miami CF forward Germán Berterame 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#16",
      "title": "Lionel Messi’s Inter Miami reportedly face potential German Berterame exit as a Mexican giant shows interest - World Soccer Talk",
      "published": "2026-12-26T21:12:00+00:00",
      "summary": "Lionel Messi’s Inter Miami reportedly face potential German Berterame exit as a Mexican giant shows interest World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#17",
      "title": "How MLS will look for Lionel Messi and Co in 2027 with 'sprint season' and major conference realignment - The Sun",
      "published": "2026-12-26T18:14:31+00:00",
      "summary": "How MLS will look for Lionel Messi and Co in 2027 with 'sprint season' and major conference realignment The Sun"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#18",
      "title": "CF Montréal vs. Atlanta United: Live game updates, stats, play-by-play - Yahoo Sports",
      "published": "2026-12-26T18:00:39+00:00",
      "summary": "CF Montréal vs. Atlanta United: Live game updates, stats, play-by-play Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#19",
      "title": "LATEST MOBILE PHONES - ABP Live English",
      "published": "2026-12-26T16:29:37+00:00",
      "summary": "LATEST MOBILE PHONES ABP Live English"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "Germán Berterame Flops at Inter Miami—Could a Liga MX Comeback Be on the Cards? - Soy Futbol",
      "published": "2026-12-26T16:25:26+00:00",
      "summary": "Germán Berterame Flops at Inter Miami—Could a Liga MX Comeback Be on the Cards? Soy Futbol"
+    },
+    {
+     "ref": "gnews_inter_miami#21",
+     "title": "LAFC reportedly targets Cruz Azul goalkeeper Kevin Mier to replace Hugo Lloris in 2027 - Pasión Fútbol",
+     "published": "2026-12-26T15:28:01+00:00",
+     "summary": "LAFC reportedly targets Cruz Azul goalkeeper Kevin Mier to replace Hugo Lloris in 2027 Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#22",
@@ -1056,75 +1056,75 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#6",
+     "title": "Gary Trent Jr. Postgame Interview | Trail Blazers 113, Washington Wizards 123 | Dec. 26, 2026 - FOX Sports",
+     "published": "2026-12-26T22:55:07+00:00",
+     "summary": "Gary Trent Jr. Postgame Interview | Trail Blazers 113, Washington Wizards 123 | Dec. 26, 2026 FOX Sports"
+    },
+    {
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Scores 9 Points In Loss To Wizards - FanDuel",
      "published": "2026-12-26T21:30:29+00:00",
      "summary": "Deni Avdija Scores 9 Points In Loss To Wizards FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#7",
-     "title": "Nets' Ben Saraf details how G League stint is improving his game - Yahoo Sports",
-     "published": "2026-12-26T21:20:38+00:00",
-     "summary": "Nets' Ben Saraf details how G League stint is improving his game Yahoo Sports"
+     "ref": "gnews_israeli_nba#8",
+     "title": "Nets' Ben Saraf details how G League stint is improving his game - Nets Wire",
+     "published": "2026-12-26T21:20:00+00:00",
+     "summary": "Nets' Ben Saraf details how G League stint is improving his game Nets Wire"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "2 Winners, 4 Losers in Blazers Loss vs. Wizards - Yahoo",
      "published": "2026-12-26T20:43:39+00:00",
      "summary": "2 Winners, 4 Losers in Blazers Loss vs. Wizards Yahoo"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Deni Avdija finishes through contact, 12/26/2026 - Yahoo Sports",
      "published": "2026-12-26T20:42:23+00:00",
      "summary": "Deni Avdija finishes through contact, 12/26/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija opens up about personal struggles after sitting out key minutes - Israel National News",
      "published": "2026-12-26T20:36:00+00:00",
      "summary": "Deni Avdija opens up about personal struggles after sitting out key minutes Israel National News"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Portland vs Washington: Points - Coinbase",
      "published": "2026-12-26T19:53:00+00:00",
      "summary": "Portland vs Washington: Points Coinbase"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:21:19+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:14:22+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Ben Saraf News: Heading to G League - RotoWire",
      "published": "2026-12-26T15:12:50+00:00",
      "summary": "Ben Saraf News: Heading to G League RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston - OregonLive.com",
      "published": "2026-12-26T14:00:00+00:00",
      "summary": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston OregonLive.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide - roundtable.io",
      "published": "2026-12-26T13:00:52+00:00",
      "summary": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide roundtable.io"
-    },
-    {
-     "ref": "gnews_israeli_nba#17",
-     "title": "Three Charged Matchups to Monitor in Bracing for Trail Blazers, the Team the Wizards Helped Build - Yahoo Sports",
-     "published": "2026-12-26T04:31:00+00:00",
-     "summary": "Three Charged Matchups to Monitor in Bracing for Trail Blazers, the Team the Wizards Helped Build Yahoo Sports"
     },
     {
      "ref": "gnews_israeli_nba#18",

@@ -65,12 +65,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
      "published": "2026-12-25T14:17:16+00:00",
      "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#6",
-     "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
-     "published": "2026-12-25T09:35:59+00:00",
-     "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע"
     }
    ]
   },
@@ -82,67 +76,67 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "published": "2026-12-26T21:18:28+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 165 # Comments: 40"
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 167 # Comments: 40"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "UK Pirate Radio – Archive of British pirate radio stations",
      "published": "2026-12-26T20:44:20+00:00",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 183 # Comments: 52"
+     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 184 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "C/C++: Faster Than Light Compiler",
      "published": "2026-12-26T20:23:20+00:00",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 159 # Comments: 143"
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 162 # Comments: 149"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
      "published": "2026-12-26T20:01:22+00:00",
-     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 267 # Comments: 13"
+     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 292 # Comments: 17"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
      "published": "2026-12-26T17:35:31+00:00",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 195 # Comments: 84"
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 197 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
      "published": "2026-12-26T16:19:19+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1015 # Comments: 399"
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1029 # Comments: 402"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "The bitter lesson of biology: Compute doesn’t always win",
      "published": "2026-12-26T14:51:39+00:00",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 382 # Comments: 391"
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 388 # Comments: 397"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
      "published": "2026-12-26T06:07:48+00:00",
-     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 225 # Comments: 62"
+     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 227 # Comments: 65"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
      "published": "2026-12-26T00:31:37+00:00",
-     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 317 # Comments: 76"
+     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 318 # Comments: 76"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Roughly Here: Finds where you are from network delay alone",
      "published": "2026-12-25T20:55:43+00:00",
-     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 296 # Comments: 127"
+     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 299 # Comments: 128"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
      "published": "2026-12-25T19:02:26+00:00",
-     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 186 # Comments: 41"
+     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 188 # Comments: 43"
     }
    ]
   },
