@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-27",
+  "questions": [
+    {
+      "id": "quiz-mancity-donnarumma",
+      "section": "sports",
+      "story_id": "mancity-donnarumma-crisis",
+      "answer_index": 1,
+      "en": {
+        "question": "What did Manchester City's manager Enzo Maresca say after goalkeeper Gianluigi Donnarumma made another high-profile error against Newcastle?",
+        "options": [
+          "That Donnarumma would be suspended by the club",
+          "That Donnarumma may need a rest",
+          "That the club would sign a new goalkeeper in January",
+          "That the referee was responsible for the goal"
+        ],
+        "explanation": "Maresca, who has generally defended Donnarumma, said this time that he may need a rest after yet another costly mistake."
+      },
+      "he": {
+        "question": "מה אמר המאמן של מנצ'סטר סיטי, אנצו מארסקה, אחרי שהשוער ג'יאנלואיג'י דונארומה ביצע עוד טעות בולטת מול ניוקאסל?",
+        "options": [
+          "שדונארומה יושעה על ידי המועדון",
+          "שדונארומה עשוי להזדקק למנוחה",
+          "שהמועדון יחתים שוער חדש בינואר",
+          "שהשופט אחראי לשער"
+        ],
+        "explanation": "מארסקה, שבדרך כלל הגן על דונארומה, אמר הפעם שהוא עשוי להזדקק למנוחה אחרי עוד טעות יקרה."
+      }
+    },
+    {
+      "id": "quiz-hapoalim-ai-cuts",
+      "section": "business",
+      "story_id": "hapoalim-ai-cost-cutting",
+      "answer_index": 2,
+      "en": {
+        "question": "Why is Bank Hapoalim's CEO pushing a plan to cut 1,450 jobs by 2028, according to the bank?",
+        "options": [
+          "The bank reported a quarterly loss and needs to cut costs immediately",
+          "A government regulation requiring smaller banking workforces",
+          "Competition from digital-only banks and AI reducing the need for staff",
+          "A merger with rival bank Leumi"
+        ],
+        "explanation": "The plan is driven by digital banks expanding in Israel and AI cutting the need for service and back-office staff, not by a loss, regulation, or merger."
+      },
+      "he": {
+        "question": "לפי הבנק, מדוע מנכ\"ל בנק הפועלים דוחף תוכנית לצמצם 1,450 משרות עד 2028?",
+        "options": [
+          "הבנק דיווח על הפסד רבעוני וצריך לקצץ בעלויות באופן מיידי",
+          "תקנה ממשלתית המחייבת צמצום כוח אדם בבנקים",
+          "תחרות מהבנקים הדיגיטליים ובינה מלאכותית שמצמצמת את הצורך בכוח אדם",
+          "מיזוג עם הבנק המתחרה לאומי"
+        ],
+        "explanation": "התוכנית מונעת מהתרחבות הבנקים הדיגיטליים בישראל ומבינה מלאכותית שמצמצמת את הצורך בכוח אדם בשירות ובמשרדי אחורה, ולא מהפסד, תקנה או מיזוג."
+      }
+    },
+    {
+      "id": "quiz-open-models-catch-up",
+      "section": "tech",
+      "story_id": "open-models-catch-up",
+      "answer_index": 3,
+      "en": {
+        "question": "According to the Epoch AI analysis, roughly how long does it now take an open-weight AI model to match the capability of the best closed frontier models?",
+        "options": [
+          "About 5 years",
+          "They already match on release",
+          "About 11 days",
+          "About 11 months"
+        ],
+        "explanation": "Epoch AI found the gap between open-weight and closed frontier models has narrowed to roughly 11 months, and is still shrinking."
+      },
+      "he": {
+        "question": "לפי הניתוח של Epoch AI, כמה זמן לוקח כיום למודל בינה מלאכותית בקוד פתוח להדביק את היכולות של המודלים הסגורים המובילים?",
+        "options": [
+          "כ-5 שנים",
+          "הם כבר שווים ברגע השחרור",
+          "כ-11 ימים",
+          "כ-11 חודשים"
+        ],
+        "explanation": "Epoch AI מצאו שהפער בין מודלים בקוד פתוח למודלים סגורים מובילים הצטמצם לכ-11 חודשים, והוא ממשיך להצטמצם."
+      }
+    }
+  ]
+}

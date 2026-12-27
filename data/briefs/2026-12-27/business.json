@@ -1,0 +1,86 @@
+{
+  "section": "business",
+  "date": "2026-12-27",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-27T03:48:48+00:00",
+  "stories": [
+    {
+      "id": "hapoalim-ai-cost-cutting",
+      "kind": "analysis",
+      "en": {
+        "headline": "Bank Hapoalim Squares Off With Its Union Over an AI-Driven Cost Cut",
+        "scroll": "Bank Hapoalim plans to cut 1,450 jobs by 2028 to offset digital-bank competition and AI automation, and its employees' union is threatening a full strike in response.",
+        "coffee": "Bank Hapoalim's CEO, Antebi, has opened a confrontation with the bank's workforce over a sweeping efficiency plan. The drivers are competitive, not just cost-driven: digital-only banks are expanding in Israel, and AI is cutting the need for service and back-office staff industry-wide. Rival Leumi has already overtaken Hapoalim this year in both profit and stock performance, adding urgency to the plan.\n\nThe numbers are concrete: Hapoalim aims to shrink headcount by 1,450 positions by 2028, and is running ahead of schedule - roughly 850 employees have left or are expected to leave, net, by the end of 2026, versus an original target of just 770 by the end of 2028. If the plan is fully realized, the bank estimates it could add about 200 million shekels to annual net profit, with cumulative pre-tax savings reaching roughly 400 million shekels on an annualized basis.\n\nThe bank's employee union isn't accepting this quietly. Its chair said the union \"will not lend a hand to employee layoffs\" and will use \"every means available, including a full shutdown of the bank's operations.\" Markets, meanwhile, read the plan as margin-positive for Hapoalim specifically: in a week the TA35 index fell 0.8%, Hapoalim's own shares rose about 1%. Watch whether this ends in a negotiated attrition deal or an actual strike, and whether rival banks announce similar programs.",
+        "deep": "## Background\n\nIsrael's banking sector has long been dominated by a handful of large banks - Hapoalim, Leumi, Discount, Mizrahi-Tefahot and smaller players - that earned stable profits with limited competition. That's starting to change on two fronts at once. Digital-only banks are expanding their footprint in Israel, chipping away at the convenience advantage the incumbents used to have. Separately, the same AI tools reshaping white-collar work everywhere are letting banks automate services and back-office tasks once handled by tellers, clerks and call-center staff.\n\nEconomists judge how efficiently a bank is run using a cost-to-income ratio: how much the bank spends to generate each unit of revenue. A bank that sheds labor costs without losing revenue improves its operating leverage - the degree to which profit grows faster than revenue once a fixed cost base is covered by a relatively stable income stream. That's the economic logic behind Hapoalim's move: cut the cost side, and under unchanged revenue, net profit rises disproportionately.\n\nIsraeli banking is also heavily unionized, and outright mass layoffs are rare and politically costly. Banks typically manage headcount down through attrition - simply not replacing employees who retire or resign - rather than firing people directly. That context matters for reading the numbers below: a \"1,450 job cut\" in this sector usually means a multi-year attrition target, not a single layoff announcement.\n\n## The Story\n\nBank Hapoalim CEO Antebi has opened a direct confrontation with the bank's workforce over an efficiency plan driven by two pressures: Israel's expanding digital banks and the AI wave trimming the need for service and processing staff across the industry. Rival Leumi has pulled ahead of Hapoalim this year both in profit and in share-price performance, adding urgency to the push.\n\nThe specifics: Hapoalim plans to shrink its headcount by 1,450 positions by 2028. It is already running ahead of its own schedule - about 850 employees have retired or are expected to retire, net, by the end of 2026, compared with an original target of just 770 by the end of 2028. If the plan is carried out in full, Hapoalim estimates it could add roughly 200 million shekels to annual net profit, with cumulative savings reaching about 400 million shekels pre-tax on an annualized basis.\n\nThe bank's employee union is not taking this quietly. Its chair said: \"We will not lend a hand to employee layoffs. We will act with every means available to us, including a full shutdown of the bank's operations\" - a direct strike threat aimed at stopping the plan from tipping from voluntary attrition into forced cuts.\n\nMarkets have so far read this as good news for Hapoalim specifically: in a week the TA35 index fell 0.8%, Hapoalim's own share price rose about 1%, suggesting investors see the restructuring as margin-positive even as the broader index pulled back.\n\n## Second-order effects\n\nIf Hapoalim pushes this through, the other large Israeli banks face pressure to match it or risk falling further behind on profitability and valuation - a classic competitive dynamic in which one player's efficiency gain forces rivals to respond or lose ground. That could mean a sector-wide wave of attrition-driven headcount reduction, concentrated in the roles AI can most easily replace: data entry, routine customer service, standard back-office processing.\n\nA strike at a major bank is also a systemic risk in miniature. Banks process payments, clear checks and run ATM networks - services the public treats as always-on infrastructure. Even the threat of a partial shutdown gives the union real leverage, because the political and reputational cost of disrupting basic banking services is high for both management and regulators.\n\nThere's a broader labor-market story underneath this, too. Israel's tech-heavy economy is already debating how AI reshapes white-collar employment - a separate item this week noted that Israeli high-tech raised a record 20 billion dollars in 2026 while employing fewer people than before. Banking, traditionally a stable, well-paid, unionized employer of the Israeli middle class, running into the same dynamic signals that AI-driven headcount reduction is moving well beyond the tech sector that produced the technology in the first place.\n\n## What to watch next\n\nWhether Hapoalim and the union reach a negotiated attrition deal or this escalates into an actual strike; whether Leumi, Discount or Mizrahi-Tefahot announce comparable efficiency programs of their own; and whether Hapoalim's next quarterly results show the savings actually showing up in its cost-to-income ratio - which would validate the bet that AI-enabled efficiency, not just market share, is what decides which Israeli bank wins over the next few years."
+      },
+      "he": {
+        "headline": "בנק הפועלים מול ארגון העובדים: קיצוצים בעידן ה-AI והבנקים הדיגיטליים",
+        "scroll": "בנק הפועלים מתכנן לצמצם 1,450 משרות עד 2028 כדי להתמודד עם בנקים דיגיטליים ועם AI, וארגון העובדים מאיים בשביתה כללית.",
+        "coffee": "מנכ\"ל בנק הפועלים, ענתבי, פתח בעימות ישיר מול עובדי הבנק סביב תוכנית התייעלות (efficiency plan) רחבת היקף. הסיבות תחרותיות ולא רק תקציביות: הבנקים הדיגיטליים מתרחבים בישראל, וה-AI מצמצם את הצורך בכוח אדם בשירות ובמשרדי אחורה (back office) בכל הענף. המתחרה הגדול, בנק לאומי, כבר עקף השנה את הפועלים גם ברווח וגם בביצועי המניה, מה שמוסיף דחיפות לתוכנית.\n\nהמספרים קונקרטיים: הפועלים שואף לצמצם את מצבת העובדים ב-1,450 משרות עד 2028, וכבר מקדים את לוח הזמנים - עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת יעד מקורי של 770 בלבד עד סוף 2028. אם התוכנית תמומש במלואה, מעריכים בבנק שהיא עשויה להוסיף כ-200 מיליון שקל לרווח הנקי השנתי, כאשר החיסכון המצטבר צפוי להסתכם בכ-400 מיליון שקל לפני מס במונחי שנה מלאה.\n\nארגון העובדים לא שותק. יו\"ר הארגון אמר כי \"לא ניתן יד לפיטורי עובדים\" וכי הארגון \"יפעל בכל האמצעים העומדים לרשותו, לרבות השבתה מלאה של פעילות הבנק\". בשוק ההון, לעומת זאת, התוכנית נקלטה כחיובית דווקא עבור הפועלים: בשבוע שבו מדד ת\"א 35 ירד ב-0.8%, מניית הפועלים עצמה עלתה כ-1%. לעקוב אחרי: האם זה ייגמר בהסכם שחיקה מוסכם או בשביתה בפועל, והאם בנקים מתחרים יכריזו על תוכניות דומות.",
+        "deep": "## רקע\n\nענף הבנקאות הישראלי נשלט שנים ארוכות על ידי קומץ בנקים גדולים - הפועלים, לאומי, דיסקונט, מזרחי-טפחות ושחקנים קטנים יותר - שהניבו רווחים יציבים בתנאי תחרות מוגבלת. זה מתחיל להשתנות בשתי חזיתות במקביל. בנקים דיגיטליים (digital banks) מרחיבים את נוכחותם בישראל, ומכרסמים ביתרון הנוחות שהיה לבנקים הוותיקים. במקביל, אותם כלי בינה מלאכותית (AI) שמשנים את עולם העבודה הצווארון-הלבן בכל מקום מאפשרים גם לבנקים להפוך לאוטומטיים שירותים ומשימות משרדיות שבעבר טופלו על ידי פקידים ונציגי מוקד.\n\nכלכלנים בוחנים את היעילות התפעולית של בנק באמצעות יחס עלות-הכנסה (cost-to-income ratio): כמה הבנק מוציא כדי להפיק כל שקל הכנסה. בנק שמצליח לצמצם עלויות שכר בלי לאבד הכנסות משפר את המינוף התפעולי (operating leverage) שלו - המידה שבה הרווח גדל מהר יותר מההכנסה ברגע שבסיס עלויות קבוע מכוסה על ידי זרם הכנסות יחסית יציב. זו הלוגיקה הכלכלית מאחורי המהלך של הפועלים: לקצץ בצד העלויות, ובהינתן הכנסות ללא שינוי, הרווח הנקי יגדל בצורה לא פרופורציונלית.\n\nהבנקאות הישראלית גם מאוגדת מאוד, ופיטורים המוניים ישירים הם נדירים ויקרים פוליטית. בנקים נוהגים לצמצם כוח אדם בעיקר באמצעות שחיקה (attrition) - פשוט לא מחליפים עובדים שפורשים או מתפטרים - במקום לפטר ישירות. זה הקשר חשוב לקריאת המספרים: \"צמצום של 1,450 משרות\" בענף הזה משמעו בדרך כלל יעד שחיקה רב-שנתי, לא הודעת פיטורים חד-פעמית.\n\n## הסיפור\n\nמנכ\"ל בנק הפועלים, ענתבי, פתח בעימות ישיר מול עובדי הבנק סביב תוכנית התייעלות שמונעת משני לחצים: הרחבת הבנקים הדיגיטליים בישראל, וגל ה-AI שמצמצם את הצורך בכוח אדם בשירות ובעיבוד נתונים בכל הענף. המתחרה הגדול, בנק לאומי, עקף השנה את הפועלים גם ברווח וגם בביצועי המניה, מה שמוסיף דחיפות למהלך.\n\nהפרטים: הפועלים מתכנן לצמצם את מצבת העובדים ב-1,450 משרות עד 2028. הבנק כבר מקדים את לוח הזמנים שלו - עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת יעד מקורי של 770 בלבד עד סוף 2028. אם התוכנית תמומש במלואה, מעריכים בבנק שהיא עשויה להוסיף כ-200 מיליון שקל לרווח הנקי השנתי, כשהחיסכון המצטבר צפוי להסתכם בכ-400 מיליון שקל לפני מס במונחי שנה מלאה.\n\nארגון העובדים של הבנק לא שותק מול זה. יו\"ר הארגון אמר: \"לא ניתן יד לפיטורי עובדים. נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק\" - איום ישיר בשביתה שנועד למנוע מהתוכנית לגלוש משחיקה וולונטרית לפיטורים בכפייה.\n\nבשוק ההון, בינתיים, המהלך נקלט כחיובי דווקא עבור הפועלים עצמו: בשבוע שבו מדד ת\"א 35 ירד ב-0.8%, מניית הפועלים עלתה כ-1%, מה שמרמז שמשקיעים רואים בהתייעלות מהלך שתורם לשיפור שולי הרווח (margins), גם כשהמדד הרחב נחלש.\n\n## אפקטים מסדר שני\n\nאם הפועלים יצליח לקדם את התוכנית, שאר הבנקים הגדולים בישראל ייאלצו לשקול מהלך דומה, אחרת הם מסתכנים בפיגור הולך וגדל ברווחיות ובשווי השוק (valuation) שלהם - דינמיקה תחרותית קלאסית שבה שיפור יעילות של שחקן אחד מכריח את המתחרים להגיב או להפסיד נתח. זה עלול לייצר גל רחב של צמצום כוח אדם מבוסס-שחיקה בכל הענף, שיתרכז בתפקידים שה-AI יכול להחליף בקלות יחסית: הזנת נתונים, שירות לקוחות שגרתי ועיבוד משרדי סטנדרטי.\n\nשביתה בבנק גדול היא גם סיכון מערכתי (systemic risk) בזעיר אנפין. בנקים מעבדים תשלומים, מסלקים שיקים ומפעילים רשתות כספומטים - שירותים שהציבור מתייחס אליהם כתשתית שפועלת תמיד. אפילו איום בהשבתה חלקית מעניק לארגון העובדים מינוף משא ומתן (negotiating leverage) אמיתי, כי המחיר הפוליטי והתדמיתי של שיבוש שירותי בנקאות בסיסיים גבוה גם להנהלה וגם לרגולטור.\n\nמתחת לכל זה מסתתר גם סיפור רחב יותר על שוק העבודה. הכלכלה הישראלית, הכבדה-היטק, כבר מתלבטת איך AI משנה את העסקת עובדי הצווארון הלבן - ידיעה נפרדת השבוע ציינה שההייטק הישראלי גייס סכום שיא של 20 מיליארד דולר ב-2026, אך מעסיק פחות עובדים מבעבר. העובדה שגם ענף הבנקאות, שהיה מעסיק יציב, מתוגמל היטב ומאוגד של המעמד הבינוני הישראלי, נתקל באותה דינמיקה, מאותתת שצמצום כוח אדם בהובלת AI חורג הרבה מעבר לענף ההייטק שיצר את הטכנולוגיה מלכתחילה.\n\n## מה הלאה\n\nהאם הפועלים וארגון העובדים יגיעו להסכם שחיקה מוסכם, או שהעימות יסלים לשביתה בפועל; האם לאומי, דיסקונט או מזרחי-טפחות יכריזו על תוכניות התייעלות דומות משלהם; והאם הדוחות הרבעוניים הבאים של הפועלים יראו את החיסכון בא לידי ביטוי בפועל ביחס העלות-הכנסה שלו - מה שיאשש את ההימור שיעילות מבוססת-AI, ולא רק נתח שוק, היא זו שתכריע מי מבנקי ישראל ינצח בשנים הקרובות."
+      },
+      "tags": [
+        "banking",
+        "israel",
+        "ai-automation",
+        "labor"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "כדי לא להפסיד ללאומי ול-AI: ענתבי פותח בקרב מול עובדי בנק הפועלים",
+          "url": "https://www.themarker.com/markets/2026-12-26/ty-article/.premium/000001a2-b236-da91-afeb-fabf70430000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; העובדים מאיימים בשביתה",
+          "url": "https://www.themarker.com/markets/2026-12-25/ty-article/.premium/000001a2-ac47-da91-afeb-ecdf52cf0000"
+        },
+        {
+          "outlet": "TheMarker",
+          "title": "שבוע המסחר ננעל בירידות: ת\"א 35 איבד 0.8%; מניית הפועלים עלתה ב-1%",
+          "url": "https://www.themarker.com/markets/2026-12-25/ty-article-live/.premium/000001a2-abeb-df37-aff6-bbfb73e10000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4232.3799,
+      "prev_close": 4267.71,
+      "change_pct": -0.83,
+      "as_of": "2026-12-25"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7430.9302,
+      "prev_close": 7378.4399,
+      "change_pct": 0.71,
+      "as_of": "2026-12-24"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2824,
+      "prev_close": 3.3075,
+      "change_pct": -0.76,
+      "as_of": "2026-12-26"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.8,
+      "prev_close": 90.65,
+      "change_pct": 0.17,
+      "as_of": "2026-12-24"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 49228.2383,
+      "prev_close": 49856.1289,
+      "change_pct": -1.26,
+      "as_of": "2026-12-27"
+    }
+  }
+}
