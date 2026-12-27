@@ -18,141 +18,141 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2026-12-27T08:54:56+00:00",
+     "summary": "Gadi Eisenkot AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "New York City - AP News",
+     "published": "2026-12-27T08:46:58+00:00",
+     "summary": "New York City AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2026-12-27T08:45:03+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-27T08:43:08+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Christmas - AP News",
+     "published": "2026-12-27T08:32:50+00:00",
+     "summary": "Christmas AP News"
+    },
+    {
+     "ref": "ap_world#5",
      "title": "College Football Full FBS Schedule - AP News",
      "published": "2026-12-27T08:27:02+00:00",
      "summary": "College Football Full FBS Schedule AP News"
     },
     {
-     "ref": "ap_world#1",
+     "ref": "ap_world#6",
      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
      "published": "2026-12-27T08:20:52+00:00",
      "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#2",
-     "title": "Christmas - AP News",
-     "published": "2026-12-27T08:18:50+00:00",
-     "summary": "Christmas AP News"
-    },
-    {
-     "ref": "ap_world#3",
+     "ref": "ap_world#7",
      "title": "Women’s hockey - AP News",
      "published": "2026-12-27T08:00:03+00:00",
      "summary": "Women’s hockey AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#8",
      "title": "Latest news - AP News",
      "published": "2026-12-27T07:27:22+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#9",
+     "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
+     "published": "2026-12-27T07:15:00+00:00",
+     "summary": "A helicopter crash on a Nepal mountain kills all 4 aboard AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing - AP News",
      "published": "2026-12-27T07:12:00+00:00",
      "summary": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "Tribeca Loyal holds Sydney to Hobart lead as light winds slow the fleet - AP News",
-     "published": "2026-12-27T06:21:00+00:00",
-     "summary": "Tribeca Loyal holds Sydney to Hobart lead as light winds slow the fleet AP News"
+     "ref": "ap_world#11",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-27T06:52:43+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#12",
+     "title": "General news - AP News",
+     "published": "2026-12-27T06:46:04+00:00",
+     "summary": "General news AP News"
+    },
+    {
+     "ref": "ap_world#13",
      "title": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1 - AP News",
      "published": "2026-12-27T06:10:00+00:00",
      "summary": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1 AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#14",
      "title": "Serbia votes in presidential election in the wake of deadly factory blasts - AP News",
      "published": "2026-12-27T06:03:00+00:00",
      "summary": "Serbia votes in presidential election in the wake of deadly factory blasts AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#15",
      "title": "Soccer - AP News",
      "published": "2026-12-27T05:50:55+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#10",
-     "title": "Anton Forsberg makes 31 saves as Kings start crucial stretch by beating Mammoth 4-0 - AP News",
-     "published": "2026-12-27T05:49:00+00:00",
-     "summary": "Anton Forsberg makes 31 saves as Kings start crucial stretch by beating Mammoth 4-0 AP News"
-    },
-    {
-     "ref": "ap_world#11",
+     "ref": "ap_world#16",
      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months - AP News",
      "published": "2026-12-27T05:47:00+00:00",
      "summary": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "General news - AP News",
-     "published": "2026-12-27T05:38:06+00:00",
-     "summary": "General news AP News"
-    },
-    {
-     "ref": "ap_world#13",
+     "ref": "ap_world#17",
      "title": "US opens world junior hockey championship with 6-3 victory over Germany - AP News",
      "published": "2026-12-27T05:30:00+00:00",
      "summary": "US opens world junior hockey championship with 6-3 victory over Germany AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-27T04:55:15+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#18",
      "title": "Sports - AP News",
-     "published": "2026-12-27T04:39:37+00:00",
+     "published": "2026-12-27T05:22:35+00:00",
      "summary": "Sports AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#19",
      "title": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th - AP News",
      "published": "2026-12-27T04:28:00+00:00",
      "summary": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#20",
      "title": "Marriott gets his points, UCF ends Minnesota’s 9-game bowl winning streak at Cactus Bowl - AP News",
      "published": "2026-12-27T03:55:00+00:00",
      "summary": "Marriott gets his points, UCF ends Minnesota’s 9-game bowl winning streak at Cactus Bowl AP News"
     },
     {
-     "ref": "ap_world#18",
-     "title": "Alex Tuch has 5th career hat trick to lead Capitals to 6-4 win over Blue Jackets - AP News",
-     "published": "2026-12-27T03:47:00+00:00",
-     "summary": "Alex Tuch has 5th career hat trick to lead Capitals to 6-4 win over Blue Jackets AP News"
-    },
-    {
-     "ref": "ap_world#19",
+     "ref": "ap_world#21",
      "title": "Professional Women’s Hockey League Glance - AP News",
      "published": "2026-12-27T03:11:00+00:00",
      "summary": "Professional Women’s Hockey League Glance AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#22",
      "title": "Russia-Ukraine | Breaking News & Live Updates - AP News",
      "published": "2026-12-27T03:04:19+00:00",
      "summary": "Russia-Ukraine | Breaking News & Live Updates AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl - AP News",
-     "published": "2026-12-27T02:58:54+00:00",
-     "summary": "Northwestern breaks up fourth down pass in 20-14 victory over Virginia in Pinstripe Bowl AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Forsberg breaks 3rd-period tie in the Predators’ 3-1 win over the Red Wings - AP News",
-     "published": "2026-12-27T02:50:00+00:00",
-     "summary": "Forsberg breaks 3rd-period tie in the Predators’ 3-1 win over the Red Wings AP News"
     },
     {
      "ref": "ap_world#23",
@@ -162,9 +162,9 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "ap_world#24",
-     "title": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts - AP News",
-     "published": "2026-12-27T01:41:00+00:00",
-     "summary": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts AP News"
+     "title": "Russia - AP News",
+     "published": "2026-12-27T02:13:40+00:00",
+     "summary": "Russia AP News"
     }
    ]
   },
@@ -174,27 +174,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "published": "2026-12-27T08:33:11+00:00",
+     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
      "published": "2026-12-27T07:45:52+00:00",
      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
      "published": "2026-12-27T07:26:19+00:00",
      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "Hezbollah's top military commander killed in Israeli air strike",
      "published": "2026-12-27T06:48:17+00:00",
      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-     "ref": "bbc_world#3",
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "published": "2026-12-27T02:07:06+00:00",
-     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
      "ref": "bbc_world#4",
@@ -396,27 +396,27 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+     "published": "2026-12-27T07:34:30+00:00",
+     "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
      "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
      "published": "2026-12-27T07:27:12+00:00",
      "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#2",
      "title": "Four killed in Nepal helicopter crash - Reuters",
      "published": "2026-12-27T07:22:41+00:00",
      "summary": "Four killed in Nepal helicopter crash Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#3",
      "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
      "published": "2026-12-27T07:10:53+00:00",
      "summary": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion Reuters"
-    },
-    {
-     "ref": "reuters_world#3",
-     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-     "published": "2026-12-27T06:14:49+00:00",
-     "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters"
     },
     {
      "ref": "reuters_world#4",

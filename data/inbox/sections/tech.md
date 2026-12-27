@@ -82,7 +82,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
      "published": "2026-12-26T21:18:28+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 161 # Comments: 37"
+     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 161 # Comments: 38"
     },
     {
      "ref": "hn_frontpage#1",
@@ -92,57 +92,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-     "published": "2026-12-26T20:01:22+00:00",
-     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 240 # Comments: 13"
+     "title": "C/C++: Faster Than Light Compiler",
+     "published": "2026-12-26T20:23:20+00:00",
+     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 151 # Comments: 132"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-     "published": "2026-12-26T17:35:31+00:00",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 188 # Comments: 83"
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "published": "2026-12-26T20:01:22+00:00",
+     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 251 # Comments: 13"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "published": "2026-12-26T16:19:19+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 987 # Comments: 393"
+     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+     "published": "2026-12-26T17:35:31+00:00",
+     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 189 # Comments: 84"
     },
     {
      "ref": "hn_frontpage#5",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "published": "2026-12-26T16:19:19+00:00",
+     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 993 # Comments: 397"
+    },
+    {
+     "ref": "hn_frontpage#6",
      "title": "Tell HN: Everyone is building something and no one is using anything",
      "published": "2026-12-26T15:10:46+00:00",
      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try beca"
     },
     {
-     "ref": "hn_frontpage#6",
+     "ref": "hn_frontpage#7",
      "title": "The bitter lesson of biology: Compute doesn’t always win",
      "published": "2026-12-26T14:51:39+00:00",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 369 # Comments: 388"
-    },
-    {
-     "ref": "hn_frontpage#7",
-     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-     "published": "2026-12-26T06:07:48+00:00",
-     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 220 # Comments: 59"
+     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 371 # Comments: 390"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-     "published": "2026-12-26T00:31:37+00:00",
-     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 313 # Comments: 75"
+     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+     "published": "2026-12-26T06:07:48+00:00",
+     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 221 # Comments: 60"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Roughly Here: Finds where you are from network delay alone",
-     "published": "2026-12-25T20:55:43+00:00",
-     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 286 # Comments: 125"
+     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+     "published": "2026-12-26T00:31:37+00:00",
+     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 314 # Comments: 75"
     },
     {
      "ref": "hn_frontpage#10",
+     "title": "Roughly Here: Finds where you are from network delay alone",
+     "published": "2026-12-25T20:55:43+00:00",
+     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 289 # Comments: 127"
+    },
+    {
+     "ref": "hn_frontpage#11",
      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
      "published": "2026-12-25T19:02:26+00:00",
-     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 183 # Comments: 39"
+     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 184 # Comments: 40"
     }
    ]
   },
