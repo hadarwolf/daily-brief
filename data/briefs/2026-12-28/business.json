@@ -1,0 +1,91 @@
+{
+  "section": "business",
+  "date": "2026-12-28",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-28T04:04:52+00:00",
+  "stories": [
+    {
+      "id": "ai-debt-insurance-record",
+      "kind": "analysis",
+      "en": {
+        "headline": "The cost of insuring AI-linked debt against default just hit a record — here's what that signals",
+        "scroll": "Credit default swap spreads on AI-linked corporate debt have climbed to record highs, a sign markets are pricing in more default risk from the AI buildout's borrowing binge.",
+        "coffee": "The cost of credit default swaps (CDS) tied to companies financing the AI data-center boom has risen all year and just hit a fresh record, according to the Financial Times. A CDS is effectively insurance against a bond issuer defaulting: a buyer pays an annual premium, quoted in basis points of the bond's face value, and collects a payout if the issuer fails to pay. When that premium rises, it means the market has priced in a higher probability — or a higher expected severity — of default.\n\nWhat makes this notable is the scale of borrowing behind it: hyperscalers and AI infrastructure firms have taken on enormous debt loads to fund chips, data centers and power capacity, counting on AI revenue to eventually cover the bill. Rising CDS spreads don't mean a default is imminent, but they do mean the market's collective bet on that revenue materializing on schedule is getting shakier, even as equity markets for the same companies have, at times, kept rallying — a split that itself is a signal worth watching, since credit markets are often described as the more sober, less euphoric cousin of equity markets.\n\nWhat to watch: whether CDS spreads keep widening even as stock prices hold up, a divergence that has historically preceded broader market stress, and whether any single AI-infrastructure borrower becomes a focal point the way mortgage-backed issuers did in 2007-08.",
+        "deep": "## Background\n\nThe current AI investment cycle has been financed through an unusual mix of equity, cloud-provider cash flow and, increasingly, debt — bonds and loans raised specifically to fund the chips, data centers and electricity capacity that large language models require. Because this debt is relatively new and tied to a technology whose revenue payoff is still uncertain, credit markets have started pricing distinct risk into it, visible through the credit default swap (CDS) market.\n\n## What a CDS actually is\n\nA credit default swap is a derivative contract that functions like insurance on a bond. The buyer of protection pays a running premium — the \"spread,\" quoted in basis points (hundredths of a percentage point) of the bond's notional value per year — to a seller who agrees to pay out if a specified \"credit event,\" typically a default or restructuring, occurs on the underlying debt. If a bond's CDS spread is 200 basis points, a buyer protecting $10 million of that debt pays roughly $200,000 a year; if the issuer defaults, the protection seller compensates the buyer for the loss. Because the price of that insurance is set by supply and demand among sophisticated market participants, the spread functions as a real-time, market-implied estimate of default risk — rising spreads mean the market now assigns higher odds (or higher expected loss) to a default than before.\n\n## The story\n\nThe Financial Times reported that CDS costs on debt linked to the AI buildout have climbed steadily through the year and have now reached a record level. This is happening alongside a broader year of extremes in AI-related finance: Bloomberg's own year-end roundup of 2026's defining trades name AI riches and record IPOs among the year's biggest stories, while the Wall Street Journal has covered how megacap tech stocks have reasserted dominance, with analysts now betting heavily on an expanded set of AI winners beyond the original \"Magnificent Seven.\" The equity story, in other words, has largely stayed bullish even as the credit story has grown more cautious — a divergence that matters because credit investors are typically considered more risk-averse and analytically conservative than equity investors chasing upside. When the two disagree, credit markets have historically been the better early warning system, because a CDS buyer only cares about getting repaid, while a stock buyer can still profit even if the underlying business never turns a reliable profit, as long as someone else is willing to pay more for the shares later.\n\n## Second-order effects\n\nRising CDS spreads make it more expensive for AI-infrastructure borrowers to issue new debt, since new bonds have to offer yields competitive with the market's now-higher risk assessment, which in turn raises the cost of capital for the entire AI buildout at a moment when that buildout is already capital-intensive. If spreads keep widening, it could also start to affect how banks and bond insurers price exposure to the sector more broadly, including to electricity utilities and chipmakers whose fortunes are tied to the same capital cycle. There's also a feedback loop with equity markets: persistent credit stress, even without an actual default, has historically been a leading indicator that equity investors eventually have to reckon with, because it reflects the judgment of market participants whose job is specifically to price the probability of not getting paid back.\n\n## What to watch next\n\nWatch whether spreads keep widening in the new year or stabilize, and watch for any specific issuer becoming a flashpoint the way certain subprime mortgage originators did in 2007. Also worth tracking: whether equity markets for the same AI-infrastructure names start to reflect the credit market's caution, or whether the gap between the two markets' risk assessments keeps growing."
+      },
+      "he": {
+        "headline": "עלות הביטוח על חוב הקשור ל-AI הגיעה לשיא - מה זה מספר לנו",
+        "scroll": "המרווחים בשוק חוזי ה-CDS על חוב תאגידי הקשור ל-AI טיפסו לשיא חדש, סימן לכך שהשווקים מתמחרים סיכון גבוה יותר לחדלות פירעון בעקבות גל ההלוואות של בניית תשתיות ה-AI.",
+        "coffee": "עלות חוזי ה-CDS (Credit Default Swap - החלפת אשראי כושל) הקשורים לחברות שמממנות את פריחת מרכזי הנתונים ל-AI עלתה לאורך כל השנה והגיעה כעת לשיא חדש, לפי הפייננשל טיימס. חוזה CDS הוא בעצם ביטוח כנגד חדלות פירעון של מנפיק אג\"ח: הקונה משלם פרמיה שנתית, המצוטטת בנקודות בסיס מהערך הנקוב של האג\"ח, ומקבל פיצוי אם המנפיק לא עומד בתשלומים. כשהפרמיה הזו עולה, המשמעות היא שהשוק מתמחר הסתברות גבוהה יותר - או חומרה צפויה גבוהה יותר - של חדלות פירעון.\n\nמה שהופך את זה למשמעותי הוא היקף ההלוואות שמאחורי התופעה: חברות ענק בתחום הענן וחברות תשתית AI לקחו על עצמן עומסי חוב עצומים כדי לממן שבבים, מרכזי נתונים וקיבולת חשמל, מתוך הנחה שהכנסות ה-AI יכסו בסוף את החשבון. עלייה במרווחי ה-CDS לא אומרת שחדלות פירעון קרובה, אבל היא כן אומרת שההימור הקולקטיבי של השוק על התממשות ההכנסות הללו בזמן הולך ומתרופף, גם כששוקי המניות של אותן חברות המשיכו, לעיתים, לעלות - פיצול שהוא כשלעצמו איתות שכדאי לעקוב אחריו, מכיוון ששוקי האשראי מתוארים לעיתים קרובות כבן הדוד המפוכח והפחות אופורי של שוקי המניות.\n\nמה לצפות: האם מרווחי ה-CDS ימשיכו להתרחב גם אם מחירי המניות יחזיקו מעמד - פיצול שבעבר קדם לעיתים קרובות ללחץ רחב יותר בשוק - והאם מנפיק יחיד בתחום תשתיות ה-AI יהפוך לנקודת מוקד כפי שקרה למנפיקי משכנתאות ב-2008-2007.",
+        "deep": "## רקע\n\nמחזור ההשקעות הנוכחי ב-AI מומן בשילוב חריג של הון עצמי, תזרים מזומנים של ספקי ענן, ובמידה גוברת - חוב: אג\"ח והלוואות שגויסו באופן ספציפי כדי לממן שבבים, מרכזי נתונים וקיבולת חשמל שמודלי שפה גדולים דורשים. מכיוון שהחוב הזה חדש יחסית וקשור לטכנולוגיה שהתשואה שלה בטווח הארוך עדיין לא ודאית, שוקי האשראי התחילו לתמחר בתוכו סיכון ייחודי, שנראה דרך שוק חוזי ה-CDS.\n\n## מהו בעצם CDS\n\nחוזה CDS הוא חוזה נגזר שפועל כמו ביטוח על אג\"ח. קונה ההגנה משלם פרמיה שוטפת - \"המרווח\" (spread), המצוטט בנקודות בסיס (מאיות האחוז) מהערך הנקוב של האג\"ח בשנה - למוכר שמתחייב לשלם אם מתרחש \"אירוע אשראי\" מוגדר, בדרך כלל חדלות פירעון או ארגון מחדש של החוב, על החוב שבבסיס החוזה. אם מרווח ה-CDS של אג\"ח מסוים הוא 200 נקודות בסיס, קונה שמבטח 10 מיליון דולר מאותו חוב משלם כ-200 אלף דולר בשנה; אם המנפיק נכשל בתשלום, מוכר ההגנה מפצה את הקונה על ההפסד. מכיוון שמחיר הביטוח הזה נקבע על ידי היצע וביקוש בקרב משתתפי שוק מתוחכמים, המרווח מתפקד כאומדן בזמן אמת, המגולם על ידי השוק, לסיכון חדלות הפירעון - עלייה במרווחים אומרת שהשוק מייחס כעת סיכוי גבוה יותר (או הפסד צפוי גבוה יותר) לחדלות פירעון מאשר קודם.\n\n## הסיפור\n\nהפייננשל טיימס דיווח שעלות ה-CDS על חוב הקשור לבניית תשתיות ה-AI טיפסה בהתמדה לאורך השנה והגיעה כעת לשיא. זה קורה לצד שנה רחבה יותר של קיצוניות במימון הקשור ל-AI: סיכום סוף השנה של בלומברג על העסקאות המכוננות של 2026 מונה את עושר ה-AI והנפקות ראשוניות שיאיות בין הסיפורים הגדולים של השנה, בעוד ה-Wall Street Journal סיקר כיצד מניות הטכנולוגיה הגדולות השיבו לעצמן את הדומיננטיות, כשאנליסטים מהמרים כעת בכבדות על קבוצה מורחבת של \"מנצחות AI\" מעבר ל\"שבע המופלאות\" המקוריות. סיפור המניות, במילים אחרות, נשאר ברובו שורי גם כשסיפור האשראי הפך זהיר יותר - פיצול שחשוב מכיוון שמשקיעי אשראי נחשבים בדרך כלל שונאי סיכון ושמרניים יותר באנליזה שלהם ממשקיעי מניות שרודפים אחרי רווח. כששני הצדדים חלוקים, שוקי האשראי היוו היסטורית מערכת התרעה מוקדמת טובה יותר, מכיוון שקונה CDS מתעניין רק בכך שיוחזר לו הכסף, בעוד קונה מניה יכול עדיין להרוויח גם אם העסק שבבסיס לעולם לא מניב רווח אמין, כל עוד מישהו אחר מוכן לשלם יותר עבור המניות בהמשך.\n\n## השלכות מדרגה שנייה\n\nעלייה במרווחי ה-CDS מייקרת עבור לווים בתחום תשתיות ה-AI את הנפקת החוב החדש, מכיוון שאג\"ח חדשות צריכות להציע תשואות תחרותיות מול הערכת הסיכון הגבוהה יותר כעת של השוק, מה שבתורו מעלה את עלות ההון עבור כל בניית תשתיות ה-AI ברגע שבו הבנייה הזו כבר עתירת הון. אם המרווחים ימשיכו להתרחב, זה עלול גם להתחיל להשפיע על האופן שבו בנקים וחברות ביטוח אג\"ח מתמחרים חשיפה לענף בכללותו, כולל לחברות חשמל ויצרני שבבים שגורלם קשור לאותו מחזור הון. יש גם לולאת משוב עם שוקי המניות: לחץ אשראי מתמשך, גם בלי חדלות פירעון בפועל, היווה היסטורית אינדיקטור מקדים שמשקיעי מניות נאלצים להתמודד איתו בסופו של דבר, מכיוון שהוא משקף את שיקול הדעת של משתתפי שוק שתפקידם הספציפי הוא לתמחר את ההסתברות שלא יוחזר להם הכסף.\n\n## מה לצפות הלאה\n\nיש לעקוב אחרי השאלה האם המרווחים ימשיכו להתרחב בשנה החדשה או יתייצבו, ואחרי מנפיק ספציפי שעלול להפוך לנקודת מוקד כפי שקרה לכמה מנפיקי משכנתאות סאב-פריים ב-2007. כדאי לעקוב גם אחרי השאלה האם שוקי המניות של אותם שמות בתחום תשתיות ה-AI יתחילו לשקף את הזהירות של שוק האשראי, או שהפער בין הערכות הסיכון של שני השווקים ימשיך לגדול."
+      },
+      "tags": [
+        "credit-default-swaps",
+        "ai",
+        "debt",
+        "markets"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+          "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+          "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+          "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4232.3799,
+      "prev_close": 4267.71,
+      "change_pct": -0.83,
+      "as_of": "2026-12-25"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7430.9302,
+      "prev_close": 7378.4399,
+      "change_pct": 0.71,
+      "as_of": "2026-12-24"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.2824,
+      "prev_close": 3.3075,
+      "change_pct": -0.76,
+      "as_of": "2026-12-28"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 87.89,
+      "prev_close": 90.8,
+      "change_pct": -3.2,
+      "as_of": "2026-12-27"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 48460.9297,
+      "prev_close": 49297.6445,
+      "change_pct": -1.7,
+      "as_of": "2026-12-28"
+    }
+  }
+}

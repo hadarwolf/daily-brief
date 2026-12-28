@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-28",
+  "questions": [
+    {
+      "id": "quiz-arsenal-lead",
+      "section": "sports",
+      "story_id": "arsenal-palace-draw",
+      "answer_index": 2,
+      "en": {
+        "question": "After Arsenal's 1-1 draw at Crystal Palace, what happened to their lead at the top of the Premier League?",
+        "options": [
+          "It stayed the same as before the match",
+          "It grew to four points",
+          "It shrank to four points",
+          "Arsenal fell out of first place"
+        ],
+        "explanation": "The draw, combined with Arsenal's run of nine games without a clean sheet, cut their lead over Manchester City to just four points."
+      },
+      "he": {
+        "question": "אחרי התיקו 1:1 של ארסנל מול קריסטל פאלאס, מה קרה ליתרון שלה בראש הפרמייר ליג?",
+        "options": [
+          "הוא נשאר זהה למה שהיה לפני המשחק",
+          "הוא גדל ל-4 נקודות",
+          "הוא הצטמצם ל-4 נקודות",
+          "ארסנל ירדה מהמקום הראשון"
+        ],
+        "explanation": "התיקו, יחד עם רצף של תשעה משחקים ללא שער נקי, צמצם את היתרון של ארסנל על מנצ'סטר סיטי לארבע נקודות בלבד."
+      }
+    },
+    {
+      "id": "quiz-cds-spread",
+      "section": "business",
+      "story_id": "ai-debt-insurance-record",
+      "answer_index": 2,
+      "en": {
+        "question": "What does it mean when the CDS (credit default swap) spread on a company's debt rises?",
+        "options": [
+          "The company's stock price is guaranteed to rise",
+          "The bond's interest rate has officially been cut",
+          "The market is pricing in a higher chance (or severity) of default",
+          "The company's bonds have just defaulted"
+        ],
+        "explanation": "A CDS spread is the market's real-time price for default risk, so a rising spread means the market now sees default as more likely or more costly, not that a default has already happened."
+      },
+      "he": {
+        "question": "מה המשמעות כשמרווח ה-CDS (חוזה החלפת אשראי כושל) על חוב של חברה עולה?",
+        "options": [
+          "מחיר המניה של החברה מובטח לעלות",
+          "הריבית על האג\"ח קוצצה רשמית",
+          "השוק מתמחר סיכוי גבוה יותר (או חומרה גבוהה יותר) לחדלות פירעון",
+          "האג\"ח של החברה כבר נכנסו לחדלות פירעון"
+        ],
+        "explanation": "מרווח ה-CDS הוא המחיר בזמן אמת שהשוק קובע לסיכון חדלות פירעון, כך שמרווח עולה אומר שהשוק רואה כעת חדלות פירעון כסבירה יותר או יקרה יותר, לא שהיא כבר קרתה."
+      }
+    },
+    {
+      "id": "quiz-euv-capacity",
+      "section": "tech",
+      "story_id": "chip-export-controls-euv-chokepoint",
+      "answer_index": 2,
+      "en": {
+        "question": "Why can't Nvidia and its rivals simply ramp up AI chip production as much as they want, regardless of export rules?",
+        "options": [
+          "Governments cap how many chips any one company can produce",
+          "There isn't enough demand for more AI chips",
+          "The world has only a limited amount of EUV lithography capacity, and each machine takes years to build",
+          "Chip designs are protected by patents that block new factories"
+        ],
+        "explanation": "EUV lithography machines, needed to make the most advanced chips, are made by only one company and are slow to produce, creating a hard physical bottleneck on top of any trade-policy restrictions."
+      },
+      "he": {
+        "question": "למה אנבידיה והמתחרות שלה לא יכולות פשוט להגדיל את ייצור שבבי ה-AI כרצונן, בלי קשר לכללי הייצוא?",
+        "options": [
+          "ממשלות מגבילות כמה שבבים כל חברה יכולה לייצר",
+          "אין מספיק ביקוש לעוד שבבי AI",
+          "לעולם יש כמות מוגבלת של קיבולת ליתוגרפיית EUV, וכל מכונה לוקחת שנים לבנות",
+          "עיצובי השבבים מוגנים בפטנטים שחוסמים מפעלים חדשים"
+        ],
+        "explanation": "מכונות ליתוגרפיה בקרן EUV, הנדרשות לייצור השבבים המתקדמים ביותר, מיוצרות על ידי חברה אחת בלבד ואיטיות לייצור, מה שיוצר צוואר בקבוק פיזי של ממש מעבר לכל הגבלת מדיניות סחר."
+      }
+    }
+  ]
+}
