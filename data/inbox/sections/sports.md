@@ -23,32 +23,32 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-27T14:00:00Z",
      "home": "Coventry City",
      "away": "Chelsea",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "1-3"
     },
     {
      "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-27T15:30:00Z",
      "home": "Santa Clara",
      "away": "Amadora",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "4-0"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-27T16:30:00Z",
      "home": "Man United",
      "away": "Nottingham",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "2-0"
     },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-27T19:00:00Z",
      "home": "Crystal Palace",
      "away": "Arsenal",
-     "status": "TIMED",
-     "score": null
+     "status": "FINISHED",
+     "score": "1-1"
     }
    ],
    "today": [
@@ -534,147 +534,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+     "published": "2026-12-28T10:48:42+00:00",
+     "summary": "BBC Scotland's chief sports writer, Tom English, guides us through a dramatic and event-filled 12 months in Scottish football."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "'Kuhn among Celtic wing targets' - gossip",
      "published": "2026-12-28T09:40:40+00:00",
      "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
      "published": "2026-12-28T08:46:22+00:00",
      "summary": "Loans have become big business for clubs in the Premier League."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-28T06:38:24+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "'Totally obsessed' Fabregas tipped for top as coach",
      "published": "2026-12-28T06:16:24+00:00",
      "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Football Daily",
      "published": "2026-12-28T00:34:00+00:00",
      "summary": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Who has made Troy's Premier League team of the week?",
      "published": "2026-12-27T23:56:04+00:00",
      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
      "published": "2026-12-27T23:21:56+00:00",
      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "How Rashford gave Man Utd something different in number nine role",
      "published": "2026-12-27T23:21:05+00:00",
      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
      "published": "2026-12-27T23:01:46+00:00",
      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Should Arsenal's goal have been ruled out for handball?",
      "published": "2026-12-27T23:01:18+00:00",
      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Arsenal goal was handball - Frank",
      "published": "2026-12-27T21:50:12+00:00",
      "summary": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Arteta unhappy with 'messy' Arsenal performance",
      "published": "2026-12-27T21:50:09+00:00",
      "summary": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Disasi header earns Palace deserved draw against Arsenal",
      "published": "2026-12-27T21:32:28+00:00",
      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Rashford scores stunner as Man Utd beat Forest",
      "published": "2026-12-27T21:32:23+00:00",
      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
      "published": "2026-12-27T21:32:14+00:00",
      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
      "published": "2026-12-27T21:32:06+00:00",
      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?"
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
      "published": "2026-12-27T21:30:29+00:00",
      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
      "published": "2026-12-27T21:30:23+00:00",
      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
      "published": "2026-12-27T21:11:37+00:00",
      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
      "published": "2026-12-27T21:09:17+00:00",
      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Inter weigh up Donnarumma move - Monday's gossip",
      "published": "2026-12-27T20:48:13+00:00",
      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Pochettino 'so happy' with win over Forest",
      "published": "2026-12-27T19:14:52+00:00",
      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
      "published": "2026-12-27T19:13:56+00:00",
      "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford."
-    },
-    {
-     "ref": "bbc_football#23",
-     "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-     "published": "2026-12-27T16:20:12+00:00",
-     "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English."
     },
     {
      "ref": "bbc_football#24",
@@ -906,93 +906,93 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#10",
-     "title": "Deni Avdija, Trail Blazers strive to find range vs. Pistons - NewsBreak: Local News & Alerts",
-     "published": "2026-12-27T12:26:33+00:00",
-     "summary": "Deni Avdija, Trail Blazers strive to find range vs. Pistons NewsBreak: Local News & Alerts"
-    },
-    {
-     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija became a star in Portland. We’re still debating why it didn’t happen in D.C. - The Athletic - The New York Times",
      "published": "2026-12-27T09:55:00+00:00",
      "summary": "Deni Avdija became a star in Portland. We’re still debating why it didn’t happen in D.C. - The Athletic The New York Times"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#11",
      "title": "Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post",
      "published": "2026-12-27T06:48:47+00:00",
      "summary": "Inside Deni Avdija's recent slump: What Portland needs from him next The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija reveals personal struggles after worst game of the season: ‘I have no excuses’ - Ynetnews",
      "published": "2026-12-27T05:45:24+00:00",
      "summary": "Deni Avdija reveals personal struggles after worst game of the season: ‘I have no excuses’ Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija's 27-12-9 near triple-double leads Trail Blazers into Washington - 懂球帝",
      "published": "2026-12-27T02:32:00+00:00",
      "summary": "Deni Avdija's 27-12-9 near triple-double leads Trail Blazers into Washington 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija Dealing With Personal Issues for Blazers - Heavy.com",
      "published": "2026-12-27T01:19:00+00:00",
      "summary": "Deni Avdija Dealing With Personal Issues for Blazers Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija gives concerning admission for Blazers after new loss - BasketNews.com",
      "published": "2026-12-26T23:49:00+00:00",
      "summary": "Deni Avdija gives concerning admission for Blazers after new loss BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#16",
      "title": "Nets' Ben Saraf details how G League stint is improving his game - Yahoo Sports",
      "published": "2026-12-26T21:20:38+00:00",
      "summary": "Nets' Ben Saraf details how G League stint is improving his game Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#17",
      "title": "Nets' Ben Saraf details how G League stint is improving his game - AOL.co.uk",
      "published": "2026-12-26T21:20:38+00:00",
      "summary": "Nets' Ben Saraf details how G League stint is improving his game AOL.co.uk"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#18",
      "title": "Deni Avdija finishes through contact, 12/26/2026 - Yahoo Sports",
      "published": "2026-12-26T20:42:23+00:00",
      "summary": "Deni Avdija finishes through contact, 12/26/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija opens up about personal struggles after sitting out key minutes - Israel National News",
      "published": "2026-12-26T20:36:00+00:00",
      "summary": "Deni Avdija opens up about personal struggles after sitting out key minutes Israel National News"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#20",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:53:21+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#21",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:14:22+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#22",
      "title": "Ben Saraf News: Heading to G League - RotoWire",
      "published": "2026-12-26T15:12:50+00:00",
      "summary": "Ben Saraf News: Heading to G League RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#23",
      "title": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston - OregonLive.com",
      "published": "2026-12-26T14:00:00+00:00",
      "summary": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston OregonLive.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide - roundtable.io",
+     "published": "2026-12-26T13:00:52+00:00",
+     "summary": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide roundtable.io"
     }
    ]
   }

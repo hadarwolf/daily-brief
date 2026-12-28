@@ -97,12 +97,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Do forests feel?",
      "published": "2026-12-14T11:01:00+00:00",
      "summary": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon"
-    },
-    {
-     "ref": "aeon#12",
-     "title": "Liberal absolutism",
-     "published": "2026-12-14T11:00:00+00:00",
-     "summary": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon"
     }
    ]
   },
@@ -317,12 +311,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Horseback spirituality",
      "published": "2026-12-15T11:00:00+00:00",
      "summary": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche"
-    },
-    {
-     "ref": "psyche#14",
-     "title": "Are bedtime sounds actually helpful for getting to sleep?",
-     "published": "2026-12-14T11:00:00+00:00",
-     "summary": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche"
     }
    ]
   },
