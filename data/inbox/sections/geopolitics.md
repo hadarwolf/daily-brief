@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Gadi Eisenkot - AP News",
-     "published": "2026-12-27T09:55:23+00:00",
-     "summary": "Gadi Eisenkot AP News"
-    },
-    {
-     "ref": "ap_world#1",
-     "title": "Minnesota - AP News",
-     "published": "2026-12-27T09:55:22+00:00",
-     "summary": "Minnesota AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "New York City - AP News",
-     "published": "2026-12-27T09:45:26+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#3",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-12-27T09:43:22+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
-    },
-    {
-     "ref": "ap_world#4",
-     "title": "Christmas - AP News",
-     "published": "2026-12-27T09:43:21+00:00",
-     "summary": "Christmas AP News"
-    },
-    {
-     "ref": "ap_world#5",
-     "title": "College Football Full FBS Schedule - AP News",
-     "published": "2026-12-27T09:27:06+00:00",
-     "summary": "College Football Full FBS Schedule AP News"
-    },
-    {
-     "ref": "ap_world#6",
-     "title": "New York - AP News",
-     "published": "2026-12-27T09:21:02+00:00",
-     "summary": "New York AP News"
-    },
-    {
-     "ref": "ap_world#7",
-     "title": "Military and defense - AP News",
-     "published": "2026-12-27T09:19:04+00:00",
-     "summary": "Military and defense AP News"
-    },
-    {
-     "ref": "ap_world#8",
-     "title": "California - AP News",
-     "published": "2026-12-27T09:13:04+00:00",
-     "summary": "California AP News"
-    },
-    {
-     "ref": "ap_world#9",
      "title": "Latest news - AP News",
-     "published": "2026-12-27T09:13:02+00:00",
+     "published": "2026-12-28T02:08:42+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#10",
-     "title": "War and unrest - AP News",
-     "published": "2026-12-27T09:13:02+00:00",
-     "summary": "War and unrest AP News"
+     "ref": "ap_world#1",
+     "title": "Japan executes 2 death row inmates including 2016 care home killer - AP News",
+     "published": "2026-12-28T02:06:00+00:00",
+     "summary": "Japan executes 2 death row inmates including 2016 care home killer AP News"
     },
     {
-     "ref": "ap_world#11",
-     "title": "Asia Pacific - AP News",
-     "published": "2026-12-27T09:13:02+00:00",
-     "summary": "Asia Pacific AP News"
+     "ref": "ap_world#2",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-28T01:50:02+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-27T09:13:01+00:00",
-     "summary": "College football | Latest News & Updates AP News"
+     "ref": "ap_world#3",
+     "title": "Israel - AP News",
+     "published": "2026-12-28T01:49:50+00:00",
+     "summary": "Israel AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "General news - AP News",
-     "published": "2026-12-27T09:13:01+00:00",
-     "summary": "General news AP News"
+     "ref": "ap_world#4",
+     "title": "Cricket - AP News",
+     "published": "2026-12-28T01:48:52+00:00",
+     "summary": "Cricket AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "Soccer - AP News",
-     "published": "2026-12-27T09:07:13+00:00",
-     "summary": "Soccer AP News"
+     "ref": "ap_world#5",
+     "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news - AP News",
+     "published": "2026-12-28T01:45:00+00:00",
+     "summary": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news AP News"
     },
     {
-     "ref": "ap_world#15",
-     "title": "Ukraine - AP News",
-     "published": "2026-12-27T09:07:12+00:00",
-     "summary": "Ukraine AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Georgia - AP News",
-     "published": "2026-12-27T09:01:56+00:00",
-     "summary": "Georgia AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "College sports - AP News",
-     "published": "2026-12-27T09:01:54+00:00",
-     "summary": "College sports AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Women’s hockey - AP News",
-     "published": "2026-12-27T08:58:57+00:00",
-     "summary": "Women’s hockey AP News"
-    },
-    {
-     "ref": "ap_world#19",
+     "ref": "ap_world#6",
      "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-27T07:52:54+00:00",
+     "published": "2026-12-28T01:39:45+00:00",
      "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
+     "ref": "ap_world#7",
+     "title": "TIM REYNOLDS - AP News",
+     "published": "2026-12-28T01:16:48+00:00",
+     "summary": "TIM REYNOLDS AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Central America - AP News",
+     "published": "2026-12-28T00:58:00+00:00",
+     "summary": "Central America AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election - AP News",
+     "published": "2026-12-28T00:53:00+00:00",
+     "summary": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "Tony Popovic resigns as Australia coach to return to club soccer - AP News",
+     "published": "2026-12-28T00:53:00+00:00",
+     "summary": "Tony Popovic resigns as Australia coach to return to club soccer AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Sweden rebounds from opening loss to beat Slovakia 5-2 in world junior hockey - AP News",
+     "published": "2026-12-28T00:34:00+00:00",
+     "summary": "Sweden rebounds from opening loss to beat Slovakia 5-2 in world junior hockey AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10 - AP News",
+     "published": "2026-12-28T00:32:00+00:00",
+     "summary": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10 AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "Donald Trump - AP News",
+     "published": "2026-12-28T00:20:26+00:00",
+     "summary": "Donald Trump AP News"
+    },
+    {
+     "ref": "ap_world#14",
+     "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people - AP News",
+     "published": "2026-12-28T00:04:00+00:00",
+     "summary": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people AP News"
+    },
+    {
+     "ref": "ap_world#15",
+     "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee - AP News",
+     "published": "2026-12-28T00:01:00+00:00",
+     "summary": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee AP News"
+    },
+    {
+     "ref": "ap_world#16",
+     "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed - AP News",
+     "published": "2026-12-27T23:47:56+00:00",
+     "summary": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed AP News"
+    },
+    {
+     "ref": "ap_world#17",
+     "title": "United States - AP News",
+     "published": "2026-12-27T23:19:47+00:00",
+     "summary": "United States AP News"
+    },
+    {
+     "ref": "ap_world#18",
+     "title": "Trump says he won’t sign chips export control bill but it will become law without him - AP News",
+     "published": "2026-12-27T23:19:00+00:00",
+     "summary": "Trump says he won’t sign chips export control bill but it will become law without him AP News"
+    },
+    {
+     "ref": "ap_world#19",
+     "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory - AP News",
+     "published": "2026-12-27T23:11:00+00:00",
+     "summary": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory AP News"
+    },
+    {
      "ref": "ap_world#20",
-     "title": "A helicopter crash on a Nepal mountain kills all 4 aboard - AP News",
-     "published": "2026-12-27T07:15:00+00:00",
-     "summary": "A helicopter crash on a Nepal mountain kills all 4 aboard AP News"
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate - AP News",
+     "published": "2026-12-27T23:02:00+00:00",
+     "summary": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing - AP News",
-     "published": "2026-12-27T07:12:00+00:00",
-     "summary": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing AP News"
+     "title": "Commanders stay alive in NFC East race with win against another playoff team - AP News",
+     "published": "2026-12-27T23:02:00+00:00",
+     "summary": "Commanders stay alive in NFC East race with win against another playoff team AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Sports - AP News",
-     "published": "2026-12-27T06:34:33+00:00",
-     "summary": "Sports AP News"
+     "title": "What to know about rising tensions between the US and Cuba - AP News",
+     "published": "2026-12-27T22:59:00+00:00",
+     "summary": "What to know about rising tensions between the US and Cuba AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts - AP News",
-     "published": "2026-12-27T06:03:00+00:00",
-     "summary": "Serbia votes in presidential election in the wake of deadly factory blasts AP News"
+     "title": "Trump targets Somali remittances in new national security move - AP News",
+     "published": "2026-12-27T22:53:00+00:00",
+     "summary": "Trump targets Somali remittances in new national security move AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months - AP News",
-     "published": "2026-12-27T05:47:00+00:00",
-     "summary": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months AP News"
+     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
+     "published": "2026-12-27T22:41:39+00:00",
+     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
     }
    ]
   },
@@ -174,153 +174,135 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "published": "2026-12-28T03:10:33+00:00",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "published": "2026-12-28T02:47:31+00:00",
+     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+    },
+    {
+     "ref": "bbc_world#2",
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "published": "2026-12-28T01:13:42+00:00",
+     "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+    },
+    {
+     "ref": "bbc_world#3",
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "published": "2026-12-27T23:05:52+00:00",
+     "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
+    },
+    {
+     "ref": "bbc_world#4",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "published": "2026-12-27T22:57:46+00:00",
+     "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "published": "2026-12-27T22:37:54+00:00",
+     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "published": "2026-12-27T19:07:14+00:00",
+     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+    },
+    {
+     "ref": "bbc_world#7",
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "published": "2026-12-27T17:51:10+00:00",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+     "ref": "bbc_world#8",
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "published": "2026-12-27T16:40:24+00:00",
+     "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
+    },
+    {
+     "ref": "bbc_world#9",
+     "title": "Historic Paris BHV department store closes after 170 years",
+     "published": "2026-12-27T16:09:39+00:00",
+     "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids."
+    },
+    {
+     "ref": "bbc_world#10",
+     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+     "published": "2026-12-27T13:34:38+00:00",
+     "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+    },
+    {
+     "ref": "bbc_world#11",
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "published": "2026-12-27T12:01:12+00:00",
+     "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
+    },
+    {
+     "ref": "bbc_world#12",
      "title": "Beirut flights to resume after street protests stopped air travel",
      "published": "2026-12-27T09:18:03+00:00",
      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#13",
      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
      "published": "2026-12-27T09:13:58+00:00",
      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#14",
      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
      "published": "2026-12-27T08:33:11+00:00",
      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
     },
     {
-     "ref": "bbc_world#3",
-     "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-     "published": "2026-12-27T07:26:19+00:00",
-     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
+     "ref": "bbc_world#15",
+     "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+     "published": "2026-12-27T07:58:57+00:00",
+     "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
     },
     {
-     "ref": "bbc_world#4",
-     "title": "Hezbollah's top military commander killed in Israeli air strike",
-     "published": "2026-12-27T06:48:17+00:00",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#16",
      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
      "published": "2026-12-27T00:03:03+00:00",
      "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?"
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#17",
      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
      "published": "2026-12-26T23:06:43+00:00",
      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#18",
      "title": "Korean food is having a global moment - but is struggling at home",
      "published": "2026-12-26T23:05:52+00:00",
      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
     },
     {
-     "ref": "bbc_world#8",
-     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-     "published": "2026-12-26T20:45:16+00:00",
-     "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria."
-    },
-    {
-     "ref": "bbc_world#9",
-     "title": "Watch: Landslide captured on CCTV in Indonesia",
-     "published": "2026-12-26T20:33:37+00:00",
-     "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles."
-    },
-    {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#19",
      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
      "published": "2026-12-26T19:03:59+00:00",
      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#20",
      "title": "Why are tensions high between the US and Cuba right now?",
      "published": "2026-12-26T17:10:46+00:00",
      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
     },
     {
-     "ref": "bbc_world#12",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "published": "2026-12-26T16:48:08+00:00",
-     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-    },
-    {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#21",
      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
      "published": "2026-12-26T16:14:23+00:00",
      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
-    },
-    {
-     "ref": "bbc_world#14",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "published": "2026-12-26T15:19:58+00:00",
-     "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
-    },
-    {
-     "ref": "bbc_world#15",
-     "title": "US storm continues to disrupt holiday travel",
-     "published": "2026-12-26T15:12:08+00:00",
-     "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
-    },
-    {
-     "ref": "bbc_world#16",
-     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "published": "2026-12-26T13:05:14+00:00",
-     "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
-    },
-    {
-     "ref": "bbc_world#17",
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "published": "2026-12-26T12:10:29+00:00",
-     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
-    },
-    {
-     "ref": "bbc_world#18",
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "published": "2026-12-26T07:05:51+00:00",
-     "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom."
-    },
-    {
-     "ref": "bbc_world#19",
-     "title": "Japan's defence minister admits failures over soldier's death",
-     "published": "2026-12-26T05:10:00+00:00",
-     "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
-    },
-    {
-     "ref": "bbc_world#20",
-     "title": "Rescuers search for survivors after deadly Ecuador landslides",
-     "published": "2026-12-26T03:50:18+00:00",
-     "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
-    },
-    {
-     "ref": "bbc_world#21",
-     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-     "published": "2026-12-26T02:46:24+00:00",
-     "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-     "published": "2026-12-26T00:02:20+00:00",
-     "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Bruce Willis' wife calls for US dementia registry",
-     "published": "2026-12-25T21:01:04+00:00",
-     "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-     "published": "2026-12-25T19:26:38+00:00",
-     "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
     }
    ]
   },
@@ -396,147 +378,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-     "published": "2026-12-27T09:50:46+00:00",
-     "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters"
+     "title": "Bangladesh's ousted PM Hasina heads home despite death sentence - Reuters",
+     "published": "2026-12-28T03:05:31+00:00",
+     "summary": "Bangladesh's ousted PM Hasina heads home despite death sentence Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
-     "published": "2026-12-27T09:42:19+00:00",
-     "summary": "Israeli shelling damages water pumping station in southern Syria Reuters"
+     "title": "Ousted former Bangladesh PM Hasina nears border for risky return - Reuters",
+     "published": "2026-12-28T03:04:09+00:00",
+     "summary": "Ousted former Bangladesh PM Hasina nears border for risky return Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
-     "published": "2026-12-27T09:41:36+00:00",
-     "summary": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion Reuters"
+     "title": "Indian shares likely to open higher on steady oil - Reuters",
+     "published": "2026-12-28T03:01:31+00:00",
+     "summary": "Indian shares likely to open higher on steady oil Reuters"
     },
     {
      "ref": "reuters_world#3",
-     "title": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say - Reuters",
-     "published": "2026-12-27T09:04:38+00:00",
-     "summary": "Israeli airstrikes hit Lebanon's eastern Bekaa Valley, security sources say Reuters"
+     "title": "Indian rupee poised for steady open as year-end lull sets in - Reuters",
+     "published": "2026-12-28T02:59:20+00:00",
+     "summary": "Indian rupee poised for steady open as year-end lull sets in Reuters"
     },
     {
      "ref": "reuters_world#4",
-     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-     "published": "2026-12-27T07:34:30+00:00",
-     "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters"
+     "title": "China's Leapmotor targets sales of 1.4 million vehicles in 2027 - Reuters",
+     "published": "2026-12-28T02:52:33+00:00",
+     "summary": "China's Leapmotor targets sales of 1.4 million vehicles in 2027 Reuters"
     },
     {
      "ref": "reuters_world#5",
-     "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
-     "published": "2026-12-27T07:27:12+00:00",
-     "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters"
+     "title": "Gold slips as firm dollar, Fed rate-hike bets weigh - Reuters",
+     "published": "2026-12-28T02:50:40+00:00",
+     "summary": "Gold slips as firm dollar, Fed rate-hike bets weigh Reuters"
     },
     {
      "ref": "reuters_world#6",
-     "title": "Four killed in Nepal helicopter crash - Reuters",
-     "published": "2026-12-27T07:22:41+00:00",
-     "summary": "Four killed in Nepal helicopter crash Reuters"
+     "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack - Reuters",
+     "published": "2026-12-28T02:46:21+00:00",
+     "summary": "Malaysia's Maybank restricts web banking in Singapore after cyberattack Reuters"
     },
     {
      "ref": "reuters_world#7",
-     "title": "Three children, one woman stabbed to death in Florida - Reuters",
-     "published": "2026-12-27T01:29:46+00:00",
-     "summary": "Three children, one woman stabbed to death in Florida Reuters"
+     "title": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds - Reuters",
+     "published": "2026-12-28T02:42:10+00:00",
+     "summary": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds Reuters"
     },
     {
      "ref": "reuters_world#8",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
-     "published": "2026-12-27T00:42:33+00:00",
-     "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters"
+     "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+     "published": "2026-12-28T02:42:00+00:00",
+     "summary": "US asked Iran for direct talks, says senior Iranian official Reuters"
     },
     {
      "ref": "reuters_world#9",
-     "title": "Iraq puts security forces on highest alert after militia threat - Reuters",
-     "published": "2026-12-26T23:57:38+00:00",
-     "summary": "Iraq puts security forces on highest alert after militia threat Reuters"
+     "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking - Reuters",
+     "published": "2026-12-28T02:37:31+00:00",
+     "summary": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking Reuters"
     },
     {
      "ref": "reuters_world#10",
-     "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights - Reuters",
-     "published": "2026-12-26T21:47:31+00:00",
-     "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights Reuters"
+     "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere - Reuters",
+     "published": "2026-12-28T02:20:01+00:00",
+     "summary": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere Reuters"
     },
     {
      "ref": "reuters_world#11",
-     "title": "OSCE agrees four-year plan for future chairs, Switzerland says - Reuters",
-     "published": "2026-12-26T21:35:43+00:00",
-     "summary": "OSCE agrees four-year plan for future chairs, Switzerland says Reuters"
+     "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
+     "published": "2026-12-28T02:17:58+00:00",
+     "summary": "Israel military denies strikes that caused large fire near Beirut Reuters"
     },
     {
      "ref": "reuters_world#12",
-     "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
-     "published": "2026-12-26T21:27:11+00:00",
-     "summary": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says Reuters"
+     "title": "Singapore prosecutors say they have informed Megaspeed of intent to press charges - Reuters",
+     "published": "2026-12-28T02:13:32+00:00",
+     "summary": "Singapore prosecutors say they have informed Megaspeed of intent to press charges Reuters"
     },
     {
      "ref": "reuters_world#13",
-     "title": "Brazil retirement home fire kills at least 14 on Christmas Day - Reuters",
-     "published": "2026-12-26T19:35:43+00:00",
-     "summary": "Brazil retirement home fire kills at least 14 on Christmas Day Reuters"
+     "title": "Malaysia's Anwar to meet king amid political crisis - Reuters",
+     "published": "2026-12-28T02:10:28+00:00",
+     "summary": "Malaysia's Anwar to meet king amid political crisis Reuters"
     },
     {
      "ref": "reuters_world#14",
-     "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
-     "published": "2026-12-26T19:23:37+00:00",
-     "summary": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed Reuters"
+     "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
+     "published": "2026-12-28T01:42:38+00:00",
+     "summary": "Rupee, bonds eye quiet end to tumultuous year; oil in focus Reuters"
     },
     {
      "ref": "reuters_world#15",
-     "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
-     "published": "2026-12-26T17:11:21+00:00",
-     "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters"
+     "title": "Japanese education minister resigns over fundraising scandal - Reuters",
+     "published": "2026-12-28T01:26:34+00:00",
+     "summary": "Japanese education minister resigns over fundraising scandal Reuters"
     },
     {
      "ref": "reuters_world#16",
-     "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
-     "published": "2026-12-26T16:47:30+00:00",
-     "summary": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters"
+     "title": "Israel central bank chief to step down nearly two years early - Reuters",
+     "published": "2026-12-28T01:24:04+00:00",
+     "summary": "Israel central bank chief to step down nearly two years early Reuters"
     },
     {
      "ref": "reuters_world#17",
-     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
-     "published": "2026-12-26T15:16:36+00:00",
-     "summary": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says Reuters"
+     "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+     "published": "2026-12-28T01:19:47+00:00",
+     "summary": "Trump will not sign China AI chip bill but will let it become law Reuters"
     },
     {
      "ref": "reuters_world#18",
-     "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
-     "published": "2026-12-26T15:02:27+00:00",
-     "summary": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters"
+     "title": "How a Mount Fuji eruption could paralyse Tokyo - Reuters",
+     "published": "2026-12-28T01:15:29+00:00",
+     "summary": "How a Mount Fuji eruption could paralyse Tokyo Reuters"
     },
     {
      "ref": "reuters_world#19",
-     "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF - Reuters",
-     "published": "2026-12-26T14:52:34+00:00",
-     "summary": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF Reuters"
+     "title": "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
+     "published": "2026-12-28T01:09:39+00:00",
+     "summary": "Stocks hesitant as US bill to curb China's chip access casts shadow Reuters"
     },
     {
      "ref": "reuters_world#20",
-     "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
-     "published": "2026-12-26T14:06:09+00:00",
-     "summary": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters"
+     "title": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
+     "published": "2026-12-28T00:57:51+00:00",
+     "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say Reuters"
     },
     {
      "ref": "reuters_world#21",
-     "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism - Reuters",
-     "published": "2026-12-26T13:41:43+00:00",
-     "summary": "Maldives reassures tourists over Christmas celebrations after ban drew criticism Reuters"
+     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon - Reuters",
+     "published": "2026-12-28T00:56:57+00:00",
+     "summary": "At least 21 dead in crowd crush at rapper's concert in Cameroon Reuters"
     },
     {
      "ref": "reuters_world#22",
-     "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-     "published": "2026-12-26T13:18:25+00:00",
-     "summary": "US warship spotted off Cuba as fears of military strike mount Reuters"
+     "title": "Axis Bank says it detected cybersecurity incident but no impact on operations - Reuters",
+     "published": "2026-12-28T00:56:54+00:00",
+     "summary": "Axis Bank says it detected cybersecurity incident but no impact on operations Reuters"
     },
     {
      "ref": "reuters_world#23",
-     "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters",
-     "published": "2026-12-26T11:35:15+00:00",
-     "summary": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers Reuters"
+     "title": "China completes US trade barrier probes, holds back findings - Reuters",
+     "published": "2026-12-28T00:47:43+00:00",
+     "summary": "China completes US trade barrier probes, holds back findings Reuters"
+    },
+    {
+     "ref": "reuters_world#24",
+     "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters",
+     "published": "2026-12-28T00:35:27+00:00",
+     "summary": "At least 21 killed in Cameroon stadium crush ahead of concert Reuters"
     }
    ]
   }

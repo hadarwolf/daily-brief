@@ -15,56 +15,62 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
 {
  "news_feeds": [
   {
-   "outlet": "Ars Technica",
-   "lang": "en",
-   "items": [
-    {
-     "ref": "ars_technica#0",
-     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-     "published": "2026-12-25T11:00:28+00:00",
-     "summary": "This holiday season, give the gift of repairability."
-    }
-   ]
-  },
-  {
    "outlet": "Geektime (Israeli tech)",
    "lang": "he",
    "items": [
     {
      "ref": "geektime#0",
+     "title": "טסלה תציע לראשונה טרייד-אין ישיר בישראל",
+     "published": "2026-12-27T17:02:48+00:00",
+     "summary": "בתחילת שנת 2021 טסלה נכנסה באופן רשמי לישראל, ושינתה את שוק הרכב מקצה לקצה. אבל רק בסוף 2026, טסלה מיישרת קו עם כל יבואני הרכב הגדולים ותציע לישראלים לעשות טרייד-אין ישירות מולה. טסלה תקנה מכם את הטסלה שלכם עסקאות טרייד-אין נפוצות מאוד בענף הרכב, והן חוסכות למוכרים את כל כאבי הראש שמלווים את מכירת הרכב […] The post טסלה תציע לראשונה טרייד-אין ישיר בישראל appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
+     "title": "יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים ושמות",
+     "published": "2026-12-27T15:00:14+00:00",
+     "summary": "בניתם אפליקציה קטנה לעסק או לבית הספר בעזרת כלי Vibe Coding? מחקר חדש בדק אלפי אפליקציות בעברית ומצא שבעשרות מהן \"מסך הסיסמה\" הוא… ובכן, סוג של קישוט. התוצאה: מאות תעודות זהות, דרכונים, הערות על מועמדים לעבודה ואפילו יומן רחפנים שנשארו חשופים לכל גולש. רוצים להיכנס? הנה הסיסמה \"יש מסך כניסה, יש סיסמה והכול נראה תקין. […] The post יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "כתב אישום חמור: קצין מילואים בחיל האוויר הרוויח 52 אלף דולר בפולימרקט עם מידע מסווג",
+     "published": "2026-12-27T14:09:17+00:00",
+     "summary": "אתרי ההימורים (כלומר \"שוקי חיזוי\") כמו Polymarket ו-Kalshi הפכו בשנתיים האחרונות למקום שבו אפשר להמר כמעט על כל אירוע בעולם, אבל עכשיו בפעם המי יודע כמה הן מתגלות כמו מלכודת קלה לכאורה לאנשים עם מידע פנים, שלא מהססים להשתמש בו כדי לגרוף כסף קל. לכאורה כמובן. 52 אלף דולר פרקליטות המדינה הגישה לבית משפט השלום […] The post כתב אישום חמור: קצין מילואים בחיל האוויר הרוויח 52 אלף דולר בפולימרקט עם מידע "
+    },
+    {
+     "ref": "geektime#3",
+     "title": "סורי הייטרים: צפינו בסדרה החדשה של \"הארי פוטר\", והרבה אנשים הולכים לאכול את מצנפת המיון שלהם",
+     "published": "2026-12-27T10:16:27+00:00",
+     "summary": "לסדרה החדשה של \"הארי פוטר\" יש בעיה: סדרת הספרים שעליה היא מבוססת יצרה סביבה פאנדום של אנשים שמדקדקים בכל ניב ומילה וצורכים כל פיסת תוכן סביבה, וסדרת הסרטים שיצאה בעקבותיה היא כל כך איקונית, שיש עוד דור שכבר גדל עליה ומכיר בה בתור האמת המוחלטת של המותג. לכן, כשהוכרז שלראשונה מזה 25 שנים יגיע אלינו […] The post סורי הייטרים: צפינו בסדרה החדשה של \"הארי פוטר\", והרבה אנשים הולכים לאכול את מצנפת המיון ש"
+    },
+    {
+     "ref": "geektime#4",
      "title": "זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים",
      "published": "2026-12-27T08:24:44+00:00",
      "summary": "אחד הטיפים של דואולינגו למי שרוצים לשמור על הסטריק – רצף ימי הלמידה שלהם באפליקציה – הוא לכוון שעון מעורר ל-23:50, למקרה שהצלחתם איכשהו להתעלם ממבול ההתראות של הינשוף הירוק לאורך היום. אבל בזמן שהחברה לא משחררת מכם לשנייה, מתברר שהעובדים שלה דווקא מקבלים הפסקה של שבועיים – ועכשיו המנכ\"ל שלה מסביר למה. מי ישלח […] The post זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#5",
      "title": "נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל",
      "published": "2026-12-27T07:28:22+00:00",
      "summary": "לצד הכומתות האדומות, הסגולות, הירוקות והשחורות שכולנו מכירים מהשירות הצבאי, בקרוב נראה על הכתפיים והראשים של החיילים כומתה שנראית כאילו הורדה ישירות משרת של מיינקראפט. מדובר בכומתה החדשה, בעיצוב טורקיז בהיר מפוקסל, שתשמש את המשרתים בזרוע הרובוטיקה הנבנית בימים אלו על ידי צה\"ל. למרבה המזל הם פשוט יקבלו אותה עם הגיוס ולא יידרשו לשלם 5 […] The post נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#6",
      "title": "פיתוח ומוצר מסרבים להיות אויבים: 3 המלצות גיקיות לשבוע הקרוב",
      "published": "2026-12-26T18:46:21+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Legal & Governance 2027 מתי? 30 בדצמבר (09:00-12:00) איפה? מתחם […] The post פיתוח ומוצר מסרבים להיות אויבים: 3 המל"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#7",
      "title": "הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות?",
      "published": "2026-12-26T14:47:28+00:00",
      "summary": "אני חובב גדול של \"המשרד\", ויש מי שיאמרו – גדול מדי. אין משפט חוכמה אחד שאפשר לקחת ממייקל סקוט (סטיב קארל בתפקידו האלמותי) – יש כנראה איפשהו באזור ה-300. אחד מהם הוא ש\"עסקים אמיתיים נעשים על נייר\". יותר מ-20 שנה אחרי שהסדרה עלתה לאוויר, ועל רקע הזינוק ביכולות ה-AI, נראה שהוא צדק – ויש מניה […] The post הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות? appeared first on גיקטי"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#8",
      "title": "למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי?",
      "published": "2026-12-26T08:42:37+00:00",
      "summary": "ב-2022 עשיתי את אחת הרכישות הגדולות והמשמעותיות הראשונות בחיי, וקניתי רכב ראשון (ויחיד) מהניילונים. אבל זו לא היתה סתם קנייה של רכב. זה היה הרגע שבו החלטתי שהגיע הזמן לעשות את המעבר הגדול עוד יותר, ולעבור לרכב חשמלי. יותר מ-60 אלף קילומטרים אחרי, ולמרות שעברו כבר לא מעט שנים, יש לי לא מעט להגיד על […] The post למה אחרי 4 שנים וחסכון של עשרות אלפי שקלים הרכב הבא שלי לא יהיה חשמלי? appeared first on"
-    },
-    {
-     "ref": "geektime#5",
-     "title": "מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח",
-     "published": "2026-12-25T14:17:16+00:00",
-     "summary": "מנהלת המוצר שלחה לכם לינק לפיצ'ר שהיא בנתה לבד עם קלוד בכמה שעות. שיחקתם איתו קצת ו… וואלה – עובד. עכשיו היא רוצה לדעת מתי אפשר להעלות אותו לפרודקשן, ואתם מנסים להבין איך להסביר לה שאתם בכלל מתחילים לפתח אותו רק בספרינט הבא. סטארטאפ ישראלי שוחח עם 131 חברות תוכנה וגילה למה הקוד שמג'נרטים מנהלי […] The post מנהלת המוצר בנתה פיצ'ר בקלוד? ב-42% מהחברות הקוד הזה נזרק לפח appeared first on גיקטיים ."
     }
    ]
   },
@@ -74,69 +80,75 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-     "published": "2026-12-26T21:18:28+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 167 # Comments: 40"
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "published": "2026-12-28T00:56:44+00:00",
+     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 190 # Comments: 77"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "UK Pirate Radio – Archive of British pirate radio stations",
-     "published": "2026-12-26T20:44:20+00:00",
-     "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 184 # Comments: 52"
+     "title": "AI debt insurance cost surges to record level",
+     "published": "2026-12-27T19:28:49+00:00",
+     "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 196 # Comments: 136"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "C/C++: Faster Than Light Compiler",
-     "published": "2026-12-26T20:23:20+00:00",
-     "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 162 # Comments: 149"
+     "title": "New stool test detects 90% of colorectal cancer cases",
+     "published": "2026-12-27T18:46:34+00:00",
+     "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 312 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-     "published": "2026-12-26T20:01:22+00:00",
-     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 292 # Comments: 17"
+     "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "published": "2026-12-27T16:51:00+00:00",
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 489 # Comments: 91"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-     "published": "2026-12-26T17:35:31+00:00",
-     "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 197 # Comments: 84"
+     "title": "Model_Citizens: 40th Chaos Communication Congress",
+     "published": "2026-12-27T15:05:27+00:00",
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 233 # Comments: 106"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "published": "2026-12-26T16:19:19+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1029 # Comments: 402"
+     "title": "Pulling up the ladder, locking down the future",
+     "published": "2026-12-27T15:02:38+00:00",
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1151 # Comments: 523"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "The bitter lesson of biology: Compute doesn’t always win",
-     "published": "2026-12-26T14:51:39+00:00",
-     "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 388 # Comments: 397"
+     "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+     "published": "2026-12-27T13:45:12+00:00",
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 346 # Comments: 70"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-     "published": "2026-12-26T06:07:48+00:00",
-     "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 227 # Comments: 65"
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "published": "2026-12-27T13:29:24+00:00",
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 370 # Comments: 293"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-     "published": "2026-12-26T00:31:37+00:00",
-     "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 318 # Comments: 76"
+     "title": "New Collision Attacks on SHA-512",
+     "published": "2026-12-27T11:10:56+00:00",
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 563 # Comments: 174"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Roughly Here: Finds where you are from network delay alone",
-     "published": "2026-12-25T20:55:43+00:00",
-     "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 299 # Comments: 128"
+     "title": "He was one of the world’s most wanted men, so he bought a west African country",
+     "published": "2026-12-27T10:48:46+00:00",
+     "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 317 # Comments: 170"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-     "published": "2026-12-25T19:02:26+00:00",
-     "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 188 # Comments: 43"
+     "title": "Asahi Linux Progress Linux 7.4",
+     "published": "2026-12-27T10:13:54+00:00",
+     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 473 # Comments: 190"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+     "published": "2026-12-26T20:01:22+00:00",
+     "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 605 # Comments: 48"
     }
    ]
   },
@@ -146,48 +158,54 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ieee_spectrum#0",
+     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+     "published": "2026-12-26T15:00:02+00:00",
+     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consumi"
+    },
+    {
+     "ref": "ieee_spectrum#1",
      "title": "IEEE Commemorates 150 Years of the Telephone",
      "published": "2026-12-24T19:00:03+00:00",
      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph. To celebrate the 150th anniversary o"
     },
     {
-     "ref": "ieee_spectrum#1",
+     "ref": "ieee_spectrum#2",
      "title": "Humanoid Robots Take a Step Back From Legs",
      "published": "2026-12-24T14:00:03+00:00",
      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly"
     },
     {
-     "ref": "ieee_spectrum#2",
+     "ref": "ieee_spectrum#3",
      "title": "Guarding the Planet from Solar Storms",
      "published": "2026-12-23T14:00:01+00:00",
      "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, "
     },
     {
-     "ref": "ieee_spectrum#3",
+     "ref": "ieee_spectrum#4",
      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
      "published": "2026-12-23T12:17:45+00:00",
      "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequ"
     },
     {
-     "ref": "ieee_spectrum#4",
+     "ref": "ieee_spectrum#5",
      "title": "AI’s Next New Thing Could Be an Old Idea",
      "published": "2026-12-22T14:00:01+00:00",
      "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recentl"
     },
     {
-     "ref": "ieee_spectrum#5",
+     "ref": "ieee_spectrum#6",
      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
      "published": "2026-12-21T19:00:02+00:00",
      "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them. To address the challenge, IEEE held its first virtual Gl"
     },
     {
-     "ref": "ieee_spectrum#6",
+     "ref": "ieee_spectrum#7",
      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
      "published": "2026-12-21T15:00:02+00:00",
      "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the glob"
     },
     {
-     "ref": "ieee_spectrum#7",
+     "ref": "ieee_spectrum#8",
      "title": "Companies Race to Make Their Cochlear Implants Invisible",
      "published": "2026-12-21T14:00:01+00:00",
      "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electr"
@@ -203,12 +221,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Tiny trackers are unlocking the lives of insects",
      "published": "2026-12-25T10:00:00+00:00",
      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
-    },
-    {
-     "ref": "mit_tech_review#1",
-     "title": "AI is giving people an extreme case of future shock",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
     }
    ]
   },
@@ -218,33 +230,45 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "Publishing Git repos with a static site generator",
+     "published": "2026-12-27T12:25:25+00:00",
+     "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
+    },
+    {
+     "ref": "simon_willison#1",
+     "title": "Endings and Beginnings",
+     "published": "2026-12-27T11:54:04+00:00",
+     "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro"
+    },
+    {
+     "ref": "simon_willison#2",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "published": "2026-12-27T10:05:56+00:00",
+     "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later"
+    },
+    {
+     "ref": "simon_willison#3",
      "title": "Quoting Sholto Douglas, Anthropic",
      "published": "2026-12-26T05:10:47+00:00",
      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#4",
      "title": "Pelican brass band Christmas carols",
      "published": "2026-12-25T15:45:33+00:00",
      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#5",
      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
      "published": "2026-12-25T11:31:54+00:00",
      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#6",
      "title": "datasette-sparklines 0.1",
      "published": "2026-12-25T08:57:27+00:00",
      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette"
-    },
-    {
-     "ref": "simon_willison#4",
-     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-     "published": "2026-12-24T22:58:15+00:00",
-     "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera"
     }
    ]
   },
@@ -254,15 +278,15 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "One company says Congress just gave it a green light for deep-sea mining",
-     "published": "2026-12-26T13:00:00+00:00",
-     "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]"
+     "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+     "published": "2026-12-27T14:00:00+00:00",
+     "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]"
     },
     {
      "ref": "the_verge#1",
-     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-     "published": "2026-12-26T12:00:00+00:00",
-     "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]"
+     "title": "How China’s EVs became an existential threat to the US",
+     "published": "2026-12-27T12:00:00+00:00",
+     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]"
     }
    ]
   }
