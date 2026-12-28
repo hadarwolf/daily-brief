@@ -20,60 +20,84 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "מה שמפתחים ומנהלי מוצר מפספסים על 20% מהאוכלוסייה בישראל",
+     "published": "2026-12-28T10:19:29+00:00",
+     "summary": "לפעמים ההנחות שנראות לנו הכי הגיוניות בישיבות מוצר, הן דווקא אלה שעלולות לגרום לנו לפספס חלק גדול מהמשתמשים. קחו לדוגמה את המקרה של מוביט (Moovit). מבחינתה, חישוב זמן ההליכה לתחנת האוטובוס היה עניין די פשוט: לכל אזור יש קצב הליכה ממוצע, ועל בסיסו אפשר להעריך כמה זמן ייקח להגיע לתחנה. בתל אביב, למשל, אפשר להניח […] The post מה שמפתחים ומנהלי מוצר מפספסים על 20% מהאוכלוסייה בישראל appeared first on "
+    },
+    {
+     "ref": "geektime#1",
+     "title": "האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם?",
+     "published": "2026-12-28T10:19:07+00:00",
+     "summary": "ה-AI משבש את עולם התעסוקה, ועוד מוקדם לקבוע אם זה דבר טוב או רע. מה שבטוח – זה שונה. אחת התובנות שמתחדדות היא שבמקום לחפש עבודה לפני ניסיון, הגיע הזמן לחפש עבודה לפי כישורים – וזה נכון גם למעסיקים שמגייסים. אז איך מוצאים את העובדים המתאימים ביותר לתפקיד, גם כשהם בכלל לא מחפשים עבודה בתחום […] The post האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם? appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
+     "title": "שינוי קטן בממשק של כללית מושלם הוביל לירידה של 57% בפניות דרך הפקס",
+     "published": "2026-12-28T10:18:36+00:00",
+     "summary": "התמונה הזאת חזרה על עצמה בכל בוקר: תור קטן של אנשים מבוגרים מגיעים לקופת חולים כללית מושלם מתוסכלים, עם טפסים ביד, אחרי שלא הצליחו להשלים באופן דיגיטלי את תהליך הגשת התביעה לכללית מושלם. חלקם ניסו להיעזר במוקד הטלפוני, אחרים שלחו פקסים, אבל הדרך לקבל החזר כספי על ביקור אצל רופא מומחה או אורתופד עדיין עברה […] The post שינוי קטן בממשק של כללית מושלם הוביל לירידה של 57% בפניות דרך הפקס appeared firs"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "האקזיט הפחות מדובר של עולם הטכנולוגיה",
+     "published": "2026-12-28T10:09:01+00:00",
+     "summary": "יזמות חברתית-טכנולוגית נשמעת כמו החיבור האידיאלי: לוקחים טכנולוגיה מתקדמת, פותרים בעזרתה בעיה אמיתית ומייצרים שינוי בחיים של אנשים. זה רעיון יפה, ואפילו מתבקש, אבל מאחוריו מסתתר עולם שלם של אתגרים, והם שונים לגמרי מאלה של יזמים בהייטק. כדי להצליח עם מיזם חברתי, לא מספיק לפתח מוצר טוב. אז איך מודדים הצלחה של מוצר כזה, וכיצד […] The post האקזיט הפחות מדובר של עולם הטכנולוגיה appeared first on גיקטיי"
+    },
+    {
+     "ref": "geektime#4",
      "title": "ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם?",
      "published": "2026-12-28T09:28:27+00:00",
      "summary": "אחת ההבטחות הגדולות ביותר שענקיות ה-AI מפמפמות יומם וליל היא שבזכות הפיתוחים שלהן, אנחנו נצטרך להתעסק פחות בעבודה השחורה של היומיום. אתם יודעים, פורנו בירוקרטי כמו איסוף קבלות ומסמכים, קטלוג, מילוי טפסים וכדומה. אבל לא רק אנחנו מקבלים את היכולות הללו, אלא גם רשויות החוק והמדינה. כעת, נראה שזה עומד להתחיל להגיע לכיס שלנו דרך […] The post ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם? ap"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#5",
      "title": "מאחורי הקלעים של הדרמה: כך אמזון זרקה לפח את הסרט שכבר הפיקה על סם אלטמן",
      "published": "2026-12-28T07:51:17+00:00",
      "summary": "תארו לעצמכם להוציא 45 מיליון דולר על סרט, לקבל עליו מחמאות ושבחים בהקרנות מוקדמות – ואז פשוט למסור אותו למתחרים בחינם. נשמע לא הגיוני? ובכן, זה בדיוק מה שאמזון עשתה עם Artificial, הסרט החדש על סם אלטמן ו-OpenAI. עכשיו, רגע לפני שהוא נוחת בבתי הקולנוע בישראל, נחשף מה באמת קרה מאחורי הקלעים של ההחלטה המוזרה […] The post מאחורי הקלעים של הדרמה: כך אמזון זרקה לפח את הסרט שכבר הפיקה על סם אלטמן appeare"
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#6",
      "title": "טסלה תציע לראשונה טרייד-אין ישיר בישראל",
      "published": "2026-12-27T17:02:48+00:00",
      "summary": "בתחילת שנת 2021 טסלה נכנסה באופן רשמי לישראל, ושינתה את שוק הרכב מקצה לקצה. אבל רק בסוף 2026, טסלה מיישרת קו עם כל יבואני הרכב הגדולים ותציע לישראלים לעשות טרייד-אין ישירות מולה. טסלה תקנה מכם את הטסלה שלכם עסקאות טרייד-אין נפוצות מאוד בענף הרכב, והן חוסכות למוכרים את כל כאבי הראש שמלווים את מכירת הרכב […] The post טסלה תציע לראשונה טרייד-אין ישיר בישראל appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#7",
      "title": "יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים ושמות",
      "published": "2026-12-27T15:00:14+00:00",
      "summary": "בניתם אפליקציה קטנה לעסק או לבית הספר בעזרת כלי Vibe Coding? מחקר חדש בדק אלפי אפליקציות בעברית ומצא שבעשרות מהן \"מסך הסיסמה\" הוא… ובכן, סוג של קישוט. התוצאה: מאות תעודות זהות, דרכונים, הערות על מועמדים לעבודה ואפילו יומן רחפנים שנשארו חשופים לכל גולש. רוצים להיכנס? הנה הסיסמה \"יש מסך כניסה, יש סיסמה והכול נראה תקין. […] The post יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#8",
      "title": "כתב אישום חמור: קצין מילואים בחיל האוויר הרוויח 52 אלף דולר בפולימרקט עם מידע מסווג",
      "published": "2026-12-27T14:09:17+00:00",
      "summary": "אתרי ההימורים (כלומר \"שוקי חיזוי\") כמו Polymarket ו-Kalshi הפכו בשנתיים האחרונות למקום שבו אפשר להמר כמעט על כל אירוע בעולם, אבל עכשיו בפעם המי יודע כמה הן מתגלות כמו מלכודת קלה לכאורה לאנשים עם מידע פנים, שלא מהססים להשתמש בו כדי לגרוף כסף קל. לכאורה כמובן. 52 אלף דולר פרקליטות המדינה הגישה לבית משפט השלום […] The post כתב אישום חמור: קצין מילואים בחיל האוויר הרוויח 52 אלף דולר בפולימרקט עם מידע "
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#9",
      "title": "סורי הייטרים: צפינו בסדרה החדשה של \"הארי פוטר\", והרבה אנשים הולכים לאכול את מצנפת המיון שלהם",
      "published": "2026-12-27T10:16:27+00:00",
      "summary": "לסדרה החדשה של \"הארי פוטר\" יש בעיה: סדרת הספרים שעליה היא מבוססת יצרה סביבה פאנדום של אנשים שמדקדקים בכל ניב ומילה וצורכים כל פיסת תוכן סביבה, וסדרת הסרטים שיצאה בעקבותיה היא כל כך איקונית, שיש עוד דור שכבר גדל עליה ומכיר בה בתור האמת המוחלטת של המותג. לכן, כשהוכרז שלראשונה מזה 25 שנים יגיע אלינו […] The post סורי הייטרים: צפינו בסדרה החדשה של \"הארי פוטר\", והרבה אנשים הולכים לאכול את מצנפת המיון ש"
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#10",
      "title": "זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים",
      "published": "2026-12-27T08:24:44+00:00",
      "summary": "אחד הטיפים של דואולינגו למי שרוצים לשמור על הסטריק – רצף ימי הלמידה שלהם באפליקציה – הוא לכוון שעון מעורר ל-23:50, למקרה שהצלחתם איכשהו להתעלם ממבול ההתראות של הינשוף הירוק לאורך היום. אבל בזמן שהחברה לא משחררת מכם לשנייה, מתברר שהעובדים שלה דווקא מקבלים הפסקה של שבועיים – ועכשיו המנכ\"ל שלה מסביר למה. מי ישלח […] The post זה עולה כסף, אבל שווה: מנכ\"ל דואולינגו מסביר למה הוא משבית את החברה לשבועיים"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#11",
      "title": "נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל",
      "published": "2026-12-27T07:28:22+00:00",
      "summary": "לצד הכומתות האדומות, הסגולות, הירוקות והשחורות שכולנו מכירים מהשירות הצבאי, בקרוב נראה על הכתפיים והראשים של החיילים כומתה שנראית כאילו הורדה ישירות משרת של מיינקראפט. מדובר בכומתה החדשה, בעיצוב טורקיז בהיר מפוקסל, שתשמש את המשרתים בזרוע הרובוטיקה הנבנית בימים אלו על ידי צה\"ל. למרבה המזל הם פשוט יקבלו אותה עם הגיוס ולא יידרשו לשלם 5 […] The post נחשפה \"כומתת המיינקראפט\" החדשה של חיל הגיקים של צה\"ל"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#12",
      "title": "פיתוח ומוצר מסרבים להיות אויבים: 3 המלצות גיקיות לשבוע הקרוב",
      "published": "2026-12-26T18:46:21+00:00",
      "summary": "ההייטק הישראלי לא עוצר: הנה המיטאפים, הכנסים והרצאות הטכנולוגיה המסקרנים שצפויים בקרוב. בפיזי או ברשת – אלו אירועי ההייטק המומלצים שאתם רוצים לשריין להם מקום ביומן. מארגנים אירוע או שמעתם על אירוע לקהילה הטכנולוגית בישראל? מוזמנים לעדכן אותנו כאן ולפרסם אותו בחינם בלוח האירועים שלנו. Legal & Governance 2027 מתי? 30 בדצמבר (09:00-12:00) איפה? מתחם […] The post פיתוח ומוצר מסרבים להיות אויבים: 3 המל"
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#13",
      "title": "הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות?",
      "published": "2026-12-26T14:47:28+00:00",
      "summary": "אני חובב גדול של \"המשרד\", ויש מי שיאמרו – גדול מדי. אין משפט חוכמה אחד שאפשר לקחת ממייקל סקוט (סטיב קארל בתפקידו האלמותי) – יש כנראה איפשהו באזור ה-300. אחד מהם הוא ש\"עסקים אמיתיים נעשים על נייר\". יותר מ-20 שנה אחרי שהסדרה עלתה לאוויר, ועל רקע הזינוק ביכולות ה-AI, נראה שהוא צדק – ויש מניה […] The post הנקמה של מייקל סקוט: למה המשקיעים עפים פתאום על חברות נייר והדפסה ותיקות? appeared first on גיקטי"
@@ -94,79 +118,79 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "Writing Leads to Thinking",
      "published": "2026-12-28T02:59:06+00:00",
-     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 378 # Comments: 92"
+     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 408 # Comments: 98"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
      "published": "2026-12-28T02:32:15+00:00",
-     "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1384 # Comments: 389"
+     "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1454 # Comments: 414"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Why people don't use RSS readers",
      "published": "2026-12-28T01:08:01+00:00",
-     "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 163 # Comments: 74"
+     "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 165 # Comments: 78"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "M4 Max on Linux: up to 2.8× the battery life",
      "published": "2026-12-28T00:56:44+00:00",
-     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 496 # Comments: 259"
+     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 512 # Comments: 265"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
      "published": "2026-12-28T00:46:43+00:00",
-     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 152 # Comments: 60"
+     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 154 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
      "published": "2026-12-27T23:05:55+00:00",
-     "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 375 # Comments: 298"
+     "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 400 # Comments: 310"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
      "published": "2026-12-27T16:51:00+00:00",
-     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 570 # Comments: 103"
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 573 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Model_Citizens: 40th Chaos Communication Congress",
      "published": "2026-12-27T15:05:27+00:00",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 272 # Comments: 123"
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 275 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Pulling up the ladder, locking down the future",
      "published": "2026-12-27T15:02:38+00:00",
-     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1455 # Comments: 621"
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1474 # Comments: 624"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
      "published": "2026-12-27T13:45:12+00:00",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 384 # Comments: 81"
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 388 # Comments: 81"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
      "published": "2026-12-27T13:29:24+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 405 # Comments: 316"
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 406 # Comments: 316"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "New Collision Attacks on SHA-512",
      "published": "2026-12-27T11:10:56+00:00",
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 612 # Comments: 182"
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 618 # Comments: 182"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Asahi Linux Progress Linux 7.4",
      "published": "2026-12-27T10:13:54+00:00",
-     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 512 # Comments: 204"
+     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 516 # Comments: 205"
     }
    ]
   },
@@ -236,9 +260,15 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
-     "title": "Tiny trackers are unlocking the lives of insects",
-     "published": "2026-12-25T10:00:00+00:00",
-     "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
+     "title": "This invisible light could make indoor air safer",
+     "published": "2026-12-28T10:00:00+00:00",
+     "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
+    },
+    {
+     "ref": "mit_tech_review#1",
+     "title": "What’s next in space for 2027",
+     "published": "2026-12-28T10:00:00+00:00",
+     "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
     }
    ]
   },

@@ -60,9 +60,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#7",
-     "title": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
+     "title": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
      "published": "2026-12-28T08:29:24+00:00",
-     "summary": "The dollar extended an advance versus its major peers in thin trading as a US airstrike on military sites in Cuba fueled a rush to haven assets."
+     "summary": "The dollar’s rally got a fresh boost from geopolitical tensions after a US airstrike on military sites in Cuba fueled demand for haven assets."
     },
     {
      "ref": "bloomberg_markets#8",
@@ -145,7 +145,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     {
      "ref": "ft_home#0",
      "title": "Trump says US has launched ‘precision strike’ on Cuba",
-     "published": "2026-12-28T09:40:42+00:00",
+     "published": "2026-12-28T09:44:00+00:00",
      "summary": "Cuban government says attack ‘violates international law’"
     },
     {
@@ -204,152 +204,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "דרמה בפרשת בזק־yes: השופטת מזכה את אלוביץ' משני אישומים מתוך שלושה",
-     "published": "2026-12-28T09:48:24+00:00",
-     "summary": "האישום המרכזי בפרשת בזק־yes עוסק בטענות כי מידע סודי, שהגיע מוועדות בלתי תלויות של בזק, הודלף על ידי מזכירת החברה לשאול אלוביץ' ואנשיו ■ אלוביץ' גם הואשם בניפוח תזרים מזומנים למטרות מרמה ■ ההחלטה עוסקת בבקשת הסנגורים לזכות את הנאשמים עוד לפני עדי ההגנה, בטענה שהתביעה לא שיכנעה שבוצעה עבירה פלילית"
+     "title": "הסוף לשקיות החלב בישראל: תנובה תפסיק לייצר אותן החל ב-2027",
+     "published": "2026-12-28T10:00:11+00:00",
+     "summary": "שקיות החלב, שאותן תנובה מייצרת מאז 1966, הן האפשרות הזולה ביותר לרכישת חלב לשתייה עבור הצרכנים ■ גם המתחרה טרה הפסיקה לייצר שקיות חלב בשנים האחרונות"
     },
     {
      "ref": "themarker#1",
+     "title": "דרמה בפרשת בזק־yes: השופטת זיכתה את אלוביץ' משני אישומים מתוך שלושה",
+     "published": "2026-12-28T09:48:24+00:00",
+     "summary": "האישום המרכזי בפרשה עוסק בטענות כי מידע סודי, שהגיע מוועדות בלתי תלויות של בזק, הודלף על ידי מזכירת החברה לשאול אלוביץ' ואנשיו ■ הנאשמים זוכו ממקרה אחד של הדלפה, אך האישום הנוגע להדלפה באישור עסקת בזק־yes נותר ■ אלוביץ' זוכה מאישום בניפוח תזרים מזומנים למטרות מרמה ■ הסנגורים ביקשו לזכות את הנאשמים עוד לפני עדי ההגנה, בטענה שהתביעה לא שיכנעה שבוצעה עבירה פלילית"
+    },
+    {
+     "ref": "themarker#2",
      "title": "שנת ההיפוך הגדול: הדולר והנפט זינקו, הזהב והביטקוין קרסו",
      "published": "2026-12-28T09:45:44+00:00",
      "summary": "2026 הייתה בעיקר שנה לא יציבה וחסרת ודאות בצורה קיצונית ■ המנצחת בקרב הבורסות הגדולות היא סיאול, אך גם היא סבלה מתנודתיות חריפה ■ איגרות החוב חזרו לאכזב כאפיק מקלט"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "השר לשעבר כחלון: \"שמעתי שרוצים להעלות את המע\"מ, זו טעות גדולה\"",
      "published": "2026-12-28T09:43:58+00:00",
      "summary": "בהופעה פומבית ראשונה אחרי חמש שנים קרא שר התקשורת והאוצר לשעבר משה כחלון להקמת ממשלת אחדות: \"תהיה אחדות, השאלה היא אם לפני המשבר או אחרי המשבר\" ■ על רפורמת הסלולר: \"אתה יודע שהחלטה שלך עלולה לרסק או להפיל מישהו, זאת חרדה מאוד גדולה\""
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#4",
      "title": "תמורת 290 מיליון שקל: קיסטון רוכשת את חלקה של עלמא בתחנת הכוח IPM",
      "published": "2026-12-28T09:18:13+00:00",
      "summary": "העסקה תגדיל את החזקותיה של קיסטון בתחנת הכוח בבאר טוביה מ-35% ל-50% ■ פעילות חוות השרתים תופרד לתאגיד עצמאי שיישאר בידי בעלי המניות הקיימים ■ עלמא עולה ב-2.5% וקיסטון עולה ב-1.5%"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "מקזחסטאן לתל אביב: היגספילד, אחת מחברות ה–AI הצומחות בעולם, נכנסת לישראל",
      "published": "2026-12-28T09:09:48+00:00",
      "summary": "היגספילד (Higgsfield), שמפתחת פלטפורמה ליצירת סרטוני וידאו באמצעות AI, מקימה בישראל פעילות מכירות ללקוחות ארגוניים ■ החברה, שעיקר פעילותה בקזחסטאן, הגיעה לקצב הכנסות שנתי של 1.5 מיליארד דולר ונמצאת בדרך לגיוס לפי שווי של 15 מיליארד דולר"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "חברה ביטחונית שישית בדרך לבורסה: אמפרסט, יצרנית המוח של כיפת ברזל",
      "published": "2026-12-28T08:58:08+00:00",
      "summary": "זינוק של 25% במדד התעשיות הביטחוניות הישראליות בחודש האחרון מעורר את החברות בתחום ■ אחרי סיון טכנולוגיות לייזר, פלסן סאסא ויצרנית הכטב\"מים בלובירד, נראה שעכשיו הגיע תורה של אמפרסט שבשליטת רפאל"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "עליות בבורסות אירופה; היורו נחלש ב-0.5% מול הדולר",
      "published": "2026-12-28T08:37:00+00:00",
      "summary": "היורו בדרכו לסגור את השנה הגרועה ביותר מאז 2015 מול הדולר; בורסת לונדון סגורה לרגל בוקסינג דיי"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "אלקטרה תקים מתקני אגירה עבור או.פי.סי ב-1.2 מיליארד שקל",
      "published": "2026-12-28T08:08:21+00:00",
      "summary": "חברת אלקטרה תקבל 320–360 מיליון דולר תמורת הקמה של מתקני אגירה בקיבולת של 4,200-3,800 מגה־ואט־שעה ■ או.פי.סי מקדמת הקמה של מתקן סולארי בהספק של 600 מגה־ואט ברמת בקע, שישלב אגירה"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "הבוקר נגלה אם המשקיעים חוששים שהממשלה תתפרע תחת נגיד חדש",
      "published": "2026-12-28T07:02:23+00:00",
      "summary": "למה \"הפועלים\" מפטר עובדים אם רווחי הבנקים שוברים שיאים, מגה אור מסתערת גם על המחשוב הקוונטי, משקיעי הנדל\"ן בארה\"ב מצאו הימור חדש — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
     },
     {
-     "ref": "themarker#9",
-     "title": "אחרי התפטרות הנגיד: ירידות במסחר, מדד הביטוח מאבד 2%; הדולר מתחזק",
+     "ref": "themarker#10",
+     "title": "אחרי התפטרות הנגיד: ירידות במסחר, מדד הנדל\"ן מאבד 2%; הדולר מתחזק",
      "published": "2026-12-28T05:38:53+00:00"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "פחות משרדים, יותר מחסנים: ההימורים החדשים של משקיעי הנדל\"ן בארה\"ב",
      "published": "2026-12-28T04:20:01+00:00",
      "summary": "המשקיעים הישראלים הקפיצו בשנה שעברה ב–50% את ההשקעות בנדל\"ן אמריקאי, הסובל כבר תקופה ארוכה מריבית גבוהה, ומוצאים לא מעט הזדמנויות — כמו מדינות שצומחות בקצב מהיר וענפים עם מחירים אטרקטיביים וביקוש גבוה ■ חוות שרתים? כאן כבר תלוי את מי שואלים"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "עושים העברה בנקאית? הבנקים לא בודקים את שם המוטב — וזה מסייע להונאות",
      "published": "2026-12-28T04:19:05+00:00",
      "summary": "משקיעים שהעבירו כסף לחשבון בנק על שם חברת השקעות גילו בדיעבד שמדובר בהונאה, ושחשבון הבנק שאליו הגיע הכסף היה של שותפים להונאה ■ ההתחזות של הנוכלים נעזרת בפרצות שמתאפשרות בהעברות בנקאיות בישראל, שבאירופה כבר סגרו ■ בבנק ישראל מתכננים לתקן את המצב אך זה דורש חקיקה — מה שככל הנראה ייקח זמן"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "הפרדוקס של סוף 2026: למה הפד מעלה ריבית כשהנפט צונח, ואיך זה קשור ל–AI",
      "published": "2026-12-28T04:06:58+00:00",
      "summary": "למרות הירידה במחירי האנרגיה, הבנקים המרכזיים נלחמים בציפיות האינפלציה שמגשימות את עצמן ובפריחת מרכזי הנתונים ■ אם העלאות הריבית יוציאו אוויר מבועת ה–AI כשהיא עוד על הנייר, אולי אלה בכלל חדשות טובות"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "אחרי שזינקה פי חמישה בזכות ה-AI: מגה אור מהמרת על מחשוב קוונטי",
      "published": "2026-12-28T04:05:42+00:00",
      "summary": "מגה די.סי, החברה הבת של מגה אור, נכנסת לתחום המחשוב הקוונטי כחלק מקבוצת QUARC IL, שזכתה במכרז רשות החדשנות להקמת תשתית מו\"פ לאומית ■ סתיו פרי, סמנכ\"ל הפיתוח העסקי במגה די.סי: \"אנחנו מבינים שזה תחום שישלים את מחשוב ה–AI, וחשוב לנו לצבור את הידע בשטח\""
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "הרווחים של הבנקים שוברים שיאים — אז למה בנק הפועלים מפטר עובדים?",
      "published": "2026-12-28T04:04:46+00:00",
      "summary": "הפיטורים בבנק הפועלים אינם נובעים ממצוקה או מקשיים כלכליים — ההפך ■ הם נובעים מהתחרות מול בנק לאומי על הובלת מערכת הבנקאות ומהיערכות לעידן ה–AI — שבפעם הראשונה עשוי לתת לצרכנים כוח מול הבנקים"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "עדיין במשחק: רופרט מרדוק מקווה שנשאר לו מספיק כוח לטרפד עוד פוליטיקאי אחד",
      "published": "2026-12-28T04:03:56+00:00",
      "summary": "איל המדיה רופרט מרדוק השתמש בעיתוניו בבריטניה ובארה\"ב וברשת פוקס כדי לקדם מועמדים פוליטיים ■ לאחר שהתחרט על תמיכתו בטראמפ הוא מתחיל לתקוף כעת את ג'יי.די ואנס ומקדם את רוביו ■ השפעתו התמעטה בעידן הדיגיטלי, אבל לא נעלמה כליל"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "\"נוכח היעדר השקיפות\": פרקש הכהן גונזת את המלצות הממשלה הקודמת למדיניות הגז",
      "published": "2026-12-28T04:03:02+00:00",
      "summary": "שרת האנרגיה דורשת לבחון מחדש בתוך 45 יום את המלצות ועדת דיין, תוך התייחסות למדיניות חוות השרתים ולשינויי האקלים ■ לטענתה, נוכח היעדר השקיפות של עבודת הוועדה בתקופת הממשלה הקודמת \"נדרשת בדחיפות תמונת מצב ברורה ועדכנית\""
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "משבר המכירות יעמיק: הקבלנים ממשיכים לבנות דירות שאין להן קונים",
      "published": "2026-12-28T04:02:05+00:00",
      "summary": "ד\"ר רינה דגני, יו\"ר מכון גיאוקרטוגרפיה, סבורה כי החולשה בשוק הדיור נובעת מירידה בכוח הקנייה של הציבור, והמדד הסוציו־אקונומי החדש של הלמ\"ס ממחיש זאת. עמדה דומה הביעה גלית בן נאים מאגף הכלכלן הראשי, שתהתה אם \"אפשר להגדיר משקי בית שאין להם יכולת כלכלית לרכוש דירה כיושבים על הגדר?\""
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "מנהל ההשקעות הראשי במנורה: \"גם בגיל 60 צריך להיות באזור ה–100% מניות\"",
      "published": "2026-12-28T04:00:42+00:00",
      "summary": "ליאור יוחפז, מנהל ההשקעות הראשי של מנורה מבטחים, מסביר איך לחלק את התיק בין ישראל, ארה\"ב ואירופה ■ מתייחס להתפטרותו של נגיד בנק ישראל, וחושף את הקרב על העובדים מול קרנות הגידור ■ וגם: למה הוא פוסל ביטקוין — ומי המתחרה הגדול של שוק הדירות"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "\"שווקים לא אוהבים הפתעות\": איך יגיבו המשקיעים להתפטרות הנגיד?",
      "published": "2026-12-28T03:59:45+00:00",
      "summary": "התפטרותו של נגיד בנק ישראל אמיר ירון הפתיעה גם את השווקים ■ הכלכלן הראשי של לידר: \"עשויה להיות תגובה שלילית, אך מעבר לתגובה הראשונית השאר תלוי בזהות המחליף\" ■ בכיר בשוק ההון: \"אם זה היה קורה בימי הממשלה הקודמת זה היה רע מאוד\""
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "\"מסרים מאיימים\": שלט נגד ההסתה בערוץ 14 נתלה באיילון — והוסר בתוך שעות",
      "published": "2026-12-27T18:37:08+00:00",
      "summary": "על השלט, שהוצב באיילון על ידי המטה למאבק בשנאה, מופיעים בין היתר ינון מגל, אראל סג\"ל ושמעון ריקלין תחת הכיתוב \"מתדלקי הפרעות\" ■ לדברי המטה, בעלי חברת השילוט חושש לחייו ולרכושו בעקבות מסרים מאיימים"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "למה ירון התפטר דווקא עכשיו? המחקר המפורסם שלו יכול לספק הסבר",
      "published": "2026-12-27T18:30:19+00:00",
      "summary": "לכבוד עזיבתו, חזרנו לעבודת המחקר של הנגיד הפורש בנוגע לשנאת הסיכון של משקיעים ■ וגם - שרת התחבורה ממנה יו\"ר שעשוי להפריט את הרכבת, וכדי להבין את הזינוק של מניית ביג כדאי לנסוע להונגריה ■ כל מה שרציתם לדעת על היום שהיה בכלכלה"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "עם הכשלים בפנים: חוק הפיקוח על מוצרי עישון מהכנסת הקודמת ימשיך בחקיקה",
      "published": "2026-12-27T17:24:42+00:00",
      "summary": "הממשלה אישרה להמשיך בחקיקת החוק, שעבר בקריאה ראשונה בכנסת הקודמת, אך סופג ביקורת קשה עקב שינוי המס בנוגע למוצרי סיגריות אלקטרוניות שמוצע בו — שצפוי לייקר את מחיר מכשיר האידוי אך להוזיל את מחיר חומר המילוי שלו"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "האיש שהשווקים האמינו לו: ירון משאיר תוכנית עבודה מסודרת לשגשוג ישראל",
      "published": "2026-12-27T16:57:00+00:00",
      "summary": "אמיר ירון מסיים שמונה שנים סוערות במיוחד כנגיד בנק ישראל ■ הוא התכוון לפרוש כבר לפני שלוש שנים, אבל המתין שהמצב במדינה ישתפר, ושתקום ממשלה שאפשר לסמוך על שיקוליה הממלכתיים ■ התוכנית האסטרטגית של הבנק היא המורשת שירון ביקש להשאיר אחריו"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "מה שלא עשה הימין למען נוסעי הרכבת ב–19 שנות שלטון — הוא עשה בשלושה שבועות של הפגנות",
-     "published": "2026-12-27T16:56:59+00:00",
-     "summary": "בעקבות העומסים בדרך להפגנת הימין, הנחתה שרת התחבורה קרן טרנר להקדים באופן קבוע את פעילות הרכבות במוצאי שבת ■ אלא שבימי שישי השירות עדיין מסתיים שעות לפני כניסת השבת, ובמוצאי שבת נוסעים נאבקים על כל מושב באוטובוס"
     }
    ]
   },
@@ -359,51 +359,51 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Dollar Rises After U.S. Says it Struck Cuba",
+     "published": "2026-12-28T09:56:00+00:00",
+     "summary": "The U.S. dollar rose after Trump said a U.S. strike against Cuba had destroyed a military facility and naval shipyard in the Port of Havana."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
      "published": "2026-12-28T09:45:58+00:00",
      "summary": "Trump's decision not to veto chip bill weighs on semiconductor stocks"
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Hotel Stocks Mostly Up After Cuba Strikes",
      "published": "2026-12-28T09:40:00+00:00",
      "summary": "Cruise and airline stocks fell in early extended hours, but some hotel stocks—even those with large operations in the Caribbean—remained resilient after the U.S. launched strikes on Cuba."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
      "published": "2026-12-28T09:29:00+00:00",
      "summary": "U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Oil Rises After Trump Says U.S. Struck Cuba",
      "published": "2026-12-28T09:16:00+00:00",
      "summary": "Reports of the U.S. attack against Cuba sent oil benchmarks higher before paring gains."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Oil Edges Higher on U.S.-Iran Talks Report",
      "published": "2026-12-28T08:04:00+00:00",
      "summary": "Oil prices edged higher following a Reuters report that U.S. Vice President JD Vance proposed direct talks with Iran earlier this month."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
      "published": "2026-12-28T05:12:00+00:00",
      "summary": "Asian equities fell Monday morning amid renewed concerns over U.S. restrictions on chip exports to China."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Gold Falls Amid Expectations for More Rate Hikes",
      "published": "2026-12-28T02:52:00+00:00",
      "summary": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar."
-    },
-    {
-     "ref": "wsj_markets#7",
-     "title": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment",
-     "published": "2026-12-28T02:32:00+00:00",
-     "summary": "The Singapore dollar weakened slightly against its U.S. counterpart in the Asian session amid risk-off sentiment."
     },
     {
      "ref": "wsj_markets#8",
@@ -477,9 +477,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4186.5601,
+   "last": 4190.0601,
    "prev_close": 4232.3799,
-   "change_pct": -1.08,
+   "change_pct": -1.0,
    "as_of": "2026-12-28"
   },
   "SP500": {
@@ -491,23 +491,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3335,
+   "last": 3.328,
    "prev_close": 3.3075,
-   "change_pct": 0.79,
+   "change_pct": 0.62,
    "as_of": "2026-12-28"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 88.64,
+   "last": 88.58,
    "prev_close": 90.8,
-   "change_pct": -2.38,
+   "change_pct": -2.44,
    "as_of": "2026-12-28"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48318.5391,
+   "last": 48275.0781,
    "prev_close": 49236.9883,
-   "change_pct": -1.87,
+   "change_pct": -1.95,
    "as_of": "2026-12-28"
   }
  },

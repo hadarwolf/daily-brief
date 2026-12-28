@@ -15,6 +15,363 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
 
 <input>
 {
+ "european_soccer_data": {
+  "matches": {
+   "yesterday": [
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-27T14:00:00Z",
+     "home": "Coventry City",
+     "away": "Chelsea",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-27T15:30:00Z",
+     "home": "Santa Clara",
+     "away": "Amadora",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-27T16:30:00Z",
+     "home": "Man United",
+     "away": "Nottingham",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-27T19:00:00Z",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "status": "TIMED",
+     "score": null
+    }
+   ],
+   "today": [
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-28T18:00:00Z",
+     "home": "Marítimo",
+     "away": "Braga",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-28T18:45:00Z",
+     "home": "Gil Vicente",
+     "away": "Arouca",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-28T20:45:00Z",
+     "home": "Porto",
+     "away": "CD Nacional",
+     "status": "TIMED",
+     "score": null
+    }
+   ],
+   "tomorrow": []
+  },
+  "standings_top6_plus_favorites": {
+   "Premier League": [
+    {
+     "pos": 1,
+     "team": "Arsenal",
+     "played": 17,
+     "pts": 38,
+     "gd": 14
+    },
+    {
+     "pos": 2,
+     "team": "Man City",
+     "played": 17,
+     "pts": 34,
+     "gd": 12
+    },
+    {
+     "pos": 3,
+     "team": "Brighton Hove",
+     "played": 17,
+     "pts": 33,
+     "gd": 25
+    },
+    {
+     "pos": 4,
+     "team": "Liverpool",
+     "played": 17,
+     "pts": 30,
+     "gd": 7
+    },
+    {
+     "pos": 5,
+     "team": "Aston Villa",
+     "played": 17,
+     "pts": 28,
+     "gd": 8
+    },
+    {
+     "pos": 6,
+     "team": "Leeds United",
+     "played": 17,
+     "pts": 27,
+     "gd": 8
+    }
+   ],
+   "Primera Division": [
+    {
+     "pos": 1,
+     "team": "Barça",
+     "played": 18,
+     "pts": 51,
+     "gd": 53
+    },
+    {
+     "pos": 2,
+     "team": "Real Madrid",
+     "played": 18,
+     "pts": 43,
+     "gd": 33
+    },
+    {
+     "pos": 3,
+     "team": "Atleti",
+     "played": 18,
+     "pts": 38,
+     "gd": 17
+    },
+    {
+     "pos": 4,
+     "team": "Real Betis",
+     "played": 17,
+     "pts": 31,
+     "gd": 4
+    },
+    {
+     "pos": 5,
+     "team": "Sevilla FC",
+     "played": 17,
+     "pts": 29,
+     "gd": 9
+    },
+    {
+     "pos": 6,
+     "team": "Athletic",
+     "played": 17,
+     "pts": 27,
+     "gd": 10
+    }
+   ],
+   "Bundesliga": [
+    {
+     "pos": 1,
+     "team": "Leverkusen",
+     "played": 14,
+     "pts": 31,
+     "gd": 16
+    },
+    {
+     "pos": 2,
+     "team": "Freiburg",
+     "played": 14,
+     "pts": 30,
+     "gd": 15
+    },
+    {
+     "pos": 3,
+     "team": "Dortmund",
+     "played": 14,
+     "pts": 30,
+     "gd": 10
+    },
+    {
+     "pos": 4,
+     "team": "Bayern",
+     "played": 14,
+     "pts": 29,
+     "gd": 21
+    },
+    {
+     "pos": 5,
+     "team": "RB Leipzig",
+     "played": 14,
+     "pts": 25,
+     "gd": 15
+    },
+    {
+     "pos": 6,
+     "team": "Augsburg",
+     "played": 14,
+     "pts": 21,
+     "gd": 7
+    }
+   ],
+   "Serie A": [
+    {
+     "pos": 1,
+     "team": "Lazio",
+     "played": 16,
+     "pts": 42,
+     "gd": 25
+    },
+    {
+     "pos": 2,
+     "team": "Inter",
+     "played": 16,
+     "pts": 37,
+     "gd": 23
+    },
+    {
+     "pos": 3,
+     "team": "Milan",
+     "played": 16,
+     "pts": 35,
+     "gd": 16
+    },
+    {
+     "pos": 4,
+     "team": "Roma",
+     "played": 16,
+     "pts": 33,
+     "gd": 24
+    },
+    {
+     "pos": 5,
+     "team": "Como 1907",
+     "played": 16,
+     "pts": 33,
+     "gd": 12
+    },
+    {
+     "pos": 6,
+     "team": "Juventus",
+     "played": 16,
+     "pts": 27,
+     "gd": 10
+    }
+   ],
+   "Ligue 1": [
+    {
+     "pos": 1,
+     "team": "PSG",
+     "played": 14,
+     "pts": 35,
+     "gd": 19
+    },
+    {
+     "pos": 2,
+     "team": "Marseille",
+     "played": 14,
+     "pts": 27,
+     "gd": 11
+    },
+    {
+     "pos": 3,
+     "team": "Paris FC",
+     "played": 14,
+     "pts": 24,
+     "gd": 8
+    },
+    {
+     "pos": 4,
+     "team": "Olympique Lyon",
+     "played": 14,
+     "pts": 23,
+     "gd": 5
+    },
+    {
+     "pos": 5,
+     "team": "Monaco",
+     "played": 14,
+     "pts": 23,
+     "gd": 3
+    },
+    {
+     "pos": 6,
+     "team": "Stade Rennais",
+     "played": 14,
+     "pts": 23,
+     "gd": 2
+    }
+   ]
+  },
+  "favorite_teams": {
+   "arsenal": {
+    "recent": [
+     {
+      "competition": "Premier League",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Man United",
+      "status": "FINISHED",
+      "score": "3-2"
+     },
+     {
+      "competition": "Premier League",
+      "kickoff_utc": "2026-12-27T19:00:00Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "status": "FINISHED",
+      "score": "1-1"
+     }
+    ],
+    "upcoming": [
+     {
+      "competition": "Premier League",
+      "kickoff_utc": "2026-12-30T19:30:00Z",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "status": "TIMED",
+      "score": null
+     },
+     {
+      "competition": "Premier League",
+      "kickoff_utc": "2027-01-02T15:00:00Z",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "status": "TIMED",
+      "score": null
+     }
+    ]
+   },
+   "barcelona": {
+    "recent": [
+     {
+      "competition": "Primera Division",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "home": "Barça",
+      "away": "Real Sociedad",
+      "status": "FINISHED",
+      "score": "3-0"
+     }
+    ],
+    "upcoming": [
+     {
+      "competition": "Primera Division",
+      "kickoff_utc": "2027-01-02T20:00:00Z",
+      "home": "Espanyol",
+      "away": "Barça",
+      "status": "TIMED",
+      "score": null
+     },
+     {
+      "competition": "Primera Division",
+      "kickoff_utc": "2027-01-10T20:00:00Z",
+      "home": "Osasuna",
+      "away": "Barça",
+      "status": "TIMED",
+      "score": null
+     }
+    ]
+   }
+  }
+ },
  "nba_data": {
   "games_last_night": [
    {
@@ -333,153 +690,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Inter Miami: Lionel Messi aiming to claim the “King of America” award - Foot-Africa.com",
+     "published": "2026-12-28T10:12:43+00:00",
+     "summary": "Inter Miami: Lionel Messi aiming to claim the “King of America” award Foot-Africa.com"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "The Argentine is impressed: former Real Madrid player fulfils Messi's wish at lightning speed - Goal.com",
      "published": "2026-12-28T08:30:40+00:00",
      "summary": "The Argentine is impressed: former Real Madrid player fulfils Messi's wish at lightning speed Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups - Sofascore",
      "published": "2026-12-28T06:59:50+00:00",
      "summary": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups Sofascore"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Whitecaps FC (ASSASSIN) v Inter Miami CF (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T05:32:10+00:00",
      "summary": "Whitecaps FC (ASSASSIN) v Inter Miami CF (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Messi and a billion-dollar business network - Laodong.vn",
      "published": "2026-12-28T03:54:58+00:00",
      "summary": "Messi and a billion-dollar business network Laodong.vn"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "New York City FC (THREAT) v Inter Miami CF (DIRECTOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T03:35:48+00:00",
      "summary": "New York City FC (THREAT) v Inter Miami CF (DIRECTOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "New York City FC (DUSK) v Inter Miami CF (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T03:35:48+00:00",
      "summary": "New York City FC (DUSK) v Inter Miami CF (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (ORACLE) v Whitecaps FC (ASSASSIN) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T03:35:47+00:00",
      "summary": "Inter Miami CF (ORACLE) v Whitecaps FC (ASSASSIN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "Los Angeles FC (Loka) vs Inter Miami CF (dirowe) on 28 Dec, 06:02 in ESportsBattle MLS | Football.com Ghana Live Betting - Football.com",
      "published": "2026-12-28T03:01:13+00:00",
      "summary": "Los Angeles FC (Loka) vs Inter Miami CF (dirowe) on 28 Dec, 06:02 in ESportsBattle MLS | Football.com Ghana Live Betting Football.com"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami CF (dirowe) vs Atlanta United (crinner) on 28 Dec, 05:50 in ESportsBattle MLS | Football.com Ghana Live Betting - Football.com",
      "published": "2026-12-28T03:01:13+00:00",
      "summary": "Inter Miami CF (dirowe) vs Atlanta United (crinner) on 28 Dec, 05:50 in ESportsBattle MLS | Football.com Ghana Live Betting Football.com"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "New York City FC (THREAT) vs Inter Miami CF (DIRECTOR) on 28 Dec, 03:42 in EA Sports FC Esoccer H2H GG League | Football.com Ghana Live Betting - Football.com",
      "published": "2026-12-28T03:01:13+00:00",
      "summary": "New York City FC (THREAT) vs Inter Miami CF (DIRECTOR) on 28 Dec, 03:42 in EA Sports FC Esoccer H2H GG League | Football.com Ghana Live Betting Football.com"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Inter Miami CF (DIRECTOR) v New York City FC (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T02:37:40+00:00",
      "summary": "Inter Miami CF (DIRECTOR) v New York City FC (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami CF (DIRECTOR) v Atlanta United (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T00:40:34+00:00",
      "summary": "Inter Miami CF (DIRECTOR) v Atlanta United (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "2027 Concacaf Champions Cup Bracket, From Round One to the June Final - Hiptoro",
      "published": "2026-12-28T00:15:00+00:00",
      "summary": "2027 Concacaf Champions Cup Bracket, From Round One to the June Final Hiptoro"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Atlanta United (MARS) v Inter Miami CF (CHASER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-27T22:46:08+00:00",
+     "published": "2026-12-27T23:04:15+00:00",
      "summary": "Atlanta United (MARS) v Inter Miami CF (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Whitecaps FC (NAVY) v Inter Miami CF (CHASER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T22:44:14+00:00",
      "summary": "Whitecaps FC (NAVY) v Inter Miami CF (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
+     "title": "Messi's record $20.4 million salary dwarfs entire MLS teams - New Age BD",
+     "published": "2026-12-27T22:31:54+00:00",
+     "summary": "Messi's record $20.4 million salary dwarfs entire MLS teams New Age BD"
+    },
+    {
+     "ref": "gnews_inter_miami#17",
      "title": "America Won’t Shell Out $10 Million for Germán Berterame and Atlas Hits a Wall—Will He Return to Liga MX? - Soy Futbol",
      "published": "2026-12-27T22:25:32+00:00",
      "summary": "America Won’t Shell Out $10 Million for Germán Berterame and Atlas Hits a Wall—Will He Return to Liga MX? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami CF (CHASER) v Whitecaps FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T21:46:05+00:00",
      "summary": "Inter Miami CF (CHASER) v Whitecaps FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "Messi and Inter Miami prepare for 2027 and Concacaf - jadwallive.com",
      "published": "2026-12-27T21:35:00+00:00",
      "summary": "Messi and Inter Miami prepare for 2027 and Concacaf jadwallive.com"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "LA Galaxy (HAYMAKER) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T21:07:53+00:00",
      "summary": "LA Galaxy (HAYMAKER) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (RIVAL) v New York City FC (TROOPER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T20:47:02+00:00",
      "summary": "Inter Miami CF (RIVAL) v New York City FC (TROOPER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "New York City FC (TROOPER) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T19:48:52+00:00",
      "summary": "New York City FC (TROOPER) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami CF (RIVAL) v LA Galaxy (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T19:10:45+00:00",
      "summary": "Inter Miami CF (RIVAL) v LA Galaxy (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#24",
      "title": "Lionel Messi named finalist for prestigious South American award that has eluded him - Yahoo",
      "published": "2026-12-27T18:31:51+00:00",
      "summary": "Lionel Messi named finalist for prestigious South American award that has eluded him Yahoo"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Lionel Messi targets two more international awards as Inter Miami star challenges Mbappé and Yamal in Dubai - Pasión Fútbol",
-     "published": "2026-12-27T17:56:00+00:00",
-     "summary": "Lionel Messi targets two more international awards as Inter Miami star challenges Mbappé and Yamal in Dubai Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Lionel Messi faces 2027 squad changes as Maxi Falcon leaves Inter Miami after German Berterame’s future bec... - World Soccer Talk",
-     "published": "2026-12-27T17:54:04+00:00",
-     "summary": "Lionel Messi faces 2027 squad changes as Maxi Falcon leaves Inter Miami after German Berterame’s future bec... World Soccer Talk"
     }
    ]
   },
@@ -549,93 +906,93 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#10",
+     "title": "Deni Avdija, Trail Blazers strive to find range vs. Pistons - NewsBreak: Local News & Alerts",
+     "published": "2026-12-27T12:26:33+00:00",
+     "summary": "Deni Avdija, Trail Blazers strive to find range vs. Pistons NewsBreak: Local News & Alerts"
+    },
+    {
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija became a star in Portland. We’re still debating why it didn’t happen in D.C. - The Athletic - The New York Times",
      "published": "2026-12-27T09:55:00+00:00",
      "summary": "Deni Avdija became a star in Portland. We’re still debating why it didn’t happen in D.C. - The Athletic The New York Times"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Inside Deni Avdija's recent slump: What Portland needs from him next - The Jerusalem Post",
      "published": "2026-12-27T06:48:47+00:00",
      "summary": "Inside Deni Avdija's recent slump: What Portland needs from him next The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija reveals personal struggles after worst game of the season: ‘I have no excuses’ - Ynetnews",
      "published": "2026-12-27T05:45:24+00:00",
      "summary": "Deni Avdija reveals personal struggles after worst game of the season: ‘I have no excuses’ Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Deni Avdija's 27-12-9 near triple-double leads Trail Blazers into Washington - 懂球帝",
      "published": "2026-12-27T02:32:00+00:00",
      "summary": "Deni Avdija's 27-12-9 near triple-double leads Trail Blazers into Washington 懂球帝"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Deni Avdija Dealing With Personal Issues for Blazers - Heavy.com",
      "published": "2026-12-27T01:19:00+00:00",
      "summary": "Deni Avdija Dealing With Personal Issues for Blazers Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "Deni Avdija gives concerning admission for Blazers after new loss - BasketNews.com",
      "published": "2026-12-26T23:49:00+00:00",
      "summary": "Deni Avdija gives concerning admission for Blazers after new loss BasketNews.com"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "Nets' Ben Saraf details how G League stint is improving his game - Yahoo Sports",
      "published": "2026-12-26T21:20:38+00:00",
      "summary": "Nets' Ben Saraf details how G League stint is improving his game Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Nets' Ben Saraf details how G League stint is improving his game - AOL.co.uk",
      "published": "2026-12-26T21:20:38+00:00",
      "summary": "Nets' Ben Saraf details how G League stint is improving his game AOL.co.uk"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "Deni Avdija finishes through contact, 12/26/2026 - Yahoo Sports",
      "published": "2026-12-26T20:42:23+00:00",
      "summary": "Deni Avdija finishes through contact, 12/26/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "Deni Avdija opens up about personal struggles after sitting out key minutes - Israel National News",
      "published": "2026-12-26T20:36:00+00:00",
      "summary": "Deni Avdija opens up about personal struggles after sitting out key minutes Israel National News"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:53:21+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija with the and-1 bucket - ESPN",
      "published": "2026-12-26T19:14:22+00:00",
      "summary": "Deni Avdija with the and-1 bucket ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "Ben Saraf News: Heading to G League - RotoWire",
      "published": "2026-12-26T15:12:50+00:00",
      "summary": "Ben Saraf News: Heading to G League RotoWire"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston - OregonLive.com",
      "published": "2026-12-26T14:00:00+00:00",
      "summary": "Experts release Trail Blazers vs. Wizards predictions: Deni Avdija faces his former team after an overtime loss in Boston OregonLive.com"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide - roundtable.io",
-     "published": "2026-12-26T13:00:52+00:00",
-     "summary": "Blazers Can Bury Deni Avdija’s Old Team With a Mismatch Washington Can’t Hide roundtable.io"
     }
    ]
   }
