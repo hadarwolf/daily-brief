@@ -155,7 +155,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    "year": 1895,
    "text": "Portuguese conquest of the Gaza Empire: Portuguese cavalry officer Mouzinho de Albuquerque captured and deposed emperor Gungunhana, in what is now Mozambique.",
    "context": [
-    "The Portuguese conquest of the Gaza Empire was an armed conflict that took place in 1895 in territory that is now part of Mozambique. It was part of the Portuguese Campaigns of Pacification and Occupation and Mouzinho de Albuquerque distinguished himself by capturing the Vatua emperor, Gungunhana."
+    "The Portuguese conquest of the Gaza Empire was an armed conflict that took place in 1895 in territory that is now part of Mozambique. It was part of the Portuguese Campaigns of Pacification and Occupation and Joaquim Augusto Mouzinho de Albuquerque distinguished himself by capturing the Vatua emperor, Gungunhana."
    ]
   },
   {
