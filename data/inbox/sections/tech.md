@@ -94,79 +94,79 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#1",
      "title": "Writing Leads to Thinking",
      "published": "2026-12-28T02:59:06+00:00",
-     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 360 # Comments: 87"
+     "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 378 # Comments: 92"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
      "published": "2026-12-28T02:32:15+00:00",
-     "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1341 # Comments: 379"
+     "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1384 # Comments: 389"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Why people don't use RSS readers",
      "published": "2026-12-28T01:08:01+00:00",
-     "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 161 # Comments: 71"
+     "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 163 # Comments: 74"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "M4 Max on Linux: up to 2.8× the battery life",
      "published": "2026-12-28T00:56:44+00:00",
-     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 489 # Comments: 256"
+     "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 496 # Comments: 259"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
      "published": "2026-12-28T00:46:43+00:00",
-     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 151 # Comments: 58"
+     "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 152 # Comments: 60"
     },
     {
      "ref": "hn_frontpage#6",
      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
      "published": "2026-12-27T23:05:55+00:00",
-     "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 363 # Comments: 294"
+     "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 375 # Comments: 298"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
      "published": "2026-12-27T16:51:00+00:00",
-     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 568 # Comments: 103"
+     "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 570 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Model_Citizens: 40th Chaos Communication Congress",
      "published": "2026-12-27T15:05:27+00:00",
-     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 269 # Comments: 123"
+     "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 272 # Comments: 123"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Pulling up the ladder, locking down the future",
      "published": "2026-12-27T15:02:38+00:00",
-     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1446 # Comments: 619"
+     "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1455 # Comments: 621"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
      "published": "2026-12-27T13:45:12+00:00",
-     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 381 # Comments: 81"
+     "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 384 # Comments: 81"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
      "published": "2026-12-27T13:29:24+00:00",
-     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 405 # Comments: 314"
+     "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 405 # Comments: 316"
     },
     {
      "ref": "hn_frontpage#12",
      "title": "New Collision Attacks on SHA-512",
      "published": "2026-12-27T11:10:56+00:00",
-     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 608 # Comments: 182"
+     "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 612 # Comments: 182"
     },
     {
      "ref": "hn_frontpage#13",
      "title": "Asahi Linux Progress Linux 7.4",
      "published": "2026-12-27T10:13:54+00:00",
-     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 510 # Comments: 204"
+     "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 512 # Comments: 204"
     }
    ]
   },

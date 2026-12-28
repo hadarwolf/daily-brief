@@ -178,7 +178,7 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "ref": "bbc_football#0",
      "title": "'Kuhn among Celtic wing targets' - gossip",
-     "published": "2026-12-28T09:24:15+00:00",
+     "published": "2026-12-28T09:40:40+00:00",
      "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille."
     },
     {
@@ -399,81 +399,81 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#11",
-     "title": "Carlos Henrique Casemiro stats 2026: assists, goals and appearances - VAVEL.com",
-     "published": "2026-12-28T01:31:56+00:00",
-     "summary": "Carlos Henrique Casemiro stats 2026: assists, goals and appearances VAVEL.com"
-    },
-    {
-     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami CF (DIRECTOR) v Atlanta United (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T00:40:34+00:00",
      "summary": "Inter Miami CF (DIRECTOR) v Atlanta United (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#12",
      "title": "2027 Concacaf Champions Cup Bracket, From Round One to the June Final - Hiptoro",
      "published": "2026-12-28T00:15:00+00:00",
      "summary": "2027 Concacaf Champions Cup Bracket, From Round One to the June Final Hiptoro"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#13",
      "title": "Atlanta United (MARS) v Inter Miami CF (CHASER) Odds - FanDuel Sportsbook",
-     "published": "2026-12-27T23:04:15+00:00",
+     "published": "2026-12-27T22:46:08+00:00",
      "summary": "Atlanta United (MARS) v Inter Miami CF (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#14",
      "title": "Whitecaps FC (NAVY) v Inter Miami CF (CHASER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T22:44:14+00:00",
      "summary": "Whitecaps FC (NAVY) v Inter Miami CF (CHASER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#15",
      "title": "America Won’t Shell Out $10 Million for Germán Berterame and Atlas Hits a Wall—Will He Return to Liga MX? - Soy Futbol",
      "published": "2026-12-27T22:25:32+00:00",
      "summary": "America Won’t Shell Out $10 Million for Germán Berterame and Atlas Hits a Wall—Will He Return to Liga MX? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami CF (CHASER) v Whitecaps FC (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T21:46:05+00:00",
      "summary": "Inter Miami CF (CHASER) v Whitecaps FC (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#17",
      "title": "Messi and Inter Miami prepare for 2027 and Concacaf - jadwallive.com",
      "published": "2026-12-27T21:35:00+00:00",
      "summary": "Messi and Inter Miami prepare for 2027 and Concacaf jadwallive.com"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#18",
      "title": "LA Galaxy (HAYMAKER) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T21:07:53+00:00",
      "summary": "LA Galaxy (HAYMAKER) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#19",
      "title": "Inter Miami CF (RIVAL) v New York City FC (TROOPER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T20:47:02+00:00",
      "summary": "Inter Miami CF (RIVAL) v New York City FC (TROOPER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "New York City FC (TROOPER) v Inter Miami CF (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T19:48:52+00:00",
      "summary": "New York City FC (TROOPER) v Inter Miami CF (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (RIVAL) v LA Galaxy (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-27T19:10:45+00:00",
      "summary": "Inter Miami CF (RIVAL) v LA Galaxy (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi named finalist for prestigious South American award that has eluded him - Yahoo",
      "published": "2026-12-27T18:31:51+00:00",
      "summary": "Lionel Messi named finalist for prestigious South American award that has eluded him Yahoo"
+    },
+    {
+     "ref": "gnews_inter_miami#23",
+     "title": "Lionel Messi targets two more international awards as Inter Miami star challenges Mbappé and Yamal in Dubai - Pasión Fútbol",
+     "published": "2026-12-27T17:56:00+00:00",
+     "summary": "Lionel Messi targets two more international awards as Inter Miami star challenges Mbappé and Yamal in Dubai Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#24",
