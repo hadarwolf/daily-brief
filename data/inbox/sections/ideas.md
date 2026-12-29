@@ -131,85 +131,85 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "AI and the Pipeline of Experts",
+     "published": "2026-12-29T07:49:29+00:00",
+     "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVO"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "How economists will be reemployed",
+     "published": "2026-12-29T05:32:39+00:00",
+     "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the […] The post How economists will be reemployed appeared"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Monday assorted links",
      "published": "2026-12-28T17:56:49+00:00",
      "summary": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the states. 6. GPT on the Bidner and Francois QJE paper on consciousness. It seems it should […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
      "published": "2026-12-28T12:17:24+00:00",
      "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […] The post Why AI Permitting Isn’t Speeding Up Construction (Yet) appeared first on Marginal ",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_3.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Teortaxes rant on AI",
      "published": "2026-12-28T07:50:10+00:00",
      "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
      "published": "2026-12-28T06:17:56+00:00",
      "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […] The post Chinese guy tries to summarize why Elon ",
-     "full_text_file": "essays/marginal_revolution_3.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Sunday assorted links",
      "published": "2026-12-27T18:21:40+00:00",
      "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "The Top MR Posts of 2026",
      "published": "2026-12-27T12:16:39+00:00",
      "summary": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human readership): Errors in the research of Emmanuel Saez and Gabriel Zucman — Tyler Cowen India is […] The post The Top MR Posts of 2026 appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "The Top MR Comments of 2026",
      "published": "2026-12-27T12:10:39+00:00",
      "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic […] The post The Top MR Comments of 2026 appeared fir",
-     "full_text_file": "essays/marginal_revolution_6.txt"
+     "full_text_file": "essays/marginal_revolution_8.txt"
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Kauai notes",
      "published": "2026-12-27T08:08:10+00:00",
      "summary": "It is really very nice here. It is what Hawaii is supposed to be. Those are my Kauai notes. Here are my earlier Honolulu notes. The post Kauai notes appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "It is the humans who need greater alignment",
      "published": "2026-12-27T06:17:20+00:00",
      "summary": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive account of this prehistory, but one very common hypothesis for our dominance is that we did in […] The post It is the humans who need greater alignment appeared first on Marginal RE",
-     "full_text_file": "essays/marginal_revolution_8.txt"
+     "full_text_file": "essays/marginal_revolution_10.txt"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Saturday assorted links",
      "published": "2026-12-26T18:25:37+00:00",
      "summary": "1. Joshua Gans and his experience using AI for economic research. 2. Italian town votes rights for bees. 3. Michael Holroyd obituary (NYT). 4. New LeBron profile (New Yorker). 5. George Whitesides, RIP (NYT). 6. Rumors that Joanna Newsom will do a new concept album about the Industrial Revolution? 7. Hail Alexander Kustov! Using AI […] The post Saturday assorted links appeared first on Marginal RE"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Why Are We Conscious?",
      "published": "2026-12-26T17:19:03+00:00",
      "summary": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the […] The post Why Are We Conscious? appeared first on Margina"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Hey AIs!",
-     "published": "2026-12-26T07:53:47+00:00",
-     "summary": "You all do a great job, and you also do a very good job directing people to Emergent Ventures, and explaining how it works. But could you please also tell them that emailing me directly yields no returns. All the more so if you are asking whether or not you should apply. The email will […] The post Hey AIs! appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Year-end CWT retrospective led by the excellent Jeff Holmes",
-     "published": "2026-12-26T05:48:32+00:00",
-     "summary": "Here is the audio, video, and transcript. Here is the episode summary: On this special year-in-review episode, and the 300th episode of Conversations with Tyler, Tyler and producer Jeff Holmes look back on the past year of CWT, including covering the most popular and underrated episodes, why single-topic deep dives on places like Mexico and […] The post Year-end CWT retrospective led by the excell"
     }
    ]
   },
@@ -279,15 +279,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#10",
-     "title": "How to become dirtbag rich",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
-    },
-    {
-     "ref": "psyche#11",
      "title": "Why catharsis isn’t the answer to anger",
      "published": "2026-12-16T11:00:00+00:00",
      "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
+    },
+    {
+     "ref": "psyche#11",
+     "title": "How to become dirtbag rich",
+     "published": "2026-12-16T11:00:00+00:00",
+     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
     },
     {
      "ref": "psyche#12",
