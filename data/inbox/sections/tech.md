@@ -176,93 +176,87 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Every \"rogue AI\" incident was prompted to go rogue",
-     "published": "2026-12-29T04:13:21+00:00",
-     "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 322 # Comments: 151"
+     "title": "OpenRouter for Uncensored Models",
+     "published": "2026-12-29T01:30:04+00:00",
+     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 273 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "OpenRouter for Uncensored Models",
-     "published": "2026-12-29T01:30:04+00:00",
-     "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 241 # Comments: 101"
+     "title": "Removing a fraud prevention test from Claude",
+     "published": "2026-12-29T01:18:53+00:00",
+     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 583 # Comments: 397"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Removing a fraud prevention test from Claude",
-     "published": "2026-12-29T01:18:53+00:00",
-     "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 548 # Comments: 370"
+     "title": "Humane",
+     "published": "2026-12-29T01:13:50+00:00",
+     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 216 # Comments: 80"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Humane",
-     "published": "2026-12-29T01:13:50+00:00",
-     "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 209 # Comments: 76"
+     "title": "The recovery of the Morris Worm's original source code, after 38 years",
+     "published": "2026-12-28T22:13:22+00:00",
+     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 218 # Comments: 41"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "The recovery of the Morris Worm's original source code, after 38 years",
-     "published": "2026-12-28T22:13:22+00:00",
-     "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 210 # Comments: 41"
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "published": "2026-12-28T20:36:56+00:00",
+     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 946 # Comments: 326"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Check if Claude Desktop's hidden device check ran on your computer",
-     "published": "2026-12-28T20:36:56+00:00",
-     "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 935 # Comments: 325"
+     "title": "Time to DeClaude",
+     "published": "2026-12-28T20:36:07+00:00",
+     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1693 # Comments: 384"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Time to DeClaude",
-     "published": "2026-12-28T20:36:07+00:00",
-     "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1667 # Comments: 375"
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "published": "2026-12-28T20:16:25+00:00",
+     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 806 # Comments: 369"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Linux man-pages are no longer maintained due to lack of funding",
-     "published": "2026-12-28T20:16:25+00:00",
-     "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 795 # Comments: 366"
+     "title": "The Mind of a DeepSeek Engineer",
+     "published": "2026-12-28T19:51:59+00:00",
+     "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 591 # Comments: 285"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "The Mind of a DeepSeek Engineer",
-     "published": "2026-12-28T19:51:59+00:00",
-     "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 568 # Comments: 275"
+     "title": "What will enter the public domain in 2027?",
+     "published": "2026-12-28T19:39:32+00:00",
+     "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 450 # Comments: 139"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "What will enter the public domain in 2027?",
-     "published": "2026-12-28T19:39:32+00:00",
-     "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 447 # Comments: 130"
+     "title": "Mosquito biting preferences at a large music festival",
+     "published": "2026-12-28T19:36:56+00:00",
+     "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 191 # Comments: 103"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Mosquito biting preferences at a large music festival",
-     "published": "2026-12-28T19:36:56+00:00",
-     "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 186 # Comments: 102"
+     "title": "Major breach of Ansible's official registry",
+     "published": "2026-12-28T17:00:54+00:00",
+     "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 561 # Comments: 150"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Major breach of Ansible's official registry",
-     "published": "2026-12-28T17:00:54+00:00",
-     "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 557 # Comments: 146"
+     "title": "Claymation with Three.js",
+     "published": "2026-12-28T16:52:49+00:00",
+     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 834 # Comments: 140"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Claymation with Three.js",
-     "published": "2026-12-28T16:52:49+00:00",
-     "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 820 # Comments: 139"
+     "title": "QBasically",
+     "published": "2026-12-28T15:40:59+00:00",
+     "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 262 # Comments: 99"
     },
     {
      "ref": "hn_frontpage#13",
-     "title": "QBasically",
-     "published": "2026-12-28T15:40:59+00:00",
-     "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 261 # Comments: 99"
-    },
-    {
-     "ref": "hn_frontpage#14",
      "title": "US launches airstrikes on Cuba",
      "published": "2026-12-28T07:39:31+00:00",
-     "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 1051 # Comments: 2178"
+     "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 1061 # Comments: 2188"
     }
    ]
   },

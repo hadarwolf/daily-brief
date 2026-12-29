@@ -119,6 +119,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Middlesbrough",
+     "away": "Bolton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
      "home": "Norwich",
      "away": "Charlton",
      "status": "SCHEDULED",
@@ -145,14 +153,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-29T19:45:00Z",
      "home": "Watford",
      "away": "Wolverhampton",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Middlesbrough",
-     "away": "Bolton",
      "status": "SCHEDULED",
      "score": null
     },
@@ -640,45 +640,45 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#2",
+     "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+     "published": "2026-12-29T08:00:00+00:00",
+     "summary": "Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals."
+    },
+    {
+     "ref": "bbc_football#3",
      "title": "The amateur goalkeepers with millions of online fans",
      "published": "2026-12-29T07:32:00+00:00",
      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
      "published": "2026-12-29T06:53:11+00:00",
      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-29T06:35:48+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "The Welshman trying to improve world's second-worst team",
      "published": "2026-12-29T04:45:25+00:00",
      "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Football Daily",
      "published": "2026-12-28T21:55:00+00:00",
      "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?"
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
      "published": "2026-12-28T20:08:37+00:00",
      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more."
-    },
-    {
-     "ref": "bbc_football#8",
-     "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-     "published": "2026-12-28T19:25:37+00:00",
-     "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty."
     },
     {
      "ref": "bbc_football#9",
@@ -688,39 +688,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#10",
+     "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+     "published": "2026-12-28T19:25:37+00:00",
+     "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty."
+    },
+    {
+     "ref": "bbc_football#11",
      "title": "EFL preview: Goodbye or good riddance to 2026?",
      "published": "2026-12-28T19:25:13+00:00",
      "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
      "published": "2026-12-28T17:40:29+00:00",
      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Man Utd transfer stance could open door to Amad exit",
      "published": "2026-12-28T17:25:57+00:00",
      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
      "published": "2026-12-28T16:21:26+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Tomasson will not 'throw away' Clement's Norwich work",
      "published": "2026-12-28T16:11:30+00:00",
      "summary": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement."
-    },
-    {
-     "ref": "bbc_football#15",
-     "title": "Sunderland great Kerr dies aged 79",
-     "published": "2026-12-28T15:41:22+00:00",
-     "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79."
     },
     {
      "ref": "bbc_football#16",
@@ -730,39 +730,39 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#17",
+     "title": "Sunderland great Kerr dies aged 79",
+     "published": "2026-12-28T15:41:22+00:00",
+     "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79."
+    },
+    {
+     "ref": "bbc_football#18",
      "title": "Hibs hit with double stand closure over pyrotechnics displays",
      "published": "2026-12-28T15:30:19+00:00",
      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Hibs hit with double stand closure over pyro displays",
      "published": "2026-12-28T15:30:19+00:00",
      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Bristol City given permission to hold talks with Ramsey",
      "published": "2026-12-28T13:18:45+00:00",
      "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
      "published": "2026-12-28T12:02:20+00:00",
      "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Former Portadown player Ferris dies aged 25",
      "published": "2026-12-28T11:11:38+00:00",
      "summary": "Former Portadown and Ballyclare Comrades player Callum Ferris dies at the age of 25."
-    },
-    {
-     "ref": "bbc_football#22",
-     "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-     "published": "2026-12-28T10:48:42+00:00",
-     "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football."
     },
     {
      "ref": "bbc_football#23",
@@ -772,9 +772,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#24",
-     "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-     "published": "2026-12-28T08:46:22+00:00",
-     "summary": "Loans have become big business for clubs in the Premier League."
+     "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+     "published": "2026-12-28T10:48:42+00:00",
+     "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football."
     }
    ]
   },
@@ -784,153 +784,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Messi outperforms Ronaldo, Mbappe, Yamal, Haaland in 2026 goal contributions | Raphinha recorded 57 goal contributions in 2026 | Inshorts - Inshorts",
+     "published": "2026-12-29T09:19:34+00:00",
+     "summary": "Messi outperforms Ronaldo, Mbappe, Yamal, Haaland in 2026 goal contributions | Raphinha recorded 57 goal contributions in 2026 | Inshorts Inshorts"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "Messi Becomes New Owner of Futsal Club Nueva Eldense - Telecom Asia Sport",
      "published": "2026-12-29T08:31:34+00:00",
      "summary": "Messi Becomes New Owner of Futsal Club Nueva Eldense Telecom Asia Sport"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Messi relaxes in Rosario before Inter Miami training on January 5 - jadwallive.com",
      "published": "2026-12-29T07:31:06+00:00",
      "summary": "Messi relaxes in Rosario before Inter Miami training on January 5 jadwallive.com"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Messi becomes owner of Spanish futsal club - NEWS.am Sport - Ամենը՝ սպորտի մասին",
      "published": "2026-12-29T07:28:41+00:00",
      "summary": "Messi becomes owner of Spanish futsal club NEWS.am Sport - Ամենը՝ սպորտի մասին"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami CF (DUSK) v New York City FC (AGENT) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T05:49:06+00:00",
      "summary": "Inter Miami CF (DUSK) v New York City FC (AGENT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "New York City FC (AGENT) v Inter Miami CF (DUSK) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T03:52:37+00:00",
      "summary": "New York City FC (AGENT) v Inter Miami CF (DUSK) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "👀Berterame and América: two accounts of his return to Mexico - Yahoo",
      "published": "2026-12-29T01:34:00+00:00",
      "summary": "👀Berterame and América: two accounts of his return to Mexico Yahoo"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Lionel Messi targets new milestones as Inter Miami skipper prepares for 2027 - News24Online",
      "published": "2026-12-29T01:30:00+00:00",
      "summary": "Lionel Messi targets new milestones as Inter Miami skipper prepares for 2027 News24Online"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "River opens presale to members for Messi's Inter Miami game - Tu Futbolero",
      "published": "2026-12-29T00:55:21+00:00",
      "summary": "River opens presale to members for Messi's Inter Miami game Tu Futbolero"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups - Sofascore",
      "published": "2026-12-29T00:18:02+00:00",
      "summary": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups Sofascore"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (MARS) v LA Galaxy (STORM) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T23:58:10+00:00",
      "summary": "Inter Miami CF (MARS) v LA Galaxy (STORM) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Whitecaps FC (RIVAL) v Inter Miami CF (MARS) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T23:01:45+00:00",
      "summary": "Whitecaps FC (RIVAL) v Inter Miami CF (MARS) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "River vs. Inter Miami CF - Pre-sale of tickets for members and Somos River - www.riverplate.com",
      "published": "2026-12-28T21:44:55+00:00",
      "summary": "River vs. Inter Miami CF - Pre-sale of tickets for members and Somos River www.riverplate.com"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "The football empire grows! Lionel Messi becomes owner of another club in Spain - Dailysports",
      "published": "2026-12-28T21:34:49+00:00",
      "summary": "The football empire grows! Lionel Messi becomes owner of another club in Spain Dailysports"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (MARS) v Whitecaps FC (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-28T21:11:11+00:00",
      "summary": "Inter Miami CF (MARS) v Whitecaps FC (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award - LiveScore",
      "published": "2026-12-28T21:07:27+00:00",
      "summary": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Infobae: 33-year-old Uruguay goalkeeper Sergio Rochet close to joining Inter Miami CF on a free transfer - 懂球帝",
      "published": "2026-12-28T20:41:00+00:00",
      "summary": "Infobae: 33-year-old Uruguay goalkeeper Sergio Rochet close to joining Inter Miami CF on a free transfer 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
+     "title": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 - India's News.Net",
+     "published": "2026-12-28T20:18:00+00:00",
+     "summary": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 India's News.Net"
+    },
+    {
+     "ref": "gnews_inter_miami#18",
      "title": "New Year’s Offer: 2027 Sprint Season Special Offer - WebWire",
      "published": "2026-12-28T19:57:32+00:00",
      "summary": "New Year’s Offer: 2027 Sprint Season Special Offer WebWire"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#19",
      "title": "Every MLS Club Ranked By Their Wage Bill - The Difference Between 1st and 30th is Crazy - GiveMeSport",
      "published": "2026-12-28T19:39:12+00:00",
      "summary": "Every MLS Club Ranked By Their Wage Bill - The Difference Between 1st and 30th is Crazy GiveMeSport"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#20",
      "title": "Germán Berterame: Will He Make a Comeback to Liga MX with América or Atlas? What's Holding Him Back? - Soy Futbol",
      "published": "2026-12-28T18:25:34+00:00",
      "summary": "Germán Berterame: Will He Make a Comeback to Liga MX with América or Atlas? What's Holding Him Back? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#21",
      "title": "Messi aims to break free-kick and appearance records in 2027 - The News Mill",
      "published": "2026-12-28T13:28:37+00:00",
      "summary": "Messi aims to break free-kick and appearance records in 2027 The News Mill"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 - The Tribune",
      "published": "2026-12-28T13:22:19+00:00",
      "summary": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 The Tribune"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#23",
      "title": "Messi eyes multiple records in 2027 - Daily Observer",
      "published": "2026-12-28T13:16:04+00:00",
      "summary": "Messi eyes multiple records in 2027 Daily Observer"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#24",
      "title": "Messi named a finalist for South American Footballer of the Year - NEWS.am Sport - Ամենը՝ սպորտի մասին",
      "published": "2026-12-28T12:35:00+00:00",
      "summary": "Messi named a finalist for South American Footballer of the Year NEWS.am Sport - Ամենը՝ սպորտի մասին"
-    },
-    {
-     "ref": "gnews_inter_miami#23",
-     "title": "Inter Miami reshape Messi’s squad as Maxi Falcón departs and Berterame’s future emerges - Soy Futbol",
-     "published": "2026-12-28T11:24:07+00:00",
-     "summary": "Inter Miami reshape Messi’s squad as Maxi Falcón departs and Berterame’s future emerges Soy Futbol"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "An exceptional year awaits Messi: five historic records and a fierce race with Cristiano Ronaldo - Goal.com",
-     "published": "2026-12-28T11:22:09+00:00",
-     "summary": "An exceptional year awaits Messi: five historic records and a fierce race with Cristiano Ronaldo Goal.com"
     }
    ]
   },

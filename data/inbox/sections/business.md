@@ -216,152 +216,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "החל עידן רפפורט: מקדונלד'ס תשדרג סניפים בהשקעה של 100 מיליון שקל — הגדולה בתולדותיה",
+     "published": "2026-12-29T09:31:21+00:00",
+     "summary": "התוכנית צפויה להתקדם באופן מדורג במטרה לאפשר למקדונלד'ס ישראל לרענן את התפריט ולהשיק מוצרים שזמינים בחו\"ל ■ החברה תאמץ גם את שפת העיצוב החדשה של החברה הגלובלית"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "אחרי שקרעי פעל לשתק אותה: רייטן החלה במינוי מועצה חדשה לרשות השנייה",
+     "published": "2026-12-29T09:24:51+00:00",
+     "summary": "שרת התקשורת אפרת רייטן פנתה לארגונים וגופים ציבוריים בבקשה להמליץ על מועמדים עד סוף ינואר ■ במועצה מכהנים כיום שבעה חברים בלבד והיא פועלת מכוח פסיקת בג\"ץ, שקבע שהיא תמשיך להתכנס למרות ההתפטרות הקולקטיבית של חבריה"
+    },
+    {
+     "ref": "themarker#2",
      "title": "קרנות גידור נפגשו בחשאי עם אנשי טראמפ - בזמן שהימרו אילו עסקות יאשר הממשל",
      "published": "2026-12-29T09:03:58+00:00",
      "summary": "סדרת פגישות פרטיות שנערכו בחודשים האחרונים מראה כיצד הממשל האמריקאי נותן למשקיעים מסוימים גישה חסרת תקדים למסדרונות השלטון, שעוזרת להם להבין כיצד מתקדמות הבדיקות הפדרליות של עסקות מוצעות"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#3",
      "title": "מתקפת הסייבר בחברת ריווחית: חשש שפרטים של עשרות אלפי עסקים דלפו; הסליקה עדיין מושבתת",
      "published": "2026-12-29T08:55:50+00:00",
      "summary": "עשרות אלפי עסקים המחוברים לשירותי סליקת כרטיסי האשראי של חברת ריווחית מושבתים מאז יום ראשון בעקבות חשש לפריצת סייבר ■ המנכ\"ל הודה: \"ייתכן שפרטים נחשפו\" ■ לפי החברה, ניסיון הפריצה נבלם, אך הם עדיין לא מצליחים לשוב לפעילות מלאה"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#4",
      "title": "אירופה בדרך ליום שביעי של עליות ברציפות - ולשנה טובה יותר מ-S&P 500",
      "published": "2026-12-29T08:22:00+00:00",
      "summary": "אסיה נסגרה בעליות בהובלת סיאול שעלתה בכ-2% ■ עליות קלות במחירי הנפט על רקע התקיפות האמריקאיות בקובה והאיראניות במצר הורמוז ■ מניות השבבים נסוגו והובילו את נאסד\"ק לאבד כמעט 0.5% בתום המסחר בוול סטריט; הדולר התחזק ■ הביטקוין נסוג בקרוב ל-2.5% ונסחר מעט מעל ל-48,500 דולר"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#5",
      "title": "העליות בת\"א התחזקו; מדד הבנקים עולה ב-1.7%",
      "published": "2026-12-29T08:11:19+00:00"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#6",
      "title": "הקווים שנתפרו לחרדים: בני ברק ומשרד התחבורה בעמדות סותרות בבית המשפט",
      "published": "2026-12-29T07:46:08+00:00",
      "summary": "הצדדים מגלגלים אחריות אחד לשני במסגרת עתירה לפיה הסטה של קווי אוטובוס לטובת הסעה של תלמידים מחסידויות גור ובעלזא - במחירים מוזלים - גורעת ממכסת האוטובוסים הכללית המוקצית לעיר"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#7",
      "title": "הקיצוץ הרוחבי ו\"הרכש הביטחוני הדחוף\" צפויים להגיע היום לדיון בוועדת הכספים",
      "published": "2026-12-29T07:17:00+00:00",
      "summary": "משרד האוצר הגיש לוועדת הכספים פנייה תקציבית בסך 2.8 מיליארד שקל עבור משרד הביטחון ל\"רכש ביטחוני דחוף\" ■ הקיצוץ הרוחבי המבוקש בכל שאר משרדי הממשלה הוא של 4.9%"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#8",
      "title": "ישראכרט חתמה על מזכר הבנות בלתי מחייב לרכישת וואן זירו בעד 875 מיליון שקל",
      "published": "2026-12-29T06:39:58+00:00",
      "summary": "התמורה כוללת 300 מיליון שקל במזומן ומניות של ישראכרט בשווי 450 מיליון שקל, שיועברו בעת השלמת העסקה ■ ככל הידוע, אמנון שעשוע, שמחזיק בכ-63% מוואן זירו, דרש עבור וואן זירו שווי של 1.2-1 מיליארד שקל"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#9",
      "title": "בשנות ה-60 ג'ון קנדי הבין כמה חשוב דירקטוריון ממוקד. המיקוד הזה נעלם",
      "published": "2026-12-29T06:28:42+00:00",
      "summary": "הדילמה הפוליטית של בכירי המשק, המספרים שמלמדים על משבר בנמל אשדוד, קבוצת רמט־תען נערכת להנפקה בבורסה — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#10",
      "title": "מהפכת הרכב החשמלי מאיצה והמשקיעים נוהרים לירוק: בשורות האקלים של 2026",
      "published": "2026-12-29T04:11:02+00:00",
      "summary": "פסגת האקלים של האו\"ם לא הניבה את ההסכם הסופי המיוחל, אך השנה החולפת סיפקה כמה סיבות לאופטימיות בתחום האקלים ■ משבר האנרגיה העולמי שחוללה המלחמה באיראן הביא לירידה קטנה בהיקף פליטות הפחמן כתוצאה משריפת נפט וגז ■ עשרות מדינות התחייבו לקדם התייעלות של רשתות החשמל שלהן"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#11",
      "title": "מדינה בהעתק־הדבק: למה כל השכונות החדשות בישראל נראות אותו הדבר?",
      "published": "2026-12-29T04:10:20+00:00",
      "summary": "מהשיכונים שנבנו לעולים ועד לקומה הטיפוסית שמשוכפלת במגדלי מגורים, אדריכלים ומתכננים מסבירים למה אותם בניינים חוזרים שוב ושוב גם בערים שונות כל כך — ואיך אפשר לשנות זאת"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#12",
      "title": "\"הצ'אט עלול לטעות\": האם האזהרות מחסנות את חברות ה–AI מתביעה?",
      "published": "2026-12-29T04:09:26+00:00",
      "summary": "מחקרים מהזמן האחרון מלמדים: גם מי שהוזהרו שהצ'אטבוט טועה מאמצים אחוז גבוה מתשובות שגויות שלו ■ חברות בינה מלאכותית יודעות שאנחנו סומכים על הצ'אט, אך האם אזהרות בנוסח \"הצ'אט יכול לטעות\" מחסנות אותן מתביעה — ומה עושה המדינה כדי להגן על המשתמשים?"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#13",
      "title": "פחות עובדים, אותו מחיר: האשליה של התייעלות ה–AI בבנקים",
      "published": "2026-12-29T04:08:46+00:00",
      "summary": "לאחר שבנק הפועלים הודיע על הרחבת תוכנית הפרישה מרצון, בלידר שוקי הון מעריכים כי יתר הבנקים יקדמו מהלכים דומים בשנים הקרובות ■ הפער ביחסי היעילות מול לאומי והטמעת כלי בינה מלאכותית עשויים להאיץ את המגמה ■ עם זאת, במערכת הבנקאית לא כולם משוכנעים כי ל–AI יש השפעה משמעותית על צמצום כוח האדם"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#14",
      "title": "קטשופ כן, חוט דנטלי לא: המוצרים שרשתות השיווק לא ממהרות להוזיל",
      "published": "2026-12-29T04:06:10+00:00",
      "summary": "במוצרים שאתם קונים כל שבוע הרשתות נזהרות, אבל בפריטים פחות נמכרים כמו רוטב צ'ילי — ההוזלה מהספק בקושי מגיעה לקופה ■ מחקר של רשות התחרות מגלה איך תשומת הלב של הצרכן מכתיבה את המחיר"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#15",
      "title": "מתחת לרדאר, דירקטורים מקדישים שעות לחלטורות — ולעזאזל האחריות כלפי המשקיעים",
      "published": "2026-12-29T04:05:15+00:00",
      "summary": "בישראל וארה\"ב אין הגבלת כהונות במקביל לדירקטורים ■ המוסדיים בוול סטריט נגד יותר מארבעה, אך מתעלמים מהשוק הפרטי ומלכ\"רים ■ מחקר מצא שאם כוללים אותם, עומס הדירקטוריון גבוה ב–60% מהמלצת המוסדיים ■ לוולס פארגו זה כבר עלה באובדן שווי של 25 מיליארד דולר"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#16",
      "title": "המיליארדרים החדשים נוהרים לעיירה עם הבתים הכי יקרים בארה\"ב",
      "published": "2026-12-29T04:02:31+00:00",
      "summary": "ברחובותיה של אתרטון שבעמק הסיליקון מפטרלים מאבטחים פרטיים. העיירה בת 7,000 התושבים מושכת כבר שנים בכירי הייטק ומשקיעים, וכעת גל המתעשרים מענף ה–AI מגביר את הביקוש לבתים בה. \"השוק המקומי עבר לקטגוריית מחירים אחרת לגמרי\""
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#17",
      "title": "\"לא משנה כמה גדול החוב של ארה\"ב, סיליקון ואלי היא בירת ההון של העולם\"",
      "published": "2026-12-29T04:02:09+00:00",
      "summary": "הדר אצבעוני החל להשקיע לפני ארבע שנים, ורוב התיק שלו מושקע בשוק האמריקאי ■ \"כשאזהה הזדמנויות טובות אחזור לשוק הישראלי\" ■ המדור מביא את קולם של המשקיעים החדשים, שהחלו להשקיע בשנים האחרונות בשוק ההון ■ וגם: מה אנחנו חשבנו על התיק?"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#18",
      "title": "רגע לפני הטביעה בזבל של עצמנו: הנדיבות החריגה של שרת האנרגיה",
      "published": "2026-12-29T04:01:32+00:00",
      "summary": "בצעד יוצא דופן, הסכימה אורית פרקש הכהן לחוקק ולהקים רשות פסולת ואז להעבירה לסמכות המשרד להגנת הסביבה, בראשות נעם תיבון ■ הכל, ובלבד שאנשי המקצוע במשרד להגנת הסביבה — שהתנגדו עד כה למהלך — יסכימו להקמת רשות כזו, ומשבר הפסולת של ישראל יתחיל להיפתר"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#19",
      "title": "\"מילה לא במקום — ואפשר לשרוף אותי\": הדילמה הפוליטית של בכירי המשק",
      "published": "2026-12-29T04:00:26+00:00",
      "summary": "רוב המנהלים הבכירים בישראל חוששים להביע עמדה פוליטית בגלוי, אך מאחורי הקלעים, המחנאות ברורה מתמיד ■ בארה\"ב התופעה הזו כבר מתורגמת לתעודות סל מפלגתיות, ומחקרים מוכיחים שהטיה פוליטית משפיעה על החלטות השקעה — ואף פוגעת בתשואות"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#20",
      "title": "נמל אשדוד מפנק את העובדים אחרי זינוק ברווח — אבל המספרים מלמדים על משבר",
      "published": "2026-12-29T03:59:32+00:00",
      "summary": "תחום המטען הכללי בנמל אשדוד מפסיד כסף, המכולות בקושי מאזנות את הפעילות, ו–70% מהרווח התפעולי מגיע ממונופול זמני על פריקת מכוניות ■ במקביל, דירקטוריון הנמל מבקש לחלק בונוס של עשרות אלפי שקלים לעובד ■ נמל אשדוד: \"מתמודדים בהצלחה מרשימה מול חמישה נמלים פרטיים\""
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#21",
      "title": "אותו בעל שליטה, אותה מדליפה, אותה סודיות שהופרה. למה זוכה אלוביץ' בעסקת חלל?",
      "published": "2026-12-28T19:04:44+00:00",
      "summary": "בשתי עסקות קיבל לכאורה בעל השליטה בבזק מידע חשאי מהוועדה שניהלה מולו משא ומתן. באחת זוכה ובשנייה משפטו יימשך ■ ההבחנה שעושה השופטת מיכל אגמון־גונן בין המקרים מעוררת שאלות, וגם מספקת שלושה לקחים חשובים לחברות ציבוריות"
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#22",
      "title": "התקיפה בקובה מגבירה את הסיכון הגיאופוליטי, אך לא מזעזעת את וול סטריט",
      "published": "2026-12-28T18:42:45+00:00",
      "summary": "אנליסטים מעריכים כי השפעת התקיפה האמריקאית בקובה לא תעיב לאורך זמן על השווקים הפיננסיים ■ נאסד\"ק נחלש בקרוב ל-0.5%, בעוד שוק האג\"ח ו\"מדד הפחד\" מאותתים על יציבות יחסית במבט קדימה ■ השאלה שמרחפת מעל הבורסות היא האם טראמפ יסתפק בתקיפה בודדת או ייצא למערכה מתמשכת בקובה?"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#23",
      "title": "תורפז רוכשת חברה ישראלית בתחום פעילות חדש לפי שווי של כ–93 מיליון שקל",
      "published": "2026-12-28T18:38:49+00:00",
      "summary": "יצרנית תמציות הטעם והריח רוכשת את השליטה בחברת צמחי מרפא העוסקת בייצור תוספי תזונה, ויטמינים, מינרלים ומוצרים מבוססי צמחי מרפא ■ הרכישה מהווה כניסה של תורפז לעולמות הבריאות, ה–Wellness וה–Longevity"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#24",
      "title": "מגדלים של עד 27 קומות ומנחת מסוקים: התוכנית להרחבת בית החולים רמב\"ם",
      "published": "2026-12-28T17:58:53+00:00",
      "summary": "הוועדה המחוזית בחיפה אישרה להפקיד את התוכנית להרחבת בית החולים בשכונת בת גלים - ובמסגרתה יוקמו שטחי אשפוז, מרפאות ומעבדות, ייבנה מנחת מסוקים נוסף ומתחמים תת־קרקעיים ישמשו את בית החולים גם במצבי חירום"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "סוחרים שהפכו לבעלים חיו את העסק והצליחו להביא אותו לגדולות. הסיפור של קרפור שונה לגמרי",
-     "published": "2026-12-28T17:43:05+00:00",
-     "summary": "רמי לוי, חצי חינם ויוחננוף זיהו כבר לפני יותר משני עשורים את ההזדמנות הגדולה בשוק המזון הישראלי, אבל מאז השוק השתנה, המתחרים התבססו ופוטנציאל הצמיחה הצטמצם ■ ספק אם החלפת הבעלים בקרפור תצליח לשנות את התמונה"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "אלפא תאו קיבלה אישור שיווק בישראל לטיפול בסרטן לבלב מתקדם; המניה זינקה ב-12%",
-     "published": "2026-12-28T17:37:34+00:00",
-     "summary": "החברה קיבלה אישור לשיווק Alpha DaRT, שהוא טיפול קרינתי פנימי בגידולים מוצקים ■ ישראל היא המדינה הראשונה שבה Alpha DaRT מאושר לשימוש מסחרי בסרטן הלבלב"
     }
    ]
   },
@@ -371,111 +371,111 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Dollar, Treasury Yields Could Rise if Fed Minutes Back Further Rate Hikes",
+     "published": "2026-12-29T09:25:00+00:00",
+     "summary": "The dollar could rise if Fed minutes to be released on Wednesday show broad support for further rate hikes, Kudo said, adding that thin year-end trading could amplify moves."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Nasdaq Futures Follow Asia, Europe Higher",
+     "published": "2026-12-29T09:17:00+00:00",
+     "summary": "Nasdaq futures followed Asia and European markets higher, after closing the previous session lower following the U.S. strike on Cuba."
+    },
+    {
+     "ref": "wsj_markets#2",
      "title": "European Stock Markets Open Higher on Energy Sector Boost",
      "published": "2026-12-29T08:38:00+00:00",
      "summary": "European stock markets opened in the green, led by the energy sector on higher oil prices."
     },
     {
-     "ref": "wsj_markets#1",
-     "title": "Dollar Steady in Wake of U.S. Attack on Cuba",
-     "published": "2026-12-29T07:27:00+00:00",
-     "summary": "The dollar was steady after reaching a near two-week high against a basket of currencies driven by safe haven demand following the U.S. attack on a Cuban naval shipyard."
-    },
-    {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Comex Gold Futures Retain Bullish Bias on Daily Chart",
      "published": "2026-12-29T06:42:00+00:00",
      "summary": "Spot gold was higher and Comex gold futures retained their bullish bias, based on the daily chart, RHB Retail said."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
      "published": "2026-12-29T06:40:00+00:00",
      "summary": "Oil prices rose after Iran rejected direct talks with the U.S. to end the conflict."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
      "published": "2026-12-29T05:30:00+00:00",
      "summary": "Equities rose Tuesday amid hopes that the U.S. attack on Cuba won’t escalate into a broader conflict."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
      "published": "2026-12-29T03:00:00+00:00",
      "summary": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Basic Materials Roundup: Market Talk",
      "published": "2026-12-28T21:52:00+00:00",
      "summary": "Gain insight on precious metals, palm oil and more in the latest Market Talks covering basic materials."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "U.S. Stocks Decline Slightly After Cuba Strike",
      "published": "2026-12-28T21:39:00+00:00",
      "summary": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
      "published": "2026-12-28T21:14:00+00:00",
      "summary": "Treasury yields were little changed as investors avoided riskier trades following a strike on a Cuban military facility."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#10",
      "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
      "published": "2026-12-28T20:24:00+00:00",
      "summary": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#11",
      "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
      "published": "2026-12-28T20:22:00+00:00",
      "summary": "U.S. natural gas futures posted their sharpest single-day drop since February as the market reacted to weekend weather forecasts showing even warmer weather going into January."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#12",
      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
      "published": "2026-12-28T20:21:00+00:00",
      "summary": "Oil prices settled lower Monday, giving up early gains that followed news of a U.S. strike on a Cuban military facility that the Trump administration said was aimed at neutralizing the island nation’s drone program."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
      "published": "2026-12-28T19:49:00+00:00",
      "summary": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Dollar Strengthens After U.S. Attack on Cuba",
      "published": "2026-12-28T19:00:00+00:00",
      "summary": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
      "published": "2026-12-28T18:31:00+00:00",
      "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "published": "2026-12-28T17:31:00+00:00",
      "summary": "Coinbase’s chief security officer said a bug allowed hackers to siphon corporate cash from the cryptocurrency exchange."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
      "published": "2026-12-28T17:23:00+00:00",
      "summary": "The precious metal has usually fallen with the S&P 500 since September."
-    },
-    {
-     "ref": "wsj_markets#17",
-     "title": "Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal",
-     "published": "2026-12-28T15:00:00+00:00",
-     "summary": "The lower midmarket private-equity firm is exiting its stake after about four years."
     },
     {
      "ref": "wsj_markets#18",
@@ -525,9 +525,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4241.6499,
+   "last": 4245.5,
    "prev_close": 4219.3301,
-   "change_pct": 0.53,
+   "change_pct": 0.62,
    "as_of": "2026-12-29"
   },
   "SP500": {
@@ -539,23 +539,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3121,
+   "last": 3.3136,
    "prev_close": 3.2979,
-   "change_pct": 0.43,
+   "change_pct": 0.48,
    "as_of": "2026-12-29"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 88.92,
+   "last": 88.75,
    "prev_close": 90.15,
-   "change_pct": -1.36,
+   "change_pct": -1.55,
    "as_of": "2026-12-29"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48732.3281,
+   "last": 48610.5898,
    "prev_close": 48965.0312,
-   "change_pct": -0.48,
+   "change_pct": -0.72,
    "as_of": "2026-12-29"
   }
  },
