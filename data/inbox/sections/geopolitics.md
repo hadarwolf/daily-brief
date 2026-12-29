@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Vladimir Putin - AP News",
-     "published": "2026-12-29T09:56:57+00:00",
-     "summary": "Vladimir Putin AP News"
+     "title": "Cuba - AP News",
+     "published": "2026-12-29T10:36:54+00:00",
+     "summary": "Cuba AP News"
     },
     {
      "ref": "ap_world#1",
      "title": "Gadi Eisenkot - AP News",
-     "published": "2026-12-29T09:51:24+00:00",
+     "published": "2026-12-29T10:34:15+00:00",
      "summary": "Gadi Eisenkot AP News"
     },
     {
      "ref": "ap_world#2",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-29T10:34:15+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "New York City - AP News",
+     "published": "2026-12-29T10:29:14+00:00",
+     "summary": "New York City AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "Central America - AP News",
+     "published": "2026-12-29T10:29:14+00:00",
+     "summary": "Central America AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "United States - AP News",
+     "published": "2026-12-29T10:29:13+00:00",
+     "summary": "United States AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Russia - AP News",
+     "published": "2026-12-29T10:29:12+00:00",
+     "summary": "Russia AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "Women’s sports - AP News",
+     "published": "2026-12-29T10:21:21+00:00",
+     "summary": "Women’s sports AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2026-12-29T10:15:13+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "2026 U.S. House Election Results - AP News",
+     "published": "2026-12-29T10:06:58+00:00",
+     "summary": "2026 U.S. House Election Results AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "Crime - AP News",
+     "published": "2026-12-29T10:05:10+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Texas - AP News",
+     "published": "2026-12-29T10:05:10+00:00",
+     "summary": "Texas AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "New York - AP News",
+     "published": "2026-12-29T10:05:09+00:00",
+     "summary": "New York AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-12-29T10:01:28+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#14",
      "title": "Georgia - AP News",
      "published": "2026-12-29T09:47:09+00:00",
      "summary": "Georgia AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#15",
      "title": "California - AP News",
      "published": "2026-12-29T09:47:09+00:00",
      "summary": "California AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#16",
      "title": "War and unrest - AP News",
      "published": "2026-12-29T09:47:07+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#17",
      "title": "Latest news - AP News",
      "published": "2026-12-29T09:47:06+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-29T09:47:05+00:00",
-     "summary": "College football | Latest News & Updates AP News"
+     "ref": "ap_world#18",
+     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
+     "published": "2026-12-29T09:47:06+00:00",
+     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "Asia Pacific - AP News",
-     "published": "2026-12-29T09:47:05+00:00",
-     "summary": "Asia Pacific AP News"
+     "ref": "ap_world#19",
+     "title": "World shares advance despite losses in US technology stocks after strikes on Cuba - AP News",
+     "published": "2026-12-29T09:46:00+00:00",
+     "summary": "World shares advance despite losses in US technology stocks after strikes on Cuba AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#20",
      "title": "Minnesota - AP News",
      "published": "2026-12-29T09:42:50+00:00",
      "summary": "Minnesota AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#21",
      "title": "Domestic News - AP News",
      "published": "2026-12-29T09:42:50+00:00",
      "summary": "Domestic News AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#22",
      "title": "College sports - AP News",
      "published": "2026-12-29T09:42:47+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#23",
      "title": "Women’s college basketball - AP News",
      "published": "2026-12-29T09:42:47+00:00",
      "summary": "Women’s college basketball AP News"
     },
     {
-     "ref": "ap_world#12",
-     "title": "New York City - AP News",
-     "published": "2026-12-29T09:28:54+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#13",
-     "title": "United States - AP News",
-     "published": "2026-12-29T09:28:54+00:00",
-     "summary": "United States AP News"
-    },
-    {
-     "ref": "ap_world#14",
-     "title": "Gun violence - AP News",
-     "published": "2026-12-29T09:28:54+00:00",
-     "summary": "Gun violence AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "Russia - AP News",
-     "published": "2026-12-29T09:28:52+00:00",
-     "summary": "Russia AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Central America - AP News",
-     "published": "2026-12-29T09:28:52+00:00",
-     "summary": "Central America AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-12-29T09:22:55+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Women’s sports - AP News",
-     "published": "2026-12-29T09:22:55+00:00",
-     "summary": "Women’s sports AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Crime - AP News",
-     "published": "2026-12-29T09:05:49+00:00",
-     "summary": "Crime AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "Texas - AP News",
-     "published": "2026-12-29T09:05:49+00:00",
-     "summary": "Texas AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "New York - AP News",
-     "published": "2026-12-29T09:05:48+00:00",
-     "summary": "New York AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-12-29T09:02:52+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Military and defense - AP News",
-     "published": "2026-12-29T09:02:52+00:00",
-     "summary": "Military and defense AP News"
-    },
-    {
      "ref": "ap_world#24",
-     "title": "Soccer - AP News",
-     "published": "2026-12-29T08:47:44+00:00",
-     "summary": "Soccer AP News"
+     "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - AP News",
+     "published": "2026-12-29T08:51:43+00:00",
+     "summary": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China AP News"
     }
    ]
   },
@@ -354,153 +354,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+     "published": "2026-12-29T10:20:23+00:00",
+     "summary": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Stocks rise as markets shrug off US attack on Cuba - Reuters",
+     "published": "2026-12-29T10:13:33+00:00",
+     "summary": "Stocks rise as markets shrug off US attack on Cuba Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons - Reuters",
+     "published": "2026-12-29T10:08:12+00:00",
+     "summary": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Guinea-Bissau prosecutors summon seven suspects in rapper's killing - Reuters",
+     "published": "2026-12-29T10:05:46+00:00",
+     "summary": "Guinea-Bissau prosecutors summon seven suspects in rapper's killing Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Rupee hits over one-month low, recovers to end little changed - Reuters",
+     "published": "2026-12-29T10:04:29+00:00",
+     "summary": "Rupee hits over one-month low, recovers to end little changed Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
+     "title": "South Korea chief justice seeks dismissal of historic impeachment case - Reuters",
+     "published": "2026-12-29T10:04:12+00:00",
+     "summary": "South Korea chief justice seeks dismissal of historic impeachment case Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
+     "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks - Reuters",
+     "published": "2026-12-29T09:59:30+00:00",
+     "summary": "South Korea says 398,000 foreigners' personal information leaked in website hacks Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+     "published": "2026-12-29T09:52:43+00:00",
+     "summary": "Dollar pauses after rally as investors take Cuba strike in stride Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
+     "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
+     "published": "2026-12-29T09:29:17+00:00",
+     "summary": "China condemns US strike on Cuba but hails steady ties with Washington Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
      "title": "State-owned Ariana Afghan Airlines buys three cargo planes from China - Reuters",
      "published": "2026-12-29T09:13:44+00:00",
      "summary": "State-owned Ariana Afghan Airlines buys three cargo planes from China Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#10",
      "title": "Explainer: Is the US attack on Cuba legal? - Reuters",
      "published": "2026-12-29T09:13:23+00:00",
      "summary": "Explainer: Is the US attack on Cuba legal? Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#11",
      "title": "China extends loan interest subsidy plans through 2027 to boost demand, investment - Reuters",
      "published": "2026-12-29T09:03:26+00:00",
      "summary": "China extends loan interest subsidy plans through 2027 to boost demand, investment Reuters"
     },
     {
-     "ref": "reuters_world#3",
-     "title": "2026 in graphics and visual stories: Sticker edition - Reuters",
-     "published": "2026-12-29T09:02:12+00:00",
-     "summary": "2026 in graphics and visual stories: Sticker edition Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#12",
      "title": "Drone attack kills Indian seafarer in Strait of Hormuz - Reuters",
      "published": "2026-12-29T08:58:03+00:00",
      "summary": "Drone attack kills Indian seafarer in Strait of Hormuz Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#13",
      "title": "China urges Mongolia to heed its views on Dalai Lama - Reuters",
      "published": "2026-12-29T08:55:27+00:00",
      "summary": "China urges Mongolia to heed its views on Dalai Lama Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#14",
      "title": "Gold ticks higher with market focus on Fed minutes - Reuters",
      "published": "2026-12-29T08:47:38+00:00",
      "summary": "Gold ticks higher with market focus on Fed minutes Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#15",
      "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset - Reuters",
      "published": "2026-12-29T08:47:01+00:00",
      "summary": "Sheikh Hasina's failed return threatens India's Bangladesh reset Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#16",
      "title": "Australia does not support US strikes on Cuba, PM Albanese says - Reuters",
      "published": "2026-12-29T08:45:24+00:00",
      "summary": "Australia does not support US strikes on Cuba, PM Albanese says Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#17",
      "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target - Reuters",
      "published": "2026-12-29T08:28:50+00:00",
      "summary": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#18",
      "title": "US attack on Cuba divides Washington's allies - Reuters",
      "published": "2026-12-29T08:12:43+00:00",
      "summary": "US attack on Cuba divides Washington's allies Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#19",
      "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
      "published": "2026-12-29T08:10:09+00:00",
      "summary": "Trump's Cuba strikes defy voters' midterm rebuke Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#20",
      "title": "Standard Chartered restores online, mobile banking after month's second outage - Reuters",
      "published": "2026-12-29T08:04:50+00:00",
      "summary": "Standard Chartered restores online, mobile banking after month's second outage Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#21",
      "title": "Major Gulf bourses mixed as regional tensions mount - Reuters",
      "published": "2026-12-29T08:03:43+00:00",
      "summary": "Major Gulf bourses mixed as regional tensions mount Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#22",
      "title": "India's high FX hedging costs weigh on overseas borrowing, foreign inflows - Reuters",
      "published": "2026-12-29T08:00:26+00:00",
      "summary": "India's high FX hedging costs weigh on overseas borrowing, foreign inflows Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#23",
      "title": "Trump's remarks raise concerns in Taiwan over US policy shift - Reuters",
      "published": "2026-12-29T07:46:24+00:00",
      "summary": "Trump's remarks raise concerns in Taiwan over US policy shift Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#24",
      "title": "South African rand little changed ahead of month-end data - Reuters",
      "published": "2026-12-29T07:29:36+00:00",
      "summary": "South African rand little changed ahead of month-end data Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
-     "published": "2026-12-29T07:26:36+00:00",
-     "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "Truck crash kills at least 41 in Nigeria - Reuters",
-     "published": "2026-12-29T07:25:03+00:00",
-     "summary": "Truck crash kills at least 41 in Nigeria Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
-     "published": "2026-12-29T07:21:04+00:00",
-     "summary": "China condemns US strike on Cuba but hails steady ties with Washington Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats - Reuters",
-     "published": "2026-12-29T07:12:22+00:00",
-     "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "South Korean parliament approves expanded naval mission near Hormuz - Reuters",
-     "published": "2026-12-29T07:10:34+00:00",
-     "summary": "South Korean parliament approves expanded naval mission near Hormuz Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Rupee hits over one-month low as oil firms, corporates step up dollar buying - Reuters",
-     "published": "2026-12-29T06:59:40+00:00",
-     "summary": "Rupee hits over one-month low as oil firms, corporates step up dollar buying Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters",
-     "published": "2026-12-29T06:31:15+00:00",
-     "summary": "Dollar holds firm after US strikes on Cuba, yen near 5-month low Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Shanghai's weekend getaway appeal drives record tourism - Reuters",
-     "published": "2026-12-29T06:03:29+00:00",
-     "summary": "Shanghai's weekend getaway appeal drives record tourism Reuters"
     }
    ]
   }
