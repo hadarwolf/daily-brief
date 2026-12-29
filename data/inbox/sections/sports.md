@@ -119,14 +119,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Middlesbrough",
-     "away": "Bolton",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
      "home": "Norwich",
      "away": "Charlton",
      "status": "SCHEDULED",
@@ -153,6 +145,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-29T19:45:00Z",
      "home": "Watford",
      "away": "Wolverhampton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Middlesbrough",
+     "away": "Bolton",
      "status": "SCHEDULED",
      "score": null
     },
@@ -886,51 +886,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#17",
-     "title": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 - India's News.Net",
-     "published": "2026-12-28T20:18:00+00:00",
-     "summary": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 India's News.Net"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
      "title": "New Year’s Offer: 2027 Sprint Season Special Offer - WebWire",
      "published": "2026-12-28T19:57:32+00:00",
      "summary": "New Year’s Offer: 2027 Sprint Season Special Offer WebWire"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#18",
      "title": "Every MLS Club Ranked By Their Wage Bill - The Difference Between 1st and 30th is Crazy - GiveMeSport",
      "published": "2026-12-28T19:39:12+00:00",
      "summary": "Every MLS Club Ranked By Their Wage Bill - The Difference Between 1st and 30th is Crazy GiveMeSport"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#19",
      "title": "Germán Berterame: Will He Make a Comeback to Liga MX with América or Atlas? What's Holding Him Back? - Soy Futbol",
      "published": "2026-12-28T18:25:34+00:00",
      "summary": "Germán Berterame: Will He Make a Comeback to Liga MX with América or Atlas? What's Holding Him Back? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#20",
      "title": "Messi aims to break free-kick and appearance records in 2027 - The News Mill",
      "published": "2026-12-28T13:28:37+00:00",
      "summary": "Messi aims to break free-kick and appearance records in 2027 The News Mill"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#21",
      "title": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 - The Tribune",
      "published": "2026-12-28T13:22:19+00:00",
      "summary": "Lionel Messi eyes multiple records as Inter Miami captain heads into 2027 The Tribune"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#22",
      "title": "Messi eyes multiple records in 2027 - Daily Observer",
      "published": "2026-12-28T13:16:04+00:00",
      "summary": "Messi eyes multiple records in 2027 Daily Observer"
     },
     {
-     "ref": "gnews_inter_miami#24",
+     "ref": "gnews_inter_miami#23",
      "title": "Messi named a finalist for South American Footballer of the Year - NEWS.am Sport - Ամենը՝ սպորտի մասին",
      "published": "2026-12-28T12:35:00+00:00",
      "summary": "Messi named a finalist for South American Footballer of the Year NEWS.am Sport - Ամենը՝ սպորտի մասին"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Inter Miami reshape Messi’s squad as Maxi Falcón departs and Berterame’s future emerges - Soy Futbol",
+     "published": "2026-12-28T11:24:07+00:00",
+     "summary": "Inter Miami reshape Messi’s squad as Maxi Falcón departs and Berterame’s future emerges Soy Futbol"
     }
    ]
   },
