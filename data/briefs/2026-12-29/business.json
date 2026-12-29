@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2026-12-29",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-29T03:46:18+00:00",
+  "stories": [
+    {
+      "id": "global-minimum-tax-israel",
+      "kind": "analysis",
+      "en": {
+        "headline": "Israel Starts Collecting Its Cut of the Global 15% Minimum Corporate Tax",
+        "scroll": "Israel's Knesset Finance Committee approved rules letting the state collect a top-up tax from multinationals that pay under 15% corporate tax abroad, with the Tax Authority projecting at least NIS 3.5 billion (roughly $1.06 billion) a year in new revenue.",
+        "coffee": "The Knesset Finance Committee approved regulations for collecting a 15% global minimum tax from international companies. The mechanism: if a multinational pays corporate tax below 15% in another country that is party to the agreement, and the company also operates in Israel, Israel can now step in and collect the shortfall itself as a \"top-up tax\" — rather than letting that revenue go uncollected or flow to some other jurisdiction.\n\nThis matters because it closes a loophole that has defined corporate taxation for decades: countries competing to attract company headquarters and intellectual property by offering ultra-low effective tax rates, a dynamic economists call a \"race to the bottom.\" Israel is one of dozens of countries now implementing \"Pillar Two\" of the OECD's global tax deal, under which a company's profits get taxed at 15% somewhere — and governments would rather that somewhere be their own treasury than a rival's.\n\nThe Israel Tax Authority estimates the new rule will bring in at least NIS 3.5 billion a year. What to watch: how this interacts with Israel's own long-standing tax incentives for multinationals and tech companies that locate IP and operations here, and whether other governments move faster to claim the same revenue before Israel does.",
+        "deep": "## Background: the end of the tax race to the bottom\n\nFor decades, countries competed for multinational investment the same way retailers compete for customers: by cutting prices. Here the \"price\" was the corporate tax rate, and the prize was a company's headquarters, manufacturing, or — increasingly — its intellectual property (patents, brand value, algorithms). A country that offered a lower effective tax rate than its neighbors could lure a multinational's profits onto its books even if little real economic activity happened there. Ireland, Luxembourg, Singapore and various island jurisdictions built entire economic strategies around this. Economists call the resulting dynamic a \"race to the bottom\": each government's rational move (cut taxes to attract capital) leaves every government collectively worse off, because global average corporate tax rates kept falling for thirty years.\n\nAfter years of work under the OECD/G20 \"Base Erosion and Profit Shifting\" (BEPS) project, more than 140 countries agreed in 2021 to a two-pillar overhaul of international tax rules. \"Pillar Two\" is the part relevant here: a global minimum effective corporate tax rate of 15% on large multinationals. The idea is simple but powerful — if a company's profits in some country are taxed below 15%, another country where the company operates can collect the difference. That single rule removes most of the incentive to shop for the lowest rate, because the tax saved from shifting profits to a low-tax jurisdiction just gets clawed back by someone else.\n\n## The story: Israel writes the rule into law\n\nIsrael's Knesset Finance Committee has now approved the regulations that let Israel actually collect that \"top-up tax.\" The mechanism, as reported: if an international company pays corporate tax of less than 15% in another country that is a party to the international tax treaty, and that same company also operates in Israel, Israel — having identified the gap — is entitled to collect the missing tax itself.\n\nThis is a technical-sounding move with a concrete fiscal payoff: Israel's Tax Authority estimates it will bring in at least NIS 3.5 billion (roughly $1.06 billion at current exchange rates) a year in new government revenue. That is not trivial money for a state budget already under strain from years of elevated defense spending and a fiscal deficit that successive finance ministers have struggled to narrow.\n\n## Second-order effects\n\nThe deeper logic is about who captures tax revenue that, under the old rules, simply wasn't collected by anyone at the full 15% rate. Previously, if a multinational structured its affairs so profits landed in a jurisdiction taxing them at, say, 5%, that 10-percentage-point gap was effectively a permanent subsidy to the company, paid for by every other government's narrower tax base. Under Pillar Two, that gap becomes money that some government — now, potentially, Israel — collects instead.\n\nThere's a tension worth watching, though. Israel itself has long used low effective tax rates (through its \"Encouragement of Capital Investment Law\" and similar incentive regimes) to attract multinational R&D centers and manufacturing, particularly in tech and pharma. If Israel's own incentive regime pushes effective rates below 15% for a multinational's local subsidiary, under Pillar Two logic some other country could now claim the top-up tax that Israel itself would otherwise have forgone to attract the investment in the first place. That is why the race among governments to pass their own version of this law quickly matters: whoever legislates and collects first keeps the revenue domestically, via a mechanism known internationally as a Qualified Domestic Minimum Top-up Tax. This is likely a major reason the Knesset is moving on this now rather than leaving the gap for another government to fill.\n\n## What to watch next\n\nThree things to track as this plays out: first, how Israel's tax incentives for the multinationals headquartered or operating in its tech and pharma sectors get reconciled with the 15% floor, since many of those incentives were designed in a pre-Pillar-Two world. Second, whether the projected NIS 3.5 billion materializes as actual collections once multinationals' 2026 filings come due, given these things tend to phase in slowly. Third, whether this becomes a quiet source of friction with multinationals that have built Israeli operations partly around favorable tax treatment — since a global floor on tax competition also removes one of the tools governments, including Israel's own, have used to compete for investment."
+      },
+      "he": {
+        "headline": "ישראל מתחילה לגבות את חלקה במס המינימלי הגלובלי של 15%",
+        "scroll": "ועדת הכספים של הכנסת אישרה תקנות שמאפשרות למדינה לגבות מס השלמה (top-up tax) מחברות רב-לאומיות (multinational companies) שמשלמות פחות מ-15% מס חברות בחו\"ל, ורשות המסים מעריכה הכנסה של לפחות 3.5 מיליארד שקל (כ-1.06 מיליארד דולר) בשנה.",
+        "coffee": "ועדת הכספים של הכנסת אישרה את התקנות לגביית מס מינימלי גלובלי (global minimum tax) של 15% מחברות בינלאומיות. המנגנון: אם חברה רב-לאומית משלמת מס חברות (corporate tax) של פחות מ-15% במדינה אחרת שהיא צד לאמנה הבינלאומית, והחברה פועלת גם בישראל, ישראל - לאחר שאיתרה את הפער - רשאית כעת לגבות בעצמה את ההפרש, כ\"מס השלמה\" (top-up tax), במקום להשאיר את ההכנסה הזו ללא גבייה או לתת למדינה אחרת לגבות אותה במקומה.\n\nזה משמעותי כי זה סוגר פרצה שעיצבה את מיסוי התאגידים במשך עשורים: תחרות בין מדינות על משיכת מטות חברות וקניין רוחני (intellectual property) באמצעות שיעורי מס אפקטיביים נמוכים מאוד - דינמיקה שכלכלנים מכנים \"מרוץ לתחתית\" (race to the bottom). ישראל היא אחת מעשרות מדינות שמיישמות כעת את \"עמוד שני\" (Pillar Two) של עסקת המס הגלובלית של ה-OECD, שלפיה רווחי חברה ימוסו ב-15% אי-שם בעולם - וכל ממשלה מעדיפה שאותו \"אי-שם\" יהיה הקופה שלה ולא של מדינה מתחרה.\n\nרשות המסים מעריכה שהתקנה החדשה תכניס לקופת המדינה לפחות 3.5 מיליארד שקל בשנה. מה לעקוב אחריו: איך זה מתיישב עם הטבות המס הוותיקות שישראל עצמה מעניקה לחברות רב-לאומיות וחברות הייטק שממקמות כאן קניין רוחני ופעילות, ואם מדינות אחרות יזדרזו לגבות את אותה הכנסה לפני ישראל.",
+        "deep": "## רקע: סוף המרוץ לתחתית במיסוי\n\nבמשך עשורים התחרו מדינות על השקעות רב-לאומיות כמו קמעונאים שמתחרים על לקוחות: בהורדת מחירים. כאן ה\"מחיר\" היה שיעור מס החברות (corporate tax rate), והפרס היה מטה החברה, הייצור, ובאופן גובר - הקניין הרוחני שלה (פטנטים, מותג, אלגוריתמים). מדינה שהציעה שיעור מס אפקטיבי נמוך יותר משכנותיה יכלה למשוך את רווחי החברה הרב-לאומית לספריה, גם אם מעט פעילות כלכלית אמיתית התרחשה שם בפועל. אירלנד, לוקסמבורג, סינגפור ומדינות אי שונות בנו אסטרטגיות כלכליות שלמות סביב זה. כלכלנים מכנים את הדינמיקה הזו \"מרוץ לתחתית\": הצעד הרציונלי של כל ממשלה בנפרד (הורדת מיסים כדי למשוך הון) מותיר את כל הממשלות יחד במצב גרוע יותר, כי שיעורי מס החברות הממוצעים בעולם ירדו באופן רציף במשך שלושים שנה.\n\nאחרי שנים של עבודה במסגרת פרויקט ה-BEPS (שחיקת בסיס המס והעתקת רווחים) של ה-OECD וה-G20, יותר מ-140 מדינות הסכימו ב-2021 על רפורמה דו-עמודית בכללי המיסוי הבינלאומי. \"עמוד שני\" (Pillar Two) הוא החלק הרלוונטי כאן: שיעור מס חברות מינימלי אפקטיבי גלובלי (global minimum effective corporate tax rate) של 15% על חברות רב-לאומיות גדולות. הרעיון פשוט אך עוצמתי - אם רווחי חברה במדינה כלשהי ממוסים מתחת ל-15%, מדינה אחרת שבה פועלת אותה חברה יכולה לגבות את ההפרש. כלל יחיד זה מסיר את רוב התמריץ לחפש את השיעור הנמוך ביותר בעולם, כי החיסכון במס מהעברת רווחים למקלט מס נמוך נגבה בחזרה על ידי מישהו אחר ממילא.\n\n## הסיפור: ישראל מעגנת את הכלל בחוק\n\nועדת הכספים של הכנסת אישרה כעת את התקנות שמאפשרות לישראל לגבות בפועל את \"מס ההשלמה\" הזה. המנגנון, כפי שדווח: אם חברה בינלאומית משלמת מס חברות של פחות מ-15% במדינה אחרת שהיא צד לאמנה הבינלאומית, ואותה חברה פועלת גם בישראל, ישראל - לאחר שזיהתה את הפער - זכאית לגבות בעצמה את המס החסר.\n\nזהו צעד שנשמע טכני אך עם תמורה פיסקלית ברורה: רשות המסים מעריכה שהוא יכניס לקופת המדינה לפחות 3.5 מיליארד שקל (כ-1.06 מיליארד דולר לפי שער החליפין הנוכחי) בשנה. זה לא סכום זניח עבור תקציב מדינה שכבר נמצא תחת לחץ בעקבות שנים של הוצאות ביטחון גבוהות וגירעון פיסקלי שקשה לשרי האוצר המתחלפים לצמצם.\n\n## אפקטים מסדר שני\n\nההיגיון העמוק יותר נוגע לשאלה מי תופס את הכנסת המס שבכללים הישנים פשוט לא נגבתה במלואה בשיעור 15%. בעבר, אם חברה רב-לאומית בנתה את מבנה הפעילות שלה כך שרווחים \"נחתו\" בתחום שיפוט שממסה אותם ב-5% למשל, הפער של 10 נקודות האחוז היה בפועל סובסידיה קבועה לחברה, במימון בסיס המס המצומצם של כל שאר הממשלות. במסגרת \"עמוד שני\", הפער הזה הופך לכסף שממשלה כלשהי - כעת, אולי, ישראל - גובה במקום זאת.\n\nעם זאת, יש מתח שכדאי לשים לב אליו. ישראל עצמה נוהגת מזה זמן רב להשתמש בשיעורי מס אפקטיביים נמוכים (דרך \"חוק עידוד השקעות הון\" ומנגנוני תמריצים דומים) כדי למשוך מרכזי מחקר ופיתוח וייצור של חברות רב-לאומיות, בעיקר בהייטק ובתרופות. אם מנגנון התמריצים הישראלי מוריד את השיעור האפקטיבי מתחת ל-15% עבור חברת בת מקומית של חברה רב-לאומית, לפי ההיגיון של \"עמוד שני\" מדינה אחרת תוכל כעת לתבוע את מס ההשלמה שישראל עצמה היתה מוותרת עליו כדי למשוך את ההשקעה מלכתחילה. זו כנראה סיבה מרכזית לכך שהכנסת פועלת בנושא הזה עכשיו, במקום להשאיר את הפער למדינה אחרת למלא - מנגנון המוכר בעולם כ-Qualified Domestic Minimum Top-up Tax (מס השלמה מקומי מוסמך).\n\n## מה לעקוב אחריו הלאה\n\nשלושה דברים כדאי לעקוב אחריהם: ראשית, איך הטבות המס שישראל מעניקה לחברות הרב-לאומיות הפועלות בענפי ההייטק והתרופות שלה יתיישבו עם רף ה-15%, מאחר שרבות מההטבות הללו תוכננו בעולם שקדם ל\"עמוד שני\". שנית, האם ה-3.5 מיליארד השקל הצפויים אכן יתממשו בגבייה בפועל כשדיווחי 2026 של החברות הרב-לאומיות יוגשו, בהינתן שמנגנונים כאלה נוטים להיכנס לתוקף בהדרגה. שלישית, האם זה יהפוך למקור חיכוך שקט מול חברות רב-לאומיות שבנו את הפעילות הישראלית שלהן בין היתר סביב יחס מס נוח - משום שרף גלובלי על תחרות המס מסיר גם אחד הכלים שממשלות, כולל זו הישראלית, השתמשו בהם כדי להתחרות על השקעות."
+      },
+      "tags": [
+        "taxation",
+        "global-minimum-tax",
+        "israel",
+        "multinationals"
+      ],
+      "sources": [
+        {
+          "outlet": "TheMarker",
+          "title": "ועדת הכספים אישרה את התקנות לגביית מס מינימלית של 15% מחברות בינלאומיות",
+          "url": "https://www.themarker.com/news/macroeconomics/2026-12-28/ty-article/.premium/000001a2-bc37-da8c-a9e3-feff63d60000"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4219.3301,
+      "prev_close": 4232.3799,
+      "change_pct": -0.31,
+      "as_of": "2026-12-28"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7418.9702,
+      "prev_close": 7430.9302,
+      "change_pct": -0.16,
+      "as_of": "2026-12-28"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3094,
+      "prev_close": 3.2979,
+      "change_pct": 0.35,
+      "as_of": "2026-12-29"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 88.93,
+      "prev_close": 90.8,
+      "change_pct": -2.06,
+      "as_of": "2026-12-28"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 48980.1797,
+      "prev_close": 49236.9883,
+      "change_pct": -0.52,
+      "as_of": "2026-12-29"
+    }
+  }
+}

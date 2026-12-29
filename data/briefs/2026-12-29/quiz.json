@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-29",
+  "questions": [
+    {
+      "id": "quiz-cuba-reason",
+      "section": "geopolitics",
+      "story_id": "us-strikes-cuba",
+      "answer_index": 2,
+      "en": {
+        "question": "What reason did Donald Trump give for the US strike on Cuba?",
+        "options": [
+          "He accused Cuba of harboring foreign terrorists.",
+          "He claimed Cuba was preparing to attack a US ally.",
+          "He called Cuba a direct threat to the United States.",
+          "He said Cuba had violated a bilateral trade agreement."
+        ],
+        "explanation": "Trump described Cuba as a \"direct threat\" to the US, even as officials disputed how military the targeted facility really was."
+      },
+      "he": {
+        "question": "איזו סיבה נתן דונלד טראמפ לתקיפת ארה\"ב בקובה?",
+        "options": [
+          "הוא האשים את קובה בהסתרת מחבלים זרים.",
+          "הוא טען שקובה מתכוננת לתקוף בת ברית אמריקאית.",
+          "הוא כינה את קובה \"איום ישיר\" על ארצות הברית.",
+          "הוא טען שקובה הפרה הסכם סחר דו-צדדי."
+        ],
+        "explanation": "טראמפ הגדיר את קובה \"איום ישיר\" על ארה\"ב, וזאת בעוד גורמים חלקו על עד כמה המתקן שהותקף היה באמת צבאי."
+      }
+    },
+    {
+      "id": "quiz-israel-minimum-tax",
+      "section": "business",
+      "story_id": "global-minimum-tax-israel",
+      "answer_index": 0,
+      "en": {
+        "question": "About how much extra annual revenue does Israel's Tax Authority expect from the new 15% global minimum tax top-up?",
+        "options": [
+          "NIS 3.5 billion",
+          "NIS 7 billion",
+          "NIS 350 million",
+          "NIS 1 billion"
+        ],
+        "explanation": "Israel's Tax Authority estimates the new top-up tax mechanism, which closes a loophole multinationals used to pay below a 15% minimum rate, will raise at least NIS 3.5 billion a year."
+      },
+      "he": {
+        "question": "כמה הכנסה שנתית נוספת רשות המסים בישראל מצפה לגבות ממס ההשלמה הגלובלי החדש של 15%?",
+        "options": [
+          "3.5 מיליארד שקל",
+          "7 מיליארד שקל",
+          "350 מיליון שקל",
+          "מיליארד שקל"
+        ],
+        "explanation": "רשות המסים מעריכה שמנגנון מס ההשלמה החדש, שסוגר פרצה שבה חברות רב-לאומיות שילמו פחות מ-15% מס, יכניס לפחות 3.5 מיליארד שקל בשנה."
+      }
+    },
+    {
+      "id": "quiz-ai-chip-export-law",
+      "section": "tech",
+      "story_id": "ai-chip-export-law",
+      "answer_index": 2,
+      "en": {
+        "question": "What did Trump actually do with the bill tightening AI chip export controls on China, despite opposing it?",
+        "options": [
+          "He delayed it indefinitely by executive order.",
+          "He signed it immediately with public praise.",
+          "He let it become law without signing it.",
+          "He vetoed it and sent it back to Congress."
+        ],
+        "explanation": "Trump called the bill \"misguided\" but chose to let it become law without his signature rather than veto it."
+      },
+      "he": {
+        "question": "מה בפועל עשה טראמפ עם החוק שמחמיר את הגבלות היצוא של שבבי בינה מלאכותית לסין, למרות שהתנגד לו?",
+        "options": [
+          "הוא עיכב אותו ללא הגבלת זמן בצו נשיאותי.",
+          "הוא חתם עליו מיד בברכה פומבית.",
+          "הוא נתן לו להיכנס לתוקף בלי לחתום עליו.",
+          "הוא הטיל וטו והחזיר אותו לקונגרס."
+        ],
+        "explanation": "טראמפ כינה את החוק \"שגוי\", אך בחר לתת לו להיכנס לתוקף בלי לחתום עליו, במקום להטיל וטו."
+      }
+    }
+  ]
+}

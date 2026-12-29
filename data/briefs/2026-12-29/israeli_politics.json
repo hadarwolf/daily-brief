@@ -1,0 +1,192 @@
+{
+  "section": "israeli_politics",
+  "date": "2026-12-29",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2026-12-29T03:46:18+00:00",
+  "stories": [
+    {
+      "id": "protest-violence-shin-bet-rift",
+      "kind": "news",
+      "en": {
+        "headline": "Protest violence fractures trust between the government, the Shin Bet and the opposition",
+        "scroll": "Violence around rival protests has fractured trust between the coalition, the opposition and the Shin Bet, as the state tells Israel's High Court that some West Bank nationalist violence is terrorism.",
+        "coffee": "A weekend of right-wing protests against the Eisenkot government, and the policing of them, opened several fronts at once. Opposition leader and Likud chairman Benjamin Netanyahu accused Public Security Minister Yair Golan and PM Gadi Eisenkot of trying to \"suppress and silence\" the right's protest, calling the policing selectively enforced, while separately telling his Likud faction that \"the left\" wants to turn the Shin Bet against protesting citizens - \"a path to dictatorship.\" The government's own National Security Council struck the opposite note: coalition sources said a council session faulted the Shin Bet for downplaying organized Jewish-nationalist activity inside the protests, calling it a further blow to trust in the agency's leadership.\n\nIn parallel, the state told the High Court of Justice, in a hearing on settler violence in the West Bank village of Burqa, that some nationalist crime there \"certainly\" meets the legal definition of terrorism, and called for applying the tools of Israel's counter-terrorism law. A Knesset committee heard that police have logged 103 complaints of incitement to violence since the government took office - an unusually high number - though prosecutors approved only 15 for investigation, prompting accusations of selective enforcement that the State Attorney's Office rejected. A 14-year-old Arab teenager was beaten and arrested after stumbling into a Tel Aviv protest; a court found no grounds to hold him.\n\nWatch for Golan's promised new police guidelines for protests, the High Court case's outcome, and whether coalition pressure on the Shin Bet's leadership continues to build.",
+        "deep": "## Background\n\nProtests against the Eisenkot government have continued for weeks, drawing crowds that accuse the government of breaking promises - including on military conscription - and of mishandling the country's security fronts. The weekend's demonstrations were organized by the right: Saturday's rally in Tel Aviv, held at the Kaplan junction once associated with anti-Netanyahu protests, was effectively a protest against the current government from the right. Opposition leader and Likud chairman Benjamin Netanyahu addressed the crowd by recorded video, attacking the Eisenkot government as a danger to the state and to democracy, and asking, \"Are we an intifada? The left is allowed everything\" while the right \"is forbidden everything.\" The evening also saw unrest around blockades on the Ayalon highway near the protest; Itamar Ben Gvir's spokesman, Ziv Barnes, was arrested amid the clashes, telling the officers leading him away, \"700 days of reserve duty, and now they arrest me like this.\"\n\n## The clash over policing\n\nBy Sunday, Netanyahu had turned his fire directly on the government over how police handled the protest, accusing Golan and Eisenkot of trying \"to suppress and silence the people's just protest against the fraud government and supporters of terror,\" while adding that anyone who attacks police or citizens, or commits vandalism, \"is not one of us.\" By Monday, facing criticism over the right-wing protest itself, Netanyahu escalated further at his Likud faction meeting, accusing \"the left\" of wanting to deploy the Shin Bet against protesting citizens: \"We are simply on the way to a dictatorship.\" In response to the criticism of police conduct, Minister Golan is now formulating a new police policy for protests; his ministry's legal adviser clarified that the use-of-force framework agreed earlier with former minister Ben Gvir binds every minister, and Golan was due to meet the district police commander who led the forces deployed in Tel Aviv.\n\n## Shin Bet and the terrorism question\n\nThe same day, a different and in some ways opposite critique of the Shin Bet surfaced from within the coalition's own security establishment. Coalition sources told Haaretz that a National Security Council discussion had criticized the Shin Bet for underestimating the organized Jewish-nationalist activity behind the unrest, with one source saying the agency \"apparently preferred to shed responsibility for handling the events\" - a dynamic coalition sources described as a further blow to trust in the Shin Bet's leadership. Separately, in a High Court hearing over settler violence in the West Bank village of Burqa, a state representative said some nationalist crime in the West Bank \"certainly\" meets the legal definition of a terrorist act, and called for \"correctly defining\" the situation and applying the tools the anti-terror law gives the authorities; security sources said doing so would require coordinated action across the justice, education and welfare systems.\n\n## Second-order effects\n\nThe arguments are feeding a broader dispute over whether enforcement is even-handed. A Knesset Constitution Committee session heard that police have logged six complaints of racist incitement and 103 of incitement to violence since the government took office - numbers a police representative called unusually high - but prosecutors approved opening an investigation in only 15 of those cases. MKs alleged selective enforcement; a State Attorney's Office representative responded, \"there's no politics here, we're colorblind.\" A rare public appeal came from inside the coalition's own ranks: Likud MK Eli Goldschmidt called publicly for Netanyahu and Eisenkot to meet urgently, one-on-one, to lower tensions, while voicing concern about police conduct toward protesters. A National Security Committee hearing on preparing for protest-related violence, chaired by MK Merav Cohen, itself descended into chaos between lawmakers and its chair, and separately a Likud MK's branding of a Yesh party MK - a bereaved father from October 7 and a reserve officer - as a \"terror supporter\" set off a parliamentary storm. On the ground, the stakes of the enforcement debate were visible in the case of a 14-year-old Arab teenager who, walking home after an evening at a Tel Aviv mall, was beaten and arrested after stumbling into a protest; police alleged he attacked officers, but a court found no reasonable suspicion and released him without conditions.\n\n## What to watch next\n\nThree threads to follow: whether Golan's promised new police guidelines for protests actually change how forces are deployed; how the High Court rules on the state's push to apply anti-terror tools to West Bank nationalist violence; and whether the coalition's criticism of the Shin Bet's handling of Jewish-nationalist activity in the protests translates into pressure on the agency's leadership, which sources already describe as under strain."
+      },
+      "he": {
+        "headline": "אלימות ההפגנות חושפת קרע בין הממשלה, השב\"כ והאופוזיציה",
+        "scroll": "גל אלימות סביב הפגנות יריבות חושף משבר אמון בין הקואליציה, האופוזיציה והשב\"כ, במקביל להודעת המדינה לבג\"ץ כי חלק מהאלימות הלאומנית בגדה המערבית היא טרור.",
+        "coffee": "סוף שבוע של הפגנות ימין נגד ממשלת איזנקוט, ואופן הטיפול המשטרתי בהן, פתח כמה חזיתות בבת אחת. יו\"ר האופוזיציה ויו\"ר הליכוד בנימין נתניהו האשים את השר לביטחון הפנים יאיר גולן ואת ראש הממשלה גדי איזנקוט בניסיון \"לדכא ולהשתיק\" את מחאת הימין, בטענה לאכיפה בררנית, ובנפרד אמר לסיעת הליכוד כי \"השמאל\" רוצה להפעיל את השב\"כ נגד אזרחים מפגינים - \"אנחנו בדרך לדיקטטורה\". מהצד השני, מקורות בקואליציה מסרו כי במל\"ל נמתחה ביקורת על השב\"כ עצמו, על כך שהמעיט בחשיבות ההתארגנות הלאומנית-יהודית בתוך ההפגנות - ביקורת שמתוארת כפגיעה נוספת באמון בהנהגת הארגון.\n\nבמקביל, המדינה אמרה לבג\"ץ, בדיון על אלימות מתנחלים בבורקה, כי חלק מהפשיעה הלאומנית בגדה עונה \"בוודאות\" להגדרת טרור, וקראה להפעיל נגדה את כלי החוק נגד טרור. בוועדת החוקה בכנסת נמסר כי מאז הקמת הממשלה נפתחו 103 תיקי הסתה לאלימות - מספר חריג - אך רק 15 מהם הבשילו לחקירה, מה שהוביל לטענות הדדיות על אכיפה בררנית. נער ערבי בן 14 שנקלע במקרה להפגנה נעצר והוכה, ושוחרר בלי תנאים אחרי שבית המשפט קבע שאין נגדו חשד סביר.\n\nכדאי לעקוב אחרי המדיניות המשטרתית החדשה שמגבש גולן, פסיקת בג\"ץ בעניין הגדרת הטרור, והאם הביקורת על השב\"כ תתורגם ללחץ נוסף על הנהגתו.",
+        "deep": "## רקע\n\nההפגנות נגד ממשלת איזנקוט נמשכות כבר שבועות, ומושכות קהל שמאשים את הממשלה בהפרת הבטחות - בהן הבטחת השוויון בנטל הגיוס - ובניהול כושל של החזיתות הביטחוניות. הפגנת סוף השבוע אורגנה בידי הימין: העצרת בשבת בתל אביב, שנערכה בצומת קפלן שזוהה בעבר עם ההפגנות נגד נתניהו, הייתה הלכה למעשה מחאת ימין נגד הממשלה הנוכחית. יו\"ר האופוזיציה ויו\"ר הליכוד בנימין נתניהו פנה אל המפגינים בנאום מוקלט, תקף את ממשלת איזנקוט כמסכנת את המדינה ואת הדמוקרטיה, ושאל: \"אנחנו אינתיפאדה? לשמאל מותר הכל\", בעוד שלימין \"הכל אסור\". באותו ערב נרשמו גם מהומות סביב חסימות בכביש איילון סמוך למוקד המחאה; דוברו של יו\"ר עוצמה יהודית איתמר בן גביר, זיו ברנס, נעצר במהלך העימותים ואמר לשוטרים שהובילו אותו: \"700 ימי מילואים, עכשיו הם עוצרים אותי ככה\".\n\n## המאבק על אופן הטיפול המשטרתי\n\nביום ראשון כבר הפנה נתניהו את חיציו ישירות אל הממשלה בנוגע לאופן שבו טיפלה המשטרה בהפגנה, והאשים את גולן ואיזנקוט בניסיון \"לדכא ולהשתיק את מחאת העם הצודקת נגד ממשלת ההונאה ותומכי הטרור\", תוך שהוסיף כי מי שתוקף שוטרים ואזרחים או מבצע ונדליזם \"לא חלק מאיתנו\". ביום שני, נוכח ביקורת שהופנתה נגד מחאת הימין עצמה, הסלים נתניהו עוד בנאום בישיבת סיעת הליכוד, והאשים את \"השמאל\" ברצון להפעיל את השב\"כ נגד אזרחים מפגינים: \"אנחנו פשוט בדרך לדיקטטורה\". בתגובה לביקורת על הטיפול המשטרתי, השר גולן גיבש מדיניות חדשה לטיפול המשטרה בהפגנות; היועץ המשפטי של משרדו הבהיר כי מתווה המגבלות שסוכם בעבר עם השר הקודם בן גביר מחייב כל שר, וגולן אמור היה להיפגש עם מפקד המרחב שהוביל את הכוחות שנפרסו בתל אביב.\n\n## השב\"כ ושאלת הגדרת הטרור\n\nבאותו היום עלתה מתוך הממסד הביטחוני של הקואליציה עצמה ביקורת שונה, ובמובן מסוים הפוכה, כלפי השב\"כ. מקורות בקואליציה מסרו ל\"הארץ\" כי בדיון במל\"ל נמתחה ביקורת על השב\"כ, שהמעיט בחשיבות ההתארגנות הלאומנית-יהודית שמאחורי ההתפרעויות, כשמקור אחד אמר כי נראה שהארגון \"העדיף להסיר מעליו אחריות לטיפול באירועים\" - דינמיקה שלדברי מקורות בקואליציה מהווה אבן דרך נוספת באובדן האמון בהנהגת השב\"כ. במקביל, בדיון בבג\"ץ על אלימות מתנחלים ביישוב בורקה בגדה המערבית, אמר נציג המדינה כי חלק מהפשיעה הלאומנית בגדה \"בוודאות\" עונה להגדרה המשפטית של מעשה טרור, וקרא \"להגדיר נכון\" את המצב ולהפעיל את הכלים שמקנה חוק המאבק בטרור. מקורות ביטחוניים ציינו כי הדבר מחייב שילוב זרועות בין מערכות המשפט, החינוך והרווחה.\n\n## אפקטים מדרגה שנייה\n\nהוויכוחים מזינים מחלוקת רחבה יותר על השאלה אם האכיפה שוויונית. בדיון בוועדת החוקה של הכנסת נמסר כי מאז השבעת הממשלה נפתחו במשטרה 6 תיקים על הסתה לגזענות ו-103 תיקים על הסתה לאלימות - מספר שנציג המשטרה כינה חריג וגבוה - אך הפרקליטות אישרה פתיחת חקירה ב-15 מקרים בלבד. ח\"כים טענו לאכיפה בררנית; נציג הפרקליטות השיב: \"אין פה עניין פוליטי, אנחנו עיוורי צבעים\". קריאה פומבית חריגה הגיעה מתוך שורות הקואליציה עצמה: ח\"כ אלי גולדשמידט מהליכוד קרא בפומבי לנתניהו ולאיזנקוט להיפגש בדחיפות בארבע עיניים כדי להוריד את הלהבות, תוך שהביע דאגה מהתנהלות המשטרה כלפי המפגינים. גם דיון בוועדה לביטחון לאומי בראשות ח\"כ מירב כהן, שעסק בהיערכות לאלימות סביב ההפגנות, הידרדר למהומה בין חברי הכנסת ליו\"ר הוועדה, ובנפרד עורר סערה כינויו של ח\"כ מהליכוד את ח\"כ ממפלגת ישר - אב שכול משבעה באוקטובר וקצין מילואים בכיר - \"תומך טרור\". בשטח, ממד האכיפה בא לידי ביטוי במקרהו של נער ערבי בן 14 שנעצר והוכה לאחר שנקלע במקרה להפגנה בתל אביב בדרכו הביתה מקניון; המשטרה טענה שתקף שוטרים, אך בית המשפט קבע כי אין חשד סביר ושחרר אותו ללא תנאים.\n\n## מה לעקוב אחריו\n\nשלושה דברים ששווה לעקוב אחריהם: האם המדיניות המשטרתית החדשה שמגבש גולן לטיפול בהפגנות תשנה בפועל את אופן פריסת הכוחות; כיצד יכריע בג\"ץ בבקשת המדינה להחיל כלים נגד טרור על אלימות לאומנית בגדה; והאם הביקורת הקואליציונית על התנהלות השב\"כ מול הפעילות הלאומנית-יהודית תתורגם ללחץ נוסף על הנהגת הארגון, שלפי מקורות כבר נמצאת תחת לחץ."
+      },
+      "tags": [
+        "protests",
+        "shin-bet",
+        "police",
+        "west-bank",
+        "coalition"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו: \"בשמאל רוצים להפעיל שב\"כ נגד אזרחי ישראל - אנחנו בדרך לדיקטטורה\"",
+          "url": "https://www.walla.co.il/news/politics/383968204"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו נגד איזנקוט וגולן: \"יצטרכו לתת הסברים על תמונות האימים של מפגינים מדממים\"",
+          "url": "https://www.walla.co.il/news/politics/383968024"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "מקורות בקואליציה: העימות עם שב\"כ על ההפגנות הוא אבן דרך נוספת באובדן האמון בזיני",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "המדינה לבג\"ץ: חלק מהפשיעה הלאומנית בגדה עונה בוודאות להגדרה של מעשה טרור",
+          "url": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bd77-df37-aff6-bff72e760000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "גולן מגבש מדיניות חדשה לטיפול המשטרה במחאות, זו הבהרת היועמ\"ש במשרדו",
+          "url": "https://www.ynet.co.il/news/article/r1gagflfql"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"אתם לא יהודים\": עימות אלים בוועדה לביטחון לאומי",
+          "url": "https://www.walla.co.il/news/politics/383968128"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ח\"כ אלמוג כהן כינה את ח\"כ ניר חג'בי \"תומך טרור\" – ועורר סערה",
+          "url": "https://www.walla.co.il/news/politics/383968160"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "אף תיק הסתה לגזענות לא הגיע לפרקליטות: \"המשטרה לא האח הגדול\"",
+          "url": "https://www.ynet.co.il/news/article/s1onkxgzqx"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "נער ערבי בילה עם חבריו בת\"א - וסיים עם שיניים שבורות ומעצר: \"לא ידע על הפגנה\"",
+          "url": "https://www.ynet.co.il/news/article/hyu7nfgfmg"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "קטינים, אוהדי כדורגל ומעורבות איראנית: הדיון הסגור אצל איזנקוט על המחאות",
+          "url": "https://www.walla.co.il/news/politics/383968097"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו בהפגנת הימין בקפלן: \"אנחנו אינתיפאדה? לשמאל מותר הכל\"",
+          "url": "https://www.walla.co.il/news/politics/383967875"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"במלחמה נפצעים\": דוברו של איתמר בן גביר נעצר בהפגנה | צפו",
+          "url": "https://www.walla.co.il/news/politics/383967888"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"אל תיתנו יד לשקרים\": רה\"מ איזנקוט במסר לדרוזים בישראל",
+          "url": "https://www.walla.co.il/news/politics/383967851"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "הח\"כ מהליכוד בפנייה חריגה לנתניהו: \"פגישה בדחיפות עם איזנקוט\"",
+          "url": "https://www.walla.co.il/news/politics/383968299"
+        }
+      ]
+    },
+    {
+      "id": "bennett-eisenkot-draft-clash",
+      "kind": "news",
+      "en": {
+        "headline": "Bennett accuses Eisenkot of breaking his draft-equality promise",
+        "scroll": "Yachad chair Naftali Bennett accused PM Gadi Eisenkot of abandoning his promise of equal military conscription, as Likud lawmakers traded bitter personal attacks with the government in the Knesset.",
+        "coffee": "In a sharp Knesset speech, Yachad party chairman Naftali Bennett accused the Eisenkot government of reneging on the \"foundational promise\" that brought it to power: equal conscription and protection for reservists. Quoting past vows by coalition leaders never to compromise on the draft, Bennett said of Eisenkot: \"He turned that foundational promise into becoming prime minister by fraud.\" The clash came a week after the government unanimously approved opening legislation to formalize a draft-exemption arrangement for yeshiva students, in the same cabinet session that extended emergency reserve call-up orders (Tzav 8) and the home front's special status, a measure brought by Defense Minister Avigdor Lieberman.\n\nGovernment supporters hit back hard. Likud MK David Amsalem, in his own Knesset speech, called Eisenkot a \"Tinder swindler,\" denied he was a legitimate prime minister, and accused him of misleading the public on conscription, while branding Democrats chairman and minister Yair Golan a \"psychopath\" and an \"arsonist.\" Not every Likud voice backed the government's own security record either: MK Amichai Shikli refused to credit it for killing Hezbollah's chief of staff, arguing the group is now so weakened that \"nobody even knows who Hezbollah's chief of staff is.\"\n\nWatch for whether the yeshiva draft-exemption bill advances, and whether reservist groups, the subject of Bennett's appeal, mobilize around it.",
+        "deep": "## Background\n\nThe military draft has been one of the most combustible issues in Israeli politics for years, pitting demands for equal conscription of ultra-Orthodox yeshiva students against the political needs of Haredi coalition partners. The arrangement has defied lasting resolution: Israel's Supreme Court has repeatedly struck down blanket draft exemptions for yeshiva students as unlawful, while ultra-Orthodox parties have long treated preserving some exemption framework as a coalition red line, leaving successive governments to navigate between the two. The Eisenkot government came to power pledging to address the issue, and a week before this latest flare-up the cabinet voted unanimously to begin legislating an arrangement regulating draft exemptions for yeshiva students. The same cabinet meeting also extended the emergency reserve call-up framework known as Tzav 8 and the special home-front status tied to it, a measure brought by Defense Minister Avigdor Lieberman amid the military's continued operations on multiple fronts.\n\n## The clash in the Knesset\n\nAddressing the Knesset plenum, Naftali Bennett, chairman of the Yachad party, delivered a pointed attack on the government over the draft issue. He recalled that senior coalition figures had, before the election, vowed repeatedly never to compromise on conscription, and asked rhetorically who had made that promise. His answer: Gadi Eisenkot, who Bennett said \"turned that foundational promise into becoming prime minister by fraud.\" He went further, accusing the government of using reservists and then discarding them.\n\nThe government's defenders responded in kind. Likud MK David Amsalem used his own plenum speech to brand Eisenkot a \"Tinder swindler\" - implying he deceived the public to win power - and said he did not consider him a legitimate prime minister, accusing him specifically of misleading the country on the draft question. Amsalem also turned on Yair Golan, the Minister of Public Security and chairman of the Democrats party, calling him a \"psychopath\" and an \"arsonist.\"\n\n## Why it matters\n\nThe clash illustrates how conscription remains a fault line that cuts across, not just between, political camps: Bennett's critique came from an MK outside the coalition pressing it over a promise he says it broke, while Likud figures inside the opposition used the same debate to question the government's legitimacy altogether. The exchange also shows the draft issue becoming entangled with the broader dispute over wartime burden-sharing - Bennett explicitly linked his attack to the treatment of reservists, a group whose repeated call-ups have been a recurring source of political pressure, reinforced by the same week's extension of Tzav 8 orders.\n\nNot all criticism of the government from its own political camp concerned the draft. Likud MK Amichai Shikli declined to credit the government for a security achievement - the killing of Hezbollah's chief of staff - telling an interviewer that Hezbollah is now so diminished that \"nobody even knows\" who holds that position, a comment that put him at odds with Likud colleagues who had praised the operation.\n\n## What to watch next\n\nThe near-term test is whether the cabinet's decision to begin legislating the yeshiva draft-exemption arrangement actually produces a bill, and what it says about the scope of exemptions - the detail most likely to reignite exactly the kind of accusations Bennett raised. It is also worth watching whether reservist advocacy groups, directly invoked in Bennett's speech, organize public pressure around the issue, and whether the personal register of the Knesset exchanges - \"fraud,\" \"swindler,\" \"psychopath\" - continues to crowd out substantive debate on the legislation itself.\n\nThe dispute also has a timing dimension. The decision to extend the Tzav 8 emergency call-up framework means reservists remain liable to renewed service even as politicians argue over whether their contribution is being honored or exploited, which is likely to keep the issue in the news well beyond this week's exchanges. And because the draft-exemption bill has only just begun the legislative process, each future reading in the Knesset is likely to reopen the same argument between those who see it as a necessary accommodation to keep the coalition intact and those, like Bennett, who see it as a betrayal of a core campaign promise."
+      },
+      "he": {
+        "headline": "בנט מאשים את איזנקוט בהפרת הבטחת השוויון בנטל",
+        "scroll": "יו\"ר ביחד נפתלי בנט האשים את ראש הממשלה גדי איזנקוט בנטישת הבטחת הגיוס השוויוני, בעוד ח\"כי ליכוד ונציגי הממשלה מחליפים התקפות אישיות חריפות בכנסת.",
+        "coffee": "בנאום חריף במליאת הכנסת האשים יו\"ר מפלגת \"ביחד\" נפתלי בנט את ממשלת איזנקוט בהפרת \"הבטחת היסוד\" שעליה נבחרה: גיוס שוויוני ושמירה על ציבור המילואימניקים. בנט הזכיר הבטחות קודמות של בכירי הקואליציה שלא להתפשר על נושא הגיוס, ואמר על איזנקוט: \"הפך את הבטחת היסוד לראש ממשלה בהונאה\". העימות מגיע שבוע לאחר שהממשלה אישרה פה אחד להתניע הליך חקיקה להסדרת פטור הגיוס לבני ישיבות, באותה ישיבת ממשלה שבה הוארכו צווי 8 למילואים וההכרזה על מצב מיוחד בעורף, ביוזמת שר הביטחון אביגדור ליברמן.\n\nתומכי הממשלה השיבו בחריפות לא פחותה. ח\"כ דוד אמסלם מהליכוד כינה את איזנקוט בנאומו \"נוכל הטינדר\", טען כי אינו ראש ממשלה לגיטימי והאשים אותו בהטעיית הציבור בנושא הגיוס, ותקף גם את יו\"ר הדמוקרטים והשר יאיר גולן בכינויים \"פסיכופת\" ו\"פירומן\". גם מתוך הליכוד עצמו נשמעה ביקורת על ההישג הביטחוני של הממשלה: ח\"כ עמיחי שיקלי סירב לשבח אותה על חיסול רמטכ\"ל חיזבאללה, וטען כי החיזבאללה חלש כיום עד כדי כך ש\"אף אחד לא יודע מי זה רמטכ\"ל חיזבאללה\".\n\nכדאי לעקוב אחרי התקדמות חוק הפטור לבני ישיבות ואחרי השאלה אם ארגוני מילואימניקים, שאליהם פנה בנט בנאומו, יתארגנו סביב הנושא.",
+        "deep": "## רקע\n\nסוגיית הגיוס היא אחד הנושאים הנפיצים ביותר בפוליטיקה הישראלית כבר שנים, וניצבת בין הדרישה לשוויון בנטל הגיוס של בני ישיבות לבין הצרכים הפוליטיים של שותפות הקואליציה החרדיות. בג\"ץ פסל בעבר שוב ושוב הסדרי פטור גורפים לבני ישיבות בהיותם בלתי חוקיים, בעוד המפלגות החרדיות התייחסו לאורך שנים לשמירה על מסגרת פטור כלשהי כקו אדום קואליציוני - מה שהותיר ממשלות שונות מתמרנות בין שני הצדדים. ממשלת איזנקוט עלתה לשלטון עם הבטחה להתמודד עם הסוגיה, ושבוע לפני ההתלקחות הנוכחית אישרה הממשלה פה אחד להתניע הליך חקיקה להסדרת פטור הגיוס לבני ישיבות. באותה ישיבת ממשלה הוארכה גם מסגרת גיוס המילואים בצווי 8 וההכרזה על מצב מיוחד בעורף, ביוזמת שר הביטחון אביגדור ליברמן, על רקע המשך פעילות הצבא בחזיתות שונות.\n\n## העימות בכנסת\n\nבמליאת הכנסת נשא נפתלי בנט, יו\"ר מפלגת \"ביחד\", נאום חד שתקף את הממשלה בנושא הגיוס. הוא הזכיר שבכירי קואליציה הבטיחו לפני הבחירות, שוב ושוב, שלא יתפשרו על הגיוס, ושאל באופן רטורי מי אמר זאת. התשובה שלו: גדי איזנקוט, ש\"הפך את הבטחת היסוד לראש ממשלה בהונאה\". בנט הוסיף והאשים את הממשלה בכך שהשתמשה במילואימניקים \"וזרקה אותם\".\n\nתומכי הממשלה לא איחרו להגיב. ח\"כ דוד אמסלם מהליכוד ניצל את נאומו במליאה כדי לכנות את איזנקוט \"נוכל הטינדר\" - ברמיזה שהטעה את הציבור כדי לעלות לשלטון - ואמר כי אינו רואה בו ראש ממשלה לגיטימי, תוך שהאשים אותו בהטעיה ספציפית בנושא הגיוס. אמסלם פנה גם נגד יאיר גולן, השר לביטחון הפנים ויו\"ר מפלגת הדמוקרטים, וכינה אותו \"פסיכופת\" ו\"פירומן\".\n\n## למה זה חשוב\n\nהעימות ממחיש כיצד נושא הגיוס ממשיך לחצות לא רק בין מחנות פוליטיים אלא גם בתוכם: ביקורתו של בנט הגיעה מח\"כ מחוץ לקואליציה שתבע ממנה לעמוד בהבטחה שלטענתו הפרה, בעוד בכירי ליכוד שבאופוזיציה ניצלו אותו ויכוח כדי לערער על לגיטימיות הממשלה כולה. העימות גם משקף כיצד נושא הגיוס משתלב במחלוקת הרחבה יותר על חלוקת הנטל בזמן מלחמה - בנט קשר את התקפתו במפורש ליחס כלפי המילואימניקים, ציבור שגיוסיו החוזרים הפכו למקור לחץ פוליטי חוזר, לחץ שהתחדד עם הארכת צווי 8 באותו השבוע.\n\nלא כל הביקורת על הממשלה מתוך מחנהו הפוליטי נגעה לגיוס. ח\"כ עמיחי שיקלי מהליכוד סירב לתת לממשלה קרדיט על הישג ביטחוני - חיסול רמטכ\"ל חיזבאללה - ואמר בראיון כי החיזבאללה נחלש כיום עד כדי כך ש\"אף אחד לא יודע\" מי מכהן בתפקיד, הערה שהעמידה אותו במחלוקת מול חברי ליכוד אחרים שדווקא שיבחו את הפעולה.\n\n## מה לעקוב אחריו\n\nהמבחן הקרוב יהיה האם ההחלטה הממשלתית להתניע חקיקה להסדרת פטור הגיוס לבני ישיבות תבשיל בפועל לחוק, ומה יהיה היקף הפטורים - הפרט שסביר שיצית מחדש בדיוק את סוג ההאשמות שהעלה בנט. כדאי גם לעקוב אחרי השאלה אם ארגוני מילואימניקים, שאליהם פנה בנט ישירות בנאומו, יתארגנו ללחץ ציבורי סביב הנושא, ואם האופי האישי של חילופי הדברים בכנסת - \"הונאה\", \"נוכל\", \"פסיכופת\" - ימשיך להאפיל על הדיון המהותי בחקיקה עצמה.\n\nלעימות יש גם ממד של תזמון. הארכת מסגרת צווי 8 לגיוס חירום משמעה שהמילואימניקים נותרים חשופים לגיוס מחודש בדיוק בזמן שבו הפוליטיקאים מתווכחים אם תרומתם מוערכת או מנוצלת, מה שצפוי להשאיר את הנושא בכותרות גם מעבר לחילופי הדברים השבוע. ומכיוון שחוק הפטור לבני ישיבות רק בתחילת הליך החקיקה, סביר שכל קריאה עתידית שלו בכנסת תפתח מחדש את אותו ויכוח בין מי שרואים בו הסדר הכרחי לשימור הקואליציה לבין מי, כמו בנט, שרואים בו בגידה בהבטחת בחירות מרכזית."
+      },
+      "tags": [
+        "military-draft",
+        "coalition",
+        "likud",
+        "knesset"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בנט במתקפה על איזנקוט: \"ראש ממשלה בהונאה; השתמשתם במילואימניקים וזרקתם אותם\"",
+          "url": "https://www.walla.co.il/news/politics/383968310"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי שהחרדים קיבלו את מבוקשם - לממשלה יש דרישה מהמילואימניקים",
+          "url": "https://www.walla.co.il/news/politics/383967869"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "כפי שפורסם לראשונה בוואלה: הממשלה אישרה הארכת צווי 8 ואת המצב המיוחד בעורף",
+          "url": "https://www.walla.co.il/news/politics/383968001"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "\"נוכל הטינדר, פירומן, פסיכופת\": דודי אמסלם יצא מהכלים | צפו",
+          "url": "https://www.walla.co.il/news/politics/383968258"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ח\"כ שיקלי מסרב לפרגן לממשלה: \"אף אחד לא ידע מי זה רמטכ\"ל חיזבאללה\"",
+          "url": "https://www.walla.co.il/news/politics/383968211"
+        }
+      ]
+    },
+    {
+      "id": "eisenkot-two-year-budget",
+      "kind": "news",
+      "en": {
+        "headline": "Eisenkot government moves toward a two-year state budget",
+        "scroll": "PM Gadi Eisenkot told his Yesh party faction the government plans to pass a two-year budget, a move a Walla analysis frames as a strategy to absorb public criticism once rather than twice.",
+        "coffee": "At a meeting of his Yesh party faction, Prime Minister Gadi Eisenkot said the government intends to advance a two-year state budget. In the same forum he addressed the recent wave of protest violence, warning that Israel's enemies see the internal rift in Israeli society as the country's \"central point of vulnerability,\" and also touched on tension with Iran and contacts with Syria.\n\nA Walla News analysis offered a political reading of the budget's timing, comparing it to the choice between tearing off a bandage all at once or peeling it slowly: rather than absorb harsh public criticism of a budget twice, in two separate annual rounds, the analysis argued, Eisenkot and Finance Minister Liran Avishar Ben-Horin would rather concentrate that criticism into a single round.\n\nWatch for how the Knesset Finance Committee, chaired by coalition MK Yitzhak Pindrus, handles the budget process, and whether the two-year framework holds if political or security conditions shift.",
+        "deep": "## Background\n\nIsrael's state budget is ordinarily passed annually, though the country has used two-year budgets before - a mechanism generally adopted to reduce the political friction of annual negotiations, particularly for coalitions seen as fragile. Passing a budget is also a matter of political survival: under Israeli law, a government that fails to pass a budget within the legally mandated window automatically triggers new elections, which raises the stakes of any decision about the budget's structure and timing. The decision surfaces against the backdrop of a politically turbulent week, in which protest violence and the fight over military conscription dominated other parts of the news agenda.\n\n## The story\n\nSpeaking to his Yesh party's Knesset faction, Prime Minister Gadi Eisenkot said the government plans to advance a two-year state budget. In the same session he turned to the wave of violence surrounding recent protests, warning that Israel's enemies view the internal social rift as the country's \"central point of vulnerability\" and should not be given the chance to exploit it. He also addressed the security tension with Iran and ongoing contacts with Syria, without further detail given in the reporting of the meeting.\n\nA separate analysis by Walla News read the timing and structure of the move through a political lens, comparing the decision to the choice between removing a bandage quickly, accepting a single sharp pain, or slowly, accepting a longer but milder one. In the analysis's framing, that is roughly the logic behind Eisenkot and Finance Minister Liran Avishar Ben-Horin's preference for a two-year budget: rather than face harsh public criticism of the budget twice, in two separate annual rounds, the government would rather absorb that criticism once.\n\n## Second-order effects\n\nA two-year budget, if it passes, would remove one of the recurring flashpoints in coalition politics - the annual budget negotiation, which is often where smaller coalition partners extract concessions - for a longer stretch, potentially giving the government more room to maneuver on other fronts, including the draft legislation and security decisions in play this week. But it would also mean locking in spending and revenue assumptions over a longer horizon at a time when the government is managing an unusually volatile mix of military operations, social unrest and diplomatic uncertainty, any of which could force a mid-course correction regardless of the budget's legal structure. Coalition partners who are accustomed to using the annual budget cycle as leverage over the Finance Ministry would also have fewer recurring opportunities to do so.\n\n## What to watch next\n\nKey things to track: whether the two-year budget framework is formally brought to the cabinet and the Knesset Finance Committee, chaired by coalition MK Yitzhak Pindrus, for approval; how coalition partners respond to giving up a recurring negotiating opportunity; and whether Eisenkot's warning about enemies exploiting Israel's internal rift becomes a recurring argument used to build political cover for the government's other initiatives, including the budget itself.\n\nIt is also worth watching whether the budget becomes entangled with the other fights dominating this week's political news. A government that is simultaneously managing a fraught relationship with the Shin Bet, a legislative battle over the military draft, and street violence around competing protests has an obvious incentive to take one source of recurring friction - the annual budget fight - off the table for as long as possible. Whether that calculation holds will depend less on the budget's own numbers than on whether the government's other political fires stay contained."
+      },
+      "he": {
+        "headline": "ממשלת איזנקוט בדרך לתקציב מדינה דו-שנתי",
+        "scroll": "ראש הממשלה גדי איזנקוט אמר לסיעת ישר כי הממשלה מתכוונת להעביר תקציב מדינה דו-שנתי, מהלך שניתוח בוואלה מתאר כניסיון לרכז ביקורת ציבורית קשה לסבב אחד במקום שניים.",
+        "coffee": "בישיבת סיעת \"ישר\" אמר ראש הממשלה גדי איזנקוט כי בכוונת הממשלה לקדם תקציב מדינה דו-שנתי. באותו המעמד התייחס איזנקוט גם לגל האלימות בהפגנות האחרונות, והזהיר כי אויבי ישראל מזהים בשסע הפנימי בחברה הישראלית \"נקודת תורפה מרכזית\", וכן התייחס למתיחות הביטחונית מול איראן ולמגעים עם סוריה.\n\nניתוח של \"וואלה! חדשות\" הציע קריאה פוליטית לתזמון המהלך, והמשיל אותו לבחירה בין הסרת פלסטר בבת אחת - כאב חד וקצר - לבין הסרתו לאט, כאב מתמשך אך מתון יותר. לפי הניתוח, זהו ההיגיון שעומד מאחורי ההעדפה של איזנקוט ושרת האוצר לירן אבישר בן-חורין בתקציב דו-שנתי: ריכוז הביקורת הציבורית הקשה על התקציב לסבב אחד, במקום להתמודד איתה פעמיים.\n\nכדאי לעקוב אחרי האופן שבו ועדת הכספים בכנסת, בראשות ח\"כ הקואליציה יצחק פינדרוס, תטפל בתהליך התקציבי, ואם המסגרת הדו-שנתית תחזיק מעמד אם התנאים הפוליטיים או הביטחוניים ישתנו.",
+        "deep": "## רקע\n\nתקציב המדינה בישראל מועבר בדרך כלל אחת לשנה, אם כי המדינה השתמשה בעבר גם במנגנון של תקציב דו-שנתי - כלי שנועד בדרך כלל לצמצם את החיכוך הפוליטי הכרוך במו\"מ תקציבי שנתי, בפרט עבור קואליציות שנתפסות כשבריריות. העברת תקציב היא גם עניין של הישרדות פוליטית: על פי החוק בישראל, ממשלה שאינה מעבירה תקציב בתוך חלון הזמן הקבוע בחוק גוררת באופן אוטומטי בחירות חדשות, מה שמעלה את ההימור בכל החלטה על מבנה התקציב ועיתויו. ההחלטה עולה על רקע שבוע סוער פוליטית, שבו עמדו במרכז הכותרות האלימות סביב ההפגנות והעימות סביב הגיוס.\n\n## הסיפור\n\nבדבריו בפני סיעת \"ישר\" בכנסת אמר ראש הממשלה גדי איזנקוט כי הממשלה מתכוונת לקדם תקציב מדינה דו-שנתי. באותה ישיבה התייחס גם לגל האלימות סביב ההפגנות האחרונות, והזהיר כי אויבי ישראל מזהים בשסע הפנימי בחברה הישראלית \"נקודת תורפה מרכזית\" שאסור לאפשר להם לנצל. הוא התייחס גם למתיחות הביטחונית מול איראן ולמגעים המתקיימים עם סוריה, מבלי שנמסרו פרטים נוספים על כך בדיווח מהישיבה.\n\nניתוח נפרד של \"וואלה! חדשות\" קרא את התזמון ואת המבנה של המהלך דרך עדשה פוליטית, והמשיל את ההחלטה לבחירה בין הסרת פלסטר בבת אחת ובמהירות, תוך קבלת כאב חד אחד, לבין הסרתו באיטיות ובכאב ממושך אך מתון יותר. לפי הניתוח, זהו בקירוב ההיגיון שעומד מאחורי ההעדפה של איזנקוט ושרת האוצר לירן אבישר בן-חורין לתקציב דו-שנתי: במקום להתמודד עם ביקורת ציבורית קשה על התקציב פעמיים, בשני סבבים שנתיים נפרדים, הממשלה מעדיפה לספוג את הביקורת הזאת פעם אחת.\n\n## אפקטים מדרגה שנייה\n\nתקציב דו-שנתי, אם יעבור, יסיר לפרק זמן ארוך יותר אחת מנקודות החיכוך החוזרות בפוליטיקה הקואליציונית - המו\"מ התקציבי השנתי, שבו שותפות קואליציה קטנות נוהגות לסחוט ויתורים - ועשוי להעניק לממשלה מרחב תמרון נוסף בחזיתות אחרות, לרבות חקיקת הגיוס וההחלטות הביטחוניות שעל הפרק השבוע. מצד שני, הוא גם אומר נעילת הנחות הכנסה והוצאה לטווח ארוך יותר, בתקופה שבה הממשלה מנהלת תמהיל נדיף במיוחד של פעילות צבאית, אי-שקט חברתי ואי-ודאות דיפלומטית - כל אחד מהם עלול לחייב תיקון באמצע הדרך, בלי קשר למבנה המשפטי של התקציב. גם שותפות קואליציה שרגילות להשתמש במחזור התקציבי השנתי כקלף מיקוח מול משרד האוצר ייוותרו עם פחות הזדמנויות חוזרות לעשות זאת.\n\n## מה לעקוב אחריו\n\nכדאי לעקוב אחרי השאלה אם המסגרת הדו-שנתית תובא רשמית לאישור הממשלה וועדת הכספים של הכנסת, בראשות ח\"כ הקואליציה יצחק פינדרוס; כיצד יגיבו שותפות הקואליציה לוויתור על הזדמנות מיקוח חוזרת; והאם האזהרה של איזנקוט מפני ניצול השסע הפנימי בידי אויבי ישראל תהפוך למוטיב חוזר שישמש לגיבוש פוליטי סביב יוזמות נוספות של הממשלה, ובהן התקציב עצמו.\n\nכדאי גם לעקוב אחרי השאלה אם התקציב ייקשר לשאר המערכות הפוליטיות הפתוחות השבוע. לממשלה שמנהלת במקביל יחסים רעועים עם השב\"כ, מאבק חקיקתי על הגיוס ואלימות ברחובות סביב הפגנות מתחרות, יש תמריץ ברור להוריד מהפרק לפרק זמן ארוך ככל האפשר מוקד חיכוך חוזר אחד - המאבק התקציבי השנתי. האם החישוב הזה יחזיק מעמד, תלוי פחות במספרי התקציב עצמם ויותר בשאלה אם שאר השרפות הפוליטיות של הממשלה יישארו בשליטה."
+      },
+      "tags": [
+        "state-budget",
+        "coalition",
+        "economy"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בצל המחאות, איזנקוט מזהיר: \"האויב מזהה את השסע כנקודת התורפה המרכזית שלנו\"",
+          "url": "https://www.walla.co.il/news/politics/383968255"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "שיטת הפלסטר: הסיבה הפוליטית מאחורי המעבר לתקציב דו-שנתי",
+          "url": "https://www.walla.co.il/news/politics/383968280"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "קרעי על קידום החוק להגבלת גידול ומכירת חזיר יחד פינדרוס מהקואליציה: \"הזדמנות להחזיר לממשלה\"",
+          "url": "https://www.walla.co.il/news/politics/383968130"
+        }
+      ]
+    }
+  ]
+}

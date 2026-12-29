@@ -1,0 +1,127 @@
+{
+  "section": "learn",
+  "date": "2026-12-29",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-29T03:46:18+00:00",
+  "stories": [
+    {
+      "id": "word-bootstrapping",
+      "kind": "word",
+      "en": {
+        "headline": "Bootstrapping (מימון עצמי)",
+        "scroll": "Growing a company on its own revenue and the founders' money, instead of raising outside investment.",
+        "coffee": "Bootstrapping means building a company using only its own cash flow and the founders' personal savings, with no venture capital or outside equity. A bootstrapped founder keeps full ownership and control, but usually grows more slowly, since there's no large outside check to pay for fast hiring, inventory, or marketing.\n\nThe trade-off sits at the center of startup culture. Venture-backed companies often chase growth over profit, betting that investor cash buys speed before competitors catch up. Bootstrapped companies chase profit over growth, betting that staying lean buys independence, and a much stronger negotiating position if they ever decide to raise money or sell.\n\n\"They bootstrapped the company on consulting revenue for three years before taking their first outside investment.\"",
+        "deep": "Use \"bootstrapping\" for any business built up from its own revenue rather than outside funding - it applies to a two-person SaaS startup as much as to a corporate division told to self-fund. The common confusion is treating it as a synonym for \"small\": a company can be large and still bootstrapped if it never took outside equity, while a tiny company that raised a small angel round is technically not bootstrapped anymore, even if the check was modest.\n\nMore examples: \"The founders bootstrapped the app to a million users before any investor took them seriously.\" \"Bootstrapping forced them to charge customers from day one, which turned out to be good discipline.\" \"It's hard to bootstrap a capital-intensive business like a chip fabricator - you simply can't save your way to a $10 billion factory.\"\n\nThe Hebrew term is מימון עצמי (literally \"self-financing\"), sometimes also called התנעה עצמית."
+      },
+      "he": {
+        "headline": "Bootstrapping (מימון עצמי)",
+        "scroll": "צמיחת חברה מתוך ההכנסות שלה וכספי המייסדים, בלי לגייס השקעה מבחוץ.",
+        "coffee": "מימון עצמי (bootstrapping) הוא בניית חברה מתוך תזרים המזומנים שלה וחסכונות המייסדים בלבד, בלי הון סיכון או משקיעים חיצוניים. מייסד שבוחר במימון עצמי שומר על בעלות ושליטה מלאה בחברה, אבל בדרך כלל צומח לאט יותר, כי אין צ'ק גדול מבחוץ שמממן גיוס עובדים מהיר, מלאי או שיווק.\n\nהפשרה הזו נמצאת בלב תרבות הסטארטאפים. חברות שמגויסות מהון סיכון לרוב מעדיפות צמיחה על פני רווחיות, ומהמרות שכסף המשקיעים קונה מהירות לפני שהמתחרים משיגים אותן. חברות במימון עצמי מעדיפות רווחיות על פני צמיחה, ומהמרות שצמצום ההוצאות קונה עצמאות, ועמדת מיקוח חזקה בהרבה אם בכל זאת יחליטו לגייס כסף או למכור את החברה.\n\n\"הם מימנו את החברה בעצמם מהכנסות הייעוץ במשך שלוש שנים, לפני שקיבלו את ההשקעה החיצונית הראשונה שלהם.\"",
+        "deep": "כדאי להשתמש במונח 'מימון עצמי' על כל עסק שגדל מתוך ההכנסות שלו ולא מכסף חיצוני - זה תקף גם לסטארטאפ של שני אנשים וגם לחטיבה בתוך תאגיד גדול שהתבקשה לממן את עצמה. הבלבול הנפוץ הוא בין 'במימון עצמי' לבין סתם 'קטן': חברה יכולה להיות גדולה ועדיין במימון עצמי אם מעולם לא לקחה הון חיצוני, וחברה זעירה שגייסה סבב מלאכים קטן כבר אינה, טכנית, במימון עצמי, גם אם הסכום היה צנוע.\n\nדוגמאות נוספות: \"המייסדים הגיעו למיליון משתמשים במימון עצמי לפני שמשקיע כלשהו התייחס אליהם ברצינות.\" \"המימון העצמי הכריח אותם לגבות כסף מלקוחות כבר ביום הראשון, ומסתבר שזה היה משמעת טובה.\" \"קשה לממן בעצמך עסק עתיר הון כמו מפעל שבבים - פשוט אי אפשר לחסוך את הדרך למפעל בשווי 10 מיליארד דולר.\"\n\nהמונח האנגלי הוא bootstrapping, לעיתים גם מתורגם כ'התנעה עצמית'."
+      },
+      "tags": [
+        "startup-finance",
+        "business-vocabulary",
+        "venture-capital"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-build-vs-buy",
+      "kind": "word",
+      "en": {
+        "headline": "Build vs. buy (לבנות או לקנות)",
+        "scroll": "The decision of whether to develop a capability in-house or purchase it ready-made from an outside vendor.",
+        "coffee": "\"Build vs. buy\" is the recurring decision every company faces when it needs a new capability: write the software (or set up the process) yourself, or pay someone who already built it. Building gives full control and a perfect fit to your needs, but costs engineering time and ongoing maintenance. Buying is faster and offloads maintenance to the vendor, but comes with licensing fees, less flexibility, and dependence on someone else's roadmap.\n\nTeams usually buy for anything that isn't core to their competitive advantage - payroll software, cloud infrastructure, customer support tools - and build only what differentiates them from competitors.\n\n\"After the build vs. buy analysis, they decided buying a CRM was cheaper than maintaining one in-house.\"",
+        "deep": "Use \"build vs. buy\" whenever a team is deciding how to acquire any capability - software, a factory process, even a research function - not just in tech. A common confusion is treating it as a one-time choice: most companies revisit it as they scale, since a tool that made sense to buy at 10 employees may be worth building at 1,000, once the vendor's limitations start costing more than engineering time would.\n\nMore examples: \"The build vs. buy debate split the team - engineering wanted to build, finance wanted to buy.\" \"Cloud computing basically turned 'buy your own servers' into a build vs. buy question with an easy answer.\" \"They bought the analytics tool at first, then built their own once it became a bottleneck.\"\n\nIn Hebrew this is usually just rendered descriptively as 'לבנות או לקנות' (literally \"to build or to buy\") - there isn't a single fixed idiom."
+      },
+      "he": {
+        "headline": "Build vs. buy (לבנות או לקנות)",
+        "scroll": "ההחלטה האם לפתח יכולת בתוך הארגון בעצמכם, או לקנות אותה מוכנה מספק חיצוני.",
+        "coffee": "'לבנות או לקנות' (build vs. buy) היא ההחלטה שכל חברה נתקלת בה כשהיא זקוקה ליכולת חדשה: לכתוב את התוכנה (או להקים את התהליך) בעצמה, או לשלם למישהו שכבר בנה אותה. בנייה עצמית נותנת שליטה מלאה והתאמה מושלמת לצרכים, אבל עולה בזמן הנדסה ובתחזוקה מתמשכת. קנייה מהירה יותר ומעבירה את התחזוקה לספק, אבל מגיעה עם דמי רישוי, פחות גמישות, ותלות במפת הדרכים של מישהו אחר.\n\nבדרך כלל צוותים קונים כל מה שאינו ליבת היתרון התחרותי שלהם - תוכנת שכר, תשתית ענן, כלי שירות לקוחות - ובונים רק את מה שבאמת מבדל אותם מהמתחרים.\n\n\"אחרי ניתוח של לבנות או לקנות, הם החליטו שקניית מערכת CRM זולה יותר מתחזוקה שלה בבית.\"",
+        "deep": "כדאי להשתמש בביטוי 'לבנות או לקנות' בכל פעם שצוות מחליט איך להשיג יכולת כלשהי - תוכנה, תהליך בייצור, ואפילו פונקציית מחקר - לא רק בעולם הטכנולוגיה. בלבול נפוץ הוא להתייחס לזה כהחלטה חד-פעמית: רוב החברות חוזרות ובודקות את זה שוב ככל שהן גדלות, כי כלי שהיה הגיוני לקנות כשהיו 10 עובדים, יכול להיות שווה לבנות כשיש 1,000 עובדים, ברגע שהמגבלות של הספק מתחילות לעלות יותר מזמן הנדסה.\n\nדוגמאות נוספות: \"הוויכוח על לבנות או לקנות פיצל את הצוות - ההנדסה רצתה לבנות, הכספים רצו לקנות.\" \"מחשוב ענן בעצם הפך את 'לקנות שרתים משלכם' לשאלה של לבנות או לקנות עם תשובה קלה.\" \"בהתחלה הם קנו את כלי האנליטיקה, ואז בנו משלהם כשהוא הפך לצוואר בקבוק.\"\n\nבעברית פשוט אומרים 'לבנות או לקנות' - אין מונח קבוע אחד מיוחד."
+      },
+      "tags": [
+        "business-vocabulary",
+        "strategy",
+        "tech"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-burn-the-boats",
+      "kind": "word",
+      "en": {
+        "headline": "Burn the boats (לשרוף את הסירות)",
+        "scroll": "To commit so fully to a plan that retreat becomes impossible, forcing success as the only option.",
+        "coffee": "\"Burn the boats\" describes eliminating your own fallback options so that the only way forward is forward. The phrase comes from stories of invading commanders burning their own ships on landing, so soldiers knew retreat wasn't an option. In business, it describes a founder or executive who deliberately removes a safety net - quitting a stable job before the startup has revenue, or shutting down an old product line the day the new one launches - to force full commitment from the team.\n\nIt's a double-edged strategy: it can concentrate focus and urgency, but it also removes the flexibility to course-correct if the plan turns out to be wrong.\n\n\"By shutting down the legacy product the same week the new platform launched, she effectively burned the boats for the whole team.\"",
+        "deep": "Use \"burn the boats\" for any irreversible commitment made specifically to eliminate the option of retreat - it's about removing your own escape route, not just taking a risk. The common confusion is with simply \"going all in,\" like betting everything on one hand of poker: that's a bet, but it isn't burning the boats unless you also destroy the option to walk away afterward. Going all-in risks your resources; burning the boats changes your own incentives by making failure non-survivable.\n\nMore examples: \"He sold his house to fund the company - there was no burning-the-boats move left to make after that.\" \"The board worried that burning the boats on the old revenue stream was reckless, not brave.\" \"Sometimes burning the boats is just discipline: cancel your own backup plan so you stop hedging.\"\n\nThe Hebrew is a direct translation, לשרוף את הסירות, and is understood the same way."
+      },
+      "he": {
+        "headline": "Burn the boats (לשרוף את הסירות)",
+        "scroll": "להתחייב לתוכנית עד כדי כך שנסיגה הופכת לבלתי אפשרית, כך שהצלחה היא האפשרות היחידה שנותרה.",
+        "coffee": "'לשרוף את הסירות' (burn the boats) מתאר חיסול של אפשרויות הנסיגה שלך, כך שהדרך היחידה קדימה היא קדימה. הביטוי מגיע מסיפורים על מפקדים כובשים ששרפו את הספינות שלהם עם הנחיתה, כדי שהחיילים ידעו שנסיגה אינה אפשרות. בעסקים, הביטוי מתאר מייסד או מנהל שמסיר במכוון רשת ביטחון - עוזב משרה יציבה לפני שלסטארטאפ יש הכנסות, או סוגר קו מוצרים ישן באותו היום שבו המוצר החדש משיק - כדי לכפות מחויבות מלאה על הצוות.\n\nזו אסטרטגיה דו-צדדית: היא יכולה לרכז מיקוד ותחושת דחיפות, אבל היא גם מסירה את הגמישות לתקן כיוון אם מתברר שהתוכנית שגויה.\n\n\"כשהיא סגרה את המוצר הישן באותו השבוע שבו הפלטפורמה החדשה הושקה, היא בעצם שרפה את הסירות עבור כל הצוות.\"",
+        "deep": "כדאי להשתמש ב'לשרוף את הסירות' על כל מחויבות בלתי הפיכה שנעשית במיוחד כדי לבטל את אפשרות הנסיגה - מדובר בהסרת מסלול המילוט שלך, לא רק בלקיחת סיכון. הבלבול הנפוץ הוא עם סתם 'ללכת על הכל (all in)', כמו להמר הכל על יד אחת בפוקר: זה הימור, אבל זה לא שריפת סירות אלא אם גם הרסת את האפשרות לסגת אחר כך. ללכת על הכל מסכן את המשאבים שלך; שריפת הסירות משנה את התמריצים שלך עצמך, כך שכישלון הופך ללא-שריד.\n\nדוגמאות נוספות: \"הוא מכר את הבית כדי לממן את החברה - לא נשארה עוד שום שריפת סירות לעשות אחרי זה.\" \"הדירקטוריון חשש ששריפת הסירות על זרם ההכנסות הישן הייתה פזיזה, לא אמיצה.\" \"לפעמים שריפת הסירות היא פשוט משמעת: לבטל את תוכנית הגיבוי שלך כדי להפסיק להתגדר.\"\n\nבעברית זהו תרגום ישיר, לשרוף את הסירות, ומובן באותו האופן."
+      },
+      "tags": [
+        "business-vocabulary",
+        "idiom",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects",
+        "scroll": "A product becomes more valuable to each user as more people use it, which is why some markets tip toward a single winner.",
+        "coffee": "A network effect exists when a product gets more valuable as more people use it - not because the product itself improved, but because there are more people to interact with on it. A phone is useless if you're the only person who owns one; it becomes valuable precisely because everyone else has one too. The same logic drives social networks, marketplaces, payment systems, and operating systems: each additional user makes the product better for everyone already on it.\n\nThis is why some markets \"tip\" toward one dominant player instead of settling into many competitors sharing the market evenly. Once a network reaches critical mass, new entrants struggle - not because their product is worse, but because they're offering a thinner network. It's also why many of today's biggest tech companies spent years running at a loss to grow their user base before worrying about profit: they were buying network effects, not just market share.",
+        "deep": "## What a network effect actually is\n\nMost products get more valuable through their own improvement: a better car, a faster laptop. A network effect is different - the product's value comes from the size of its user base, not from any change to the product itself. Economists distinguish a few flavors: direct network effects (more users of the same product benefit each other, like a phone network or a messaging app), and indirect or two-sided network effects (one group's presence attracts a different group, like buyers and sellers on a marketplace, or riders and drivers on a ride-hailing app).\n\n## A worked example\n\nImagine a ride-hailing app launching in a new city with just 50 drivers. Riders open the app, see long wait times, and give up - so the rider side never grows. With few riders, drivers earn little and leave too. The app is stuck below critical mass: a classic cold-start problem.\n\nNow imagine the same app with 5,000 drivers. Riders get picked up in two minutes, so more riders join. More riders mean more demand, which keeps drivers busy and earning well, so more drivers join too. Each new driver makes the app marginally better for every existing rider, and each new rider makes it marginally better for every existing driver. Value compounds with scale, in both directions, which is exactly what a network effect means in practice.\n\n## Why it matters strategically\n\nNetwork effects explain why so many tech markets end up dominated by one or two players instead of many small competitors splitting the market evenly: once one network pulls ahead, it keeps compounding its advantage, and a rival with an equally good product but a smaller network is still less useful to join. This is also why \"growth at all costs\" made sense for some startups: burning cash to subsidize early users wasn't about brand awareness, it was about reaching critical mass before a competitor did.\n\n## Second-order effects and limits\n\nNetwork effects aren't unlimited. Past a certain size, a network can suffer from congestion or quality decline - a marketplace flooded with low-quality sellers, or a social network overrun with spam, actually gets worse with more users. And \"multi-homing\" - users easily using two competing networks at once, like riders who have both Uber and Lyft installed - weakens the winner-take-all dynamic, because switching costs are low. The strongest network effects show up where multi-homing is hard and where every new user genuinely raises the value for the people already there."
+      },
+      "he": {
+        "headline": "אפקט הרשת (network effects)",
+        "scroll": "מוצר הופך לבעל ערך רב יותר עבור כל משתמש ככל שיותר אנשים משתמשים בו, וזו הסיבה שחלק מהשווקים נוטים להכריע לכיוון שחקן דומיננטי אחד.",
+        "coffee": "אפקט רשת (network effect) מתקיים כאשר מוצר הופך לבעל ערך רב יותר ככל שיותר אנשים משתמשים בו - לא כי המוצר עצמו השתפר, אלא כי יש יותר אנשים לתקשר איתם דרכו. טלפון חסר תועלת אם אתה האדם היחיד שיש לו אחד; הוא הופך לבעל ערך בדיוק כי לכולם יש אחד גם כן. אותה לוגיקה מניעה רשתות חברתיות, שווקים מקוונים, מערכות תשלום ומערכות הפעלה: כל משתמש נוסף הופך את המוצר לטוב יותר עבור כולם שכבר נמצאים בו.\n\nזו הסיבה שחלק מהשווקים 'נוטים להכריע' לכיוון שחקן דומיננטי אחד, במקום להתפצל בין כמה מתחרים בחלקים שווים. ברגע שרשת מגיעה למסה קריטית, שחקנים חדשים מתקשים להתחרות - לא כי המוצר שלהם גרוע יותר, אלא כי הם מציעים רשת דלילה יותר. זו גם הסיבה שהרבה מחברות הטכנולוגיה הגדולות של היום פעלו בהפסד במשך שנים כדי לגדל את בסיס המשתמשים לפני שדאגו לרווחיות: הן קנו אפקט רשת, לא רק נתח שוק.",
+        "deep": "## מה אפקט רשת הוא בעצם\n\nרוב המוצרים הופכים לבעלי ערך רב יותר דרך שיפור שלהם עצמם: מכונית טובה יותר, מחשב נייד מהיר יותר. אפקט רשת שונה - הערך של המוצר נובע מגודל בסיס המשתמשים שלו, לא משינוי כלשהו במוצר עצמו. כלכלנים מבדילים בין כמה סוגים: אפקט רשת ישיר (יותר משתמשים באותו המוצר מועילים זה לזה, כמו רשת טלפונים או אפליקציית הודעות), ואפקט רשת עקיף או דו-צדדי (נוכחות של קבוצה אחת מושכת קבוצה אחרת, כמו קונים ומוכרים בשוק מקוון, או נוסעים ונהגים באפליקציית הסעות).\n\n## דוגמה מעשית\n\nדמיינו אפליקציית הסעות שמשיקה בעיר חדשה עם 50 נהגים בלבד. נוסעים פותחים את האפליקציה, רואים זמני המתנה ארוכים, ומוותרים - כך שצד הנוסעים לעולם לא גדל. עם מעט נוסעים, הנהגים מרוויחים מעט ועוזבים גם הם. האפליקציה תקועה מתחת למסה הקריטית - בעיית 'התנעה קרה' קלאסית.\n\nעכשיו דמיינו את אותה אפליקציה עם 5,000 נהגים. נוסעים נאספים תוך שתי דקות, כך שיותר נוסעים מצטרפים. יותר נוסעים פירושם יותר ביקוש, מה שמשאיר את הנהגים עסוקים ומרוויחים היטב, כך שיותר נהגים מצטרפים גם הם. כל נהג חדש משפר מעט את האפליקציה עבור כל נוסע קיים, וכל נוסע חדש משפר אותה מעט עבור כל נהג קיים. הערך מצטבר עם קנה המידה, בשני הכיוונים - וזה בדיוק מה שאפקט רשת אומר בפועל.\n\n## למה זה חשוב אסטרטגית\n\nאפקט רשת מסביר למה כל כך הרבה שווקי טכנולוגיה מסתיימים בשליטה של שחקן אחד או שניים במקום הרבה מתחרים קטנים שמתחלקים בשוק באופן שווה: ברגע שרשת אחת מושכת קדימה, היא ממשיכה להגדיל את היתרון שלה, ומתחרה עם מוצר טוב באותה מידה אבל רשת קטנה יותר עדיין פחות שימושי להצטרף אליו. זו גם הסיבה ש'צמיחה בכל מחיר' הייתה הגיונית עבור חלק מהסטארטאפים: לשרוף מזומן כדי לסבסד משתמשים מוקדמים לא היה עניין של מודעות למותג, אלא של הגעה למסה קריטית לפני שמתחרה יגיע אליה קודם.\n\n## אפקטים מסדר שני ומגבלות\n\nאפקטי רשת אינם בלתי מוגבלים. מעבר לגודל מסוים, רשת עלולה לסבול מעומס יתר או מירידה באיכות - שוק מקוון שמוצף במוכרים באיכות נמוכה, או רשת חברתית שמוצפת בספאם, בפועל נהיה גרוע יותר עם יותר משתמשים. וגם 'multi-homing' - משתמשים שמשתמשים בקלות בשתי רשתות מתחרות בו-זמנית, כמו נוסעים שמותקנות להם גם Uber וגם Lyft - מחליש את הדינמיקה של 'המנצח לוקח הכל', כי עלויות המעבר נמוכות. אפקטי הרשת החזקים ביותר מופיעים במקומות שבהם multi-homing קשה, ושבהם כל משתמש חדש באמת מעלה את הערך עבור מי שכבר נמצא שם."
+      },
+      "tags": [
+        "economics",
+        "network-effects",
+        "tech",
+        "strategy"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-feynman-nanotech",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1959: Richard Feynman imagines nanotechnology, decades before the word existed",
+        "scroll": "In a Caltech talk called \"There's Plenty of Room at the Bottom,\" Feynman argued that physics allowed manipulating matter atom by atom - anticipating nanotechnology.",
+        "coffee": "On December 29, 1959, physicist Richard Feynman gave an after-dinner talk at Caltech titled \"There's Plenty of Room at the Bottom.\" His argument was simple but radical for the time: there is nothing in the laws of physics that forbids writing information, building machines, or manipulating materials at the scale of individual atoms. He speculated about fitting the entire Encyclopaedia Britannica on the head of a pin and building machines that build smaller machines, which build even smaller ones.\n\nAt the time, the talk was treated as a curiosity rather than a research program - the tools to actually see or move single atoms didn't exist yet. It took until the 1980s, with the invention of the scanning tunneling microscope, for scientists to begin doing what Feynman had only described, and the word \"nanotechnology\" itself wasn't coined until the 1970s and only became common decades later.\n\nThe talk is now treated as the conceptual birth of nanotechnology, and it's a favorite example of how a single thought experiment, grounded in nothing but the laws of physics already known, anticipated an entire field before the tools to pursue it existed.",
+        "deep": "## The talk\n\nOn December 29, 1959, Richard Feynman - who would later share the 1965 Nobel Prize in Physics for his work on quantum electrodynamics - gave a talk at an American Physical Society meeting hosted at Caltech, titled \"There's Plenty of Room at the Bottom.\" It wasn't a research paper with results; it was closer to a thought experiment, laying out what physics permits rather than what anyone had yet built.\n\n## The argument\n\nFeynman's central claim was that nothing in the known laws of physics prevents manipulating and arranging matter atom by atom. He worked through concrete numbers: the entire 24-volume Encyclopaedia Britannica, he calculated, could in principle be written on the head of a pin if individual atoms were used to encode each letter. He proposed building tiny tools to build smaller tools, which would build even smaller ones still, cascading down toward the atomic scale. He even offered two prizes out of his own pocket - one for the first person to build a working electric motor smaller than 1/64th of an inch, and one for shrinking the text of a book page by a factor of 25,000 - as a way of making the abstract idea concrete and checkable.\n\n## Why it mattered later, not then\n\nAt the time, the talk had little practical impact: there was no instrument capable of seeing, let alone moving, a single atom. That changed only in 1981, with the invention of the scanning tunneling microscope, which let researchers finally image and manipulate individual atoms - the first real step toward what Feynman had described. The term \"nanotechnology\" was coined separately in 1974 by Norio Taniguchi, and the field only became a recognized area of science and engineering in the 1980s and 1990s.\n\n## What to take from it\n\nThe talk is now retroactively celebrated as nanotechnology's founding vision, cited in textbooks and Nobel lectures alike. It's a useful case study in how a correct physical argument can sit dormant for twenty years, waiting only on instruments - not on any new theory - to become an entire field of applied science."
+      },
+      "he": {
+        "headline": "1959: ריצ'רד פיינמן מדמיין ננוטכנולוגיה, עשרות שנים לפני שהמילה קיימת",
+        "scroll": "בהרצאה בקלטק בשם 'יש הרבה מקום בתחתית', טען פיינמן שהפיזיקה מאפשרת לתמרן חומר אטום אחרי אטום - וחזה בכך את תחום הננוטכנולוגיה.",
+        "coffee": "ב-29 בדצמבר 1959 נשא הפיזיקאי ריצ'רד פיינמן הרצאה בקלטק בשם 'יש הרבה מקום בתחתית' (There's Plenty of Room at the Bottom). הטענה שלו הייתה פשוטה אך רדיקלית לתקופתה: שום דבר בחוקי הפיזיקה לא אוסר לכתוב מידע, לבנות מכונות, או לתמרן חומרים בקנה המידה של אטומים בודדים. הוא שיער על הכנסת האנציקלופדיה בריטניקה כולה לראש של סיכה, ועל בניית מכונות שבונות מכונות קטנות יותר, שבונות מכונות קטנות עוד יותר.\n\nבזמנו, ההרצאה נתפסה כסקרנות ולא כתוכנית מחקר - הכלים לראות או להזיז אטום בודד עדיין לא היו קיימים. רק בשנות ה-80, עם המצאת המיקרוסקופ המנהור הסורק (scanning tunneling microscope), מדענים החלו לעשות בפועל את מה שפיינמן רק תיאר, ואפילו המילה 'ננוטכנולוגיה' עצמה נטבעה רק בשנות ה-70 והפכה נפוצה רק עשורים אחר כך.\n\nההרצאה נחשבת כיום ללידה הרעיונית של תחום הננוטכנולוגיה, והיא דוגמה אהובה לכך שניסוי מחשבתי בודד, המבוסס אך ורק על חוקי פיזיקה שכבר היו ידועים, חזה תחום שלם לפני שהיו קיימים הכלים לעסוק בו.",
+        "deep": "## ההרצאה\n\nב-29 בדצמבר 1959 נשא ריצ'רד פיינמן - שבהמשך יזכה בחלק מפרס נובל לפיזיקה לשנת 1965 על עבודתו באלקטרודינמיקה קוונטית - הרצאה בכנס של האגודה האמריקאית לפיזיקה שהתקיים בקלטק, בשם 'יש הרבה מקום בתחתית'. זה לא היה מאמר מחקר עם תוצאות; זה היה קרוב יותר לניסוי מחשבתי, שמתאר מה שהפיזיקה מתירה ולא מה שמישהו כבר בנה בפועל.\n\n## הטיעון\n\nהטענה המרכזית של פיינמן הייתה ששום דבר בחוקי הפיזיקה הידועים לא מונע לתמרן ולסדר חומר אטום אחרי אטום. הוא עבר על מספרים קונקרטיים: האנציקלופדיה בריטניקה בת 24 הכרכים, הוא חישב, יכולה באופן עקרוני להיכתב על ראש של סיכה אם משתמשים באטומים בודדים לקידוד כל אות. הוא הציע לבנות כלים זעירים שיבנו כלים קטנים יותר, שיבנו כלים קטנים אף יותר, במורד הסולם עד לקנה המידה האטומי. הוא אפילו הציע משני כיסו שני פרסים - אחד לאדם הראשון שיבנה מנוע חשמלי פועל קטן מ-1/64 האינץ', ואחד לכיווץ טקסט של עמוד ספר פי 25,000 - כדרך להפוך את הרעיון המופשט למוחשי וניתן לבדיקה.\n\n## למה זה היה חשוב רק מאוחר יותר\n\nבזמנו, להרצאה כמעט לא הייתה השפעה מעשית: לא היה מכשיר שיכול לראות, ובטח לא להזיז, אטום בודד. זה השתנה רק ב-1981, עם המצאת המיקרוסקופ המנהור הסורק, שאיפשר לחוקרים סוף סוף לצלם ולתמרן אטומים בודדים - הצעד הממשי הראשון לעבר מה שפיינמן תיאר. המונח 'ננוטכנולוגיה' נטבע בנפרד ב-1974 על ידי נוריו טניגוצ'י, והתחום הפך לתחום מוכר במדע ובהנדסה רק בשנות ה-80 וה-90.\n\n## מה לקחת מזה\n\nההרצאה נחגגת כיום, בדיעבד, כחזון המכונן של הננוטכנולוגיה, ומצוטטת גם בספרי לימוד וגם בהרצאות נובל. זהו מקרה בוחן שימושי לכך שטיעון פיזיקלי נכון יכול לחכות ברקע עשרים שנה, ולהמתין רק לכלים - לא לתיאוריה חדשה - כדי להפוך לתחום שלם של מדע יישומי."
+      },
+      "tags": [
+        "science",
+        "nanotechnology",
+        "history"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1959: American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+          "url": "https://en.wikipedia.org/wiki/Richard_Feynman"
+        }
+      ]
+    }
+  ]
+}
