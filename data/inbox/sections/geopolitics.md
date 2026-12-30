@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
+     "title": "Cuba - AP News",
+     "published": "2026-12-30T10:24:31+00:00",
+     "summary": "Cuba AP News"
+    },
+    {
+     "ref": "ap_world#1",
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2026-12-30T10:23:43+00:00",
+     "summary": "Gadi Eisenkot AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Animals - AP News",
+     "published": "2026-12-30T10:23:42+00:00",
+     "summary": "Animals AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Central America - AP News",
+     "published": "2026-12-30T10:23:42+00:00",
+     "summary": "Central America AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "New York City - AP News",
+     "published": "2026-12-30T10:23:40+00:00",
+     "summary": "New York City AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2026-12-30T10:15:47+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Women’s sports - AP News",
+     "published": "2026-12-30T10:15:45+00:00",
+     "summary": "Women’s sports AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-30T10:09:48+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Nigeria - AP News",
+     "published": "2026-12-30T09:55:44+00:00",
+     "summary": "Nigeria AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Iran war - AP News",
+     "published": "2026-12-30T09:49:45+00:00",
+     "summary": "Iran war AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "Latin American News | Latest Latin American News - AP News",
      "published": "2026-12-30T09:45:39+00:00",
      "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
-     "ref": "ap_world#1",
-     "title": "Military and defense - AP News",
-     "published": "2026-12-30T09:45:39+00:00",
-     "summary": "Military and defense AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "Gadi Eisenkot - AP News",
-     "published": "2026-12-30T09:39:35+00:00",
-     "summary": "Gadi Eisenkot AP News"
-    },
-    {
-     "ref": "ap_world#3",
+     "ref": "ap_world#11",
      "title": "War and unrest - AP News",
      "published": "2026-12-30T09:37:40+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#12",
      "title": "College sports - AP News",
      "published": "2026-12-30T09:37:40+00:00",
      "summary": "College sports AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#13",
      "title": "Nature - AP News",
      "published": "2026-12-30T09:37:40+00:00",
      "summary": "Nature AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#14",
      "title": "California - AP News",
      "published": "2026-12-30T09:37:40+00:00",
      "summary": "California AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#15",
      "title": "China - AP News",
      "published": "2026-12-30T09:37:40+00:00",
      "summary": "China AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Nigeria - AP News",
-     "published": "2026-12-30T09:33:41+00:00",
-     "summary": "Nigeria AP News"
-    },
-    {
-     "ref": "ap_world#9",
+     "ref": "ap_world#16",
      "title": "Latest news - AP News",
      "published": "2026-12-30T09:31:42+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#17",
      "title": "College football | Latest News & Updates - AP News",
      "published": "2026-12-30T09:31:41+00:00",
      "summary": "College football | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#18",
      "title": "Women’s college basketball - AP News",
      "published": "2026-12-30T09:29:35+00:00",
      "summary": "Women’s college basketball AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#19",
      "title": "Soccer - AP News",
      "published": "2026-12-30T09:29:34+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#20",
      "title": "Domestic News - AP News",
      "published": "2026-12-30T09:29:34+00:00",
      "summary": "Domestic News AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower - AP News",
-     "published": "2026-12-30T09:22:00+00:00",
-     "summary": "World shares are mixed after a pullback in major tech stocks drags Wall St lower AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "Animals - AP News",
-     "published": "2026-12-30T09:21:36+00:00",
-     "summary": "Animals AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "Central America - AP News",
-     "published": "2026-12-30T09:21:36+00:00",
-     "summary": "Central America AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Africa News Reports | Latest News in Africa - AP News",
-     "published": "2026-12-30T09:16:28+00:00",
-     "summary": "Africa News Reports | Latest News in Africa AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Cricket - AP News",
-     "published": "2026-12-30T09:16:27+00:00",
-     "summary": "Cricket AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "Women’s sports - AP News",
-     "published": "2026-12-30T09:16:26+00:00",
-     "summary": "Women’s sports AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "New York - AP News",
-     "published": "2026-12-30T08:56:18+00:00",
-     "summary": "New York AP News"
-    },
-    {
      "ref": "ap_world#21",
+     "title": "Crime - AP News",
+     "published": "2026-12-30T08:56:15+00:00",
+     "summary": "Crime AP News"
+    },
+    {
+     "ref": "ap_world#22",
      "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets - AP News",
      "published": "2026-12-30T08:24:00+00:00",
      "summary": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
      "published": "2026-12-30T07:59:00+00:00",
      "summary": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says AP News"
     },
     {
-     "ref": "ap_world#23",
-     "title": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day - AP News",
-     "published": "2026-12-30T07:38:00+00:00",
-     "summary": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day AP News"
-    },
-    {
      "ref": "ap_world#24",
-     "title": "Massive storm lands in California as state braces for flooding and blizzard conditions - AP News",
-     "published": "2026-12-30T06:59:00+00:00",
-     "summary": "Massive storm lands in California as state braces for flooding and blizzard conditions AP News"
+     "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower - AP News",
+     "published": "2026-12-30T07:55:49+00:00",
+     "summary": "World shares are mixed after a pullback in major tech stocks drags Wall St lower AP News"
     }
    ]
   },
@@ -174,39 +174,39 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Adoption rights campaigner Philomena Lee dies",
+     "published": "2026-12-30T09:54:11+00:00",
+     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+    },
+    {
+     "ref": "bbc_world#1",
      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
      "published": "2026-12-30T08:25:19+00:00",
      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
     },
     {
-     "ref": "bbc_world#1",
+     "ref": "bbc_world#2",
      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
      "published": "2026-12-30T07:34:28+00:00",
      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\"."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#3",
      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
      "published": "2026-12-30T07:09:20+00:00",
      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#4",
      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
      "published": "2026-12-30T06:10:02+00:00",
      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
     },
     {
-     "ref": "bbc_world#4",
+     "ref": "bbc_world#5",
      "title": "'The space mission that's kept me awake at night'",
      "published": "2026-12-30T06:05:25+00:00",
      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
-    },
-    {
-     "ref": "bbc_world#5",
-     "title": "Adoption rights campaigner Philomena Lee dies",
-     "published": "2026-12-30T05:07:00+00:00",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
     },
     {
      "ref": "bbc_world#6",
@@ -384,153 +384,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes - Reuters",
+     "published": "2026-12-30T10:06:18+00:00",
+     "summary": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids - Reuters",
+     "published": "2026-12-30T10:02:42+00:00",
+     "summary": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Congo Republic's Sassou pardons two former challengers accused of amassing weapons - Reuters",
+     "published": "2026-12-30T10:00:54+00:00",
+     "summary": "Congo Republic's Sassou pardons two former challengers accused of amassing weapons Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
+     "title": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says - Reuters",
+     "published": "2026-12-30T10:00:01+00:00",
+     "summary": "Delayed IMF programme could undermine Ugandan shilling stability, central bank says Reuters"
+    },
+    {
+     "ref": "reuters_world#4",
+     "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says - Reuters",
+     "published": "2026-12-30T09:55:44+00:00",
+     "summary": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says Reuters"
+    },
+    {
+     "ref": "reuters_world#5",
+     "title": "Gold gains on bargain hunting, but firm dollar limits upside - Reuters",
+     "published": "2026-12-30T09:47:20+00:00",
+     "summary": "Gold gains on bargain hunting, but firm dollar limits upside Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
+     "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+     "published": "2026-12-30T09:45:30+00:00",
+     "summary": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India - Reuters",
+     "published": "2026-12-30T09:31:45+00:00",
+     "summary": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
      "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
      "published": "2026-12-30T09:30:53+00:00",
      "summary": "Pakistan central bank says financial firms may suspend online services due to cyber risks Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#9",
      "title": "China names Hong Lei as vice foreign minister - Reuters",
      "published": "2026-12-30T09:23:44+00:00",
      "summary": "China names Hong Lei as vice foreign minister Reuters"
     },
     {
-     "ref": "reuters_world#2",
-     "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed - Reuters",
-     "published": "2026-12-30T09:18:10+00:00",
-     "summary": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed Reuters"
+     "ref": "reuters_world#10",
+     "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce - Reuters",
+     "published": "2026-12-30T09:22:36+00:00",
+     "summary": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#11",
+     "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+     "published": "2026-12-30T09:20:28+00:00",
+     "summary": "Turkey says its Russian S-400 defence systems have left the country Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
      "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
      "published": "2026-12-30T09:05:55+00:00",
      "summary": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#13",
      "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
      "published": "2026-12-30T09:04:06+00:00",
      "summary": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#14",
      "title": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts - Reuters",
      "published": "2026-12-30T09:03:39+00:00",
      "summary": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#15",
      "title": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges - Reuters",
      "published": "2026-12-30T09:01:28+00:00",
      "summary": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#16",
      "title": "Gulf bourses gain as investors shrug off shipping risks in the region - Reuters",
      "published": "2026-12-30T08:54:43+00:00",
      "summary": "Gulf bourses gain as investors shrug off shipping risks in the region Reuters"
     },
     {
-     "ref": "reuters_world#8",
-     "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
-     "published": "2026-12-30T08:35:43+00:00",
-     "summary": "Turkey says its Russian S-400 defence systems have left the country Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#17",
      "title": "Indonesia says it does not re-export Nvidia chips - Reuters",
      "published": "2026-12-30T08:34:28+00:00",
      "summary": "Indonesia says it does not re-export Nvidia chips Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#18",
      "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion - Reuters",
      "published": "2026-12-30T08:30:35+00:00",
      "summary": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion Reuters"
     },
     {
-     "ref": "reuters_world#11",
-     "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India - Reuters",
-     "published": "2026-12-30T08:30:17+00:00",
-     "summary": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#19",
      "title": "Indian stocks set for muted start to New Year as earnings take focus - Reuters",
      "published": "2026-12-30T08:29:46+00:00",
      "summary": "Indian stocks set for muted start to New Year as earnings take focus Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#20",
      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
      "published": "2026-12-30T08:23:33+00:00",
      "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#21",
      "title": "UK house prices post first annual decline since 2024, Nationwide reports - Reuters",
      "published": "2026-12-30T08:22:47+00:00",
      "summary": "UK house prices post first annual decline since 2024, Nationwide reports Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#22",
      "title": "Samsung SDI to take full control of US battery venture with Stellantis - Reuters",
      "published": "2026-12-30T08:12:58+00:00",
      "summary": "Samsung SDI to take full control of US battery venture with Stellantis Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#23",
      "title": "South African rand steady as month-end data trickles in - Reuters",
      "published": "2026-12-30T08:00:58+00:00",
      "summary": "South African rand steady as month-end data trickles in Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#24",
      "title": "UK industrial supplier RS Group expects profit, sales hit after cyber security incident - Reuters",
      "published": "2026-12-30T07:56:24+00:00",
      "summary": "UK industrial supplier RS Group expects profit, sales hit after cyber security incident Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
-     "published": "2026-12-30T07:53:18+00:00",
-     "summary": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "German police suspect blast that killed eight was deliberate - Reuters",
-     "published": "2026-12-30T07:34:04+00:00",
-     "summary": "German police suspect blast that killed eight was deliberate Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
-     "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
-     "published": "2026-12-30T07:02:14+00:00",
-     "summary": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule - Reuters",
-     "published": "2026-12-30T07:02:05+00:00",
-     "summary": "Argentina raises 'golden passport' price to $500,000, adds residency rule Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Asian shares rise, dollar steady ahead of Fed minutes - Reuters",
-     "published": "2026-12-30T06:49:03+00:00",
-     "summary": "Asian shares rise, dollar steady ahead of Fed minutes Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Rupee treads water, forward premiums extend slide - Reuters",
-     "published": "2026-12-30T06:22:56+00:00",
-     "summary": "Rupee treads water, forward premiums extend slide Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Gold ticks up from more than one-month low ahead of Fed minutes - Reuters",
-     "published": "2026-12-30T06:11:32+00:00",
-     "summary": "Gold ticks up from more than one-month low ahead of Fed minutes Reuters"
     }
    ]
   }

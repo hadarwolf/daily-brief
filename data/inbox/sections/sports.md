@@ -45,26 +45,50 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-29T19:30:00Z",
-     "home": "Hull City",
-     "away": "Leeds United",
-     "status": "FINISHED",
-     "score": "0-5"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-29T19:30:00Z",
      "home": "Tottenham",
      "away": "Brighton Hove",
      "status": "FINISHED",
      "score": "1-1"
     },
     {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-29T19:30:00Z",
+     "home": "Hull City",
+     "away": "Leeds United",
+     "status": "FINISHED",
+     "score": "0-5"
+    },
+    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Watford",
-     "away": "Wolverhampton",
+     "home": "West Brom",
+     "away": "Preston NE",
      "status": "FINISHED",
-     "score": "0-0"
+     "score": "0-6"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Bristol City",
+     "away": "Stoke",
+     "status": "FINISHED",
+     "score": "0-3"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Burnley",
+     "away": "Lincoln City",
+     "status": "FINISHED",
+     "score": "1-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Swansea",
+     "away": "QPR",
+     "status": "FINISHED",
+     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -101,34 +125,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Swansea",
-     "away": "QPR",
+     "home": "Watford",
+     "away": "Wolverhampton",
      "status": "FINISHED",
-     "score": "2-2"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "West Brom",
-     "away": "Preston NE",
-     "status": "FINISHED",
-     "score": "0-6"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Bristol City",
-     "away": "Stoke",
-     "status": "FINISHED",
-     "score": "0-3"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Burnley",
-     "away": "Lincoln City",
-     "status": "FINISHED",
-     "score": "1-0"
+     "score": "0-0"
     },
     {
      "competition": "Championship",
@@ -139,20 +139,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "3-4"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-29T20:15:00Z",
-     "home": "Everton",
-     "away": "Man City",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T20:15:00Z",
      "home": "Southampton",
      "away": "West Ham",
      "status": "FINISHED",
      "score": "0-3"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-29T20:15:00Z",
+     "home": "Everton",
+     "away": "Man City",
+     "status": "FINISHED",
+     "score": "0-0"
     },
     {
      "competition": "Primeira Liga",
@@ -164,22 +164,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     }
    ],
    "today": [
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "home": "Fulham",
-     "away": "Arsenal",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "home": "Newcastle",
-     "away": "Nottingham",
-     "status": "TIMED",
-     "score": null
-    },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-30T19:30:00Z",
@@ -206,9 +190,25 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "competition": "Premier League",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primeira Liga",
      "kickoff_utc": "2026-12-30T20:15:00Z",
-     "home": "Aston Villa",
-     "away": "Liverpool",
+     "home": "Estoril Praia",
+     "away": "Alverca",
      "status": "TIMED",
      "score": null
     },
@@ -221,10 +221,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": null
     },
     {
-     "competition": "Primeira Liga",
+     "competition": "Premier League",
      "kickoff_utc": "2026-12-30T20:15:00Z",
-     "home": "Estoril Praia",
-     "away": "Alverca",
+     "home": "Aston Villa",
+     "away": "Liverpool",
      "status": "TIMED",
      "score": null
     }
@@ -842,147 +842,147 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
+     "title": "The end of an era is near. Cristiano Ronaldo speaks about his and Messi's retirement - Dailysports",
+     "published": "2026-12-30T07:56:31+00:00",
+     "summary": "The end of an era is near. Cristiano Ronaldo speaks about his and Messi's retirement Dailysports"
+    },
+    {
+     "ref": "gnews_inter_miami#2",
      "title": "New York City FC (ASSASSIN) v Inter Miami CF (DOMINATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T05:05:52+00:00",
      "summary": "New York City FC (ASSASSIN) v Inter Miami CF (DOMINATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami CF (DOMINATOR) v LA Galaxy (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T04:29:43+00:00",
      "summary": "Inter Miami CF (DOMINATOR) v LA Galaxy (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami CF (DOMINATOR) v New York City FC (ASSASSIN) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T04:07:39+00:00",
      "summary": "Inter Miami CF (DOMINATOR) v New York City FC (ASSASSIN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Atlanta United (UNLEASHED) v Inter Miami CF (DOMINATOR) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T03:15:32+00:00",
      "summary": "Atlanta United (UNLEASHED) v Inter Miami CF (DOMINATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "Messi Says Father’s Death Diminished His Love For Football - LEADERSHIP Newspapers",
      "published": "2026-12-30T00:32:45+00:00",
      "summary": "Messi Says Father’s Death Diminished His Love For Football LEADERSHIP Newspapers"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Whitecaps FC (PILLAR) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T23:56:57+00:00",
      "summary": "Whitecaps FC (PILLAR) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "The Viral Lionel Messi “Ownership” Hoax That Fooled Everyone—And Why Fans Bought It - Yahoo Sports",
      "published": "2026-12-29T23:17:00+00:00",
      "summary": "The Viral Lionel Messi “Ownership” Hoax That Fooled Everyone—And Why Fans Bought It Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "New York City FC (THREAT) v Inter Miami CF (EXECUTIONER) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T23:16:50+00:00",
      "summary": "New York City FC (THREAT) v Inter Miami CF (EXECUTIONER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Inter Miami CF (EXECUTIONER) v Whitecaps FC (PILLAR) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T23:16:50+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v Whitecaps FC (PILLAR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "South Florida Pro Soccer Looks Ahead to 2027 - The Boca Raton Tribune",
      "published": "2026-12-29T22:50:35+00:00",
      "summary": "South Florida Pro Soccer Looks Ahead to 2027 The Boca Raton Tribune"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Lionel Messi could be a decisive factor in MLS collective bargaining talks next year - Bolavip US",
      "published": "2026-12-29T22:32:34+00:00",
      "summary": "Lionel Messi could be a decisive factor in MLS collective bargaining talks next year Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Could a financial dispute end Messi's career? MLS faces potential shutdown in 2028 - Dailysports",
      "published": "2026-12-29T21:26:59+00:00",
      "summary": "Could a financial dispute end Messi's career? MLS faces potential shutdown in 2028 Dailysports"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Saviola: We will never see another player like Messi - Operativ Məlumat Mərkəzi",
      "published": "2026-12-29T21:23:13+00:00",
      "summary": "Saviola: We will never see another player like Messi Operativ Məlumat Mərkəzi"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Inter Miami CF (EXECUTIONER) v New York City FC (THREAT) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T21:20:37+00:00",
      "summary": "Inter Miami CF (EXECUTIONER) v New York City FC (THREAT) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "New York City FC (HAYMAKER) v Inter Miami CF (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T21:20:36+00:00",
      "summary": "New York City FC (HAYMAKER) v Inter Miami CF (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Whitecaps FC (TROOPER) v Inter Miami CF (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T20:22:25+00:00",
      "summary": "Whitecaps FC (TROOPER) v Inter Miami CF (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Former Eastern Florida State Titan Emmanuel Mukisa of Uganda Was Drafted in MLS SuperDraft - Space Coast Daily",
      "published": "2026-12-29T19:03:57+00:00",
      "summary": "Former Eastern Florida State Titan Emmanuel Mukisa of Uganda Was Drafted in MLS SuperDraft Space Coast Daily"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Inter Miami CF (EDEN) v New York City FC (HAYMAKER) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T18:48:20+00:00",
      "summary": "Inter Miami CF (EDEN) v New York City FC (HAYMAKER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Atlanta United (SAINT) v Inter Miami CF (EDEN) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T18:48:17+00:00",
      "summary": "Atlanta United (SAINT) v Inter Miami CF (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Messi named futsal club owner – but there’s a catch - Qazinform",
      "published": "2026-12-29T18:44:38+00:00",
      "summary": "Messi named futsal club owner – but there’s a catch Qazinform"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Inter Miami CF (EDEN) v Whitecaps FC (TROOPER) Odds - FanDuel Sportsbook",
      "published": "2026-12-29T18:26:11+00:00",
      "summary": "Inter Miami CF (EDEN) v Whitecaps FC (TROOPER) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Record-breaking year ahead? Inter Miami captain Lionel Messi enters 2027 with several historic milestones in sight - Livemint",
      "published": "2026-12-29T16:55:15+00:00",
      "summary": "Record-breaking year ahead? Inter Miami captain Lionel Messi enters 2027 with several historic milestones in sight Livemint"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Difference between Messi and Ronaldo's transfer values revealed - Zamin.uz",
      "published": "2026-12-29T16:46:00+00:00",
      "summary": "Difference between Messi and Ronaldo's transfer values revealed Zamin.uz"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Official: The GOAT has been named! Messi or Ronaldo? - Dailysports",
-     "published": "2026-12-29T15:08:54+00:00",
-     "summary": "Official: The GOAT has been named! Messi or Ronaldo? Dailysports"
     }
    ]
   },
