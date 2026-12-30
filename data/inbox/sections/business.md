@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades",
+     "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+     "published": "2026-12-30T03:03:43+00:00",
+     "summary": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits."
+    },
+    {
+     "ref": "bloomberg_markets#1",
+     "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+     "published": "2026-12-30T02:30:58+00:00",
+     "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+     "published": "2026-12-30T01:00:00+00:00",
+     "summary": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+     "published": "2026-12-29T23:57:14+00:00",
+     "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth."
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+     "published": "2026-12-29T23:32:32+00:00",
+     "summary": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher."
+    },
+    {
+     "ref": "bloomberg_markets#5",
+     "title": "Latest Oil Market News and Analysis for Dec. 30",
+     "published": "2026-12-29T23:13:09+00:00",
+     "summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles."
+    },
+    {
+     "ref": "bloomberg_markets#6",
+     "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
+     "published": "2026-12-29T22:20:55+00:00",
+     "summary": "Asian equities were mixed on the final trading day of the year for many regional markets as the enthusiasm for the artificial intelligence trade that marked early 2026 gave way to uncertainty over potential curbs on the technology."
+    },
+    {
+     "ref": "bloomberg_markets#7",
+     "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+     "published": "2026-12-29T20:47:51+00:00",
+     "summary": "Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two additional rate hikes could merely bring policy to neutral, not restrictive. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#8",
+     "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+     "published": "2026-12-29T17:58:09+00:00",
+     "summary": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial."
+    },
+    {
+     "ref": "bloomberg_markets#9",
+     "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+     "published": "2026-12-29T17:42:24+00:00",
+     "summary": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million."
+    },
+    {
+     "ref": "bloomberg_markets#10",
+     "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+     "published": "2026-12-29T17:26:00+00:00",
+     "summary": "Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy 25 million tons of American supplies this year."
+    },
+    {
+     "ref": "bloomberg_markets#11",
+     "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+     "published": "2026-12-29T17:11:52+00:00",
+     "summary": "Traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year."
+    },
+    {
+     "ref": "bloomberg_markets#12",
+     "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+     "published": "2026-12-29T17:10:29+00:00",
+     "summary": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there."
+    },
+    {
+     "ref": "bloomberg_markets#13",
+     "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+     "published": "2026-12-29T13:41:04+00:00",
+     "summary": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips."
+    },
+    {
+     "ref": "bloomberg_markets#14",
+     "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
      "published": "2026-12-29T10:31:20+00:00",
      "summary": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased."
     },
     {
-     "ref": "bloomberg_markets#1",
-     "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
-     "published": "2026-12-29T08:42:34+00:00",
-     "summary": "Cuba’s economy has been crippled by decades of US sanctions and a recent oil embargo, but one country has helped cushion the blow: China."
-    },
-    {
-     "ref": "bloomberg_markets#2",
-     "title": "European Stocks Close In on Record High as AI Sentiment Improves",
-     "published": "2026-12-29T08:41:14+00:00",
-     "summary": "European stocks extended gains into an eighth session, lifted by an advance across the global artificial-intelligence complex."
-    },
-    {
-     "ref": "bloomberg_markets#3",
-     "title": "Trump’s Cuba Strikes Test US Primacy",
-     "published": "2026-12-29T06:48:51+00:00",
-     "summary": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#4",
-     "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-     "published": "2026-12-29T06:47:40+00:00",
-     "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region."
-    },
-    {
-     "ref": "bloomberg_markets#5",
-     "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
-     "published": "2026-12-29T05:24:21+00:00",
-     "summary": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. raised $2 billion by paring its stakes in global firms, reshaping its portfolio as the Gulf nation pushes for more domestic investment."
-    },
-    {
-     "ref": "bloomberg_markets#6",
-     "title": "China States Opposition to US Strikes on Cuba",
-     "published": "2026-12-29T04:32:57+00:00",
-     "summary": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+     "ref": "bloomberg_markets#15",
+     "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
      "published": "2026-12-29T03:58:23+00:00",
-     "summary": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation."
+     "summary": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending."
     },
     {
-     "ref": "bloomberg_markets#8",
-     "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-     "published": "2026-12-29T03:29:04+00:00",
-     "summary": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
-     "published": "2026-12-29T03:19:56+00:00",
-     "summary": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices."
-    },
-    {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#16",
      "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
      "published": "2026-12-29T02:46:48+00:00",
      "summary": "Aluminum declined as trading resumed in London after the Christmas break, with the biggest squeeze the market has seen in decades continuing to show signs of cooling."
     },
     {
-     "ref": "bloomberg_markets#11",
-     "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
-     "published": "2026-12-29T02:37:28+00:00",
-     "summary": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper funding."
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Nifty Likely to be Sideways Till March, Emkay Says",
-     "published": "2026-12-29T02:32:37+00:00",
-     "summary": "Renewed weakness in the rupee could add to the pressure."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "Cuban President Warns of Being Dragged Into War",
-     "published": "2026-12-29T02:19:31+00:00",
-     "summary": "President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack “unjustified,” and denied American assertions of ongoing talks. He accused Washington politicians of trying to drag Cuba into a war. (Source: Blo"
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
-     "published": "2026-12-29T02:14:44+00:00",
-     "summary": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
-     "published": "2026-12-29T00:07:45+00:00",
-     "summary": "Gold rose as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Latest Oil Market News and Analysis for Dec. 29",
-     "published": "2026-12-28T23:08:52+00:00",
-     "summary": "Oil edged up as attacks against shipping in the Middle East highlighted the continuing risk to supplies, with US-Iran diplomacy at an impasse following 10 months of war."
-    },
-    {
      "ref": "bloomberg_markets#17",
-     "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
-     "published": "2026-12-28T22:17:00+00:00",
-     "summary": "US equity futures slipped and Treasuries fell as investors assessed the impact of US chip-export restrictions and geopolitical risks following the airstrike on Cuba. Crude oil rose."
+     "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
+     "published": "2026-12-29T00:07:45+00:00",
+     "summary": "Gold fell as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation."
     },
     {
      "ref": "bloomberg_markets#18",
-     "title": "Trump Says “We’re Not Finished” After US Strikes",
-     "published": "2026-12-28T21:40:11+00:00",
-     "summary": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more. (Source: Bloomberg)"
+     "title": "Latest Oil Market News and Analysis for Dec. 29",
+     "published": "2026-12-28T23:08:52+00:00",
+     "summary": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust."
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes",
-     "published": "2026-12-28T15:06:59+00:00",
-     "summary": "Tata Trusts face a Jan. 15 deadline from a state regulator to resolve a bitter internal power struggle, people familiar with the matter said, escalating pressure on the philanthropic institutions at the top of the $185 billion conglomerate."
+     "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
+     "published": "2026-12-28T22:17:00+00:00",
+     "summary": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose."
     }
    ]
   },
@@ -144,69 +144,69 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "UK cannot support US strikes on Cuba, says Miliband",
-     "published": "2026-12-29T09:49:06+00:00",
-     "summary": "Foreign secretary said Britain had not seen evidence to ‘justify this military action in international law’"
+     "title": "Trump says US in ‘extremely good talks’ with Cuba",
+     "published": "2026-12-30T02:07:42+00:00",
+     "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes"
     },
     {
      "ref": "ft_home#1",
-     "title": "The ‘Netanyahu Intifada’",
-     "published": "2026-12-29T05:00:21+00:00",
-     "summary": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu"
+     "title": "Japanese stock market suffers worst year for listings in over a decade",
+     "published": "2026-12-30T01:36:40+00:00",
+     "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013"
     },
     {
      "ref": "ft_home#2",
-     "title": "European IPOs buck global trend to shrink in 2026",
-     "published": "2026-12-29T05:00:12+00:00",
-     "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence"
+     "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+     "published": "2026-12-29T22:53:18+00:00",
+     "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’"
     },
     {
      "ref": "ft_home#3",
-     "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
-     "published": "2026-12-29T05:00:12+00:00",
-     "summary": "The Rock’s British status is a visceral issue for many on the Spanish right"
+     "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+     "published": "2026-12-29T19:28:17+00:00",
+     "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers"
     },
     {
      "ref": "ft_home#4",
-     "title": "Who really is in charge in Cuba?",
-     "published": "2026-12-29T02:22:58+00:00",
-     "summary": "Communist regime’s complex power structure has hampered negotiations with the US"
+     "title": "FBI investigates theft of Google’s state of the art AI model",
+     "published": "2026-12-29T19:11:29+00:00",
+     "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning"
     },
     {
      "ref": "ft_home#5",
-     "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-     "published": "2026-12-29T01:00:01+00:00",
-     "summary": "CSI 300 index on track for its biggest annual slide since the pandemic"
+     "title": "Russia and China condemn US strikes on Cuba",
+     "published": "2026-12-29T18:18:13+00:00",
+     "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
     },
     {
      "ref": "ft_home#6",
-     "title": "Trump set for showdown with Congress over Cuba strikes",
-     "published": "2026-12-29T00:52:44+00:00",
-     "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers"
+     "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+     "published": "2026-12-29T18:15:47+00:00",
+     "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9"
     },
     {
      "ref": "ft_home#7",
-     "title": "US gives Cuba a ‘short’ window to negotiate after strikes",
-     "published": "2026-12-28T18:48:58+00:00",
-     "summary": "President declines to set out demands but threatens further military action if Havana resists talks"
+     "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+     "published": "2026-12-29T18:00:09+00:00",
+     "summary": "Incoming party has no sure-fire way to halt strikes until budget showdown in mid-March, analysts say"
     },
     {
      "ref": "ft_home#8",
-     "title": "Putin admits Russian missile strayed into Finnish airspace",
-     "published": "2026-12-28T17:37:09+00:00",
-     "summary": "Projectile supposedly bound for Ukraine entered deep into Finnish and Nato territory on December 23"
+     "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+     "published": "2026-12-29T17:50:04+00:00",
+     "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China"
     },
     {
      "ref": "ft_home#9",
-     "title": "The Cuban drones that the US claimed were a threat",
-     "published": "2026-12-28T15:46:07+00:00",
-     "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited"
+     "title": "AI-driven megadeals push global M&A above $5tn",
+     "published": "2026-12-29T14:00:02+00:00",
+     "summary": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record"
     },
     {
      "ref": "ft_home#10",
-     "title": "Trump’s Cuban fireworks are a gamble",
-     "published": "2026-12-28T12:39:45+00:00",
-     "summary": "Will the leadership in Havana retaliate or dig in?"
+     "title": "Cuba — and Trump’s craving to appear strong",
+     "published": "2026-12-29T11:41:24+00:00",
+     "summary": "The world should be on notice about the US president’s escalating bias for chaos"
     }
    ]
   },
@@ -216,152 +216,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "אירופה בדרך ליום שביעי של עליות ברציפות - ולשנה טובה יותר מ-S&P 500",
-     "published": "2026-12-29T10:28:00+00:00",
-     "summary": "אסיה נסגרה בעליות בהובלת סיאול שעלתה בכ-2% ■ עליות של כ-1% במחירי הנפט על רקע התקיפות האמריקאיות בקובה והאיראניות במצר הורמוז ■ מניות השבבים נסוגו והובילו את נאסד\"ק לאבד כמעט 0.5% בתום המסחר בוול סטריט; הדולר התחזק ■ הביטקוין נסוג בקרוב ל-2.5% ונסחר מעט מעל ל-48,500 דולר"
+     "title": "גוגל: האקרים גנבו קוד תוכנה של שני מודלי בינה מלאכותית מתקדמים",
+     "published": "2026-12-29T21:29:00+00:00",
+     "summary": "גוגל מסרה כי גורם עוין ניצל חולשת אבטחה הקשורה לפרטי הזדהות של עובד כדי לחדור לסביבת בדיקות שבה אוחסנו מודלי ג'מיני ■ \"אם מדובר ב'משקולות המודל', מה שנחשב ליהלומי הכתר של תעשיית הבינה המלאכותית, הרי שמדובר ברמת דאגה שונה לחלוטין\""
     },
     {
      "ref": "themarker#1",
-     "title": "סין קרובה מתמיד למועדון המדינות העשירות בעולם, אך אזרחיה נותרים עניים",
-     "published": "2026-12-29T09:43:57+00:00",
-     "summary": "סין צפויה לחגוג בקרוב את ציון הדרך שאליו היא שואפת כבר עשרות שנים, אך חמישית מאוכלוסייתה עדיין חיה בעוני. כלכלנים סבורים שאי השוויון לצד הדמוגרפיה ייאלצו אותה בקרוב להכניס את היד לכיס לטובת מיליוני משקי הבית והאזרחים שייצאו לגמלאות"
+     "title": "וול סטריט ננעלה בירידות; מיקרון איבדה 4.5%; גוגל ירדה ב–1.6%",
+     "published": "2026-12-29T21:05:00+00:00",
+     "summary": "הביטקוין נסוג לרמה של כ–47,900 דולר למטבע ■ מחיר הנפט הגולמי ירד לכ–80 דולר לחבית ■ המסחר בבורסות אירופה ננעל בעליות קלות; מדד סטוקס 600 בדרכו לשנה טובה יותר משל S&P 500 האמריקאי ■ אסיה נסגרה בעליות בהובלת סיאול שעלתה בכ–2%"
     },
     {
      "ref": "themarker#2",
-     "title": "החל עידן רפפורט: מקדונלד'ס תשדרג סניפים בהשקעה של 100 מיליון שקל — הגדולה בתולדותיה",
-     "published": "2026-12-29T09:31:21+00:00",
-     "summary": "התוכנית צפויה להתקדם באופן מדורג במטרה לאפשר למקדונלד'ס ישראל לרענן את התפריט ולהשיק מוצרים שזמינים בחו\"ל ■ החברה תאמץ גם את שפת העיצוב החדשה של החברה הגלובלית"
+     "title": "הוותמ\"ל אישרה בניית 11 אלף יחידות דיור חדשות ממזרח לכרמי גת",
+     "published": "2026-12-29T20:24:52+00:00",
+     "summary": "התוכנית שיזמה רשות מקרקעי ישראל מהווה המשך רציף לשכונת כרמי גת, וכוללת בניינים בני 5–27 קומות ■ במסגרתה תוקם יציאה נוספת לכביש 6 ושישה גשרים שיחברו את הרובע החדש לתחנת הרכבת העתידית שתקום בצפון העיר"
     },
     {
      "ref": "themarker#3",
-     "title": "אחרי שקרעי פעל לשתק אותה: רייטן החלה במינוי מועצה חדשה לרשות השנייה",
-     "published": "2026-12-29T09:24:51+00:00",
-     "summary": "שרת התקשורת אפרת רייטן פנתה לארגונים וגופים ציבוריים בבקשה להמליץ על מועמדים עד סוף ינואר ■ במועצה מכהנים כיום שבעה חברים בלבד והיא פועלת מכוח פסיקת בג\"ץ, שקבע שהיא תמשיך להתכנס למרות ההתפטרות הקולקטיבית של חבריה"
+     "title": "כשהסוכן שלכם יתמקח עם הסוכן של חברת הביטוח, מי ישמור על הפנסיה?",
+     "published": "2026-12-29T18:32:11+00:00",
+     "summary": "סוכני AI אישיים כבר מתמקחים עם עסקים בשם לקוחותיהם, ובקרוב עשויים לנהל גם את המיקוח על דמי הניהול בפנסיה ובגמל ■ כשהגופים המוסדיים יציבו מולם סוכנים משלהם, תתעורר השאלה מי אחראי להחלטות על החסכונות שלנו"
     },
     {
      "ref": "themarker#4",
-     "title": "קרנות גידור נפגשו בחשאי עם אנשי טראמפ - בזמן שהימרו אילו עסקות יאשר הממשל",
-     "published": "2026-12-29T09:03:58+00:00",
-     "summary": "סדרת פגישות פרטיות שנערכו בחודשים האחרונים מראה כיצד הממשל האמריקאי נותן למשקיעים מסוימים גישה חסרת תקדים למסדרונות השלטון, שעוזרת להם להבין כיצד מתקדמות הבדיקות הפדרליות של עסקות מוצעות"
+     "title": "ועדת הכספים אישרה: 9 מיליארד שקל יוזרמו לקרן הפיצויים לנזקי המלחמה",
+     "published": "2026-12-29T17:49:51+00:00",
+     "summary": "מלוא ההכנסות ממס רכוש וממס רכישה ב–2026 יועברו לקרן, שממנה משלמת המדינה פיצויים על נזקי מלחמה ■ המהלך מתאפשר בזכות הכנסות המדינה שהיו גבוהות מהתחזיות, אך הוא יביא להגדלת הגירעון"
     },
     {
      "ref": "themarker#5",
-     "title": "מתקפת הסייבר בחברת ריווחית: חשש שפרטים של עשרות אלפי עסקים דלפו; הסליקה עדיין מושבתת",
-     "published": "2026-12-29T08:55:50+00:00",
-     "summary": "עשרות אלפי עסקים המחוברים לשירותי סליקת כרטיסי האשראי של חברת ריווחית מושבתים מאז יום ראשון בעקבות חשש לפריצת סייבר ■ המנכ\"ל הודה: \"ייתכן שפרטים נחשפו\" ■ לפי החברה, ניסיון הפריצה נבלם, אך הם עדיין לא מצליחים לשוב לפעילות מלאה"
+     "title": "250 קרובי משפחה חדשים ביומיים: הישראלים שנוברים בארכיונים עם קלוד",
+     "published": "2026-12-29T17:29:08+00:00",
+     "summary": "בתוך יומיים הרחיב נדב את עץ המשפחה שלו מ–100 ל–358 איש, וגל מצא קרוב משפחה גרמני שמחזיק בתיעוד משפחתי מ–1652 ■ הטרנד שסוחף את טוויטר הישראלי הזניק את מספר הפניות לספרייה הלאומית ביותר מפי שלושה ■ גם אני יצאתי בעקבות סוד משפחתי בן יותר ממאה שנה"
     },
     {
      "ref": "themarker#6",
-     "title": "העליות בת\"א התחזקו; מדד הבנקים עולה ב-1.7%",
-     "published": "2026-12-29T08:11:19+00:00"
+     "title": "הסכסוך בין ערוץ 14 ללאומי מסתיים בפשרה: הבנק יחזור לפרסם בערוץ",
+     "published": "2026-12-29T17:13:17+00:00",
+     "summary": "לפי ההסדר, הטעון אישור של בית המשפט, ערוץ 14 ישלם לתובעים הייצוגיים ולעורכי דינם 270 אלף שקל, אף שאינו צד להליך ■ ערוץ 14 חזר בו מהטענות נגד לאומי והתנצל: \"הבנק צדק\" ■ המשבר בין הערוץ לבנק הגיע לשיאו כשינון מגל הוביל חרם על הבנק לאחר שהקמפיין עם עומר אדם לא עלה בערוץ"
     },
     {
      "ref": "themarker#7",
-     "title": "הקווים שנתפרו לחרדים: בני ברק ומשרד התחבורה בעמדות סותרות בבית המשפט",
-     "published": "2026-12-29T07:46:08+00:00",
-     "summary": "הצדדים מגלגלים אחריות אחד לשני במסגרת עתירה לפיה הסטה של קווי אוטובוס לטובת הסעה של תלמידים מחסידויות גור ובעלזא - במחירים מוזלים - גורעת ממכסת האוטובוסים הכללית המוקצית לעיר"
+     "title": "הצ'אט אמר שאין מה לדאוג, אבל בגטוויק ב-02:00 בלילה זה עלה לי 650 שקל",
+     "published": "2026-12-29T17:10:31+00:00",
+     "summary": "מודלים של AI לא יודעים לשאת באחריות רגשית או כלכלית, ועשויים לחסן את חברות הבינה המלאכותית כשהם טועים ■ וגם: מנכ\"ל אלביט מממש אופציות בכ-100 מיליון דולר ושרת האוצר מצהירה שלא תעלה את המע\"מ ■ כל מה שצריך לדעת על היום שהיה בכלכלה"
     },
     {
      "ref": "themarker#8",
-     "title": "הקיצוץ הרוחבי ו\"הרכש הביטחוני הדחוף\" צפויים להגיע היום לדיון בוועדת הכספים",
-     "published": "2026-12-29T07:17:00+00:00",
-     "summary": "משרד האוצר הגיש לוועדת הכספים פנייה תקציבית בסך 2.8 מיליארד שקל עבור משרד הביטחון ל\"רכש ביטחוני דחוף\" ■ הקיצוץ הרוחבי המבוקש בכל שאר משרדי הממשלה הוא של 4.9%"
+     "title": "עמית גל: \"העומס על מערכת המשפט פוגע במאבק בהונאות פיננסיות\"",
+     "published": "2026-12-29T16:36:15+00:00",
+     "summary": "הממונה על שוק ההון התייחס בוועידת המשפט של לשכת עורכי הדין לכך שההונאות הופכות למשוכללות יותר ■ לדבריו, התמשכות ההליכים המשפטיים מנוצלת בידי מפרי חוק ומעמיקה את הפגיעה בחוסכים"
     },
     {
      "ref": "themarker#9",
-     "title": "ישראכרט חתמה על מזכר הבנות בלתי מחייב לרכישת וואן זירו בעד 875 מיליון שקל",
-     "published": "2026-12-29T06:39:58+00:00",
-     "summary": "התמורה כוללת 300 מיליון שקל במזומן ומניות של ישראכרט בשווי 450 מיליון שקל, שיועברו בעת השלמת העסקה ■ ככל הידוע, אמנון שעשוע, שמחזיק בכ-63% מוואן זירו, דרש עבור וואן זירו שווי של 1.2-1 מיליארד שקל"
+     "title": "קשת תמכור פרסום בעמודי הסושיאל של גיא פינס, המונים יותר מ–2 מיליון עוקבים",
+     "published": "2026-12-29T16:14:27+00:00",
+     "summary": "קשת תמכור פרסום בעמודי הרשתות החברתיות של \"ערב טוב עם גיא פינס\" ובעמוד החדשות \"ישראלים\", שלהם יותר מ–2 מיליון עוקבים במצטבר ■ הצדדים יתחלקו בהכנסות ■ בקשת מנסים להחזיר לעצמם נתח מתקציבי הפרסום שזולגים לדיגיטל"
     },
     {
      "ref": "themarker#10",
-     "title": "בשנות ה-60 ג'ון קנדי הבין כמה חשוב דירקטוריון ממוקד. המיקוד הזה נעלם",
-     "published": "2026-12-29T06:28:42+00:00",
-     "summary": "הדילמה הפוליטית של בכירי המשק, המספרים שמלמדים על משבר בנמל אשדוד, קבוצת רמט־תען נערכת להנפקה בבורסה — ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
+     "title": "סין היא חבל ההצלה הכלכלי של קובה. תקיפות ארה\"ב מעמידות אותו במבחן",
+     "published": "2026-12-29T15:45:54+00:00",
+     "summary": "קובה נשענת על תמיכתה הכלכלית של סין כבר עשרות שנים, ומאז שחסמה ארה\"ב את אספקת הנפט מוונצואלה אליה, זינק יבוא הפאנלים הסולאריים והסוללות מסין ■ באחרונה הטילה וושינגטון סנקציות גם על מיזמים סיניים־קובניים בתחום האנרגיה הסולארית"
     },
     {
      "ref": "themarker#11",
-     "title": "מהפכת הרכב החשמלי מאיצה והמשקיעים נוהרים לירוק: בשורות האקלים של 2026",
-     "published": "2026-12-29T04:11:02+00:00",
-     "summary": "פסגת האקלים של האו\"ם לא הניבה את ההסכם הסופי המיוחל, אך השנה החולפת סיפקה כמה סיבות לאופטימיות בתחום האקלים ■ משבר האנרגיה העולמי שחוללה המלחמה באיראן הביא לירידה קטנה בהיקף פליטות הפחמן כתוצאה משריפת נפט וגז ■ עשרות מדינות התחייבו לקדם התייעלות של רשתות החשמל שלהן"
+     "title": "דירקטורית ב–8 חברות: הפניקס אישרה לקסטרו את המינוי שמור חסמה",
+     "published": "2026-12-29T15:42:37+00:00",
+     "summary": "ל–7 המשרות כדירקטורית במקביל, אורנה הוזמן־בכור רצתה לצרף את אורבניקה ב–2025 ■ מור, עם הנתח הגדול בחברה, חסם את המינוי ■ בחברה האם קסטרו מינויה צלח השבוע ■ הוזמן־בכור תקבל 1.3 מיליון שקל בשנה רק מחברות בבורסה — יותר ממנכ\"ל מגוריט, שבה היא דירקטורית"
     },
     {
      "ref": "themarker#12",
-     "title": "מדינה בהעתק־הדבק: למה כל השכונות החדשות בישראל נראות אותו הדבר?",
-     "published": "2026-12-29T04:10:20+00:00",
-     "summary": "מהשיכונים שנבנו לעולים ועד לקומה הטיפוסית שמשוכפלת במגדלי מגורים, אדריכלים ומתכננים מסבירים למה אותם בניינים חוזרים שוב ושוב גם בערים שונות כל כך — ואיך אפשר לשנות זאת"
+     "title": "קיצוץ של 2,000 שקל בחודש: בצה\"ל מעבירים את אנשי הקבע למצב \"שגרת לחימה\"",
+     "published": "2026-12-29T15:38:22+00:00",
+     "summary": "הלוחמים יקבלו 1,000 שקל בחודש במקום 3,000 שקל, והמענק לתומכי הלחימה יקוצץ בחצי ■ בצה\"ל מסבירים כי הצבא עבר ל\"שגרת לחימה\" ■ הקיצוץ צפוי לחסוך מאות מיליוני שקלים בשנה"
     },
     {
      "ref": "themarker#13",
-     "title": "\"הצ'אט עלול לטעות\": האם האזהרות מחסנות את חברות ה–AI מתביעה?",
-     "published": "2026-12-29T04:09:26+00:00",
-     "summary": "מחקרים מהזמן האחרון מלמדים: גם מי שהוזהרו שהצ'אטבוט טועה מאמצים אחוז גבוה מתשובות שגויות שלו ■ חברות בינה מלאכותית יודעות שאנחנו סומכים על הצ'אט, אך האם אזהרות בנוסח \"הצ'אט יכול לטעות\" מחסנות אותן מתביעה — ומה עושה המדינה כדי להגן על המשתמשים?"
+     "title": "זו לא טיילור סוויפט בתמונה, אלא רק דוגמה נוספת לאיך הזמרת הרימה עיר שלמה",
+     "published": "2026-12-29T15:13:44+00:00",
+     "summary": "כלכלת טיילור סוויפט פורחת בקנזס סיטי מאז אירוסיה לכוכב קבוצת הפוטבול המקומית טרוויס קלסי ■ החיבוק לנסיכת הפופ האמריקאית מניב רווחים למגוון עסקים בעיר, ממאפיות ובוטיקים ועד התזמורת הסימפונית — ואפילו מפרנס כפילה מקומית מצליחה"
     },
     {
      "ref": "themarker#14",
-     "title": "פחות עובדים, אותו מחיר: האשליה של התייעלות ה–AI בבנקים",
-     "published": "2026-12-29T04:08:46+00:00",
-     "summary": "לאחר שבנק הפועלים הודיע על הרחבת תוכנית הפרישה מרצון, בלידר שוקי הון מעריכים כי יתר הבנקים יקדמו מהלכים דומים בשנים הקרובות ■ הפער ביחסי היעילות מול לאומי והטמעת כלי בינה מלאכותית עשויים להאיץ את המגמה ■ עם זאת, במערכת הבנקאית לא כולם משוכנעים כי ל–AI יש השפעה משמעותית על צמצום כוח האדם"
+     "title": "מ–185 מיליארד שקל ל–97: התקציב ההמשכי יחתוך זמנית את הוצאות הביטחון בחצי",
+     "published": "2026-12-29T15:01:41+00:00",
+     "summary": "מעל ראשה של מערכת הביטחון ירחף האיום כי התקציב ההמשכי ילווה אותה לכל אורכה של 2027, אם הממשלה הנוכחית לא תצליח להעביר תקציב בזמן ■ מצד אחד זו הזמדנות עבור צה\"ל לגדוע את חוסר ההתייעלות שפשה בו מפרוץ הלחימה, אך הטיפול בהלם שינחת על הצבא עשוי גם לפגוע בתפקודו"
     },
     {
      "ref": "themarker#15",
-     "title": "קטשופ כן, חוט דנטלי לא: המוצרים שרשתות השיווק לא ממהרות להוזיל",
-     "published": "2026-12-29T04:06:10+00:00",
-     "summary": "במוצרים שאתם קונים כל שבוע הרשתות נזהרות, אבל בפריטים פחות נמכרים כמו רוטב צ'ילי — ההוזלה מהספק בקושי מגיעה לקופה ■ מחקר של רשות התחרות מגלה איך תשומת הלב של הצרכן מכתיבה את המחיר"
+     "title": "פינדרוס: שרת האוצר התחייבה להחזיר את כספי הקיצוץ הרוחבי למשרדים ב–2027",
+     "published": "2026-12-29T14:58:00+00:00",
+     "summary": "משרד האוצר הגיש לוועדת הכספים פנייה תקציבית בסך 2.8 מיליארד שקל עבור משרד הביטחון ל\"רכש ביטחוני דחוף\" ■ הקיצוץ הרוחבי המבוקש בכל שאר משרדי הממשלה הוא של 4.9% — אך לדברי יו\"ר הוועדה, שרת האוצר התחייבה להשיב את הכסף למשרדים במהלך השנה הבאה"
     },
     {
      "ref": "themarker#16",
-     "title": "מתחת לרדאר, דירקטורים מקדישים שעות לחלטורות — ולעזאזל האחריות כלפי המשקיעים",
-     "published": "2026-12-29T04:05:15+00:00",
-     "summary": "בישראל וארה\"ב אין הגבלת כהונות במקביל לדירקטורים ■ המוסדיים בוול סטריט נגד יותר מארבעה, אך מתעלמים מהשוק הפרטי ומלכ\"רים ■ מחקר מצא שאם כוללים אותם, עומס הדירקטוריון גבוה ב–60% מהמלצת המוסדיים ■ לוולס פארגו זה כבר עלה באובדן שווי של 25 מיליארד דולר"
+     "title": "שרת האוצר: \"העלאת המע\"מ לא על הפרק\"",
+     "published": "2026-12-29T14:55:05+00:00",
+     "summary": "דבריה של השרה לירן אבישר בן חורין נאמרו על רקע פרסומים שונים כי באוצר חושבים כי לא תהיה ברירה אלא להעלות את המע\"מ מ–18% ל–19%"
     },
     {
      "ref": "themarker#17",
-     "title": "המיליארדרים החדשים נוהרים לעיירה עם הבתים הכי יקרים בארה\"ב",
-     "published": "2026-12-29T04:02:31+00:00",
-     "summary": "ברחובותיה של אתרטון שבעמק הסיליקון מפטרלים מאבטחים פרטיים. העיירה בת 7,000 התושבים מושכת כבר שנים בכירי הייטק ומשקיעים, וכעת גל המתעשרים מענף ה–AI מגביר את הביקוש לבתים בה. \"השוק המקומי עבר לקטגוריית מחירים אחרת לגמרי\""
+     "title": "נגיד בנק ישראל לשעבר מסביר מדוע לדעתו אמיר ירון פרש – ומי צריך להיות הנגיד הבא",
+     "published": "2026-12-29T13:29:53+00:00"
     },
     {
      "ref": "themarker#18",
-     "title": "\"לא משנה כמה גדול החוב של ארה\"ב, סיליקון ואלי היא בירת ההון של העולם\"",
-     "published": "2026-12-29T04:02:09+00:00",
-     "summary": "הדר אצבעוני החל להשקיע לפני ארבע שנים, ורוב התיק שלו מושקע בשוק האמריקאי ■ \"כשאזהה הזדמנויות טובות אחזור לשוק הישראלי\" ■ המדור מביא את קולם של המשקיעים החדשים, שהחלו להשקיע בשנים האחרונות בשוק ההון ■ וגם: מה אנחנו חשבנו על התיק?"
+     "title": "בצלאל מכליס, מנכ\"ל אלביט, מימש אופציות בכ-100 מיליון דולר",
+     "published": "2026-12-29T13:09:32+00:00",
+     "summary": "מניית החברה עלתה ב-25% בחצי השנה האחרונה ■ למכליס נותרו עוד אופציות בשווי של כ-200 מיליון דולר"
     },
     {
      "ref": "themarker#19",
-     "title": "רגע לפני הטביעה בזבל של עצמנו: הנדיבות החריגה של שרת האנרגיה",
-     "published": "2026-12-29T04:01:32+00:00",
-     "summary": "בצעד יוצא דופן, הסכימה אורית פרקש הכהן לחוקק ולהקים רשות פסולת ואז להעבירה לסמכות המשרד להגנת הסביבה, בראשות נעם תיבון ■ הכל, ובלבד שאנשי המקצוע במשרד להגנת הסביבה — שהתנגדו עד כה למהלך — יסכימו להקמת רשות כזו, ומשבר הפסולת של ישראל יתחיל להיפתר"
+     "title": "מדד איכות החיים: עלייה באבטלה הממושכת ובפקקים — ובאמון במערכת הבריאות",
+     "published": "2026-12-29T11:52:00+00:00",
+     "summary": "מהסקר של הלמ\"ס לשנת 2025 עולה כי שיעור המתקשים במתמטיקה ובעברית עלה לעומת 2024 והפער באבטלה הממושכת בין יהודים לערבים גדל ■ האמון בממשלה עלה באותה תקופה ל–36% ובמערכת הבריאות ל–86.6%"
     },
     {
      "ref": "themarker#20",
-     "title": "\"מילה לא במקום — ואפשר לשרוף אותי\": הדילמה הפוליטית של בכירי המשק",
-     "published": "2026-12-29T04:00:26+00:00",
-     "summary": "רוב המנהלים הבכירים בישראל חוששים להביע עמדה פוליטית בגלוי, אך מאחורי הקלעים, המחנאות ברורה מתמיד ■ בארה\"ב התופעה הזו כבר מתורגמת לתעודות סל מפלגתיות, ומחקרים מוכיחים שהטיה פוליטית משפיעה על החלטות השקעה — ואף פוגעת בתשואות"
+     "title": "בשלוש שנים נפתחו חצי מיליון חשבונות מסחר חדשים: מה הישראלים קונים — ומה הם מוכרים?",
+     "published": "2026-12-29T11:46:55+00:00",
+     "summary": "המשקיעים הפרטיים גילו בשנים האחרונות את המסחר בבורסה ■ לפי הסקירה של הבורסה לני\"ע, ב–2026 עיקר הכסף של הריטייל זרם לקרנות המחקות מדדי אג\"ח ולקרנות איריות שמחקות את מדד S&P 500 ומדדים גלובליים ■ בשוק קרנות הנאמנות הקרנות הכספיות המשיכו לבלוט"
     },
     {
      "ref": "themarker#21",
-     "title": "נמל אשדוד מפנק את העובדים אחרי זינוק ברווח — אבל המספרים מלמדים על משבר",
-     "published": "2026-12-29T03:59:32+00:00",
-     "summary": "תחום המטען הכללי בנמל אשדוד מפסיד כסף, המכולות בקושי מאזנות את הפעילות, ו–70% מהרווח התפעולי מגיע ממונופול זמני על פריקת מכוניות ■ במקביל, דירקטוריון הנמל מבקש לחלק בונוס של עשרות אלפי שקלים לעובד ■ נמל אשדוד: \"מתמודדים בהצלחה מרשימה מול חמישה נמלים פרטיים\""
+     "title": "5 טריליון דולר בחסות ה–AI: האם עסקות הענק יימשכו גם ב–2027?",
+     "published": "2026-12-29T11:26:51+00:00",
+     "summary": "מיזוגי ענק והנפקות ראשוניות לציבור, שקשורות ברובן לקדחת ה–AI, הניעו את פעילות העסקות השנה ■ ואולם באופק כבר נראים אתגרים משמעותיים"
     },
     {
      "ref": "themarker#22",
-     "title": "אותו בעל שליטה, אותה מדליפה, אותה סודיות שהופרה. למה זוכה אלוביץ' בעסקת חלל?",
-     "published": "2026-12-28T19:04:44+00:00",
-     "summary": "בשתי עסקות קיבל לכאורה בעל השליטה בבזק מידע חשאי מהוועדה שניהלה מולו משא ומתן. באחת זוכה ובשנייה משפטו יימשך ■ ההבחנה שעושה השופטת מיכל אגמון־גונן בין המקרים מעוררת שאלות, וגם מספקת שלושה לקחים חשובים לחברות ציבוריות"
+     "title": "איגוד החברות הציבוריות לפינדרוס: בטל את ההצבעה בוועדת הכספים על תקציב רשות ני\"ע",
+     "published": "2026-12-29T11:09:56+00:00",
+     "summary": "בשנים 2025-2021 רשות ני\"ע הפחיתה את האגרות שהיא גובה מחברות בבורסה, באמצעות תקנות לשנה בודדת ■ הרשות צברה עודפים של 80 מיליון שקל, ולדבריה היא עדיין מגבשת מתווה רב־שנתי להפחתת האגרות ■ לפני שסיימה, ועדת הכספים צפויה להצביע על תקציב שלא כולל אותו"
     },
     {
      "ref": "themarker#23",
-     "title": "התקיפה בקובה מגבירה את הסיכון הגיאופוליטי, אך לא מזעזעת את וול סטריט",
-     "published": "2026-12-28T18:42:45+00:00",
-     "summary": "אנליסטים מעריכים כי השפעת התקיפה האמריקאית בקובה לא תעיב לאורך זמן על השווקים הפיננסיים ■ נאסד\"ק נחלש בקרוב ל-0.5%, בעוד שוק האג\"ח ו\"מדד הפחד\" מאותתים על יציבות יחסית במבט קדימה ■ השאלה שמרחפת מעל הבורסות היא האם טראמפ יסתפק בתקיפה בודדת או ייצא למערכה מתמשכת בקובה?"
+     "title": "משרד החינוך בלם העברה של 75 מיליון שקל בכספים קואליציוניים שיועדו לבתי ספר חרדיים וערביים",
+     "published": "2026-12-29T10:58:41+00:00",
+     "summary": "הכספים, שעליהם התחייבה הממשלה הקודמת, היו אמורים להגיע לבתי ספר פרטיים המוגדרים כ\"מוכר שאינו רשמי\", הקיימים בעיקר בחברה הערבית והחרדית ■ בדיון בוועדת הכספים דרשו נציגי המפלגות הערביות והחרדיות להעביר את הכספים ומשרד החינוך סירב בטענה שהשר הקודם, יואב קיש, לא חתם על התקנות ■ קיש האשים בדיון את היועמ\"שית: \"דחפתי להעברת התקנות\""
     },
     {
      "ref": "themarker#24",
-     "title": "תורפז רוכשת חברה ישראלית בתחום פעילות חדש לפי שווי של כ–93 מיליון שקל",
-     "published": "2026-12-28T18:38:49+00:00",
-     "summary": "יצרנית תמציות הטעם והריח רוכשת את השליטה בחברת צמחי מרפא העוסקת בייצור תוספי תזונה, ויטמינים, מינרלים ומוצרים מבוססי צמחי מרפא ■ הרכישה מהווה כניסה של תורפז לעולמות הבריאות, ה–Wellness וה–Longevity"
+     "title": "סין קרובה מתמיד למועדון המדינות העשירות בעולם, אך אזרחיה נותרים עניים",
+     "published": "2026-12-29T09:43:57+00:00",
+     "summary": "סין צפויה לחגוג בקרוב את ציון הדרך שאליו היא שואפת כבר עשרות שנים, אך חמישית מאוכלוסייתה עדיין חיה בעוני. כלכלנים סבורים שאי השוויון לצד הדמוגרפיה ייאלצו אותה בקרוב להכניס את היד לכיס לטובת מיליוני משקי הבית והאזרחים שייצאו לגמלאות"
     }
    ]
   },
@@ -371,153 +371,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Dollar’s Gains Vs Yen Has Been Capped This Year",
+     "published": "2026-12-30T03:15:00+00:00",
+     "summary": "The U.S.-Japan joint yen-buying intervention in the summer has capped the dollar’s gains against the yen through the end of this year, SMBC Nikko Securities said."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+     "published": "2026-12-30T03:00:00+00:00",
+     "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+     "published": "2026-12-30T02:12:00+00:00",
+     "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move."
+    },
+    {
+     "ref": "wsj_markets#3",
+     "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+     "published": "2026-12-30T02:00:00+00:00",
+     "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele."
+    },
+    {
+     "ref": "wsj_markets#4",
+     "title": "Oil Declines as Supply Recovery Offsets Diplomacy Stall",
+     "published": "2026-12-30T01:56:00+00:00",
+     "summary": "Oil prices were lower in Asia as traders shrug off Tehran’s rejection of the U.S. offer for direct talks."
+    },
+    {
+     "ref": "wsj_markets#5",
+     "title": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba",
+     "published": "2026-12-30T01:11:00+00:00",
+     "summary": "Gold was steady. The yellow metal appears to be unable to attract significant safe-haven flows despite news that the U.S. carried out a strike on a Cuban naval facility, said XM."
+    },
+    {
+     "ref": "wsj_markets#6",
+     "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
+     "published": "2026-12-30T01:07:00+00:00",
+     "summary": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks."
+    },
+    {
+     "ref": "wsj_markets#7",
+     "title": "WSJ Dollar Index Rises 0.19% to 100.78",
+     "published": "2026-12-29T22:46:00+00:00",
+     "summary": "The WSJ Dollar Index rose 0.2%, up for two consecutive trading days."
+    },
+    {
+     "ref": "wsj_markets#8",
+     "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+     "published": "2026-12-29T21:35:00+00:00",
+     "summary": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year."
+    },
+    {
+     "ref": "wsj_markets#9",
+     "title": "Treasury and European Yields Rise on Improved Risk Sentiment, Oil Gains",
+     "published": "2026-12-29T21:02:00+00:00",
+     "summary": "Treasury yields rose along with their European counterparts after fresh Middle East attacks and the U.S. strike in Cuba revived geopolitical concerns."
+    },
+    {
+     "ref": "wsj_markets#10",
+     "title": "Oil Futures Extend Decline With Market Focus on Middle East",
+     "published": "2026-12-29T21:01:00+00:00",
+     "summary": "Oil futures settled lower with the market making little of Iran’s rejection of a U.S. proposal for direct talks unless they include the lifting of U.S. sanctions and the blockade of Iranian ports."
+    },
+    {
+     "ref": "wsj_markets#11",
+     "title": "U.S. Natural Gas Futures Mixed as January Contract Expires",
+     "published": "2026-12-29T20:54:00+00:00",
+     "summary": "Front-month U.S. natural gas futures recovered some of the previous day’s heavy losses as near-term heating demand picks up, while the outlook for January weather remains bearish."
+    },
+    {
+     "ref": "wsj_markets#12",
+     "title": "U.S. Stocks Slip as Treasury Yields Climb",
+     "published": "2026-12-29T19:21:00+00:00",
+     "summary": "U.S. stocks slipped as investors weighed higher borrowing costs against a strong session for artificial-intelligence stocks in Asia."
+    },
+    {
+     "ref": "wsj_markets#13",
+     "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
+     "published": "2026-12-29T16:50:00+00:00",
+     "summary": "A recent bump in Swatch Group’s sales seems due to a one-off collaboration with Audemars Piguet rather than a deeper recovery."
+    },
+    {
+     "ref": "wsj_markets#14",
+     "title": "Opinion | Should Credit-Card Interest Rates Be Capped?",
+     "published": "2026-12-29T16:07:00+00:00",
+     "summary": "Readers debate whether a government-imposed ceiling is the solution to consumer debt."
+    },
+    {
+     "ref": "wsj_markets#15",
+     "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
+     "published": "2026-12-29T11:50:00+00:00",
+     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
+    },
+    {
+     "ref": "wsj_markets#16",
+     "title": "How Trump Landed on a Warning Shot for Cuba",
+     "published": "2026-12-29T11:02:00+00:00",
+     "summary": "Plus, Wall Street’s capital bonanza is about to get more intense, and Ohio State places a risky bet on an “AI-first” education."
+    },
+    {
+     "ref": "wsj_markets#17",
      "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
      "published": "2026-12-29T10:30:00+00:00",
      "summary": "The markets absorbed trillions in stocks, corporate bonds and Treasurys thanks to the AI boom. Another deluge of new issuance will test their limits."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#18",
      "title": "The Misguided Government Rule Creating AI Blind Spots",
      "published": "2026-12-29T10:30:00+00:00",
      "summary": "Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess."
     },
     {
-     "ref": "wsj_markets#2",
-     "title": "Stock Market Today: Investors Shrug Off Cuba Strikes, but Other Worries Persist",
+     "ref": "wsj_markets#19",
+     "title": "Stock Market News, Dec. 29, 2026: Treasury Yields Rise, Stocks Slip",
      "published": "2026-12-29T09:59:19+00:00",
-     "summary": "High borrowing costs and uncertainty around the fate of the AI trade weigh on stocks"
+     "summary": "High borrowing costs and uncertainty around the fate of the AI trade weigh on investors"
     },
     {
-     "ref": "wsj_markets#3",
-     "title": "Dollar, Treasury Yields Could Rise if Fed Minutes Back Further Rate Hikes",
-     "published": "2026-12-29T09:25:00+00:00",
-     "summary": "The dollar could rise if Fed minutes to be released on Wednesday show broad support for further rate hikes, Kudo said, adding that thin year-end trading could amplify moves."
-    },
-    {
-     "ref": "wsj_markets#4",
-     "title": "Nasdaq Futures Follow Asia, Europe Higher",
-     "published": "2026-12-29T09:17:00+00:00",
-     "summary": "Nasdaq futures followed Asia and European markets higher, after closing the previous session lower following the U.S. strike on Cuba."
-    },
-    {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#20",
      "title": "European Stock Markets Open Higher on Energy Sector Boost",
      "published": "2026-12-29T08:38:00+00:00",
      "summary": "European stock markets opened in the green, led by the energy sector on higher oil prices."
     },
     {
-     "ref": "wsj_markets#6",
-     "title": "Comex Gold Futures Retain Bullish Bias on Daily Chart",
-     "published": "2026-12-29T06:42:00+00:00",
-     "summary": "Spot gold was higher and Comex gold futures retained their bullish bias, based on the daily chart, RHB Retail said."
-    },
-    {
-     "ref": "wsj_markets#7",
-     "title": "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
-     "published": "2026-12-29T06:40:00+00:00",
-     "summary": "Oil prices rose after Iran rejected direct talks with the U.S. to end the conflict."
-    },
-    {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#21",
      "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
      "published": "2026-12-29T05:30:00+00:00",
      "summary": "Equities rose Tuesday amid hopes that the U.S. attack on Cuba won’t escalate into a broader conflict."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#22",
      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
      "published": "2026-12-29T03:00:00+00:00",
      "summary": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies."
     },
     {
-     "ref": "wsj_markets#10",
-     "title": "Basic Materials Roundup: Market Talk",
-     "published": "2026-12-28T21:52:00+00:00",
-     "summary": "Gain insight on precious metals, palm oil and more in the latest Market Talks covering basic materials."
-    },
-    {
-     "ref": "wsj_markets#11",
-     "title": "U.S. Stocks Decline Slightly After Cuba Strike",
-     "published": "2026-12-28T21:39:00+00:00",
-     "summary": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict."
-    },
-    {
-     "ref": "wsj_markets#12",
-     "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
-     "published": "2026-12-28T21:14:00+00:00",
-     "summary": "Treasury yields were little changed as investors avoided riskier trades following a strike on a Cuban military facility."
-    },
-    {
-     "ref": "wsj_markets#13",
-     "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
-     "published": "2026-12-28T20:24:00+00:00",
-     "summary": "Oil futures settled lower as U.S. strikes overnight on a military facility in the Cuban capital are seen having little impact on the market beyond adding a source of geopolitical risk."
-    },
-    {
-     "ref": "wsj_markets#14",
-     "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
-     "published": "2026-12-28T20:22:00+00:00",
-     "summary": "U.S. natural gas futures posted their sharpest single-day drop since February as the market reacted to weekend weather forecasts showing even warmer weather going into January."
-    },
-    {
-     "ref": "wsj_markets#15",
-     "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-     "published": "2026-12-28T20:21:00+00:00",
-     "summary": "Oil prices settled lower Monday, giving up early gains that followed news of a U.S. strike on a Cuban military facility that the Trump administration said was aimed at neutralizing the island nation’s drone program."
-    },
-    {
-     "ref": "wsj_markets#16",
-     "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
-     "published": "2026-12-28T19:49:00+00:00",
-     "summary": "Stocks pared morning losses, shrugging off concerns that a military strike on Cuba would kick off broader turmoil."
-    },
-    {
-     "ref": "wsj_markets#17",
-     "title": "Dollar Strengthens After U.S. Attack on Cuba",
-     "published": "2026-12-28T19:00:00+00:00",
-     "summary": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana."
-    },
-    {
-     "ref": "wsj_markets#18",
-     "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
-     "published": "2026-12-28T18:31:00+00:00",
-     "summary": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress."
-    },
-    {
-     "ref": "wsj_markets#19",
-     "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "published": "2026-12-28T17:31:00+00:00",
-     "summary": "Coinbase’s chief security officer said a bug allowed hackers to siphon corporate cash from the cryptocurrency exchange."
-    },
-    {
-     "ref": "wsj_markets#20",
-     "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-     "published": "2026-12-28T17:23:00+00:00",
-     "summary": "The precious metal has usually fallen with the S&P 500 since September."
-    },
-    {
-     "ref": "wsj_markets#21",
-     "title": "Profiting From Wild Swings in Asian Markets",
-     "published": "2026-12-28T11:31:00+00:00",
-     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
-    },
-    {
-     "ref": "wsj_markets#22",
-     "title": "Trump’s Military Attack on Cuba",
-     "published": "2026-12-28T11:01:00+00:00",
-     "summary": "Plus, skyrocketing health costs hit jobs and pay, and Trump warns a Chinese attack on Taiwan could be ‘inevitable’ due to a chip export bill"
-    },
-    {
      "ref": "wsj_markets#23",
-     "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
-     "published": "2026-12-28T10:30:00+00:00",
-     "summary": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones."
+     "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+     "published": "2026-12-29T03:00:00+00:00",
+     "summary": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies."
     },
     {
      "ref": "wsj_markets#24",
-     "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
-     "published": "2026-12-28T10:30:00+00:00",
-     "summary": "Three big investment calls mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar."
+     "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+     "published": "2026-12-28T21:39:00+00:00",
+     "summary": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict."
     }
    ]
   }
@@ -525,41 +525,42 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4238.27,
+   "last": 4224.96,
    "prev_close": 4219.3301,
-   "change_pct": 0.45,
+   "change_pct": 0.13,
    "as_of": "2026-12-29"
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7418.9702,
-   "prev_close": 7430.9302,
-   "change_pct": -0.16,
-   "as_of": "2026-12-28"
+   "last": 7393.3999,
+   "prev_close": 7418.9702,
+   "change_pct": -0.34,
+   "as_of": "2026-12-29"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3189,
-   "prev_close": 3.2979,
-   "change_pct": 0.64,
-   "as_of": "2026-12-29"
+   "last": 3.3155,
+   "prev_close": 3.3168,
+   "change_pct": -0.04,
+   "as_of": "2026-12-30"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 88.87,
+   "last": 86.47,
    "prev_close": 90.15,
-   "change_pct": -1.42,
+   "change_pct": -4.08,
    "as_of": "2026-12-29"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48454.4102,
+   "last": 48091.1602,
    "prev_close": 48965.0312,
-   "change_pct": -1.04,
-   "as_of": "2026-12-29"
+   "change_pct": -1.78,
+   "as_of": "2026-12-30"
   }
  },
  "recent_weekly_concepts": [
+  "Network effects",
   "Concept of the day: the credit default swap spread as a risk premium",
   "Network effects: why the platform with the most users keeps winning",
   "Concept of the day: The Principal-Agent Problem",
@@ -588,8 +589,7 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   "Network effects: why some products get more valuable the more people use them",
   "Concept of the day: Margin of safety",
   "Network effects: why some products get more valuable as more people use them",
-  "Network effects: why some products get better the more people use them",
-  "Concept of the day: Operational risk"
+  "Network effects: why some products get better the more people use them"
  ]
 }
 </input>

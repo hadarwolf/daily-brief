@@ -24,102 +24,153 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2024,
-   "text": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
+   "year": 2013,
+   "text": "Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa.",
    "context": [
-    "Jeju Air Flight 2216 was a scheduled international passenger flight operated by Jeju Air from Suvarnabhumi Airport near Bangkok, Thailand, to Muan International Airport in Muan County, South Korea. On 29 December 2024, when the Boeing 737-800 operating the flight was approaching Muan, a bird strike occurred, with both of the engines ingesting birds, causing an apparent loss of thrust in the right engine. The pilots issued a mayday alert, performed a go-around, and on the second landing attempt, the landing gear did not deploy and the airplane belly-landed well beyond the normal touchdown zone. It overran the runway at high speed, collided with the approach lighting system, and crashed into a berm encasing a concrete structure that supported an antenna array for the instrument landing system (ILS). All 175 passengers and 4 of the 6 crew members aboard died in the crash. The surviving two cabin crew were seated in the rear of the plane, which detached from the fuselage, and were rescued with injuries."
+    "Paul Joseph Mukungubila Mutombo is a Congolese religious and political figure. He is the leader of the \"Church of the Lord Jesus Christ\", established in Kinshasa, Lubumbashi, Kolwezi, Kalemie, Brussels, Paris and Washington DC area. He declared himself \"prophet of the Lord\" for \"The Ministry of Restoration from Sub-Saharan Africa \"."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 1975,
-   "text": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+   "year": 2009,
+   "text": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days later.",
    "context": [
-    "On December 29, 1975, a bomb detonated near the Trans World Airlines (TWA) baggage reclaim terminal at LaGuardia Airport in New York City, United States, killing 11 people and seriously injuring 74 others. Investigators theorized that it might have been committed by anti-Yugoslavia Croatians or agents of the Yugoslavian government intending to discredit the opposition, but the crime remains unsolved. The attack occurred during a four-year period of heightened terrorism within the United States, and 1975 was especially volatile, with bombings in New York City and Washington, D.C. and two assassination attempts on President Gerald Ford."
+    "The Lanzhou–Zhengzhou–Changsha product oil pipeline is a pipeline carrying diesel and other oil products from the northwest to the central regions of China. The 2,070-kilometre (1,290 mi) pipeline starts in Lanzhou in Gansu, and runs through Zhengzhou in Henan to Changsha in Hunan. In Zhengzhou, it is linked with Jinzhou–Zhengzhou product pipeline running from Jinzhou in Liaoning to Zhengzhou."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1959,
-   "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+   "year": 2009,
+   "text": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
    "context": [
-    "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum electrodynamics (QED), with deep-ploughing consequences for the physics of elementary particles\".\nHe is also known for his work in the path integral formulation of quantum mechanics, the theory of the physics of the superfluidity of supercooled liquid helium, and the parton model. Feynman developed a pictorial representation scheme for the mathematical expressions describing the behavior of subatomic particles, which later became known as Feynman diagrams and remains widely used."
+    "On 30 December 2009, pro-government rallies, also known as the \"Dey 9 epic\", took place in various Iranian cities, including Tehran, Shiraz, Arak, Qom and Isfahan. The rallies were hold in response to the Ashura protests, where protesters on that day did acts including \"applauding, whistling, and engaging in other cheerful displays,\" which was viewed as violation of a \"red line\" and targeting Husayn ibn Ali and Ashura commemoration itself. The demonstrations and counter-demonstrations were connected to the disputed 2009 Iranian presidential election."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1940,
-   "text": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured).",
+   "year": 2006,
+   "text": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+    "The MV Senopati Nusantara was an Indonesian ferry that sank in a storm on December 30, 2006. The Japanese-made ship was a scheduled passenger liner from the port of Kumai in Central Kalimantan (Borneo) to Tanjung Emas port in Semarang, Central Java. About 40 km (25 mi) off Mandalika Island, the ship sank during a violent storm in the Java Sea. At least 400–500 people are thought to have drowned, with only 224 surviving."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1928,
-   "text": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
+   "year": 2006,
+   "text": "Basque nationalist group ETA detonated a van bomb at Madrid–Barajas Airport in Spain, ending a nine-month ceasefire.",
    "context": [
-    "The Northern Expedition was a military campaign launched by the National Revolutionary Army (NRA) of the Kuomintang (KMT) against the Beiyang government and other regional warlords in 1926. The purpose of the campaign was to reunify China, which had become fragmented in the aftermath of the 1911 Revolution. The expedition was led by Generalissimo Chiang Kai-shek, and was divided into two phases. The first phase ended in a 1927 political split between two factions of the KMT: the right-leaning Nanjing faction, led by Chiang, and the left-leaning faction in Wuhan, led by Wang Jingwei. The split was partially motivated by Chiang's Shanghai Massacre of Communists within the KMT, which marked the end of the First United Front. In an effort to mend this schism, Chiang Kai-shek stepped down as the commander of the NRA in August 1927, and went into exile in Japan."
+    "Basque nationalism is a form of nationalism that asserts that Basques, an ethnic group indigenous to the western Pyrenees, are a nation and promotes the political unity of the Basques, today split between Spain and France. Since its inception in the late 19th century, Basque nationalism has included movements supportive of Basque independence."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1915,
-   "text": "First World War: The French parliament passed a law granting the land occupied by British war graves as \"the free gift of the French people\".",
+   "year": 2006,
+   "text": "Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal.",
    "context": [
-    "World War I, or the First World War, also known as the Great War, was a global conflict between two coalitions: the Allies and the Central Powers. One of the deadliest conflicts in history, World War I caused 15 to 22 million deaths, including those resulting from war crimes and genocides. The war also contributed to the spread of the Spanish flu pandemic. The conflict saw important developments in weaponry, including machine guns, artillery, aircraft, chemical weapons and tanks."
+    "Saddam Hussein Abd al-Majid al-Tikriti was an Iraqi politician and revolutionary who served as the fifth president of Iraq from 1979 until his overthrow in 2003. He also served as prime minister of Iraq from 1979 to 1991 and later from 1994 to 2003. He was a leading member of the revolutionary Arab Socialist Ba'ath Party, and later, the Baghdad-based Ba'ath Party and its regional organization, the Iraqi Ba'ath Party. The Iraqi Ba'ath Party, which initially espoused a mix of Arab nationalism and Arab socialism, quickly diverged into a right-wing ideology known as Saddamism."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1913,
-   "text": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
+   "year": 2005,
+   "text": "Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
    "context": [
-    "Cecil Blount DeMille was an American movie producer, director and actor. Between 1914 and 1958, he created 70 features including silent and sound films. He is acknowledged as a founding father of American cinema and the most commercially successful producer-director in film history, with many films dominating the box office three or four at a time. His films were distinguished by their epic scale and by his cinematic showmanship. His silent films included social dramas, comedies, Westerns, farces, morality plays, and historical pageants."
+    "Tropical Storm Zeta was a very late-developing tropical storm that formed in the central Atlantic Ocean during the 2005 Atlantic hurricane season, forming one month after the season's official end. Becoming a tropical depression on December 30, and intensifying the following day into the season's 28th storm, Zeta continued into January 2006. It was one of only two Atlantic tropical cyclones to span two calendar years."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1890,
-   "text": "Sioux Wars: The United States Army killed 250 to 300 Lakota men, women and children at the Wounded Knee Massacre, beginning the Ghost Dance War.",
+   "year": 2000,
+   "text": "A series of bombings around Metro Manila in the Philippines, killed 22 people and injured around 100 others.",
    "context": [
-    "The Sioux Wars were a series of conflicts between the United States and various subgroups of the Sioux people which occurred in the later half of the 19th century. The earliest conflict came in 1854 when a fight broke out at Fort Laramie in Wyoming, when Sioux warriors killed 31 American soldiers in the Grattan Massacre, and the final came in 1890 during the Ghost Dance War."
+    "The Rizal Day bombings, also referred to as the December 30 bombings, were a series of Islamic bombings that occurred around Metro Manila in the Philippines on December 30, 2000. The explosions occurred within a span of a few hours, killing 22 people and injuring over 100 others."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1876,
-   "text": "A railway bridge collapsed over the Ashtabula River in Ohio, killing 92 people and injuring 64 others on a Lake Shore and Michigan Southern Railway train.",
+   "year": 1958,
+   "text": "The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-month conflict.",
    "context": [
-    "The Ashtabula River railroad disaster was caused by the collapse of a bridge over the Ashtabula River near the town of Ashtabula, Ohio, in the United States on Friday, December 29, 1876. The Pacific Express, a train of the Lake Shore and Michigan Southern Railway, was passing over the bridge as it collapsed, falling into the icy river. All but the lead locomotive plunged into the river. The train's oil lanterns and coal-fired heating stoves set the wooden cars alight. Firefighters declined to extinguish the flames, leaving individuals to try to pull survivors from the wreck. Many who survived the crash burned to death in the wreckage. The accident killed approximately 92 of the 160 people aboard. It was the worst rail accident in the U.S. in the 19th century and the worst rail accident in U.S. history until the Great Train Wreck of 1918. It remains the third-deadliest rail accident in U.S. history."
+    "The Guatemalan Air Force is the aerial warfare service branch of the Armed Forces of Guatemala. The FAG is a subordinate to the Guatemalan Military and its commanding officer reports to the Defence Minister."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1860,
-   "text": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
+   "year": 1954,
+   "text": "The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
    "context": [
-    "The French Navy is the maritime arm of the French Armed Forces and one of the four military service branches of France. It is among the largest and most powerful naval forces in the world recognised as being a blue-water navy. The French Navy is capable of operating globally and conducting expeditionary missions, maintaining a significant overseas presence. The French Navy is one of eight naval forces currently operating fixed-wing aircraft carriers, with its flagship Charles de Gaulle being the only nuclear-powered aircraft carrier outside the United States Navy, and one of two non-American vessels to use catapults to launch aircraft."
+    "The National Bureau of Investigation is a national law enforcement agency of the Finnish Police and the principal criminal investigation and criminal intelligence organization of Finland. The Bureau's main tasks are to counter and investigate organized crime, provide expert services, and develop methods for criminal investigation. NBI is also responsible for financial intelligence (FININT), such as preventing money laundering and terrorism financing. NBI headquarters has been situated in the city of Vantaa within the Capital Region since 1994 with field offices in Tampere, Turku, Mariehamn, Joensuu, Oulu and Rovaniemi. It is subordinate to the National Police Board under the jurisdiction of the Interior Ministry."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1845,
-   "text": "The Republic of Texas was annexed by the United States, becoming the 28th state to be admitted to the Union.",
+   "year": 1940,
+   "text": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
    "context": [
-    "The Republic of Texas, or simply Texas, was a short-lived sovereign country in North America from 1836 to 1846. Texas was bordered by Mexico to the west and southwest, the Gulf of Mexico to the southeast, the two U.S. states of Louisiana and Arkansas to the east and northeast, and U.S. unorganized territory encompassing parts of the current U.S. states of Oklahoma, Kansas, Colorado, and Wyoming to the north."
+    "The Arroyo Seco Parkway, also known as the Pasadena Freeway, is one of the oldest freeways in the United States. It connects Los Angeles with Pasadena alongside the Arroyo Seco seasonal river. Mostly opened in 1940, it represents the transitional phase between early parkways and later freeways. It conformed to modern standards when it was built, but is now regarded as a narrow, outdated roadway. A 1953 extension brought the south end to the Four Level Interchange in downtown Los Angeles and a connection with the rest of the freeway system."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1812,
-   "text": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil.",
+   "year": 1935,
+   "text": "Second Italo-Ethiopian War: In retaliation for the execution of an Italian prisoner of war, the Italian Air Force destroyed a field hospital of the Swedish Red Cross in Dolo.",
+   "context": [
+    "The Second Italo-Ethiopian War, also referred to as the Second Italo-Abyssinian War, was a war of aggression waged by Italy against Ethiopia, which lasted from October 1935 to May 1936. In Ethiopia it is often referred to simply as the Italian Invasion, and in Italy as the Ethiopian War. The war is regarded as the largest colonial campaign in history."
+   ]
+  },
+  {
+   "ref": "wikipedia#12",
+   "year": 1916,
+   "text": "Russian mystic and faith healer Grigori Rasputin (pictured) was assassinated in the Moika Palace in Saint Petersburg by a group of noblemen who opposed his influence over Tsar Nicholas II and the imperial family.",
+   "context": [
+    "Christian mysticism is the compendium of traditions of mysticism, mystical practices and mystical theology within Christianity which \"concerns the preparation [of the person] for, the consciousness of, and the effect of [...] a direct and transformative presence of God\" or divine love. Until the sixth century the practice of what is now called mysticism was referred to by the terms contemplatio and theoria, from Latin contemplatio and Greek θεωρία respectively, meaning \"looking at\", \"gazing at\", \"being aware of\" God or the divine. Christianity took up the use of both the Greek (theoria) and Latin terminology to describe various forms of prayer and the process of coming to know God."
+   ]
+  },
+  {
+   "ref": "wikipedia#13",
+   "year": 1903,
+   "text": "In one of the deadliest single-building fires in United States history, the Iroquois Theatre fire in Chicago killed more than 600 people.",
+   "context": [
+    "The Iroquois Theatre fire took place on December 30, 1903, at the Iroquois Theatre in Chicago, Illinois. The building fire, which occurred during a performance attended by 1,700 people, caused 602 deaths and 250 non-fatal injuries. It ranks as the worst theater fire in the United States, surpassing the carnage of the Brooklyn Theatre fire of 1876, which claimed at least 278 lives. For nearly a century, the Iroquois Theatre fire was the deadliest single-building disaster in American history. Only the destruction of the World Trade Center on September 11, 2001, has claimed more lives among United States disasters impacting a single building or complex."
+   ]
+  },
+  {
+   "ref": "wikipedia#14",
+   "year": 1902,
+   "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+   "context": [
+    "The Discovery Expedition of 1901–1904, known officially as the British National Antarctic Expedition, was the first official British exploration of the Antarctic regions since the voyage of James Clark Ross sixty years earlier (1839–1843). Organized on a large scale under a joint committee of the Royal Society and the Royal Geographical Society (RGS), the new expedition carried out scientific research and geographical exploration in what was then largely an untouched continent. It launched the Antarctic careers of many who would become leading figures in the Heroic Age of Antarctic Exploration, including Robert Falcon Scott who led the expedition, Ernest Shackleton, Edward Wilson, Frank Wild, Tom Crean and William Lashly."
+   ]
+  },
+  {
+   "ref": "wikipedia#15",
+   "year": 1813,
+   "text": "War of 1812: British forces captured Buffalo, New York, and burned down nearly all its buildings.",
    "context": [
     "The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars. The United States declared war on Britain on 18 June 1812. Although peace terms were agreed upon in the December 1814 Treaty of Ghent, the war did not officially end until the peace treaty was ratified by the United States Senate on 17 February 1815."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1702,
+   "text": "Queen Anne's War: British colonial forces abandoned a siege against St. Augustine in Spanish Florida and retreated to Charles Town in Carolina.",
+   "context": [
+    "Queen Anne's War (1702–1713) was the second in a series of French and Indian Wars fought in North America involving the colonial empires of Great Britain, France, and Spain. In the United States, it is regarded as a standalone conflict. Elsewhere it is viewed as the American theater of the War of the Spanish Succession. It is also known as the Third Indian War. In France it was known as the Second Intercolonial War."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 999,
+   "text": "In Ireland, the combined forces of Munster and Meath crushed a rebellion by Leinster and Dublin.",
+   "context": [
+    "Year 999 (CMXCIX) was a common year starting on Sunday of the Julian calendar."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Bootstrapping (מימון עצמי)",
+  "Build vs. buy (לבנות או לקנות)",
+  "Burn the boats (לשרוף את הסירות)",
   "Working capital (הון חוזר)",
   "In the red / in the black (בגירעון / ברווח)",
   "Cutting corners (לקצץ בפינות)",
@@ -206,10 +257,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Kicking the can down the road (לדחוף את הבעיה קדימה)",
   "Total addressable market (שוק פוטנציאלי כולל)",
   "Boil the ocean (לבשל את האוקיינוס)",
-  "Kill the golden goose (להרוג את אווזת הזהב)",
-  "Deferred revenue (הכנסה נדחית)",
-  "Sweetheart deal (עסקת פינוק)",
-  "Smoke and mirrors (עשן ומראות)"
+  "Kill the golden goose (להרוג את אווזת הזהב)"
  ]
 }
 </input>
