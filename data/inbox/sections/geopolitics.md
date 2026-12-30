@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Vladimir Putin - AP News",
-     "published": "2026-12-30T09:21:37+00:00",
-     "summary": "Vladimir Putin AP News"
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2026-12-30T09:45:39+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "Military and defense - AP News",
+     "published": "2026-12-30T09:45:39+00:00",
+     "summary": "Military and defense AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2026-12-30T09:39:35+00:00",
+     "summary": "Gadi Eisenkot AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "War and unrest - AP News",
+     "published": "2026-12-30T09:37:40+00:00",
+     "summary": "War and unrest AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "College sports - AP News",
+     "published": "2026-12-30T09:37:40+00:00",
+     "summary": "College sports AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Nature - AP News",
+     "published": "2026-12-30T09:37:40+00:00",
+     "summary": "Nature AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "California - AP News",
+     "published": "2026-12-30T09:37:40+00:00",
+     "summary": "California AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "China - AP News",
+     "published": "2026-12-30T09:37:40+00:00",
+     "summary": "China AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "Nigeria - AP News",
+     "published": "2026-12-30T09:33:41+00:00",
+     "summary": "Nigeria AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Latest news - AP News",
+     "published": "2026-12-30T09:31:42+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2026-12-30T09:31:41+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Women’s college basketball - AP News",
+     "published": "2026-12-30T09:29:35+00:00",
+     "summary": "Women’s college basketball AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "Soccer - AP News",
+     "published": "2026-12-30T09:29:34+00:00",
+     "summary": "Soccer AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "Domestic News - AP News",
+     "published": "2026-12-30T09:29:34+00:00",
+     "summary": "Domestic News AP News"
+    },
+    {
+     "ref": "ap_world#14",
+     "title": "World shares are mixed after a pullback in major tech stocks drags Wall St lower - AP News",
+     "published": "2026-12-30T09:22:00+00:00",
+     "summary": "World shares are mixed after a pullback in major tech stocks drags Wall St lower AP News"
+    },
+    {
+     "ref": "ap_world#15",
      "title": "Animals - AP News",
      "published": "2026-12-30T09:21:36+00:00",
      "summary": "Animals AP News"
     },
     {
-     "ref": "ap_world#2",
+     "ref": "ap_world#16",
      "title": "Central America - AP News",
      "published": "2026-12-30T09:21:36+00:00",
      "summary": "Central America AP News"
     },
     {
-     "ref": "ap_world#3",
+     "ref": "ap_world#17",
      "title": "Africa News Reports | Latest News in Africa - AP News",
      "published": "2026-12-30T09:16:28+00:00",
      "summary": "Africa News Reports | Latest News in Africa AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#18",
+     "title": "Cricket - AP News",
+     "published": "2026-12-30T09:16:27+00:00",
+     "summary": "Cricket AP News"
+    },
+    {
+     "ref": "ap_world#19",
      "title": "Women’s sports - AP News",
      "published": "2026-12-30T09:16:26+00:00",
      "summary": "Women’s sports AP News"
     },
     {
-     "ref": "ap_world#5",
-     "title": "Nigeria - AP News",
-     "published": "2026-12-30T08:56:15+00:00",
-     "summary": "Nigeria AP News"
+     "ref": "ap_world#20",
+     "title": "New York - AP News",
+     "published": "2026-12-30T08:56:18+00:00",
+     "summary": "New York AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "Latin American News | Latest Latin American News - AP News",
-     "published": "2026-12-30T08:46:41+00:00",
-     "summary": "Latin American News | Latest Latin American News AP News"
+     "ref": "ap_world#21",
+     "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets - AP News",
+     "published": "2026-12-30T08:24:00+00:00",
+     "summary": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets AP News"
     },
     {
-     "ref": "ap_world#7",
-     "title": "College sports - AP News",
-     "published": "2026-12-30T08:38:57+00:00",
-     "summary": "College sports AP News"
-    },
-    {
-     "ref": "ap_world#8",
-     "title": "California - AP News",
-     "published": "2026-12-30T08:38:57+00:00",
-     "summary": "California AP News"
-    },
-    {
-     "ref": "ap_world#9",
-     "title": "College football | Latest News & Updates - AP News",
-     "published": "2026-12-30T08:32:36+00:00",
-     "summary": "College football | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#10",
+     "ref": "ap_world#22",
      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
      "published": "2026-12-30T07:59:00+00:00",
      "summary": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says AP News"
     },
     {
-     "ref": "ap_world#11",
-     "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower - AP News",
-     "published": "2026-12-30T07:54:00+00:00",
-     "summary": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower AP News"
-    },
-    {
-     "ref": "ap_world#12",
+     "ref": "ap_world#23",
      "title": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day - AP News",
      "published": "2026-12-30T07:38:00+00:00",
      "summary": "Social media ban for children under 15 goes into effect in Greece on New Year’s Day AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "Latest news - AP News",
-     "published": "2026-12-30T07:22:18+00:00",
-     "summary": "Latest news AP News"
-    },
-    {
-     "ref": "ap_world#14",
+     "ref": "ap_world#24",
      "title": "Massive storm lands in California as state braces for flooding and blizzard conditions - AP News",
      "published": "2026-12-30T06:59:00+00:00",
      "summary": "Massive storm lands in California as state braces for flooding and blizzard conditions AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country - AP News",
-     "published": "2026-12-30T06:34:00+00:00",
-     "summary": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country AP News"
-    },
-    {
-     "ref": "ap_world#16",
-     "title": "LeBron James celebrates his final night as a 41-year-old with a triple-double - AP News",
-     "published": "2026-12-30T06:28:00+00:00",
-     "summary": "LeBron James celebrates his final night as a 41-year-old with a triple-double AP News"
-    },
-    {
-     "ref": "ap_world#17",
-     "title": "Easton Cowan scores twice as Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut as coach - AP News",
-     "published": "2026-12-30T06:03:00+00:00",
-     "summary": "Easton Cowan scores twice as Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut as coach AP News"
-    },
-    {
-     "ref": "ap_world#18",
-     "title": "Daimian Lillard scores 24 points in return as Trail Blazers beat Nets 132-118 - AP News",
-     "published": "2026-12-30T06:02:00+00:00",
-     "summary": "Daimian Lillard scores 24 points in return as Trail Blazers beat Nets 132-118 AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "New Year’s fireworks can spook many pets. Some European airports and hotels offer a helping paw - AP News",
-     "published": "2026-12-30T05:39:00+00:00",
-     "summary": "New Year’s fireworks can spook many pets. Some European airports and hotels offer a helping paw AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "LeBron James turns 42. He still flashes brilliance for a 76ers team searching decades for a title - AP News",
-     "published": "2026-12-30T05:22:00+00:00",
-     "summary": "LeBron James turns 42. He still flashes brilliance for a 76ers team searching decades for a title AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory - AP News",
-     "published": "2026-12-30T05:10:00+00:00",
-     "summary": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force - AP News",
-     "published": "2026-12-30T05:10:00+00:00",
-     "summary": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Mammoth score 4 goals in 3rd to beat Devils in first last-period comeback of season - AP News",
-     "published": "2026-12-30T05:06:00+00:00",
-     "summary": "Mammoth score 4 goals in 3rd to beat Devils in first last-period comeback of season AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba - AP News",
-     "published": "2026-12-30T05:01:00+00:00",
-     "summary": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba AP News"
     }
    ]
   },
@@ -384,153 +384,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
+     "published": "2026-12-30T09:30:53+00:00",
+     "summary": "Pakistan central bank says financial firms may suspend online services due to cyber risks Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "China names Hong Lei as vice foreign minister - Reuters",
+     "published": "2026-12-30T09:23:44+00:00",
+     "summary": "China names Hong Lei as vice foreign minister Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed - Reuters",
+     "published": "2026-12-30T09:18:10+00:00",
+     "summary": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
      "published": "2026-12-30T09:05:55+00:00",
      "summary": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies Reuters"
     },
     {
-     "ref": "reuters_world#1",
-     "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed - Reuters",
-     "published": "2026-12-30T09:04:59+00:00",
-     "summary": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed Reuters"
-    },
-    {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
      "published": "2026-12-30T09:04:06+00:00",
      "summary": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
+     "title": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts - Reuters",
+     "published": "2026-12-30T09:03:39+00:00",
+     "summary": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts Reuters"
+    },
+    {
+     "ref": "reuters_world#6",
      "title": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges - Reuters",
      "published": "2026-12-30T09:01:28+00:00",
      "summary": "UAE orders trial of flydubai co-pilot on hijacking, attempted murder charges Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#7",
+     "title": "Gulf bourses gain as investors shrug off shipping risks in the region - Reuters",
+     "published": "2026-12-30T08:54:43+00:00",
+     "summary": "Gulf bourses gain as investors shrug off shipping risks in the region Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
      "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
      "published": "2026-12-30T08:35:43+00:00",
      "summary": "Turkey says its Russian S-400 defence systems have left the country Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#9",
      "title": "Indonesia says it does not re-export Nvidia chips - Reuters",
      "published": "2026-12-30T08:34:28+00:00",
      "summary": "Indonesia says it does not re-export Nvidia chips Reuters"
     },
     {
-     "ref": "reuters_world#6",
+     "ref": "reuters_world#10",
      "title": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion - Reuters",
      "published": "2026-12-30T08:30:35+00:00",
      "summary": "South Korea's SK Hynix to buy DUV scanners from ASML for $6.9 billion Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#11",
      "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India - Reuters",
      "published": "2026-12-30T08:30:17+00:00",
      "summary": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#12",
      "title": "Indian stocks set for muted start to New Year as earnings take focus - Reuters",
      "published": "2026-12-30T08:29:46+00:00",
      "summary": "Indian stocks set for muted start to New Year as earnings take focus Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#13",
      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
      "published": "2026-12-30T08:23:33+00:00",
      "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#14",
      "title": "UK house prices post first annual decline since 2024, Nationwide reports - Reuters",
      "published": "2026-12-30T08:22:47+00:00",
      "summary": "UK house prices post first annual decline since 2024, Nationwide reports Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#15",
      "title": "Samsung SDI to take full control of US battery venture with Stellantis - Reuters",
      "published": "2026-12-30T08:12:58+00:00",
      "summary": "Samsung SDI to take full control of US battery venture with Stellantis Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#16",
      "title": "South African rand steady as month-end data trickles in - Reuters",
      "published": "2026-12-30T08:00:58+00:00",
      "summary": "South African rand steady as month-end data trickles in Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#17",
      "title": "UK industrial supplier RS Group expects profit, sales hit after cyber security incident - Reuters",
      "published": "2026-12-30T07:56:24+00:00",
      "summary": "UK industrial supplier RS Group expects profit, sales hit after cyber security incident Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#18",
      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say - Reuters",
      "published": "2026-12-30T07:53:18+00:00",
      "summary": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#19",
      "title": "German police suspect blast that killed eight was deliberate - Reuters",
      "published": "2026-12-30T07:34:04+00:00",
      "summary": "German police suspect blast that killed eight was deliberate Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#20",
      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
      "published": "2026-12-30T07:02:14+00:00",
      "summary": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#21",
      "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule - Reuters",
      "published": "2026-12-30T07:02:05+00:00",
      "summary": "Argentina raises 'golden passport' price to $500,000, adds residency rule Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#22",
      "title": "Asian shares rise, dollar steady ahead of Fed minutes - Reuters",
      "published": "2026-12-30T06:49:03+00:00",
      "summary": "Asian shares rise, dollar steady ahead of Fed minutes Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#23",
      "title": "Rupee treads water, forward premiums extend slide - Reuters",
      "published": "2026-12-30T06:22:56+00:00",
      "summary": "Rupee treads water, forward premiums extend slide Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#24",
      "title": "Gold ticks up from more than one-month low ahead of Fed minutes - Reuters",
      "published": "2026-12-30T06:11:32+00:00",
      "summary": "Gold ticks up from more than one-month low ahead of Fed minutes Reuters"
-    },
-    {
-     "ref": "reuters_world#21",
-     "title": "The war in Ukraine goes underground - Reuters",
-     "published": "2026-12-30T06:05:10+00:00",
-     "summary": "The war in Ukraine goes underground Reuters"
-    },
-    {
-     "ref": "reuters_world#22",
-     "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade - Reuters",
-     "published": "2026-12-30T05:39:11+00:00",
-     "summary": "Dollar near 22-month high before Fed minutes; yen firms in thin trade Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump - Reuters",
-     "published": "2026-12-30T05:25:21+00:00",
-     "summary": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
-     "published": "2026-12-30T05:24:53+00:00",
-     "summary": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery Reuters"
     }
    ]
   }
