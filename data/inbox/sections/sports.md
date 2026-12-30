@@ -45,34 +45,50 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-29T19:30:00Z",
-     "home": "Hull City",
-     "away": "Leeds United",
-     "status": "FINISHED",
-     "score": "0-5"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-29T19:30:00Z",
      "home": "Tottenham",
      "away": "Brighton Hove",
      "status": "FINISHED",
      "score": "1-1"
     },
     {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Derby County",
-     "away": "Sheffield Utd",
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-29T19:30:00Z",
+     "home": "Hull City",
+     "away": "Leeds United",
      "status": "FINISHED",
-     "score": "2-2"
+     "score": "0-5"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Millwall",
-     "away": "Portsmouth",
+     "home": "West Brom",
+     "away": "Preston NE",
      "status": "FINISHED",
-     "score": "4-2"
+     "score": "0-6"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Bristol City",
+     "away": "Stoke",
+     "status": "FINISHED",
+     "score": "0-3"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Burnley",
+     "away": "Lincoln City",
+     "status": "FINISHED",
+     "score": "1-0"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2026-12-29T19:45:00Z",
+     "home": "Swansea",
+     "away": "QPR",
+     "status": "FINISHED",
+     "score": "2-2"
     },
     {
      "competition": "Championship",
@@ -101,34 +117,18 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Burnley",
-     "away": "Lincoln City",
-     "status": "FINISHED",
-     "score": "1-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Swansea",
-     "away": "QPR",
+     "home": "Derby County",
+     "away": "Sheffield Utd",
      "status": "FINISHED",
      "score": "2-2"
     },
     {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "West Brom",
-     "away": "Preston NE",
+     "home": "Millwall",
+     "away": "Portsmouth",
      "status": "FINISHED",
-     "score": "0-6"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2026-12-29T19:45:00Z",
-     "home": "Bristol City",
-     "away": "Stoke",
-     "status": "FINISHED",
-     "score": "0-3"
+     "score": "4-2"
     },
     {
      "competition": "Championship",
@@ -139,20 +139,20 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "score": "3-4"
     },
     {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-29T20:15:00Z",
-     "home": "Everton",
-     "away": "Man City",
-     "status": "FINISHED",
-     "score": "0-0"
-    },
-    {
      "competition": "Championship",
      "kickoff_utc": "2026-12-29T20:15:00Z",
      "home": "Southampton",
      "away": "West Ham",
      "status": "FINISHED",
      "score": "0-3"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-29T20:15:00Z",
+     "home": "Everton",
+     "away": "Man City",
+     "status": "FINISHED",
+     "score": "0-0"
     },
     {
      "competition": "Primeira Liga",
@@ -164,22 +164,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     }
    ],
    "today": [
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "home": "Fulham",
-     "away": "Arsenal",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
-     "home": "Coventry City",
-     "away": "Brentford",
-     "status": "TIMED",
-     "score": null
-    },
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-30T19:30:00Z",
@@ -206,6 +190,30 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "competition": "Premier League",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "home": "Coventry City",
+     "away": "Brentford",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Primeira Liga",
+     "kickoff_utc": "2026-12-30T20:15:00Z",
+     "home": "Estoril Praia",
+     "away": "Alverca",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
      "kickoff_utc": "2026-12-30T20:15:00Z",
      "home": "Ipswich Town",
      "away": "Chelsea",
@@ -217,14 +225,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2026-12-30T20:15:00Z",
      "home": "Aston Villa",
      "away": "Liverpool",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Primeira Liga",
-     "kickoff_utc": "2026-12-30T20:15:00Z",
-     "home": "Estoril Praia",
-     "away": "Alverca",
      "status": "TIMED",
      "score": null
     }
@@ -992,153 +992,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_israeli_nba#0",
+     "title": "Highlights From Deni Avdija 34-Point Game - NBA.com",
+     "published": "2026-12-30T08:17:14+00:00",
+     "summary": "Highlights From Deni Avdija 34-Point Game NBA.com"
+    },
+    {
+     "ref": "gnews_israeli_nba#1",
      "title": "Deni Avdija drops 34 points Tuesday - FantasyPros",
      "published": "2026-12-30T08:12:34+00:00",
      "summary": "Deni Avdija drops 34 points Tuesday FantasyPros"
     },
     {
-     "ref": "gnews_israeli_nba#1",
+     "ref": "gnews_israeli_nba#2",
      "title": "Why Damian Lillard Return 'Ignited' Deni Avdija For 34 Points In Portland Trail Blazers Win - NDTV Sports",
      "published": "2026-12-30T07:25:38+00:00",
      "summary": "Why Damian Lillard Return 'Ignited' Deni Avdija For 34 Points In Portland Trail Blazers Win NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#2",
+     "ref": "gnews_israeli_nba#3",
      "title": "Deni Avdija Scores 34 Points In Win Over Nets - FanDuel",
      "published": "2026-12-30T06:30:54+00:00",
      "summary": "Deni Avdija Scores 34 Points In Win Over Nets FanDuel"
     },
     {
-     "ref": "gnews_israeli_nba#3",
+     "ref": "gnews_israeli_nba#4",
      "title": "Deni Avdija's season-high 34 points boost Trail Blazers past Nets - Reuters",
      "published": "2026-12-30T06:18:31+00:00",
      "summary": "Deni Avdija's season-high 34 points boost Trail Blazers past Nets Reuters"
     },
     {
-     "ref": "gnews_israeli_nba#4",
+     "ref": "gnews_israeli_nba#5",
      "title": "Deni Avdija | SF | POR | Fantasy Projections, Stats & News - Fantasy Alarm",
      "published": "2026-12-30T06:12:29+00:00",
      "summary": "Deni Avdija | SF | POR | Fantasy Projections, Stats & News Fantasy Alarm"
     },
     {
-     "ref": "gnews_israeli_nba#5",
+     "ref": "gnews_israeli_nba#6",
      "title": "Damian Lillard's return is already making Deni Avdija look like an All-Star again - Rip City Project",
      "published": "2026-12-30T06:10:37+00:00",
      "summary": "Damian Lillard's return is already making Deni Avdija look like an All-Star again Rip City Project"
     },
     {
-     "ref": "gnews_israeli_nba#6",
+     "ref": "gnews_israeli_nba#7",
      "title": "Deni Avdija Highlights (34 PTS, 9 REB) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026 - NBA.com",
      "published": "2026-12-30T06:10:08+00:00",
      "summary": "Deni Avdija Highlights (34 PTS, 9 REB) | Trail Blazers 132, Brooklyn Nets 118 | Dec. 29, 2026 NBA.com"
     },
     {
-     "ref": "gnews_israeli_nba#7",
+     "ref": "gnews_israeli_nba#8",
      "title": "What Is Deni Avdija's Net Worth In 2026? Salary And Contract Breakdown - NDTV Sports",
      "published": "2026-12-30T06:05:27+00:00",
      "summary": "What Is Deni Avdija's Net Worth In 2026? Salary And Contract Breakdown NDTV Sports"
     },
     {
-     "ref": "gnews_israeli_nba#8",
+     "ref": "gnews_israeli_nba#9",
      "title": "Deni Avdija drops 34 points in win over Nets - NBC Sports",
      "published": "2026-12-30T06:02:02+00:00",
      "summary": "Deni Avdija drops 34 points in win over Nets NBC Sports"
     },
     {
-     "ref": "gnews_israeli_nba#9",
+     "ref": "gnews_israeli_nba#10",
      "title": "Trail Blazers' Deni Avdija: Matches season high with 34 points - CBS Sports",
      "published": "2026-12-30T05:45:00+00:00",
      "summary": "Trail Blazers' Deni Avdija: Matches season high with 34 points CBS Sports"
     },
     {
-     "ref": "gnews_israeli_nba#10",
+     "ref": "gnews_israeli_nba#11",
      "title": "Deni Avdija finishes through contact, 12/29/2026 - Yahoo Sports",
      "published": "2026-12-30T05:32:46+00:00",
      "summary": "Deni Avdija finishes through contact, 12/29/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#11",
+     "ref": "gnews_israeli_nba#12",
      "title": "Deni Avdija with 34 points vs. Brooklyn Nets, 12/29/2026 - Yahoo Sports",
      "published": "2026-12-30T05:31:19+00:00",
      "summary": "Deni Avdija with 34 points vs. Brooklyn Nets, 12/29/2026 Yahoo Sports"
     },
     {
-     "ref": "gnews_israeli_nba#12",
+     "ref": "gnews_israeli_nba#13",
      "title": "Deni Avdija shines in Israeli NBA showdown as All-Star hopes grow - Ynetnews",
      "published": "2026-12-30T05:29:53+00:00",
      "summary": "Deni Avdija shines in Israeli NBA showdown as All-Star hopes grow Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#13",
+     "ref": "gnews_israeli_nba#14",
      "title": "Ben Saraf, Drake Powell offer glimpse into possibilities - NetsDaily",
      "published": "2026-12-30T04:54:00+00:00",
      "summary": "Ben Saraf, Drake Powell offer glimpse into possibilities NetsDaily"
     },
     {
-     "ref": "gnews_israeli_nba#14",
+     "ref": "gnews_israeli_nba#15",
      "title": "Nets 118-100 Knicks (Dec 29, 2026) Play-by-Play - ESPN",
      "published": "2026-12-30T02:19:05+00:00",
      "summary": "Nets 118-100 Knicks (Dec 29, 2026) Play-by-Play ESPN"
     },
     {
-     "ref": "gnews_israeli_nba#15",
+     "ref": "gnews_israeli_nba#16",
      "title": "NBA veteran’s sister accuses Israeli NBA star Deni Avdija of killing children - World Israel News",
      "published": "2026-12-30T01:24:25+00:00",
      "summary": "NBA veteran’s sister accuses Israeli NBA star Deni Avdija of killing children World Israel News"
     },
     {
-     "ref": "gnews_israeli_nba#16",
+     "ref": "gnews_israeli_nba#17",
      "title": "\"I Don’t Work for the NBA\": Anna Horford Doubles Down After Jewish Advocacy CEO Demands League Action Over Her Deni Avdija Remark - Sportskeeda",
      "published": "2026-12-29T18:34:00+00:00",
      "summary": "\"I Don’t Work for the NBA\": Anna Horford Doubles Down After Jewish Advocacy CEO Demands League Action Over Her Deni Avdija Remark Sportskeeda"
     },
     {
-     "ref": "gnews_israeli_nba#17",
+     "ref": "gnews_israeli_nba#18",
      "title": "Jewish Advocacy Leader Urges Warriors to Intervene After Al Horford’s Sister Makes Hurtful Deni Avdija Comments - EssentiallySports",
      "published": "2026-12-29T17:11:00+00:00",
      "summary": "Jewish Advocacy Leader Urges Warriors to Intervene After Al Horford’s Sister Makes Hurtful Deni Avdija Comments EssentiallySports"
     },
     {
-     "ref": "gnews_israeli_nba#18",
+     "ref": "gnews_israeli_nba#19",
      "title": "NBA, Golden State Warriors Urged to Denounce ‘Blood Libel’ Targeting Israeli All-Star Deni Avdija - Algemeiner.com",
      "published": "2026-12-29T17:01:00+00:00",
      "summary": "NBA, Golden State Warriors Urged to Denounce ‘Blood Libel’ Targeting Israeli All-Star Deni Avdija Algemeiner.com"
     },
     {
-     "ref": "gnews_israeli_nba#19",
+     "ref": "gnews_israeli_nba#20",
      "title": "NBA player’s sister sparks outrage with fresh antisemitic jab at Deni Avdija - The Times of Israel",
      "published": "2026-12-29T16:44:00+00:00",
      "summary": "NBA player’s sister sparks outrage with fresh antisemitic jab at Deni Avdija The Times of Israel"
     },
     {
-     "ref": "gnews_israeli_nba#20",
+     "ref": "gnews_israeli_nba#21",
      "title": "Warriors Star’s Sister Calls Out Israel’s Deni Avdija in Stunning Outburst - Heavy.com",
      "published": "2026-12-29T15:56:44+00:00",
      "summary": "Warriors Star’s Sister Calls Out Israel’s Deni Avdija in Stunning Outburst Heavy.com"
     },
     {
-     "ref": "gnews_israeli_nba#21",
+     "ref": "gnews_israeli_nba#22",
      "title": "Deni Avdija's Free-Throw Struggles Are Becoming a Concerning Problem for the Trail Blazers - roundtable.io",
      "published": "2026-12-29T13:00:43+00:00",
      "summary": "Deni Avdija's Free-Throw Struggles Are Becoming a Concerning Problem for the Trail Blazers roundtable.io"
     },
     {
-     "ref": "gnews_israeli_nba#22",
+     "ref": "gnews_israeli_nba#23",
      "title": "'This is a blood libel': NBA urged to condemn Anna Horford's attack on Deni Avdija - Ynetnews",
      "published": "2026-12-29T11:28:49+00:00",
      "summary": "'This is a blood libel': NBA urged to condemn Anna Horford's attack on Deni Avdija Ynetnews"
     },
     {
-     "ref": "gnews_israeli_nba#23",
+     "ref": "gnews_israeli_nba#24",
      "title": "NBA Star Deni Avdija: Guilty of Being Israeli - HonestReporting",
      "published": "2026-12-29T10:04:34+00:00",
      "summary": "NBA Star Deni Avdija: Guilty of Being Israeli HonestReporting"
-    },
-    {
-     "ref": "gnews_israeli_nba#24",
-     "title": "Brooklyn Nets @ Portland Trail Blazers Odds - FanDuel Sportsbook",
-     "published": "2026-12-29T07:39:31+00:00",
-     "summary": "Brooklyn Nets @ Portland Trail Blazers Odds FanDuel Sportsbook"
     }
    ]
   }

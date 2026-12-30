@@ -214,31 +214,31 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
      "published": "2026-12-30T04:39:27+00:00",
-     "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 388 # Comments: 172"
+     "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 405 # Comments: 180"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "ChatGPT is not your friend",
      "published": "2026-12-30T01:09:28+00:00",
-     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 207 # Comments: 222"
+     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 209 # Comments: 224"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Happy 17th Birthday to Krebsonsecurity.com",
      "published": "2026-12-29T23:33:38+00:00",
-     "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 261 # Comments: 24"
+     "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 263 # Comments: 24"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "Why is everyone making the same game?",
      "published": "2026-12-29T22:09:08+00:00",
-     "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 542 # Comments: 367"
+     "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 550 # Comments: 373"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "String operations are evil",
      "published": "2026-12-29T21:29:12+00:00",
-     "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 168 # Comments: 84"
+     "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 170 # Comments: 86"
     },
     {
      "ref": "hn_frontpage#5",
@@ -250,37 +250,37 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#6",
      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
      "published": "2026-12-29T20:17:47+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 237 # Comments: 38"
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 241 # Comments: 39"
     },
     {
      "ref": "hn_frontpage#7",
      "title": "A 26-year-old glibc bug that gives you root without a password",
      "published": "2026-12-29T20:01:30+00:00",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1096 # Comments: 464"
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1102 # Comments: 467"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "We have forgotten that privacy is a means, not a goal [video]",
      "published": "2026-12-29T19:14:09+00:00",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 211 # Comments: 108"
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 213 # Comments: 109"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
      "published": "2026-12-29T19:11:52+00:00",
-     "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 189 # Comments: 67"
+     "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 193 # Comments: 68"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
      "published": "2026-12-29T17:06:32+00:00",
-     "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 294 # Comments: 42"
+     "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 296 # Comments: 44"
     },
     {
      "ref": "hn_frontpage#11",
      "title": "Europe's Electricity, Live",
      "published": "2026-12-29T16:56:17+00:00",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 713 # Comments: 309"
+     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 718 # Comments: 313"
     },
     {
      "ref": "hn_frontpage#12",
@@ -298,7 +298,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#14",
      "title": "The next wave of software innovation will come from removing layers",
      "published": "2026-12-29T15:33:56+00:00",
-     "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 261 # Comments: 147"
+     "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 266 # Comments: 151"
     },
     {
      "ref": "hn_frontpage#15",
@@ -310,7 +310,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#16",
      "title": "Unauthorized exfiltration from a testing environment",
      "published": "2026-12-29T14:16:35+00:00",
-     "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1656 # Comments: 831"
+     "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1657 # Comments: 832"
+    },
+    {
+     "ref": "hn_frontpage#17",
+     "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+     "published": "2026-12-28T16:44:20+00:00",
+     "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for "
     }
    ]
   },

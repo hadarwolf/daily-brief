@@ -365,45 +365,45 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Bitcoin, Gold Face Liquidity Pinch After Strikes on Cuba",
+     "published": "2026-12-30T09:10:00+00:00",
+     "summary": "Gold traded below $3,600 following U.S. military strikes on Cuba and faces a liquidity squeeze, Moon Pursuit Capital said."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "European Stock Indexes Rise at Open",
      "published": "2026-12-30T08:37:00+00:00",
      "summary": "Europe’s stock indexes opened higher. Lower oil prices supported energy-intensive stocks as the continent-wide Stoxx 600 rose 0.3%."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
      "published": "2026-12-30T06:09:00+00:00",
      "summary": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Oil Markets Shift Focus to Supply Disruptions",
      "published": "2026-12-30T03:56:00+00:00",
      "summary": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "Dollar’s Gains Vs Yen Has Been Capped This Year",
      "published": "2026-12-30T03:15:00+00:00",
      "summary": "The U.S.-Japan joint yen-buying intervention in the summer has capped the dollar’s gains against the yen through the end of this year, SMBC Nikko Securities said."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
      "published": "2026-12-30T03:00:00+00:00",
      "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
      "published": "2026-12-30T02:00:00+00:00",
      "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele."
-    },
-    {
-     "ref": "wsj_markets#6",
-     "title": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba",
-     "published": "2026-12-30T01:11:00+00:00",
-     "summary": "Gold was steady. The yellow metal appears to be unable to attract significant safe-haven flows despite news that the U.S. carried out a strike on a Cuban naval facility, said XM."
     },
     {
      "ref": "wsj_markets#7",
@@ -519,9 +519,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4232.1099,
+   "last": 4236.6602,
    "prev_close": 4224.96,
-   "change_pct": 0.17,
+   "change_pct": 0.28,
    "as_of": "2026-12-30"
   },
   "SP500": {
@@ -533,23 +533,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3266,
+   "last": 3.3243,
    "prev_close": 3.3168,
-   "change_pct": 0.29,
+   "change_pct": 0.23,
    "as_of": "2026-12-30"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 86.32,
+   "last": 86.06,
    "prev_close": 89.37,
-   "change_pct": -3.41,
+   "change_pct": -3.7,
    "as_of": "2026-12-30"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48772.6719,
+   "last": 48604.2109,
    "prev_close": 48033.0781,
-   "change_pct": 1.54,
+   "change_pct": 1.19,
    "as_of": "2026-12-30"
   }
  },
