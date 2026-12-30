@@ -1,0 +1,182 @@
+{
+  "section": "geopolitics",
+  "date": "2026-12-30",
+  "title_en": "Geopolitics",
+  "title_he": "גיאופוליטיקה",
+  "default_lang": "en",
+  "generated_at": "2026-12-30T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "us-strikes-cuba-naval-facility",
+      "kind": "analysis",
+      "en": {
+        "headline": "US strike on Cuba triggers global backlash and a congressional fight at home",
+        "scroll": "The US struck a naval facility in Havana, prompting UN condemnation from Russia and China, European distancing from Washington, and a Democratic push to rein in Trump's war powers.",
+        "coffee": "The United States carried out what Donald Trump called a \"precision strike\" on a naval facility in Havana, the biggest escalation yet in the decades-old US-Cuba rivalry. Satellite images showed at least one building almost entirely destroyed. Trump has said he wants \"a free Cuba,\" though it isn't clear which Cuban leader, if any, agrees with him.\n\nThe reaction was swift and largely hostile outside Washington. At an emergency UN meeting, Secretary-General António Guterres accused the US of breaching international law, while China and Russia criticized the strike fiercely; the BBC reported the episode is also putting new distance between the US and its European allies. North Korea's Kim Jong Un called the strike \"barbaric\" even as he said he still has \"good feelings\" toward Trump. In Washington, Democrats are pushing a war powers measure and have threatened to curb military funding, saying they're unsatisfied with the administration's justification — which, Reuters reported, rested partly on Israeli intelligence alleging a Cuban drone threat that some analysts doubt Cuba has the capability to carry out.\n\nOn the ground, Cuba has reportedly arrested a dissident, and Mexico is said to be weighing refuge for Cuban officials.",
+        "deep": "## Background\n\nThe United States and Cuba have been locked in hostility for more than six decades, dating back to the Cuban revolution and the collapse of diplomatic relations in the early 1960s. That history — a trade embargo, failed invasion attempts, proxy standoffs during the Cold War, and periodic thaws that never fully held — is the backdrop against which this week's strike landed as the most significant direct US military action against Cuba in generations.\n\n## The strike and the reaction\n\nPresident Trump said the US carried out a \"precision strike\" on a naval facility in Havana, citing an alleged Cuban threat involving drones and weapons. Satellite imagery reviewed by the BBC showed at least one building at the site almost entirely destroyed. Some analysts, per BBC reporting, have questioned whether Cuba's military realistically has the technical capability to threaten the US mainland as described, and Reuters reported that part of the intelligence behind Trump's decision came from Israel, which had briefed him on an alleged Cuban drone threat.\n\nThe diplomatic fallout was immediate. At an emergency session at the UN, Secretary-General António Guterres accused the United States of breaching international law, and US and Cuban diplomats clashed directly over the airstrikes. China and Russia criticized the strike fiercely at the same meeting. The BBC's reporting suggested the episode is opening distance between Washington and its European allies, who did not rally behind the US position the way Washington might have hoped. North Korea's Kim Jong Un, in a year-end policy speech, called the strike \"barbaric\" and cited it as a reason for expanding his own nuclear arsenal — while also saying he retains \"good feelings\" toward Trump personally, an odd mix of condemnation and personal goodwill.\n\n## Second-order effects\n\nInside the United States, the strike has opened a domestic political fight: Democratic lawmakers are pushing a war powers measure and have threatened to curb military funding, arguing the administration's justification for acting without clearer congressional authorization is unsatisfying. A federal judge separately found that Trump likely violated the Constitution by feeding Truth Social posts to Wall Street before the public — an unrelated case, but one adding to a broader pattern of legal pushback against the administration's style of governing by surprise announcement.\n\nOn Cuba itself, activists say the government has arrested a dissident in the hours after the US attack, suggesting the Cuban state is moving to lock down domestically rather than opening up, even as Trump frames his goal as \"a free Cuba.\" Regionally, Mexico is reportedly weighing whether to offer refuge to Cuban officials — a sign that some in the hemisphere are preparing for the possibility of real instability or a change of government in Havana, not just a one-off military exchange.\n\nThe FAA has eased some Cuba airspace restrictions for US airlines following the strikes, though flight disruptions are continuing, a reminder that even a single \"precision\" strike has knock-on effects for ordinary civilian traffic in the region.\n\n## What to watch\n\nWhether Congress actually moves on the war powers measure, or whether it stays a messaging fight without real teeth. Whether the Cuban government responds with further repression at home, further arrests abroad, or seeks de-escalation. And whether the US-Israel intelligence-sharing angle becomes a bigger story in its own right, given that an ally's intelligence reportedly helped justify a unilateral US strike that much of the world, including European allies, has been unwilling to publicly back."
+      },
+      "he": {
+        "headline": "תקיפה אמריקנית בקובה מעוררת גינוי גלובלי ומאבק בקונגרס",
+        "scroll": "ארה\"ב תקפה מתקן ימי בהוואנה, מה שעורר גינוי באו\"ם מרוסיה וסין, התרחקות של בעלות הברית האירופיות מוושינגטון, ומאבק דמוקרטי לרסן את סמכויות המלחמה של טראמפ.",
+        "coffee": "ארצות הברית ביצעה מה שדונלד טראמפ כינה \"תקיפה מדויקת\" (precision strike) במתקן ימי בהוואנה – ההסלמה המשמעותית ביותר עד כה ביריבות רבת העשורים בין ארה\"ב לקובה. תצלומי לוויין הראו מבנה אחד לפחות שנהרס כמעט לחלוטין. טראמפ אמר שהוא רוצה \"קובה חופשית\", אך לא ברור אם יש מנהיג קובני כלשהו שמסכים איתו.\n\nהתגובה הייתה מהירה ועוינת ברובה מחוץ לוושינגטון. בישיבת חירום של האו\"ם, המזכ\"ל אנטוניו גוטרש האשים את ארה\"ב בהפרת המשפט הבינלאומי, בעוד סין ורוסיה מתחו ביקורת חריפה על התקיפה; ה-BBC דיווח שהפרשה גם יוצרת מרחק חדש בין ארה\"ב לבעלות בריתה האירופיות. מנהיג צפון קוריאה קים ג'ונג און כינה את התקיפה \"ברברית\" גם כשאמר שהוא עדיין רוחש \"רגשות טובים\" כלפי טראמפ. בוושינגטון, הדמוקרטים מקדמים הצעת חוק לריסון סמכויות המלחמה (war powers) ואיימו לצמצם מימון צבאי, בטענה שאינם מרוצים מההצדקה של הממשל – שנשענה בחלקה, לפי רויטרס, על מודיעין ישראלי שטען לאיום רחפנים קובני, טענה שחלק מהאנליסטים מטילים בה ספק.\n\nבשטח, קובה עצרה כנראה מתנגד משטר, ומקסיקו נשקלת כמקלט אפשרי לבכירים קובנים.",
+        "deep": "## רקע\n\nארצות הברית וקובה נמצאות בעוינות למעלה משישה עשורים, מאז המהפכה הקובנית וניתוק היחסים הדיפלומטיים בתחילת שנות ה-60. ההיסטוריה הזו – אמברגו מסחרי, ניסיונות פלישה כושלים, עימותים בשליחות במהלך המלחמה הקרה, והפשרות מתקופתיות שמעולם לא החזיקו באמת – היא הרקע שעליו נחתה תקיפת השבוע כפעולה הצבאית האמריקנית הישירה המשמעותית ביותר נגד קובה מזה דורות.\n\n## התקיפה והתגובות\n\nהנשיא טראמפ אמר שארה\"ב ביצעה \"תקיפה מדויקת\" במתקן ימי בהוואנה, והצביע על איום קובני נטען הכולל רחפנים ונשק. תצלומי לוויין שסקר ה-BBC הראו מבנה אחד לפחות באתר שנהרס כמעט לחלוטין. חלק מהאנליסטים, לפי ה-BBC, הטילו ספק בשאלה אם לצבא קובה יש בפועל יכולת טכנית לאיים על היבשת האמריקנית כפי שתואר, ורויטרס דיווח שחלק מהמודיעין מאחורי ההחלטה של טראמפ הגיע מישראל, שתידרכה אותו על איום רחפנים קובני נטען.\n\nההדים הדיפלומטיים היו מיידיים. בישיבת חירום של האו\"ם, המזכ\"ל אנטוניו גוטרש האשים את ארה\"ב בהפרת המשפט הבינלאומי, ודיפלומטים אמריקנים וקובנים התנגשו ישירות סביב התקיפות. סין ורוסיה מתחו ביקורת חריפה על התקיפה באותה הישיבה. דיווחי ה-BBC העלו שהפרשה פותחת מרחק בין וושינגטון לבעלות בריתה האירופיות, שלא גייסו תמיכה בעמדה האמריקנית כפי שוושינגטון אולי קיוותה. קים ג'ונג און, מנהיג צפון קוריאה, בנאום מדיניות סוף שנה, כינה את התקיפה \"ברברית\" והשתמש בה כנימוק להרחבת הארסנל הגרעיני שלו – תוך שהוא גם אומר שהוא עדיין רוחש \"רגשות טובים\" כלפי טראמפ אישית, שילוב מוזר של גינוי ורצון טוב אישי.\n\n## השפעות מדרגה שנייה\n\nבתוך ארצות הברית, התקיפה פתחה מאבק פוליטי פנימי: חברי קונגרס דמוקרטים מקדמים הצעת חוק לריסון סמכויות המלחמה (War Powers Act) ואיימו לצמצם מימון צבאי, בטענה שההצדקה של הממשל לפעולה ללא אישור קונגרסי ברור אינה מספקת. בנפרד, שופט פדרלי קבע שטראמפ ככל הנראה הפר את החוקה כשהעביר פוסטים מ-Truth Social לוול סטריט לפני הציבור הרחב – מקרה לא קשור, אך כזה שמצטרף לדפוס רחב יותר של התנגדות משפטית לסגנון השלטון של הממשל באמצעות הכרזות מפתיעות.\n\nבקובה עצמה, פעילים אומרים שהממשל עצר מתנגד משטר בשעות שלאחר התקיפה האמריקנית, מה שמרמז שהמדינה הקובנית פועלת לסגור פנימה ולא להיפתח, גם כשטראמפ מציג את המטרה שלו כ\"קובה חופשית\". באזור, מקסיקו נשקלת לפי הדיווחים כמקלט אפשרי לבכירים קובנים – סימן לכך שחלק בחצי הכדור המערבי מתכוננים לאפשרות של אי-יציבות של ממש או שינוי שלטון בהוואנה, ולא רק לחילופי אש חד-פעמיים.\n\nמנהל התעופה הפדרלי האמריקני (FAA) הקל על חלק מההגבלות על מרחב האוויר מעל קובה עבור חברות תעופה אמריקניות בעקבות התקיפות, אם כי שיבושי טיסות עדיין נמשכים – תזכורת לכך שגם תקיפה \"מדויקת\" בודדת גוררת השלכות על התעבורה האזרחית הרגילה באזור.\n\n## מה לעקוב אחריו\n\nהאם הקונגרס אכן יקדם את הצעת חוק סמכויות המלחמה, או שתישאר מאבק הצהרתי בלבד ללא שיניים ממשיות. האם הממשל הקובני יגיב בדיכוי נוסף בפנים, במעצרים נוספים, או ינסה דווקא להרגיע. וגם, האם הזווית של שיתוף המודיעין בין ארה\"ב לישראל תהפוך לסיפור גדול יותר בפני עצמה, לאור כך שמודיעין של בעלת ברית סייע, על פי הדיווחים, להצדיק תקיפה אמריקנית חד-צדדית שרוב העולם, כולל בעלות הברית האירופיות, נמנע מלתמוך בה בפומבי."
+      },
+      "tags": [
+        "cuba",
+        "united-states",
+        "latin-america"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC News — World",
+          "title": "Cuba backlash puts distance between US and European allies",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "How the rivalry between the US and Cuba began",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "US strike on Havana in maps and images",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC News — World",
+          "title": "How we got here: 7 moments that explain US-Cuba relations",
+          "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "AP — World (via Google News)",
+          "title": "US and Cuban diplomats spar at United Nations over airstrikes - AP News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
+        },
+        {
+          "outlet": "AP — World (via Google News)",
+          "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5"
+        },
+        {
+          "outlet": "AP — World (via Google News)",
+          "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him - AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Mexico would consider refuge for Cuban officials, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdhZzdDcVlpQVltUF92cDBkNzYteF9rWkZrc1VIZUlWMVl6MkE2OGxBRzN6RmZYWjE4MFczb1hMN1hJcEZYZ3duaTRTQlh1NU5WejNfZkF6WXFGeVhWa3pWaGRRWWs4bHNVYVpuU011RGdpLUJBa2Uwell6dnRxcmw4cWtjVVlvQVVmU0t1QWk5TEhkREZoZ2RFSUcwOXRMdU95Z3ZxNHlaQVE?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "How to Lose Latin America",
+          "url": "https://www.foreignaffairs.com/cuba/how-lose-latin-america"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "Trump Has No Plan for Cuba",
+          "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga"
+        }
+      ]
+    },
+    {
+      "id": "houthi-attacks-saudi-energy-hormuz-tensions",
+      "kind": "analysis",
+      "en": {
+        "headline": "Houthi attacks on Saudi energy sites reopen a Red Sea-era conflict",
+        "scroll": "Yemen's Houthis say they struck energy facilities across Saudi Arabia, even as Saudi officials lift a danger warning in one southern province and South Korea's navy expansion near Hormuz draws Iranian anger.",
+        "coffee": "Yemen's Houthi movement says it attacked energy facilities \"across Saudi Arabia,\" reviving a threat that had faded from headlines since the group's heaviest Red Sea disruption campaigns. Saudi civil defence authorities, for their part, said they had lifted a danger warning in the southern province of Jazan that had followed earlier Houthi threats — a sign that, at least locally, the immediate alarm has passed even as the Houthis claim a wider strike.\n\nThe attacks land alongside other signs of a region still arguing over who controls its waterways and energy routes: South Korea's parliament approved an expanded naval mission near the Strait of Hormuz, drawing open anger from Iran, while Iraq's Kataib Hezbollah — an Iran-aligned militia — reaffirmed its backing for an arms control pact, a small signal that some armed groups in the Iranian orbit are, for now, choosing restraint over escalation. Humanitarian need continues in the background: the Red Cross delivered medical supplies to Yemen's besieged city of Taiz.",
+        "deep": "## Background\n\nYemen's Houthi movement, aligned with Iran and in control of much of the country's north including the capital Sanaa, has spent recent years alternating between quiet periods and renewed attacks on shipping and energy infrastructure in the Red Sea and Gulf region, often tying its actions rhetorically to wider regional conflicts. Saudi Arabia, which fought a long and costly war against the Houthis before a fragile de-escalation, remains a frequent target when the group wants to signal it still has reach.\n\n## The story\n\nThe Houthis say they attacked energy facilities across Saudi Arabia, a claim that — if accurate — would mark a renewed escalation against Saudi infrastructure after a period of relative quiet. Saudi civil defence authorities separately said they had lifted a danger warning that had been in place in the southern province of Jazan, near the Yemeni border, following earlier Houthi threats. The two pieces of news sit somewhat in tension — a claimed broader attack on one hand, a lifted regional warning on the other — and it isn't yet clear from available reporting how directly they relate.\n\nElsewhere in the region, South Korea's parliament approved an expanded naval mission near the Strait of Hormuz — the narrow waterway through which a large share of the world's seaborne oil passes — a move that drew immediate criticism from Iran, which has long treated any foreign naval buildup near Hormuz as a potential threat to its own leverage over the strait. In Iraq, Kataib Hezbollah, one of the more prominent Iran-aligned militias, reaffirmed its backing for an arms control pact, a notable choice of restraint at a moment when other actors in Iran's orbit, like the Houthis, appear to be escalating instead.\n\n## Second-order effects\n\nAny renewed Houthi targeting of Saudi energy infrastructure has implications well beyond Yemen and Saudi Arabia: energy markets watch this region closely, and even unconfirmed or partial attacks on oil and gas infrastructure tend to move prices on the assumption that supply risk has gone up. For Saudi Arabia, the attacks test how durable its de-escalation with the Houthis really is, and whether the kingdom responds militarily or continues to prioritize the truce. For Iran, the mix of signals — a proxy group's restraint in Iraq alongside apparent escalation from the Houthis in Yemen — suggests Tehran is not pulling all its aligned groups in the same direction at once, whether by choice or because it doesn't fully control them.\n\nHumanitarian conditions in Yemen remain severe regardless of the geopolitical headlines: the Red Cross's delivery of medical supplies to besieged Taiz is a reminder that for Yemeni civilians, the conflict's human cost continues independent of whether global attention is on Houthi attacks, Saudi diplomacy, or events elsewhere in the region.\n\n## What to watch\n\nWhether Saudi Arabia responds to the claimed attacks militarily, diplomatically, or not at all, which will say a lot about whether the kingdom still sees de-escalation with the Houthis as its priority. Also watch oil prices and shipping-insurance rates for the Red Sea and Gulf routes for any sign that markets are pricing in renewed risk, and whether Iran's response to South Korea's Hormuz mission stays rhetorical or escalates."
+      },
+      "he": {
+        "headline": "תקיפות חות'ים על מתקני אנרגיה סעודיים מחיות מחדש עימות מתקופת הים האדום",
+        "scroll": "תנועת החות'ים בתימן טוענת שתקפה מתקני אנרגיה ברחבי סעודיה, בעוד שלטונות סעודיים מסירים אזהרת סכנה במחוז דרומי אחד, וקוריאה הדרומית מרחיבה משימה ימית ליד מצר הורמוז, מה שמעורר זעם איראני.",
+        "coffee": "תנועת החות'ים בתימן אומרת שתקפה מתקני אנרגיה \"ברחבי סעודיה\", והחיה איום שדעך מהכותרות מאז מסעות השיבוש הכבדים ביותר של התנועה בים האדום. רשויות ההגנה האזרחית הסעודיות, מצידן, אמרו שהסירו אזהרת סכנה במחוז ג'יזאן הדרומי, שבאה בעקבות איומי חות'ים קודמים – סימן לכך שלפחות באופן מקומי, החשש המיידי חלף, גם כשהחות'ים טוענים לתקיפה רחבה יותר.\n\nהתקיפות מגיעות לצד סימנים נוספים לאזור שעדיין מתווכח על מי שולט בנתיבי המים ובנתיבי האנרגיה שלו: הפרלמנט של קוריאה הדרומית אישר הרחבה של משימה ימית ליד מצר הורמוז, מה שעורר זעם גלוי מצד איראן, בעוד \"כתאא'ב חזבאללה\" העיראקית – מיליציה מקורבת לאיראן – שבה ואישרה את תמיכתה בהסכם לפיקוח על נשק, איתות קטן לכך שחלק מהגורמים החמושים במסלול האיראני בוחרים כרגע באיפוק על פני הסלמה. ברקע ממשיך הצורך ההומניטרי: הצלב האדום סיפק ציוד רפואי לעיר תעז הנצורה בתימן.",
+        "deep": "## רקע\n\nתנועת החות'ים בתימן, המקורבת לאיראן ושולטת ברוב צפון המדינה כולל הבירה צנעא, מבלה את השנים האחרונות במעבר בין תקופות שקטות להתקפות מחודשות על ספנות ותשתיות אנרגיה באזור הים האדום והמפרץ, כשהיא קושרת מילולית את פעולותיה לעיתים קרובות לעימותים אזוריים רחבים יותר. ערב הסעודית, שניהלה מלחמה ארוכה ויקרה נגד החות'ים לפני הרגעה שברירית, נותרת מטרה שכיחה כשהתנועה רוצה לאותת שעדיין יש לה טווח הגעה.\n\n## הסיפור\n\nהחות'ים אומרים שתקפו מתקני אנרגיה ברחבי ערב הסעודית, טענה שאם תאומת, תסמן הסלמה מחודשת נגד התשתית הסעודית אחרי תקופה של שקט יחסי. רשויות ההגנה האזרחית הסעודיות אמרו בנפרד שהסירו אזהרת סכנה שהייתה בתוקף במחוז ג'יזאן הדרומי, הסמוך לגבול תימן, בעקבות איומי חות'ים קודמים. שתי הידיעות עומדות במתח מסוים זו מול זו – טענה לתקיפה רחבה יותר מצד אחד, הסרת אזהרה אזורית מצד שני – ולא ברור עדיין מהדיווחים הזמינים עד כמה הן קשורות זו לזו באופן ישיר.\n\nבמקום אחר באזור, הפרלמנט של קוריאה הדרומית אישר הרחבה של משימה ימית ליד מצר הורמוז – נתיב המים הצר שדרכו עובר חלק גדול מהנפט הימי העולמי – צעד שעורר ביקורת מיידית מאיראן, שנוהגת מזה זמן רב להתייחס לכל התעצמות ימית זרה ליד הורמוז כאיום פוטנציאלי על מנופי הכוח שלה במצר. בעיראק, \"כתאא'ב חזבאללה\", אחת המיליציות הבולטות המקורבות לאיראן, שבה ואישרה את תמיכתה בהסכם לפיקוח על נשק, בחירה בולטת באיפוק ברגע שבו גורמים אחרים במסלול האיראני, כמו החות'ים, נראים דווקא כמסלימים.\n\n## השפעות מדרגה שנייה\n\nכל מיקוד חות'י מחודש בתשתית האנרגיה הסעודית נושא השלכות מעבר לתימן ולסעודיה: שוקי האנרגיה עוקבים מקרוב אחרי האזור הזה, וגם תקיפות לא מאומתות או חלקיות על תשתיות נפט וגז נוטות להזיז מחירים על בסיס ההנחה שסיכון האספקה עלה. עבור ערב הסעודית, התקיפות בוחנות עד כמה יציבה באמת ההרגעה שלה עם החות'ים, ואם הממלכה תגיב צבאית או תמשיך לתת עדיפות לשביתת הנשק. עבור איראן, התמהיל של האיתותים – איפוק של גורם מקורב בעיראק לצד הסלמה לכאורה מצד החות'ים בתימן – מרמז שטהראן אינה מכוונת את כל הגורמים המקורבים לה לאותו כיוון בו-זמנית, בין אם מבחירה ובין אם משום שאינה שולטת בהם במלואם.\n\nהתנאים ההומניטריים בתימן נותרים קשים ללא קשר לכותרות הגיאופוליטיות: אספקת הציוד הרפואי של הצלב האדום לתעז הנצורה היא תזכורת לכך שעבור אזרחי תימן, המחיר האנושי של העימות נמשך ללא תלות בשאלה אם תשומת הלב העולמית נתונה לתקיפות חות'ים, לדיפלומטיה סעודית, או לאירועים אחרים באזור.\n\n## מה לעקוב אחריו\n\nהאם ערב הסעודית תגיב לתקיפות הנטענות באופן צבאי, דיפלומטי, או לא תגיב כלל – מה שיאמר הרבה על השאלה אם הממלכה עדיין רואה בהרגעה עם החות'ים עדיפות. כדאי לעקוב גם אחרי מחירי הנפט ותעריפי ביטוח הספנות במסלולי הים האדום והמפרץ, לאיתור סימן לכך שהשווקים מתמחרים סיכון מחודש, ואחרי השאלה אם תגובת איראן למשימת קוריאה הדרומית בהורמוז תישאר רטורית או תסלים."
+      },
+      "tags": [
+        "yemen",
+        "houthis",
+        "saudi-arabia",
+        "energy"
+      ],
+      "sources": [
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Saudi civil defence lifts danger warning in Jazan after Houthi threats - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5"
+        },
+        {
+          "outlet": "Reuters — World (via Google News)",
+          "title": "Iraq's Kataib Hezbollah reaffirms backing for arms control pact - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5"
+        },
+        {
+          "outlet": "Foreign Affairs",
+          "title": "How to Open the Strait of Hormuz",
+          "url": "https://www.foreignaffairs.com/iran/how-open-strait-hormuz"
+        }
+      ]
+    }
+  ]
+}

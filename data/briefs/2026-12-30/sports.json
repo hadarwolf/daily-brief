@@ -1,0 +1,179 @@
+{
+  "section": "sports",
+  "date": "2026-12-30",
+  "title_en": "Sports",
+  "title_he": "ספורט",
+  "default_lang": "en",
+  "generated_at": "2026-12-30T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "arsenal-fulham-trip",
+      "kind": "news",
+      "en": {
+        "headline": "Arsenal travel to Fulham still top, with City stumbling and Leeds closing in",
+        "scroll": "Arsenal visit Fulham tonight a point clear of Man City, who were held at Everton, while Leeds' 5-0 win over Hull moved them into fourth.",
+        "coffee": "Arsenal sit top of the Premier League with 38 points from 17 games, a point ahead of Manchester City (35 points, but from 18) after City were held 0-0 at Everton on Tuesday — a game in which manager Enzo Maresca dropped goalkeeper Gianluigi Donnarumma for Geronimo Rulli, who kept a clean sheet on his debut but couldn't find City a way through. That leaves Arsenal with a game in hand as they travel to Fulham tonight.\n\nMikel Arteta's side arrive in decent form: a 3-2 win over Manchester United and a 1-1 draw at Crystal Palace in their last two outings. Arteta has also been talking up teenage forward Max Dowman as a \"special talent\" the Gunners need to use more as the winter fixture list piles up.\n\nThe table is getting more interesting below them too: Leeds United thrashed Hull City 5-0 to climb into fourth, their best position at this stage of a season since 2002, with fans already dreaming of European football. Next up for Arsenal after Fulham: a home game against Ipswich on January 2.",
+        "deep": "## Background\n\nArsenal's title bid this season has been built on consistency rather than dominance: no long losing runs, with points dropped mostly in draws rather than defeats. Manchester City, the closest challenger for most of the winter, have had a quieter run of form and have been unsettled in goal, with manager Enzo Maresca rotating between Gianluigi Donnarumma and Geronimo Rulli.\n\n## The match\n\nArsenal go into tonight's trip to Fulham top of the Premier League on 38 points from 17 games, with a goal difference of +14. City sit second on 35 points but have played an extra game, after being held 0-0 at Everton on Tuesday — a match in which Maresca dropped Donnarumma in favour of Rulli, who kept a clean sheet on his Premier League debut but could not find City a way through a stubborn Everton defence. That result means Arsenal, with a win or a draw at Fulham, effectively extend their advantage at the top while still holding a game in hand.\n\nMikel Arteta's side head to west London on the back of a 3-2 win over Manchester United and a 1-1 draw away at Crystal Palace. Arteta has used the week to talk up 16-year-old forward Max Dowman, calling him a \"special talent\" the squad needs to lean on more as fixtures pile up over the winter period.\n\nA point at Craven Cottage would still leave Arsenal top, but anything less than a win reopens the door for City, a club that has shown over the past decade that it rarely stays off the pace for long once its squad settles into a rhythm.\n\n## Second-order effects\n\nCity's goalkeeper dilemma is becoming a subplot of the title race in its own right: Donnarumma was one of City's marquee signings, and being dropped for Rulli — even with a clean sheet to show for it — raises questions about who is Maresca's long-term No.1. For Arsenal, Arteta publicly earmarking Dowman for a bigger role signals that squad depth, not just the regular front line, will matter in a campaign with league, cup and European fixtures stacking up.\n\nBelow the top two, the table is also reshaping the race for next season's Champions League places. Leeds United's 5-0 demolition of Hull City lifted them into fourth, their best position at this stage of a season since 2002, and has fans in Yorkshire \"dreaming of Europe\" again. Brighton currently hold third, meaning the traditional \"big six\" no longer has an automatic grip on the top four.\n\n## What to watch\n\nIf Arsenal beat Fulham, they could open up a four- or five-point gap over City before City's game in hand is even played — a significant psychological edge this early into the new year. Arsenal's next fixture after tonight is a home game against Ipswich Town on 2 January — in theory routine points against a struggling side, but the kind of game that has cost other leaders their advantage in past seasons. Also worth watching: whether Maresca sticks with Rulli in goal now that he has a clean sheet, and whether Leeds can turn their current run into a genuine push for a top-four finish rather than a festive purple patch."
+      },
+      "he": {
+        "headline": "ארסנל נוסעת לפולהאם כשהיא עדיין בפסגה, סיטי מועדת ולידס מתקרבת",
+        "scroll": "ארסנל מבקרת הערב את פולהאם כשהיא מובילה בנקודה על מנצ'סטר סיטי, שנעצרה אצל אברטון, ואילו לידס זינקה למקום הרביעי אחרי 5-0 על האל סיטי.",
+        "coffee": "ארסנל מובילה בפרמייר ליג עם 38 נקודות מ-17 משחקים, נקודה לפני מנצ'סטר סיטי (35 נקודות, אך מ-18 משחקים) אחרי שסיטי נעצרה 0-0 אצל אברטון בשלישי – משחק שבו המאמן אנצו מארסקה הוריד את השוער ג'יאנלואיג'י דונארומה לטובת חרונימו רולי, ששמר על שער נקי בבכורתו בליגה אך לא הצליח להוביל את סיטי לניצחון. התוצאה משאירה לארסנל משחק משלים לפני הנסיעה הערב לפולהאם.\n\nהקבוצה של מיקל ארטטה מגיעה למשחק אחרי ניצחון 3-2 על מנצ'סטר יונייטד ותיקו 1-1 בחוץ מול קריסטל פאלאס. השבוע ארטטה גם שיבח את החלוץ בן ה-16 מקס דאומן, וכינה אותו \"כישרון מיוחד\" שהקבוצה צריכה לנצל יותר ככל שמתרבים המשחקים בחורף.\n\nגם מתחת לשתי המובילות הטבלה מתחממת: לידס ניצחה 5-0 את האל סיטי וטיפסה למקום הרביעי – המיקום הטוב ביותר שלה בשלב הזה של העונה מאז 2002, ואוהדיה כבר חולמים שוב על אירופה.",
+        "deep": "## רקע\n\nמרוץ האליפות של ארסנל השנה נבנה על עקביות ולא על דומיננטיות: אין רצפי הפסדים ארוכים, והנקודות שאבדו היו בעיקר בתיקו ולא בהפסד. מנצ'סטר סיטי, המאתגרת הקרובה ביותר לאורך רוב החורף, עברה תקופה שקטה יותר ולא יציבה בשער, כשהמאמן אנצו מארסקה מתלבט בין דונארומה לרולי.\n\n## המשחק\n\nארסנל יוצאת הערב למשחק חוץ מול פולהאם כשהיא מובילה בפרמייר ליג עם 38 נקודות מ-17 משחקים והפרש שערים של 14+. סיטי במקום השני עם 35 נקודות, אך לאחר משחק נוסף, אחרי שנעצרה 0-0 אצל אברטון בשלישי – משחק שבו מארסקה הוריד את דונארומה לטובת רולי, ששמר על שער נקי בבכורתו בליגה אך לא הצליח לפרוץ את ההגנה העיקשת של אברטון. התוצאה הזו אומרת שארסנל, גם בתיקו או בניצחון בפולהאם, תרחיב בפועל את היתרון בפסגה, ועדיין יישאר לה משחק משלים.\n\nהקבוצה של מיקל ארטטה מגיעה למשחק אחרי ניצחון 3-2 על מנצ'סטר יונייטד ותיקו 1-1 בחוץ מול קריסטל פאלאס. השבוע ארטטה שיבח גם את החלוץ בן ה-16 מקס דאומן וכינה אותו \"כישרון מיוחד\" שהקבוצה צריכה לנצל יותר ככל שמתרבים המשחקים בעונת החורף.\n\nנקודה בלבד בקרייבן קוטג' עדיין תשאיר את ארסנל בפסגה, אבל כל תוצאה פחות מניצחון תפתח מחדש פתח לסיטי, קבוצה שהוכיחה בעשור האחרון שהיא לא נשארת הרחק מהפסגה לזמן רב ברגע שהיא מוצאת את הקצב שלה.\n\n## השפעות מדרגה שנייה\n\nהדילמה בשער של סיטי הופכת לעלילת משנה משל עצמה במרוץ האליפות: דונארומה היה אחת מרכישות הדגל של סיטי, וההורדה שלו לטובת רולי – גם עם שער נקי – מעלה שאלות לגבי זהות השוער הקבוע של מארסקה בהמשך העונה. אצל ארסנל, ההצהרה הפומבית של ארטטה על דאומן מאותתת שעומק הסגל, ולא רק ההרכב הקבוע, יהיה קריטי בעונה עם עומס משחקים בליגה, בגביעים ובאירופה.\n\nמתחת לשתי המובילות, הטבלה גם מעצבת מחדש את המרוץ למקומות בליגת האלופות של העונה הבאה. הניצחון המוחץ 5-0 של לידס על האל סיטי העלה אותה למקום הרביעי – המיקום הטוב ביותר שלה בשלב הזה של העונה מאז 2002 – והחזיר לאוהדים ביורקשייר את החלום על אירופה. בריינטון מחזיקה כרגע במקום השלישי, כך ש\"הביג סיקס\" המסורתי כבר לא שולט אוטומטית בארבעת המקומות העליונים.\n\n## מה לעקוב אחריו\n\nאם ארסנל תנצח את פולהאם, היא עשויה לפתוח פער של ארבע או חמש נקודות על סיטי עוד לפני שסיטי בכלל תשחק את המשחק המשלים שלה – מכה פסיכולוגית משמעותית כל כך מוקדם בשנה החדשה. המשחק הבא של ארסנל אחרי הערב הוא משחק בית מול איפסוויץ' טאון ב-2 בינואר – לכאורה שלוש נקודות שגרתיות מול קבוצה מתקשה, אבל מהסוג שבעבר כבר עלה ביוקר למובילות אחרות. כדאי גם לעקוב אם מארסקה יישאר עם רולי בשער אחרי ששמר על ההישג הנקי, ואם לידס תצליח להפוך את הרצף הנוכחי שלה לדחיפה אמיתית למקום בארבעיית הפתיחה ולא רק לתקופת זוהר חגיגית."
+      },
+      "tags": [
+        "arsenal",
+        "premier-league",
+        "title-race"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Donnarumma dropped & Leeds move into top four",
+          "url": "https://www.bbc.co.uk/sounds/play/p0pwl5np?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Five-star Leeds thrash Hull to move into top four",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Arsenal must use 'special talent' Dowman - Arteta",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-title-pace",
+      "kind": "news",
+      "en": {
+        "headline": "Barcelona pull eight clear at the top of La Liga",
+        "scroll": "Barcelona sit eight points clear at the top of La Liga after thrashing Real Sociedad 3-0, with their lead over Real Madrid still growing.",
+        "coffee": "Barcelona's lead at the top of La Liga keeps growing. They sit on 51 points from 18 games — eight clear of Real Madrid on 43 — with a goal difference of +53 that dwarfs the rest of the division. The closest challenger below the top two is Atlético Madrid in third on 38 points, already 13 behind.\n\nThe result that opened up the gap further was a comfortable 3-0 win at home to Real Sociedad. Barça have not had to grind out many results this season; their goal difference suggests games are being settled early rather than staying close into the closing stages.\n\nThey are away at Espanyol on 2 January and then travel to Osasuna a week later — two fixtures against sides from the bottom half of the table that, on paper, look like routine points rather than tests of their title credentials.",
+        "deep": "## Background\n\nLa Liga title races are often decided by the margin between Barcelona and Real Madrid specifically, since the rest of the division has rarely had the financial muscle to sustain a serious challenge across a full season. This year looks no different on the numbers so far, with the gap between first and third already wider than the gap between third and tenth.\n\n## The season so far\n\nBarcelona have taken 51 points from their first 18 league games, a return that projects to well over 100 points across a 38-game season if sustained — a historically dominant pace. Their goal difference of +53 is the clearest signal of how one-sided many of their wins have been; nobody else in the top six is within 20 goals of that mark. Real Madrid, second on 43 points, are the only side keeping any pressure on them, while Atlético Madrid (38), Real Betis (31), Sevilla (29) and Athletic Bilbao (27) round out the current top six, each further off the pace than the one above.\n\nThe most recent result, a 3-0 home win over Real Sociedad, fit the pattern: Barça scoring freely rather than needing to defend a slim lead.\n\n## Second-order effects\n\nA points gap this size by the turn of the year changes how the rest of the season is likely to be played. Real Madrid can no longer afford to treat midweek fixtures or cup runs as low priorities if they want to stay within touching distance; every dropped point effectively needs recovering in head-to-head matches, of which there are a limited number left. For Barcelona, the risk shifts from the title race itself to squad management — rotation, fitness, and whether complacency creeps in against supposedly lesser opposition once a race starts to look decided early.\n\nFor the rest of the division, the practical competition becomes less about catching Barcelona and more about which of Real Madrid, Atlético, Betis, Sevilla and Athletic finishes strongest, since Spain's European qualification spots below the top two are still very much open.\n\n## What to watch\n\nBarcelona's next two fixtures — away at Espanyol on 2 January and at Osasuna on 10 January — are the kind of games dominant sides are supposed to win comfortably but sometimes don't, especially straight after a winter break disrupts rhythm. A slip in either would be the first real test of whether this Barcelona side can be caught rather than just admired from a distance. Real Madrid's own results in the same window will show whether they can actually cut into the gap, or whether this title race is already closer to decided than contested."
+      },
+      "he": {
+        "headline": "ברצלונה מרחיבה ל-8 נקודות בפסגת לה ליגה",
+        "scroll": "ברצלונה מובילה בלה ליגה בפער של 8 נקודות אחרי ניצחון 3-0 על ריאל סוסיאדד, כשההפרש מריאל מדריד הולך ונפתח.",
+        "coffee": "היתרון של ברצלונה בפסגת לה ליגה ממשיך לגדול. הקבוצה נמצאת עם 51 נקודות מ-18 משחקים – שמונה נקודות לפני ריאל מדריד עם 43 – עם הפרש שערים של 53+ שמותיר הרחק מאחור את שאר הליגה. הקבוצה הקרובה ביותר מתחת לשתי המובילות היא אתלטיקו מדריד במקום השלישי עם 38 נקודות, כבר 13 נקודות מאחור.\n\nהתוצאה שהרחיבה את הפער עוד יותר הייתה ניצחון נוח 3-0 בבית על ריאל סוסיאדד. לברצלונה לא היה צורך להיאבק על הרבה תוצאות השנה; הפרש השערים שלה מרמז שהמשחקים מוכרעים מוקדם ולא נשארים צמודים עד הדקות האחרונות.\n\nהקבוצה תשחק בחוץ מול אספניול ב-2 בינואר ואז תיסע לאוסאסונה שבוע לאחר מכן – שני משחקים מול קבוצות ממחצית התחתונה שעל הנייר נראים כנקודות שגרתיות ולא כמבחן אמיתי למועמדותה לאליפות.",
+        "deep": "## רקע\n\nמרוצי האליפות בלה ליגה מוכרעים לרוב בפער בין ברצלונה לריאל מדריד באופן ספציפי, מכיוון ששאר הליגה לעיתים רחוקות מחזיקה בעוצמה הכלכלית לקיים אתגר רציני לאורך עונה שלמה. השנה, לפי הנתונים עד כה, זה לא נראה שונה – הפער בין המקום הראשון לשלישי כבר רחב יותר מהפער בין השלישי לעשירי.\n\n## העונה עד כה\n\nברצלונה צברה 51 נקודות מ-18 המשחקים הראשונים שלה בליגה – קצב שמשליך על למעלה מ-100 נקודות לאורך עונה של 38 משחקים אם יישמר, קצב דומיננטי מבחינה היסטורית. הפרש השערים שלה, 53+, הוא הסימן הברור ביותר לכמה חד-צדדיים היו רבים מהניצחונות שלה; אף קבוצה אחרת בשישייה העליונה לא קרובה ל-20 שערים מאותו הפרש. ריאל מדריד, במקום השני עם 43 נקודות, היא היחידה שעדיין שומרת על לחץ כלשהו, בעוד אתלטיקו מדריד (38), ריאל בטיס (31), סביליה (29) ואתלטיק בילבאו (27) משלימות את השישייה הנוכחית, כל אחת רחוקה יותר מזו שמעליה.\n\nהתוצאה האחרונה, ניצחון 3-0 בבית על ריאל סוסיאדד, התאימה לדפוס: ברצלונה הבקיעה בקלות ולא נזקקה להגן על יתרון דחוק.\n\n## השפעות מדרגה שנייה\n\nפער נקודות בגודל כזה בתחילת השנה האזרחית משנה את האופן שבו צפויה להתנהל שאר העונה. ריאל מדריד כבר לא יכולה להרשות לעצמה להתייחס למשחקי אמצע שבוע או למסעות גביע כעדיפות נמוכה אם היא רוצה להישאר בטווח נגיעה; כל נקודה שאובדת צריכה להיות מפוצה כמעט אך ורק במפגשים ישירים, שמספרם מוגבל. אצל ברצלונה, הסיכון עובר ממרוץ האליפות עצמו לניהול הסגל – רוטציה, כושר גופני, ושאלת השאננות מול יריבות שנחשבות נחותות ברגע שמרוץ מתחיל להיראות מוכרע מוקדם.\n\nעבור שאר הליגה, התחרות המעשית הופכת פחות לניסיון להשיג את ברצלונה ויותר לשאלה מי מבין ריאל מדריד, אתלטיקו, בטיס, סביליה ואתלטיק בילבאו תסיים הכי חזק, שכן המקומות לדרגים האירופיים מתחת לשתי המובילות עדיין פתוחים לגמרי.\n\n## מה לעקוב אחריו\n\nשני המשחקים הבאים של ברצלונה – בחוץ מול אספניול ב-2 בינואר ומול אוסאסונה ב-10 בינואר – הם מהסוג שקבוצות דומיננטיות אמורות לנצח בקלות אך לפעמים לא, בייחוד מיד אחרי הפסקת חורף שמשבשת את הקצב. מעידה באחד מהם תהיה המבחן האמיתי הראשון לשאלה אם אפשר עדיין להשיג את ברצלונה הזו, או שמדובר רק בהתבוננות מהצד. תוצאות ריאל מדריד באותו חלון יראו אם היא אכן מסוגלת לצמצם את הפער, או שמרוץ האליפות הזה כבר קרוב יותר להכרעה מאשר לתחרות אמיתית."
+      },
+      "tags": [
+        "barcelona",
+        "la-liga"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "avdija-antisemitic-remarks-controversy",
+      "kind": "news",
+      "en": {
+        "headline": "Sister of NBA player accused of antisemitic 'blood libel' against Deni Avdija",
+        "scroll": "Anna Horford, sister of Warriors forward Al Horford, faces accusations of a 'blood libel' after comments accusing Deni Avdija of killing children; she says she won't apologize.",
+        "coffee": "Deni Avdija, the Israeli forward for the Portland Trail Blazers, has become the subject of an online controversy after Anna Horford — sister of Golden State Warriors forward Al Horford — posted comments accusing him of killing children. Jewish advocacy groups and Israeli outlets have labeled the remarks a \"blood libel,\" a term for false historical accusations used to incite hatred against Jews, and have called on the NBA and the Warriors organization to respond.\n\nA Jewish advocacy CEO specifically urged the Warriors to intervene, arguing the league should condemn the comments given Avdija's profile as one of the NBA's few Israeli players. Horford has so far declined to back down, responding publicly that she \"doesn't work for the NBA\" after being pressed by critics to retract or apologize.\n\nNeither the NBA nor the Warriors had issued a public response as of Wednesday's reporting. On the court, Avdija's Trail Blazers were in the first quarter of a home game against Brooklyn and Ben Saraf when this went to press.",
+        "deep": "## Background\n\nDeni Avdija, traded from the Washington Wizards to the Portland Trail Blazers, has become one of the most prominent Israeli players in the NBA alongside Brooklyn's Ben Saraf. His nationality and public profile have periodically made him a target — and a rallying point — in online arguments that have little to do with basketball, a pattern that intensified again this week.\n\n## The story\n\nThe controversy began with comments from Anna Horford, sister of Golden State Warriors forward Al Horford, accusing Avdija of killing children. Multiple Israeli and Jewish advocacy outlets — including the Times of Israel, Ynetnews and the Algemeiner — reported on the remarks and described them as a \"blood libel,\" a term referring to a centuries-old antisemitic trope in which Jews were falsely accused of killing children, historically used to justify violence against Jewish communities.\n\nA Jewish advocacy organization's CEO publicly called on the Warriors to intervene and on the NBA to take action, framing the comments as targeting Avdija specifically because he is Israeli. Horford responded by doubling down rather than retracting, telling critics she \"doesn't work for the NBA\" when pressed to apologize.\n\n## Second-order effects\n\nControversies like this one put the NBA and individual franchises in a difficult position: players' family members are not league employees and are not bound by league conduct rules, but comments linked to a team's player inevitably draw the team into the story, as the calls for the Warriors to respond show. How — or whether — the league and the Warriors address it will likely shape how the story is remembered: as a resolved incident with an apology and a statement, or as a lingering grievance for Avdija's supporters that the league stayed silent.\n\nFor Avdija himself, the episode adds an off-court distraction during a season in which, separately, his shooting form has already drawn scrutiny (see his player note below). Players who become symbols in debates unrelated to their own conduct — as Avdija has periodically become, given his nationality — often find that the attention follows them regardless of how they perform.\n\n## What to watch\n\nWhether the NBA or the Warriors organization issue any formal statement, and whether Horford offers any further response beyond her initial pushback. Also worth watching: whether the story affects the atmosphere around Avdija's upcoming games, including how it's received by Trail Blazers fans and in Portland's market more broadly. For now, there's no indication in Wednesday's reporting that the league plans to intervene."
+      },
+      "he": {
+        "headline": "אחותו של שחקן NBA מואשמת ב'עלילת דם' אנטישמית נגד דני אבדיה",
+        "scroll": "אנה הורפורד, אחותו של אל הורפורד מהוורייורס, מואשמת ב'עלילת דם' אחרי שהאשימה את דני אבדיה בהריגת ילדים; היא מסרבת להתנצל.",
+        "coffee": "דני אבדיה, הכנף הישראלי של פורטלנד טרייל בלייזרס, הפך למוקד מחלוקת ברשת אחרי שאנה הורפורד – אחותו של אל הורפורד, כנף בגולדן סטייט וורייורס – פרסמה דברים שבהם האשימה אותו בהריגת ילדים. ארגוני הסברה יהודיים וגופי תקשורת ישראליים כינו את הדברים \"עלילת דם\" – מונח המתייחס להאשמות היסטוריות שקריות ששימשו להסתה נגד יהודים – וקראו ל-NBA ולוורייורס להגיב.\n\nמנכ\"ל ארגון הסברה יהודי קרא במפורש לוורייורס להתערב, בטענה שעל הליגה לגנות את הדברים לאור מעמדו של אבדיה כאחד השחקנים הישראלים הבודדים בליגה. הורפורד, מצידה, לא נסוגה – היא הגיבה למבקריה שדרשו ממנה להתנצל באומרה שהיא \"לא עובדת ב-NBA\".\n\nעד למועד הדיווח ביום רביעי, לא הייתה תגובה רשמית מצד הליגה או מהוורייורס. על הפרקט, טרייל בלייזרס שיחקו ברבע הראשון נגד ברוקלין ובן סרף כשהידיעה פורסמה.",
+        "deep": "## רקע\n\nדני אבדיה, שעבר מוושינגטון ויזארדס לפורטלנד טרייל בלייזרס, הפך לאחד השחקנים הישראלים הבולטים ב-NBA לצד בן סרף מברוקלין. הזהות הלאומית שלו והפרופיל הציבורי שלו הפכו אותו מדי פעם למטרה – וגם לנקודת התגייסות – בוויכוחים ברשת שאין להם קשר לכדורסל, דפוס שהתחדד שוב השבוע.\n\n## הסיפור\n\nהמחלוקת החלה בדברים של אנה הורפורד, אחותו של הכנף אל הורפורד מגולדן סטייט וורייורס, שהאשימה את אבדיה בהריגת ילדים. מספר גופי תקשורת ישראליים וארגוני הסברה יהודיים – ובהם 'טיימס אוף ישראל', Ynetnews ו'אלג'מיינר' – דיווחו על הדברים וכינו אותם \"עלילת דם\", מונח שמתייחס לדעה קדומה אנטישמית בת מאות שנים, שבה יהודים הואשמו בשקר בהריגת ילדים, והיא שימשה היסטורית להצדקת אלימות נגד קהילות יהודיות.\n\nמנכ\"ל ארגון הסברה יהודי קרא בפומבי לוורייורס להתערב ול-NBA לפעול, והציג את הדברים כמכוונים כלפי אבדיה באופן ספציפי בשל היותו ישראלי. הורפורד הגיבה בהתעקשות על עמדתה במקום בנסיגה, ואמרה למבקריה שדרשו ממנה להתנצל כי היא \"לא עובדת ב-NBA\".\n\n## השפעות מדרגה שנייה\n\nמחלוקות מהסוג הזה מעמידות את ה-NBA ואת הקבוצות הבודדות בעמדה לא פשוטה: בני משפחה של שחקנים אינם עובדי הליגה ואינם כפופים לכללי ההתנהגות שלה, אך דברים שמקושרים לשחקן של קבוצה מסוימת גוררים בהכרח את הקבוצה לתוך הסיפור, כפי שמראות הקריאות לוורייורס להגיב. האופן שבו – ואם בכלל – הליגה והוורייורס יתייחסו לכך צפוי לעצב את האופן שבו הפרשה תיזכר: כאירוע שנסגר עם התנצלות והצהרה, או כטינה מתמשכת בקרב תומכי אבדיה על כך שהליגה שתקה.\n\nעבור אבדיה עצמו, הפרשה מוסיפה הסחת דעת מחוץ למגרש בעונה שבה, בנפרד, צורת הזריקה שלו כבר מעוררת ביקורת (ראו את עדכון השחקן בהמשך). שחקנים שהופכים לסמלים בוויכוחים שאין להם קשר להתנהלותם שלהם על המגרש – כפי שקורה לאבדיה מדי פעם בשל זהותו הלאומית – מגלים לא פעם שתשומת הלב ממשיכה לעקוב אחריהם בלי קשר לרמת המשחק שלהם.\n\n## מה לעקוב אחריו\n\nהאם ה-NBA או הוורייורס יפרסמו הצהרה רשמית כלשהי, והאם הורפורד תגיב שוב מעבר לתגובתה הראשונית. כדאי לעקוב גם אחרי האווירה סביב המשחקים הקרובים של אבדיה, כולל האופן שבו הפרשה מתקבלת בקרב אוהדי טרייל בלייזרס ובשוק של פורטלנד בכלל. נכון לדיווחי יום רביעי, אין סימן לכך שהליגה מתכננת להתערב."
+      },
+      "tags": [
+        "nba",
+        "deni-avdija",
+        "antisemitism"
+      ],
+      "sources": [
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "NBA veteran’s sister accuses Israeli NBA star Deni Avdija of killing children - World Israel News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnAyRUhJQ0ZSMXVIRXRNLWJ6Y0dIU3RhNG43QlllNE1Pb0hYeE0tbkFSbmFPVUJNZDZQTGpxRFN6c2IzMl83WElvX1NzdlFwbzdyckdOTk5raWNQaUFyYXBuNDlzWGNmemFXUjNoUTdEbVM1bVg2SXdZeTJQdi1oVTZRTjEtUjYybVBXOHN0RFR5WWJTRGlxTXBWbG96VVFycUdpdmZYMGvSAa4BQVVfeXFMUDVuYlRUZTNEWkhUQi1ma3RTSjFqX3JTSWNHc045c0lDQWZva1pKQ2JUc3I0eEpHdWxLdllFUG45ZTQtbmtDS2xQTi1iZWM4T3loamp5SHFzT3FTYnhFcGZEeTQ2T1hub29hYXIxM244RmIyck5GVlFTVjFfQWlnLUZZT3VGQzl2VzVOSkFqbTdsWGFLazNHUUFFaFZUWUVTOGl3cmYtYjBPSV9HN3p3?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "\"I Don’t Work for the NBA\": Anna Horford Doubles Down After Jewish Advocacy CEO Demands League Action Over Her Deni Avdija Remark - Sportskeeda",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbTYxdHRjUlBtS3JBMnl2aW4tX19nemFhSUhtRUc2dFZXYnFJdXVxNkxyb0ZaY2hPeEFnanRHY1BFZ2pqOXlPX3liYXlQQTJONHE4aldCMnhFRkZ3cTVDWHhYaHhMMlBRVUpxY0F6eG9JTUNqcm4za2E5RnRjUEFYRHRVVUJYNkRlN3d0RmFld1VUTWRSV1ZRbkNkRVgzeUNOSkstSkY2MGowbXpLUFJzQ3FHTEVFdjRaUkd1dERKb1NDOUMzcENSWk8ySUpDQlB1YXM5QldQOVZxSlhSTl92SExWQjBheXlGbFdLMUVabFlIQVRC?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Jewish Advocacy Leader Urges Warriors to Intervene After Al Horford’s Sister Makes Hurtful Deni Avdija Comments - EssentiallySports",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQVXc4Q0s3b20xc0JGLU5yTVNEQ2VxMXFNR05taHhiaUV1N3lfRzdoUXdxWjJOb0pibTFYbkd0Wk94Xzh1enhORFRHV2tQNUtRZ3FWNzJVQ1R6QTA0S1d0WHpoUDRueFoxdGZWYXVrTzc0MFNKd1FMYVJHeUNJWTFmd1d2d3RSb2lxLTg4ekdraUJCY05reTlJRnRQVTVJVFpCSDcyTDdiMEl6VWtzcThmV0dCN3V1NEtuWFlKUTNoNWQwdzdaLVo3ZzM4bm5SVmU5NkNCX2dTVXYtempNdnVScWJDak1oclJtNTN0a2x4RWhmRHE2RnYzVko5OTcwcWFNb1lxbW52Tl9IWDBaWDd6QmVmcw?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "NBA, Golden State Warriors Urged to Denounce ‘Blood Libel’ Targeting Israeli All-Star Deni Avdija - Algemeiner.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV21YcGhGLWJCTU5IUGhaYkE2ZGVQNGZZbzJLdHR3eXBmcEdHNFBnc1FUWUVaRWU3YUFkR3lGbnJFRl8zczFYSUtQRnp2TjlTX214eVdxbVc5b0k4QUNIVHdmbndDZjE5YkFHTkd3S2tXcHRnTmRWdWZabjhZTDRGY2lHLUFPTUl0OGdpUWdOTzRCNGF0ZXU2V1hLekZHRDIzSk9rSlRLVUI1OUdvVEdCd1VIUVJQc2lQdVpjcFZoeWJMcF9JWTFwZmpn?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "NBA player’s sister sparks outrage with fresh antisemitic jab at Deni Avdija - The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYm1NTTBvRGloelhmczlTVWx4aEYwVVZMUDNOYTFpMmVhQXZIcktyN29mT0R5ZjZ6TWxlRGtKSWZHaU16eTRBUmxzS1U2UFRHY1hkY1JMb1pDeU1YRkk5NmhQVDlNdWdqMzIzMzJFZlNSckptdlc1MHZ5ZkE0WGhGNFY1UXZNODE5cDM1OGpxMmhhUlBoaVFmVURnNUhpb2FvcENpSnpfZFFQZ9IBrwFBVV95cUxNZVp6al9aRmV6Z3JQQms0R1UxSl9Fd01BUXVmZXpSUU5YMHE0bXk5SmtOTVg0QzVTTXg0dk9JeDlEVWJGZUNNbWFxU25XazV0R0g1aVB3endMX3RfYlRwV1FzMjNOYWRzTlM1R2h1OG4wbjZyWHI4T2pSLXNUOEF1ZTR0MU8zQ0QwSWs5NXVJT2VKNHJmVWc1YkNuaG52UWxtcHloR2ZQeEZTRkhkdmhN?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Warriors Star’s Sister Calls Out Israel’s Deni Avdija in Stunning Outburst - Heavy.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQamlYamhzUzV4TE9pM0tBYzlQSTZrNFJ4dmxFaXBmNDVCa01RU3ZDLU9jNVdqbVdkRF9PdVAwamdua2hPZElrS1VLZUtTNXk1aElBRDc2YjhhTU1LYm00MVBmWmQ3eUNEYTJHM056UXBOcDFkaGNlbFlLeDVxWUxCaWxsWElqbFU?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "'This is a blood libel': NBA urged to condemn Anna Horford's attack on Deni Avdija - Ynetnews",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZjk0cUVROHRQckt4MmtBcWpqeEJsay05d2JGYzhvR0ZtZmJzcUUzYXd5a1dkMnBGLWRWalNaRm81Rk9EYXVWU0cySl9SRlVpd0NYUG1IUWhfN3pSaG9F?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "NBA Star Deni Avdija: Guilty of Being Israeli - HonestReporting",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsSGU2cjZqa2ZPd21xWTNUY1Q2b2JNUEkyTktyZjUwVmdkV0ZWRlRtUTJCSU5FMHdDVzFQbXNsR3pUVzFmODVFU29KbTFXRjRORlJZcWdQa1c1dklUeWxtR0x2MTJGVnY4U0ZJc1FBV2VJaGNvZ0pBQUxaODExdw?oc=5"
+        }
+      ]
+    }
+  ],
+  "israeli_players": [
+    {
+      "name": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "en": "Avdija's Trail Blazers were still in the first quarter against Brooklyn (20-18) when this went to press, so no final box score is available; this week's coverage has focused on a shooting and free-throw slump, plus the antisemitism controversy covered above, rather than game stats.",
+      "he": "משחק הטרייל בלייזרס מול ברוקלין היה עדיין ברבע הראשון (20-18) בזמן כתיבת העדכון, כך שאין תוצאת סיום זמינה; הסיקור השבוע התמקד בשפל בזריקות ובזריקות עונשין, וכן בפרשת האנטישמיות המתוארת למעלה, יותר מאשר בנתוני המשחק."
+    },
+    {
+      "name": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "en": "No box score is available for Saraf; the only update on him is that he is \"working on getting back to the team,\" with no further detail given.",
+      "he": "אין תוצאת משחק זמינה עבור סרף; העדכון היחיד עליו הוא שהוא \"עובד על החזרה לקבוצה\", ללא פרטים נוספים."
+    }
+  ],
+  "match_day": {
+    "is_match_day": true,
+    "events": [
+      {
+        "sport": "soccer",
+        "competition": "Premier League",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "kickoff_utc": "2026-12-30T19:30:00Z"
+      }
+    ]
+  }
+}

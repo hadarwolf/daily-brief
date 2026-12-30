@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-30",
+  "questions": [
+    {
+      "id": "quiz-cuba-strike-justification",
+      "section": "geopolitics",
+      "story_id": "us-strikes-cuba-naval-facility",
+      "answer_index": 0,
+      "en": {
+        "question": "What did the Trump administration's justification for the US strike on a Cuban naval facility partly rely on, according to Reuters?",
+        "options": [
+          "Intelligence from Israel alleging a Cuban drone threat",
+          "A formal request for help from Cuban opposition leaders",
+          "An attack on a US naval vessel in the Caribbean",
+          "Satellite images showing Cuban troop movements near Florida"
+        ],
+        "explanation": "The administration's justification reportedly rested partly on Israeli intelligence alleging a Cuban drone threat, though some analysts doubt Cuba has the capability to carry one out."
+      },
+      "he": {
+        "question": "על מה התבססה, לפי רויטרס, חלק מההצדקה של ממשל טראמפ לתקיפה האמריקאית במתקן ימי בקובה?",
+        "options": [
+          "מודיעין ישראלי שטען לאיום רחפנים קובני",
+          "פנייה רשמית לעזרה מצד מנהיגי האופוזיציה הקובנית",
+          "תקיפה על ספינת צי אמריקאית באזור הקריביים",
+          "תצלומי לוויין שהראו תנועות כוחות קובניים ליד פלורידה"
+        ],
+        "explanation": "ההצדקה של הממשל נשענה בחלקה, כך דיווחה רויטרס, על מודיעין ישראלי שטען לאיום רחפנים קובני, אף שחלק מהאנליסטים מטילים ספק ביכולת של קובה לבצע אותו."
+      }
+    },
+    {
+      "id": "quiz-glibc-bug-severity",
+      "section": "tech",
+      "story_id": "glibc-26-year-root-bug",
+      "answer_index": 3,
+      "en": {
+        "question": "What makes the newly disclosed glibc vulnerability especially alarming to security researchers?",
+        "options": [
+          "It lets a remote attacker take over any Linux server over the internet without credentials",
+          "It affects only a small, rarely used subset of embedded Linux devices",
+          "It was deliberately planted as a backdoor by a rogue contributor",
+          "It lets a user with basic unprivileged access become root without a password, and had gone undetected for 26 years"
+        ],
+        "explanation": "The bug lets a local unprivileged user escalate to root without a password, and had sat undetected in glibc — used by nearly all Linux systems — for 26 years."
+      },
+      "he": {
+        "question": "מה הופך את הפרצה שהתגלתה לאחרונה בספריית glibc למדאיגה במיוחד בעיני חוקרי אבטחה?",
+        "options": [
+          "היא מאפשרת לתוקף מרוחק להשתלט על כל שרת לינוקס דרך האינטרנט בלי פרטי התחברות",
+          "היא פוגעת רק בקבוצה קטנה ונדירה של מכשירי לינוקס משובצים",
+          "היא הושתלה בכוונה כדלת אחורית על ידי מתכנת פורע חוק",
+          "היא מאפשרת למשתמש רגיל ללא הרשאות להפוך למשתמש root בלי סיסמה, ונותרה בלתי מזוהה 26 שנה"
+        ],
+        "explanation": "הפרצה מאפשרת למשתמש מקומי ללא הרשאות להפוך ל-root בלי סיסמה, ונותרה בקוד של glibc — ספרייה שבה משתמשות כמעט כל מערכות הלינוקס — ללא זיהוי במשך 26 שנה."
+      }
+    },
+    {
+      "id": "quiz-budget-haredi-split",
+      "section": "israeli_politics",
+      "story_id": "two-year-budget-haredi-split",
+      "answer_index": 2,
+      "en": {
+        "question": "Why has the push for a two-year state budget split United Torah Judaism?",
+        "options": [
+          "The split is over which party will chair the Knesset Finance Committee",
+          "Degel HaTorah objects to funding allocated for secular education reforms",
+          "Allies of Agudat Yisrael's Yitzhak Goldknopf fear it would remove the ultra-Orthodox parties' main leverage over yeshiva conscription legislation",
+          "The ultra-Orthodox parties oppose any budget that increases defense spending"
+        ],
+        "explanation": "Agudat Yisrael's allies worry a two-year budget would remove their main point of leverage over conscription legislation for yeshiva students, while Degel HaTorah's allies see an advantage in it."
+      },
+      "he": {
+        "question": "מדוע הדחיפה לתקציב מדינה דו-שנתי פיצלה את יהדות התורה?",
+        "options": [
+          "הפילוג נסוב סביב השאלה איזו מפלגה תעמוד בראש ועדת הכספים של הכנסת",
+          "דגל התורה מתנגדת למימון שהוקצה לרפורמות בחינוך החילוני",
+          "בעלי בריתו של יו\"ר אגודת ישראל יצחק גולדקנופף חוששים שהיא תבטל את קלף המיקוח העיקרי של המפלגות החרדיות בנושא חוק הגיוס",
+          "המפלגות החרדיות מתנגדות לכל תקציב שמגדיל את הוצאות הביטחון"
+        ],
+        "explanation": "בעלי בריתו של גולדקנופף מאגודת ישראל חוששים שתקציב דו-שנתי יבטל את קלף המיקוח המרכזי שלהם בנושא חוק הגיוס לבני ישיבות, בעוד בעלי בריתו של ח\"כ יעקב אשר מדגל התורה רואים בכך יתרון."
+      }
+    }
+  ]
+}

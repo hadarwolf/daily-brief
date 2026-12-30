@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2026-12-30",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2026-12-30T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "word-sunk-cost-fallacy",
+      "kind": "word",
+      "en": {
+        "headline": "Sunk cost fallacy (כשל העלות השקועה)",
+        "scroll": "The mistake of continuing something because of what you've already invested, rather than what it's worth going forward.",
+        "coffee": "The sunk cost fallacy is the tendency to keep pouring time, money or effort into something because you've already spent so much on it — even when the smart move is to walk away. Economically, a sunk cost is gone no matter what you choose next, so it shouldn't affect future decisions, but psychologically it does anyway. Example: \"We've already spent two years building this feature — we can't scrap it now, that would be the sunk cost fallacy talking.\"",
+        "deep": "Use it when someone is justifying continuing a bad investment, project or relationship by pointing at how much has already gone into it, rather than what it will cost or earn from here. The common confusion is mixing it up with simply being patient or committed — sticking with a struggling project can be the right call, but only if the decision is based on its future prospects, not its past cost. A useful test: if you were starting fresh today, with no history, would you still choose this path? If not, the sunk cost fallacy is probably driving the decision.\n\nMore examples: \"The studio kept funding the sequel even after terrible test screenings — classic sunk cost fallacy.\" \"I know I paid for the gym membership, but going three more times this month won't un-waste that money.\" In Hebrew it's כשל העלות השקועה — literally the fallacy of the cost that has already sunk."
+      },
+      "he": {
+        "headline": "Sunk cost fallacy (כשל העלות השקועה)",
+        "scroll": "הטעות להמשיך במשהו בגלל מה שכבר השקעת בו, במקום לפי מה שהוא שווה מכאן ואילך.",
+        "coffee": "כשל העלות השקועה הוא הנטייה להמשיך להשקיע זמן, כסף או מאמץ במשהו רק בגלל שכבר השקעת בו הרבה – גם כשהצעד החכם הוא לפרוש. מבחינה כלכלית, עלות שקועה היא כסף שכבר אבד בכל מקרה, ולכן היא לא אמורה להשפיע על ההחלטה הבאה, אבל פסיכולוגית היא כן משפיעה. דוגמה: \"כבר השקענו שנתיים בבניית הפיצ'ר הזה, אי אפשר לזרוק אותו עכשיו\" – זה בדיוק כשל העלות השקועה מדבר.",
+        "deep": "משתמשים במונח כשמישהו מצדיק המשך השקעה גרועה – פרויקט, השקעה או אפילו מערכת יחסים – על בסיס כמה כבר הושקע בה, במקום לפי מה שהיא תעלה או תניב מכאן והלאה. הבלבול הנפוץ הוא לערבב בין זה לבין פשוט סבלנות או מחויבות: להישאר עם פרויקט מתקשה יכול להיות הצעד הנכון, אבל רק אם ההחלטה מבוססת על הסיכויים העתידיים שלו, לא על העלות שכבר הייתה. מבחן שימושי: אם היית מתחיל מאפס היום, בלי ההיסטוריה הזו, האם היית עדיין בוחר באותה דרך? אם לא, סביר שכשל העלות השקועה הוא זה שמנהל את ההחלטה.\n\nדוגמאות נוספות: \"האולפן המשיך לממן את ההמשך גם אחרי הקרנות ניסיון גרועות – כשל עלות שקועה קלאסי.\" \"אני יודע ששילמתי על המנוי לחדר כושר, אבל עוד שלוש פעמים החודש לא יבטלו את הבזבוז הזה.\" באנגלית קוראים לזה sunk cost fallacy."
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "economics"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-playing-with-house-money",
+      "kind": "word",
+      "en": {
+        "headline": "Playing with house money (לשחק בכסף של הבית)",
+        "scroll": "Taking bigger risks with profits you've already banked, since losing them feels less costly than losing your original stake.",
+        "coffee": "\"Playing with house money\" comes from gambling: once you're ahead, betting your winnings feels lower-stakes than betting your own original money, even though a dollar is a dollar. In business and investing it describes taking on more risk after an early win, funded by gains rather than fresh capital. Example: \"After the stock doubled, she pulled out half her original investment and is now playing with house money on the rest.\"",
+        "deep": "Use it to describe risk-taking that's psychologically easier because it's funded by prior gains rather than capital you had at risk from the start. The common confusion: it's often used approvingly (smart risk management — bank your principal, let profits ride), but it can also describe reckless overconfidence, where someone takes risks they'd never take with their original stake just because \"it's not really my money anymore.\"\n\nMore examples: \"The fund already returned investors' capital, so from here they're playing with house money.\" \"He sold half his shares after the IPO popped — now he's playing with house money on the rest.\" In Hebrew: לשחק בכסף של הבית."
+      },
+      "he": {
+        "headline": "Playing with house money (לשחק בכסף של הבית)",
+        "scroll": "לקחת סיכונים גדולים יותר עם רווחים שכבר נכסת, כי הפסד שלהם מרגיש פחות כואב מהפסד הקרן המקורית.",
+        "coffee": "הביטוי \"לשחק בכסף של הבית\" מגיע מעולם ההימורים: ברגע שאתה ברווח, להמר על הרווחים מרגיש פחות מסוכן מלהמר על הכסף המקורי שלך, למרות שדולר הוא דולר בכל מצב. בעסקים ובהשקעות משתמשים בביטוי לתאר לקיחת סיכון גדול יותר אחרי רווח מוקדם, במימון הרווחים ולא בהון חדש. דוגמה: \"אחרי שהמניה הכפילה את עצמה, היא משכה מחצית מההשקעה המקורית, ועכשיו היא משחקת בכסף של הבית עם השאר.\"",
+        "deep": "משתמשים בביטוי כדי לתאר נטילת סיכון שקל יותר מבחינה פסיכולוגית כי היא ממומנת מרווחים קודמים ולא מההון המקורי שעמד בסיכון מההתחלה. הבלבול הנפוץ: לפעמים משתמשים בביטוי בהקשר חיובי (ניהול סיכונים חכם – להחזיר את הקרן ולתת לרווחים לרוץ), אבל הוא יכול גם לתאר ביטחון עצמי פזיז, שבו מישהו לוקח סיכונים שלעולם לא היה לוקח עם הכסף המקורי שלו רק כי \"זה כבר לא באמת הכסף שלי\".\n\nדוגמאות נוספות: \"הקרן כבר החזירה למשקיעים את הקרן, אז מכאן הם משחקים בכסף של הבית.\" \"הוא מכר חצי מהמניות שלו אחרי שההנפקה הראשונית זינקה – עכשיו הוא משחק בכסף של הבית עם השאר.\""
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "investing"
+      ],
+      "sources": []
+    },
+    {
+      "id": "word-cut-your-losses",
+      "kind": "word",
+      "en": {
+        "headline": "Cut your losses (לחתוך את ההפסדים)",
+        "scroll": "Stopping a failing effort now, before it costs you even more, instead of hoping it turns around.",
+        "coffee": "To \"cut your losses\" means to walk away from a bad investment, project or position while there's still something left to save, rather than waiting for a recovery that may never come. It's the practical opposite of the sunk cost fallacy — it treats past spending as gone and focuses only on what happens next. Example: \"The product never found a market after three years; the board decided to cut their losses and shut it down.\"",
+        "deep": "Use it when a decision-maker chooses to stop, sell or abandon something that is losing money or value, specifically to limit further damage. People sometimes confuse cutting losses with giving up too early — the hard part in practice is telling the difference between a temporary setback worth riding out and a structural problem that will keep getting worse. A rough test traders use: if the original reason you got in no longer holds, that's a signal to cut losses rather than hope.\n\nMore examples: \"After burning through half its funding with no users, the startup cut its losses and returned what was left to investors.\" \"She cut her losses on the apartment and sold at a discount rather than keep paying a mortgage on an empty unit.\" In Hebrew: לחתוך את ההפסדים."
+      },
+      "he": {
+        "headline": "Cut your losses (לחתוך את ההפסדים)",
+        "scroll": "להפסיק מאמץ כושל עכשיו, לפני שהוא עולה עוד יותר, במקום לקוות שהמצב יתהפך.",
+        "coffee": "\"לחתוך את ההפסדים\" פירושו לפרוש מהשקעה, פרויקט או עמדה כושלים כל עוד נשאר משהו להציל, במקום לחכות להתאוששות שאולי לעולם לא תגיע. זה ההיפך המעשי מכשל העלות השקועה – הביטוי מתייחס להוצאה שכבר הייתה כאל עובדה גמורה ומתמקד רק במה שקורה מכאן והלאה. דוגמה: \"המוצר לא מצא שוק אחרי שלוש שנים; הדירקטוריון החליט לחתוך את ההפסדים ולסגור אותו.\"",
+        "deep": "משתמשים בביטוי כשמקבל ההחלטות בוחר להפסיק, למכור או לנטוש משהו שמאבד כסף או ערך, במטרה ספציפית לצמצם נזק נוסף. לפעמים מבלבלים בין חיתוך הפסדים לבין ויתור מוקדם מדי – בפועל, החלק הקשה הוא להבחין בין נסיגה זמנית ששווה לעבור אותה לבין בעיה מבנית שרק תחמיר. מבחן גס שסוחרים משתמשים בו: אם הסיבה המקורית שבגללה נכנסת להשקעה כבר לא תקפה, זה סימן לחתוך הפסדים במקום לקוות.\n\nדוגמאות נוספות: \"אחרי שהסטארט-אפ שרף חצי מהמימון בלי משתמשים, הוא חתך את ההפסדים והחזיר למשקיעים מה שנשאר.\" \"היא חתכה את ההפסדים על הדירה ומכרה בהנחה במקום להמשיך לשלם משכנתא על יחידה ריקה.\""
+      },
+      "tags": [
+        "vocabulary",
+        "business-english",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects",
+        "scroll": "A product gets more valuable to each user as more people use it — which is why some platforms become nearly impossible to dislodge once they're big enough.",
+        "coffee": "A network effect exists when a product or service becomes more useful as more people use it. A phone is useless if you're the only person who owns one; it becomes valuable precisely because enough other people also own one. The same logic drives messaging apps, marketplaces and social networks: each new user makes the product slightly better for everyone already on it.\n\nThis is what makes network effects such a powerful economic moat — a competitive advantage that's hard for rivals to copy. A better-designed competitor can still lose to an incumbent with more users, because being \"better\" matters less than being where everyone already is.",
+        "deep": "## The basic idea\n\nMost products get their value from what they do for one user at a time — a kettle boils water whether or not anyone else owns a kettle. Network-effect products are different: their value comes from the size and activity of the network itself, not just the product's own features.\n\n## A worked example\n\nImagine a messaging app with 10 users. Each user can message the other 9 — not very useful if the people you actually want to talk to aren't on it. Now imagine it grows to 10 million users. Suddenly almost everyone you know is probably already there, so joining costs you nothing and gives you access to nearly everyone. The app's code hasn't necessarily improved at all; its value went up purely because the network got bigger. Economists sometimes describe this with Metcalfe's Law, a rough rule of thumb that a network's value scales with roughly the square of the number of connected users — doubling the users can more than double the usefulness.\n\n## Why it matters for competition\n\nNetwork effects explain why a handful of platforms tend to dominate categories like social media, ride-hailing or app marketplaces, even against competitors offering arguably better products. A new entrant has to convince users to switch to a smaller network, which is less useful by definition until it reaches critical mass — a chicken-and-egg problem that is genuinely difficult to solve. This is also why early-stage network-effect businesses often lose money for years, deliberately subsidizing users to reach the size where the network itself becomes the product's main selling point, rather than any single feature.\n\n## The limits\n\nNetwork effects aren't infinite or permanent. Some networks suffer from congestion or quality decline once they get too big (a crowded marketplace full of low-quality listings, or a social feed drowning in spam), and users can migrate away if a new platform offers a genuinely different value proposition that doesn't depend on network size — or if regulation forces interoperability between rival networks, weakening the advantage of being the biggest."
+      },
+      "he": {
+        "headline": "אפקט רשת (network effects)",
+        "scroll": "מוצר נהיה שימושי יותר לכל משתמש ככל שיותר אנשים משתמשים בו – וזו הסיבה שחלק מהפלטפורמות כמעט בלתי אפשרי להזיז ברגע שהן גדולות מספיק.",
+        "coffee": "אפקט רשת קיים כאשר מוצר או שירות נהיים שימושיים יותר ככל שיותר אנשים משתמשים בהם. טלפון חסר תועלת אם אתה האדם היחיד שמחזיק אחד; הוא הופך לבעל ערך בדיוק כי מספיק אנשים אחרים מחזיקים גם הם טלפון. אותו היגיון מניע אפליקציות הודעות, פלטפורמות מסחר ורשתות חברתיות: כל משתמש חדש הופך את המוצר קצת יותר טוב עבור כל מי שכבר נמצא בו.\n\nזה מה שהופך אפקטי רשת לחפיר כלכלי (economic moat) עוצמתי כל כך – יתרון תחרותי שקשה למתחרים להעתיק. מתחרה עם מוצר מתוכנן טוב יותר עדיין יכול להפסיד לשחקן ותיק עם יותר משתמשים, כי \"להיות טוב יותר\" פחות חשוב מלהיות במקום שבו כולם כבר נמצאים.",
+        "deep": "## הרעיון הבסיסי\n\nרוב המוצרים מקבלים את הערך שלהם ממה שהם עושים עבור משתמש אחד בכל פעם – קומקום מרתיח מים בין אם מישהו אחר מחזיק קומקום ובין אם לא. מוצרים עם אפקט רשת שונים: הערך שלהם מגיע מהגודל והפעילות של הרשת עצמה, לא רק מהתכונות של המוצר עצמו.\n\n## דוגמה מפורטת\n\nדמיינו אפליקציית הודעות עם 10 משתמשים. כל משתמש יכול לשלוח הודעה ל-9 האחרים – לא שימושי במיוחד אם האנשים שבאמת רציתם לדבר איתם לא נמצאים שם. עכשיו דמיינו שהיא גדלה ל-10 מיליון משתמשים. פתאום כמעט כל מי שאתם מכירים כנראה כבר שם, כך שההצטרפות לא עולה לכם דבר ונותנת לכם גישה כמעט לכולם. הקוד של האפליקציה לא בהכרח השתפר בכלל; הערך שלה עלה אך ורק כי הרשת גדלה. כלכלנים לפעמים מתארים זאת באמצעות \"חוק מטקאלף\" (Metcalfe's Law), כלל אצבע גס שלפיו ערך הרשת גדל בערך ביחס לריבוע מספר המשתמשים המחוברים – הכפלת מספר המשתמשים יכולה להגדיל את התועלת ביותר מפי שניים.\n\n## למה זה חשוב לתחרות\n\nאפקטי רשת מסבירים למה קומץ פלטפורמות נוטות לשלוט בקטגוריות כמו רשתות חברתיות, הזמנת נסיעות או חנויות אפליקציות, גם מול מתחרים שמציעים מוצרים שאפשר לטעון שהם טובים יותר. שחקן חדש צריך לשכנע משתמשים לעבור לרשת קטנה יותר, שמעצם הגדרתה פחות שימושית עד שהיא מגיעה למסה קריטית – בעיה של \"מה קדם למה\" שקשה באמת לפתור. זו גם הסיבה שעסקים מבוססי אפקט רשת בשלב מוקדם מפסידים כסף לעיתים קרובות במשך שנים, ומסבסדים במכוון משתמשים כדי להגיע לגודל שבו הרשת עצמה הופכת ליתרון המכירה העיקרי של המוצר, ולא תכונה בודדת כלשהי.\n\n## המגבלות\n\nאפקטי רשת אינם אינסופיים או קבועים. חלק מהרשתות סובלות מעומס יתר או ירידה באיכות ברגע שהן גדלות מדי (שוק מלא במודעות באיכות נמוכה, או פיד חברתי טובע בספאם), ומשתמשים יכולים לעבור הלאה אם פלטפורמה חדשה מציעה הצעת ערך שונה באמת שלא תלויה בגודל הרשת – או אם רגולציה כופה יכולת פעולה הדדית (interoperability) בין רשתות מתחרות, מה שמחליש את היתרון של להיות הגדול ביותר."
+      },
+      "tags": [
+        "economics",
+        "network-effects",
+        "tech"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-saddam-hussein-execution",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "2006: Saddam Hussein is executed after being convicted of crimes against humanity",
+        "scroll": "On this day in 2006, former Iraqi president Saddam Hussein was executed after the Iraqi High Tribunal convicted him of crimes against humanity.",
+        "coffee": "On 30 December 2006, Saddam Hussein — Iraq's president from 1979 until the 2003 US-led invasion toppled him — was executed after the Iraqi High Tribunal found him guilty of crimes against humanity. He had led Iraq for close to a quarter-century, including as prime minister in two separate stretches, and had risen through the Ba'ath Party before ultimately shaping it into the authoritarian vehicle of his own rule.\n\nThe execution closed out one of the defining storylines of the post-9/11 Middle East: a leader removed by foreign invasion, tried by a tribunal set up under the new Iraqi state, and executed under its authority rather than killed in the fighting itself. It remains one of the most consequential events of the 2003 Iraq War's aftermath, both for how Iraq's new institutions chose to handle a deposed dictator and for how it was received across a region still absorbing the invasion's shockwaves.",
+        "deep": "## Background\n\nSaddam Hussein ruled Iraq as president from 1979 to 2003, after rising through the Ba'ath Party, an organization that had originally mixed Arab nationalism with socialist politics before, under his leadership, hardening into a vehicle for centralized, authoritarian rule. He had earlier served as prime minister in two separate periods. His decades in power were marked by wars with neighboring Iran and later the invasion of Kuwait, and by a domestic security apparatus that gave him near-total control over Iraqi political life.\n\n## The event\n\nThe US-led invasion of Iraq in 2003 removed Saddam from power; he was captured by American forces later that year and handed over to Iraqi authorities for trial. The Iraqi High Tribunal, a court created specifically to try members of the former regime, convicted him of crimes against humanity. He was executed on 30 December 2006.\n\n## Why it mattered\n\nThe execution was one of the clearest full-circle moments of the Iraq War: a leader deposed by foreign military force was ultimately put to death not on a battlefield but through a legal process run by the state built to replace him. That distinction mattered enormously to how the event was perceived — supporters of the new Iraqi order saw it as accountability finally reaching a dictator responsible for immense suffering, while critics across the region and beyond focused on the chaotic circumstances of the execution itself and on what his death meant for an Iraq already sliding toward sectarian violence.\n\n## What followed\n\nSaddam's execution did not stabilize Iraq. The country continued to experience severe sectarian conflict in the years that followed, and debates over the legitimacy and conduct of his trial persisted long after his death. The episode remains a reference point in discussions of transitional justice — how societies hold former rulers accountable after regime change — and of the broader, still-contested legacy of the 2003 invasion."
+      },
+      "he": {
+        "headline": "2006: סדאם חוסיין הוצא להורג לאחר שהורשע בפשעים נגד האנושות",
+        "scroll": "ב-30 בדצמבר 2006 הוצא להורג נשיא עיראק לשעבר סדאם חוסיין, לאחר שבית הדין העיראקי העליון הרשיע אותו בפשעים נגד האנושות.",
+        "coffee": "ב-30 בדצמבר 2006 הוצא להורג סדאם חוסיין – נשיא עיראק משנת 1979 ועד שהפלישה בהובלת ארצות הברית ב-2003 הדיחה אותו – לאחר שבית הדין העיראקי העליון הרשיע אותו בפשעים נגד האנושות. הוא עמד בראש עיראק במשך כמעט רבע מאה, ובהם שתי תקופות כראש ממשלה, ועלה לבכירות במפלגת הבעת' עד שעיצב אותה בסופו של דבר לכלי שלטוני אוטוריטרי לשירות שלטונו.\n\nההוצאה להורג סגרה אחד מקווי העלילה המרכזיים של המזרח התיכון שלאחר ה-11 בספטמבר: מנהיג שהודח בפלישה זרה, הועמד לדין בבית דין שהוקם תחת המדינה העיראקית החדשה, והוצא להורג מכוח סמכותה ולא נהרג בלחימה עצמה. זהו עדיין אחד האירועים המשמעותיים ביותר בתקופה שלאחר מלחמת עיראק של 2003, הן באופן שבו בחרו המוסדות העיראקיים החדשים להתמודד עם רודן שהודח, והן באופן שבו הדבר התקבל באזור שעדיין ספג את גלי ההדף של הפלישה.",
+        "deep": "## רקע\n\nסדאם חוסיין שלט בעיראק כנשיא בין 1979 ל-2003, אחרי שעלה בשורות מפלגת הבעת' – ארגון שבתחילתו שילב בין לאומיות ערבית לפוליטיקה סוציאליסטית, לפני שתחת הנהגתו התקשה לכלי שלטון מרכזי ואוטוריטרי. קודם לכן כיהן כראש ממשלה בשתי תקופות נפרדות. עשרותיו בשלטון התאפיינו במלחמות עם איראן השכנה ולאחר מכן בפלישה לכווית, ובמנגנון ביטחוני פנימי שהעניק לו שליטה כמעט מוחלטת על החיים הפוליטיים בעיראק.\n\n## האירוע\n\nהפלישה לעיראק בהובלת ארצות הברית ב-2003 הדיחה את סדאם מהשלטון; הוא נתפס בידי הכוחות האמריקאים באותה שנה והועבר לרשויות העיראקיות למשפט. בית הדין העיראקי העליון, שהוקם במיוחד כדי להעמיד לדין בכירים מהמשטר הקודם, הרשיע אותו בפשעים נגד האנושות. הוא הוצא להורג ב-30 בדצמבר 2006.\n\n## למה זה היה משמעותי\n\nההוצאה להורג הייתה אחד מרגעי הסגירה הברורים ביותר של מלחמת עיראק: מנהיג שהודח בכוח צבאי זר הומת בסופו של דבר לא בשדה קרב אלא בהליך משפטי שניהלה המדינה שהוקמה להחליף אותו. להבחנה הזו הייתה השפעה עצומה על האופן שבו האירוע התקבל – תומכי הסדר העיראקי החדש ראו בכך דין וחשבון שסוף סוף הגיע לרודן האחראי לסבל עצום, בעוד מבקרים באזור ומחוצה לו התמקדו בנסיבות הכאוטיות של ההוצאה להורג עצמה ובמשמעות מותו עבור עיראק שכבר גלשה לאלימות עדתית.\n\n## מה קרה אחר כך\n\nההוצאה להורג של סדאם לא ייצבה את עיראק. המדינה המשיכה לחוות סכסוך עדתי חמור בשנים שלאחר מכן, והוויכוחים על הלגיטימיות וההתנהלות של משפטו נמשכו זמן רב אחרי מותו. הפרשה נותרה נקודת ייחוס בדיונים על צדק מעברי – האופן שבו חברות מעמידות לדין שליטים לשעבר אחרי שינוי משטר – ועל המורשת הרחבה והשנויה במחלוקת עדיין של הפלישה ב-2003."
+      },
+      "tags": [
+        "history",
+        "iraq",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "2006: Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal.",
+          "url": "https://en.wikipedia.org/wiki/Saddam_Hussein"
+        }
+      ]
+    }
+  ]
+}

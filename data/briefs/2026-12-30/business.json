@@ -1,0 +1,111 @@
+{
+  "section": "business",
+  "date": "2026-12-30",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-30T03:48:19+00:00",
+  "stories": [
+    {
+      "id": "ai-trade-death-cross-markets",
+      "kind": "analysis",
+      "en": {
+        "headline": "Wall Street's AI Trade Wobbles as Stocks Flash a 'Death Cross'",
+        "scroll": "The S&P 500 just formed a bearish 'death cross' as AI-stock doubts, chip-export fears and a slumping Samsung show investors reassessing the AI boom's risks.",
+        "coffee": "The S&P 500 sent a \"death cross\" signal this week — its 50-day average falling below its 200-day average, a technical pattern traders read as a sign that short-term momentum has turned decisively negative. It capped a stretch in which US stocks fell on worries about a tougher government approach to reining in AI model developers over cybersecurity risks, alongside climbing Treasury yields.\n\nThe unease is global. Samsung Electronics shares are headed for their worst quarter since 2000 as doubts grow about near-term profits from AI-driven demand for memory chips, even as emerging-market tech stocks bounced back the same day those concerns briefly eased. Washington is adding another layer of risk: tech CEOs including Elon Musk, Mark Zuckerberg and the heads of OpenAI, Anthropic and Google are due to testify before Congress on AI safety on February 9, and new disclosure rules around chip sales are already creating what traders call \"blind spots\" in assessing which companies are exposed to export-control risk.\n\nNone of this has stopped dealmaking: AI-linked megadeals have pushed global M&A past $5 trillion this year, the second-biggest year on record. Options traders, for their part, are already positioning for a tech rebound in early 2027.",
+        "deep": "## Background\n\nA \"death cross\" is a basic piece of chart-reading traders watch for: it happens when a stock index's 50-day moving average — a rough gauge of recent momentum — crosses below its 200-day moving average, a gauge of the longer-term trend. It doesn't predict anything by itself; it's a lagging signal that short-term price action has already turned worse than the long-term trend for long enough to drag the shorter average down through the longer one. But because so many traders watch for it, a death cross can become partly self-fulfilling: it triggers selling from momentum-following strategies, which pushes prices down further.\n\nThe S&P 500 formed exactly this pattern this past week, driven largely by a reassessment of the artificial intelligence trade that had powered much of the index's gains earlier in 2026. Markets had priced in years of AI-driven capital spending, chip demand and productivity gains; the past week has been about investors pricing in the risks to that story instead.\n\n## The story\n\nThree threads are feeding the same reassessment. First, the chip cycle itself: Samsung Electronics, one of the two dominant makers of the memory chips that feed AI data centers, is heading for its worst quarter since 2000, as doubts grow about whether AI-driven demand can keep memory-chip prices and margins as high as the market had assumed. If the company that makes the chips is signaling caution, that reads across to every company whose earnings story depends on AI infrastructure spending continuing at its recent pace.\n\nSecond, policy risk: Congress has scheduled a hearing for February 9 at which the CEOs of Meta, xAI (Musk), OpenAI, Anthropic and Google will testify on AI safety, following moves in Washington toward tighter rules on model developers over cybersecurity concerns. Separately, new disclosure requirements tied to chip-smuggling investigations mean investors increasingly have to guess which companies are exposed to export-control risk, rather than being told directly — a change traders describe as creating \"blind spots\" rather than removing them.\n\nThird, the deal boom hasn't stopped even as sentiment has soured: AI-linked megadeals have pushed global M&A volumes above $5 trillion for the year, the second-highest total on record. That's a reminder that a stock-market wobble and a dealmaking boom aren't contradictory — mergers and acquisitions are often negotiated and financed over many months, so they can keep closing even as the public market reassesses the same companies' near-term prospects in real time.\n\n## Second-order effects\n\nThe combination matters because it separates two different kinds of AI-trade risk that had been blurred together during the boom: a cyclical risk (will chip demand and pricing hold up quarter to quarter) and a policy risk (will governments restrict what AI companies can build, sell or export). A cyclical dip can reverse quickly if demand data improves; a policy shift is slower-moving but can be more permanent, since it can reshape who is allowed to sell to whom. Companies exposed mainly to the cyclical risk — memory-chip makers like Samsung, for instance — may recover within a quarter or two if demand data turns. Those exposed to the policy risk, including firms whose business model depends on access to specific export markets, face a less predictable timeline tied to Congress and regulators rather than to their own sales pipeline.\n\nFor dealmakers, the record M&A total suggests boards and investment committees are still betting on the multi-year AI buildout even as public-market sentiment wobbles week to week — a split between \"patient capital\" locked into long-term bets and \"fast capital\" in liquid markets that reprices daily on headlines.\n\n## What to watch\n\nThe February 9 congressional hearing is the clearest scheduled catalyst: watch for signals on whether lawmakers push specific new restrictions (which would harden the policy-risk side of the story) or mostly use it for political theater (which would leave the cyclical chip story as the dominant driver). Also watch Samsung's and other chipmakers' next earnings for whether the memory-chip demand slowdown is confirmed in hard numbers or turns out to be sentiment running ahead of the data — and whether options traders betting on an early-2027 tech rebound turn out to be right."
+      },
+      "he": {
+        "headline": "ה'סחר בבינה המלאכותית' של וול סטריט נתקל במהמורה: מדד המניות מאותת 'מצלב מוות'",
+        "scroll": "מדד S&P 500 יצר השבוע 'מצלב מוות' (death cross) שלילי, כשחששות משבבי בינה מלאכותית, בקרת יצוא שבבים ורבעון חלש בסמסונג מעידים שהמשקיעים מעריכים מחדש את סיכוני הבינה המלאכותית.",
+        "coffee": "מדד S&P 500 האמריקאי שלח השבוע אות טכני בשם 'מצלב מוות' (death cross) – מצב שבו הממוצע הנע (moving average) ל-50 יום של המדד יורד מתחת לממוצע הנע ל-200 יום, תבנית שסוחרים קוראים כסימן לכך שהמומנטום (momentum) לטווח הקצר התהפך באופן משמעותי לרעה. זה בא בעקבות ירידות במניות האמריקאיות על רקע חששות מגישה ממשלתית מחמירה יותר כלפי מפתחי מודלים של בינה מלאכותית, על רקע סיכוני סייבר, לצד עלייה בתשואות האג\"ח הממשלתיות.\n\nאי השקט הוא גלובלי: מניית סמסונג אלקטרוניקס בדרך לרבעון הגרוע ביותר שלה מאז 2000, כשגוברים הספקות לגבי הרווחיות הקרובה מהביקוש לשבבי זיכרון המונע מבינה מלאכותית – גם אם מניות הטכנולוגיה בשווקים המתעוררים התאוששו באותו יום שבו החששות האלה נרגעו זמנית. וושינגטון מוסיפה שכבת סיכון נוספת: מנכ\"לים בכירים בטכנולוגיה, ובהם אילון מאסק, מארק צוקרברג ומנהלי OpenAI, Anthropic וגוגל, צפויים להעיד בפני הקונגרס בנושא בטיחות בינה מלאכותית ב-9 בפברואר, וכללי גילוי חדשים סביב מכירות שבבים כבר יוצרים מה שסוחרים מכנים 'נקודות עיוורון' בניסיון להעריך אילו חברות חשופות לסיכוני בקרת יצוא (export controls).\n\nכל זה לא עצר את פעילות העסקות: מיזוגים ורכישות (M&A) בהובלת בינה מלאכותית העלו את היקף העסקות הגלובלי מעל 5 טריליון דולר השנה – השנה השנייה בגודלה בהיסטוריה. סוחרי אופציות, מצידם, כבר ממצבים את עצמם לקראת התאוששות במניות הטכנולוגיה בתחילת 2027.",
+        "deep": "## רקע\n\n'מצלב מוות' (death cross) הוא כלי בסיסי בקריאת גרפים שסוחרים עוקבים אחריו: הוא מתרחש כשהממוצע הנע (moving average) ל-50 יום של מדד מניות – מדד גס למומנטום (momentum) לטווח הקצר – יורד מתחת לממוצע הנע ל-200 יום, שמייצג את המגמה ארוכת הטווח. הוא לא מנבא דבר כשלעצמו; מדובר באות מפגר שמציין שהביצועים לטווח הקצר כבר נחלשו מספיק זמן כדי למשוך את הממוצע הקצר מתחת לארוך. אבל מכיוון שסוחרים רבים כל כך עוקבים אחריו, מצלב מוות יכול להפוך לנבואה שמגשימה את עצמה חלקית: הוא מפעיל מכירות מצד אסטרטגיות שעוקבות אחר מומנטום, מה שדוחף את המחירים עוד יותר למטה.\n\nמדד S&P 500 יצר בדיוק את התבנית הזו במהלך השבוע האחרון, בעיקר כתוצאה מהערכה מחדש של 'סחר הבינה המלאכותית' שהניע חלק ניכר מעליות המדד מוקדם יותר ב-2026. השווקים תמחרו שנים של השקעות הון (capex) מונעות בינה מלאכותית, ביקוש לשבבים ושיפורי תפוקה; השבוע האחרון עסק בתמחור מחדש של הסיכונים לתרחיש הזה.\n\n## הסיפור\n\nשלושה חוטים מזינים את אותה הערכה מחדש. ראשית, מחזור השבבים עצמו: סמסונג אלקטרוניקס, אחת משתי היצרניות הדומיננטיות של שבבי הזיכרון שמזינים את מרכזי הנתונים של הבינה המלאכותית, בדרך לרבעון הגרוע ביותר שלה מאז 2000, כשגוברים הספקות אם הביקוש המונע מבינה מלאכותית יכול לשמר את מחירי שבבי הזיכרון ואת שולי הרווח בגובה שהשוק הניח. אם החברה שמייצרת את השבבים משדרת זהירות, זה משליך על כל חברה שסיפור הרווחים שלה תלוי בהמשך קצב ההשקעה הנוכחי בתשתיות בינה מלאכותית.\n\nשנית, סיכון רגולטורי: הקונגרס קבע דיון שימוע ל-9 בפברואר, שבו יעידו מנכ\"לים של מטא, xAI (מאסק), OpenAI, Anthropic וגוגל בנושא בטיחות בינה מלאכותית, על רקע מהלכים בוושינגטון לכיוון כללים מחמירים יותר כלפי מפתחי מודלים בשל חששות סייבר. בנפרד, דרישות גילוי חדשות הקשורות לחקירות הברחת שבבים משמעותן שמשקיעים נאלצים יותר ויותר לנחש אילו חברות חשופות לסיכון בקרת יצוא (export controls), במקום לקבל על כך מידע ישיר – שינוי שסוחרים מתארים כיוצר 'נקודות עיוורון' ולא כמסיר אותן.\n\nשלישית, גל העסקות לא נעצר גם כשהסנטימנט התכרסם: עסקות ענק בהובלת בינה מלאכותית העלו את היקף המיזוגים והרכישות (M&A) הגלובלי מעל 5 טריליון דולר השנה, השני בגודלו בהיסטוריה. זו תזכורת לכך שתנודתיות בשוק המניות וגל עסקות אינם בהכרח סותרים – עסקות מיזוג ורכישה נסגרות לרוב אחרי משא ומתן ומימון שנמשכים חודשים רבים, כך שהן יכולות להמשיך להיסגר גם כשהשוק הציבורי מעריך מחדש בזמן אמת את הסיכויים הקרובים של אותן חברות עצמן.\n\n## השפעות מדרגה שנייה\n\nהשילוב הזה חשוב כי הוא מפריד בין שני סוגי סיכון ב'סחר הבינה המלאכותית' שהתערבבו יחד בזמן הגאות: סיכון מחזורי (האם הביקוש והתמחור של שבבים יחזיקו מעמד מרבעון לרבעון) וסיכון רגולטורי (האם ממשלות יגבילו מה שחברות בינה מלאכותית רשאיות לבנות, למכור או לייצא). ירידה מחזורית יכולה להתהפך במהירות אם נתוני הביקוש משתפרים; שינוי רגולטורי איטי יותר אך עלול להיות קבוע יותר, מכיוון שהוא יכול לעצב מחדש מי רשאי למכור למי. חברות שחשופות בעיקר לסיכון המחזורי – יצרניות שבבי זיכרון כמו סמסונג, לדוגמה – עשויות להתאושש בתוך רבעון או שניים אם נתוני הביקוש יתהפכו. אלה שחשופות לסיכון הרגולטורי, כולל חברות שמודל העסקים שלהן תלוי בגישה לשווקי ייצוא מסוימים, ניצבות מול לוח זמנים פחות צפוי שתלוי בקונגרס וברגולטורים ולא בצנרת המכירות שלהן.\n\nעבור עושי העסקות, היקף השיא במיזוגים ורכישות מרמז שדירקטוריונים וועדות השקעה עדיין מהמרים על בניית הבינה המלאכותית ארוכת השנים, גם כששוק המניות הציבורי מתנדנד משבוע לשבוע – פיצול בין 'הון סבלני' שנעול בהימורים ארוכי טווח לבין 'הון מהיר' בשווקים הנזילים שמתמחר מחדש כל יום לפי הכותרות.\n\n## מה לעקוב אחריו\n\nדיון השימוע בקונגרס ב-9 בפברואר הוא הקטליזטור המתוזמן הברור ביותר: כדאי לעקוב אם המחוקקים יידחפו להגבלות חדשות וספציפיות (מה שיחזק את צד הסיכון הרגולטורי בסיפור) או שישתמשו בו בעיקר כתיאטרון פוליטי (מה שישאיר את סיפור מחזור השבבים כגורם הדומיננטי). כדאי לעקוב גם אחרי דוחות הרווח הבאים של סמסונג ויצרניות שבבים אחרות, כדי לראות אם ההאטה בביקוש לשבבי זיכרון מתאמתת במספרים קשיחים או שמדובר בסנטימנט שרץ לפני הנתונים – ואם סוחרי האופציות שמהמרים על התאוששות בטכנולוגיה בתחילת 2027 יתבררו כצודקים."
+      },
+      "tags": [
+        "ai",
+        "stock-market",
+        "semiconductors",
+        "macro"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "AI-driven megadeals push global M&A above $5tn",
+          "url": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "The Misguided Government Rule Creating AI Blind Spots",
+          "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4224.96,
+      "prev_close": 4219.3301,
+      "change_pct": 0.13,
+      "as_of": "2026-12-29"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7393.3999,
+      "prev_close": 7418.9702,
+      "change_pct": -0.34,
+      "as_of": "2026-12-29"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3155,
+      "prev_close": 3.3168,
+      "change_pct": -0.04,
+      "as_of": "2026-12-30"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 86.47,
+      "prev_close": 90.15,
+      "change_pct": -4.08,
+      "as_of": "2026-12-29"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 48091.1602,
+      "prev_close": 48965.0312,
+      "change_pct": -1.78,
+      "as_of": "2026-12-30"
+    }
+  }
+}
