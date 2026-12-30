@@ -92,99 +92,117 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "geektime#0",
+     "title": "בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא",
+     "published": "2026-12-30T08:43:35+00:00",
+     "summary": "\"אני לא מבין למה שמישהו שמאמין ש-AI יחסל את רוב המשרות ויהפוך את האנושות לרלוונטית הרבה פחות ימהר לבנות את העתיד הזה\". את הדברים הללו כתב באוגוסט האחרון מארק צוקרברג, מנכ\"ל ומייסד מטא, במניפסט שפרסם. מתברר שבאותו קיץ בדיוק, מי שצוקרברג בחר שיעמוד בראש חטיבת ה-AI שלו סיפק תשובה די מעניינת לשאלה הזאת. גם את […] The post בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא appeared first on ג"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה",
+     "published": "2026-12-30T07:46:22+00:00",
+     "summary": "מאז שמהפכת ה-AI הגיעה בחסות השקת ChatGPT, נדמה שגוגל מוצאת את עצמה שוב ושוב משתרכת מאחורי המתחרות, שמכתיבות את הקצב ואת הטרנדים החדשים בתחום. עכשיו, סוף סוף, נראה שגוגל יכולה לרשום לזכותה רגע מכונן שבו היא מקדימה את כל המתחרות הגדולות. זה קורה כשהיא מדווחת על אחד המקרים הראשונים בהם האקר הצליח לגנוב את הקוד […] The post הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה app"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "אקזיט אחרון ל-2026: הסטארטאפ PlainID נרכש על ידי חברה אמריקאית",
+     "published": "2026-12-30T06:42:25+00:00",
+     "summary": "אקזיט חדש, רגע לפני סוף 2026. חברת הסייבר האמריקאית Entrust הודיעה אמש (ג') כי רכשה את הסטארטאפ הישראלי PlainID, המפתח מערכת לניהול הרשאות בארגונים. החברות לא חשפו את סכום הרכישה, אך על פי הערכות מדובר בעסקה של כ-200 מיליון דולר. \"למי מותר לגשת למה\" הרעיון ל-PlainID נולד כשאורן אוחיון הראל שימש כסגן מנהל אבטחת המידע […] The post אקזיט אחרון ל-2026: הסטארטאפ PlainID נרכש על ידי חברה אמריקאית appear"
+    },
+    {
+     "ref": "geektime#3",
+     "title": "יבש בלינקדאין? קבלו 6 משרות חדשות שהתפרסמו אצלנו הרגע",
+     "published": "2026-12-30T06:00:26+00:00",
+     "summary": "מחפשים עבודה בהייטק? אם אתם רוצים להתקדם לתפקיד הבא שלכם, אז הגעתם למקום הנכון: כאן תמצאו את המשרות הכי חמות שהרגע נפתחו, עברו את הסינון שלנו ומוגשות לכם בזריזות, לפני שייעלמו. לכם נותר רק לרענן את הקו\"ח ולהגיש מועמדות. את החברות המגייסות תוכלו להכיר לעומק ב-Geektime Insider. אתם מוזמנים לקרוא את הסיפור של כל חברה […] The post יבש בלינקדאין? קבלו 6 משרות חדשות שהתפרסמו אצלנו הרגע appeared first on"
+    },
+    {
+     "ref": "geektime#4",
      "title": "מנכ\"ל אלביט מכר מניות בכמעט 100 מיליון דולר",
      "published": "2026-12-29T14:03:21+00:00",
      "summary": "אם רצינו עוד הוכחה למקום הבולט וההצלחה של הדיפנס-טק הישראלי, הדיווח האחרון של אלביט לרשות ניירות הערך האמריקאית מספק אותה ובגדול. זה קורה כששמונה מבכירי החברה מימשו בימים האחרונים אופציות ומניות בהיקף מצטבר של כ-176 מיליון דולר, שהם כ-580 מיליון שקל. כמעט 100 מיליון דולר למנכ\"ל נשיא ומנכ\"ל Elbit, בצלאל מכליס, מכר מניות בכ-97.6 מיליון […] The post מנכ\"ל אלביט מכר מניות בכמעט 100 מיליון דולר appeare"
     },
     {
-     "ref": "geektime#1",
+     "ref": "geektime#5",
      "title": "אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת עליו פרטים חדשים",
      "published": "2026-12-29T12:00:25+00:00",
      "summary": "חשבתם שברחתם מכלי המעקב של אנת'רופיק כשאתם משתמשים בקלוד בסמארטפון? תחשבו שוב. אחרי הסערה סביב Umber Finch בדסקטופ, החברה יוצאת בהודעה חריגה, מתנצלת וחושפת שגם אפליקציות המובייל לא נשארו מחוץ ל\"ניסוי\" שלה – אבל משאירה לא מעט שאלות פתוחות. ומה בדיוק אספתם מהטלפון שלנו? אחרי שעובד באנת'רופיק הגיב ב-X לסערה הראשונית סביב גילויו של Umber […] The post אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת "
     },
     {
-     "ref": "geektime#2",
+     "ref": "geektime#6",
      "title": "\"אין כבר טעם בלימוד תכנות מעשי\": רן בר-זיק משחרר את ספרי התכנות שלו בחינם",
      "published": "2026-12-29T10:16:28+00:00",
      "summary": "נראה שהתחום הראשון שהשתנה מקצה לקצה בעקבות מהפכת ה-AI הוא תחום התכנות. דווקא מי שהחזיקו בידע שבנה את המערכות המתוחכמות ביותר גילו שהם כבר לא המחזיקים הבלעדיים בו, והתפקיד של המתכנת הקלאסי נאלץ לעבור אבולוציה מהירה מאוד – לא פעם לבייביסיטרים של קלוד קוד או Cursor ולמאשרים אוטומטיים לאמיצים ביניהם. אם אתם מחפשים עוד עדות […] The post \"אין כבר טעם בלימוד תכנות מעשי\": רן בר-זיק משחרר את ספרי התכנות של"
     },
     {
-     "ref": "geektime#3",
+     "ref": "geektime#7",
      "title": "פיצ'ר חדש של OpenAI מקל על בניית אפליקציות לאייפון, ולא בטוח שאפל תאהב את זה",
      "published": "2026-12-29T08:42:35+00:00",
      "summary": "מפתחי iOS יודעים שכדי לבדוק איך האפליקציה שלהם באמת מתנהגת באייפון, הם צריכים לפתוח את המק ולהכין את Xcode. עכשיו OpenAI מנסה לשחרר אותם – ואת כל מי שרוצה לפתח אפליקציה לאייפון – עם פיצ'ר חדש ל-Codex Cloud שמאפשר לבנות ולבדוק אפליקציות ישירות מהאייפון. אז מתי בכל זאת תצטרכו מק, ומה אפל חושבת על המהלך? […] The post פיצ'ר חדש של OpenAI מקל על בניית אפליקציות לאייפון, ולא בטוח שאפל תאהב את זה appeare"
     },
     {
-     "ref": "geektime#4",
+     "ref": "geektime#8",
      "title": "מיליון רחפנים ועשרות אלפי רובוטים: צה\"ל חושף את זרוע הרובוטיקה החדשה",
      "published": "2026-12-29T08:06:51+00:00",
      "summary": "צה\"ל הכריז אתמול (ב') על הקמת הזרוע הרביעית שלו: זרוע הרובוטיקה, האוטונומיה והעומק או רא\"מ, כי צה\"ל אז חייבים קיצור. מי שיעמוד בראש הזרוע החדשה היא לא סקיינט אלא אלוף דן גולדפוס, והחיילים תחתיו יסתובבו עם \"כומתת מיינקראפט\" בצבע טורקיז בהיר מפוקסל. אבל גם אם נתעלם רגע מהכומתה ה… \"מיוחדת\" נקרא לזה… מסתתר יעד שאפתני […] The post מיליון רחפנים ועשרות אלפי רובוטים: צה\"ל חושף את זרוע הרובוטיקה החדשה app"
     },
     {
-     "ref": "geektime#5",
+     "ref": "geektime#9",
      "title": "ישראכרט תרכוש את ONE ZERO ב-750 מיליון שקל",
      "published": "2026-12-29T06:56:40+00:00",
      "summary": "בחודש שעבר הכחיש אמנון שעשוע את הדיווחים על כך שהוא מחפש רוכש לבנק הדיגיטלי ONE ZERO, ואף טען אז כי \"המידע לא נכון. יש שיחות על השקעות על white label וכדומה\". אבל עכשיו מתברר שבמקביל, ישראכרט חתמה על מזכר הבנות לרכישת הבנק תמורת 750 מיליון שקל, בעסקה שעשויה להגיע ל-870 מיליון שקל. 300 מיליון במזומן […] The post ישראכרט תרכוש את ONE ZERO ב-750 מיליון שקל appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#6",
+     "ref": "geektime#10",
      "title": "80 אלף עסקים, מיליון וחצי משתמשים וגג אחד עם שקיעה שווה בתל אביב",
      "published": "2026-12-28T16:00:35+00:00",
      "summary": "אנחנו אולי רגילים ליום-יום שלנו מול הלפטופ והמסכים הרחבים, אבל בתכלס 80% מהעובדים בעולם בכלל לא יושבים במשרד מסודר. עובדי לוגיסטיקה, ייצור ומסעדות מנהלים את כל השוטף שלהם מהמובייל – אבל מי שבונים להם את פלטפורמת ה-SaaS שעושה סדר בבלגן יושבים דווקא בלב תל אביב. קפצנו לביקור אצל כ-300 העובדים של Connecteam בישראל, כדי לראות […] The post 80 אלף עסקים, מיליון וחצי משתמשים וגג אחד עם שקיעה שווה בתל אבי"
     },
     {
-     "ref": "geektime#7",
+     "ref": "geektime#11",
      "title": "מיטל שירן-הראל מונתה למנכ\"לית לאומיטק",
      "published": "2026-12-28T13:28:48+00:00",
      "summary": "בנק לאומי הודיע היום (ב') על מינויה של מיטל שירן-הראל למנכ\"לית LeumiTech, זרוע בנקאות ההייטק של הבנק. במקביל תמלא שירן-הראל את תפקיד סמנכ\"לית השיווק של לאומי וחברה בהנהלת הבנק. היא תחליף בתפקיד את מיה אייזן-צפריר, שביקשה לפרוש ולצאת לדרך חדשה בתום הקדנציה שלה. בשבועות הקרובים תמשיך אייזן-צפריר להוביל את הפרויקטים האסטרטגיים של לאומיטק עד להשלמת […] The post מיטל שירן-הראל מונתה למנכ\"לית לאומיטק ap"
     },
     {
-     "ref": "geektime#8",
+     "ref": "geektime#12",
      "title": "בשורה לענקיות הטק בישראל: אושרו תקנות פילאר 2",
      "published": "2026-12-28T12:55:29+00:00",
      "summary": "ועדת הכספים של הכנסת אישרה היום (ב') את התקנות המשלימות לחוק מס חברות מזערי בקבוצה רב-לאומית, או בשמו המוכר יותר, פילאר 2. המהלך, שמגיע אחרי שהחוק עצמו נכנס לתוקף בתחילת ינואר 2026, נועד לעשות סדר בבלגן הבירוקרטי של חברות הענק הפועלות כאן ובעיקר למנוע מצב שבו כספי מסים ישראליים פשוט זולגים לקופות של מדינות זרות. […] The post בשורה לענקיות הטק בישראל: אושרו תקנות פילאר 2 appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#9",
+     "ref": "geektime#13",
      "title": "אנת'רופיק מודה שהסתירה כלי מעקב בקלוד",
      "published": "2026-12-28T11:43:45+00:00",
      "summary": "אפליקציית הדסקטופ של קלוד אמורה לעזור לכם לכתוב קוד או לסכם מסמכים, אבל מתברר שבחצי הדקה הראשונה אחרי ההתחברות היא הייתה עסוקה בדברים אחרים לגמרי. מפתחים שחפרו בקוד גילו קובץ מוצפן שאסף נתונים על המחשב שלכם – בלי אפשרות כיבוי. מה קורה חצי דקה אחרי שאתם מתחברים לקלוד? בסוף השבוע פרסמו המפתחים שמאחורי LiteLoaderCC, פרויקט […] The post אנת'רופיק מודה שהסתירה כלי מעקב בקלוד appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#10",
+     "ref": "geektime#14",
      "title": "מה שמפתחים ומנהלי מוצר מפספסים על 20% מהאוכלוסייה בישראל",
      "published": "2026-12-28T10:19:29+00:00",
      "summary": "לפעמים ההנחות שנראות לנו הכי הגיוניות בישיבות מוצר, הן דווקא אלה שעלולות לגרום לנו לפספס חלק גדול מהמשתמשים. קחו לדוגמה את המקרה של מוביט (Moovit). מבחינתה, חישוב זמן ההליכה לתחנת האוטובוס היה עניין די פשוט: לכל אזור יש קצב הליכה ממוצע, ועל בסיסו אפשר להעריך כמה זמן ייקח להגיע לתחנה. בתל אביב, למשל, אפשר להניח […] The post מה שמפתחים ומנהלי מוצר מפספסים על 20% מהאוכלוסייה בישראל appeared first on "
     },
     {
-     "ref": "geektime#11",
+     "ref": "geektime#15",
      "title": "האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם?",
      "published": "2026-12-28T10:19:07+00:00",
      "summary": "ה-AI משבש את עולם התעסוקה, ועוד מוקדם לקבוע אם זה דבר טוב או רע. מה שבטוח – זה שונה. אחת התובנות שמתחדדות היא שבמקום לחפש עבודה לפני ניסיון, הגיע הזמן לחפש עבודה לפי כישורים – וזה נכון גם למעסיקים שמגייסים. אז איך מוצאים את העובדים המתאימים ביותר לתפקיד, גם כשהם בכלל לא מחפשים עבודה בתחום […] The post האם הגיע הזמן להפסיק לגייס עובדים לפי קורות החיים שלהם? appeared first on גיקטיים ."
     },
     {
-     "ref": "geektime#12",
+     "ref": "geektime#16",
      "title": "שינוי קטן בממשק של כללית מושלם הוביל לירידה של 57% בפניות דרך הפקס",
      "published": "2026-12-28T10:18:36+00:00",
      "summary": "התמונה הזאת חזרה על עצמה בכל בוקר: תור קטן של אנשים מבוגרים מגיעים לקופת חולים כללית מושלם מתוסכלים, עם טפסים ביד, אחרי שלא הצליחו להשלים באופן דיגיטלי את תהליך הגשת התביעה לכללית מושלם. חלקם ניסו להיעזר במוקד הטלפוני, אחרים שלחו פקסים, אבל הדרך לקבל החזר כספי על ביקור אצל רופא מומחה או אורתופד עדיין עברה […] The post שינוי קטן בממשק של כללית מושלם הוביל לירידה של 57% בפניות דרך הפקס appeared firs"
     },
     {
-     "ref": "geektime#13",
+     "ref": "geektime#17",
      "title": "האקזיט הפחות מדובר של עולם הטכנולוגיה",
      "published": "2026-12-28T10:09:01+00:00",
      "summary": "יזמות חברתית-טכנולוגית נשמעת כמו החיבור האידיאלי: לוקחים טכנולוגיה מתקדמת, פותרים בעזרתה בעיה אמיתית ומייצרים שינוי בחיים של אנשים. זה רעיון יפה, ואפילו מתבקש, אבל מאחוריו מסתתר עולם שלם של אתגרים, והם שונים לגמרי מאלה של יזמים בהייטק. כדי להצליח עם מיזם חברתי, לא מספיק לפתח מוצר טוב. אז איך מודדים הצלחה של מוצר כזה, וכיצד […] The post האקזיט הפחות מדובר של עולם הטכנולוגיה appeared first on גיקטיי"
     },
     {
-     "ref": "geektime#14",
+     "ref": "geektime#18",
      "title": "ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם?",
      "published": "2026-12-28T09:28:27+00:00",
      "summary": "אחת ההבטחות הגדולות ביותר שענקיות ה-AI מפמפמות יומם וליל היא שבזכות הפיתוחים שלהן, אנחנו נצטרך להתעסק פחות בעבודה השחורה של היומיום. אתם יודעים, פורנו בירוקרטי כמו איסוף קבלות ומסמכים, קטלוג, מילוי טפסים וכדומה. אבל לא רק אנחנו מקבלים את היכולות הללו, אלא גם רשויות החוק והמדינה. כעת, נראה שזה עומד להתחיל להגיע לכיס שלנו דרך […] The post ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם? ap"
-    },
-    {
-     "ref": "geektime#15",
-     "title": "מאחורי הקלעים של הדרמה: כך אמזון זרקה לפח את הסרט שכבר הפיקה על סם אלטמן",
-     "published": "2026-12-28T07:51:17+00:00",
-     "summary": "תארו לעצמכם להוציא 45 מיליון דולר על סרט, לקבל עליו מחמאות ושבחים בהקרנות מוקדמות – ואז פשוט למסור אותו למתחרים בחינם. נשמע לא הגיוני? ובכן, זה בדיוק מה שאמזון עשתה עם Artificial, הסרט החדש על סם אלטמן ו-OpenAI. עכשיו, רגע לפני שהוא נוחת בבתי הקולנוע בישראל, נחשף מה באמת קרה מאחורי הקלעים של ההחלטה המוזרה […] The post מאחורי הקלעים של הדרמה: כך אמזון זרקה לפח את הסרט שכבר הפיקה על סם אלטמן appeare"
     }
    ]
   },
@@ -194,81 +212,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Happy 17th Birthday to Krebsonsecurity.com",
-     "published": "2026-12-29T23:33:38+00:00",
-     "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 166 # Comments: 9"
+     "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+     "published": "2026-12-30T04:39:27+00:00",
+     "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 388 # Comments: 172"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Why is everyone making the same game?",
-     "published": "2026-12-29T22:09:08+00:00",
-     "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 359 # Comments: 244"
+     "title": "ChatGPT is not your friend",
+     "published": "2026-12-30T01:09:28+00:00",
+     "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 207 # Comments: 222"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "Happy 17th Birthday to Krebsonsecurity.com",
+     "published": "2026-12-29T23:33:38+00:00",
+     "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 261 # Comments: 24"
+    },
+    {
+     "ref": "hn_frontpage#3",
+     "title": "Why is everyone making the same game?",
+     "published": "2026-12-29T22:09:08+00:00",
+     "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 542 # Comments: 367"
+    },
+    {
+     "ref": "hn_frontpage#4",
+     "title": "String operations are evil",
+     "published": "2026-12-29T21:29:12+00:00",
+     "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 168 # Comments: 84"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Ask HN: Best short but information dense books?",
      "published": "2026-12-29T20:50:58+00:00",
      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://ne"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#6",
      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
      "published": "2026-12-29T20:17:47+00:00",
-     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 170 # Comments: 29"
-    },
-    {
-     "ref": "hn_frontpage#4",
-     "title": "A 26-year-old glibc bug that gives you root without a password",
-     "published": "2026-12-29T20:01:30+00:00",
-     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 819 # Comments: 328"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "We have forgotten that privacy is a means, not a goal [video]",
-     "published": "2026-12-29T19:14:09+00:00",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 161 # Comments: 82"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-     "published": "2026-12-29T17:06:32+00:00",
-     "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 198 # Comments: 24"
+     "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 237 # Comments: 38"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Europe's Electricity, Live",
-     "published": "2026-12-29T16:56:17+00:00",
-     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 614 # Comments: 250"
+     "title": "A 26-year-old glibc bug that gives you root without a password",
+     "published": "2026-12-29T20:01:30+00:00",
+     "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1096 # Comments: 464"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Small, quirky, needy: building language models from scratch [video]",
-     "published": "2026-12-29T16:30:26+00:00",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 246 # Comments: 27"
+     "title": "We have forgotten that privacy is a means, not a goal [video]",
+     "published": "2026-12-29T19:14:09+00:00",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 211 # Comments: 108"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-     "published": "2026-12-29T15:45:09+00:00",
-     "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 465 # Comments: 118"
+     "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+     "published": "2026-12-29T19:11:52+00:00",
+     "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 189 # Comments: 67"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "1700 rave tapes uploaded to the Internet Archive",
-     "published": "2026-12-29T14:34:50+00:00",
-     "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 390 # Comments: 125"
+     "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+     "published": "2026-12-29T17:06:32+00:00",
+     "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 294 # Comments: 42"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "Unauthorized exfiltration from a testing environment",
-     "published": "2026-12-29T14:16:35+00:00",
-     "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1566 # Comments: 784"
+     "title": "Europe's Electricity, Live",
+     "published": "2026-12-29T16:56:17+00:00",
+     "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 713 # Comments: 309"
     },
     {
      "ref": "hn_frontpage#12",
-     "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-     "published": "2026-12-29T11:58:22+00:00",
-     "summary": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 302 # Comments: 207"
+     "title": "Small, quirky, needy: building language models from scratch [video]",
+     "published": "2026-12-29T16:30:26+00:00",
+     "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 269 # Comments: 33"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "published": "2026-12-29T15:45:09+00:00",
+     "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 519 # Comments: 133"
+    },
+    {
+     "ref": "hn_frontpage#14",
+     "title": "The next wave of software innovation will come from removing layers",
+     "published": "2026-12-29T15:33:56+00:00",
+     "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 261 # Comments: 147"
+    },
+    {
+     "ref": "hn_frontpage#15",
+     "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+     "published": "2026-12-29T15:16:26+00:00",
+     "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL: https://news.ycombinator.com/item?id=51"
+    },
+    {
+     "ref": "hn_frontpage#16",
+     "title": "Unauthorized exfiltration from a testing environment",
+     "published": "2026-12-29T14:16:35+00:00",
+     "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1656 # Comments: 831"
     }
    ]
   },

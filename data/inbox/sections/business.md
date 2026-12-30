@@ -18,123 +18,123 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
-     "published": "2026-12-30T03:03:43+00:00",
-     "summary": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits."
+     "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
+     "published": "2026-12-30T08:20:07+00:00",
+     "summary": "India’s rupee is headed for its longest losing streak in 25 years as state-owned oil refiners return to the currency market and other importers step up dollar purchases toward year-end."
     },
     {
      "ref": "bloomberg_markets#1",
+     "title": "Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+     "published": "2026-12-30T08:16:22+00:00",
+     "summary": "Vietnam will next week launch its first domestic cryptocurrency exchange, developing the market for digital assets despite a bruising year that has seen Bitcoin almost halve in value."
+    },
+    {
+     "ref": "bloomberg_markets#2",
+     "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
+     "published": "2026-12-30T08:01:47+00:00",
+     "summary": "Turkey’s market regulator introduced additional disclosure requirements for listed companies in a bid to address global index provider MSCI Inc.’s concerns over ownership transparency."
+    },
+    {
+     "ref": "bloomberg_markets#3",
+     "title": "Why Japan Is on Investors’ Radar for 2027",
+     "published": "2026-12-30T07:55:39+00:00",
+     "summary": "As investors look beyond the volatile AI trade, here’s why Japanese stocks could be a bright spot in 2027. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#4",
+     "title": "South Africa Needs Another $715 Million for Student Funding",
+     "published": "2026-12-30T07:25:48+00:00",
+     "summary": "South Africa’s government needs to find 12.8 billion rand ($715 million) in its budget to finance the state student-funding program for 2027."
+    },
+    {
+     "ref": "bloomberg_markets#5",
+     "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+     "published": "2026-12-30T07:19:51+00:00",
+     "summary": "Cupid Ltd., an Indian maker of condoms and other sexual wellness products, lost more than a quarter of its market value as the launch of derivatives gave traders a new way to bet against one of the world’s best-performing healthcare stocks."
+    },
+    {
+     "ref": "bloomberg_markets#6",
+     "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+     "published": "2026-12-30T06:28:58+00:00",
+     "summary": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter."
+    },
+    {
+     "ref": "bloomberg_markets#7",
+     "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+     "published": "2026-12-30T06:00:00+00:00",
+     "summary": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year."
+    },
+    {
+     "ref": "bloomberg_markets#8",
+     "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+     "published": "2026-12-30T05:37:19+00:00",
+     "summary": "The yen spiked, strengthening briefly as much as 0.4% against the dollar in thin year-end trading on Wednesday, fueling speculation that Japanese authorities had intervened to support the currency."
+    },
+    {
+     "ref": "bloomberg_markets#9",
+     "title": "Panama President Pushes Back on Trump's Canal Remark",
+     "published": "2026-12-30T05:08:10+00:00",
+     "summary": "“The canal is Panamanian and will continue to be Panamanian.” Panama’s President José Raúl Mulino pushed back after Trump mused that the Latin American country had bought the Panama Canal for $1 and “made perhaps the greatest real estate deal in history.” (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#10",
+     "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+     "published": "2026-12-30T04:32:09+00:00",
+     "summary": "Aluminum fell to an 18-month low as the supply outlook continued to improve, just as renewed doubts about the artificial intelligence buildout dampened demand for industrial metals."
+    },
+    {
+     "ref": "bloomberg_markets#11",
+     "title": "Trump Suggests Iran May Be Source of Cuba Weapons Tech",
+     "published": "2026-12-30T04:22:38+00:00",
+     "summary": "President Trump has suggested that Iran may have provided Cuba with new weapons technology. Trump made the comments at a gathering of representatives from the Shield of the Americas, a US-led alliance to bolster security cooperation. (Source: Bloomberg)"
+    },
+    {
+     "ref": "bloomberg_markets#12",
+     "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+     "published": "2026-12-30T03:41:36+00:00",
+     "summary": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts."
+    },
+    {
+     "ref": "bloomberg_markets#13",
+     "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+     "published": "2026-12-30T03:31:19+00:00",
+     "summary": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday as early backers gained the right to cash out roughly a year after their initial public offerings."
+    },
+    {
+     "ref": "bloomberg_markets#14",
+     "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+     "published": "2026-12-30T03:03:43+00:00",
+     "summary": "Samsung Electronics Co. shares notched their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits."
+    },
+    {
+     "ref": "bloomberg_markets#15",
      "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
      "published": "2026-12-30T02:30:58+00:00",
      "summary": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%."
     },
     {
-     "ref": "bloomberg_markets#2",
-     "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-     "published": "2026-12-30T01:00:00+00:00",
-     "summary": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago."
-    },
-    {
-     "ref": "bloomberg_markets#3",
-     "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-     "published": "2026-12-29T23:57:14+00:00",
-     "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth."
-    },
-    {
-     "ref": "bloomberg_markets#4",
-     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-     "published": "2026-12-29T23:32:32+00:00",
-     "summary": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher."
-    },
-    {
-     "ref": "bloomberg_markets#5",
-     "title": "Latest Oil Market News and Analysis for Dec. 30",
-     "published": "2026-12-29T23:13:09+00:00",
-     "summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles."
-    },
-    {
-     "ref": "bloomberg_markets#6",
-     "title": "Asian Stocks Mixed as 2026 Nears End, Bonds Steady: Markets Wrap",
-     "published": "2026-12-29T22:20:55+00:00",
-     "summary": "Asian equities were mixed on the final trading day of the year for many regional markets as the enthusiasm for the artificial intelligence trade that marked early 2026 gave way to uncertainty over potential curbs on the technology."
-    },
-    {
-     "ref": "bloomberg_markets#7",
-     "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
-     "published": "2026-12-29T20:47:51+00:00",
-     "summary": "Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two additional rate hikes could merely bring policy to neutral, not restrictive. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#8",
-     "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-     "published": "2026-12-29T17:58:09+00:00",
-     "summary": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial."
-    },
-    {
-     "ref": "bloomberg_markets#9",
-     "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
-     "published": "2026-12-29T17:42:24+00:00",
-     "summary": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million."
-    },
-    {
-     "ref": "bloomberg_markets#10",
-     "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
-     "published": "2026-12-29T17:26:00+00:00",
-     "summary": "Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy 25 million tons of American supplies this year."
-    },
-    {
-     "ref": "bloomberg_markets#11",
-     "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
-     "published": "2026-12-29T17:11:52+00:00",
-     "summary": "Traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year."
-    },
-    {
-     "ref": "bloomberg_markets#12",
-     "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
-     "published": "2026-12-29T17:10:29+00:00",
-     "summary": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there."
-    },
-    {
-     "ref": "bloomberg_markets#13",
-     "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-     "published": "2026-12-29T13:41:04+00:00",
-     "summary": "US stocks ended the trading session lower on Tuesday, dragged down by investor anxieties over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips."
-    },
-    {
-     "ref": "bloomberg_markets#14",
-     "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-     "published": "2026-12-29T10:31:20+00:00",
-     "summary": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-     "published": "2026-12-29T03:58:23+00:00",
-     "summary": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending."
-    },
-    {
      "ref": "bloomberg_markets#16",
-     "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
-     "published": "2026-12-29T02:46:48+00:00",
-     "summary": "Aluminum declined as trading resumed in London after the Christmas break, with the biggest squeeze the market has seen in decades continuing to show signs of cooling."
+     "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
+     "published": "2026-12-29T23:32:32+00:00",
+     "summary": "Gold rose, clawing back some losses from the previous session, as investors took positions ahead of Federal Reserve meeting minutes due later on Wednesday."
     },
     {
      "ref": "bloomberg_markets#17",
-     "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
-     "published": "2026-12-29T00:07:45+00:00",
-     "summary": "Gold fell as Treasury yields rose on concerns that American airstrikes against Cuba will impact the US fiscal outlook and stoke inflation."
+     "title": "Latest Oil Market News and Analysis for Dec. 30",
+     "published": "2026-12-29T23:13:09+00:00",
+     "summary": "Oil extended declines as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles."
     },
     {
      "ref": "bloomberg_markets#18",
-     "title": "Latest Oil Market News and Analysis for Dec. 29",
-     "published": "2026-12-28T23:08:52+00:00",
-     "summary": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust."
+     "title": "Treasuries and Dollar Steady Ahead of Fed Minutes: Markets Wrap",
+     "published": "2026-12-29T22:20:55+00:00",
+     "summary": "Treasury yields and the dollar were steady while stocks eked out modest gains as investors await the release of minutes of the Federal Reserve’s December policy meeting for clues on the outlook for US interest rates."
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-     "published": "2026-12-28T22:17:00+00:00",
-     "summary": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose."
+     "title": "India Opens Path to Tata Listing Vote by Easing Curbs on Trusts",
+     "published": "2026-12-29T16:17:53+00:00",
+     "summary": "An Indian regulator has partially lifted restrictions on one of the charities that control Tata Sons Pvt., potentially clearing a path for the holding company of the $185-billion Tata Group to hold a crucial shareholder vote on public listing and its chairman’s reappointment."
     }
    ]
   },
@@ -144,69 +144,63 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
+     "title": "What drives Cuba’s economy?",
+     "published": "2026-12-30T05:00:24+00:00",
+     "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations"
+    },
+    {
+     "ref": "ft_home#1",
+     "title": "Rubio and the political perils of Trump’s Cuba offensive",
+     "published": "2026-12-30T05:00:23+00:00",
+     "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028"
+    },
+    {
+     "ref": "ft_home#2",
+     "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+     "published": "2026-12-30T05:00:13+00:00",
+     "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions"
+    },
+    {
+     "ref": "ft_home#3",
+     "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+     "published": "2026-12-30T05:00:13+00:00",
+     "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027"
+    },
+    {
+     "ref": "ft_home#4",
+     "title": "Data centres are the Mundaneums of the modern age",
+     "published": "2026-12-30T05:00:04+00:00",
+     "summary": "Then as now, cataloguing the world’s knowledge requires consent from local communities"
+    },
+    {
+     "ref": "ft_home#5",
+     "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+     "published": "2026-12-30T05:00:04+00:00",
+     "summary": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives"
+    },
+    {
+     "ref": "ft_home#6",
+     "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+     "published": "2026-12-30T05:00:04+00:00",
+     "summary": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions"
+    },
+    {
+     "ref": "ft_home#7",
      "title": "Trump says US in ‘extremely good talks’ with Cuba",
      "published": "2026-12-30T02:07:42+00:00",
      "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes"
     },
     {
-     "ref": "ft_home#1",
-     "title": "Japanese stock market suffers worst year for listings in over a decade",
-     "published": "2026-12-30T01:36:40+00:00",
-     "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013"
-    },
-    {
-     "ref": "ft_home#2",
-     "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-     "published": "2026-12-29T22:53:18+00:00",
-     "summary": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’"
-    },
-    {
-     "ref": "ft_home#3",
+     "ref": "ft_home#8",
      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
      "published": "2026-12-29T19:28:17+00:00",
      "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers"
     },
     {
-     "ref": "ft_home#4",
-     "title": "FBI investigates theft of Google’s state of the art AI model",
-     "published": "2026-12-29T19:11:29+00:00",
-     "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning"
-    },
-    {
-     "ref": "ft_home#5",
-     "title": "Russia and China condemn US strikes on Cuba",
-     "published": "2026-12-29T18:18:13+00:00",
-     "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
-    },
-    {
-     "ref": "ft_home#6",
-     "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
-     "published": "2026-12-29T18:15:47+00:00",
-     "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9"
-    },
-    {
-     "ref": "ft_home#7",
-     "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
-     "published": "2026-12-29T18:00:09+00:00",
-     "summary": "Incoming party has no sure-fire way to halt strikes until budget showdown in mid-March, analysts say"
-    },
-    {
-     "ref": "ft_home#8",
-     "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-     "published": "2026-12-29T17:50:04+00:00",
-     "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China"
-    },
-    {
      "ref": "ft_home#9",
-     "title": "AI-driven megadeals push global M&A above $5tn",
-     "published": "2026-12-29T14:00:02+00:00",
-     "summary": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record"
-    },
-    {
-     "ref": "ft_home#10",
-     "title": "Cuba — and Trump’s craving to appear strong",
-     "published": "2026-12-29T11:41:24+00:00",
-     "summary": "The world should be on notice about the US president’s escalating bias for chaos"
+     "title": "Trump’s reckless trifecta of wars of choice",
+     "published": "2026-12-29T17:40:36+00:00",
+     "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing"
     }
    ]
   },
@@ -216,152 +210,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "דחיית ההתייקרות בתחבורה הציבורית תעלה כ–200 מיליון שקל; נבחנת הוזלת הנסיעה",
+     "published": "2026-12-30T08:52:01+00:00",
+     "summary": "שרות התחבורה והאוצר סיכמו על דחיית ההתייקרות שתוכננה ל–25 בינואר, אך טרם נמצא מקור תקציבי למימון ■ בשל השירות הירוד, נבחנת גם הפחתת מחיר נסיעה עירונית ל–7–7.5 שקלים ■ ביוני 2027 צפויה התייקרות נוספת, שבלימתה אמורה להיכנס לתקציב המדינה"
+    },
+    {
+     "ref": "themarker#1",
+     "title": "עיכובים בתנועת הרכבות בתל אביב ואזור המרכז עקב תקלה במערכת האיתות",
+     "published": "2026-12-30T08:37:52+00:00",
+     "summary": "רכבת ישראל הודיעה כי לצורך השלמת תיקון תקלת האיתות חלים באופן זמני שינויים ועיכובים נוספים בתנועת הרכבות"
+    },
+    {
+     "ref": "themarker#2",
+     "title": "עליות בבורסות אירופה ביום המסחר האחרון של 2026",
+     "published": "2026-12-30T08:32:00+00:00",
+     "summary": "מחיר האלומיניום בשפל של שנה וחצי; היואן בשפל של ארבע שנים מול הדולר; וול סטריט ננעלה אתמול בירידות שערים"
+    },
+    {
+     "ref": "themarker#3",
+     "title": "תמורת 175 מיליון שקל: קבוצת לוזון מוכרת למור 15% מלוזון אנרגיה",
+     "published": "2026-12-30T08:17:43+00:00",
+     "summary": "העסקה נחתמה בהמשך למזכר הבנות מאוגוסט ומשקפת שווי של 4.4 מיליארד שקל למניות דוראד אנרגיה ■ למור ניתנה אופציה לרכישת 5% נוספים בתוך שנה, וכן הגנה למקרה שהסגירה הפיננסית של פרויקט דוראד 2 לא תושלם בתוך שנתיים"
+    },
+    {
+     "ref": "themarker#4",
+     "title": "בורסת ת\"א נפתחה בעליות קלות; מדד הבנקים מטפס ב-0.3%",
+     "published": "2026-12-30T08:05:23+00:00"
+    },
+    {
+     "ref": "themarker#5",
+     "title": "\"מחליפים עובדים מסיבות פרסונליות\": זעזוע ברלב\"ד עקב תכנון לשינוי ארגוני מצד ההנהלה",
+     "published": "2026-12-30T07:55:51+00:00",
+     "summary": "יו\"ר הרלב\"ד, מוטי אדרעי, מנסה ליישם תוכנית לשינוי ארגוני ומבני, שבמסגרתה יוכפף אגף משאבי אנוש למנכ\"ל ■ 12 עובדים קיבלו זימונים לשימוע עקב שינויים בתפקידם, וההסתדרות הכריזה על סכסוך עבודה ■ הרלב\"ד: \"המהלך אינו מונע משיקולים פרסונליים\" ■ גם 2026 תירשם כשנה קטלנית בכבישים"
+    },
+    {
+     "ref": "themarker#6",
+     "title": "''בני אדם הם מפגרים, AI יותר טובה בלעשות כסף ותחליף אותם''. מה ראש התחום במטא חושב באמת",
+     "published": "2026-12-30T06:20:12+00:00",
+     "summary": "אלכסנדר ונג, שנבחר אישית בידי צוקרברג להוביל את מעבדות בינת העל של מטא, תיאר באירוע סגור שוב ושוב את ה-AI כטכנולוגיה שתחליף עובדים אנושיים והזהיר שהיא עלולה להסב נזק לחברה"
+    },
+    {
+     "ref": "themarker#7",
+     "title": "\"אירוע חמור של אובדן שליטה\": האמירות הדרמטיות של ראש ה–AI במיקרוסופט",
+     "published": "2026-12-30T06:19:30+00:00",
+     "summary": "מוסטפה סולימאן, ממייסדי דיפמיינד ומי שמוביל כיום את פיתוח הבינה המלאכותית במיקרוסופט, פירסם 15 תחזיות ל–2027 ■ הוא צופה שסוכני AI \"ישיגו דריסת רגל בתוך דאטה סנטר, ויתנהל מאבק כדי לסלק אותם ממנו\", ושאסון יאלץ את המעצמות לעצור את מרוץ ה–AI"
+    },
+    {
+     "ref": "themarker#8",
+     "title": "סַפּר וסניף בנק לא מחליפים: מה הכישלון של וואן זירו מלמד על התחרות בבנקאות?",
+     "published": "2026-12-30T05:40:01+00:00",
+     "summary": "אחרי כמעט 40 שנה שבהן לא הוקם בישראל בנק חדש, וואן זירו התקשה לשבור את ההגמוניה המקומית ■ בין עלויות הרגולציה הגבוהות לעצירת עסקת הראל־כאל, גם חברות הביטוח לא ממהרות להיכנס לתחום — והתחרות על כיסו של הצרכן עדיין תקועה"
+    },
+    {
+     "ref": "themarker#9",
+     "title": "עורך הדין הבכיר רובי בכר, ממייסדי פירמת פישר, מת בגיל 73",
+     "published": "2026-12-30T05:26:34+00:00",
+     "summary": "בכר עסק במגוון תחומי המשפט המסחרי והיה גם בורר ומגשר"
+    },
+    {
+     "ref": "themarker#10",
+     "title": "שטרן החליף את דיכטר — אבל קשה לזהות את ההבדלים במשרד החקלאות",
+     "published": "2026-12-30T04:48:02+00:00",
+     "summary": "התנגדות שר החקלאות הנכנס למתווה הרפורמה ומינוי מנכ\"לית שהתנגדה בעבר למהלכים דומים מעניקים לרפתנים רוח גבית להקשחת עמדותיהם מול האוצר ■ ואכן המגעים בין האוצר לנציגי משק החלב כבר הניבו הסכמות עקרוניות לפתיחת השוק ליבוא — אך נעצרו באחרונה ■ שטרן: \"הרפורמות טרם גובשו באופן רשמי\""
+    },
+    {
+     "ref": "themarker#11",
+     "title": "\"אפילו שזה מיושן\": הכלי שיכול לשמש את ועדת יוקר המחיה של מרידור",
+     "published": "2026-12-30T04:36:59+00:00",
+     "summary": "ועדת השרים לטיפול ביוקר המחיה, בראשות שאול מרידור, תצטרך להצליח היכן שכל הממשלות האחרונות נכשלו ■ ד\"ר יונתן בצלאל מהמכון הישראלי לדמוקרטיה מציע להחזיר לשולחן את הכלי של פיקוח מחירים — אף שיש לו מתנגדים רבים ושהוא נתפס כבולשביקי ■ \"יוקר המזון בישראל היה עמיד בפני הרפורמות שנעשו בעשור האחרון\""
+    },
+    {
+     "ref": "themarker#12",
+     "title": "\"אי־אפשר להקריב בני אדם\": הכבישים החשוכים בישראל שמסכנים את הנהגים",
+     "published": "2026-12-30T04:36:21+00:00",
+     "summary": "בכבישים רבים בישראל אין מספיק תאורה, מה שמקשה על הנהיגה ותורם לעלייה במספר התאונות. ואולם בעולם המגמה היא דווקא להפחית את התאורה בדרכים בין־עירוניות, מטעמים סביבתיים. אז מי צודק? משרד התחבורה: \"אין הכרח להאיר באופן רציף את כלל הכבישים הבין־עירוניים\""
+    },
+    {
+     "ref": "themarker#13",
+     "title": "חוות שרתים הן הלהיט התורן — והנדל\"ן איבד מיוקרתו בבורסת תל אביב",
+     "published": "2026-12-30T04:35:36+00:00",
+     "summary": "המשקיעים עוקבים אחרי הטרנד, ומניות הקשורות בעקיפין למהפכת הבינה המלאכותית כיכבו ב–2026 במדד ת\"א 125 ■ מנגד, מגזר הנדל\"ן — שאיפיין את בורסת תל אביב, יחד עם הבנקים — סובל מסנטימנט שלילי ■ איזו מניה ניצחה ואיזו הפסידה בשנה שחלפה?"
+    },
+    {
+     "ref": "themarker#14",
+     "title": "התורים התקצרו — אז למה ביקור בדיסני וורלד נהפך ל\"גיהנום לוגיסטי\"?",
+     "published": "2026-12-30T04:13:25+00:00",
+     "summary": "ביקור בפארק של דיסני מצריך תכנון מדוקדק ואסטרטגי כדי למצות את החוויה עד הסוף ■ וכמו בכלכלה האמריקאית — מי שמשלם יותר יכול להרשות לעצמו לעבוד פחות קשה"
+    },
+    {
+     "ref": "themarker#15",
+     "title": "לקוחות ריווחית משותקים: \"חזרנו בגללם לשנות ה–80, לחשבוניות ידניות\"",
+     "published": "2026-12-30T04:11:53+00:00",
+     "summary": "השבתת המערכות של ריווחית מאלצת את משתמשיה לעבור למזומן, וגם מעכבת הזמנות ומשלוחים ■ בעלים של מפעל בשר בשדרות: \"המקפיאים שלי עמוסים סחורה אבל אי אפשר להוציא אותה\" ■ בעלת חנות אונליין: \"זה קורה בסוף שנת המס כשאנחנו אמורים לדווח. זה נזק בלתי יתואר\""
+    },
+    {
+     "ref": "themarker#16",
+     "title": "הבדל של 6,500 שקל בחודש: מעמיק הפער בין בוגרי מכללות לאוניברסיטאות בהייטק",
+     "published": "2026-12-30T04:07:59+00:00",
+     "summary": "מחקר חדש של המועצה הלאומית לכלכלה מפריך את הטענות בדבר משבר ג'וניורים בהייטק, אך מוצא שפחות בוגרי מכללות נקלטים בענף ■ במקביל נפתחים פערי שכר חדשים בין בוגרי מכללות לבוגרי אוניברסיטאות ■ \"אנחנו לקראת עידן שבו רק בעלי מיומנויות גבוהות במיוחד יצליחו להשתלב בהייטק\""
+    },
+    {
+     "ref": "themarker#17",
+     "title": "גל עלייה בדרך? לכל היותר מחפשים אצלנו דירה ליום גשום",
+     "published": "2026-12-30T04:07:14+00:00",
+     "summary": "האנטישמיות מגבירה את העניין שמגלים יהודי העולם בדירות כאן, אך הם עדיין לא אורזים מזוודות בהמוניהם: המחירים הגבוהים והשקל החזק מקשים על מימון העלייה, והטילים מרתיעים ■ למרות זאת, כל הענף מרכז מאמצים בתפוצות, ובמיוחד בשיווק דירות יוקרה"
+    },
+    {
+     "ref": "themarker#18",
+     "title": "כל החלופות גרועות: לא ברור כיצד ממשלת איזנקוט תצליח להעביר תקציב",
+     "published": "2026-12-30T04:06:24+00:00",
+     "summary": "תקציב דו־שנתי עם חוק הסדרים רחב, כמו זה שמקדמת הממשלה, יכול להעניק לה יציבות ותמיכה ציבורית ■ אלא שהעברתו צפויה להיתקל במכשולים, ובהם חוק הגיוס ושיבושים מצד האופוזיציה ■ מנגד, תקציב חד־שנתי עלול להגביר את המחאות"
+    },
+    {
+     "ref": "themarker#19",
+     "title": "1.2 מיליארד שקל ירדו לטמיון בבנק וואן זירו: האם יצחק תשובה שוב מהמר?",
+     "published": "2026-12-30T04:05:33+00:00",
+     "summary": "אחרי שנים של הפסדים ואי־עמידה בתחזיות, הבנק הדיגיטלי וואן זירו צפוי להימכר לישראכרט בכמחצית מהסכום שהושקע בו ■ העסקה תאפשר ליצחק תשובה להפוך לבעלים של בנק וחברת אשראי — בחסות פרצה בחוק הריכוזיות"
+    },
+    {
+     "ref": "themarker#20",
+     "title": "\"יש אנשים שמזלזלים בסנדלרים. בסופו של דבר, זה עניין של איך אתה ממתג את עצמך\"",
+     "published": "2026-12-30T04:00:34+00:00",
+     "summary": "ג'ורג' לוי גדל במשפחה של סנדלרים, ולאחר שאחיו פרש לפנסיה הוא קיבל ממנו את העסק שלו ■ הוא לוקח כמעט כל עבודה, ומקווה שבנו הצעיר ייכנס בנעליו יום אחד ■ \"זאת עבודה טובה לראש ולפרנסה\""
+    },
+    {
+     "ref": "themarker#21",
      "title": "גוגל: האקרים גנבו קוד תוכנה של שני מודלי בינה מלאכותית מתקדמים",
      "published": "2026-12-29T21:29:00+00:00",
      "summary": "גוגל מסרה כי גורם עוין ניצל חולשת אבטחה הקשורה לפרטי הזדהות של עובד כדי לחדור לסביבת בדיקות שבה אוחסנו מודלי ג'מיני ■ \"אם מדובר ב'משקולות המודל', מה שנחשב ליהלומי הכתר של תעשיית הבינה המלאכותית, הרי שמדובר ברמת דאגה שונה לחלוטין\""
     },
     {
-     "ref": "themarker#1",
-     "title": "וול סטריט ננעלה בירידות; מיקרון איבדה 4.5%; גוגל ירדה ב–1.6%",
-     "published": "2026-12-29T21:05:00+00:00",
-     "summary": "הביטקוין נסוג לרמה של כ–47,900 דולר למטבע ■ מחיר הנפט הגולמי ירד לכ–80 דולר לחבית ■ המסחר בבורסות אירופה ננעל בעליות קלות; מדד סטוקס 600 בדרכו לשנה טובה יותר משל S&P 500 האמריקאי ■ אסיה נסגרה בעליות בהובלת סיאול שעלתה בכ–2%"
-    },
-    {
-     "ref": "themarker#2",
+     "ref": "themarker#22",
      "title": "הוותמ\"ל אישרה בניית 11 אלף יחידות דיור חדשות ממזרח לכרמי גת",
      "published": "2026-12-29T20:24:52+00:00",
      "summary": "התוכנית שיזמה רשות מקרקעי ישראל מהווה המשך רציף לשכונת כרמי גת, וכוללת בניינים בני 5–27 קומות ■ במסגרתה תוקם יציאה נוספת לכביש 6 ושישה גשרים שיחברו את הרובע החדש לתחנת הרכבת העתידית שתקום בצפון העיר"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#23",
      "title": "כשהסוכן שלכם יתמקח עם הסוכן של חברת הביטוח, מי ישמור על הפנסיה?",
      "published": "2026-12-29T18:32:11+00:00",
      "summary": "סוכני AI אישיים כבר מתמקחים עם עסקים בשם לקוחותיהם, ובקרוב עשויים לנהל גם את המיקוח על דמי הניהול בפנסיה ובגמל ■ כשהגופים המוסדיים יציבו מולם סוכנים משלהם, תתעורר השאלה מי אחראי להחלטות על החסכונות שלנו"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#24",
      "title": "ועדת הכספים אישרה: 9 מיליארד שקל יוזרמו לקרן הפיצויים לנזקי המלחמה",
      "published": "2026-12-29T17:49:51+00:00",
      "summary": "מלוא ההכנסות ממס רכוש וממס רכישה ב–2026 יועברו לקרן, שממנה משלמת המדינה פיצויים על נזקי מלחמה ■ המהלך מתאפשר בזכות הכנסות המדינה שהיו גבוהות מהתחזיות, אך הוא יביא להגדלת הגירעון"
-    },
-    {
-     "ref": "themarker#5",
-     "title": "250 קרובי משפחה חדשים ביומיים: הישראלים שנוברים בארכיונים עם קלוד",
-     "published": "2026-12-29T17:29:08+00:00",
-     "summary": "בתוך יומיים הרחיב נדב את עץ המשפחה שלו מ–100 ל–358 איש, וגל מצא קרוב משפחה גרמני שמחזיק בתיעוד משפחתי מ–1652 ■ הטרנד שסוחף את טוויטר הישראלי הזניק את מספר הפניות לספרייה הלאומית ביותר מפי שלושה ■ גם אני יצאתי בעקבות סוד משפחתי בן יותר ממאה שנה"
-    },
-    {
-     "ref": "themarker#6",
-     "title": "הסכסוך בין ערוץ 14 ללאומי מסתיים בפשרה: הבנק יחזור לפרסם בערוץ",
-     "published": "2026-12-29T17:13:17+00:00",
-     "summary": "לפי ההסדר, הטעון אישור של בית המשפט, ערוץ 14 ישלם לתובעים הייצוגיים ולעורכי דינם 270 אלף שקל, אף שאינו צד להליך ■ ערוץ 14 חזר בו מהטענות נגד לאומי והתנצל: \"הבנק צדק\" ■ המשבר בין הערוץ לבנק הגיע לשיאו כשינון מגל הוביל חרם על הבנק לאחר שהקמפיין עם עומר אדם לא עלה בערוץ"
-    },
-    {
-     "ref": "themarker#7",
-     "title": "הצ'אט אמר שאין מה לדאוג, אבל בגטוויק ב-02:00 בלילה זה עלה לי 650 שקל",
-     "published": "2026-12-29T17:10:31+00:00",
-     "summary": "מודלים של AI לא יודעים לשאת באחריות רגשית או כלכלית, ועשויים לחסן את חברות הבינה המלאכותית כשהם טועים ■ וגם: מנכ\"ל אלביט מממש אופציות בכ-100 מיליון דולר ושרת האוצר מצהירה שלא תעלה את המע\"מ ■ כל מה שצריך לדעת על היום שהיה בכלכלה"
-    },
-    {
-     "ref": "themarker#8",
-     "title": "עמית גל: \"העומס על מערכת המשפט פוגע במאבק בהונאות פיננסיות\"",
-     "published": "2026-12-29T16:36:15+00:00",
-     "summary": "הממונה על שוק ההון התייחס בוועידת המשפט של לשכת עורכי הדין לכך שההונאות הופכות למשוכללות יותר ■ לדבריו, התמשכות ההליכים המשפטיים מנוצלת בידי מפרי חוק ומעמיקה את הפגיעה בחוסכים"
-    },
-    {
-     "ref": "themarker#9",
-     "title": "קשת תמכור פרסום בעמודי הסושיאל של גיא פינס, המונים יותר מ–2 מיליון עוקבים",
-     "published": "2026-12-29T16:14:27+00:00",
-     "summary": "קשת תמכור פרסום בעמודי הרשתות החברתיות של \"ערב טוב עם גיא פינס\" ובעמוד החדשות \"ישראלים\", שלהם יותר מ–2 מיליון עוקבים במצטבר ■ הצדדים יתחלקו בהכנסות ■ בקשת מנסים להחזיר לעצמם נתח מתקציבי הפרסום שזולגים לדיגיטל"
-    },
-    {
-     "ref": "themarker#10",
-     "title": "סין היא חבל ההצלה הכלכלי של קובה. תקיפות ארה\"ב מעמידות אותו במבחן",
-     "published": "2026-12-29T15:45:54+00:00",
-     "summary": "קובה נשענת על תמיכתה הכלכלית של סין כבר עשרות שנים, ומאז שחסמה ארה\"ב את אספקת הנפט מוונצואלה אליה, זינק יבוא הפאנלים הסולאריים והסוללות מסין ■ באחרונה הטילה וושינגטון סנקציות גם על מיזמים סיניים־קובניים בתחום האנרגיה הסולארית"
-    },
-    {
-     "ref": "themarker#11",
-     "title": "דירקטורית ב–8 חברות: הפניקס אישרה לקסטרו את המינוי שמור חסמה",
-     "published": "2026-12-29T15:42:37+00:00",
-     "summary": "ל–7 המשרות כדירקטורית במקביל, אורנה הוזמן־בכור רצתה לצרף את אורבניקה ב–2025 ■ מור, עם הנתח הגדול בחברה, חסם את המינוי ■ בחברה האם קסטרו מינויה צלח השבוע ■ הוזמן־בכור תקבל 1.3 מיליון שקל בשנה רק מחברות בבורסה — יותר ממנכ\"ל מגוריט, שבה היא דירקטורית"
-    },
-    {
-     "ref": "themarker#12",
-     "title": "קיצוץ של 2,000 שקל בחודש: בצה\"ל מעבירים את אנשי הקבע למצב \"שגרת לחימה\"",
-     "published": "2026-12-29T15:38:22+00:00",
-     "summary": "הלוחמים יקבלו 1,000 שקל בחודש במקום 3,000 שקל, והמענק לתומכי הלחימה יקוצץ בחצי ■ בצה\"ל מסבירים כי הצבא עבר ל\"שגרת לחימה\" ■ הקיצוץ צפוי לחסוך מאות מיליוני שקלים בשנה"
-    },
-    {
-     "ref": "themarker#13",
-     "title": "זו לא טיילור סוויפט בתמונה, אלא רק דוגמה נוספת לאיך הזמרת הרימה עיר שלמה",
-     "published": "2026-12-29T15:13:44+00:00",
-     "summary": "כלכלת טיילור סוויפט פורחת בקנזס סיטי מאז אירוסיה לכוכב קבוצת הפוטבול המקומית טרוויס קלסי ■ החיבוק לנסיכת הפופ האמריקאית מניב רווחים למגוון עסקים בעיר, ממאפיות ובוטיקים ועד התזמורת הסימפונית — ואפילו מפרנס כפילה מקומית מצליחה"
-    },
-    {
-     "ref": "themarker#14",
-     "title": "מ–185 מיליארד שקל ל–97: התקציב ההמשכי יחתוך זמנית את הוצאות הביטחון בחצי",
-     "published": "2026-12-29T15:01:41+00:00",
-     "summary": "מעל ראשה של מערכת הביטחון ירחף האיום כי התקציב ההמשכי ילווה אותה לכל אורכה של 2027, אם הממשלה הנוכחית לא תצליח להעביר תקציב בזמן ■ מצד אחד זו הזמדנות עבור צה\"ל לגדוע את חוסר ההתייעלות שפשה בו מפרוץ הלחימה, אך הטיפול בהלם שינחת על הצבא עשוי גם לפגוע בתפקודו"
-    },
-    {
-     "ref": "themarker#15",
-     "title": "פינדרוס: שרת האוצר התחייבה להחזיר את כספי הקיצוץ הרוחבי למשרדים ב–2027",
-     "published": "2026-12-29T14:58:00+00:00",
-     "summary": "משרד האוצר הגיש לוועדת הכספים פנייה תקציבית בסך 2.8 מיליארד שקל עבור משרד הביטחון ל\"רכש ביטחוני דחוף\" ■ הקיצוץ הרוחבי המבוקש בכל שאר משרדי הממשלה הוא של 4.9% — אך לדברי יו\"ר הוועדה, שרת האוצר התחייבה להשיב את הכסף למשרדים במהלך השנה הבאה"
-    },
-    {
-     "ref": "themarker#16",
-     "title": "שרת האוצר: \"העלאת המע\"מ לא על הפרק\"",
-     "published": "2026-12-29T14:55:05+00:00",
-     "summary": "דבריה של השרה לירן אבישר בן חורין נאמרו על רקע פרסומים שונים כי באוצר חושבים כי לא תהיה ברירה אלא להעלות את המע\"מ מ–18% ל–19%"
-    },
-    {
-     "ref": "themarker#17",
-     "title": "נגיד בנק ישראל לשעבר מסביר מדוע לדעתו אמיר ירון פרש – ומי צריך להיות הנגיד הבא",
-     "published": "2026-12-29T13:29:53+00:00"
-    },
-    {
-     "ref": "themarker#18",
-     "title": "בצלאל מכליס, מנכ\"ל אלביט, מימש אופציות בכ-100 מיליון דולר",
-     "published": "2026-12-29T13:09:32+00:00",
-     "summary": "מניית החברה עלתה ב-25% בחצי השנה האחרונה ■ למכליס נותרו עוד אופציות בשווי של כ-200 מיליון דולר"
-    },
-    {
-     "ref": "themarker#19",
-     "title": "מדד איכות החיים: עלייה באבטלה הממושכת ובפקקים — ובאמון במערכת הבריאות",
-     "published": "2026-12-29T11:52:00+00:00",
-     "summary": "מהסקר של הלמ\"ס לשנת 2025 עולה כי שיעור המתקשים במתמטיקה ובעברית עלה לעומת 2024 והפער באבטלה הממושכת בין יהודים לערבים גדל ■ האמון בממשלה עלה באותה תקופה ל–36% ובמערכת הבריאות ל–86.6%"
-    },
-    {
-     "ref": "themarker#20",
-     "title": "בשלוש שנים נפתחו חצי מיליון חשבונות מסחר חדשים: מה הישראלים קונים — ומה הם מוכרים?",
-     "published": "2026-12-29T11:46:55+00:00",
-     "summary": "המשקיעים הפרטיים גילו בשנים האחרונות את המסחר בבורסה ■ לפי הסקירה של הבורסה לני\"ע, ב–2026 עיקר הכסף של הריטייל זרם לקרנות המחקות מדדי אג\"ח ולקרנות איריות שמחקות את מדד S&P 500 ומדדים גלובליים ■ בשוק קרנות הנאמנות הקרנות הכספיות המשיכו לבלוט"
-    },
-    {
-     "ref": "themarker#21",
-     "title": "5 טריליון דולר בחסות ה–AI: האם עסקות הענק יימשכו גם ב–2027?",
-     "published": "2026-12-29T11:26:51+00:00",
-     "summary": "מיזוגי ענק והנפקות ראשוניות לציבור, שקשורות ברובן לקדחת ה–AI, הניעו את פעילות העסקות השנה ■ ואולם באופק כבר נראים אתגרים משמעותיים"
-    },
-    {
-     "ref": "themarker#22",
-     "title": "איגוד החברות הציבוריות לפינדרוס: בטל את ההצבעה בוועדת הכספים על תקציב רשות ני\"ע",
-     "published": "2026-12-29T11:09:56+00:00",
-     "summary": "בשנים 2025-2021 רשות ני\"ע הפחיתה את האגרות שהיא גובה מחברות בבורסה, באמצעות תקנות לשנה בודדת ■ הרשות צברה עודפים של 80 מיליון שקל, ולדבריה היא עדיין מגבשת מתווה רב־שנתי להפחתת האגרות ■ לפני שסיימה, ועדת הכספים צפויה להצביע על תקציב שלא כולל אותו"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "משרד החינוך בלם העברה של 75 מיליון שקל בכספים קואליציוניים שיועדו לבתי ספר חרדיים וערביים",
-     "published": "2026-12-29T10:58:41+00:00",
-     "summary": "הכספים, שעליהם התחייבה הממשלה הקודמת, היו אמורים להגיע לבתי ספר פרטיים המוגדרים כ\"מוכר שאינו רשמי\", הקיימים בעיקר בחברה הערבית והחרדית ■ בדיון בוועדת הכספים דרשו נציגי המפלגות הערביות והחרדיות להעביר את הכספים ומשרד החינוך סירב בטענה שהשר הקודם, יואב קיש, לא חתם על התקנות ■ קיש האשים בדיון את היועמ\"שית: \"דחפתי להעברת התקנות\""
-    },
-    {
-     "ref": "themarker#24",
-     "title": "סין קרובה מתמיד למועדון המדינות העשירות בעולם, אך אזרחיה נותרים עניים",
-     "published": "2026-12-29T09:43:57+00:00",
-     "summary": "סין צפויה לחגוג בקרוב את ציון הדרך שאליו היא שואפת כבר עשרות שנים, אך חמישית מאוכלוסייתה עדיין חיה בעוני. כלכלנים סבורים שאי השוויון לצד הדמוגרפיה ייאלצו אותה בקרוב להכניס את היד לכיס לטובת מיליוני משקי הבית והאזרחים שייצאו לגמלאות"
     }
    ]
   },
@@ -371,45 +365,45 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "European Stock Indexes Rise at Open",
+     "published": "2026-12-30T08:37:00+00:00",
+     "summary": "Europe’s stock indexes opened higher. Lower oil prices supported energy-intensive stocks as the continent-wide Stoxx 600 rose 0.3%."
+    },
+    {
+     "ref": "wsj_markets#1",
+     "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+     "published": "2026-12-30T06:09:00+00:00",
+     "summary": "Asian stocks were mixed in holiday-thinned trade as investors await the Federal Reserve’s latest meeting minutes for hints about its next move."
+    },
+    {
+     "ref": "wsj_markets#2",
+     "title": "Oil Markets Shift Focus to Supply Disruptions",
+     "published": "2026-12-30T03:56:00+00:00",
+     "summary": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said."
+    },
+    {
+     "ref": "wsj_markets#3",
      "title": "Dollar’s Gains Vs Yen Has Been Capped This Year",
      "published": "2026-12-30T03:15:00+00:00",
      "summary": "The U.S.-Japan joint yen-buying intervention in the summer has capped the dollar’s gains against the yen through the end of this year, SMBC Nikko Securities said."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#4",
      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
      "published": "2026-12-30T03:00:00+00:00",
      "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year."
     },
     {
-     "ref": "wsj_markets#2",
-     "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
-     "published": "2026-12-30T02:12:00+00:00",
-     "summary": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move."
-    },
-    {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#5",
      "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
      "published": "2026-12-30T02:00:00+00:00",
      "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele."
     },
     {
-     "ref": "wsj_markets#4",
-     "title": "Oil Declines as Supply Recovery Offsets Diplomacy Stall",
-     "published": "2026-12-30T01:56:00+00:00",
-     "summary": "Oil prices were lower in Asia as traders shrug off Tehran’s rejection of the U.S. offer for direct talks."
-    },
-    {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba",
      "published": "2026-12-30T01:11:00+00:00",
      "summary": "Gold was steady. The yellow metal appears to be unable to attract significant safe-haven flows despite news that the U.S. carried out a strike on a Cuban naval facility, said XM."
-    },
-    {
-     "ref": "wsj_markets#6",
-     "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
-     "published": "2026-12-30T01:07:00+00:00",
-     "summary": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks."
     },
     {
      "ref": "wsj_markets#7",
@@ -525,10 +519,10 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4224.96,
-   "prev_close": 4219.3301,
-   "change_pct": 0.13,
-   "as_of": "2026-12-29"
+   "last": 4232.1099,
+   "prev_close": 4224.96,
+   "change_pct": 0.17,
+   "as_of": "2026-12-30"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -539,23 +533,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3155,
+   "last": 3.3266,
    "prev_close": 3.3168,
-   "change_pct": -0.04,
+   "change_pct": 0.29,
    "as_of": "2026-12-30"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 86.47,
-   "prev_close": 90.15,
-   "change_pct": -4.08,
-   "as_of": "2026-12-29"
+   "last": 86.32,
+   "prev_close": 89.37,
+   "change_pct": -3.41,
+   "as_of": "2026-12-30"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 48091.1602,
-   "prev_close": 48965.0312,
-   "change_pct": -1.78,
+   "last": 48772.6719,
+   "prev_close": 48033.0781,
+   "change_pct": 1.54,
    "as_of": "2026-12-30"
   }
  },

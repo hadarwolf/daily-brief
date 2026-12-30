@@ -125,84 +125,84 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "What to Expect in 2027",
+     "published": "2026-12-30T07:18:56+00:00",
+     "summary": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link. GPT reports: “Your segment starts at approximately 1:12:30 in the Free Press subscriber version, immediately after Aaron MacLean. thefp.com In the […] The post What to Expect in 202"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Come to Armenia",
+     "published": "2026-12-30T05:32:30+00:00",
+     "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION .",
+     "full_text_file": "essays/marginal_revolution_1.txt"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Private equity markets in everything",
      "published": "2026-12-29T19:28:20+00:00",
      "summary": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake in its athletic department assets to a New York-based sports and entertainment firm called Otro Capital. […] The post Private equity markets in everything appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Tuesday assorted links",
      "published": "2026-12-29T17:17:10+00:00",
      "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post Tuesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "AI and the Pipeline of Experts",
      "published": "2026-12-29T07:49:29+00:00",
      "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVO"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "How economists will be reemployed",
      "published": "2026-12-29T05:32:39+00:00",
      "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the […] The post How economists will be reemployed appeared"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Monday assorted links",
      "published": "2026-12-28T17:56:49+00:00",
      "summary": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the states. 6. GPT on the Bidner and Francois QJE paper on consciousness. It seems it should […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
      "published": "2026-12-28T12:17:24+00:00",
      "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […] The post Why AI Permitting Isn’t Speeding Up Construction (Yet) appeared first on Marginal ",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "full_text_file": "essays/marginal_revolution_7.txt"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Teortaxes rant on AI",
      "published": "2026-12-28T07:50:10+00:00",
      "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
      "published": "2026-12-28T06:17:56+00:00",
      "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […] The post Chinese guy tries to summarize why Elon ",
-     "full_text_file": "essays/marginal_revolution_7.txt"
+     "full_text_file": "essays/marginal_revolution_9.txt"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Sunday assorted links",
      "published": "2026-12-27T18:21:40+00:00",
      "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "The Top MR Posts of 2026",
      "published": "2026-12-27T12:16:39+00:00",
      "summary": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human readership): Errors in the research of Emmanuel Saez and Gabriel Zucman — Tyler Cowen India is […] The post The Top MR Posts of 2026 appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "The Top MR Comments of 2026",
      "published": "2026-12-27T12:10:39+00:00",
-     "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic […] The post The Top MR Comments of 2026 appeared fir",
-     "full_text_file": "essays/marginal_revolution_10.txt"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "Kauai notes",
-     "published": "2026-12-27T08:08:10+00:00",
-     "summary": "It is really very nice here. It is what Hawaii is supposed to be. Those are my Kauai notes. Here are my earlier Honolulu notes. The post Kauai notes appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "It is the humans who need greater alignment",
-     "published": "2026-12-27T06:17:20+00:00",
-     "summary": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive account of this prehistory, but one very common hypothesis for our dominance is that we did in […] The post It is the humans who need greater alignment appeared first on Marginal RE"
+     "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic […] The post The Top MR Comments of 2026 appeared fir"
     }
    ]
   },
@@ -242,15 +242,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "Afterimages",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "Still attached",
      "published": "2026-12-21T11:00:00+00:00",
      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
+    },
+    {
+     "ref": "psyche#6",
+     "title": "Afterimages",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
     },
     {
      "ref": "psyche#7",
