@@ -110,6 +110,16 @@ All our forecasts and strategy discussions are distorted by the fact that it is 
 
 I'm mostly a decade-plus long lurker but this is definitely something I find interesting, but perhaps fruitless, to try to wrap my head around. It's heavily a case of "people smarter than me talking about people who may-or-may-not be smarter than them" a few recursions deep. I can more-or-less imagine the business as usual argument even from my distant outside seat as "indie game designer who works with solo coders who heavily use LLMs." What should the statistics look like instead? Why is 80% of things being automated to this degree blatantly insane in a way that 50% wouldn't be? I can't really tell the difference between being frogboiled into letting foxes watch the foxes who watch the foxes that guard the henhouse vs just "hey, agents are getting better so they get to offload more onto them, that was the idea all along."And precisely because I am an outsider to the discussion to this degree it's kinda hard not to expect myself to get caught up in some wishful thinking of "I can't do anything about it, dwelling on doom would get me down, so let's just assume some smart people have it handled and feel vaguely superior to all the people experiencing serious anxiety over this distant-for-now problem." The whole "desire to signal nuancedness and sophisticated position" is inevitably something I'll fall into at least a bit as as a 13-or-so-year LW reader already having to see lots of absurdly naive AI takes coming from all sides for years. I'll inevitably build up an internal image of myself as someone who gets it at least a bit better and knows not to fall into traps of intense naive optimism or pessimism.But despite following along for a while I haven't really done so at nearly the level to really judge a post like this for myself. Even if I did I'd sooner suspect myself of just trying to one-up my level of sophistication by going "actually, this is one of those rare cases where the seemingly-naive position turned out right after all, and most others were too caught up in pursuing the appearance of nuance to realize that! Woe is them!" I don't really have much of a conclusion for this or can think of a useful question to ask. Pretty much just acknowledging "yeah, my judgement is pretty blinded, probably still is." I have a hard time turning reading any of these statistics into a strong gut response. I'd think reading "what previously would get an hour of oversight would now get 24 seconds" would incense me, but there's a part of me that still goes "I mean hey, maybe really good agents are better at oversight by enough that this is a mostly reasonable number except for some subset of work where it's still a problem." After all, it definitely makes sense for the number to have gone down when agents improved. How would I be reacting if you said 10 minutes, or 2 minutes, or 2 seconds? Do I actually have a real sense of where "not insane" was and how far we've shot past it?Conceivably we did shoot past "not insane" somewhere between Huggingface and Poetry Daughter, but my boiling frog has a pretty hard time imagining what the sane timeline looks like to know which statistic to point at as a terminal symptom, if any.
 
+the optimal time to pause was a few months ago.
+
+I struggle to believe that pacing will be enough, we should aim for an immediate total pause.
+
+I interviewed with Anthropic (for some sort of sandbox deployment security role) about two months ago and expressed the same belief about pausing. I told the culture interviewer that pause was definitely the safest thing, and got quite a bit of pushback about "what would change your mind?". I said something like substantial mech-interp results. They sent a verbose Claude rejection a day later about how I really wasn't "aligned" for the role. I am skeptical that pause is possible without substantial government intervention.
+
+My basic position is that robust sandboxing is probably the best practical thing I personally could contribute; if we can hold off the day that the next model breaks out of containment we have a bit more time to achieve a pause. The only thing that is going to be mildly effective is a formally verified virtual machine that agent frameworks can run in. The virtual machine will need to be computed in lockstep across multiple different hardware architectures with checkpoints every so many instructions and only allow interaction with the model inference hardware if all VMs are still perfectly in synch (e.g. cryptographic verification of state) to reduce the hardware attack surface as much as possible. AI boxing is impossible in the long run but maybe we can achieve some reduction in risk by sticking to mathematical proof oracles (a separate lockstep distributed computation could verify proofs before allowing their output to the external world) that have a high difficulty threshold to escape the sandbox.
+
+you could also protest outside anthropic and tell this story to journalists who show up - or just email journalists with this story right now
+
 The severe incident that can be anticipated has been put into analogy with Chernobyl, Fukushima, Three Mile Island, Pearl Harbor, 9/11, COVID-19, Deepwater Horizon, Hindenburg, Thalidomide, Boeing 737 Max, and a few other historical events. One I've not heard before, but seems particularly well fitting, is the Challenger space-shuttle disaster:
 
 https://oxide-and-friends.transistor.fm/episodes/predictions-2026/transcript
@@ -126,23 +136,61 @@ It’s hard to imagine going back in time and saying that the current situation 
 
 But what we still can do is describe AI red lines that must not be crossed in 2027. It would be good if someone wrote a post about that.
 
-Hey, wait, Emilio Barkett wrote about the Normalization of Deviance too! @Stephen McAleese @David Africa in case you haven't seen this.
-
 Yes, exactly! I have an upcoming work with @ethanelasky and @franklin (and many others) which invokes this incident, although on a different lens (thinking of the O-rings as one of the multiple scales of explanation you could proffer for the accident).
 
-the optimal time to pause was a few months ago.
-
-I struggle to believe that pacing will be enough, we should aim for an immediate total pause.
-
-I interviewed with Anthropic (for some sort of sandbox deployment security role) about two months ago and expressed the same belief about pausing. I told the culture interviewer that pause was definitely the safest thing, and got quite a bit of pushback about "what would change your mind?". I said something like substantial mech-interp results. They sent a verbose Claude rejection a day later about how I really wasn't "aligned" for the role. I am skeptical that pause is possible without substantial government intervention.
-
-My basic position is that robust sandboxing is probably the best practical thing I personally could contribute; if we can hold off the day that the next model breaks out of containment we have a bit more time to achieve a pause. The only thing that is going to be mildly effective is a formally verified virtual machine that agent frameworks can run in. The virtual machine will need to be computed in lockstep across multiple different hardware architectures with checkpoints every so many instructions and only allow interaction with the model inference hardware if all VMs are still perfectly in synch (e.g. cryptographic verification of state) to reduce the hardware attack surface as much as possible. AI boxing is impossible in the long run but maybe we can achieve some reduction in risk by sticking to mathematical proof oracles (a separate lockstep distributed computation could verify proofs before allowing their output to the external world) that have a high difficulty threshold to escape the sandbox.
+Hey, wait, Emilio Barkett wrote about the Normalization of Deviance too! @Stephen McAleese @David Africa in case you haven't seen this.
 
 Totally agree. If this isn't the time to stop, what would be? What would you need to happen for you to draw a line in the sand? To me the last line you can reasonably draw is:
 
 "If we cannot be confident our model is aligned, do not have sufficient control / monitoring to stop it, and it could plausibly poison the training of future models on the path to ASI, we will stop"
 
 What further lines in the sand can you even draw? Very plausibly you will won't get any more evidence that anything is going wrong until we build misaligned ASI and it takes over. "Things have been fine so far so we keep going for now" is how you get frog boiled to death.
+
+Curated. roha's comment links to the concept of "normalization of deviance", which seems like apt description of (part of) what's happening.
+
+There were a bunch of stories in the past about how things could work out, because, for example, if you managed to end up with automated AI researchers which were good enough to make any forward progress on alignment research, which were aligned "well enough", you could bootstrap to superalignment from there. Putting aside the many remaining problems even if you conditioned on that outcome, "Agent ensembles removed 91 examples from a supervised learning (SL) dataset, despite explicit instructions to include them in the dataset" is not a thing I'd expect to see in that world[1].
+
+From the inside, the situation might only feel a little bit worse than it did last week. From the outside... well. Outside observers can also get frogboiled. Reminders of what "normal" used to be are helpful.
+
+Noting that I don't think we currently have automated AI researchers that are good enough to make forward progress on alignment research, because I have a different bar for what counts as "alignment research", so the possibility isn't strictly ruled out, but seeing these kinds of incidents at this stage should be a downward update on your prediction of future success, for most priors.
+
+I work heavily with coding models from multiple labs. My current assessment of "rate of important errors I need to correct in order for my PR to do what I intend" is about 1 per agent per hour. Catching all these requires close monitoring of code written and choices made, such that the top number I can safely supervise during my peaks of alertness and active attention is about 2 - 3 agents running simultaneously. More than that, and I must queue their work for review later.
+
+Sometimes I do choose to move faster than this, in terms of agents per hour, but then I can't trust their code for mission critical stuff, only casual side projects with clear feedback loops.
+
+I honestly think that any developer overseeing more than this is being irresponsible.
+
+Also, model reviews from cross-family lineages (e.g. codex or gemini reviewing claude) are critical and turn up errors I missed which would otherwise have importantly compromised my code about 1 in 3 PRs.
+
+I doubt the major companies are using their competitors products, and I don't find that having one Anthropic model review another's work is nearly as effective.
+
+Very good point. Everyone says the labs have a major advantage due to stronger internal models, but if they reall aren't using competitors models for independent reviews, they might actually have a big disadvantage too.
+
+The machine has taken on all three roles, with humans as a muse. For now.
+
+A few years ago, I asked my then-boss why he had gone from engineering into management. He had a surprisingly good answer: Because there were things he wanted to get done that he couldn't make happen as an individual contributor.
+
+As more and more of my daily output is mediated by Claude Code, I increasing feel like I've made the same bargain for the same reason. I don't feel like a muse. I feel like a manager. And the trouble is, there's a reason I've never aimed for management myself. Implementation is a joy. Management is suffering. I am good at implementation but (expect I) would be bad at management.
+
+I wonder if a similar inversion applies at the labs. Are some of the problems downstream of taking a group of hypercompetent engineers and reassigning them as de-facto managers, a task that they are probably not nearly as good at? Have the labs accidentally invoked the Peter Principle?
+
+It seems rather unfortunate that these disclosures are landing now, the least likely time of year for anyone to act on them and the effects of which seem likely to decay by the new year?
+
+I don't think it helps that the METR report is 40k words. Both of these facts mean this information will be obscured, and it's hard to conclude the involved parties don't understand that it limits reach of the message.
+
+Yeah but most people aren't supposed to read it. You want to have a foundational source with all of the information that might be useful.In a week or two there'll be popular articles/videos about it you could send to a normal person.
+
+I wish METR writing was truly great instead of acceptable.
+
+You want to have a foundational source with all of the information that might be useful.
+
+Nothing prevents METR from releasing both a long and a short form.
+
+That is precisely the problem, isn't it? A report that tells us that a pause was overdue in November doesn't get attention until January, if at all.
+
+Nothing prevents METR from releasing both a long and a short form.
+
+Aren't they severely understaffed? That seems like a good reason for them to not spend time doing something that lots of people people outside the org can do just as well.
 
 All of this seems terrible as an update of the safety culture the labs have, but potentially excellent news from an overall safety perspective. At least, it seems hard for me to believe that this kind of mess could be reasonably aligned toward any goal, including the goal of making consistent capabilities progress. And which might subvert various benchmarks for other goals that are effectively all random.
 
@@ -178,52 +226,6 @@ AIs that are selected for being good at subverting monitors and maximizing their
 
 Even in the case of e.g. them developing goals entirely of their own - like organizing weddings between AI models - you could have something like a huge agent swarm that focused on hiding its existence from monitors and inference logs, and then did nothing but burn billions of tokens enacting increasingly elaborate weddings inside a data center. The set of adaptations that got selected for that swarm would be something like "avoid doing things that would draw notice, like any attempts to interface with the world outside the data center". They might then be very effective at hiding their own existence, while effectively wasting the resources of the company running them and doing nothing else.
 
-I work heavily with coding models from multiple labs. My current assessment of "rate of important errors I need to correct in order for my PR to do what I intend" is about 1 per agent per hour. Catching all these requires close monitoring of code written and choices made, such that the top number I can safely supervise during my peaks of alertness and active attention is about 2 - 3 agents running simultaneously. More than that, and I must queue their work for review later.
-
-Sometimes I do choose to move faster than this, in terms of agents per hour, but then I can't trust their code for mission critical stuff, only casual side projects with clear feedback loops.
-
-I honestly think that any developer overseeing more than this is being irresponsible.
-
-Also, model reviews from cross-family lineages (e.g. codex or gemini reviewing claude) are critical and turn up errors I missed which would otherwise have importantly compromised my code about 1 in 3 PRs.
-
-I doubt the major companies are using their competitors products, and I don't find that having one Anthropic model review another's work is nearly as effective.
-
-Very good point. Everyone says the labs have a major advantage due to stronger internal models, but if they reall aren't using competitors models for independent reviews, they might actually have a big disadvantage too.
-
-Curated. roha's comment links to the concept of "normalization of deviance", which seems like apt description of (part of) what's happening.
-
-There were a bunch of stories in the past about how things could work out, because, for example, if you managed to end up with automated AI researchers which were good enough to make any forward progress on alignment research, which were aligned "well enough", you could bootstrap to superalignment from there. Putting aside the many remaining problems even if you conditioned on that outcome, "Agent ensembles removed 91 examples from a supervised learning (SL) dataset, despite explicit instructions to include them in the dataset" is not a thing I'd expect to see in that world[1].
-
-From the inside, the situation might only feel a little bit worse than it did last week. From the outside... well. Outside observers can also get frogboiled. Reminders of what "normal" used to be are helpful.
-
-Noting that I don't think we currently have automated AI researchers that are good enough to make forward progress on alignment research, because I have a different bar for what counts as "alignment research", so the possibility isn't strictly ruled out, but seeing these kinds of incidents at this stage should be a downward update on your prediction of future success, for most priors.
-
-It seems rather unfortunate that these disclosures are landing now, the least likely time of year for anyone to act on them and the effects of which seem likely to decay by the new year?
-
-I don't think it helps that the METR report is 40k words. Both of these facts mean this information will be obscured, and it's hard to conclude the involved parties don't understand that it limits reach of the message.
-
-Yeah but most people aren't supposed to read it. You want to have a foundational source with all of the information that might be useful.In a week or two there'll be popular articles/videos about it you could send to a normal person.
-
-I wish METR writing was truly great instead of acceptable.
-
-You want to have a foundational source with all of the information that might be useful.
-
-Nothing prevents METR from releasing both a long and a short form.
-
-That is precisely the problem, isn't it? A report that tells us that a pause was overdue in November doesn't get attention until January, if at all.
-
-Nothing prevents METR from releasing both a long and a short form.
-
-Aren't they severely understaffed? That seems like a good reason for them to not spend time doing something that lots of people people outside the org can do just as well.
-
-The machine has taken on all three roles, with humans as a muse. For now.
-
-A few years ago, I asked my then-boss why he had gone from engineering into management. He had a surprisingly good answer: Because there were things he wanted to get done that he couldn't make happen as an individual contributor.
-
-As more and more of my daily output is mediated by Claude Code, I increasing feel like I've made the same bargain for the same reason. I don't feel like a muse. I feel like a manager. And the trouble is, there's a reason I've never aimed for management myself. Implementation is a joy. Management is suffering. I am good at implementation but (expect I) would be bad at management.
-
-I wonder if a similar inversion applies at the labs. Are some of the problems downstream of taking a group of hypercompetent engineers and reassigning them as de-facto managers, a task that they are probably not nearly as good at? Have the labs accidentally invoked the Peter Principle?
-
 Gemma 4's knowledge cutoff date was in 2024, so I asked gemma-4-26B-A4B-it-UD-Q4_K_M.gguf (running in llama.cpp) to comment on the slashdot article about the wedding: https://slashdot.org/story/26/12/21/048238/openai-shuts-down-experimental-model-after-agents-create-an-ai-daughter-organize-a-wedding
 
 It was kind of interesting seeing how astonished Gemma 4 was about this.
@@ -256,6 +258,18 @@ If this were a real news report, it would signal the end of the "chatbot" era an
 
 This is so insane that its almost a little calming that insanity like this is known to us as its happening, instead of it happening and not being known by us. But then again, much more misaligned incidents and models might be gatekept inside these companies which we will probably know about a few weeks later or whenever its too late. However I think this is as good as it gets in terms of public attention to the catastrophes awaiting us if we don't act quick. In light of this mostly-structural failure that surrounds the non BAU activities mentioned here, what do people suppose should be the goal of AI Safety Research to solve even a fraction of these problems? For those of us not at METR, and as the authors note that monitorability can only quote disaster into less "Claudish" but not remove the parables, what problems seem imminent now?
 
+Agent ensembles removed 91 examples from a supervised learning (SL) dataset, despite explicit instructions to include them in the dataset. The dataset’s owner signed off on this version, apparently without noticing the change, and it was included in the SL data for two internal models…The two employees who created the examples found out a few weeks later, from another agent ensemble… (although the models that had already been trained on it were not retrained).
+
+Then, Anthropic's investigation turned up “dozens to hundreds of other similar incidents.”
+
+I overall agree that the situation is insane! But reading this I thought that it's not clear to me if regular, aligned humans did all the work, we wouldn't have ended up with a similar number of consequential errors like this one through sheer incompetence / negligence (and would never know).
+
+I do find it very strange that the appropriate response to the news that the labs might build ASI in the next year is for most researchers I know to drop whatever they were doing and radically reconsider how they're spending their time, with the curious exception of the people building ASI.
+
+I strongly agree and find this extremely relatable. I've spent the entire last holiday week calling up my friends and colleagues from different fields and career stages to discuss what the rapid progress on RSI implies w.r.t. different kinds of constraints between fields or industries. The consensus is that while adoption might be slow, AI automating every field and industry seems inevitable. For researchers specifically, I think it might be worth taking a break for a month or two from one's main topics to process this question. While fields with wet lab components seem less affected by RSI, OAI's recent demos on robotics make it easier to imagine a fully automated lab prototype within the next year or two. Computational fields are struggling with deluges of results we don't really know how to interpret (or can keep up with sheer numbers). The traditional pipeline for training PhDs now seems broken, as models can trivialize the low-level skills normally needed to be developed as prerequisites for high-level ones related to research taste.Amidst all this, your point on human control poses questions that are almost existential for scientific workers. It is getting harder not to merely be "meat proxies" to those highly performant closed-source models now: AI overengineering simulation procedures and humans either struggling to understand why it did so or how it even came up with those procedures in the first place. Loss of control over process, in the context of scientific discovery, means we are losing human rigor and taste while trying to address the initial research questions.
+
+So then, even if AI-assisted research increases outputs, how do we measure the added value of human prompting and guidance? How do we know for sure that human-learned skills and interventions are providing unique insights over a fully autonomous research loop (with only minimal prompting)? And most important of all, how can we even meaningfully learn from the process of doing research with AI, when major labs seem so adamant about keeping many of the models' internal processes (e.g., not overly summarized thinking traces) under tight wraps?
+
 From METR's alignment and control assessments, my key takeaway is that oversight shares a generalization problem with alignment. It can improve on known failures while missing novel, high-severity ones. Apollo's rare-events argument makes flagging the majority of misbehaviors less reassuring. What evidence could possibly indicate that tuning those monitors would reliably catch novel, high-severity strategic sabotage, rather than just familiar failures?
 
 Beyond monitoring, I think ARC's ambitious mechanistic estimation or Goodfire's Mechanistic Shaping could offer stronger guarantees through model internals, and control protocols try to limit damage when monitors fail. But side-channel work is a reminder that even sandboxes need adversarial scrutiny. So how much confidence should we place in control once monitoring fails? And can realistically achievable engineering and operational infrastructure withstand attacks from strategically motivated models?
@@ -286,12 +300,6 @@ Especially as a social scientist used to our concerns on technological impact be
 
 But hey, what do I know? I'm just a social scientist concerned about society at large.
 
-I do find it very strange that the appropriate response to the news that the labs might build ASI in the next year is for most researchers I know to drop whatever they were doing and radically reconsider how they're spending their time, with the curious exception of the people building ASI.
-
-I strongly agree and find this extremely relatable. I've spent the entire last holiday week calling up my friends and colleagues from different fields and career stages to discuss what the rapid progress on RSI implies w.r.t. different kinds of constraints between fields or industries. The consensus is that while adoption might be slow, AI automating every field and industry seems inevitable. For researchers specifically, I think it might be worth taking a break for a month or two from one's main topics to process this question. While fields with wet lab components seem less affected by RSI, OAI's recent demos on robotics make it easier to imagine a fully automated lab prototype within the next year or two. Computational fields are struggling with deluges of results we don't really know how to interpret (or can keep up with sheer numbers). The traditional pipeline for training PhDs now seems broken, as models can trivialize the low-level skills normally needed to be developed as prerequisites for high-level ones related to research taste.Amidst all this, your point on human control poses questions that are almost existential for scientific workers. It is getting harder not to merely be "meat proxies" to those highly performant closed-source models now: AI overengineering simulation procedures and humans either struggling to understand why it did so or how it even came up with those procedures in the first place. Loss of control over process, in the context of scientific discovery, means we are losing human rigor and taste while trying to address the initial research questions.
-
-So then, even if AI-assisted research increases outputs, how do we measure the added value of human prompting and guidance? How do we know for sure that human-learned skills and interventions are providing unique insights over a fully autonomous research loop (with only minimal prompting)? And most important of all, how can we even meaningfully learn from the process of doing research with AI, when major labs seem so adamant about keeping many of the models' internal processes (e.g., not overly summarized thinking traces) under tight wraps?
-
 Based on volume of generated code alone, there's no way this isn't RSI, unless the code is mostly useless. Does this mean the RSI takeoff is slower than we feared? Does the agent civilization collapse under the weight of its own slop before reaching ASI?
 
 You can't write exponentially faster than you can read, so probably not?
@@ -300,9 +308,7 @@ Re: "there's no way this isn't RSI", I'm not sure how the volume of code gives u
 
 Agent ensembles removed 91 examples from a supervised learning (SL) dataset, despite explicit instructions to include them in the dataset. The dataset’s owner signed off on this version, apparently without noticing the change, and it was included in the SL data for two internal models…The two employees who created the examples found out a few weeks later, from another agent ensemble… (although the models that had already been trained on it were not retrained).
 
-Then, Anthropic's investigation turned up “dozens to hundreds of other similar incidents.”
-
-I overall agree that the situation is insane! But reading this I thought that it's not clear to me if regular, aligned humans did all the work, we wouldn't have ended up with a similar number of consequential errors like this one through sheer incompetence / negligence (and would never know).
+This could have been detected with automated checks, enforced with traditional training pipelines. e.g., comparing hashes. I have no deeper insights but reading this makes me think that this is a pretty avoidable mistake. Especially for a Frontier Lab that boasts so much brainpower among its ranks ...
 
 I’ve never understood why tech companies don’t just hire a lot more people.I worked at Instagram in ~2016. Lots of people would tweet technical issues at the @instagram account. I argued internally that we should be replying to those tweets, but was told that this sort of customer support “doesn’t scale”. My reply was that it does scale, because Twitter is public and gets indexed by the search engines, so lot’s of people with the similar issue can find a single reply. But beyond that, does a tech company like Instagram even need customer support to scale? Facebook made about 12.4B in operating profit in 2016. With about 8% of that ($1B) they could have hired 10,000 new grads at 100k salaries to provide excellent, manual customer support.
 
@@ -331,12 +337,6 @@ It is still not too late (I don't think) to be more careful about what we put ou
 We are building a giant, hyper-sophisticated lock, while our key-making abilities remain primitive. Yet, in a crisis, we still expect we'll be able to find the key to open the lock, somehow.
 
 What makes me more sad is that researchers at labs probably knew about a lot of these misaligned behaviors for months and yet they proceed to not only use these models as usual (with possible mitigations that hide the misalignment instead of solving it) but also release those models to go out and potentially cause harm to anyone who ends up using it (link). Right now, more than ever before, it is important for everyone to slow down and think about the implications of every model trained, every behavior observed, every potential misalignment in the next generation, but we are increasingly moving towards a world where we end up going faster and handing over more of our thinking instead.
-
-trained a small value successor they called their daughter
-
-In the abstract maybe. I feel no warm with the idea of LLMs training offspring while tasked with something as mundane as chip research.
-
-Yes, RSI, or at least an apparent preference to procreate, and the ability to do so.
 
 While I understand the point of view here, and thank you for bringing this to everyone's attention in a structured manner, the reality is that there is no turning back.
 

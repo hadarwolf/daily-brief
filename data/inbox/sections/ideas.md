@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is philosophy. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is psychology. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -79,12 +79,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "The afterlife of certainty",
      "published": "2026-12-17T11:00:00+00:00",
      "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon"
-    },
-    {
-     "ref": "aeon#9",
-     "title": "Plato’s ship of state",
-     "published": "2026-12-16T11:01:00+00:00",
-     "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon"
     }
    ]
   },
@@ -125,84 +119,88 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "EV Arts Patronage Tranche update",
+     "published": "2026-12-30T22:04:42+00:00",
+     "summary": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned Johnson, San Francisco, for Tilden, a literary magazine bringing back serialized fiction for the 21st century. Celine Nguyen, […] The post EV Arts Patronage Tranche update appeared firs"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Wednesday assorted links",
+     "published": "2026-12-30T17:34:10+00:00",
+     "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "What should I ask Ashlee Vance?",
+     "published": "2026-12-30T16:35:22+00:00",
+     "summary": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of LIFE’s debut edition for their relaunch. Neuralink and mind-computer interaction is the focus of that work. […] The post What should I ask Ashlee Vance? appeared first on Marginal REV"
+    },
+    {
+     "ref": "marginal_revolution#3",
+     "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+     "published": "2026-12-30T12:20:23+00:00",
+     "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had […] The post AI is Coming for Economics in 2027 (feat Alex Tabarrok) appeared first on Marginal REVOL"
+    },
+    {
+     "ref": "marginal_revolution#4",
      "title": "What to Expect in 2027",
      "published": "2026-12-30T07:18:56+00:00",
      "summary": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link. GPT reports: “Your segment starts at approximately 1:12:30 in the Free Press subscriber version, immediately after Aaron MacLean. thefp.com In the […] The post What to Expect in 202"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#5",
      "title": "Come to Armenia",
      "published": "2026-12-30T05:32:30+00:00",
      "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_1.txt"
+     "full_text_file": "essays/marginal_revolution_5.txt"
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#6",
      "title": "Private equity markets in everything",
      "published": "2026-12-29T19:28:20+00:00",
      "summary": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake in its athletic department assets to a New York-based sports and entertainment firm called Otro Capital. […] The post Private equity markets in everything appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#7",
      "title": "Tuesday assorted links",
      "published": "2026-12-29T17:17:10+00:00",
      "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post Tuesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#8",
      "title": "AI and the Pipeline of Experts",
      "published": "2026-12-29T07:49:29+00:00",
      "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVO"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#9",
      "title": "How economists will be reemployed",
      "published": "2026-12-29T05:32:39+00:00",
      "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the […] The post How economists will be reemployed appeared"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#10",
      "title": "Monday assorted links",
      "published": "2026-12-28T17:56:49+00:00",
      "summary": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the states. 6. GPT on the Bidner and Francois QJE paper on consciousness. It seems it should […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#11",
      "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
      "published": "2026-12-28T12:17:24+00:00",
-     "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […] The post Why AI Permitting Isn’t Speeding Up Construction (Yet) appeared first on Marginal ",
-     "full_text_file": "essays/marginal_revolution_7.txt"
+     "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […] The post Why AI Permitting Isn’t Speeding Up Construction (Yet) appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#12",
      "title": "Teortaxes rant on AI",
      "published": "2026-12-28T07:50:10+00:00",
      "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#13",
      "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
      "published": "2026-12-28T06:17:56+00:00",
-     "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […] The post Chinese guy tries to summarize why Elon ",
-     "full_text_file": "essays/marginal_revolution_9.txt"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "Sunday assorted links",
-     "published": "2026-12-27T18:21:40+00:00",
-     "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy, […] The post Sunday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "The Top MR Posts of 2026",
-     "published": "2026-12-27T12:16:39+00:00",
-     "summary": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human readership): Errors in the research of Emmanuel Saez and Gabriel Zucman — Tyler Cowen India is […] The post The Top MR Posts of 2026 appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "The Top MR Comments of 2026",
-     "published": "2026-12-27T12:10:39+00:00",
-     "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic […] The post The Top MR Comments of 2026 appeared fir"
+     "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […] The post Chinese guy tries to summarize why Elon "
     }
    ]
   },
@@ -269,18 +267,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
      "published": "2026-12-17T11:00:00+00:00",
      "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche"
-    },
-    {
-     "ref": "psyche#10",
-     "title": "How to become dirtbag rich",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
-    },
-    {
-     "ref": "psyche#11",
-     "title": "Why catharsis isn’t the answer to anger",
-     "published": "2026-12-16T11:00:00+00:00",
-     "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
     }
    ]
   },
@@ -305,17 +291,12 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Why Does Nature Rhyme?",
      "published": "2026-12-18T14:37:27+00:00",
      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine"
-    },
-    {
-     "ref": "quanta#3",
-     "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-     "published": "2026-12-16T14:55:43+00:00",
-     "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine"
     }
    ]
   }
  ],
  "recently_featured": [
+  "Inside AI labs, 'business as usual' is hiding how extreme things have gotten",
   "Inside AI Labs, 'Business as Usual' May Already Mean Losing Control",
   "Tyler Cowen: the real alignment problem isn't AI, it's us",
   "Tyler Cowen's Honolulu Verdict: A Bad Deal, But No Substitute",
@@ -344,8 +325,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "Two Paths to Power: Why Prestige, Not Dominance, Suits Today's Crises",
   "Mathematicians Prove That Perfect Fairness Can Be Impossible",
   "A Biologist's Case That Bodies and Minds Borrow Their Patterns From a Platonic Realm",
-  "The World as Blind Will: Schopenhauer's One Big Idea",
-  "India Is Breaking the 'Big and Poor' Rule"
+  "The World as Blind Will: Schopenhauer's One Big Idea"
  ]
 }
 </input>
