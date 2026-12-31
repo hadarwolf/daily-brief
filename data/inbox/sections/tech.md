@@ -69,80 +69,158 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
+     "published": "2026-12-31T08:02:51+00:00",
+     "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#1",
+     "title": "מי צריך מנכ\"לית כשיש AI? חברה אחת החליטה לבדוק",
+     "published": "2026-12-30T16:58:43+00:00",
+     "summary": "\"ה-AI בדרך לקחת את העבודה שלכם. הוא אפילו בדרך לעבודה שלי\", כתב לפני שנה וחצי מיכה קאופמן, מנכ\"ל פייבר הישראלית, במייל ששלח לעובדי החברה. מאז שמענו לא מעט מנכ\"לים שמספרים איך בזכות ה-AI הם יכולים לוותר על גיוס של עובדים חדשים, וחלקם אף התגאו במספר העובדים שכבר החליפו בעזרת כלי AI. עכשיו מגיעה חברה אוסטרלית […] The post מי צריך מנכ\"לית כשיש AI? חברה אחת החליטה לבדוק appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#2",
+     "title": "רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר",
+     "published": "2026-12-30T14:58:09+00:00",
+     "summary": "אני לא יודע מה איתכם, אבל כשאני מזמין לעצמי מוצר מאמזון או מכל אתר אחר, אני לא יכול לחכות שהוא יגיע אליי. גם אם זו חבילה של \"סקראב דדי\", אני בודק את הסטטוס של המשלוח כאילו מדובר בכליה להשתלה שבדרך אליי. אבל יש מישהו שהזמין לעצמו מתנה בעשרות אלפי דולרים, ונראה שממש, אבל ממש לא […] The post רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
+     "title": "הטמעתם AI בפיתוח אבל עדיין לא רואים שיפור? המפגש הזה בשבילכם",
+     "published": "2026-12-30T09:43:17+00:00",
+     "summary": "רוב צוותי הפיתוח הגיעו לרמת הטמעה כמעט מושלמת של AI בתהליכי העבודה: הם כותבים איתו קוד, מבצעים בדיקות ותיעוד, ובאופן כללי יש תחושה שקצב העבודה טס לשמיים. אבל כשההנהלה מחפשת את השיפור בלוחות הזמנים, בעלויות ובאיכות העבודה, התמונה פחות ברורה. יש לזה הסבר פשוט: חברת Faros AI ניתחה נתונים של יותר מ-10,000 מפתחים, וגילתה שצוותים […] The post הטמעתם AI בפיתוח אבל עדיין לא רואים שיפור? המפגש הזה בשבילכם "
+    },
+    {
+     "ref": "geektime#4",
+     "title": "בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא",
+     "published": "2026-12-30T08:43:35+00:00",
+     "summary": "\"אני לא מבין למה שמישהו שמאמין ש-AI יחסל את רוב המשרות ויהפוך את האנושות לרלוונטית הרבה פחות ימהר לבנות את העתיד הזה\". את הדברים הללו כתב באוגוסט האחרון מארק צוקרברג, מנכ\"ל ומייסד מטא, במניפסט שפרסם. מתברר שבאותו קיץ בדיוק, מי שצוקרברג בחר שיעמוד בראש חטיבת ה-AI שלו סיפק תשובה די מעניינת לשאלה הזאת. גם את […] The post בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא appeared first on ג"
+    },
+    {
+     "ref": "geektime#5",
+     "title": "הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה",
+     "published": "2026-12-30T07:46:22+00:00",
+     "summary": "מאז שמהפכת ה-AI הגיעה בחסות השקת ChatGPT, נדמה שגוגל מוצאת את עצמה שוב ושוב משתרכת מאחורי המתחרות, שמכתיבות את הקצב ואת הטרנדים החדשים בתחום. עכשיו, סוף סוף, נראה שגוגל יכולה לרשום לזכותה רגע מכונן שבו היא מקדימה את כל המתחרות הגדולות. זה קורה כשהיא מדווחת על אחד המקרים הראשונים בהם האקר הצליח לגנוב את הקוד […] The post הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה app"
+    },
+    {
+     "ref": "geektime#6",
+     "title": "אקזיט אחרון ל-2026: הסטארטאפ PlainID נרכש על ידי חברה אמריקאית",
+     "published": "2026-12-30T06:42:25+00:00",
+     "summary": "אקזיט חדש, רגע לפני סוף 2026. חברת הסייבר האמריקאית Entrust הודיעה אמש (ג') כי רכשה את הסטארטאפ הישראלי PlainID, המפתח מערכת לניהול הרשאות בארגונים. החברות לא חשפו את סכום הרכישה, אך על פי הערכות מדובר בעסקה של כ-200 מיליון דולר. \"למי מותר לגשת למה\" הרעיון ל-PlainID נולד כשאורן אוחיון הראל שימש כסגן מנהל אבטחת המידע […] The post אקזיט אחרון ל-2026: הסטארטאפ PlainID נרכש על ידי חברה אמריקאית appear"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "יבש בלינקדאין? קבלו 6 משרות חדשות שהתפרסמו אצלנו הרגע",
+     "published": "2026-12-30T06:00:26+00:00",
+     "summary": "מחפשים עבודה בהייטק? אם אתם רוצים להתקדם לתפקיד הבא שלכם, אז הגעתם למקום הנכון: כאן תמצאו את המשרות הכי חמות שהרגע נפתחו, עברו את הסינון שלנו ומוגשות לכם בזריזות, לפני שייעלמו. לכם נותר רק לרענן את הקו\"ח ולהגיש מועמדות. את החברות המגייסות תוכלו להכיר לעומק ב-Geektime Insider. אתם מוזמנים לקרוא את הסיפור של כל חברה […] The post יבש בלינקדאין? קבלו 6 משרות חדשות שהתפרסמו אצלנו הרגע appeared first on"
+    },
+    {
+     "ref": "geektime#8",
+     "title": "מנכ\"ל אלביט מכר מניות בכמעט 100 מיליון דולר",
+     "published": "2026-12-29T14:03:21+00:00",
+     "summary": "אם רצינו עוד הוכחה למקום הבולט וההצלחה של הדיפנס-טק הישראלי, הדיווח האחרון של אלביט לרשות ניירות הערך האמריקאית מספק אותה ובגדול. זה קורה כששמונה מבכירי החברה מימשו בימים האחרונים אופציות ומניות בהיקף מצטבר של כ-176 מיליון דולר, שהם כ-580 מיליון שקל. כמעט 100 מיליון דולר למנכ\"ל נשיא ומנכ\"ל Elbit, בצלאל מכליס, מכר מניות בכ-97.6 מיליון […] The post מנכ\"ל אלביט מכר מניות בכמעט 100 מיליון דולר appeare"
+    },
+    {
+     "ref": "geektime#9",
+     "title": "אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת עליו פרטים חדשים",
+     "published": "2026-12-29T12:00:25+00:00",
+     "summary": "חשבתם שברחתם מכלי המעקב של אנת'רופיק כשאתם משתמשים בקלוד בסמארטפון? תחשבו שוב. אחרי הסערה סביב Umber Finch בדסקטופ, החברה יוצאת בהודעה חריגה, מתנצלת וחושפת שגם אפליקציות המובייל לא נשארו מחוץ ל\"ניסוי\" שלה – אבל משאירה לא מעט שאלות פתוחות. ומה בדיוק אספתם מהטלפון שלנו? אחרי שעובד באנת'רופיק הגיב ב-X לסערה הראשונית סביב גילויו של Umber […] The post אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת "
+    },
+    {
+     "ref": "geektime#10",
+     "title": "\"אין כבר טעם בלימוד תכנות מעשי\": רן בר-זיק משחרר את ספרי התכנות שלו בחינם",
+     "published": "2026-12-29T10:16:28+00:00",
+     "summary": "נראה שהתחום הראשון שהשתנה מקצה לקצה בעקבות מהפכת ה-AI הוא תחום התכנות. דווקא מי שהחזיקו בידע שבנה את המערכות המתוחכמות ביותר גילו שהם כבר לא המחזיקים הבלעדיים בו, והתפקיד של המתכנת הקלאסי נאלץ לעבור אבולוציה מהירה מאוד – לא פעם לבייביסיטרים של קלוד קוד או Cursor ולמאשרים אוטומטיים לאמיצים ביניהם. אם אתם מחפשים עוד עדות […] The post \"אין כבר טעם בלימוד תכנות מעשי\": רן בר-זיק משחרר את ספרי התכנות של"
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "NIST – Cryptographic Algorithm Transitions",
-     "published": "2026-12-30T22:47:32+00:00",
-     "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 353 # Comments: 199"
+     "title": "Computer, Please",
+     "published": "2026-12-31T01:19:32+00:00",
+     "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 192 # Comments: 59"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-     "published": "2026-12-30T22:10:02+00:00",
-     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 166 # Comments: 57"
+     "title": "Cryptographic Algorithm Transitions",
+     "published": "2026-12-30T22:47:32+00:00",
+     "summary": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 559 # Comments: 346"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Cryptography's Main-Character-Syndrome Problem",
-     "published": "2026-12-30T21:55:29+00:00",
-     "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 154 # Comments: 93"
+     "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+     "published": "2026-12-30T22:10:02+00:00",
+     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 209 # Comments: 74"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "RSS is the modern web at a more sensible pace",
-     "published": "2026-12-30T20:12:23+00:00",
-     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 343 # Comments: 133"
+     "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+     "published": "2026-12-30T22:09:49+00:00",
+     "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 165 # Comments: 50"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-     "published": "2026-12-30T17:52:33+00:00",
-     "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 271 # Comments: 219"
+     "title": "RSS is the modern web at a more sensible pace",
+     "published": "2026-12-30T20:12:23+00:00",
+     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 406 # Comments: 156"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Down the USB-C rabbit hole",
-     "published": "2026-12-30T17:21:28+00:00",
-     "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 340 # Comments: 212"
+     "title": "Terminal Graphics Kit",
+     "published": "2026-12-30T19:51:05+00:00",
+     "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 186 # Comments: 94"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Ladybird is now available for Windows",
-     "published": "2026-12-30T16:50:14+00:00",
-     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 971 # Comments: 464"
+     "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+     "published": "2026-12-30T17:52:33+00:00",
+     "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 335 # Comments: 276"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Vegetables are now half as nutritious than 60 years ago",
-     "published": "2026-12-30T16:38:42+00:00",
-     "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 196 # Comments: 89"
+     "title": "Down the USB-C rabbit hole",
+     "published": "2026-12-30T17:21:28+00:00",
+     "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 421 # Comments: 242"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "How LLMs work, an intuitive and visual guide",
-     "published": "2026-12-30T16:38:29+00:00",
-     "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 799 # Comments: 173"
+     "title": "Ladybird is now available for Windows",
+     "published": "2026-12-30T16:50:14+00:00",
+     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1129 # Comments: 521"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Shrooms.md – recreational drugs for your agent",
-     "published": "2026-12-30T16:34:35+00:00",
-     "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 432 # Comments: 136"
+     "title": "Vegetables are now half as nutritious than 60 years ago?",
+     "published": "2026-12-30T16:38:42+00:00",
+     "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 361 # Comments: 175"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-     "published": "2026-12-30T13:37:33+00:00",
-     "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 182 # Comments: 53"
+     "title": "How LLMs work, an intuitive and visual guide",
+     "published": "2026-12-30T16:38:29+00:00",
+     "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 998 # Comments: 213"
     },
     {
      "ref": "hn_frontpage#11",
-     "title": "A list of websites that are closed for the holidays",
-     "published": "2026-12-30T10:37:45+00:00",
-     "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 376 # Comments: 229"
+     "title": "Shrooms.md – recreational drugs for your agent",
+     "published": "2026-12-30T16:34:35+00:00",
+     "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 548 # Comments: 162"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "Why I love Julia",
+     "published": "2026-12-30T09:22:20+00:00",
+     "summary": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 158 # Comments: 62"
     }
    ]
   },

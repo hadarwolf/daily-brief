@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News",
-     "published": "2026-12-31T02:42:00+00:00",
-     "summary": "Powerful storm forces unprecedented postponement of California’s Rose Parade AP News"
+     "title": "United States - AP News",
+     "published": "2026-12-31T09:03:48+00:00",
+     "summary": "United States AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade - AP News",
-     "published": "2026-12-31T02:20:00+00:00",
-     "summary": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade AP News"
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2026-12-31T08:51:44+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "Pro Picks: Bears will beat the Lions to win the NFC North title - AP News",
-     "published": "2026-12-31T01:28:00+00:00",
-     "summary": "Pro Picks: Bears will beat the Lions to win the NFC North title AP News"
+     "title": "Crime - AP News",
+     "published": "2026-12-31T08:49:55+00:00",
+     "summary": "Crime AP News"
     },
     {
      "ref": "ap_world#3",
-     "title": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98 - AP News",
-     "published": "2026-12-31T00:56:00+00:00",
-     "summary": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98 AP News"
+     "title": "International News - AP News",
+     "published": "2026-12-31T08:32:15+00:00",
+     "summary": "International News AP News"
     },
     {
      "ref": "ap_world#4",
-     "title": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas - AP News",
-     "published": "2026-12-31T00:53:00+00:00",
-     "summary": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas AP News"
+     "title": "California - AP News",
+     "published": "2026-12-31T08:27:39+00:00",
+     "summary": "California AP News"
     },
     {
      "ref": "ap_world#5",
-     "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects - AP News",
-     "published": "2026-12-31T00:45:00+00:00",
-     "summary": "Judge allows planning commission meeting to move forward to approve Trump-supported projects AP News"
+     "title": "Georgia - AP News",
+     "published": "2026-12-31T08:20:55+00:00",
+     "summary": "Georgia AP News"
     },
     {
      "ref": "ap_world#6",
-     "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch - AP News",
-     "published": "2026-12-31T00:43:00+00:00",
-     "summary": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch AP News"
+     "title": "Minnesota - AP News",
+     "published": "2026-12-31T08:20:54+00:00",
+     "summary": "Minnesota AP News"
     },
     {
      "ref": "ap_world#7",
-     "title": "With Rams QB Stetson Bennett suspended 2 games, 1st-round pick Ty Simpson becomes Stafford's backup - AP News",
-     "published": "2026-12-31T00:30:00+00:00",
-     "summary": "With Rams QB Stetson Bennett suspended 2 games, 1st-round pick Ty Simpson becomes Stafford's backup AP News"
+     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
+     "published": "2026-12-31T08:18:59+00:00",
+     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
     },
     {
      "ref": "ap_world#8",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2026-12-31T00:29:02+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+     "title": "Soccer - AP News",
+     "published": "2026-12-31T08:18:57+00:00",
+     "summary": "Soccer AP News"
     },
     {
      "ref": "ap_world#9",
-     "title": "Oregon - AP News",
-     "published": "2026-12-31T00:25:26+00:00",
-     "summary": "Oregon AP News"
+     "title": "Central America - AP News",
+     "published": "2026-12-31T08:17:55+00:00",
+     "summary": "Central America AP News"
     },
     {
      "ref": "ap_world#10",
-     "title": "Lightning suspend star Nikita Kucherov without pay, tell him to stay away until they can trade him - AP News",
-     "published": "2026-12-31T00:16:00+00:00",
-     "summary": "Lightning suspend star Nikita Kucherov without pay, tell him to stay away until they can trade him AP News"
+     "title": "College sports - AP News",
+     "published": "2026-12-31T08:11:51+00:00",
+     "summary": "College sports AP News"
     },
     {
      "ref": "ap_world#11",
-     "title": "Latvia beats Norway 3-2 to secure a quarterfinal spot in the world junior hockey championship - AP News",
-     "published": "2026-12-31T00:13:00+00:00",
-     "summary": "Latvia beats Norway 3-2 to secure a quarterfinal spot in the world junior hockey championship AP News"
-    },
-    {
-     "ref": "ap_world#12",
-     "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers - AP News",
-     "published": "2026-12-30T23:49:00+00:00",
-     "summary": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers AP News"
-    },
-    {
-     "ref": "ap_world#13",
      "title": "Latest news - AP News",
-     "published": "2026-12-30T23:44:49+00:00",
+     "published": "2026-12-31T07:08:32+00:00",
      "summary": "Latest news AP News"
     },
     {
+     "ref": "ap_world#12",
+     "title": "Tokyo and some other Asian markets are closed for a holiday, while those that are open trade mixed - AP News",
+     "published": "2026-12-31T06:23:00+00:00",
+     "summary": "Tokyo and some other Asian markets are closed for a holiday, while those that are open trade mixed AP News"
+    },
+    {
+     "ref": "ap_world#13",
+     "title": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade - AP News",
+     "published": "2026-12-31T06:20:00+00:00",
+     "summary": "Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade AP News"
+    },
+    {
      "ref": "ap_world#14",
-     "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest - AP News",
-     "published": "2026-12-30T22:52:43+00:00",
-     "summary": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest AP News"
+     "title": "Dampier accounts for 3 TDs, No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals - AP News",
+     "published": "2026-12-31T05:47:00+00:00",
+     "summary": "Dampier accounts for 3 TDs, No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals AP News"
     },
     {
      "ref": "ap_world#15",
-     "title": "Bills’ Christmas Day win draws 36M US viewers on Netflix, a streaming NFL record - AP News",
-     "published": "2026-12-30T22:49:00+00:00",
-     "summary": "Bills’ Christmas Day win draws 36M US viewers on Netflix, a streaming NFL record AP News"
+     "title": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones - AP News",
+     "published": "2026-12-31T05:06:00+00:00",
+     "summary": "Life and death on the Via Veneto. The Capuchin friary and its remarkable art of bones AP News"
     },
     {
      "ref": "ap_world#16",
-     "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva - AP News",
-     "published": "2026-12-30T22:43:00+00:00",
-     "summary": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva AP News"
+     "title": "A defiant Netanyahu draws accusations of incitement with campaign against his rival - AP News",
+     "published": "2026-12-31T05:03:00+00:00",
+     "summary": "A defiant Netanyahu draws accusations of incitement with campaign against his rival AP News"
     },
     {
      "ref": "ap_world#17",
-     "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' - AP News",
-     "published": "2026-12-30T22:41:00+00:00",
-     "summary": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' AP News"
+     "title": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress - AP News",
+     "published": "2026-12-31T05:01:00+00:00",
+     "summary": "Key panel set to approve Trump's Washington projects days before Democrats take over Congress AP News"
     },
     {
      "ref": "ap_world#18",
-     "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats - AP News",
-     "published": "2026-12-30T22:37:00+00:00",
-     "summary": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats AP News"
+     "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains - AP News",
+     "published": "2026-12-31T05:01:00+00:00",
+     "summary": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains AP News"
     },
     {
      "ref": "ap_world#19",
-     "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says - AP News",
-     "published": "2026-12-30T22:32:00+00:00",
-     "summary": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says AP News"
+     "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault - AP News",
+     "published": "2026-12-31T04:57:00+00:00",
+     "summary": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault AP News"
     },
     {
      "ref": "ap_world#20",
-     "title": "Jets’ Geno Smith says Patriots’ low hit that injured his knee ‘has no place in the game’ - AP News",
-     "published": "2026-12-30T22:09:00+00:00",
-     "summary": "Jets’ Geno Smith says Patriots’ low hit that injured his knee ‘has no place in the game’ AP News"
+     "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' - AP News",
+     "published": "2026-12-31T04:35:00+00:00",
+     "summary": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned' AP News"
     },
     {
      "ref": "ap_world#21",
-     "title": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news - AP News",
-     "published": "2026-12-30T22:00:00+00:00",
-     "summary": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news AP News"
+     "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads - AP News",
+     "published": "2026-12-31T04:05:00+00:00",
+     "summary": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads AP News"
     },
     {
      "ref": "ap_world#22",
-     "title": "Packers’ Zaire Franklin fined $17,911 for tackle of Bears running back Kyle Monangai - AP News",
-     "published": "2026-12-30T21:54:00+00:00",
-     "summary": "Packers’ Zaire Franklin fined $17,911 for tackle of Bears running back Kyle Monangai AP News"
+     "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News",
+     "published": "2026-12-31T03:38:00+00:00",
+     "summary": "Powerful storm forces unprecedented postponement of California’s Rose Parade AP News"
     },
     {
      "ref": "ap_world#23",
-     "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail - AP News",
-     "published": "2026-12-30T21:31:00+00:00",
-     "summary": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail AP News"
+     "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch - AP News",
+     "published": "2026-12-31T03:37:00+00:00",
+     "summary": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch AP News"
     },
     {
      "ref": "ap_world#24",
-     "title": "Powerful winter storm sweeps across California ahead of the new year, in photos - AP News",
-     "published": "2026-12-30T21:27:00+00:00",
-     "summary": "Powerful winter storm sweeps across California ahead of the new year, in photos AP News"
+     "title": "Australian supermarket chain expects to resume online services in January after cyberattacks - AP News",
+     "published": "2026-12-31T03:22:00+00:00",
+     "summary": "Australian supermarket chain expects to resume online services in January after cyberattacks AP News"
     }
    ]
   },
@@ -174,153 +174,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
+     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "published": "2026-12-31T08:48:16+00:00",
+     "summary": "Rescue operations are still under way and the death toll has not yet been confirmed."
+    },
+    {
+     "ref": "bbc_world#1",
+     "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+     "published": "2026-12-31T08:35:33+00:00",
+     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+    },
+    {
+     "ref": "bbc_world#2",
+     "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+     "published": "2026-12-31T08:27:19+00:00",
+     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+    },
+    {
+     "ref": "bbc_world#3",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "published": "2026-12-31T07:20:23+00:00",
+     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+    },
+    {
+     "ref": "bbc_world#4",
+     "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+     "published": "2026-12-31T06:49:42+00:00",
+     "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+    },
+    {
+     "ref": "bbc_world#5",
+     "title": "Former Liberia vice-president ordered back to prison over drug charges",
+     "published": "2026-12-31T06:48:52+00:00",
+     "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
+    },
+    {
+     "ref": "bbc_world#6",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "published": "2026-12-31T06:32:41+00:00",
+     "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+    },
+    {
+     "ref": "bbc_world#7",
      "title": "California's Rose Parade postponed for first time ever over relentless storm",
      "published": "2026-12-31T02:19:56+00:00",
      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history."
     },
     {
-     "ref": "bbc_world#1",
-     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "ref": "bbc_world#8",
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
      "published": "2026-12-31T01:52:39+00:00",
      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems."
     },
     {
-     "ref": "bbc_world#2",
+     "ref": "bbc_world#9",
      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
      "published": "2026-12-31T01:16:09+00:00",
      "summary": "The latest attacks have drawn condemnation from countries around the world."
     },
     {
-     "ref": "bbc_world#3",
+     "ref": "bbc_world#10",
      "title": "The 'quiet' Indian films that made a mark in 2026",
      "published": "2026-12-30T23:17:53+00:00",
      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year."
     },
     {
-     "ref": "bbc_world#4",
-     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-     "published": "2026-12-30T21:03:27+00:00",
-     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-    },
-    {
-     "ref": "bbc_world#5",
+     "ref": "bbc_world#11",
      "title": "Watch: On the ground in Cuba after US strikes",
      "published": "2026-12-30T19:59:03+00:00",
      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility."
     },
     {
-     "ref": "bbc_world#6",
+     "ref": "bbc_world#12",
      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
      "published": "2026-12-30T19:17:46+00:00",
      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience."
     },
     {
-     "ref": "bbc_world#7",
+     "ref": "bbc_world#13",
      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
      "published": "2026-12-30T18:49:24+00:00",
      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base."
     },
     {
-     "ref": "bbc_world#8",
+     "ref": "bbc_world#14",
      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
      "published": "2026-12-30T18:02:06+00:00",
      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
     },
     {
-     "ref": "bbc_world#9",
+     "ref": "bbc_world#15",
      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
      "published": "2026-12-30T17:50:01+00:00",
      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
     },
     {
-     "ref": "bbc_world#10",
+     "ref": "bbc_world#16",
      "title": "Car leaves path of destruction in Colorado craft store crash",
      "published": "2026-12-30T17:22:24+00:00",
      "summary": "Local police released footage showing the vehicle inside the damaged store."
     },
     {
-     "ref": "bbc_world#11",
+     "ref": "bbc_world#17",
      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
      "published": "2026-12-30T16:27:31+00:00",
      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
     },
     {
-     "ref": "bbc_world#12",
+     "ref": "bbc_world#18",
      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
      "published": "2026-12-30T16:12:12+00:00",
      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
     },
     {
-     "ref": "bbc_world#13",
+     "ref": "bbc_world#19",
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
      "published": "2026-12-30T15:32:19+00:00",
      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
     },
     {
-     "ref": "bbc_world#14",
+     "ref": "bbc_world#20",
      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
      "published": "2026-12-30T13:02:34+00:00",
      "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
     },
     {
-     "ref": "bbc_world#15",
+     "ref": "bbc_world#21",
      "title": "New Dune film to be released in China despite cancellation of premiere",
      "published": "2026-12-30T12:51:21+00:00",
      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
     },
     {
-     "ref": "bbc_world#16",
-     "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-     "published": "2026-12-30T11:56:25+00:00",
-     "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
-    },
-    {
-     "ref": "bbc_world#17",
+     "ref": "bbc_world#22",
      "title": "Corsican crime figure shot dead in French Riviera",
      "published": "2026-12-30T11:50:23+00:00",
      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
     },
     {
-     "ref": "bbc_world#18",
+     "ref": "bbc_world#23",
      "title": "What reasons are US leaders giving for Cuba strikes?",
      "published": "2026-12-30T11:43:44+00:00",
      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
     },
     {
-     "ref": "bbc_world#19",
+     "ref": "bbc_world#24",
      "title": "Resident investigated after eight killed in German building collapse",
      "published": "2026-12-30T11:30:30+00:00",
      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
-    },
-    {
-     "ref": "bbc_world#20",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "published": "2026-12-30T10:47:35+00:00",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-    },
-    {
-     "ref": "bbc_world#21",
-     "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-     "published": "2026-12-30T10:28:38+00:00",
-     "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
-    },
-    {
-     "ref": "bbc_world#22",
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "published": "2026-12-30T08:25:19+00:00",
-     "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
-    },
-    {
-     "ref": "bbc_world#23",
-     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-     "published": "2026-12-30T06:10:02+00:00",
-     "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
-    },
-    {
-     "ref": "bbc_world#24",
-     "title": "'The space mission that's kept me awake at night'",
-     "published": "2026-12-30T06:05:25+00:00",
-     "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
     }
    ]
   },
@@ -330,57 +330,51 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "foreign_affairs#0",
+     "title": "Imagining Other Russias",
+     "published": "2026-12-31T08:00:00+00:00",
+     "summary": "How to mobilize a disenchanted population."
+    },
+    {
+     "ref": "foreign_affairs#1",
      "title": "The AI Accidents Waiting to Happen",
      "published": "2026-12-30T09:00:00+00:00",
      "summary": "What Silicon Valley and Washington can learn from the Cold War’s close calls."
     },
     {
-     "ref": "foreign_affairs#1",
+     "ref": "foreign_affairs#2",
      "title": "How to Lose Latin America",
      "published": "2026-12-29T19:08:00+00:00",
      "summary": "Trump’s self-defeating war on Cuba."
     },
     {
-     "ref": "foreign_affairs#2",
+     "ref": "foreign_affairs#3",
      "title": "Mexico Alone",
      "published": "2026-12-29T12:15:00+00:00",
      "summary": "Sheinbaum’s foreign policy is holding the country back."
     },
     {
-     "ref": "foreign_affairs#3",
+     "ref": "foreign_affairs#4",
      "title": "Trump Has No Plan for Cuba",
      "published": "2026-12-28T09:05:00+00:00",
      "summary": "A conversation with Ricardo Zuniga."
     },
     {
-     "ref": "foreign_affairs#4",
+     "ref": "foreign_affairs#5",
      "title": "America’s Untapped Advantage in Africa",
      "published": "2026-12-28T09:00:00+00:00",
      "summary": "How Washington Can Challenge China’s Mineral Dominance"
     },
     {
-     "ref": "foreign_affairs#5",
+     "ref": "foreign_affairs#6",
      "title": "A Truth Commission for Trump’s Foreign Policy",
      "published": "2026-12-28T09:00:00+00:00",
      "summary": "What America can learn from transitional justice efforts elsewhere."
     },
     {
-     "ref": "foreign_affairs#6",
+     "ref": "foreign_affairs#7",
      "title": "How to Open the Strait of Hormuz",
      "published": "2026-12-25T09:00:00+00:00",
      "summary": "The Montreux model and the path to a deal."
-    },
-    {
-     "ref": "foreign_affairs#7",
-     "title": "Russia’s Endless Conflict With the West",
-     "published": "2026-12-24T09:00:00+00:00",
-     "summary": "Confrontation will outlast Putin and the war in Ukraine."
-    },
-    {
-     "ref": "foreign_affairs#8",
-     "title": "The Real Threat of Chinese Car Dominance",
-     "published": "2026-12-24T09:00:00+00:00",
-     "summary": "Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold, claiming market share from Latin America to Southeast Asia. China’s largest carmaker, BYD, boasts a stock market valuation worth as much as Ford and Volkswagen’s co"
     }
    ]
   },
@@ -390,153 +384,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028 - Reuters",
-     "published": "2026-12-31T03:22:38+00:00",
-     "summary": "China extends tariff suspensions on Canadian farm, seafood goods through 2028 Reuters"
+     "title": "Iran says new US attack would threaten the whole region - Reuters",
+     "published": "2026-12-31T08:52:12+00:00",
+     "summary": "Iran says new US attack would threaten the whole region Reuters"
     },
     {
      "ref": "reuters_world#1",
-     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law - Reuters",
-     "published": "2026-12-31T03:18:24+00:00",
-     "summary": "Judge rejects Google, Meta, TikTok bid to block California youth social media law Reuters"
+     "title": "Major Gulf bourses retreat on report saying Trump is weighing fresh Iran attacks - Reuters",
+     "published": "2026-12-31T08:51:18+00:00",
+     "summary": "Major Gulf bourses retreat on report saying Trump is weighing fresh Iran attacks Reuters"
     },
     {
      "ref": "reuters_world#2",
-     "title": "Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters",
-     "published": "2026-12-31T03:15:32+00:00",
-     "summary": "Stocks dip, dollar stands tall as AI worries loom over 2027 Reuters"
+     "title": "China passes financial sector law to tighten oversight, protect investors - Reuters",
+     "published": "2026-12-31T08:39:30+00:00",
+     "summary": "China passes financial sector law to tighten oversight, protect investors Reuters"
     },
     {
      "ref": "reuters_world#3",
-     "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
-     "published": "2026-12-31T03:14:12+00:00",
-     "summary": "Trump signs legislation to ban Chinese cars through at least 2042 Reuters"
-    },
-    {
-     "ref": "reuters_world#4",
-     "title": "Al Jazeera says its cameraman killed in drone attack on hotel in eastern Sudan - Reuters",
-     "published": "2026-12-31T03:00:05+00:00",
-     "summary": "Al Jazeera says its cameraman killed in drone attack on hotel in eastern Sudan Reuters"
-    },
-    {
-     "ref": "reuters_world#5",
-     "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee - Reuters",
-     "published": "2026-12-31T02:48:07+00:00",
-     "summary": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee Reuters"
-    },
-    {
-     "ref": "reuters_world#6",
-     "title": "Trump signs order to end money transfers to Somalia from US, White House says - Reuters",
-     "published": "2026-12-31T02:46:42+00:00",
-     "summary": "Trump signs order to end money transfers to Somalia from US, White House says Reuters"
-    },
-    {
-     "ref": "reuters_world#7",
-     "title": "Indian shares to rise on last day of 2026 on steady bank asset outlook - Reuters",
-     "published": "2026-12-31T02:37:43+00:00",
-     "summary": "Indian shares to rise on last day of 2026 on steady bank asset outlook Reuters"
-    },
-    {
-     "ref": "reuters_world#8",
-     "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile - Reuters",
-     "published": "2026-12-31T02:36:49+00:00",
-     "summary": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile Reuters"
-    },
-    {
-     "ref": "reuters_world#9",
      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
-     "published": "2026-12-31T02:19:53+00:00",
+     "published": "2026-12-31T07:55:32+00:00",
      "summary": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show Reuters"
     },
     {
-     "ref": "reuters_world#10",
-     "title": "Malaysia's UMNO delays decision on remaining in government to January - Reuters",
-     "published": "2026-12-31T02:11:42+00:00",
-     "summary": "Malaysia's UMNO delays decision on remaining in government to January Reuters"
-    },
-    {
-     "ref": "reuters_world#11",
-     "title": "China's factory sector extends contraction in December, PMI shows - Reuters",
-     "published": "2026-12-31T02:06:31+00:00",
-     "summary": "China's factory sector extends contraction in December, PMI shows Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
-     "title": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case - Reuters",
-     "published": "2026-12-31T01:53:23+00:00",
-     "summary": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case Reuters"
-    },
-    {
-     "ref": "reuters_world#13",
-     "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day - Reuters",
-     "published": "2026-12-31T01:27:22+00:00",
-     "summary": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day Reuters"
-    },
-    {
-     "ref": "reuters_world#14",
-     "title": "Large cross-border deals in India's financial sector in last two years - Reuters",
-     "published": "2026-12-31T01:14:50+00:00",
-     "summary": "Large cross-border deals in India's financial sector in last two years Reuters"
-    },
-    {
-     "ref": "reuters_world#15",
-     "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway - Reuters",
-     "published": "2026-12-31T00:47:46+00:00",
-     "summary": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway Reuters"
-    },
-    {
-     "ref": "reuters_world#16",
-     "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook - Reuters",
-     "published": "2026-12-31T00:36:08+00:00",
-     "summary": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook Reuters"
-    },
-    {
-     "ref": "reuters_world#17",
-     "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-     "published": "2026-12-31T00:05:19+00:00",
-     "summary": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery Reuters"
-    },
-    {
-     "ref": "reuters_world#18",
-     "title": "Wallace and Gromit creator and F1 champion star in UK New Year honours - Reuters",
-     "published": "2026-12-31T00:02:40+00:00",
-     "summary": "Wallace and Gromit creator and F1 champion star in UK New Year honours Reuters"
-    },
-    {
-     "ref": "reuters_world#19",
-     "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive - Reuters",
-     "published": "2026-12-30T23:33:55+00:00",
-     "summary": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive Reuters"
-    },
-    {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#4",
      "title": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-     "published": "2026-12-30T23:19:45+00:00",
+     "published": "2026-12-31T07:45:04+00:00",
      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters"
     },
     {
-     "ref": "reuters_world#21",
-     "title": "Merz urges Germans in New Year message to have confidence in future - Reuters",
-     "published": "2026-12-30T23:06:18+00:00",
-     "summary": "Merz urges Germans in New Year message to have confidence in future Reuters"
+     "ref": "reuters_world#5",
+     "title": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1 - Reuters",
+     "published": "2026-12-31T07:38:56+00:00",
+     "summary": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1 Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#6",
+     "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day - Reuters",
+     "published": "2026-12-31T07:35:35+00:00",
+     "summary": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day Reuters"
+    },
+    {
+     "ref": "reuters_world#7",
+     "title": "Man shoots dead a nine-year-old Roma girl in Hungary - Reuters",
+     "published": "2026-12-31T07:28:37+00:00",
+     "summary": "Man shoots dead a nine-year-old Roma girl in Hungary Reuters"
+    },
+    {
+     "ref": "reuters_world#8",
+     "title": "Gold heads for worst year since 2013 as rate hikes dim shine - Reuters",
+     "published": "2026-12-31T07:26:07+00:00",
+     "summary": "Gold heads for worst year since 2013 as rate hikes dim shine Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
+     "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+     "published": "2026-12-31T07:22:21+00:00",
+     "summary": "Iran says seven tankers caught fire after hitting naval mines in Hormuz Reuters"
+    },
+    {
+     "ref": "reuters_world#10",
+     "title": "Survivors of Swiss New Year bar fire struggle to heal one year on - Reuters",
+     "published": "2026-12-31T07:12:09+00:00",
+     "summary": "Survivors of Swiss New Year bar fire struggle to heal one year on Reuters"
+    },
+    {
+     "ref": "reuters_world#11",
+     "title": "Wallace and Gromit creator and F1 champion star in UK New Year honours - Reuters",
+     "published": "2026-12-31T07:11:11+00:00",
+     "summary": "Wallace and Gromit creator and F1 champion star in UK New Year honours Reuters"
+    },
+    {
+     "ref": "reuters_world#12",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
+     "published": "2026-12-31T06:48:38+00:00",
+     "summary": "Trump signs legislation to ban Chinese cars through at least 2042 Reuters"
+    },
+    {
+     "ref": "reuters_world#13",
+     "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+     "published": "2026-12-31T06:41:49+00:00",
+     "summary": "Trump's Cuba strikes open new chapter with no clear endgame Reuters"
+    },
+    {
+     "ref": "reuters_world#14",
+     "title": "Indian rupee set for worst month since March as dollar, oil harden - Reuters",
+     "published": "2026-12-31T06:30:22+00:00",
+     "summary": "Indian rupee set for worst month since March as dollar, oil harden Reuters"
+    },
+    {
+     "ref": "reuters_world#15",
+     "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+     "published": "2026-12-31T06:09:10+00:00",
+     "summary": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters"
+    },
+    {
+     "ref": "reuters_world#16",
+     "title": "Reaction to US imposing import tariffs on refined copper - Reuters",
+     "published": "2026-12-31T06:05:00+00:00",
+     "summary": "Reaction to US imposing import tariffs on refined copper Reuters"
+    },
+    {
+     "ref": "reuters_world#17",
+     "title": "23 dead, more than two dozen injured in Turkey bus accident - Reuters",
+     "published": "2026-12-31T05:59:06+00:00",
+     "summary": "23 dead, more than two dozen injured in Turkey bus accident Reuters"
+    },
+    {
+     "ref": "reuters_world#18",
+     "title": "Malaysian royals' growing influence tests limits of constitutional power - Reuters",
+     "published": "2026-12-31T05:54:17+00:00",
+     "summary": "Malaysian royals' growing influence tests limits of constitutional power Reuters"
+    },
+    {
+     "ref": "reuters_world#19",
+     "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi - Reuters",
+     "published": "2026-12-31T05:42:44+00:00",
+     "summary": "Trump's Taiwan comments become backdrop to annual speech by China's Xi Reuters"
+    },
+    {
+     "ref": "reuters_world#20",
+     "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns - Reuters",
+     "published": "2026-12-31T05:31:33+00:00",
+     "summary": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns Reuters"
+    },
+    {
+     "ref": "reuters_world#21",
      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
-     "published": "2026-12-30T22:33:13+00:00",
+     "published": "2026-12-31T05:21:38+00:00",
      "summary": "China joins global condemnation of US attack as Trump vows a 'free Cuba' Reuters"
     },
     {
+     "ref": "reuters_world#22",
+     "title": "Stocks drift, dollar stands tall as AI worries loom over 2027 - Reuters",
+     "published": "2026-12-31T05:11:01+00:00",
+     "summary": "Stocks drift, dollar stands tall as AI worries loom over 2027 Reuters"
+    },
+    {
      "ref": "reuters_world#23",
-     "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
-     "published": "2026-12-30T22:23:13+00:00",
-     "summary": "Trump aides meet on Iran next steps, possibly Cuba, sources say Reuters"
+     "title": "India's RBI likely tapped $5 bln of FX swaps to ease cash crunch and hedging costs, bankers say - Reuters",
+     "published": "2026-12-31T05:10:45+00:00",
+     "summary": "India's RBI likely tapped $5 bln of FX swaps to ease cash crunch and hedging costs, bankers say Reuters"
     },
     {
      "ref": "reuters_world#24",
-     "title": "Brazil's Lula unveils additional group of ministers for next term - Reuters",
-     "published": "2026-12-30T22:22:45+00:00",
-     "summary": "Brazil's Lula unveils additional group of ministers for next term Reuters"
+     "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+     "published": "2026-12-31T04:51:21+00:00",
+     "summary": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges Reuters"
     }
    ]
   }

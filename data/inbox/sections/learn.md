@@ -59,7 +59,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    "year": 1986,
    "text": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
    "context": [
-    "On New Year's Eve, December 31, 1986, three disgruntled employees of the Dupont Plaza Hotel in San Juan, Puerto Rico, intentionally set a fire. The employees were involved in a labor dispute with the owners. The fire killed between 96 and 98 people and injured 140 others. It is the most catastrophic hotel fire in Puerto Rican history and the second deadliest hotel fire in U.S. territory in history, after the Winecoff Hotel fire in Atlanta in 1946. This fire and other incidents of its kind gave rise to amendments to security policies to be implemented at hotels around the world."
+    "On New Year's Eve, December 31, 1986, three disgruntled employees of the Dupont Plaza Hotel in San Juan, Puerto Rico, intentionally set a fire. The employees were involved in a labor dispute with the owners. The fire killed between 96 and 98 people and injured 140 others. It is the most catastrophic hotel fire in Puerto Rican history and the second deadliest hotel fire in U.S. history, after the Winecoff Hotel fire in Atlanta in 1946. This fire and other incidents of its kind gave rise to amendments to security policies to be implemented at hotels around the world."
    ]
   },
   {
@@ -75,7 +75,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
    "year": 1981,
    "text": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
    "context": [
-    "Hilla Limann, was a Ghanaian diplomat and politician who served as the eighth president of Ghana from 1979 to 1981. He previously served as a diplomat in Lomé and in Geneva."
+    "Hilla Limann was a Ghanaian diplomat and politician who served as the eighth president of Ghana from 1979 to 1981. He previously served as a diplomat in Lomé and in Geneva."
    ]
   },
   {

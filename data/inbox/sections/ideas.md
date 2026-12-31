@@ -90,8 +90,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "ref": "lesswrong_curated#0",
      "title": "Dec 20-23, 2026: Business as usual",
      "published": "2026-12-29T00:54:13+00:00",
-     "summary": "The views and opinions expressed in this post are solely our own and do not necessarily reflect the official policy or position of our employer. Over the last month or two, we've been getting a steady drip of statistics about the extent of automation inside frontier AI labs. X% of code is written by AI, Y% of research is conducted at Automation Level 4, etc. Over the past 72 hours, between the wed",
-     "full_text_file": "essays/lesswrong_curated_0.txt"
+     "summary": "The views and opinions expressed in this post are solely our own and do not necessarily reflect the official policy or position of our employer. Over the last month or two, we've been getting a steady drip of statistics about the extent of automation inside frontier AI labs. X% of code is written by AI, Y% of research is conducted at Automation Level 4, etc. Over the past 72 hours, between the wed"
     },
     {
      "ref": "lesswrong_curated#1",
@@ -104,12 +103,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Are Alibaba's B300s in China?",
      "published": "2026-12-19T19:43:14+00:00",
      "summary": "I was messing around with a bunch of data I had downloaded, when I accidentally noticed something funny: certain Chinese repositories kept referring to a GPU called the “L20D”. Now, an L20 is, nominally, a mild-mannered GPU: similar to the L40 you can get in the US, [1] but with one-third less throughput. Now, you might wonder, in that case, what is an L20D? A more powerful variant of the L20, aki"
-    },
-    {
-     "ref": "lesswrong_curated#3",
-     "title": "Probably Set Up Security Keys",
-     "published": "2026-12-17T06:19:48+00:00",
-     "summary": "A lot of people are recommending setting up \"security keys\", which are small electronic devices that act like keys to protect your accounts. I've also recommended this , and as AI continues to make it easier to hack software I think it's increasingly important. A security key (or \"Yubikey\", \"Fido2 key\", \"U2F\", etc) plugs into your computer or you tap it on your phone. When you log in you enter you"
     }
    ]
   },
@@ -119,88 +112,88 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Myths, Morals, and Movies",
+     "published": "2026-12-31T08:33:09+00:00",
+     "summary": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring […] The post Myths, Morals, a"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Arthur Jafa and Tyler Cowen in conversation",
+     "published": "2026-12-31T06:13:46+00:00",
+     "summary": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that I would not use, either publicly or privately. Apologies if that offends you! This […] The post Arthur Jafa and Tyler Cowen in conversation appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "EV Arts Patronage Tranche update",
      "published": "2026-12-30T22:04:42+00:00",
      "summary": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned Johnson, San Francisco, for Tilden, a literary magazine bringing back serialized fiction for the 21st century. Celine Nguyen, […] The post EV Arts Patronage Tranche update appeared firs"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Wednesday assorted links",
      "published": "2026-12-30T17:34:10+00:00",
      "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "What should I ask Ashlee Vance?",
      "published": "2026-12-30T16:35:22+00:00",
      "summary": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of LIFE’s debut edition for their relaunch. Neuralink and mind-computer interaction is the focus of that work. […] The post What should I ask Ashlee Vance? appeared first on Marginal REV"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
      "published": "2026-12-30T12:20:23+00:00",
      "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had […] The post AI is Coming for Economics in 2027 (feat Alex Tabarrok) appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "What to Expect in 2027",
      "published": "2026-12-30T07:18:56+00:00",
      "summary": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link. GPT reports: “Your segment starts at approximately 1:12:30 in the Free Press subscriber version, immediately after Aaron MacLean. thefp.com In the […] The post What to Expect in 202"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Come to Armenia",
      "published": "2026-12-30T05:32:30+00:00",
      "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_5.txt"
+     "full_text_file": "essays/marginal_revolution_7.txt"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Private equity markets in everything",
      "published": "2026-12-29T19:28:20+00:00",
      "summary": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake in its athletic department assets to a New York-based sports and entertainment firm called Otro Capital. […] The post Private equity markets in everything appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "Tuesday assorted links",
      "published": "2026-12-29T17:17:10+00:00",
      "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post Tuesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "AI and the Pipeline of Experts",
      "published": "2026-12-29T07:49:29+00:00",
      "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVO"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "How economists will be reemployed",
      "published": "2026-12-29T05:32:39+00:00",
      "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the […] The post How economists will be reemployed appeared"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Monday assorted links",
      "published": "2026-12-28T17:56:49+00:00",
      "summary": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the states. 6. GPT on the Bidner and Francois QJE paper on consciousness. It seems it should […] The post Monday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
      "published": "2026-12-28T12:17:24+00:00",
      "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency […] The post Why AI Permitting Isn’t Speeding Up Construction (Yet) appeared first on Marginal "
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Teortaxes rant on AI",
-     "published": "2026-12-28T07:50:10+00:00",
-     "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
-     "published": "2026-12-28T06:17:56+00:00",
-     "summary": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when […] The post Chinese guy tries to summarize why Elon "
     }
    ]
   },
