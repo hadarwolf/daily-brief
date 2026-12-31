@@ -66,9 +66,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#8",
-     "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+     "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
      "published": "2026-12-31T07:50:16+00:00",
-     "summary": "Treasuries retreated across the curve as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns."
+     "summary": "US Treasuries fell as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns."
     },
     {
      "ref": "bloomberg_markets#9",
@@ -132,9 +132,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#19",
-     "title": "Oil Jolt Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
+     "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
      "published": "2026-12-30T22:16:28+00:00",
-     "summary": "US equity futures fell and Treasury yields rose as crude oil jumped after a report that President Donald Trump is weighing fresh military strikes on Iran. Copper and other metals gained after the US announced new import tariffs."
+     "summary": "Stocks and Treasuries fell as crude oil jumped on the last day of the year, with an array of risks clouding the outlook for 2027, including the prospect of escalating tensions in the Middle East, new US tariffs and Federal Reserve interest-rate hikes."
     }
    ]
   },
@@ -210,21 +210,21 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "ירידות באירופה, החוזים על מדדי וול סטריט יורדים ב-0.5% והנפט קופץ בכמעט 6%",
+     "published": "2026-12-31T09:37:00+00:00",
+     "summary": "הנפט מתייקר על רקע הדריכות לקראת תקיפה אמריקאית אפשרית באיראן ■ הבורסה בהונג קונג השלימה ירידה שנתית של יותר מ-11%; בורסות סין היבשתית איבדו יותר מ-13% ב-2026 ■ בטוקיו ובסיאול לא התקיים מסחר לרגל ערב השנה האזרחית החדשה ■ טראמפ הטיל מכס של 15% על יבוא נחושת לארה\"ב"
+    },
+    {
+     "ref": "themarker#1",
      "title": "אחרי 10,000 יירוטים: משרד הביטחון דיווח על קפיצת מדרגה ביכולות כיפת ברזל",
      "published": "2026-12-31T09:13:19+00:00",
      "summary": "ההודעה הגיעה אחרי השלמה של ניסוי שערכו חברת רפאל ומנהלת חומה במפא\"ת שבמשרד הביטחון ■ שולבו בו לקחים שהוטמעו במהלך הלחימה של שלוש השנים האחרונות ונבחנו טכנולוגיות חדשות להגברת האפקטיביות המבצעית"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "ב-265 מיליון דולר בשנה: או.פי.סי תמכור חשמל מפרויקט הדגל שלה בארה\"ב לענקית טכנולוגיה",
      "published": "2026-12-31T08:54:50+00:00",
      "summary": "במסגרת ההסכם, או.פי.סי תמכור את החשמל ל-11 שנה מתחנת הכוח Shay בהספק של 2.1 ג'יגה־ואט לחברת Hyperscaler בינלאומית ששמה לא צוין ■ ההסכם יהיה מרכיב מרכזי במימון הקמתה ■ ההפעלה המסחרית צפויה ב-2032"
-    },
-    {
-     "ref": "themarker#2",
-     "title": "ירידות בבורסות אירופה; החוזים על מדד דאו ג'ונס יורדים ב-0.5%",
-     "published": "2026-12-31T08:25:00+00:00",
-     "summary": "החוזים על הנפט קופצים ביותר מ-4% על רקע הדריכות לקראת תקיפה אמריקאית אפשרית באיראן ■ הבורסה בהונג קונג השלימה ירידה שנתית של יותר מ-11%; בורסות סין היבשתית איבדו יותר מ-13% ב-2026 ■ בטוקיו ובסיאול לא התקיים מסחר לרגל ערב השנה האזרחית החדשה ■ טראמפ הטיל מכס של 15% על יבוא נחושת לארה\"ב"
     },
     {
      "ref": "themarker#3",
@@ -365,153 +365,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
+     "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+     "published": "2026-12-31T09:44:00+00:00",
+     "summary": "U.S. stocks looked set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices."
+    },
+    {
+     "ref": "wsj_markets#1",
      "title": "AI a Key Factor in Dollar Outlook For 2027",
      "published": "2026-12-31T09:21:00+00:00",
      "summary": "The dollar rose to a 22-month high. The sustainability of the AI investment boom will be a key factor in determining how long the currency can remain overvalued in 2027, MUFG said."
     },
     {
-     "ref": "wsj_markets#1",
+     "ref": "wsj_markets#2",
      "title": "Copper Jumps After U.S. Imposes New Tariff",
      "published": "2026-12-31T08:55:00+00:00",
      "summary": "Prices jumped after the U.S. imposed a 15% tariff on imports of the refined metal."
     },
     {
-     "ref": "wsj_markets#2",
+     "ref": "wsj_markets#3",
      "title": "Treasury, Gilt Yields Jump in Shortened Trading Day",
      "published": "2026-12-31T08:39:00+00:00",
      "summary": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices added to inflationary pressures."
     },
     {
-     "ref": "wsj_markets#3",
+     "ref": "wsj_markets#4",
      "title": "European Stock Indexes Mixed at Open",
      "published": "2026-12-31T08:32:00+00:00",
      "summary": "European stock indexes opened the last trading day of the year mixed. A sharp rise in oil prices weighed on energy-intensive stocks, and most sectors opened in the red."
     },
     {
-     "ref": "wsj_markets#4",
+     "ref": "wsj_markets#5",
      "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
      "published": "2026-12-31T07:17:00+00:00",
      "summary": "The bellwether cryptocurrency was 6% higher, rising above $51,000 after signs of increased consensus among developers on quantum-proofing the technology emerged."
     },
     {
-     "ref": "wsj_markets#5",
+     "ref": "wsj_markets#6",
      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
      "published": "2026-12-31T06:47:00+00:00",
      "summary": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran."
     },
     {
-     "ref": "wsj_markets#6",
+     "ref": "wsj_markets#7",
      "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
      "published": "2026-12-31T03:45:00+00:00",
      "summary": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility."
     },
     {
-     "ref": "wsj_markets#7",
+     "ref": "wsj_markets#8",
      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
      "published": "2026-12-31T02:00:00+00:00",
      "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth."
     },
     {
-     "ref": "wsj_markets#8",
+     "ref": "wsj_markets#9",
      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
      "published": "2026-12-31T02:00:00+00:00",
      "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed."
     },
     {
-     "ref": "wsj_markets#9",
+     "ref": "wsj_markets#10",
      "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
      "published": "2026-12-31T01:31:00+00:00",
      "summary": "Oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build."
     },
     {
-     "ref": "wsj_markets#10",
+     "ref": "wsj_markets#11",
      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
      "published": "2026-12-31T00:50:00+00:00",
      "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin."
     },
     {
-     "ref": "wsj_markets#11",
+     "ref": "wsj_markets#12",
      "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
      "published": "2026-12-31T00:05:00+00:00",
      "summary": "Gold dropped in the early Asian session. The latest Fed meeting minutes likely boosted expectations that the central bank would raise its rates."
     },
     {
-     "ref": "wsj_markets#12",
+     "ref": "wsj_markets#13",
      "title": "WSJ Dollar Index Rises 0.08% to 100.87",
      "published": "2026-12-30T22:28:00+00:00",
      "summary": "The WSJ Dollar Index rose 0.1%, up for three consecutive trading days."
     },
     {
-     "ref": "wsj_markets#13",
+     "ref": "wsj_markets#14",
      "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
      "published": "2026-12-30T22:26:00+00:00",
      "summary": "Draft legislation would give public pension funds more power to force left-wing shareholder votes."
     },
     {
-     "ref": "wsj_markets#14",
+     "ref": "wsj_markets#15",
      "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
      "published": "2026-12-30T22:01:00+00:00",
      "summary": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year."
     },
     {
-     "ref": "wsj_markets#15",
+     "ref": "wsj_markets#16",
      "title": "Financial Services Roundup: Market Talk",
      "published": "2026-12-30T21:59:00+00:00",
      "summary": "Find insight on the Bank of Korea, bitcoin and more in the latest Market Talks covering financial services."
     },
     {
-     "ref": "wsj_markets#16",
+     "ref": "wsj_markets#17",
      "title": "Energy & Utilities Roundup: Market Talk",
      "published": "2026-12-30T21:54:00+00:00",
      "summary": "Find insight on oil futures and Seatrium in the latest Market Talks covering energy and utilities."
     },
     {
-     "ref": "wsj_markets#17",
+     "ref": "wsj_markets#18",
      "title": "U.S. Natural Gas Futures Slip Ahead of Storage Data",
      "published": "2026-12-30T21:27:00+00:00",
      "summary": "U.S. natural gas futures settled lower as the Nymex February contract makes its debut at the front of the curve."
     },
     {
-     "ref": "wsj_markets#18",
+     "ref": "wsj_markets#19",
      "title": "Oura Removes Pricing, Size from IPO Filing",
      "published": "2026-12-30T18:39:00+00:00",
      "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#20",
      "title": "How the Democrats Plan to Level Their Sights on Wall Street",
      "published": "2026-12-30T16:29:00+00:00",
      "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#21",
      "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
      "published": "2026-12-30T11:31:00+00:00",
      "summary": "Some of the best analysis and insight on investing, the wealth-management business and more."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#22",
      "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
      "published": "2026-12-30T11:09:00+00:00",
      "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#23",
      "title": "Bitcoin Is in Crisis Mode After Losing Half Its Value This Year",
      "published": "2026-12-30T10:30:00+00:00",
      "summary": "The biggest and oldest cryptocurrency is about to turn 18—and looks like it’s lost its mojo"
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#24",
      "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
      "published": "2026-12-30T10:08:56+00:00",
      "summary": "Market was already bracing for more rate increases in 2027"
-    },
-    {
-     "ref": "wsj_markets#24",
-     "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-     "published": "2026-12-30T09:31:00+00:00",
-     "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production."
     }
    ]
   }
@@ -519,9 +519,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4201.5,
+   "last": 4205.9902,
    "prev_close": 4231.0698,
-   "change_pct": -0.7,
+   "change_pct": -0.59,
    "as_of": "2026-12-31"
   },
   "SP500": {
@@ -533,9 +533,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3561,
+   "last": 3.352,
    "prev_close": 3.3056,
-   "change_pct": 1.53,
+   "change_pct": 1.4,
    "as_of": "2026-12-31"
   },
   "BRENT": {
@@ -547,9 +547,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 50633.0391,
+   "last": 50798.8594,
    "prev_close": 49938.2031,
-   "change_pct": 1.39,
+   "change_pct": 1.72,
    "as_of": "2026-12-31"
   }
  },
