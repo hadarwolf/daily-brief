@@ -29,14 +29,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2026-12-30T19:30:00Z",
-     "home": "Crystal Palace",
-     "away": "Bournemouth",
-     "status": "FINISHED",
-     "score": "0-2"
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2026-12-30T19:30:00Z",
      "home": "Man United",
      "away": "Sunderland",
      "status": "FINISHED",
@@ -49,6 +41,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Arsenal",
      "status": "FINISHED",
      "score": "1-2"
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2026-12-30T19:30:00Z",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "status": "FINISHED",
+     "score": "0-2"
     },
     {
      "competition": "Premier League",
@@ -551,51 +551,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Hibs' Elding linked with Bologna - gossip",
+     "published": "2026-12-31T09:18:11+00:00",
+     "summary": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal."
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
      "published": "2026-12-31T08:05:56+00:00",
      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
      "published": "2026-12-31T07:56:20+00:00",
      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Who am I? Plus today's other quizzes",
      "published": "2026-12-31T06:29:03+00:00",
      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
      "published": "2026-12-31T00:58:09+00:00",
      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Who has made Troy's Premier League team of the week?",
      "published": "2026-12-31T00:09:06+00:00",
      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Why Man Utd's January agenda hangs on Rashford's future",
      "published": "2026-12-31T00:08:49+00:00",
      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Coventry can't afford defensive errors - Warnock",
      "published": "2026-12-31T00:08:36+00:00",
      "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League."
-    },
-    {
-     "ref": "bbc_football#7",
-     "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-     "published": "2026-12-31T00:06:24+00:00",
-     "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?"
     },
     {
      "ref": "bbc_football#8",
@@ -605,99 +605,99 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#9",
+     "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+     "published": "2026-12-31T00:06:24+00:00",
+     "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?"
+    },
+    {
+     "ref": "bbc_football#10",
      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
      "published": "2026-12-30T23:59:26+00:00",
      "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
      "published": "2026-12-30T23:56:42+00:00",
      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Man Utd starting to play like a Pochettino team - Hart",
      "published": "2026-12-30T23:56:18+00:00",
      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "How Arsenal keep finding different ways to win",
      "published": "2026-12-30T23:55:58+00:00",
      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
      "published": "2026-12-30T23:45:38+00:00",
      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
      "published": "2026-12-30T23:32:50+00:00",
      "summary": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Man Utd beat Sunderland for back-to-back wins",
      "published": "2026-12-30T23:23:00+00:00",
      "summary": "Arsenal go six points clear & Liverpool produce stunning comeback"
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
      "published": "2026-12-30T23:21:24+00:00",
      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
      "published": "2026-12-30T23:15:21+00:00",
      "summary": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third minute of added time."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Liverpool score five as they fight back to beat 10-man Villa",
      "published": "2026-12-30T23:10:31+00:00",
      "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
      "published": "2026-12-30T23:08:07+00:00",
      "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "VAR is being ruined by the 'human' element - Lampard",
      "published": "2026-12-30T22:54:06+00:00",
      "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
      "published": "2026-12-30T22:42:19+00:00",
      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
      "published": "2026-12-30T22:36:52+00:00",
      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
      "published": "2026-12-30T22:33:08+00:00",
      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-     "published": "2026-12-30T22:28:49+00:00",
-     "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat."
     }
    ]
   },
@@ -713,27 +713,27 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#1",
-     "title": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award - LiveScore",
-     "published": "2026-12-31T07:46:53+00:00",
-     "summary": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award LiveScore"
-    },
-    {
-     "ref": "gnews_inter_miami#2",
      "title": "Atlanta United acquires midfielder Yannick Bright - Atlanta United FC",
      "published": "2026-12-31T07:41:15+00:00",
      "summary": "Atlanta United acquires midfielder Yannick Bright Atlanta United FC"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#2",
      "title": "Inter Miami continues to snap up South American talent - Diario AS",
      "published": "2026-12-31T07:29:42+00:00",
      "summary": "Inter Miami continues to snap up South American talent Diario AS"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#3",
      "title": "Luis Suarez agrees new Inter Miami deal for the 2027 season - jadwallive.com",
      "published": "2026-12-31T07:25:59+00:00",
      "summary": "Luis Suarez agrees new Inter Miami deal for the 2027 season jadwallive.com"
+    },
+    {
+     "ref": "gnews_inter_miami#4",
+     "title": "Luis Suarez postpones his retirement and will renew for one more year with Messi’s Inter Miami - Tribuna.com",
+     "published": "2026-12-31T06:34:00+00:00",
+     "summary": "Luis Suarez postpones his retirement and will renew for one more year with Messi’s Inter Miami Tribuna.com"
     },
     {
      "ref": "gnews_inter_miami#5",
@@ -749,111 +749,111 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#7",
+     "title": "Columbus Crew knock Messi and Inter Miami out of MLS playoffs with stoppage-time strike - 懂球帝",
+     "published": "2026-12-31T03:32:00+00:00",
+     "summary": "Columbus Crew knock Messi and Inter Miami out of MLS playoffs with stoppage-time strike 懂球帝"
+    },
+    {
+     "ref": "gnews_inter_miami#8",
      "title": "MLS Transfer news LIVE: Cincinnati want Juan from Göztepe - Balogun to Fenerbahce? - https://www.transfermarkt.us/",
      "published": "2026-12-31T02:51:38+00:00",
      "summary": "MLS Transfer news LIVE: Cincinnati want Juan from Göztepe - Balogun to Fenerbahce? https://www.transfermarkt.us/"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Whitecaps FC (ZOMBIE) - Football.com",
      "published": "2026-12-30T23:51:49+00:00",
      "summary": "Whitecaps FC (ZOMBIE) Football.com"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Whitecaps FC (ZOMBIE) v Inter Miami CF (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T23:32:48+00:00",
      "summary": "Whitecaps FC (ZOMBIE) v Inter Miami CF (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Cristiano Ronaldo, Sadio Mane, Joao Felix, and soccer stars whose contracts expire in June - Bolavip US",
      "published": "2026-12-30T22:52:28+00:00",
      "summary": "Cristiano Ronaldo, Sadio Mane, Joao Felix, and soccer stars whose contracts expire in June Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "New York City FC (MARS) v Inter Miami CF (NAVY) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T22:40:17+00:00",
      "summary": "New York City FC (MARS) v Inter Miami CF (NAVY) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Ronaldo hits 992 career goals as Messi wins third straight MLS MVP in 2026 - 懂球帝",
      "published": "2026-12-30T22:32:00+00:00",
      "summary": "Ronaldo hits 992 career goals as Messi wins third straight MLS MVP in 2026 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami CF (NAVY) v Whitecaps FC (ZOMBIE) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T21:35:14+00:00",
      "summary": "Inter Miami CF (NAVY) v Whitecaps FC (ZOMBIE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "MLS Transfer Tracker Live: Inter Miami acquire Báez, Atlanta United add Bright for $3m - https://www.transfermarkt.us/",
      "published": "2026-12-30T21:30:31+00:00",
      "summary": "MLS Transfer Tracker Live: Inter Miami acquire Báez, Atlanta United add Bright for $3m https://www.transfermarkt.us/"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Lionel Messi’s Inter Miami sign Atlanta United defender Elias Baez as club reshapes back line for 2027 - World Soccer Talk",
      "published": "2026-12-30T21:16:04+00:00",
      "summary": "Lionel Messi’s Inter Miami sign Atlanta United defender Elias Baez as club reshapes back line for 2027 World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Atlanta United acquire Yannick Bright from Inter Miami - MLSsoccer.com",
      "published": "2026-12-30T21:11:04+00:00",
      "summary": "Atlanta United acquire Yannick Bright from Inter Miami MLSsoccer.com"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "David Beckham’s Miami: Restaurants, Tudor and the Inter Miami VIP Experience - Pursuitist",
      "published": "2026-12-30T21:07:20+00:00",
      "summary": "David Beckham’s Miami: Restaurants, Tudor and the Inter Miami VIP Experience Pursuitist"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Atlanta United acquire midfielder Yannick Bright from Inter Miami for $3 million in GAM - Scarves and Spikes",
      "published": "2026-12-30T21:01:42+00:00",
      "summary": "Atlanta United acquire midfielder Yannick Bright from Inter Miami for $3 million in GAM Scarves and Spikes"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Inter Miami CF Trades Yannick Bright to Atlanta United FC for General Allocation Money - Inter Miami CF",
      "published": "2026-12-30T21:01:12+00:00",
      "summary": "Inter Miami CF Trades Yannick Bright to Atlanta United FC for General Allocation Money Inter Miami CF"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Inter Miami CF (STORM) v New York City FC (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T20:43:05+00:00",
      "summary": "Inter Miami CF (STORM) v New York City FC (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Whitecaps FC (HAYMAKER) v Inter Miami CF (STORM) Odds - FanDuel Sportsbook",
      "published": "2026-12-30T20:43:04+00:00",
      "summary": "Whitecaps FC (HAYMAKER) v Inter Miami CF (STORM) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "How does Cristiano Ronaldo’s 2026 compare with Lionel Messi? Goals, titles, and more - Bolavip US",
      "published": "2026-12-30T20:35:53+00:00",
      "summary": "How does Cristiano Ronaldo’s 2026 compare with Lionel Messi? Goals, titles, and more Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Lionel Messi and Luis Suarez set to run it back at Inter Miami as striker’s contract extension emerges - World Soccer Talk",
      "published": "2026-12-30T20:23:59+00:00",
      "summary": "Lionel Messi and Luis Suarez set to run it back at Inter Miami as striker’s contract extension emerges World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "MLS Transfer Tracker Live: Mijatović returns to NYCFC, Inter Miami acquire Báez - https://www.transfermarkt.us/",
-     "published": "2026-12-30T19:50:31+00:00",
-     "summary": "MLS Transfer Tracker Live: Mijatović returns to NYCFC, Inter Miami acquire Báez https://www.transfermarkt.us/"
     }
    ]
   },
