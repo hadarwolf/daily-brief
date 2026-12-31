@@ -1,0 +1,217 @@
+{
+  "section": "sports",
+  "date": "2026-12-31",
+  "title_en": "Sports",
+  "title_he": "ספורט",
+  "default_lang": "en",
+  "generated_at": "2026-12-31T03:42:37+00:00",
+  "stories": [
+    {
+      "id": "nba-trade-saraf-kings-nets",
+      "kind": "news",
+      "en": {
+        "headline": "Kings Host Saraf's Nets Hours After the NBA's Biggest Trade of the Season",
+        "scroll": "The Warriors landed Anthony Davis for Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 pick, while Ben Saraf's Nets visit Sacramento tonight.",
+        "coffee": "Tonight's game between the Sacramento Kings and Brooklyn Nets (23:00 UTC / 01:00 in Israel) is a modest fixture on paper, but it's the one on the radar because Ben Saraf plays for Brooklyn. There's no fresh NBA box score for Saraf himself; the clearest read on his form is a triple-double he recorded this week in the G League, the development circuit the Nets are leaning on while they sort out his role and their rotation.\n\nThe bigger story around the league is the trade that broke on Tuesday: Golden State sent Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick to Washington for Anthony Davis. It's a clear win-now bet by the Warriors, pairing Davis with Stephen Curry for one more title push, while the Wizards add youth, size and a future pick to a rebuild.\n\nThe deal instantly reshuffles the Western Conference pecking order and will be the backdrop to every Warriors game, including whenever they next face the Kings or Nets this season.",
+        "deep": "## Background\n\nThe NBA's trade calendar usually heats up close to the February deadline, but this year the biggest move of the season landed in late December: Golden State acquiring Anthony Davis from Washington in a four-player deal. It is the kind of trade that resets expectations for the rest of the season, and it happened to break on the same day the Kings and Nets — the latter featuring Israeli guard Ben Saraf — prepare to play each other.\n\n## The trade\n\nThe terms, as reported: Golden State receives Anthony Davis. Washington receives Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick. For the Warriors, this is an unambiguous win-now move. Green, for years the defensive and organizational glue of Golden State's championship teams, is the most symbolically significant piece going the other way — it marks the end of an era built around the Curry-Green-Thompson core. In his place, the Warriors get a star center who can anchor the paint next to Curry, something the roster has lacked since prime Draymond's small-ball lineups.\n\nFor Washington, the return reads as a rebuild accelerant: a serviceable stretch big in Porzingis, a promising wing in Moody, a future first-round pick, and a respected locker-room voice in Green to mentor a young roster. ESPN's trade grades gave one side a narrow edge, but the framing from both front offices is consistent — Golden State is buying a shot at one more ring, Washington is selling for assets.\n\n## Why it matters for the league\n\nThis trade lands in the middle of a crowded Western Conference race. The Warriors were already competitive but short a true rim-protecting big; Davis fills that gap and immediately makes them a tougher out in the playoffs. It also puts pressure on the other contenders in the West — the Lakers (with Luka Doncic rolling off a 40-point return performance), the reigning favorites, and whoever finishes the season atop the standings — to respond before the deadline.\n\nIt also underlines how quickly rosters can turn over even for storied franchises. Green has been with Golden State his entire career; his departure closes the book on one of the sport's most decorated cores.\n\n## Tonight's game, and Saraf's path\n\nAgainst that backdrop, the Kings-Nets game itself is low on league-wide stakes. Brooklyn is in a stretch where the front office is more focused on development than standings, and Ben Saraf's path to consistent NBA minutes currently runs partly through the G League, where he just posted a triple-double — a strong signal of his all-around game even without an NBA box score to point to this week.\n\n## What to watch next\n\nWatch for how quickly Davis is integrated into Golden State's rotation, whether Washington's young pieces (Porzingis, Moody) get expanded roles immediately, and whether Saraf's G-League form translates into a bigger role in Brooklyn's rotation in the coming weeks. Deni Avdija, the other Israeli player the reader follows, is in the opposite situation: fully entrenched in Portland's rotation and playing some of his best basketball of the season, which is covered separately below."
+      },
+      "he": {
+        "headline": "הקינגס מארחים את הנטס של סרף שעות אחרי העסקה הגדולה של העונה ב-NBA",
+        "scroll": "גולדן סטייט ווריורס השיגו את אנתוני דייויס תמורת דריימונד גרין, כריסטפס פורזינגיס, מוזס מודי ובחירה מוקדמת ב-2032, בעוד הנטס של בן סרף מתארחים הערב אצל הקינגס.",
+        "coffee": "המשחק הערב בין סקרמנטו קינגס לברוקלין נטס (23:00 UTC, 01:00 בישראל) הוא משחק צנוע על הנייר, אבל הוא זה שעל הרדאר כי בן סרף משחק בברוקלין. אין נתוני משחק טריים של סרף ב-NBA עצמו; הסימן הברור ביותר למצבו הוא טריפל-דאבל שרשם השבוע בליגת ה-G, ליגת הפיתוח שעליה נטס נשענים בזמן שהם מגבשים את תפקידו ואת הרכב הקבוצה.\n\nהסיפור הגדול יותר סביב הליגה הוא העסקה שפרצה ביום שלישי: גולדן סטייט שלחו את דריימונד גרין, כריסטפס פורזינגיס, מוזס מודי ובחירה מוקדמת בסיבוב הראשון ב-2032 לוושינגטון, תמורת אנתוני דייויס. זהו מהלך ברור של \"ניצחון עכשיו\" מצד הווריורס, שמצמידים את דייויס לסטפן קארי לדחיפה נוספת לאליפות, בעוד הוויזארדס מוסיפים נוער, גובה ובחירה עתידית למהלך שיקום.\n\nהעסקה משנה מיד את סדר הכוחות בקונפרנס המערבי, ותהיה הרקע לכל משחק של הווריורס מכאן ואילך, כולל מול הקינגס או הנטס בהמשך העונה.",
+        "deep": "## רקע\n\nעונת העסקאות ב-NBA בדרך כלל מתחממת סמוך למועד האחרון בפברואר, אבל השנה המהלך הגדול ביותר של העונה נחת כבר בסוף דצמבר: גולדן סטייט רוכשת את אנתוני דייויס מוושינגטון בעסקת ארבעה שחקנים. זהו סוג העסקה שמאפס ציפיות לשארית העונה, והיא פרצה באותו יום שבו הקינגס והנטס - האחרונים עם הגארד הישראלי בן סרף בסגל - נערכים לשחק זה נגד זה.\n\n## העסקה\n\nתנאי העסקה, לפי הדיווחים: גולדן סטייט מקבלים את אנתוני דייויס. וושינגטון מקבלים את דריימונד גרין, כריסטפס פורזינגיס, מוזס מודי ובחירה מוקדמת בסיבוב הראשון ב-2032. עבור הווריורס מדובר במהלך חד-משמעי של \"ניצחון עכשיו\": גרין, שהיה במשך שנים הדבק ההגנתי והארגוני של קבוצות האליפות של גולדן סטייט, הוא החלק המשמעותי ביותר מבחינה סמלית שעובר לצד השני - סיום עידן שנבנה סביב השלישייה קארי-גרין-תומפסון. במקומו, הווריורס מקבלים פיבוט כוכב שיכול לעגן את האזור הצבוע לצד קארי, משהו שחסר בסגל מאז ימי הזהב של ה\"סמול-בול\" של גרין.\n\nעבור וושינגטון, התמורה נקראת כמו האצת שיקום: ביג מתיחה שימושי בדמות פורזינגיס, כנף מבטיח במודי, בחירה עתידית בסיבוב הראשון, וקול מכובד במלתחה בדמות גרין שיוכל להדריך סגל צעיר. דירוגי העסקה של ESPN נתנו יתרון מצומצם לצד אחד, אך המסגור משני המשרדים הקדמיים עקבי: גולדן סטייט קונים סיכוי לעוד טבעת, וושינגטון מוכרים תמורת נכסים.\n\n## למה זה חשוב לליגה\n\nהעסקה נוחתת באמצע מרוץ צפוף בקונפרנס המערבי. הווריורס כבר היו תחרותיים אך חסרו ביג אמיתי שמגן על הטבעת; דייויס סותם את הפער הזה והופך אותם מיידית ליריב קשה יותר בפלייאוף. זה גם מפעיל לחץ על שאר המתמודדים במערב - הלייקרס (עם לוקה דונצ'יץ' שחוזר מביצוע של 40 נקודות), המועדפים המחזיקים בתואר, ומי שיסיים את העונה בראש הטבלה - להגיב לפני המועד האחרון.\n\nזה גם מדגיש כמה מהר סגלים יכולים להתחלף אפילו עבור מועדונים היסטוריים. גרין היה בגולדן סטייט לאורך כל הקריירה שלו; עזיבתו סוגרת את הפרק על אחד הליבות המעוטרות ביותר בענף.\n\n## המשחק הערב, והדרך של סרף\n\nעל רקע זה, משחק הקינגס-נטס עצמו דל בהימורים ברמת הליגה. ברוקלין נמצאת בתקופה שבה ההנהלה מתמקדת יותר בפיתוח מאשר בטבלה, והדרך של בן סרף לדקות קבועות ב-NBA עוברת כרגע בחלקה דרך ליגת ה-G, שם הוא רק רשם טריפל-דאבל - סימן חזק ליכולת המקיפה שלו גם בלי נתוני משחק ב-NBA להצביע עליהם השבוע.\n\n## למה לשים לב בהמשך\n\nשימו לב כמה מהר דייויס ישתלב במערך של גולדן סטייט, האם הכוחות הצעירים של וושינגטון (פורזינגיס, מודי) יקבלו מיד תפקידים מורחבים, והאם הטופס של סרף בליגת ה-G יתורגם לתפקיד גדול יותר בסיבוב של ברוקלין בשבועות הקרובים. דני אבדיה, השחקן הישראלי האחר שהקורא עוקב אחריו, נמצא במצב הפוך: מבוסס לגמרי בסיבוב של פורטלנד ומשחק חלק מהכדורסל הטוב ביותר שלו העונה, כפי שמפורט בנפרד למטה."
+      },
+      "tags": [
+        "nba",
+        "ben-saraf",
+        "brooklyn-nets",
+        "golden-state-warriors"
+      ],
+      "sources": [
+        {
+          "outlet": "balldontlie.io",
+          "title": "NBA games",
+          "url": null
+        },
+        {
+          "outlet": "ESPN NBA",
+          "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
+          "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+        },
+        {
+          "outlet": "ESPN NBA",
+          "title": "NBA Power Rankings: Where all 30 teams stand entering 2027",
+          "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
+        },
+        {
+          "outlet": "ESPN NBA",
+          "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
+          "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis"
+        },
+        {
+          "outlet": "ESPN NBA",
+          "title": "The Warriors just went all-in for another title: Why they traded for AD",
+          "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Ben Saraf News: Records triple-double in G League - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1k1WWxIMXo5azlSaFVjcmFVV2daZXJPem1ERmd3Z2hBUG51X2NVeWZsRTBvZDYwVlBLWnVvb3I1WFAzcVc3dlJnM2VsaVFHdWZ6bjI4N0tlWF80aGlsSV9CS0RpOVNUUTJYR0l4LWN5OFQ1aTRJWVl3N2dwV2xucTdoNGwydmpBQ1hsbUpxV3p0eHY3MXdwRXRYdHZsSExyX05N?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "arsenal-extend-lead-fulham",
+      "kind": "news",
+      "en": {
+        "headline": "Arsenal Come From Behind to Beat Fulham, Stretch Premier League Lead to Six Points",
+        "scroll": "Arsenal beat Fulham 2-1 at Craven Cottage to finish 2026 six points clear at the top of the Premier League, with Man City second.",
+        "coffee": "Arsenal fell behind at Craven Cottage but came from behind to beat Fulham 2-1, a pattern Mikel Arteta's side has leaned on all season: finding different ways to win even when the performance isn't at its sharpest. The result extends their lead at the top of the Premier League to six points over Manchester City, with 18 games played.\n\nArteta also addressed the status of Myles Lewis-Skelly, saying leaving the young full-back out of the matchday squad has been \"extremely painful\" even as he remains a player the manager \"loves\" — a reminder of the squad-depth decisions a title-chasing team has to make through a congested festive schedule.\n\nArsenal's next test comes on January 2 at home to Ipswich Town, bottom of the table and already four defeats deep in a row, before hosting Brentford three days later. Two winnable games stand between Arsenal and an even more commanding position heading into the new year.",
+        "deep": "## The result\n\nArsenal beat Fulham 2-1 away at Craven Cottage on December 30, coming from behind to do it — Fulham's fourth straight defeat, and a result that leaves them firmly in the bottom half. For Arsenal it continues a pattern pundits have noted all season: this is not always the most fluent version of the team, but it is one that repeatedly finds a route to three points even from behind.\n\n## Where they stand\n\nThe win takes Arsenal to the top of the Premier League after 18 games, six points clear of Manchester City in second (41 points to 35) and comfortably clear of Brighton (34), Liverpool (33) and Leeds (30) in the chasing pack. A BBC Sport feature on what a standalone 2026 calendar-year table would look like had Arsenal finishing top and Tottenham down in 15th — a marker of how dominant Arsenal's year has been across two different Premier League seasons.\n\n## The squad story behind the scenes\n\nManager Mikel Arteta used his post-match media duties to address a selection issue rather than the result itself: young full-back Myles Lewis-Skelly has been left out of the matchday squad, which Arteta called \"extremely painful,\" while stressing Lewis-Skelly remains a player he \"loves.\" Squad-management decisions like this are a normal feature of a title challenge played out across a congested December schedule, where rotation, form and tactical fit all compete for limited places on the bench.\n\n## Second-order effects\n\nA six-point cushion at the turn of the year is a significant advantage in a 38-game season, but the Premier League has punished complacency before. Manchester City, despite sitting second, have the pedigree and squad depth to close a gap quickly if Arsenal stumble, and Brighton's goal difference (+25, the best in the top six) suggests they are scoring and conceding at a rate that could sustain a late push. Liverpool, fresh off a dramatic comeback win of their own (covered separately), are also within touching distance if Arsenal's form dips.\n\nFor Arsenal, the value of six points now is less about the raw gap and more about psychological cushion: it allows Arteta to manage minutes, protect key players from burnout over a season that could still include a deep Champions League run, and make selection calls like the Lewis-Skelly decision without the title race itself hanging on every single match.\n\n## What to watch next\n\nArsenal's next two fixtures look favourable on paper: a home game on January 2 against bottom-of-the-table Ipswich Town, who have now lost four in a row, followed by a home match against Brentford (sixth in the table, 29 points) on January 5. Two wins there would push the lead further out before the traditionally congested January transfer window begins to reshape squads across the league, including potentially City's own response to falling behind."
+      },
+      "he": {
+        "headline": "ארסנל הפכו תוצאה וניצחו את פולהאם, מרחיבים את היתרון בפרמייר ליג לשש נקודות",
+        "scroll": "ארסנל ניצחו 2-1 את פולהאם בקרייבן קוטג' לאחר שפיגרו בתוצאה, וסיימו את 2026 עם יתרון של שש נקודות בראש הפרמייר ליג, כשסיטי שניים.",
+        "coffee": "ארסנל פיגרו בתוצאה בקרייבן קוטג' אך הפכו אותה וניצחו את פולהאם 2-1 - דפוס שעליו נשענת הקבוצה של מיקל ארטטה לאורך כל העונה: למצוא דרכים שונות לנצח גם כשהמשחק עצמו לא תמיד הכי חד. התוצאה מרחיבה את היתרון של ארסנל בראש הפרמייר ליג לשש נקודות על מנצ'סטר סיטי, אחרי 18 מחזורים.\n\nארטטה התייחס גם למעמדו של מיילס לואיס-סקלי, ואמר שהשארתו של הבק הצעיר מחוץ לסגל המשחק הייתה \"כואבת ביותר\", אף שהוא עדיין שחקן שהמאמן \"אוהב\" - תזכורת להחלטות עומק הסגל שקבוצה המתמודדת על האליפות נאלצת לקבל בלוח זמנים עמוס של תקופת החגים.\n\nהמבחן הבא של ארסנל יגיע ב-2 בינואר, בבית מול איפסוויץ' טאון, התחתונה בטבלה ולאחר ארבע הפסדים רצופים, ולאחר מכן אירוח ברנטפורד שלושה ימים אחר כך. שני משחקים בני-ניצחון עומדים בין ארסנל לבין עמדה מכתיבה עוד יותר בכניסה לשנה החדשה.",
+        "deep": "## התוצאה\n\nארסנל ניצחו 2-1 בחוץ את פולהאם בקרייבן קוטג' ב-30 בדצמבר, ועשו זאת אחרי שפיגרו בתוצאה - ההפסד הרביעי ברציפות של פולהאם, תוצאה שמשאירה אותם בבירור במחצית התחתונה של הטבלה. עבור ארסנל זה ממשיך דפוס שפרשנים מציינים לאורך כל העונה: זו לא תמיד הגרסה השוטפת ביותר של הקבוצה, אבל זו קבוצה שמוצאת שוב ושוב דרך לשלוש נקודות גם כשהיא מפגרת.\n\n## איפה הם עומדים\n\nהניצחון מעלה את ארסנל לראש הפרמייר ליג אחרי 18 מחזורים, שש נקודות לפני מנצ'סטר סיטי במקום השני (41 נקודות מול 35) ובהפרש נוח מול ברייטון (34), ליברפול (33) ולידס (30) שרודפות אחריהם. כתבה של BBC Sport על איך הייתה נראית טבלה נפרדת לשנת 2026 הקלנדרית הראתה את ארסנל מסיימים ראשונים, עם טוטנהאם במקום ה-15 - סימן לכמה דומיננטית הייתה שנתם של ארסנל על פני שתי עונות פרמייר ליג שונות.\n\n## הסיפור מאחורי הקלעים בסגל\n\nהמאמן מיקל ארטטה ניצל את תחקיר התקשורת לאחר המשחק כדי להתייחס לנושא ברירת שחקנים ולא לתוצאה עצמה: הבק הצעיר מיילס לואיס-סקלי הושאר מחוץ לסגל המשחק, מה שארטטה כינה \"כואב ביותר\", תוך שהדגיש שלואיס-סקלי עדיין שחקן שהוא \"אוהב\". החלטות ניהול סגל כאלה הן חלק רגיל ממאבק על האליפות שמתנהל על פני לוח זמנים עמוס בדצמבר, שבו רוטציה, פורמה והתאמה טקטית מתחרים כולם על מקומות מוגבלים בספסל.\n\n## השפעות מסדר שני\n\nכרית של שש נקודות בתחילת השנה היא יתרון משמעותי בעונה בת 38 מחזורים, אבל הפרמייר ליג כבר ענשה שאננות בעבר. מנצ'סטר סיטי, למרות המקום השני, מחזיקים בניסיון ובעומק סגל שיכולים לסגור פער במהירות אם ארסנל ימעדו, וההפרש השערים של ברייטון (פלוס 25, הטוב ביותר בשישייה העליונה) מרמז שהם קולעים וסופגים בקצב שיכול לקיים דחיפה מאוחרת. ליברפול, רגע אחרי ניצחון דרמטי משל עצמם בהיפוך תוצאה (שמסוקר בנפרד), גם הם במרחק נגיעה אם הפורמה של ארסנל תיחלש.\n\nעבור ארסנל, הערך של שש נקודות כרגע פחות קשור לפער הגולמי ויותר לכרית פסיכולוגית: היא מאפשרת לארטטה לנהל דקות משחק, להגן על שחקנים מרכזיים משחיקה לאורך עונה שעדיין עשויה לכלול מסע עמוק בליגת האלופות, ולקבל החלטות ברירה כמו המקרה של לואיס-סקלי מבלי שמרוץ האליפות עצמו תלוי בכל משחק בודד.\n\n## למה לשים לב בהמשך\n\nשני המשחקים הבאים של ארסנל נראים נוחים על הנייר: משחק בית ב-2 בינואר מול איפסוויץ' טאון, התחתונה בטבלה ולאחר ארבעה הפסדים רצופים, ולאחריו משחק בית מול ברנטפורד (מקום שישי, 29 נקודות) ב-5 בינואר. שני ניצחונות שם ירחיקו עוד יותר את היתרון לפני שחלון ההעברות הסוער של ינואר יתחיל לעצב מחדש סגלים ברחבי הליגה, כולל אולי תגובת סיטי עצמם לפיגור."
+      },
+      "tags": [
+        "arsenal",
+        "premier-league"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
+          "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-top-la-liga-espanyol-next",
+      "kind": "news",
+      "en": {
+        "headline": "Barcelona End 2026 Eight Points Clear at the Top of La Liga",
+        "scroll": "Barcelona sit top of La Liga with 51 points from 18 games, eight clear of Real Madrid, and face Espanyol on January 2.",
+        "coffee": "Barcelona head into the new year exactly where their form all season suggests they should be: top of La Liga, with 51 points from 18 matches and a goal difference of plus-53 — comfortably the best in the division. Their most recent result, a 3-0 win over Real Sociedad, extended a run that has put real daylight between them and the rest of the league.\n\nThat gap is eight points over Real Madrid in second (43 points) and even larger over Atlético Madrid in third (38). It's the kind of cushion that changes how a title race is discussed in Spain — less \"if\" Barcelona win La Liga, more \"by how much.\"\n\nOne persistent subplot refuses to go away: Catalan press reports suggesting Vinícius Júnior has been offered to Barcelona by his camp amid tension at Real Madrid, a story ESPN's reporting treats with real scepticism. Barcelona's next league fixture is away at Espanyol on January 2, followed by a trip to Osasuna on January 10.",
+        "deep": "## Where Barcelona stand\n\nBarcelona finish the calendar year exactly where a dominant first half of the season points: top of La Liga on 51 points from 18 games, with a goal difference of +53 that dwarfs every other side in the division. Their most recent league result, a 3-0 win over Real Sociedad, was part of a broader pattern this season of Barcelona scoring heavily and rarely being troubled defensively against mid-table opposition.\n\n## The gap to the chasing pack\n\nThe table tells a clear story: Real Madrid are second with 43 points, eight behind Barcelona. Atlético Madrid sit third on 38, Real Betis fourth on 31 (having played one fewer game), and Sevilla and Athletic Club round out the top six on 29 and 27 respectively. An eight-point lead with roughly half the season gone is not insurmountable in theory, but combined with Barcelona's scoring rate, it is the kind of gap that tends to compound rather than close — teams a goal-difference of +53 ahead of their rivals are usually winning comfortably, not grinding out one-goal margins that leave room for a reversal.\n\n## The Vinícius subplot\n\nAway from the pitch, one story has refused to die down: reports in the Catalan press claiming that Vinícius Júnior has been offered to Barcelona, Real Madrid's fiercest rival, amid reported discontent at his situation at the Bernabéu. ESPN's own coverage treats the specific claim with scepticism — this is the kind of transfer rumour that recurs whenever a star player's role at a big club is questioned, and a move between Spain's two biggest rivals would be extraordinary even by the standards of modern football's willingness to break old taboos. Still, its persistence says something about how unsettled Real Madrid's season has felt compared to Barcelona's.\n\n## Second-order effects\n\nFor Barcelona, a commanding points lead at the turn of the year has practical benefits beyond the table: it gives the coaching staff room to manage minutes for key players across a season that, if the team also progresses deep into the Champions League, will be physically demanding. It also shapes January transfer business — leading sides can afford to be patient and opportunistic in the window rather than making panic buys, while chasing teams like Real Madrid may feel more pressure to strengthen immediately.\n\n## What to watch next\n\nBarcelona's next two league fixtures are both away from home: at Espanyol on January 2, then at Osasuna on January 10 — two games where dropped points would be a minor surprise given the gap in quality, but where away-day pitfalls (hostile crowds, a Catalan derby subplot against Espanyol specifically) always carry some risk. How Real Madrid respond in the same window, and whether the Vinícius story develops into anything concrete, will shape the next chapter of Spain's title race."
+      },
+      "he": {
+        "headline": "ברצלונה מסיימים את 2026 עם יתרון של שמונה נקודות בראש לה ליגה",
+        "scroll": "ברצלונה בראש לה ליגה עם 51 נקודות מ-18 מחזורים, שמונה נקודות לפני ריאל מדריד, ומולם אספניול ב-2 בינואר.",
+        "coffee": "ברצלונה נכנסים לשנה החדשה בדיוק במקום שהפורמה שלהם לאורך העונה מרמזת שהם צריכים להיות בו: ראש טבלת לה ליגה, עם 51 נקודות מ-18 מחזורים והפרש שערים של פלוס 53 - בנוחות הטוב ביותר בליגה. התוצאה האחרונה שלהם, ניצחון 3-0 על ראיאל סוסיאדד, המשיכה רצף שיצר פער ממשי בינם לבין שאר הליגה.\n\nהפער הזה עומד על שמונה נקודות מול ריאל מדריד במקום השני (43 נקודות), ואף גדול יותר מול אתלטיקו מדריד במקום השלישי (38). זה סוג הכרית שמשנה את האופן שבו מדברים על מרוץ האליפות בספרד - פחות \"האם\" ברצלונה יזכו בלה ליגה, יותר \"בכמה\".\n\nעלילת משנה מתמשכת מסרבת להיעלם: דיווחים בעיתונות הקטלאנית שלפיהם וויניסיוס ז'וניור הוצע לברצלונה מצד מחנהו, על רקע מתיחות בריאל מדריד - סיפור שהסיקור של ESPN מתייחס אליו בספקנות ממשית. המשחק הבא של ברצלונה בליגה הוא חוץ מול אספניול ב-2 בינואר, ולאחריו ביקור אצל אוסאסונה ב-10 בינואר.",
+        "deep": "## איפה ברצלונה עומדים\n\nברצלונה מסיימים את השנה הקלנדרית בדיוק במקום שאליו מצביעה מחצית ראשונה דומיננטית של העונה: ראש טבלת לה ליגה עם 51 נקודות מ-18 מחזורים, והפרש שערים של פלוס 53 שמייתר כל קבוצה אחרת בליגה. התוצאה האחרונה שלהם בליגה, ניצחון 3-0 על ראיאל סוסיאדד, הייתה חלק מדפוס רחב יותר השנה: ברצלונה קולעים בכמות גדולה ולעיתים רחוקות נקלעים לקשיים הגנתיים מול יריבות מהמחצית התחתונה של הטבלה.\n\n## הפער מול הרודפות\n\nהטבלה מספרת סיפור ברור: ריאל מדריד שניה עם 43 נקודות, שמונה מאחורי ברצלונה. אתלטיקו מדריד שלישית עם 38, ריאל בטיס רביעית עם 31 (ושיחקה משחק פחות), וסביליה ואתלטיק בילבאו סוגרות את השישייה העליונה עם 29 ו-27 בהתאמה. יתרון של שמונה נקודות כשכמחצית מהעונה מאחור אינו בלתי ניתן לסגירה מבחינה תאורטית, אבל בשילוב עם קצב הקליעה של ברצלונה, זה סוג הפער שנוטה להצטבר ולא להיסגר - קבוצות עם הפרש שערים כזה לרוב מנצחות בנוחות, לא נאבקות על הפרשי שער בודד שמשאירים מקום להיפוך.\n\n## עלילת המשנה של וויניסיוס\n\nמחוץ למגרש, סיפור אחד מסרב להיעלם: דיווחים בעיתונות הקטלאנית שטוענים שוויניסיוס ז'וניור הוצע לברצלונה, היריבה המרה ביותר של ריאל מדריד, על רקע אי-שביעות רצון מדווחת ממעמדו בברנבאו. הסיקור של ESPN עצמו מתייחס לטענה הספציפית בספקנות - זהו סוג שמועת ההעברות שחוזרת ועולה בכל פעם שתפקידו של שחקן כוכב במועדון גדול מוטל בספק, ומהלך בין שתי היריבות הגדולות בספרד יהיה יוצא דופן גם לפי הסטנדרטים של הנכונות של הכדורגל המודרני לשבור טאבו ישן. ובכל זאת, התמדתו של הסיפור אומרת משהו על עד כמה לא יציבה הרגישה עונתה של ריאל מדריד בהשוואה לזו של ברצלונה.\n\n## השפעות מסדר שני\n\nעבור ברצלונה, יתרון נקודות מכתיב בתחילת השנה מביא תועלות מעשיות מעבר לטבלה: הוא נותן לצוות האימון מרחב לנהל דקות משחק לשחקנים מרכזיים לאורך עונה שאם הקבוצה גם תתקדם רחוק בליגת האלופות, תהיה תובענית מבחינה פיזית. זה גם מעצב את פעילות ההעברות בינואר - קבוצות מובילות יכולות להרשות לעצמן להיות סבלניות ואופורטוניסטיות בחלון, בעוד קבוצות רודפות כמו ריאל מדריד עשויות לחוש לחץ גדול יותר להתחזק באופן מיידי.\n\n## למה לשים לב בהמשך\n\nשני משחקי הליגה הבאים של ברצלונה הם שניהם בחוץ: מול אספניול ב-2 בינואר, ולאחר מכן מול אוסאסונה ב-10 בינואר - שני משחקים שבהם איבוד נקודות יהיה הפתעה קלה בהתחשב בפער באיכות, אבל שבהם מלכודות של משחקי חוץ (קהל עוין, עלילת משנה של דרבי קטלאני ספציפית מול אספניול) תמיד נושאות סיכון מסוים. איך ריאל מדריד יגיבו באותו חלון, והאם סיפור וויניסיוס יתפתח לכדי משהו קונקרטי, יעצבו את הפרק הבא במרוץ האליפות הספרדי."
+      },
+      "tags": [
+        "barcelona",
+        "la-liga"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "🧐 Vini Jr. to Barca? Why story isn't what it seems",
+          "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-comeback-manutd-rise",
+      "kind": "news",
+      "en": {
+        "headline": "Liverpool Complete Stunning 5-2 Comeback at Villa as Man Utd Make It Back-to-Back Wins",
+        "scroll": "Liverpool overturned a two-goal deficit to beat 10-man Aston Villa 5-2, while Manchester United beat Sunderland 2-0 for consecutive wins under Mauricio Pochettino.",
+        "coffee": "Liverpool produced one of the results of the season, coming back from two goals down to beat Aston Villa 5-2 after Tyrone Mings was sent off in the first half. Federico Chiesa, who has had few chances to shine since joining, scored and supplied the energy that turned the game, with pundits crediting goalkeeper Alisson's resilience and young midfielder Trey Nyoni's composure for the turnaround. Villa boss Unai Emery was left frustrated with VAR's role in the Mings dismissal.\n\nAcross the division, Manchester United made it back-to-back wins for the first time since May, beating Sunderland 2-0 behind Marcus Rashford's fastest goal of the season. Pundits noted United increasingly playing with the pressing, running identity associated with manager Mauricio Pochettino's teams — a stylistic marker, if it holds, of a side turning a corner after a difficult year.\n\nBoth results matter for the shape of the table beneath Arsenal: Liverpool's win keeps them within six points of top spot, while United's run adds pressure from below on mid-table rivals.",
+        "deep": "## Liverpool's comeback\n\nLiverpool's 5-2 win away at Aston Villa was built on an improbable turnaround: two goals down, and a man advantage secured when Tyrone Mings was sent off in the first half for a challenge on Villa's player. From there, Liverpool scored five without reply. Federico Chiesa, a player pundits note has had precious few opportunities to shine since arriving at the club, scored and was credited by manager Andoni Iraola's staff with supplying the \"energy\" that shifted the game's momentum. Goalkeeper Alisson's \"never give up\" mentality and young midfielder Trey Nyoni's ability to \"learn on the job\" were both singled out by BBC pundits Joe Hart and Stephen Warnock as key to the comeback.\n\n## The VAR subplot\n\nVilla manager Unai Emery was openly critical of the video assistant referee system after the match, saying he did not agree with how the Mings red card was handled. It's a recurring theme in English football this season — officials elsewhere were also criticised on the same night, including a fourth official's throw-in call that preceded another red card in the Newcastle-Nottingham Forest draw. The frequency of these disputes has become its own subplot, separate from any single match.\n\n## Manchester United's rise\n\nElsewhere, Manchester United beat Sunderland 2-0 at Old Trafford, with Marcus Rashford scoring the club's fastest goal of the season to help secure back-to-back wins for the first time since May. Pundit Joe Hart suggested United are starting to resemble a Pochettino team stylistically — more running, more pressing — a notable shift after a season defined largely by inconsistency. Manager Mauricio Pochettino said he was \"so happy\" with the win, while his comments elsewhere made clear the club still intends to strengthen in January regardless of the recent form, with Rashford's own future reportedly a live subplot shaping United's transfer strategy for the window.\n\n## Why both results matter\n\nNeither Liverpool nor Manchester United are title contenders in the way Arsenal and Manchester City currently are, but both results shape the competitive picture beneath the top two. Liverpool's win keeps them fourth on 33 points, within six of Arsenal at the top — not a genuine title threat yet, but a reminder that a club of Liverpool's quality is never far from a run of form that changes the conversation. United's consecutive wins, meanwhile, matter less for the table position itself and more as a signal: a team that spent much of the year underperforming expectations may be stabilising under its manager, which has knock-on effects for mid-table rivals who can no longer assume United are easy points.\n\n## What to watch next\n\nFor Liverpool, the question is whether Wednesday's comeback reflects a real turning point or an isolated result against a Villa side reduced to ten men — their underlying form across the season has been inconsistent enough that pundits are already asking \"will the real Liverpool now stand up?\" For United, the January transfer window, and specifically whether Rashford's improved form convinces the club to build around him rather than sell, will be the next major storyline."
+      },
+      "he": {
+        "headline": "ליברפול משלימים היפוך מדהים 5-2 בווילה, יונייטד עם ניצחון שני ברציפות",
+        "scroll": "ליברפול הפכו פיגור של שני שערים וניצחו 2-5 את אסטון וילה שסיימה בעשרה שחקנים, בעוד מנצ'סטר יונייטד ניצחו 2-0 את סנדרלנד לניצחון שני ברציפות תחת מאוריסיו פוצ'טינו.",
+        "coffee": "ליברפול הפיקו אחת התוצאות של העונה, כשהפכו פיגור של שני שערים וניצחו את אסטון וילה 5-2, אחרי שטיירון מינגס הורחק במחצית הראשונה. פדריקו קיאזה, שזכה להזדמנויות ספורות לבלוט מאז הצטרפותו, כבש וסיפק את האנרגיה שהפכה את המשחק, כשפרשנים מזכים את השוער אליסון בעמידות שלא נכנעת ואת הקשר הצעיר טריי נויוני ביישוב דעת בתהליך ההיפוך. המאמן של וילה, אוניי אמרי, נותר מתוסכל מתפקודו של ה-VAR בהרחקה של מינגס.\n\nבמקביל, מנצ'סטר יונייטד רשמו ניצחון שני ברציפות בפעם הראשונה מאז מאי, כשניצחו 2-0 את סנדרלנד בזכות השער המהיר ביותר של מרקוס רשפורד העונה. פרשנים ציינו שיונייטד משחקים יותר ויותר בזהות הלחץ והריצה המזוהה עם קבוצותיו של המאמן מאוריסיו פוצ'טינו - סימן סגנוני, אם יחזיק מעמד, לקבוצה שמתחילה לפנות פינה אחרי שנה קשה.\n\nשתי התוצאות משפיעות על צורת הטבלה מתחת לארסנל: הניצחון של ליברפול משאיר אותם במרחק שש נקודות מהפסגה, בעוד הרצף של יונייטד מוסיף לחץ מלמטה על יריבות באמצע הטבלה.",
+        "deep": "## ההיפוך של ליברפול\n\nהניצחון 5-2 של ליברפול בחוץ מול אסטון וילה נבנה על היפוך בלתי סביר: פיגור של שני שערים, ויתרון מספרי שהובטח כשטיירון מינגס הורחק במחצית הראשונה על כניסה לשחקן של וילה. משם, ליברפול כבשו חמישה שערים ללא מענה. פדריקו קיאזה, שחקן שפרשנים מציינים שזכה להזדמנויות ספורות לבלוט מאז הגיע למועדון, כבש וזוכה על ידי הצוות של המאמן אנדוני איראולה בזכות סיפוק ה\"אנרגיה\" ששינתה את מומנטום המשחק. המנטליות של השוער אליסון שלא \"מוותרת לעולם\" והיכולת של הקשר הצעיר טריי נויוני \"ללמוד תוך כדי תנועה\" - שניהם צוינו על ידי הפרשנים של BBC, ג'ו הארט וסטיבן וורנוק, כגורמים מרכזיים בהיפוך.\n\n## עלילת המשנה של ה-VAR\n\nהמאמן של וילה, אוניי אמרי, מתח ביקורת גלויה על מערכת ה-VAR אחרי המשחק, ואמר שהוא לא מסכים עם האופן שבו טופלה ההרחקה של מינגס. זהו נושא חוזר בכדורגל האנגלי העונה - שופטים במקומות אחרים גם הם ספגו ביקורת באותו ערב, כולל החלטת קו-יד של שופט רביעי שקדמה להרחקה נוספת בתיקו בין ניוקאסל לנוטינגהאם פורסט. התדירות של המחלוקות הללו הפכה לעלילת משנה בפני עצמה, נפרדת מכל משחק בודד.\n\n## העלייה של מנצ'סטר יונייטד\n\nבמקביל, מנצ'סטר יונייטד ניצחו 2-0 את סנדרלנד באולד טראפורד, כשמרקוס רשפורד כבש את השער המהיר ביותר של המועדון העונה וסייע להבטיח ניצחון שני ברציפות בפעם הראשונה מאז מאי. הפרשן ג'ו הארט רמז שיונייטד מתחילים להזכיר מבחינה סגנונית קבוצה של פוצ'טינו - יותר ריצה, יותר לחץ - שינוי בולט אחרי עונה שהוגדרה בעיקר על ידי חוסר עקביות. המאמן מאוריסיו פוצ'טינו אמר שהוא \"כל כך שמח\" מהניצחון, בעוד הערות אחרות שלו הבהירו שהמועדון עדיין מתכוון להתחזק בינואר ללא קשר לפורמה האחרונה, כשעתידו של רשפורד עצמו מדווח כעלילת משנה חיה שמעצבת את אסטרטגיית ההעברות של יונייטד לקראת החלון.\n\n## למה שתי התוצאות חשובות\n\nלא ליברפול ולא מנצ'סטר יונייטד הן מתמודדות אליפות באופן שבו ארסנל ומנצ'סטר סיטי הן כרגע, אבל שתי התוצאות מעצבות את התמונה התחרותית מתחת לשתי המובילות. הניצחון של ליברפול משאיר אותן רביעיות עם 33 נקודות, במרחק שש מארסנל בפסגה - לא איום אליפות אמיתי עדיין, אבל תזכורת לכך שמועדון באיכות של ליברפול אף פעם לא רחוק מרצף פורמה שמשנה את השיח. הרצף של יונייטד, לעומת זאת, פחות חשוב למיקום בטבלה עצמו ויותר כסימן: קבוצה שבילתה חלק ניכר מהשנה מתחת לציפיות אולי מתייצבת תחת המאמן שלה, מה שיש לו השלכות על יריבות באמצע הטבלה שכבר לא יכולות להניח שיונייטד הן נקודות קלות.\n\n## למה לשים לב בהמשך\n\nעבור ליברפול, השאלה היא האם ההיפוך ביום רביעי משקף נקודת מפנה אמיתית או תוצאה מבודדת מול קבוצת וילה שצומצמה לעשרה שחקנים - הפורמה הבסיסית שלהם לאורך העונה הייתה לא עקבית מספיק כך שפרשנים כבר שואלים \"האם ליברפול האמיתית תקום עכשיו\". עבור יונייטד, חלון ההעברות של ינואר, ובאופן ספציפי האם השיפור בפורמה של רשפורד ישכנע את המועדון לבנות סביבו ולא למכור אותו, יהיה עלילת המשנה הגדולה הבאה."
+      },
+      "tags": [
+        "premier-league",
+        "liverpool",
+        "manchester-united"
+      ],
+      "sources": [
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Liverpool score five as they fight back to beat 10-man Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "Liverpool's forgotten man Chiesa shows what they've been missing",
+          "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league"
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "Chiesa supplies 'energy' for Liverpool's historic 5-goal comeback win at Villa",
+          "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola"
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "Pochettino: Man United still need signings despite easing relegation fears",
+          "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
+        },
+        {
+          "outlet": "ESPN FC",
+          "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+          "url": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league"
+        }
+      ]
+    }
+  ],
+  "israeli_players": [
+    {
+      "name": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "en": "Avdija matched his season high with 34 points (plus 9 rebounds) in a 132-118 win over Brooklyn on Dec. 29, looking fully back to All-Star form since Damian Lillard's return from injury; separately, a Jewish advocacy group's CEO this week called on the NBA to speak out after Avdija faced online antisemitic abuse.",
+      "he": "אבדיה השווה את השיא העונתי שלו עם 34 נקודות (ועוד 9 ריבאונדים) בניצחון 132-118 על ברוקלין ב-29 בדצמבר, ונראה חזרה מלאה לפורמת האול-סטאר שלו מאז שובו של דיימיאן לילארד מפציעה; בנפרד, מנכ\"ל ארגון יהודי קרא השבוע ל-NBA להגיב בעקבות פגיעה אנטישמית שספג אבדיה ברשת."
+    },
+    {
+      "name": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "en": "There's no NBA box score for Saraf this week, but he recorded a triple-double in the G League, a strong sign of his all-around game as the Nets continue to work him into their rotation ahead of tonight's trip to Sacramento.",
+      "he": "אין נתוני משחק ב-NBA עבור סרף השבוע, אבל הוא רשם טריפל-דאבל בליגת ה-G, סימן חזק ליכולת המקיפה שלו בזמן שהנטס ממשיכים לשלב אותו בסיבוב לקראת המשחק הערב בסקרמנטו."
+    }
+  ],
+  "match_day": {
+    "is_match_day": true,
+    "events": [
+      {
+        "sport": "nba",
+        "competition": "NBA",
+        "home": "Sacramento Kings",
+        "away": "Brooklyn Nets",
+        "kickoff_utc": "2026-12-31T23:00:00.000Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "section": "business",
+  "date": "2026-12-31",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2026-12-31T03:42:37+00:00",
+  "stories": [
+    {
+      "id": "copper-tariff-economics",
+      "kind": "analysis",
+      "en": {
+        "headline": "A New US Tariff on Copper Shows Exactly How Tariffs Move Markets",
+        "scroll": "The US announced a 15% tariff on imported refined copper starting January 1, and copper prices jumped immediately — proof that tariffs move prices before they even take effect.",
+        "coffee": "On December 30, the US announced it will impose a 15% tariff on imports of refined copper starting January 1. Copper prices jumped immediately on the news. The jump came even as the metal heads toward a different milestone: 2026 will be copper's first year of annual decline since 2022, despite buyers scrambling for supply all year — a reminder that a single policy announcement and a full year of demand trends can pull prices in opposite directions at once.\n\nA tariff is a tax on imports, paid by the importer, not the foreign seller. Once US buyers of foreign copper have to pay cost plus 15%, the price they're willing to pay domestically rises to match — which is why copper moved the moment the tariff was announced, five days before it even takes effect. Traders don't wait for a tax to be collected to price it in.\n\nWatch the gap between the US price (set on COMEX) and the world price (set on the London Metal Exchange, LME): a durable widening is the clearest sign the tariff is working as intended. Also watch industries that buy copper — AI data-center builders, EV makers, construction firms — for signs of rising input costs in their next earnings.",
+        "deep": "## Background\n\nCopper isn't just another industrial metal — traders call it \"Dr. Copper\" because its price is treated as a barometer for the health of the global economy. It goes into wiring, construction, electric vehicles, and the power infrastructure needed to run AI data centers. 2026 was an unusually volatile year for the metal, pulled by two forces at once: a wave of new trade barriers worldwide, and sharp swings in investor enthusiasm for the AI buildout that drives a large share of new copper demand.\n\n## The story\n\nOn December 30, the US announced it will impose a 15% tariff on imports of refined copper starting January 1. Copper prices jumped immediately on the news. The jump came even as the metal heads toward a different milestone: 2026 will be copper's first year of annual decline since 2022, despite buyers scrambling for supply throughout the year. In other words, the metal spiked on tariff news while still closing out its worst year in four — a reminder that a single policy announcement and a full year of underlying demand and trade trends can pull prices in opposite directions at once.\n\n## Second-order effects: how a tariff actually moves a market\n\nA tariff is a tax on imports, paid by the importer, not by the foreign seller. The textbook effect is straightforward: once US buyers of foreign copper have to pay cost plus 15%, the price they're willing to pay in the domestic market rises to reflect that extra cost. That's why copper moved the moment the tariff was announced, five days before it even takes effect — traders and buyers don't wait for a tax to be collected to adjust what they're willing to pay; they price in known future costs today. This is the same logic that makes futures markets useful: they're a running bet on what goods will be worth once known future costs land.\n\nThat immediate reaction usually shows up as a widening gap between the US domestic price (set on COMEX) and the international price (set on the London Metal Exchange, LME) for the same metal. Economists call this the \"tariff premium\" — the amount a domestic buyer pays above the world price purely because of the trade barrier. Watch that spread in January; a durable widening is the clearest proof the tariff is working as intended.\n\nTariffs don't just move prices, they move who pays them. The direct cost of a copper tariff falls on downstream buyers — construction firms, electronics makers, and companies wiring new AI data centers — who either absorb the extra cost, squeezing their margins, or pass it on to their own customers. Domestic US copper miners and smelters, by contrast, typically benefit: shielded from cheaper imports, they can raise their own prices too, closer to the new, tariff-inflated domestic level, even without any change in their own costs.\n\nThere's also a trade-flow effect. Countries that currently export refined copper to the US have less incentive to do so once a 15% tax eats into their margin; they will likely redirect some shipments to other buyers, while the US works harder to source copper domestically or from countries not subject to the tariff. Over time, that reshuffling of trade is often a bigger economic effect than the headline price move itself.\n\n## What to watch next\n\nThree things will show whether this tariff behaves as the textbook predicts. First, the COMEX-LME spread: does the US price durably settle above the world price by roughly the tariff amount? Second, corporate earnings in industries that touch copper — AI infrastructure builders, EV makers, construction firms — may start flagging higher input costs in their guidance. Third, watch whether this copper tariff is a one-off or the first of a broader slate of critical-minerals tariffs; 2026, by Bloomberg's own framing, was already a year in which trade barriers reshaped commodity markets alongside the AI investment cycle, and copper may be an early test case for what 2027 brings."
+      },
+      "he": {
+        "headline": "מכס חדש על נחושת מראה בדיוק איך מכסים מזיזים שווקים",
+        "scroll": "ארה\"ב הכריזה על מכס (tariff) של 15% על ייבוא נחושת מזוקקת החל ב-1 בינואר, ומחיר הנחושת זינק מיד - הוכחה לכך ששווקים מתמחרים מכסים עוד לפני שהם נכנסים לתוקף.",
+        "coffee": "ב-30 בדצמבר הודיעה ארה\"ב כי תטיל מכס של 15% על ייבוא נחושת מזוקקת החל מה-1 בינואר. מחיר הנחושת זינק מיד עם הפרסום. הזינוק הגיע דווקא כשהמתכת בדרך לסיים את 2026 בירידה שנתית - הראשונה מאז 2022 - חרף התרוצצות קונים שניסו למלא מלאים לאורך כל השנה. במילים אחרות: הנחושת קפצה בעקבות הידיעה על המכס, ועדיין מסיימת את שנתה הגרועה ביותר מזה ארבע שנים.\n\nמכס הוא מס שמוטל על היבואן, לא על המוכר הזר. ברגע שקונים אמריקאים משלמים עלות פלוס 15%, המחיר שהם מוכנים לשלם בשוק המקומי עולה בהתאם - וזו הסיבה שהמחיר זז כבר ברגע ההכרזה, חמישה ימים לפני שהמכס בכלל נכנס לתוקף: סוחרים לא מחכים שהמס ייגבה בפועל כדי לתמחר אותו.\n\nשימו לב לפער בין המחיר האמריקאי (בבורסת COMEX) למחיר העולמי (בבורסת המתכות של לונדון, LME): התרחבות יציבה שלו היא הסימן הברור ביותר לכך שהמכס פועל כמתוכנן. כדאי גם לעקוב אחרי חברות שצורכות נחושת - בוני מרכזי נתונים לבינה מלאכותית, יצרני רכבים חשמליים וחברות בנייה - לסימנים לעליית עלויות הקלט שלהן בדוחות הקרובים.",
+        "deep": "## רקע\n\nנחושת היא לא עוד מתכת תעשייתית - סוחרים מכנים אותה \"ד\"ר נחושת\" (Dr. Copper) כי מחירה נחשב ברומטר למצב הכלכלה העולמית: היא נכנסת לחיווט, לבנייה, לרכבים חשמליים, ולתשתית החשמל שמריצה את מרכזי הנתונים של הבינה המלאכותית. 2026 הייתה שנה תנודתית במיוחד למתכת, שנמשכה בו-זמנית לשני כיוונים: גל של חסמי סחר חדשים ברחבי העולם, ותנודות חדות בהתלהבות המשקיעים מבנייתה של תשתית הבינה המלאכותית, שאחראית לחלק ניכר מהביקוש החדש לנחושת.\n\n## הסיפור\n\nב-30 בדצמבר הודיעה ארה\"ב כי תטיל מכס של 15% על ייבוא נחושת מזוקקת החל מה-1 בינואר. מחיר הנחושת זינק מיד עם הפרסום. הזינוק הגיע דווקא כשהמתכת בדרך לסיים את 2026 בירידה שנתית - הראשונה מאז 2022 - למרות שקונים התרוצצו למלא מלאים לאורך כל השנה. במילים אחרות: הנחושת קפצה על רקע הידיעה על המכס, ועדיין מסיימת את שנתה הגרועה ביותר מזה ארבע שנים - תזכורת לכך שהכרזת מדיניות בודדת ומגמות ביקוש וסחר של שנה שלמה יכולות למשוך מחירים בו-זמנית לכיוונים הפוכים.\n\n## השפעות מסדר שני: איך מכס באמת מזיז שוק\n\nמכס הוא מס על ייבוא, שמשלם אותו היבואן ולא המוכר הזר. האפקט הבסיסי פשוט: ברגע שקונים אמריקאים של נחושת זרה נדרשים לשלם עלות פלוס 15%, המחיר שהם מוכנים לשלם בשוק המקומי עולה בהתאם. זו הסיבה שהנחושת זזה כבר ברגע ההכרזה, חמישה ימים לפני שהמכס בכלל נכנס לתוקף - סוחרים וקונים לא מחכים שהמס ייגבה בפועל כדי להתאים את מה שהם מוכנים לשלם; הם מתמחרים כבר היום עלויות עתידיות ידועות. זה אותו היגיון שהופך את שוקי החוזים העתידיים (futures) לשימושיים: הם למעשה הימור מתמשך על השווי העתידי של סחורה לאחר שעלויות ידועות ייכנסו לתוקף.\n\nהתגובה המיידית הזו בדרך כלל באה לידי ביטוי בפער מתרחב בין המחיר האמריקאי המקומי (הנקבע בבורסת COMEX) למחיר הבינלאומי (הנקבע בבורסת המתכות של לונדון, LME) לאותה מתכת בדיוק. כלכלנים מכנים את זה \"פרמיית המכס\" (tariff premium) - הסכום שקונה מקומי משלם מעבר למחיר העולמי אך ורק בגלל חסם הסחר. כדאי לעקוב אחרי הפער הזה בינואר; התרחבות יציבה שלו היא ההוכחה הברורה ביותר שהמכס פועל כמתוכנן.\n\nמכסים לא רק מזיזים מחירים - הם גם קובעים מי משלם אותם. העלות הישירה של מכס על נחושת נופלת על הקונים בהמשך השרשרת - חברות בנייה, יצרני אלקטרוניקה, וחברות שמחווטות מרכזי נתונים חדשים לבינה מלאכותית - שנאלצות לבחור בין לספוג את העלות הנוספת, מה שפוגע ברווחיות שלהן, לבין להעביר אותה הלאה ללקוחות שלהן. לעומת זאת, כורים ומתיכים אמריקאים מקומיים בדרך כלל נהנים מהמכס: מוגנים מייבוא זול יותר, הם יכולים להעלות גם הם את המחירים שלהם, קרוב יותר לרמה המקומית החדשה שמונפחת על ידי המכס - גם בלי שום שינוי בעלויות שלהם עצמם.\n\nיש גם אפקט על זרימת הסחר העולמית. למדינות שמייצאות כיום נחושת מזוקקת לארה\"ב יש פחות תמריץ לעשות זאת ברגע שמס של 15% אוכל מהרווחיות שלהן; סביר שהן יפנו חלק מהמשלוחים האלה לקונים אחרים, בעוד ארה\"ב תתאמץ יותר למצוא נחושת מתוצרת מקומית או ממדינות שלא כפוף להן המכס. עם הזמן, הסחר-מחדש הזה הוא לרוב אפקט כלכלי גדול יותר מאשר תנועת המחיר המיידית עצמה.\n\n## מה לעקוב הלאה\n\nשלושה דברים יראו אם המכס הזה מתנהג כפי שהתאוריה הכלכלית מנבאת. ראשית, הפער בין COMEX ל-LME: האם המחיר האמריקאי יתייצב מעל המחיר העולמי בסכום הקרוב לגובה המכס? שנית, דוחות כספיים של חברות בענפים חדשים שנשענים על נחושת - בוני תשתיות בינה מלאכותית, יצרני רכבים חשמליים, חברות בנייה - עשויים להתחיל לדווח על עליית עלויות קלט בתחזיות שלהם. שלישית, כדאי לעקוב אחרי השאלה אם מכס הנחושת הזה הוא מקרה בודד או הראשון בסדרה רחבה יותר של מכסים על מינרלים קריטיים; 2026, לפי התיאור של בלומברג עצמה, כבר הייתה שנה שבה \"חסמי סחר\" עיצבו מחדש את שוקי הסחורות לצד מחזור ההשקעות בבינה מלאכותית, ונחושת עשויה להיות מקרה בוחן מוקדם למה שיביא עימו 2027."
+      },
+      "tags": [
+        "tariffs",
+        "copper",
+        "trade-policy",
+        "commodities"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4231.0698,
+      "prev_close": 4224.96,
+      "change_pct": 0.14,
+      "as_of": "2026-12-30"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7331.4399,
+      "prev_close": 7393.3999,
+      "change_pct": -0.84,
+      "as_of": "2026-12-30"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3285,
+      "prev_close": 3.3056,
+      "change_pct": 0.69,
+      "as_of": "2026-12-31"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 86.97,
+      "prev_close": 89.37,
+      "change_pct": -2.69,
+      "as_of": "2026-12-30"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 50852.0508,
+      "prev_close": 48033.0781,
+      "change_pct": 5.87,
+      "as_of": "2026-12-31"
+    }
+  }
+}

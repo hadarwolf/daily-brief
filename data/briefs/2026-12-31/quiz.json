@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-31",
+  "questions": [
+    {
+      "id": "q-cuba-strikes",
+      "section": "geopolitics",
+      "story_id": "cuba-strikes-fallout",
+      "answer_index": 2,
+      "en": {
+        "question": "What did President Trump do regarding Cuba that set off international backlash?",
+        "options": [
+          "Announced a full naval blockade of Cuba",
+          "Offered to restore diplomatic relations with Cuba",
+          "Formally notified Congress of a US military strike inside Cuba",
+          "Imposed new sanctions on Cuban officials"
+        ],
+        "explanation": "Trump described the strike as \"limited, measured, planned\" in his notification to Congress, prompting condemnation from China and defiance from Cuba's president."
+      },
+      "he": {
+        "question": "מה עשה הנשיא טראמפ בנוגע לקובה, ועורר תגובת נגד בינלאומית?",
+        "options": [
+          "הכריז על הטלת הסגר ימי מלא על קובה",
+          "הציע לחדש את היחסים הדיפלומטיים עם קובה",
+          "הודיע באופן רשמי לקונגרס על תקיפה צבאית אמריקאית בתוך קובה",
+          "הטיל סנקציות חדשות על פקידים קובנים"
+        ],
+        "explanation": "טראמפ תיאר את התקיפה כ\"מוגבלת, מדודה ומתוכננת\" בהודעתו לקונגרס, מה שעורר גינוי מצד סין והתרסה מצד נשיא קובה."
+      }
+    },
+    {
+      "id": "q-gemini-breach",
+      "section": "tech",
+      "story_id": "gemini-weights-breach",
+      "answer_index": 2,
+      "en": {
+        "question": "Why did the cyberattack on Google's Gemini 4 AI models raise alarm beyond an ordinary data breach?",
+        "options": [
+          "The breach exposed the personal data of Gemini's paying customers",
+          "The hackers published Gemini 4's full source code publicly online",
+          "It's unclear whether hackers stole only code or also the model's weights, the trained parameters that would let someone run Gemini 4 without paying for its training",
+          "The attack shut down Google's entire cloud platform for several days"
+        ],
+        "explanation": "A model's weights are the valuable trained parameters behind a frontier AI system, and losing them would let an attacker run a working copy without the enormous cost of training it."
+      },
+      "he": {
+        "question": "למה מתקפת הסייבר על מודלי ה-Gemini 4 של גוגל עוררה דאגה מעבר לפריצת מידע רגילה?",
+        "options": [
+          "הפריצה חשפה את המידע האישי של הלקוחות המשלמים של Gemini",
+          "ההאקרים פרסמו בפומבי באינטרנט את קוד המקור המלא של Gemini 4",
+          "לא ברור אם ההאקרים גנבו רק קוד או גם את משקולות המודל (weights) - הפרמטרים המאומנים שהיו מאפשרים למישהו להריץ עותק של Gemini 4 בלי לשלם על האימון",
+          "המתקפה השביתה את כל פלטפורמת הענן של גוגל למשך מספר ימים"
+        ],
+        "explanation": "משקולות המודל הן הפרמטרים המאומנים והיקרים מאחורי מערכת בינה מלאכותית מתקדמת, ואיבודם היה מאפשר לתוקף להריץ עותק עובד בלי עלות האימון העצומה."
+      }
+    },
+    {
+      "id": "q-norwegian-law",
+      "section": "israeli_politics",
+      "story_id": "norwegian-law-exodus",
+      "answer_index": 1,
+      "en": {
+        "question": "What has Israel's \"Norwegian Law\" let ministers in Gadi Eisenkot's government do since it was sworn in?",
+        "options": [
+          "Transfer their Knesset seat directly to a family member",
+          "Resign their Knesset seats while keeping their ministerial posts, letting the next person on their party's list take the seat",
+          "Serve as a minister without ever having held a Knesset seat",
+          "Hold both a ministerial post and a Knesset seat at the same time, for the first time"
+        ],
+        "explanation": "The law lets a minister free up their parliamentary seat for the next candidate on their party's list while keeping their government job, and 14 ministers and deputy ministers have used it within three weeks of the government being sworn in."
+      },
+      "he": {
+        "question": "מה מאפשר \"החוק הנורווגי\" בישראל לשרים בממשלת גדי איזנקוט לעשות מאז השבעתה?",
+        "options": [
+          "להעביר את מושבם בכנסת ישירות לבן משפחה",
+          "להתפטר ממושבם בכנסת תוך שמירה על תפקידם השרי, כך שהבא בתור ברשימת מפלגתם נכנס לכנסת במקומם",
+          "לכהן כשרים מבלי שהחזיקו אי פעם במושב בכנסת",
+          "להחזיק בו-זמנית גם בתפקיד שרי וגם במושב בכנסת, לראשונה"
+        ],
+        "explanation": "החוק מאפשר לשר לפנות את מושבו בכנסת עבור הבא בתור ברשימת מפלגתו תוך שמירה על תפקידו הממשלתי, וכבר 14 שרים וסגני שרים השתמשו בו תוך שלושה שבועות מאז השבעת הממשלה."
+      }
+    }
+  ]
+}
