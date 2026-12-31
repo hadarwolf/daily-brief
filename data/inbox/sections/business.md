@@ -18,105 +18,105 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
+     "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+     "published": "2026-12-31T09:59:34+00:00",
+     "summary": "Europe’s liquefied natural gas imports have reached a monthly record so far in December, boosting supply in the middle of a potentially stressed heating season."
+    },
+    {
+     "ref": "bloomberg_markets#1",
      "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
      "published": "2026-12-31T09:00:22+00:00",
      "summary": "An exit interview."
     },
     {
-     "ref": "bloomberg_markets#1",
+     "ref": "bloomberg_markets#2",
      "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
      "published": "2026-12-31T09:00:00+00:00",
      "summary": "For nearly half a century, Lou Crandall has published an enormously influential weekly newsletter called the Money Market Observer. In other words, for as long as modern money markets have existed, Crandall has been one of their most perceptive observers. Crandall, chief economist at Wrightson ICAP, is about to retire, and today's episode is a sort of exit interview with the legendary analyst, and"
     },
     {
-     "ref": "bloomberg_markets#2",
+     "ref": "bloomberg_markets#3",
      "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
      "published": "2026-12-31T08:45:51+00:00",
      "summary": "Malawi plans to buy 230,000 tons of corn from Zambia for $90 million to curb food shortages, National Food Reserve Agency Chief Executive Officer Bruce Munthali said."
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
      "published": "2026-12-31T08:40:18+00:00",
      "summary": "European natural gas prices are set to end 2026 at more than double the year-earlier level as a report that the US is weighing a fresh attack on Iran highlights the market’s continuing vulnerability to geopolitical shocks."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
      "published": "2026-12-31T08:37:14+00:00",
      "summary": "UK stocks edged higher on Thursday, with miners rallying after the US announced tariffs on refined copper imports and oil majors climbed amid a jump in crude prices. Several European markets are already closed for the New Year holiday."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
      "published": "2026-12-31T08:30:23+00:00",
      "summary": "Nissan Motor Co. is considering selling stock to raise funds as banks scrutinize their relationship with the struggling carmaker, which has to find ways to repay more than $3 billion in bonds coming due in less than a year."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
      "published": "2026-12-31T08:20:27+00:00",
      "summary": "South Korea’s foreign-exchange authorities snapped up a record amount of dollars in the third quarter to curb the won’s sharp rebound, reversing course just months after selling billions to defend their currency."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
      "published": "2026-12-31T07:59:01+00:00",
      "summary": "Europe is ending the year with the most expensive electricity since the energy crisis of 2022, as record solar and wind generation fail to break the region’s enduring reliance on gas."
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#9",
      "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
      "published": "2026-12-31T07:50:16+00:00",
      "summary": "US Treasuries fell as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns."
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#10",
      "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
      "published": "2026-12-31T07:23:51+00:00",
      "summary": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#11",
      "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
      "published": "2026-12-31T07:00:00+00:00",
      "summary": "A rally in West African stocks that delivered the regional market’s best annual performance in almost two decades is set to stall in 2027 as financial conditions tighten, according to analysts."
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#12",
      "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
      "published": "2026-12-31T06:00:00+00:00",
      "summary": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#13",
      "title": "US to Impose 15% Tariff on Refined Copper Imports",
      "published": "2026-12-31T05:40:29+00:00",
      "summary": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact sheet. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#14",
      "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
      "published": "2026-12-31T05:30:56+00:00",
      "summary": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices."
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#15",
      "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
      "published": "2026-12-31T05:06:41+00:00",
      "summary": "Wheat prices were on track for the first annual rise since 2022, as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide."
     },
     {
-     "ref": "bloomberg_markets#15",
+     "ref": "bloomberg_markets#16",
      "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
      "published": "2026-12-31T05:03:29+00:00",
      "summary": "Shares of Yes Bank Ltd. declined after Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in a $5.7 billion deal, which marks a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector."
-    },
-    {
-     "ref": "bloomberg_markets#16",
-     "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-     "published": "2026-12-31T02:52:22+00:00",
-     "summary": "Copper surged after the US announced it will impose a 15% tariff on imports of the refined metal from Jan. 1."
     },
     {
      "ref": "bloomberg_markets#17",
@@ -144,15 +144,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "Oil rises as Trump considers new strikes on Iran",
-     "published": "2026-12-31T08:45:51+00:00",
-     "summary": "US president is weighing major military strikes but has yet to make a final decision"
+     "title": "Copper surges after Trump imposes new tariff",
+     "published": "2026-12-31T09:49:40+00:00",
+     "summary": "15% levy on refined metal to take effect in January"
     },
     {
      "ref": "ft_home#1",
-     "title": "Copper surges after Trump imposes new tariff",
-     "published": "2026-12-31T06:15:06+00:00",
-     "summary": "15% levy on refined metal to take effect in January"
+     "title": "Oil rises as Trump considers new strikes on Iran",
+     "published": "2026-12-31T08:45:51+00:00",
+     "summary": "US president is weighing major military strikes but has yet to make a final decision"
     },
     {
      "ref": "ft_home#2",
@@ -210,152 +210,152 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "טקסס רוצה לצאת מהשקעה של כ–215 מיליון דולר באג\"ח ישראליות — ועוצרת רכישות חדשות",
+     "published": "2026-12-31T09:53:20+00:00",
+     "summary": "החשב הכללי הרפובליקאי של המדינה, שמשקיעה באג\"ח ישראליות מאז 1994, האשים את קודמו בהעדפת שיקולים פוליטיים על פני כלכליים ■ \"למה לממן ממשלה זרה לפני בתי הספר, הקהילות והמעסיקים שלנו?\""
+    },
+    {
+     "ref": "themarker#1",
+     "title": "18 אלף דירות בחולון: הופקדה להתנגדויות \"התוכנית המורכבת ביותר במערכת התכנון\"",
+     "published": "2026-12-31T09:51:23+00:00",
+     "summary": "הוועדה המחוזית לתכנון ולבנייה הפקידה את תוכנית ח-500 המעודכנת בדרום מזרח חולון, שמלבד דיור תכלול גם 1.35 מיליון מ\"ר של מסחר ותעסוקה ופארק עירוני של 1,100 דונם ■ מימוש התוכנית מורכב בגלל ריבוי בעלים בקרקע, מה שמקשה על התאגדותם לצורך קידום ההליכים"
+    },
+    {
+     "ref": "themarker#2",
      "title": "ירידות באירופה, החוזים על מדדי וול סטריט יורדים ב-0.5% והנפט קופץ בכמעט 6%",
      "published": "2026-12-31T09:37:00+00:00",
      "summary": "הנפט מתייקר על רקע הדריכות לקראת תקיפה אמריקאית אפשרית באיראן ■ הבורסה בהונג קונג השלימה ירידה שנתית של יותר מ-11%; בורסות סין היבשתית איבדו יותר מ-13% ב-2026 ■ בטוקיו ובסיאול לא התקיים מסחר לרגל ערב השנה האזרחית החדשה ■ טראמפ הטיל מכס של 15% על יבוא נחושת לארה\"ב"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#3",
      "title": "אחרי 10,000 יירוטים: משרד הביטחון דיווח על קפיצת מדרגה ביכולות כיפת ברזל",
      "published": "2026-12-31T09:13:19+00:00",
      "summary": "ההודעה הגיעה אחרי השלמה של ניסוי שערכו חברת רפאל ומנהלת חומה במפא\"ת שבמשרד הביטחון ■ שולבו בו לקחים שהוטמעו במהלך הלחימה של שלוש השנים האחרונות ונבחנו טכנולוגיות חדשות להגברת האפקטיביות המבצעית"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#4",
      "title": "ב-265 מיליון דולר בשנה: או.פי.סי תמכור חשמל מפרויקט הדגל שלה בארה\"ב לענקית טכנולוגיה",
      "published": "2026-12-31T08:54:50+00:00",
      "summary": "במסגרת ההסכם, או.פי.סי תמכור את החשמל ל-11 שנה מתחנת הכוח Shay בהספק של 2.1 ג'יגה־ואט לחברת Hyperscaler בינלאומית ששמה לא צוין ■ ההסכם יהיה מרכיב מרכזי במימון הקמתה ■ ההפעלה המסחרית צפויה ב-2032"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#5",
      "title": "יוצר ענק עם אופי של רואה חשבון: קלינט איסטווד ייצג דרך אחרת לעשות עסקים",
      "published": "2026-12-31T08:08:49+00:00",
      "summary": "במקום שבו חניה צמודה היא סמל סטטוס, מלבן האספלט של קלינט איסטווד באולפני וורנר ברדרס זוכה ליחס כמעט כמו לאדמה קדושה ■ הסרטים שהפיק, תמיד בעלות נמוכה יותר מהתכנון המקורי ולפני המועד הסופי, מלמדים על עידן בהוליווד שחלף וכנראה כבר לא ישוב"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#6",
      "title": "מכה חשבונאית של 320 מיליון דולר: איי.סי.אל מוכרת את מכרה בולבי בבריטניה",
      "published": "2026-12-31T07:53:51+00:00",
      "summary": "איי.סי.אל תקבל תמורת המכירה עד 50 מיליון דולר, אבל תרשום ירידת ערך חדה ברבעון הרביעי ■ המכרה יימכר לקרן הקשורה ל-Flacks Group"
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#7",
      "title": "משקיעות מהר יותר ופחות עוזרות ליזמים: כך השתנתה תעשיית ההון סיכון בעשור האחרון",
      "published": "2026-12-31T07:51:17+00:00",
      "summary": "מחקר חדש חושף שינויים משמעותיים באופן שבו קרנות הון סיכון מקבלות החלטות ■ המשקיעים סוגרים עסקות מהר יותר, מסתפקים באחזקות קטנות יותר ומקדישים פחות זמן לחברות שבהן השקיעו ■ כ-87% מהמשקיעים סבורים שחברות הבינה המלאכותית מתומחרות ביתר, אך רובם משקיעים בהן"
     },
     {
-     "ref": "themarker#6",
-     "title": "טראמפ שוקל לתקוף באיראן, והמסחר נפתח בירידות; הדולר מתחזק ל-3.35 שקלים",
+     "ref": "themarker#8",
+     "title": "הירידות במסחר מתמתנות; טאואר מאבדת 3%; הדולר מתחזק ב-1% ל-3.35 שקלים",
      "published": "2026-12-31T07:20:03+00:00"
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#9",
      "title": "ב-600 מיליון יורו: אנלייט רוכשת פרויקט רוח גדול ברומניה",
      "published": "2026-12-31T07:13:30+00:00",
      "summary": "פרויקט הרוח שחברת אנלייט רוכשת נמצא לקראת הקמה וצפוי להיות מושלם ב-2029 ■ רוב הכנסות החשמל של הפרויקט מובטחות במסגרת חוזה מול המדינה וה-EBITDA הצפוי הוא 72–76 מיליון יורו בשנה"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#10",
      "title": "סוגרים את 2026 בלי ראלי סנטה קלאוס - ועם קריאות לחרם פוליטי על עסקים",
      "published": "2026-12-31T06:42:19+00:00",
      "summary": "רשות ני\"ע עושה סדר בהמלצות ההשקעה ברשת, מנהלי קרנות הנאמנות מקפיצים את דמי הניהול, סוכני ה–AI מטלטלים את שוק ביטוח הסייבר העולמי - ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#11",
      "title": "נערכים לתקציב: גם חסידות ויז'ניץ תקבל סגן שר — השמיני בממשלה",
      "published": "2026-12-31T06:24:04+00:00",
      "summary": "ח\"כ יעקב טסלר מיהדות התורה, בעצמו ח\"כ נורווגי, ימונה לסגן השרה להתיישבות ולמשימות לאומיות, ויקבל לידיו תקציב לפרויקטים חרדיים"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#12",
      "title": "ביזור המערכת או הקטנת כיתות? המאבק על הרפורמה בחינוך מגיע לרתיחה",
      "published": "2026-12-31T04:11:24+00:00",
      "summary": "שרת החינוך, עדי אלטשולר, עוד לא התיישבה בכיסאה וכבר מחכה לה מחלוקת ענק עם משרד האוצר על טיב הרפורמה בחינוך ■ אלטשולר כנראה נוטה לאמץ את המלצות ועדת שפירא — שלפיהן ניתן להקטין את הכיתות בלי להוסיף מורים — אך במשרד האוצר טוענים שהחישובים שעל בסיסן ניתנו שגויים"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#13",
      "title": "שומרים על השבת, ושומרים על האוטו",
      "published": "2026-12-31T04:10:46+00:00",
      "summary": "הפקקים רק מתארכים, מספר הנפגעים בתאונות מזנק והמשק ניזוק במיליארדים מגודש התנועה, אבל המדינה ממשיכה להתעקש לא לספק תחבורה ציבורית בסופי שבוע. \"אם הייתה תחבורה ציבורית בשבת, היינו מוותרים על הרכב — אבל כרגע זה לא אפשרי\""
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#14",
      "title": "המע\"מ יישאר 18%, אבל מה יקרה לחשבונות שלכם ממחר?",
      "published": "2026-12-31T04:09:34+00:00",
      "summary": "ב-1 בינואר צפויות להיכנס לתוקף התייקרויות במים, בחשמל ובארנונה, והטבות המס יישחקו ■ בפברואר יספגו הצרכנים מכה נוספת כשתפוג ההנחה על מס רכישה של כלי רכב חשמליים ■ בכמה יעלו החשבונות שלכם בכל חודש? המחשבון של TheMarker"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#15",
      "title": "הביקוש קפץ ב-13% וההיצע התכווץ ב-3%: המספרים מאחורי נסיקת מחירי השכירות ב-2026",
      "published": "2026-12-31T04:08:45+00:00",
      "summary": "יותר אנשים מחפשים דירות להשכרה, אך היצע הדירות בשוק ממשיך להצטמצם, והמחירים עולים — זו התמונה שעולה מנתוני יד2 על שוק השכירות ב–2026 ■ דירת 4 חדרים ממוצעת בתל אביב עולה 11 אלף שקל, רעננה היא הבאה ברשימה — ואיפה העיר שלכם?"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#16",
      "title": "מתקפות אוטונומיות וחוות שרתים: סוכני ה–AI מטלטלים את שוק ביטוח הסייבר העולמי",
      "published": "2026-12-31T04:05:53+00:00",
      "summary": "לפי דו\"ח חדש של חברת הדירוג S&P, סך הפרמיות העולמיות בביטוח סייבר הגיע ב–2026 לכ–15.6 מיליארד דולר ■ ואולם ירידת שולי הרווח והעמימות המשפטית סביב נזקי AI מאלצות את חברות הביטוח להקשיח תנאים"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#17",
      "title": "תקציב החינוך לא תפח כפי שנהוג לחשוב — ועד לאחרונה ההישגים תאמו את ההשקעה",
      "published": "2026-12-31T04:03:14+00:00",
      "summary": "דו\"ח של מרכז טאוב יוצא נגד \"זעקות השבר\" על קריסת מערכת החינוך, ומזהיר שביזור משרד החינוך והעברת סמכויות להעסקת מורים לרשויות המקומיות ולמנהלים מסוכנת ■ פרק נוסף בדו\"ח מתייחס לכך שישראל איבדה את מקומה כאחת המדינות המשכילות בעולם"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#18",
      "title": "בניינים גבוהים וצפופים בעיר או בתים צמודי קרקע ביישוב קטן - מה תעדיפו?",
      "published": "2026-12-31T04:02:20+00:00",
      "summary": "אף שהבנייה מצטופפת עם השנים, יותר אנשים כיום חשים בדידות ודיכאון. איך מקימים שכונה שמפחיתה את שני אלה, במה ישראל שונה משאר העולם, ואיך העולם הדיגיטלי משנה את התפיסה?"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#19",
      "title": "רפורמה בביצים? קודם תגדלו כאלה. מי שמפחד, לא מעביר תקציב",
      "published": "2026-12-31T04:01:15+00:00",
      "summary": "יועצי איזנקוט תמכו בתקציב בזק ל-2027 בלבד כדי לצנן את מחאת מתנגדי הממשלה, אך נסוגו כשהבינו שהם משדרים פאניקה ■ טיוטת חוק ההסדרים תהיה מנופחת, אבל ייגזר עליה דילול אם ירצו לאשר תקציב עד פסח ■ למה? התשובה נמצאת במינוי 12 (!) סגנים ליו\"ר הכנסת"
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#20",
      "title": "הבינה המלאכותית קוראת שפתיים ומאזינה להקלדה. האם מה שנשאר מהפרטיות שלנו בסכנה?",
      "published": "2026-12-31T04:01:03+00:00",
      "summary": "מודל חדש של OpenAI ניסה לנחש קוד סודי לפי תנועות האגודל בעת הקלדתו, ובמכון ויצמן הצליחו לשחזר מוזיקה מצילום של חפצים בחדר שבה נשמעה ■ עד כמה אנחנו צריכים להיות מוטרדים לפרטיותנו, ואיך אפשר להתגונן?"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#21",
      "title": "\"ראיתי בעבודה בגן שליחות, אבל אחרי 12 שנה הרגשתי מיצוי. רציתי אתגרים חדשים ושכר מתגמל יותר\"",
      "published": "2026-12-31T04:00:34+00:00",
      "summary": "אביבה באינסאי עבדה בגן ילדים לאחר שחרורה מהצבא, תחילה כסייעת ולאחר מכן כמובילת כיתה ■ לאחר שסיימה תואר ראשון החליטה שהגיע הזמן להמשיך הלאה ■ כיום היא בודקת תוכנה ■ \"זאת סביבת עבודה אחרת לגמרי. אני לא רגילה לשבת יום שלם על כיסא\""
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#22",
      "title": "הכלי ההרסני מסין והחברות שקורסות מעומס: מאחורי צונאמי פריצות הסייבר בישראל",
      "published": "2026-12-31T04:00:29+00:00",
      "summary": "כלי מבוסס AI שפיתח מהנדס סייבר סיני כדי לסייע לארגונים לזהות חולשות נהפך לאחד הגורמים העיקריים לגל מתקפות הסייבר שפוגע בחברות וארגונים בעולם — וגם בישראל ■ הכלי מאפשר גם להאקרים לא מנוסים לבצע מתקפות רחבות, והתחזית היא שהמצב רק יחמיר בשנה הקרובה"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#23",
      "title": "כשגרוק נתפס מעתיק מקלוד: משחק החתול והעכבר בין ספייס־אקס לאנתרופיק",
      "published": "2026-12-30T20:13:52+00:00",
      "summary": "לפי דיווח ב\"ניו יורק טיימס\", עובדים בחברה של אילון מאסק השתמשו בחשאי במודל קלוד כדי לאמן את הצ'אטבוט המתחרה גרוק ■ אנתרופיק גילתה - והגישה של עובדי טסלה וספייס־אקס לטכנולוגיה שלה נחסמה"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#24",
      "title": "הרשות השניה: דיון חירום עם כל ערוצי הטלוויזיה ותחנות הרדיו על ההסתה בשידורים",
      "published": "2026-12-30T18:30:15+00:00",
      "summary": "המועצה דורשת מגופי השידור להציג צעדים להפסקת ההסתה ולמניעתה, ותפנה לשרת התקשורת רייטן כדי להחמיר את האכיפה ■ המועצה לא נקבה בשמו של ערוץ 14, אף שנגדו הוגשו באחרונה תלונות בגין הסתה"
-    },
-    {
-     "ref": "themarker#23",
-     "title": "רגע לפני סוף השנה: מנהלי קרנות הנאמנות מקפיצים את דמי הניהול — בעד 300%",
-     "published": "2026-12-30T18:18:33+00:00",
-     "summary": "הכסף גויס בחלק מהמקרים בהבטחה לדמי ניהול נמוכים - ועכשיו הם מזנקים: אי.בי.אי ומגדל העלו את דמי הניהול בעשרות קרנות, הפניקס (קסם) ב-17, ואלטשולר שחם הקפיצה קרן כספית ב-283%"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "חברת הרובוטים קוקו רובוטיקס שבה השקיע סם אלטמן נכנסת לישראל — ומכוונת למדרכות ת\"א",
-     "published": "2026-12-30T17:00:25+00:00",
-     "summary": "קוקו רובוטיקס, שגייסה יותר מ-120 מיליון דולר ועובדת בחו\"ל עם וולט, אובר ודורדאש, מינתה בכיר לשעבר בנתיבי איילון להקמת פעילות בישראל, במטרה לבצע בתל אביב משלוחים באמצעות רובוטים על גלגלים ■ ב-2022 הורתה עיריית תל אביב להפסיק ניסוי דומה של יאנגו, בעקבות תלונות על חסימת מדרכות"
     }
    ]
   },
@@ -365,15 +365,15 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "wsj_markets#0",
-     "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
-     "published": "2026-12-31T09:44:00+00:00",
-     "summary": "U.S. stocks looked set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices."
+     "title": "Euro’s Scope to Recover Against Dollar Could Prove Limited",
+     "published": "2026-12-31T10:10:00+00:00",
+     "summary": "The euro was flat against the dollar after earlier hitting a 22-month low against the dollar. XS.com said the euro could struggle to recover against the dollar in 2027 because of the different reasons behind persistent inflationary pressures in the U.S. and the eurozone."
     },
     {
      "ref": "wsj_markets#1",
-     "title": "AI a Key Factor in Dollar Outlook For 2027",
-     "published": "2026-12-31T09:21:00+00:00",
-     "summary": "The dollar rose to a 22-month high. The sustainability of the AI investment boom will be a key factor in determining how long the currency can remain overvalued in 2027, MUFG said."
+     "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+     "published": "2026-12-31T09:44:00+00:00",
+     "summary": "U.S. stocks looked set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices."
     },
     {
      "ref": "wsj_markets#2",
@@ -519,9 +519,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4205.9902,
+   "last": 4208.6499,
    "prev_close": 4231.0698,
-   "change_pct": -0.59,
+   "change_pct": -0.53,
    "as_of": "2026-12-31"
   },
   "SP500": {
@@ -533,23 +533,23 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.352,
+   "last": 3.3526,
    "prev_close": 3.3056,
-   "change_pct": 1.4,
+   "change_pct": 1.42,
    "as_of": "2026-12-31"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 88.89,
+   "last": 88.9,
    "prev_close": 87.03,
-   "change_pct": 2.14,
+   "change_pct": 2.15,
    "as_of": "2026-12-31"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 50798.8594,
+   "last": 50783.2188,
    "prev_close": 49938.2031,
-   "change_pct": 1.72,
+   "change_pct": 1.69,
    "as_of": "2026-12-31"
   }
  },

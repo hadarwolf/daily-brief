@@ -76,79 +76,67 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
      "published": "2026-12-31T06:05:35+00:00",
-     "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 184 # Comments: 56"
+     "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 213 # Comments: 71"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Computer, Please",
      "published": "2026-12-31T01:19:32+00:00",
-     "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 203 # Comments: 61"
+     "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 214 # Comments: 66"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "Cryptographic Algorithm Transitions",
      "published": "2026-12-30T22:47:32+00:00",
-     "summary": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 587 # Comments: 358"
+     "summary": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 597 # Comments: 365"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-     "published": "2026-12-30T22:10:02+00:00",
-     "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 209 # Comments: 77"
+     "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+     "published": "2026-12-30T22:09:49+00:00",
+     "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 173 # Comments: 52"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-     "published": "2026-12-30T22:09:49+00:00",
-     "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 169 # Comments: 52"
+     "title": "RSS is the modern web at a more sensible pace",
+     "published": "2026-12-30T20:12:23+00:00",
+     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 420 # Comments: 168"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "RSS is the modern web at a more sensible pace",
-     "published": "2026-12-30T20:12:23+00:00",
-     "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 416 # Comments: 167"
+     "title": "Down the USB-C rabbit hole",
+     "published": "2026-12-30T17:21:28+00:00",
+     "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 438 # Comments: 249"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "Terminal Graphics Kit",
-     "published": "2026-12-30T19:51:05+00:00",
-     "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 189 # Comments: 103"
+     "title": "Ladybird is now available for Windows",
+     "published": "2026-12-30T16:50:14+00:00",
+     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1154 # Comments: 537"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "Down the USB-C rabbit hole",
-     "published": "2026-12-30T17:21:28+00:00",
-     "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 431 # Comments: 246"
+     "title": "Vegetables are now half as nutritious than 60 years ago?",
+     "published": "2026-12-30T16:38:42+00:00",
+     "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 385 # Comments: 180"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Ladybird is now available for Windows",
-     "published": "2026-12-30T16:50:14+00:00",
-     "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1145 # Comments: 528"
+     "title": "How LLMs work, an intuitive and visual guide",
+     "published": "2026-12-30T16:38:29+00:00",
+     "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1026 # Comments: 221"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Vegetables are now half as nutritious than 60 years ago?",
-     "published": "2026-12-30T16:38:42+00:00",
-     "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 376 # Comments: 178"
+     "title": "Shrooms.md – recreational drugs for your agent",
+     "published": "2026-12-30T16:34:35+00:00",
+     "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 578 # Comments: 168"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "How LLMs work, an intuitive and visual guide",
-     "published": "2026-12-30T16:38:29+00:00",
-     "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 1019 # Comments: 220"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "Shrooms.md – recreational drugs for your agent",
-     "published": "2026-12-30T16:34:35+00:00",
-     "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 568 # Comments: 166"
-    },
-    {
-     "ref": "hn_frontpage#12",
      "title": "Why I love Julia",
      "published": "2026-12-30T09:22:20+00:00",
-     "summary": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 170 # Comments: 76"
+     "summary": "Article URL: https://blog.ofdisorder.de/blogs/006.html Comments URL: https://news.ycombinator.com/item?id=51116563 Points: 173 # Comments: 77"
     }
    ]
   },
@@ -251,18 +239,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "Four predictions for cybersecurity in 2027",
      "published": "2026-12-29T10:00:00+00:00",
      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…"
-    },
-    {
-     "ref": "mit_tech_review#5",
-     "title": "This invisible light could make indoor air safer",
-     "published": "2026-12-28T10:00:00+00:00",
-     "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…"
-    },
-    {
-     "ref": "mit_tech_review#6",
-     "title": "What’s next in space for 2027",
-     "published": "2026-12-28T10:00:00+00:00",
-     "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…"
     }
    ]
   },
