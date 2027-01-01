@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "prepared_at": "2026-12-31T10:25:26+00:00",
+ "date": "2027-01-01",
+ "prepared_at": "2027-01-01T03:33:55+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -12,61 +12,53 @@
  ],
  "skipped_sections": [],
  "order": [
-  "sports",
   "geopolitics",
   "israeli_politics",
   "business",
   "tech",
+  "sports",
   "ideas",
   "learn"
  ],
  "match_day": {
-  "is_match_day": true,
-  "events": [
-   {
-    "sport": "nba",
-    "competition": "NBA",
-    "home": "Sacramento Kings",
-    "away": "Brooklyn Nets",
-    "kickoff_utc": "2026-12-31T23:00:00.000Z"
-   }
-  ]
+  "is_match_day": false,
+  "events": []
  },
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4208.6499,
+   "last": 4197.21,
    "prev_close": 4231.0698,
-   "change_pct": -0.53,
+   "change_pct": -0.8,
    "as_of": "2026-12-31"
   },
   "SP500": {
    "symbol": "^GSPC",
-   "last": 7331.4399,
-   "prev_close": 7393.3999,
-   "change_pct": -0.84,
-   "as_of": "2026-12-30"
+   "last": 7265.6099,
+   "prev_close": 7331.4399,
+   "change_pct": -0.9,
+   "as_of": "2026-12-31"
   },
   "USDILS": {
    "symbol": "ILS=X",
-   "last": 3.3526,
-   "prev_close": 3.3056,
-   "change_pct": 1.42,
-   "as_of": "2026-12-31"
+   "last": 3.3722,
+   "prev_close": 3.3261,
+   "change_pct": 1.39,
+   "as_of": "2027-01-01"
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 88.9,
+   "last": 90.26,
    "prev_close": 87.03,
-   "change_pct": 2.15,
+   "change_pct": 3.71,
    "as_of": "2026-12-31"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 50783.2188,
+   "last": 49212.4805,
    "prev_close": 49938.2031,
-   "change_pct": 1.69,
-   "as_of": "2026-12-31"
+   "change_pct": -1.45,
+   "as_of": "2027-01-01"
   }
  },
  "essays_fetched": 1

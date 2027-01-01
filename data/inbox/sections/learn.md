@@ -24,142 +24,265 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2006,
-   "text": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.",
+   "year": 2019,
+   "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
    "context": [
-    "The Ethiopian invasion of Somalia, also known as the Ethiopian occupation of Somalia was an armed conflict lasting from mid-2006 to early 2009. It began when Ethiopian military forces, supported by the United States, invaded Somalia to depose the Islamic Courts Union (ICU) and install the Transitional Federal Government (TFG). The conflict evolved into a military occupation and a rapidly escalating anti-Ethiopian insurgency. By 2008, insurgents had recaptured the majority of territory lost by the ICU during the invasion. The conflict caused the second largest population displacement since 1991."
+    "The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle program, the International Space Station (ISS), and the ongoing multinational Artemis program."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 1999,
-   "text": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
+   "year": 2017,
+   "text": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
    "context": [
-    "Vladimir Vladimirovich Putin is a Russian politician and former intelligence officer who has served as President of Russia since 2012, having previously served from 1999 to 2008. Putin also served as Prime Minister of Russia from 1999 to 2000 and again from 2008 to 2012. He has been described as the de facto leader of Russia since 1999."
+    "On 1 January 2017, around 01:18 local time, a terrorist mass shooting, known as the Reina massacre in Turkey, took place in which Uzbekistan-born Abdulkadir Masharipov killed 39 people and wounded 79 others at the Reina nightclub in the Ortaköy neighborhood of Istanbul, Turkey, where hundreds had been celebrating New Year's Day. Masharipov was arrested in Istanbul on 17 January 2017. Islamic State claimed credit for his actions. The first hearing in the trial of Masharipov and 51 accused accomplices was held on 11 December 2017, and the next hearing was held on 26 March 2018."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 1998,
-   "text": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+   "year": 2011,
+   "text": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
    "context": [
-    "The European Exchange Rate Mechanism (ERM II) is a system introduced by the European Economic Community on 1 January 1999 alongside the introduction of a single currency, the euro as part of the European Monetary System (EMS), to reduce exchange rate variability and achieve monetary stability in Europe."
+    "Twenty-three people were killed and another ninety-seven were injured in a bombing attack targeting Coptic Christians in Alexandria, Egypt, on New Year's Day, 1 January 2011. The attack occurred as the Christian worshipers were leaving a church. The attack was the deadliest act of violence against Egypt's Coptic Christians in a decade, since the Kosheh massacre in 2000 left 20 Copts dead. The target of the bombing was the Saints Church, a Coptic church located across the street from the Masjid Sharq El-Madina mosque."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 1993,
-   "text": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
+   "year": 2010,
+   "text": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
    "context": [
-    "Brandon Teena was an American transgender man who was murdered, along with Phillip DeVine and Lisa Lambert, in Humboldt, Nebraska, by John Lotter and Tom Nissen, in what would become known as the Humboldt Murders. His life and death are the subject of the films The Brandon Teena Story and Boys Don't Cry. The murders, along with that of Matthew Shepard nearly five years later, led to increased lobbying for hate crime laws in the United States."
+    "The 2010 Lakki Marwat suicide bombing occurred on 1 January 2010, in the village of Shah Hassan Khel, Lakki Marwat District, in the Khyber-Pakhtunkhwa province of Pakistan. At least 105 people died and over 100 were injured, many of them critically, when the suicide bomber blew up his sport utility vehicle filled with explosives in the middle of a crowd that had gathered to watch a volleyball game."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 1986,
-   "text": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
+   "year": 2005,
+   "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
    "context": [
-    "On New Year's Eve, December 31, 1986, three disgruntled employees of the Dupont Plaza Hotel in San Juan, Puerto Rico, intentionally set a fire. The employees were involved in a labor dispute with the owners. The fire killed between 96 and 98 people and injured 140 others. It is the most catastrophic hotel fire in Puerto Rican history and the second deadliest hotel fire in U.S. history, after the Winecoff Hotel fire in Atlanta in 1946. This fire and other incidents of its kind gave rise to amendments to security policies to be implemented at hotels around the world."
+    "Jeanna Giese-Frassetto is an American rabies survivor. In 2004, when she was aged 15, she was bitten by a bat. A month later in October, she developed flu-symptoms and her physical state quickly deteriorated. After she was diagnosed with rabies, doctors at Children's Wisconsin used an experimental treatment called the Milwaukee protocol to put her in an induced coma to allow for her body to produce the antibodies needed to fend off the virus. She awoke from her coma a week later and became the first known survivor of rabies who did not take the rabies vaccine."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1983,
-   "text": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
+   "year": 1998,
+   "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
    "context": [
-    "\n\nThe Wells and Wellington affair was a dispute about the publication of three papers in the Australian Journal of Herpetology in 1983 and 1985. The periodical was established in 1981 as a peer-reviewed scientific journal focusing on the study of amphibians and reptiles (herpetology). Its first two issues were published under the editorship of Richard W. Wells, a first-year biology student at Australia's University of New England. Wells then ceased communicating with the journal's editorial board for two years before suddenly publishing three papers without peer review in the journal in 1983 and 1985. Coauthored by himself and high school teacher Cliff Ross Wellington, the papers reorganized the taxonomy of all of Australia's and New Zealand's amphibians and reptiles and proposed over 700 changes to the binomial nomenclature of the region's herpetofauna."
+    "Juan Martín Maldacena is an Argentine theoretical physicist and the Carl P. Feinberg Professor in the School of Natural Sciences at the Institute for Advanced Study, Princeton. He has made significant contributions to the foundations of string theory and quantum gravity. His most famous discovery is the AdS/CFT correspondence, a realization of the holographic principle in string theory. He has been described by Leonard Susskind as \"certainly the greatest theoretical physicist of his generation\"."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1981,
-   "text": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
+   "year": 1995,
+   "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
    "context": [
-    "Hilla Limann was a Ghanaian diplomat and politician who served as the eighth president of Ghana from 1979 to 1981. He previously served as a diplomat in Lomé and in Geneva."
+    "The World Trade Organization (WTO) is an intergovernmental organization that regulates and facilitates international trade. Established on 1 January 1995, pursuant to the 1994 Marrakesh Agreement, it succeeded the General Agreement on Tariffs and Trade (GATT), which was created in 1948. As the world's largest international economic organization, the WTO has 166 members, representing over 98% of global trade and global GDP. It is headquartered in Geneva, Switzerland."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1972,
-   "text": "Puerto Rican baseball player Roberto Clemente (pictured) died in a plane crash en route to deliver aid to victims of that year's Nicaragua earthquake.",
+   "year": 1994,
+   "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
    "context": [
-    "Roberto Enrique Clemente Walker was a Puerto Rican professional baseball player who played 18 seasons in Major League Baseball (MLB) for the Pittsburgh Pirates, primarily as a right fielder. On December 31, 1972, Clemente was killed when his Douglas DC-7 airplane, which he had chartered for a flight to deliver emergency relief goods for the survivors of a massive earthquake in Nicaragua, crashed and plunged into the water off the coast of Isla Verde, Puerto Rico. He was 38 years old. After his death, the National Baseball Hall of Fame changed its rules so that a player who had been dead for at least six months would be eligible for entry. In 1973, Clemente was posthumously inducted, becoming the first Latino and Caribbean player and second of Hispanic descent to be honored in the Hall of Fame. He is widely referred to as \"the Great One.\""
+    "Far-left politics are politics further to the left on the political spectrum than the standard political left. The far-left encompasses a wide range of heterogeneous ideologies: broadly anarchism and socialism, including revolutionary socialism, Marxism, communism, and related ideologies. The far-left frequently advocates for anti-capitalism, anti-globalisation, anti-imperialism, environmentalism, and anti-fascism, with most of the far-left aspiring to a classless and/or stateless society."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1965,
-   "text": "Central African military officers led by Jean-Bédel Bokassa began a coup d'état against the government of President David Dacko.",
+   "year": 1978,
+   "text": "Air India Flight 855 (aircraft pictured) crashed into the Arabian Sea seconds after take-off, killing all 213 people.",
    "context": [
-    "Jean-Bédel Bokassa was a Central African politician and military officer who served as the second president of the Central African Republic (CAR) and Emperor of the Central African Empire (CAE) as Bokassa I, ruling these two states from 1966 to 1979."
+    "Air India Flight 855 was a scheduled passenger flight from Bombay, India, to Dubai, United Arab Emirates. On 1 January 1978, the Boeing 747 operating the flight crashed into the Arabian Sea about 1.9 mi off the coast of Bandra, less than two minutes after take-off, killing all 213 passengers and crew on board. An investigation into the crash determined the most likely probable cause was the captain becoming spatially disoriented and losing control of the aircraft after the failure of one of the flight instruments. It was Air India's deadliest air disaster until it was surpassed nearly 7 and a half years later by the bombing of Flight 182 and was the deadliest airliner accident in Indian history until it was surpassed nearly 19 years later by the 1996 Charkhi Dadri mid-air collision."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1960,
-   "text": "The farthing (example pictured), a British coin first minted in England in the 13th century, ceased to be legal tender.",
+   "year": 1965,
+   "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
    "context": [
-    "\nThe farthing was a British coin worth a quarter of an old penny. This is the equivalent of around 1⁄10 of a new penny. It ceased to be struck after 1956 and was demonetised after 31 December 1960."
+    "The People's Democratic Party of Afghanistan (PDPA), known as the Homeland Party after June 1990, was a Marxist–Leninist political party in Afghanistan established on 1 January 1965. Four members of the party won seats in the 1965 Afghan parliamentary election, reduced to two seats in 1969, albeit both before the party was fully legal. For most of its existence, the party was split between the hardline Khalq and moderate Parcham factions, each of which claimed to represent the \"true\" PDPA."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1950,
-   "text": "Korean War: North Korean troops attacked United Nations forces in the first of two battles at Wonju.",
+   "year": 1960,
+   "text": "Three men were killed and two wounded in a mass shooting at a public house in Sheffield, England.",
    "context": [
-    "The Korean War was an armed conflict fought on the Korean Peninsula between North Korea and South Korea and their allies. North Korea was supported by China and the Soviet Union, while South Korea was supported by the United Nations led by the United States under the auspices of the United Nations Command (UNC)."
+    "On New Year's Day 1960, three men were shot and killed and two wounded in a mass shooting at the East House public house in Sheffield, England. The killer was Mohamed Ismail, a Somali from the colony of British Somaliland. Ismail had earlier expressed a desire to end his life but thought that suicide was not an option due to his religious beliefs. He committed the shooting in the hope that he would be arrested and sentenced to death by a British court."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1909,
-   "text": "The Manhattan Bridge, connecting Lower Manhattan to Downtown Brooklyn and considered to be the forerunner of modern suspension bridges, opened to traffic.",
+   "year": 1957,
+   "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
    "context": [
-    "The Manhattan Bridge is a suspension bridge that crosses the East River in New York City, connecting Lower Manhattan at Canal Street with Downtown Brooklyn at the Flatbush Avenue Extension. Designed by Leon Moisseiff, the bridge has a total length of 6,855 ft (2,089 m). The bridge is one of four vehicular bridges directly connecting Manhattan Island and Long Island; the nearby Brooklyn Bridge is just slightly farther west, while the Queensboro and Williamsburg bridges are to the north."
+    "In Thailand, lèse-majesté is a criminal offence under Section 112 of the Thai Criminal Code, which prohibits any act that defames, insults, or threatens the King, the Queen, the heir-apparent, or the Regent. The provision reflects the long-standing doctrine of the monarch's inviolability within Thai political culture. Modern lèse-majesté legislation has existed since 1908, first appearing in the Rattanakosin era's Criminal Code influenced by continental European legal systems. Thailand remains the only constitutional monarchy in the world that has strengthened, rather than liberalized, its lèse-majesté laws following World War II."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1907,
-   "text": "New York City held its first annual ball drop event in Times Square as part of New Year's Eve celebrations.",
+   "year": 1948,
+   "text": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
    "context": [
-    "The Times Square Ball is a time ball located in New York City's Times Square. Located on the roof of One Times Square, the ball is a prominent part of a New Year's Eve celebration in Times Square commonly referred to as the ball drop, where the ball descends down a specially designed flagpole, beginning at 11:59:00 p.m. ET, and resting at 12:00:00 a.m. to signal the start of the new year."
+    "British Railways, which traded as British Rail after 1965, was the state-owned company responsible for rail transport in Great Britain from its inception in 1948 to its privatisation in the 1990s; the organisation was dissolved in 1997. From its creation until 1952, it was the trade name of the Railway Executive, the subsidiary of the British Transport Commission (BTC) responsible for railway operations; it was then abolished in order for British Railways to fall directly under the BTC. After the Transport Act 1962, it became an independent statutory corporation when the BTC was replaced by a new organisation whose official name was the British Railways Board."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1862,
-   "text": "The Battle of Stones River in Murfreesboro, Tennessee, began with an engagement in which both sides would suffer their highest casualty rates in the American Civil War.",
+   "year": 1945,
+   "text": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
    "context": [
-    "The Battle of Stones River, also known as the Second Battle of Murfreesboro, was fought from December 31, 1862, to January 2, 1863, in Middle Tennessee, as the culmination of the Stones River Campaign in the Western Theater of the American Civil War. Of the major battles of the war, Stones River had the highest percentage of casualties on both sides. The battle ended in Union victory after the Confederate army's withdrawal on January 3, largely due to a series of tactical miscalculations by Confederate Gen. Braxton Bragg, but the victory was costly for the Union army. Nevertheless, it was an important victory for the Union because it provided a much-needed boost in morale after the Union's recent defeat at Fredericksburg and also reinforced President Abraham Lincoln's foundation for issuing the Emancipation Proclamation, which ultimately discouraged European powers from intervening on the Confederacy's behalf."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1857,
-   "text": "Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.",
+   "year": 1945,
+   "text": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
    "context": [
-    "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. Her reign of 63 years and 216 days, which was longer than those of any of her predecessors, constituted the Victorian era, a period of industrial, political, scientific, and military change within the United Kingdom marked by a great expansion of the British Empire. In 1876, the British Parliament voted to grant her the additional title of Empress of India."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#15",
-   "year": 1775,
-   "text": "American Revolutionary War: At the Battle of Quebec, British forces repulsed an attempt by the Continental Army to capture Quebec City and enlist French Canadian support.",
+   "year": 1928,
+   "text": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
+   "context": [
+    "Joseph Vissarionovich Stalin was a Soviet politician and revolutionary who led the Soviet Union from the late 1920s until his death in 1953, holding the title of General Secretary of the Communist Party of the Soviet Union from 1922 to 1934, de facto to his death, and serving as the country's premier from 1941 to 1953. Initially part of a collective leadership within a one-party system, he ultimately consolidated personal power to become the country's de facto dictator by the 1930s. Ideologically committed to the Leninist interpretation of Marxism, Stalin helped to formalise these ideas as Marxism–Leninism, while his own policies became known as Stalinism."
+   ]
+  },
+  {
+   "ref": "wikipedia#16",
+   "year": 1926,
+   "text": "Ireland's first broadcaster, 2RN, began broadcasting.",
+   "context": [
+    "\n\n2RN was the first radio broadcasting station in the Irish Free State. It began broadcasting on 1 January 1926 and continued until 1933, when it was succeeded by Radio Athlone. The station was run by the Irish Post Office, under the Department of Posts and Telegraphs and first transmitted from 1 January 1926 from Little Denmark Street until 1928 when they moved to the GPO. Early broadcasters included Seamus Hughes and Sidney Gifford Czira."
+   ]
+  },
+  {
+   "ref": "wikipedia#17",
+   "year": 1915,
+   "text": "Russia withdraws from its occupation of northwestern Iran, enabling a subsequent Ottoman invasion and massacres of Assyrians and Armenians.",
+   "context": [
+    "The Sayfo, also known as the Seyfo or the Assyrian genocide, was the mass killing and deportation of Assyrians/Syriac Christians in southeastern Anatolia and Persia's Azerbaijan province by Ottoman forces and some Kurdish tribes during World War I."
+   ]
+  },
+  {
+   "ref": "wikipedia#18",
+   "year": 1914,
+   "text": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
+   "context": [
+    "The St. Petersburg–Tampa Airboat Line was the first scheduled airline in the United States using a fixed wing aircraft. The airline provided service between St. Petersburg, Florida and neighboring Tampa across Tampa Bay, a distance of about 23 miles (37 km). It was in service from January to May 1914."
+   ]
+  },
+  {
+   "ref": "wikipedia#19",
+   "year": 1892,
+   "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+   "context": [
+    "Ellis Island is an island in New York Harbor, within the U.S. states of New Jersey and New York. Owned by the U.S. government, Ellis Island was the busiest immigrant inspection and processing station in the United States. From 1892 to 1954, about 12 million immigrants arriving at the Port of New York and New Jersey were processed there; according to one estimate, two-fifths of Americans may be descended from these immigrants. It has been part of the Statue of Liberty National Monument since 1965 and is accessible to the public only by ferry. The north side of the island is the Ellis Island National Museum of Immigration, while the south side of the island, including the Ellis Island Immigrant Hospital, is open to the public through guided tours."
+   ]
+  },
+  {
+   "ref": "wikipedia#20",
+   "year": 1818,
+   "text": "Frankenstein; or, The Modern Prometheus, a novel by the British author Mary Shelley (pictured), was first published anonymously in London.",
+   "context": [
+    "Frankenstein; or, The Modern Prometheus is an 1818 Gothic novel written by English author Mary Shelley. It tells the story of Victor Frankenstein, a young scientist who creates a sapient creature from different body parts in an unorthodox scientific experiment. Shelley started writing the story when she was 18 and staying in Bath, and the first edition was published anonymously in London on 1 January 1818, when she was 20. Her name first appeared in a French translation published in Paris in 1821."
+   ]
+  },
+  {
+   "ref": "wikipedia#21",
+   "year": 1810,
+   "text": "Lachlan Macquarie (pictured) became Governor of New South Wales, eventually playing a major role in the social, economic and architectural development of the colony in Australia.",
+   "context": [
+    "Major-General Lachlan Macquarie was a British Army officer and colonial administrator from Scotland. Macquarie served as the fifth Governor of New South Wales from 1810 to 1821, and had a leading role in the social, economic, and architectural development of the colony. He is considered by historians to have had a crucial influence on the transition of New South Wales from a penal colony to a free settlement and therefore to have played a major role in the shaping of Australian society in the early nineteenth century."
+   ]
+  },
+  {
+   "ref": "wikipedia#22",
+   "year": 1808,
+   "text": "As a result of the lobbying efforts by the abolitionist movement (emblem pictured), the importation of slaves into the United States was officially banned, although slavery itself remained permitted.",
+   "context": [
+    "Abolitionism, or the abolitionist movement, is the political movement to end slavery and liberate enslaved individuals around the world. It gained momentum in the western world in the late 18th and 19th centuries."
+   ]
+  },
+  {
+   "ref": "wikipedia#23",
+   "year": 1801,
+   "text": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
+   "context": [
+    "Giuseppe Piazzi was an Italian Catholic priest of the Theatine order, mathematician, and astronomer. He established an observatory at Palermo, now the Osservatorio Astronomico di Palermo – Giuseppe S. Vaiana. He is perhaps most famous for his discovery of the first asteroid, (1) Ceres."
+   ]
+  },
+  {
+   "ref": "wikipedia#24",
+   "year": 1800,
+   "text": "Quasi-War: An American convoy of four merchant vessels escorted by a schooner was attacked by a squadron of armed barges manned by Haitians.",
+   "context": [
+    "The Quasi-War, 1798 to 1800, was an undeclared war between the United States and the French First Republic. It was fought almost entirely at sea, primarily in the Caribbean and off the East Coast of the United States, with minor actions in the Indian Ocean and Mediterranean Sea."
+   ]
+  },
+  {
+   "ref": "wikipedia#25",
+   "year": 1785,
+   "text": "The Times began publication in London as The Daily Universal Register.",
+   "context": [
+    "The Times is a British daily national newspaper based in London. It began in 1785 under the title The Daily Universal Register, adopting its modern name on 1 January 1788. The Times and its sister paper, The Sunday Times, are published by Times Media, since 1981 a subsidiary of News UK, in turn wholly owned by News Corp. The Times and The Sunday Times were founded independently and have had common ownership since 1966. It is considered a newspaper of record in the UK."
+   ]
+  },
+  {
+   "ref": "wikipedia#26",
+   "year": 1776,
+   "text": "American Revolutionary War: The town of Norfolk, Virginia, was burned and destroyed by the combined actions of British and Whig forces.",
    "context": [
     "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
-   "ref": "wikipedia#16",
-   "year": 1759,
-   "text": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
+   "ref": "wikipedia#27",
+   "year": 1773,
+   "text": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
    "context": [
-    "Arthur Guinness was an Irish brewer, entrepreneur, and philanthropist. The inventor of Guinness stout, he founded the Guinness Brewery at St. James's Gate in 1759."
+    "A hymn is a type of song, and partially synonymous with devotional song, specifically written for the purpose of adoration or prayer, and typically addressed to a deity or deities, or to a prominent figure or personification. The word hymn derives from Greek ὕμνος (hymnos), which means \"a song of praise\". A writer of hymns is known as a hymnist or hymnodist. The singing or composition of hymns is called hymnody. Collections of hymns are known as hymnals or hymn books. Hymns may or may not include instrumental accompaniment. Polyhymnia is the Greek goddess of hymns."
+   ]
+  },
+  {
+   "ref": "wikipedia#28",
+   "year": 1739,
+   "text": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
+   "context": [
+    "Bouvet Island is an uninhabited subantarctic volcanic island and dependency of Norway. A protected nature reserve situated in the South Atlantic Ocean at the southern end of the Mid-Atlantic Ridge, it is the world's most remote island. Located north of 60°S latitude, Bouvet Island is not part of the southern region covered by the Antarctic Treaty System."
+   ]
+  },
+  {
+   "ref": "wikipedia#29",
+   "year": 1726,
+   "text": "J. S. Bach led the first performance of Herr Gott, dich loben wir, BWV 16, his church cantata for New Year's Day to a libretto by Georg Christian Lehms (pictured).",
+   "context": [
+    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
+   ]
+  },
+  {
+   "ref": "wikipedia#30",
+   "year": 1725,
+   "text": "J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, BWV 41, which features trumpet fanfares at the start and end.",
+   "context": [
+    "Johann Sebastian Bach was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
+   ]
+  },
+  {
+   "ref": "wikipedia#31",
+   "year": 1068,
+   "text": "Having been pardoned by Eudokia Makrembolitissa, the regent of the Byzantine Empire, for attempting to usurp the throne, Romanos IV Diogenes married her to become Byzantine emperor.",
+   "context": [
+    "Eudokia Makrembolitissa was a Byzantine empress by her successive marriages to Constantine X Doukas and Romanos IV Diogenes. She acted as ruler with her two sons in 1067, and resigned her rule by marriage to Romanos IV Diogenes. When he was deposed in 1071 she resumed the rule with her son Michael VII, but was soon forced to resign again."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Opex (OpEx) (הוצאות תפעול)",
+  "Right-sizing (התאמת כוח אדם לצרכים)",
+  "In the weeds (שקוע בפרטים הקטנים)",
   "Sunk cost fallacy (כשל העלות השקועה)",
   "Playing with house money (לשחק בכסף של הבית)",
   "Cut your losses (לחתוך את ההפסדים)",
@@ -246,10 +369,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Kick the tires (לבדוק את הצמיגים)",
   "Down round (סבב גיוס במחיר נמוך)",
   "Pari passu (שווי מעמד)",
-  "Picking up pennies in front of a steamroller (לאסוף אגורות לפני מכבש)",
-  "Fiduciary duty (חובת אמון)",
-  "Information asymmetry (אי-סימטריית מידע)",
-  "Kicking the can down the road (לדחוף את הבעיה קדימה)"
+  "Picking up pennies in front of a steamroller (לאסוף אגורות לפני מכבש)"
  ]
 }
 </input>
