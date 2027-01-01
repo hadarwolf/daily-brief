@@ -30,6 +30,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Middlesbrough",
+     "away": "Preston NE",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
      "home": "West Brom",
      "away": "Stoke",
      "status": "SCHEDULED",
@@ -62,8 +70,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Middlesbrough",
-     "away": "Preston NE",
+     "home": "Birmingham",
+     "away": "Portsmouth",
      "status": "SCHEDULED",
      "score": null
     },
@@ -96,14 +104,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2027-01-01T15:00:00Z",
      "home": "Wrexham",
      "away": "Bolton",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Birmingham",
-     "away": "Portsmouth",
      "status": "SCHEDULED",
      "score": null
     },
@@ -583,153 +583,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
+     "title": "Europe's overperformers - who will last the pace?",
+     "published": "2027-01-01T09:50:10+00:00",
+     "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?"
+    },
+    {
+     "ref": "bbc_football#1",
      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
      "published": "2027-01-01T08:50:27+00:00",
      "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19."
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "The key player who never gets Wrexham headlines",
      "published": "2027-01-01T08:25:39+00:00",
      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
      "published": "2026-12-31T20:39:11+00:00",
      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Everton to open talks with Espanyol striker Fernandez",
      "published": "2026-12-31T20:03:49+00:00",
      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Black football pioneer Stacey dies aged 82",
      "published": "2026-12-31T19:48:17+00:00",
      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "The men's footballers who could be on the move in January",
      "published": "2026-12-31T19:07:30+00:00",
      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "Football Daily",
      "published": "2026-12-31T17:26:00+00:00",
      "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Everton aiming to have new owners by summer 2027",
      "published": "2026-12-31T17:01:59+00:00",
      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
      "published": "2026-12-31T16:28:02+00:00",
      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
      "published": "2026-12-31T16:07:04+00:00",
      "summary": "Jersey Bulls sign veteran striker Brett Pitman on a short-term basis."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "New boss Ramsey excited by quality in Bristol City ranks",
      "published": "2026-12-31T15:53:48+00:00",
      "summary": "New Bristol City head coach Aaron Ramsey on City's quality, reconnecting with fans and getting stuck into his challenge."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
      "published": "2026-12-31T15:32:45+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "EFL preview: New year, new beginnings?",
      "published": "2026-12-31T15:05:56+00:00",
      "summary": "BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "Farke signs new Leeds deal until 2029",
      "published": "2026-12-31T13:59:50+00:00",
      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Mackay brought belief back to Blackburn",
      "published": "2026-12-31T13:25:23+00:00",
      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "How late Scottish manager Mackay brought belief back to Blackburn",
      "published": "2026-12-31T13:25:23+00:00",
      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "'Make or break' - Championship transfer window preview",
      "published": "2026-12-31T12:49:00+00:00",
      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
      "published": "2026-12-31T12:12:49+00:00",
      "summary": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Arsenal's Dowman signs first professional contract",
      "published": "2026-12-31T12:01:21+00:00",
      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Man Utd have clicked under Pochettino - Mainoo",
      "published": "2026-12-31T12:00:37+00:00",
      "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "What were the most-read Scottish sport stories of 2026?",
      "published": "2026-12-31T11:04:13+00:00",
      "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "Maguire penalty award at Arsenal was incorrect - panel",
      "published": "2026-12-31T10:02:13+00:00",
      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Oxford appoint Appleton as interim head coach",
      "published": "2026-12-31T09:37:39+00:00",
      "summary": "Oxford United appoint former boss Michael Appleton as their interim head coach."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
      "published": "2026-12-31T08:05:56+00:00",
      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-     "published": "2026-12-31T07:56:20+00:00",
-     "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months."
     }
    ]
   },
@@ -739,153 +739,153 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "gnews_inter_miami#0",
+     "title": "Atlanta United Trade for Yannick Bright From Inter Miami - TechnoSports Media Group",
+     "published": "2027-01-01T09:46:31+00:00",
+     "summary": "Atlanta United Trade for Yannick Bright From Inter Miami TechnoSports Media Group"
+    },
+    {
+     "ref": "gnews_inter_miami#1",
      "title": "‘He wasn't too happy!’ - Erling Haaland reveals David Beckham’s HILARIOUS reaction to receiving a Manchester City shirt as a gift - Goal.com",
      "published": "2027-01-01T09:19:37+00:00",
      "summary": "‘He wasn't too happy!’ - Erling Haaland reveals David Beckham’s HILARIOUS reaction to receiving a Manchester City shirt as a gift Goal.com"
     },
     {
-     "ref": "gnews_inter_miami#1",
+     "ref": "gnews_inter_miami#2",
      "title": "Inter Miami sign Argentine footballer Elias Báez - TodayPress.tv",
      "published": "2027-01-01T07:43:00+00:00",
      "summary": "Inter Miami sign Argentine footballer Elias Báez TodayPress.tv"
     },
     {
-     "ref": "gnews_inter_miami#2",
+     "ref": "gnews_inter_miami#3",
      "title": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award - LiveScore",
      "published": "2027-01-01T06:40:02+00:00",
      "summary": "Picture: Messi responds in his own way after Ronaldo wins 'Greatest' award LiveScore"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami CF (ORACLE) v LA Galaxy (DOMINATOR) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T04:39:51+00:00",
      "summary": "Inter Miami CF (ORACLE) v LA Galaxy (DOMINATOR) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Whitecaps FC (TEMPEST) v Inter Miami CF (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T04:39:47+00:00",
      "summary": "Whitecaps FC (TEMPEST) v Inter Miami CF (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "Inter Miami CF (ORACLE) v Atlanta United (ASSASSIN) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T04:39:46+00:00",
      "summary": "Inter Miami CF (ORACLE) v Atlanta United (ASSASSIN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "Inter Miami CF (ORACLE) v Whitecaps FC (TEMPEST) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T03:05:31+00:00",
      "summary": "Inter Miami CF (ORACLE) v Whitecaps FC (TEMPEST) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "LA Galaxy (DOMINATOR) v Inter Miami CF (ORACLE) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T03:05:30+00:00",
      "summary": "LA Galaxy (DOMINATOR) v Inter Miami CF (ORACLE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami CF (ramzes) vs Atlanta United (crinner) on 01 Jan, 05:50 in ESportsBattle MLS | Football.com Ghana Live Betting - Football.com",
      "published": "2027-01-01T01:38:45+00:00",
      "summary": "Inter Miami CF (ramzes) vs Atlanta United (crinner) on 01 Jan, 05:50 in ESportsBattle MLS | Football.com Ghana Live Betting Football.com"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "Whitecaps FC (THREAT) v Inter Miami CF (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-31T23:12:41+00:00",
      "summary": "Whitecaps FC (THREAT) v Inter Miami CF (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "Lionel Messi trains at family-founded Leones de Rosario during break from Inter Miami - AfricaSoccer.com",
      "published": "2026-12-31T22:14:21+00:00",
      "summary": "Lionel Messi trains at family-founded Leones de Rosario during break from Inter Miami AfricaSoccer.com"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Historic records broken by Cristiano Ronaldo and Lionel Messi in 2026 - Bolavip US",
      "published": "2026-12-31T21:04:51+00:00",
      "summary": "Historic records broken by Cristiano Ronaldo and Lionel Messi in 2026 Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Messi named MLS Most Valuable Player for third time - AFP.com",
      "published": "2026-12-31T19:57:37+00:00",
      "summary": "Messi named MLS Most Valuable Player for third time AFP.com"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Inter Miami pays $1.5 million for Báez - Full Access Magazine",
      "published": "2026-12-31T17:17:17+00:00",
      "summary": "Inter Miami pays $1.5 million for Báez Full Access Magazine"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Atlas Set to Snag Matías Pellegrini for Free—Inter Miami Once Paid $12 Million! Is Crespo Bringing Him Along? - Soy Futbol",
      "published": "2026-12-31T16:25:45+00:00",
      "summary": "Atlas Set to Snag Matías Pellegrini for Free—Inter Miami Once Paid $12 Million! Is Crespo Bringing Him Along? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "River Plate host Messi's Inter Miami in busy January schedule - jadwallive.com",
      "published": "2026-12-31T16:22:40+00:00",
      "summary": "River Plate host Messi's Inter Miami in busy January schedule jadwallive.com"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Inter Miami could field an entire Argentine starting XI alongside Lionel Messi after signing Elías Báez - Pasión Fútbol",
      "published": "2026-12-31T15:40:00+00:00",
      "summary": "Inter Miami could field an entire Argentine starting XI alongside Lionel Messi after signing Elías Báez Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Tata Martino demands reinforcements for Atlanta United and lands a key player from Lionel Messi’s Inter Mia... - Pasión Fútbol",
      "published": "2026-12-31T15:25:00+00:00",
      "summary": "Tata Martino demands reinforcements for Atlanta United and lands a key player from Lionel Messi’s Inter Mia... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Inter Miami Report: Luis Suárez agrees to stay as the club reshapes its squad for 2027 - Hooligan Soccer",
      "published": "2026-12-31T15:00:00+00:00",
      "summary": "Inter Miami Report: Luis Suárez agrees to stay as the club reshapes its squad for 2027 Hooligan Soccer"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi Net Worth 2026: Inter Miami Salary, Contract and MVP Record - BBN Times",
      "published": "2026-12-31T14:30:54+00:00",
      "summary": "Lionel Messi Net Worth 2026: Inter Miami Salary, Contract and MVP Record BBN Times"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Atlanta United Sign Inter Miami Midfielder Yannick Bright in $3m Deal - Soy Futbol",
      "published": "2026-12-31T14:30:22+00:00",
      "summary": "Atlanta United Sign Inter Miami Midfielder Yannick Bright in $3m Deal Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi enjoys his vacation in Rosario: Family time, padel and training before returning to Inter Miam... - Pasión Fútbol",
      "published": "2026-12-31T14:28:00+00:00",
      "summary": "Lionel Messi enjoys his vacation in Rosario: Family time, padel and training before returning to Inter Miam... Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "River Plate vs Inter Miami LIVE | Minute by minute - riverplate.com",
      "published": "2026-12-31T14:25:31+00:00",
      "summary": "River Plate vs Inter Miami LIVE | Minute by minute riverplate.com"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee - Pasión Fútbol",
      "published": "2026-12-31T14:15:00+00:00",
      "summary": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... - Pasión Fútbol",
-     "published": "2026-12-31T13:55:00+00:00",
-     "summary": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... Pasión Fútbol"
     }
    ]
   },

@@ -113,12 +113,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר",
      "published": "2026-12-30T14:58:09+00:00",
      "summary": "אני לא יודע מה איתכם, אבל כשאני מזמין לעצמי מוצר מאמזון או מכל אתר אחר, אני לא יכול לחכות שהוא יגיע אליי. גם אם זו חבילה של \"סקראב דדי\", אני בודק את הסטטוס של המשלוח כאילו מדובר בכליה להשתלה שבדרך אליי. אבל יש מישהו שהזמין לעצמו מתנה בעשרות אלפי דולרים, ונראה שממש, אבל ממש לא […] The post רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#9",
-     "title": "הטמעתם AI בפיתוח אבל עדיין לא רואים שיפור? המפגש הזה בשבילכם",
-     "published": "2026-12-30T09:43:17+00:00",
-     "summary": "רוב צוותי הפיתוח הגיעו לרמת הטמעה כמעט מושלמת של AI בתהליכי העבודה: הם כותבים איתו קוד, מבצעים בדיקות ותיעוד, ובאופן כללי יש תחושה שקצב העבודה טס לשמיים. אבל כשההנהלה מחפשת את השיפור בלוחות הזמנים, בעלויות ובאיכות העבודה, התמונה פחות ברורה. יש לזה הסבר פשוט: חברת Faros AI ניתחה נתונים של יותר מ-10,000 מפתחים, וגילתה שצוותים […] The post הטמעתם AI בפיתוח אבל עדיין לא רואים שיפור? המפגש הזה בשבילכם "
     }
    ]
   },
@@ -128,51 +122,63 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "published": "2027-01-01T07:21:10+00:00",
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 223 # Comments: 61"
+    },
+    {
+     "ref": "hn_frontpage#1",
      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
      "published": "2026-12-31T22:33:02+00:00",
      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these update"
     },
     {
-     "ref": "hn_frontpage#1",
+     "ref": "hn_frontpage#2",
      "title": "Open Problems in History",
      "published": "2026-12-31T22:28:34+00:00",
-     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 162 # Comments: 48"
-    },
-    {
-     "ref": "hn_frontpage#2",
-     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-     "published": "2026-12-31T22:05:10+00:00",
-     "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 191 # Comments: 132"
+     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 167 # Comments: 48"
     },
     {
      "ref": "hn_frontpage#3",
+     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+     "published": "2026-12-31T22:05:10+00:00",
+     "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 195 # Comments: 137"
+    },
+    {
+     "ref": "hn_frontpage#4",
      "title": "Ask HN: Good alternatives to Claude?",
      "published": "2026-12-31T22:05:00+00:00",
      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#5",
      "title": "Grok 5",
      "published": "2026-12-31T20:43:39+00:00",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 964 # Comments: 665"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-     "published": "2026-12-31T19:19:02+00:00",
-     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 453 # Comments: 83"
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 977 # Comments: 676"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 838 # Comments: 200"
+     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+     "published": "2026-12-31T19:19:02+00:00",
+     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 484 # Comments: 92"
     },
     {
      "ref": "hn_frontpage#7",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "published": "2026-12-31T18:35:42+00:00",
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 849 # Comments: 211"
+    },
+    {
+     "ref": "hn_frontpage#8",
+     "title": "Claude Sift Beacon Evidence",
+     "published": "2026-12-31T16:22:24+00:00",
+     "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina"
+    },
+    {
+     "ref": "hn_frontpage#9",
      "title": "Home Assistant, beyond the light switch",
      "published": "2026-12-31T14:51:14+00:00",
-     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 169 # Comments: 87"
+     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 172 # Comments: 89"
     }
    ]
   },
