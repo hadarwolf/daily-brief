@@ -18,57 +18,57 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "bloomberg_markets#0",
-     "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-     "published": "2027-01-01T03:11:59+00:00",
-     "summary": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown."
+     "title": "The Odd Lots 2026 AMA Episode",
+     "published": "2027-01-01T09:00:17+00:00",
+     "summary": "Joe and Tracy answer listener questions."
     },
     {
      "ref": "bloomberg_markets#1",
-     "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-     "published": "2027-01-01T01:23:40+00:00",
-     "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht."
+     "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+     "published": "2027-01-01T06:15:00+00:00",
+     "summary": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential."
     },
     {
      "ref": "bloomberg_markets#2",
+     "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+     "published": "2027-01-01T04:35:14+00:00",
+     "summary": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers."
+    },
+    {
+     "ref": "bloomberg_markets#3",
      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
      "published": "2026-12-31T23:00:05+00:00",
      "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#3",
+     "ref": "bloomberg_markets#4",
      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
      "published": "2026-12-31T21:44:04+00:00",
      "summary": "The “bear market in diversification” continues to live up to its name."
     },
     {
-     "ref": "bloomberg_markets#4",
+     "ref": "bloomberg_markets#5",
      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
      "published": "2026-12-31T21:42:53+00:00",
      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9% to notch a four-month losing streak, though the benchmark gained 6.1% for the year. The Nasdaq 100 was down 1.1% on the session. The yield o"
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#6",
      "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
      "published": "2026-12-31T20:43:19+00:00",
      "summary": "The S&P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&P 500 dropped in September, October, November and December in data back to 1941. Equities were in line for a “bout of risk aversion” given the tarrifs announcement and rising yields, said RSM chief economist J"
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#7",
      "title": "Trump Weighs Additional Iran Strikes",
      "published": "2026-12-31T19:30:40+00:00",
      "summary": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe Mountain has long been cited as a possibility. In a phone call, President Trump told Axios he hasn't decided yet whether to re"
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#8",
      "title": "Are Hedge Funds a Growing Risk to the Financial System?",
      "published": "2026-12-31T19:02:27+00:00",
      "summary": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway and Joe Weisenthal to explain why transferring risk isn’t the same as reducing it and reflects on lessons from the global financial crisis. (Source: Bloomberg)"
-    },
-    {
-     "ref": "bloomberg_markets#8",
-     "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
-     "published": "2026-12-31T18:54:30+00:00",
-     "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases."
     },
     {
      "ref": "bloomberg_markets#9",
@@ -114,57 +114,57 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "ft_home#0",
-     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-     "published": "2027-01-01T03:19:36+00:00",
-     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis"
+     "title": "Did we misread the youth mental health crisis?",
+     "published": "2027-01-01T05:00:19+00:00",
+     "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick"
     },
     {
      "ref": "ft_home#1",
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "published": "2027-01-01T02:55:23+00:00",
-     "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes"
+     "title": "This is the year to celebrate our humanity",
+     "published": "2027-01-01T05:00:19+00:00",
+     "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency"
     },
     {
      "ref": "ft_home#2",
-     "title": "Why China is worried about AI’s encryption threat",
-     "published": "2027-01-01T01:00:17+00:00",
-     "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model"
+     "title": "Kering chief’s comments could breach code of ethics, experts say",
+     "published": "2027-01-01T05:00:19+00:00",
+     "summary": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall"
     },
     {
      "ref": "ft_home#3",
-     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-     "published": "2026-12-31T23:03:47+00:00",
-     "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East"
+     "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+     "published": "2027-01-01T05:00:19+00:00",
+     "summary": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers"
     },
     {
      "ref": "ft_home#4",
-     "title": "US stocks post slim gains in worst year since 2022",
-     "published": "2026-12-31T21:03:17+00:00",
-     "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt"
+     "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+     "published": "2027-01-01T05:00:19+00:00",
+     "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth"
     },
     {
      "ref": "ft_home#5",
-     "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
-     "published": "2026-12-31T17:32:38+00:00",
-     "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable"
+     "title": "The world in business for 2027",
+     "published": "2027-01-01T05:00:09+00:00",
+     "summary": "Where power, profits and pressure points are likely to emerge across key sectors"
     },
     {
      "ref": "ft_home#6",
-     "title": "My top 10 investing ‘duhs’ of 2026",
-     "published": "2026-12-31T13:00:07+00:00",
-     "summary": "Always obvious in retrospect, these universal notes to self are still good to remember"
+     "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+     "published": "2027-01-01T05:00:09+00:00",
+     "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres"
     },
     {
      "ref": "ft_home#7",
-     "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-     "published": "2026-12-31T11:00:07+00:00",
-     "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries"
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "published": "2027-01-01T03:19:36+00:00",
+     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis"
     },
     {
      "ref": "ft_home#8",
-     "title": "The new faces of American populism",
-     "published": "2026-12-31T05:00:19+00:00",
-     "summary": "Blue-collar Democrats are taking on Washington"
+     "title": "Trump says ‘nothing imminent’ on Iran",
+     "published": "2027-01-01T02:55:23+00:00",
+     "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes"
     }
    ]
   },
@@ -174,152 +174,153 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
-     "title": "על רקע החשש מתקיפה באיראן, יום המסחר האחרון של השנה ננעל בירידות",
-     "published": "2026-12-31T21:07:00+00:00",
-     "summary": "תשואת האג\"ח האמריקאיות ל–10 שנים קפצה ל–5.210% ■ בורסות אירופה נסגרו כמעט ללא שינוי ■ הבורסה בהונג קונג השלימה ירידה שנתית של יותר מ–11%"
+     "title": "ממאסק ועד מייסד טיקטוק: עשירי העולם התעשרו ב-2026, שנה רביעית ברציפות",
+     "published": "2027-01-01T08:59:21+00:00",
+     "summary": "השנה החולפת יצרה את הטריליונר הראשון בהיסטוריה והגדילה את הונם של בכירי חברות בינה מלאכותית - אך ב-2026 גם התגבר המומנטום למס על העשירים"
     },
     {
      "ref": "themarker#1",
-     "title": "שעות לפני המועד האחרון להחזרי המילואימניקים: האתר הצה\"לי קרס והמוקד לא עונה",
-     "published": "2026-12-31T20:42:15+00:00",
-     "summary": "צה\"ל ומשרד הביטחון התחייבו להעניק למילואימניקים הטבות שניתן לממש עד סוף 2026, ובהן החזרים על טיפולים נפשיים ■ באתר המילואים מובהר כי מי שלא יגיש בקשה עד סוף השנה לא יקבל החזר"
+     "title": "\"הסיכון השתלם\": כמה השיגו קרנות ההשתלמות ב-2026, ומהו המסלול המוביל",
+     "published": "2027-01-01T07:18:26+00:00",
+     "summary": "מתחזית בית ההשקעות מיטב עולה כי קופות הגמל וקרנות ההשתלמות מסכמות שנה חיובית המתקרבת לממוצע העשור, וכי פיחות השקל מול הדולר סיפק רוח גבית משמעותית לחוסכים ■ כך דורגו מסלולי הפנסיה והגמל ב-2026"
     },
     {
      "ref": "themarker#2",
-     "title": "אותו חיסכון, מאות שקלים הבדל בחודש — ואף אחד לא מראה לחוסכים למה",
-     "published": "2026-12-31T19:04:56+00:00",
-     "summary": "הדו\"ח השנתי מציג את הצבירה ואת התשואה, אבל מקדם ההמרה קובע כמה כסף תקבלו בכל חודש מהחיסכון הפנסיוני שלכם, אך רוב החוסכים נחשפים אליו רק במעמד הפרישה ■ בחירה אחת בטופס הפרישה עשויה ליצור פער של 180 אלף שקל בקצבאות לאורך 20 שנה"
+     "title": "בריטניה משנה את אגרת הטלוויזיה כדי לפתור את בעיית המימון של ה–BBC",
+     "published": "2027-01-01T06:50:21+00:00",
+     "summary": "כבר לפני ארבעה עשורים הבינו בבריטניה, המדינה שהמציאה את האגרה לטלוויזיה, כי התשלום יצטרך להתבטל בסופו של דבר ■ בינתיים היא מפחיתה את הסכום, ומרחיבה את בסיס המשלמים"
     },
     {
      "ref": "themarker#3",
-     "title": "ת\"א ניצחה את וול סטריט ב-2026: טאואר בראש רכישות הזרים והמוסדיים; הבנקים בלטו במכירות הזרים",
-     "published": "2026-12-31T18:27:47+00:00",
-     "summary": "סיכום שנת 2026 של יחידת המחקר של הבורסה מציג שיאים במחזורי המסחר ובשווי החברות הנסחרות, לצד פער חד של כ–17.3 נקודות אחוז בין ת\"א-35 לת\"א-90 ■ ואילו מניות ריכזו עניין מצד הזרים?"
+     "title": "פרשת תרומה",
+     "published": "2027-01-01T06:49:11+00:00",
+     "summary": "אשת העסקים דרורית ורטהיים, מבעלי השליטה בבנק מזרחי טפחות, עומדת בקשר עם מארגני ההפגנות המקורבים ליו\"ר האופוזיציה בנימין נתניהו ומעורבת במימון הפגנות הימין"
     },
     {
      "ref": "themarker#4",
-     "title": "למה אנחנו חולמים על פרישה — אבל ממשיכים לעבוד עד הסוף?",
-     "published": "2026-12-31T18:05:05+00:00",
-     "summary": "שנה חדשה היא תמיד הזדמנות להבטיח לעצמנו הבטחות — למשל לעבוד פחות, אבל מסתבר שזה לא כל כך פשוט ■ ב-2026 שכר הדירה קפץ, ב-2027 יזנקו חשבונות המים, החשמל והארנונה ■ מה שצריך לדעת על היום שהיה בכלכלה"
+     "title": "2027 נפתחת בתל אביב ללא מגמה אחידה: מדד הבנייה עולה ב-1%",
+     "published": "2027-01-01T06:11:36+00:00",
+     "summary": "אפריקה מגורים מקדמת את פיצול הנכסים המניבים: הגישה טיוטת תשקיף ■ ג'י סיטי מוכרת קרקע בוורשה — התמורה דומה לשווי בספרים"
     },
     {
      "ref": "themarker#5",
-     "title": "קידום הפרטה של קווים ו\"גמישות ניהולית\": ההמלצות לשיפור השירות ברכבת שירגיזו את העובדים",
-     "published": "2026-12-31T17:57:10+00:00",
-     "summary": "צוות בין־משרדי שהוקם לפני שנה הגיש את המלצותיו לפתרון משבר השירות בקרבת ישראל ■ הוא מציע להפריט קווים לידי זכיינים פרטיים, שעימם ייחתמו הסכמים המבוססים על תוצאות ■ בממשלה צפויים להתמקד בשיפור השירות לפני שיפתחו במהלכי הפרטה"
+     "title": "עסקת נדל\"ן גדולה: רז עודד, לאומי והפועלים משתלטים על ICR ב-400 מיליון שקל",
+     "published": "2027-01-01T06:01:34+00:00",
+     "summary": "קבוצת ORC LAND של רז עודד ופועלים אקוויטי, יחד עם לאומי פרטנרס, רוכשת כ-28% ממניות חברת המגורים וההתחדשות העירונית מידי ישראל קנדה, לפי שווי של 1.4 מיליארד שקל ■ ישראל קנדה תישאר עם כ-14%"
     },
     {
      "ref": "themarker#6",
-     "title": "לאחר שהוסר החשד למידע פנים: IBI תשלם קנס של 2 מיליון שקל, היו\"ר יפרוש לשנה",
-     "published": "2026-12-31T16:28:27+00:00",
-     "summary": "ברשות ניירות ערך התנהלה נגד בכירים בחברה חקירה בחשד לשימוש במידע פנים ■ במסגרת ההסדר הפרקליטות לא תאשים את בית ההשקעות ובכירי החברה בעבירה על חוק ניירות ערך, אלא רק בהפרת נוהל פנימי"
+     "title": "\"אנחנו רוצים לחיות ולהזדקן בקריית משה, ללא בנייה שתימשך עשור\"",
+     "published": "2027-01-01T04:47:40+00:00",
+     "summary": "טלילה ועקנין אוהבת את האופי הכפרי והקהילה המגוונת בשכונה הירושלמית קריית משה, וחוששת שתוכנית ההתחדשות תשנה את פניה לגמרי. \"ערך הדירות פה רק עולה, והתחושה היא שנמכרה בנזיד עדשים, וללא התייחסות לשימור\""
     },
     {
      "ref": "themarker#7",
-     "title": "האנשים שמפתחים את ה–AI התעשרו מעבר לכל דמיון, ועכשיו מנבאים עתיד קודר לשאר האנושות",
-     "published": "2026-12-31T16:10:17+00:00",
-     "summary": "בכירי תעשיית ה–AI מתחרים בשרטוט תרחישי בלהות ואיומי הסייבר הופכים למוחשיים ■ וגם: האם רובוטי המשלוחים חוזרים למדרכות תל אביב, ומה מחפשת בישראל אחת מחברות ה–AI הצומחות בעולם, שנולדה בכלל בקזחסטאן? ■ כתבות ותובנות מהשבוע שחלף"
+     "title": "בחדרה וברחובות: שני קוטג'ים נמכרו ב-4.5 מיליון שקל",
+     "published": "2027-01-01T04:47:01+00:00",
+     "summary": "וגם: בפתח תקווה נמכרה דירת 3 חדרים, בקומה 5 מתוך 6, עם חניה, תמורת 1.7 מיליון שקל ■ ובכמה נמכרה וילה בבאר שבע, 253 מ''ר בנויים על מגרש של 513 מ''ר?"
     },
     {
      "ref": "themarker#8",
-     "title": "מי ישלם מס בישראל והרחבת \"מס יציאה\": ההמלצות החדשות של האוצר",
-     "published": "2026-12-31T16:05:15+00:00",
-     "summary": "ועדת השלושה מפרסמת הערב את המלצותיה בנוגע לרפורמה במיסוי בינלאומי ■ היא קובעת מי ייחשב תושב ישראל לצורכי מס, מי ישלם \"מס יציאה\" כבר בעת שהוא חדל להיות תושב ישראל ועל מה — ומטילה מס על הורשה לתושב חוץ"
+     "title": "יש סיכונים, אבל ייתכן שזו ההשקעה הכי רווחית בישראל",
+     "published": "2027-01-01T04:36:00+00:00",
+     "summary": "אם איזנקוט ייפול – דרורית ואריק שיחקו אותה. אם יעביר תקציב – לא נורא. ימנים הם אחלה לקוחות עבור הביזנס"
     },
     {
      "ref": "themarker#9",
-     "title": "ההצבעה נדחתה: המוסדיים יתנגדו למניפולציה שתעלה את שכר מנכ\"ל אלקטרה?",
-     "published": "2026-12-31T15:41:01+00:00",
-     "summary": "חבילת השכר שאלקטרה מציעה למנכ\"ל איתמר דויטשר, ועבורה היא מבקשת את אישור בעלי המניות, מגלמת עלות שנתית של 16.5 מיליון שקל ■ את האופציות הרגילות החליפו מענקי שימור ואי תחרות"
+     "title": "נשען על אמיר ירון ואיל וולדמן: כך שני מתנגדי נתניהו הצילו את כהונתו",
+     "published": "2027-01-01T04:32:24+00:00",
+     "summary": "נתניהו שרד את מחדל 7 באוקטובר בזכות חוסנה של הכלכלה הישראלית ■ זה לא היה קורה לולא העוצמה והמקצועיות שהקרין נגיד בנק ישראל, אמיר ירון, ולולא התעקשותו של איל וולדמן לרשום את הקניין הרוחני של מלאנוקס בישראל ■ לממשלת איזנקוט יש לקח חשוב ללמוד מכך"
     },
     {
      "ref": "themarker#10",
-     "title": "תחת פיקוח גולדקנופף — המהלך שישנה את פני אשדוד יוצא לדרך",
-     "published": "2026-12-31T15:39:15+00:00",
-     "summary": "ההסכם להעתקת מפעל אלתא באשדוד נחתם, ו-90 אלף יחידות הדיור שייבנו על שטח המפעל צמודות לשכונה של חסידות גור ■ העובדים דורשים 600 מליון שקל מתמורת העסקה"
+     "title": "מדוע שרת החינוך החדשה עדי אלטשולר כל כך מתפעלת ממשה פייגלין?",
+     "published": "2027-01-01T04:31:38+00:00",
+     "summary": "נראה שעדי אלטשולר לא שמעה את דבריו הגזעניים של פייגלין, אחרת קשה להבין מדוע היא מבקשת שיסייע לה במאבק באלימות בקרב תלמידים ■ מי שסומך על מייסדת \"כנפיים של קרמבו\" ו\"זיכרון בסלון\", ראה את אחת הנשים הבולטות במפלגת המרכז של גדי איזנקוט בוחרת בפייגלין כאיש הראוי לחנך את ילדיו"
     },
     {
      "ref": "themarker#11",
-     "title": "הודעת חוב של 800 שקל מרשות המסים? עכשיו המלחמה כבר לא אבודה",
-     "published": "2026-12-31T15:28:55+00:00",
-     "summary": "ההכרזה החגיגית של רשות המסים על שימוש בבינה מלאכותית לסריקת 100% מדיווחי המס, מלווה בתחזיות על מיליארדים שיזרמו לקופה. אבל המדינה אינה היחידה שמקבלת כלים חכמים: אותה טכנולוגיה שמוזילה בדיקות של רשות המסים, מוזילה את היכולת של כל מי שמשלם מס להגן על עצמו"
+     "title": "2.3 מיליון שקל לדירת שני חדרים, ואין ילדים ברחוב: מתי יחזרו משפחות לשכונת נווה שאנן בתל אביב?",
+     "published": "2027-01-01T04:28:35+00:00",
+     "summary": "ביום שישי הבא יחל פירוק גשר האוטובוסים בתחנה המרכזית בתל אביב, במה שאמור להיות סנונית ראשונה לתוכנית שיקום נווה שאנן כולה. פתרון למפגע העיקרי — המבנה העצום של התחנה — עדיין לא נמצא. ובכל זאת, יזמי התחדשות עירונית ומגדלים עדיין מאמינים בשכונה שסובלת מהזנחה כבר עשרות שנים. האם יבוא יום וגם משפחות עם ילדים יצטרפו אליהם?"
     },
     {
      "ref": "themarker#12",
-     "title": "עיריית תל אביב לא מסרה מידע — ותשלם קנס של כרבע מיליון שקל",
-     "published": "2026-12-31T14:31:17+00:00",
-     "summary": "הרשות להגנת הפרטיות דרשה מהעירייה למסור מידע בנוגע לטכנולוגיה שבה היא עושה שימוש לאכיפת עבירות חניה, אופן עיבוד הנתונים ומאגרי המידע שבידיה, אך העירייה סירבה לעשות זאת"
+     "title": "מה הבעיה בוואטסאפ? \"עסקים מדממים מידע. האפליקציות הפרטיות הן חור האבטחה הכי גדול בתולדות האנושות\"",
+     "published": "2027-01-01T04:26:26+00:00",
+     "summary": "גיא וייס, מייסד ומנכ\"ל זנזאפ (Zenzap) המפתחת צ'אט ארגוני לבני אדם וסוכנים, מספר על השימוש הנרחב של חברות וגופים מוסדיים בוואטסאפ, למה זו בעיה רצינית שדורשת פתרון מהיר, ומה הדבר הראשון שעשה אחרי שהתעשר ב-20 מיליון דולר"
     },
     {
      "ref": "themarker#13",
-     "title": "העלאת דמי הניהול בקרנות תגבה מכם עוד 130 מיליון שקל — הנתח הגדול יגיע לאלטשולר",
-     "published": "2026-12-31T14:14:48+00:00",
-     "summary": "כמעט כל הגופים שמנהלים קרנות נאמנות הודיעו בשבוע האחרון על העלאה חדה של דמי הניהול בקרנות ב–2027 ■ בחלק מהמקרים דמי הניהול של הקרנות היו אפסיים, כמו בקרן של ילין לפידות, שדמי הניהול קפצו בה פי שלושה, או בקרן של אלטשולר, שדמי הניהול בה קפצו כמעט פי ארבעה ■ אלטשולר שחם: \"דמי הניהול תואמים את המקובל בשוק\""
+     "title": "ד' קנתה דירה משלה, אז איך זה שהיא עדיין גרה בשכירות?",
+     "published": "2027-01-01T04:25:23+00:00",
+     "summary": "כ-80% ממשקי הבית בישראל לא יכולים לרכוש דירה המתאימה לצורכיהם, מבחינת מיקום, גודל ואיכות ■ רבים קונים דירה במקום אחר מזה שבו הם רוצים לגור, והופכים בעל כורחם למשכירי דירות"
     },
     {
      "ref": "themarker#14",
-     "title": "\"יש התארגנויות שקוראות להחריב את תל אביב\": הדיון על ההסתה הפך למופע השתקה",
-     "published": "2026-12-31T13:33:16+00:00"
+     "title": "\"שער הגולן נחשב לאחד הקיבוצים הטובים בעמק. לילדים ולמבוגרים החיים פה מצוינים, ולמי שבאמצע — פחות\"",
+     "published": "2027-01-01T04:23:26+00:00",
+     "summary": "הבית המקורי של יפה זהר בשער הגולן היה קטן מאוד, 48 מ\"ר, גדל לאט־לאט כשהילדים עברו לישון בבית ההורים והשתפץ במהלך השנים. \"בקיבוץ קוראים לי 'האישה הצבעונית', ואפשר לראות את זה גם בבית — תמיד מי שעובר לידו נעמד ומסתכל\""
     },
     {
      "ref": "themarker#15",
-     "title": "יגואר Type 01 — הסיכוי האחרון של המותג לשרוד בג'ונגל הרכב",
-     "published": "2026-12-31T13:25:04+00:00",
-     "summary": "הדגם החדש והחשמלי של יגואר, Type 01, עם יותר מ–1,000 כוחות סוס, הוא כנראה הניסיון האחרון להחיות את המותג שמדשדש כבר שנים"
+     "title": "הנשק הרובוטי מציל חיים וחוסך כוח אדם. האם זהו סוף דרכו של הלוחם בשדה הקרב?",
+     "published": "2027-01-01T04:14:14+00:00",
+     "summary": "חלקם של כלי המלחמה הרובוטיים בלחימה גדל והולך, אך צבאות העולם ממשיכים להשקיע מיליארדים בכלים מאוישים. מומחים מסבירים מה עומד בדרכן של המכונות לעצמאות בשדה הקרב ומדוע האצבע האנושית תישאר על ההדק"
     },
     {
      "ref": "themarker#16",
-     "title": "היתר הפליטה של יחידות הייצור באשכול יפקע הלילה — והשימוש בפחם צפוי לעלות",
-     "published": "2026-12-31T13:24:33+00:00",
-     "summary": "השבתת היחידות תביא בסבירות גבוהה לדחיית הפסקת השימוש בפחם בתחנות אחרות ■ עם פקיעת ההיתר עולה גם השאלה אם בעלת התחנה, דליה, תאבד הכנסות פוטנציאליות ■ משרד האנרגיה: \"ללא ההיתר היחידות לא יוכלו לפעול ועלולה להיות פגיעה באמינות אספקת החשמל בכלל המשק\""
+     "title": "וואן זירו אינו סיפור הצלחה, אבל לכישלון הזה צריך להצדיע",
+     "published": "2027-01-01T04:13:00+00:00",
+     "summary": "אפשר לשער שאמנון שעשוע היה שמח לקבל את השקעתו בבנק וואן זירו בחזרה, אך גם כשנראה שהמיזם לא מוצלח — הוא ראוי להערכה רבה ■ לא רק הוא, אלא גם הצרכן הישראלי והיזמות המקומית, וכל מי שמעז להתמודד מול ענקים ששולטים בשוק ריכוזי ולא תחרותי"
     },
     {
      "ref": "themarker#17",
-     "title": "רשות החדשנות אישרה: דלף ממערכותינו מידע על חברות הייטק ויזמים",
-     "published": "2026-12-31T13:16:26+00:00",
-     "summary": "הרשות עדכנה את החברות שהגישו לה בקשות על דליפת המידע והמליצה להן \"לפעול מתוך הנחה שגם מידע ומסמכים הנוגעים להן עלולים להיכלל במידע שדלף\". הרשות מחזיקה במידע עסקי וטכנולוגי על חברות סטארט-אפים ישראלים, המוגש לה במסגרת בקשות לקבלת מענקי מחקר ופיתוח שונים"
+     "title": "\"הוא הסתכל לי בעיניים, חייך, הסתובב והלך\": התובעת הישראלית שהפסידה במשפט שפילג את אמריקה",
+     "published": "2027-01-01T04:12:06+00:00",
+     "summary": "שלושה עשורים של דילוג בין זירות רצח, משפחות שבורות ושליחת רוצחים למאסרי עולם לימדו את דפנה יורן, תובעת ישראלית בכירה בפרקליטות מנהטן, מתי להחמיר ומתי דווקא להיאבק למען הנאשם ■ ריאיון"
     },
     {
      "ref": "themarker#18",
-     "title": "לאומי מבקש מהעליון לחייב מיידית את מטא לעצור פרסומים מתחזים מחשבונות אנונימיים",
-     "published": "2026-12-31T13:13:35+00:00",
-     "summary": "בנק לאומי הגיש באוגוסט תביעה נגד מטא על כך שהיא מאפשרת למשך זמן רב הפצת מודעות הונאה ממומנות בפייסבוק ובאינסטגרם המתחזות לבנק - תוך הפקת רווח משירותי הפרסום ■ עוד לפני ההכרעה בתביעה הבנק ביקש צו מניעה זמני, ולאחר שהבקשה נדחתה, הוא ערער לעליון"
+     "title": "אבא חטוב הייתה הלהיט של תוכניות ההרזיה. ואז הגיעו הזריקות",
+     "published": "2027-01-01T04:10:37+00:00",
+     "summary": "מהפכת זריקות ההרזיה, כניסת מודלי ה–AI, פרישת המייסד והפרזנטור וניהול שלא התאים עצמו לשינויים, דירדרו את אחת מחברות הדיאטות הבולטות בארץ לחובות כבדים ובקשה לחדלות פירעון. \"עסקים זה משחק מורכב. גם על ההצלחה אי־אפשר לשים את האצבע ולהגיד איך בדיוק היא קרתה\""
     },
     {
      "ref": "themarker#19",
-     "title": "רשות התחרות לאיגוד הבנקים: שוקלים להגביל את פעילותכם מול משרדי ממשלה",
-     "published": "2026-12-31T13:05:42+00:00",
-     "summary": "רשות התחרות שוקלת למנוע מאיגוד הבנקים להסתמך על הכללים שמאפשרים שיתוף פעולה בין מתחרים מול רשויות השלטון — בעקבות ממצאים לכאורה על חריגה מתנאיהם ■ איגוד הבנקים: \"הופתענו מהודעת רשות התחרות. האיגוד פועל בהתאם להוראות הדין ויציג את עמדתו בפני הרשות\""
+     "title": "ביקשתי לעשות בלאומי טרייד את הפעולה הכי פשוטה בעולם. ענו לי שאי-אפשר. אבל את העמלות הם לוקחים",
+     "published": "2027-01-01T04:07:53+00:00",
+     "summary": "מה קובעים הבורקסים שמוגשים בישיבות דירקטוריון, למה כדאי לדבר יפה ל-AI - ואיך מגיעים לחיסכון של חצי מיליון שקל ■ הטוקבקים הנבחרים של השבוע באתר TheMarker"
     },
     {
      "ref": "themarker#20",
-     "title": "מאזן ההגירה של ישראל השתפר מ-2025, אך נותר שלילי גם ב-2026",
-     "published": "2026-12-31T12:32:16+00:00",
-     "summary": "בכל אחד משלושת החודשים האחרונים של השנה, אוקטובר־דצמבר, נרשם מאזן הגירה בינלאומית חודשי חיובי"
+     "title": "תמר מהבקעה הפך להיט עולמי ומכונת כסף - רק אל תשאלו של מי הוא",
+     "published": "2027-01-01T04:06:22+00:00",
+     "summary": "בקעת הירדן היא בירת התמרים של ישראל והרשות הפלסטינית, שם התפרצה בשנים האחרונות פעמיים מה שברשות הגדירו \"מלחמת תמרים\". למרות המתח הפוליטי והביטחוני, מתחת לפני השטח דווקא קיים שיתוף פעולה בין החקלאים, ותקווה שהממשלה החדשה תסייע לשני הצדדים. \"לא משנה כמה תמרים נגדל, יש מספיק ביקוש לכולם\""
     },
     {
      "ref": "themarker#21",
-     "title": "בום חוות השרתים סידר לאב ובנו אקזיט של 70 מיליון שקל עם תדיראן",
-     "published": "2026-12-31T11:26:09+00:00",
-     "summary": "ההתרחבות של תדיראן בתחום אספקת התשתיות לחוות שרתים שלחה אותה לחפש רכישות בתחום ■ רוט DCE, נהנתה מאז 2016 ממגמת המעבר לענן, והתפתחות ה-AI רק הקפיצה את העסקים ■ אחרי שהרווח קפץ מ-1.5 מיליון שקל ל-8 מיליון שקל ב-2025, הם מוכרים לתדיראן"
+     "title": "רק כדי להיפטר מהמדרגות: מכרו את הווילה וקנו פנטהאוז ב-3.1 מיליון שקל",
+     "published": "2027-01-01T04:05:29+00:00",
+     "summary": "זוג מבוגר רכש פנטהאוז של 150 מ\"ר בשכונת המכוש היוקרתית של כרמיאל ■ מאחר שהבניין בן 4 הקומות בנוי על שיפולי ההר, דווקא הפנטהאוז ממוקם במפלס הקרקע, כך שאין צורך בכניסה למעלית"
     },
     {
      "ref": "themarker#22",
-     "title": "בעקבות טרנד החלבון העולמי: זינוק של 70% במחירי אבקת חלב רזה",
-     "published": "2026-12-31T11:04:05+00:00",
-     "summary": "הביקוש הגובר למוצרים עתירי חלבון הפך את אבקת החלב הרזה, תוצר לוואי פשוט, לאחת הסחורות החקלאיות המבוקשות ביותר ■ העלייה בביקוש מובילה לחוסר איזון בשוק החלב בארה\"ב"
+     "title": "\"זה יהיה סבב שיעדו העיקרי לספק לטראמפ כרטיס יציאה מהמלחמה\"",
+     "published": "2027-01-01T04:04:03+00:00",
+     "summary": "תקיפה אמריקאית־ישראלית נוספת באיראן עלולה להידרדר למלחמת התשה, להרחיב את מעגל הלחימה למדינות המפרץ ולשבש את הכלכלה העולמית ■ ספק אם מערכה נוספת תביא להפלת המשטר או לנטרול יכולות הגרעין, אך את המחיר ישלמו גם אזרחי ישראל"
     },
     {
      "ref": "themarker#23",
-     "title": "הסדר בארה\"ב: סנאפצ'ט תשלם 350 מיליון דולר — ותגביל את השימוש של בני נוער",
-     "published": "2026-12-31T10:58:20+00:00",
-     "summary": "החברה המחזיקה בפלטפורמה הגיעה להסדר עם 39 מדינות בארה\"ב, בתביעה שעסקה באופן הממכר של השימוש בה ■ סכום הפיצוי יגדל לחצי מיליארד דולר אם מדינות נוספות יצטרפו ■ בתיק נפרד נדחתה עתירה של גוגל, טיקטוק ומטא לחסום חוק שנועד להגביל את הפלטפורמות שלהן למשתמשים בני פחות מ-16"
+     "title": "\"יש לי חברים שמחכים כבר 18 שנה להתרסקות, ובינתיים הפסידו מיליונים. השנה האחרונה היא גן עדן\"",
+     "published": "2027-01-01T04:02:57+00:00",
+     "summary": "למרות נהירת הצעירים לשוק ההון, הירידה במחירי הדירות והמס הגבוה שמוטל על המשקיעים, שיעורם מסך הרוכשים נותר יציב. אלא שלגריפת תשואה ראויה נדרשת כיום מומחיות גבוהה יותר, שלא כולם ניחנים בה. \"יש לי חברים שמחכים כבר 18 שנה להתרסקות מחירים, ובינתיים הפסידו מיליונים\""
     },
     {
      "ref": "themarker#24",
-     "title": "הייעוץ המשפטי של הכנסת בלם פנייה של האוצר, אך אישר פנייה של הכנסת — לתקציב שכבר עבר",
-     "published": "2026-12-31T10:38:10+00:00",
-     "summary": "הייעוץ המשפטי של הכנסת בלם פנייה של משרד האוצר, שהוגשה באיחור של יום אחד, אבל אישר פנייה תקציבית של הכנסת שהגיעה מאוחר יותר - וכללה חריגה ■ הוועדה המשותפת לוועדת הכספים והוועדה המסדרת התכנסה בשקט ובאישון לילה, והפרוטוקול שהכיל את פניית הכנסת הופיע רק במהלך היום באתר הוועדה. לפי הכנסת, לא הייתה חריגה בפנייה שעברה אתמול"
+     "title": "המבוטחת חלתה במחלה קשה, אבל לא במחלה הנכונה בעיני חברת הביטוח",
+     "published": "2027-01-01T04:00:34+00:00",
+     "summary": "אפילו שהייה קצרה בחדר ממוזג עלולה לעורר אצל מרים תגובה אלרגית, והיא נדרשת לשאת עמה מזרק אפיפן ■ הראל סירבה לשלם לה תגמולים משום שמחלתה אינה ברשימת המחלות המכוסות בפוליסה — ובית המשפט גיבה את המבטחת ■ כך בחסות הרגולטור נמכר לציבור ביטוח ששמו מבטיח הרבה יותר מכפי שהוא מקיים"
     }
    ]
   },
@@ -431,51 +432,51 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "wsj_markets#17",
-     "title": "Stock Market News, Dec. 31, 2026: Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-     "published": "2026-12-31T10:06:36+00:00",
-     "summary": "Copper rises on tariff announcement; stocks retreat in final session of year"
-    },
-    {
-     "ref": "wsj_markets#18",
      "title": "European Stock Indexes Mixed at Open",
      "published": "2026-12-31T08:32:00+00:00",
      "summary": "European stock indexes opened the last trading day of the year mixed. A sharp rise in oil prices weighed on energy-intensive stocks, and most sectors opened in the red."
     },
     {
-     "ref": "wsj_markets#19",
+     "ref": "wsj_markets#18",
      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
      "published": "2026-12-31T06:47:00+00:00",
      "summary": "Asian equities were mixed in the final trading session of 2026, while oil prices jumped on reports that the U.S. is considering further strikes against Iran."
     },
     {
-     "ref": "wsj_markets#20",
+     "ref": "wsj_markets#19",
      "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
      "published": "2026-12-31T03:45:00+00:00",
      "summary": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility."
     },
     {
-     "ref": "wsj_markets#21",
+     "ref": "wsj_markets#20",
      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
      "published": "2026-12-31T02:00:00+00:00",
      "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth."
     },
     {
-     "ref": "wsj_markets#22",
+     "ref": "wsj_markets#21",
      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
      "published": "2026-12-31T02:00:00+00:00",
      "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed."
     },
     {
-     "ref": "wsj_markets#23",
+     "ref": "wsj_markets#22",
      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
      "published": "2026-12-31T00:50:00+00:00",
      "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin."
     },
     {
-     "ref": "wsj_markets#24",
+     "ref": "wsj_markets#23",
      "title": "WSJ Dollar Index Rises 0.08% to 100.87",
      "published": "2026-12-30T22:28:00+00:00",
      "summary": "The WSJ Dollar Index rose 0.1%, up for three consecutive trading days."
+    },
+    {
+     "ref": "wsj_markets#24",
+     "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
+     "published": "2026-12-30T22:26:00+00:00",
+     "summary": "Draft legislation would give public pension funds more power to force left-wing shareholder votes."
     }
    ]
   }
@@ -483,10 +484,10 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
  "markets_snapshot": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4197.21,
-   "prev_close": 4231.0698,
-   "change_pct": -0.8,
-   "as_of": "2026-12-31"
+   "last": 4205.71,
+   "prev_close": 4197.21,
+   "change_pct": 0.2,
+   "as_of": "2027-01-01"
   },
   "SP500": {
    "symbol": "^GSPC",
@@ -504,16 +505,16 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BRENT": {
    "symbol": "BZ=F",
-   "last": 90.26,
+   "last": 90.33,
    "prev_close": 87.03,
-   "change_pct": 3.71,
+   "change_pct": 3.79,
    "as_of": "2026-12-31"
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49212.4805,
-   "prev_close": 49938.2031,
-   "change_pct": -1.45,
+   "last": 49467.2812,
+   "prev_close": 49323.1875,
+   "change_pct": 0.29,
    "as_of": "2027-01-01"
   }
  },

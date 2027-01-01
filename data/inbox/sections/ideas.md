@@ -100,94 +100,93 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Using AI to dissect UAP videos",
+     "published": "2027-01-01T07:58:09+00:00",
+     "summary": "I am happy to see this project underway, another use of AI of course. The post Using AI to dissect UAP videos appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "What will 2027 be like?",
+     "published": "2027-01-01T05:01:01+00:00",
+     "summary": "I am more skeptical about progress in robotics than many people I know, but I pass along this new Tesla video in any case: Happy New Year! I do wish such videos came with price tags attached, but that is just the economist in me… The post What will 2027 be like? appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "2026 math and physics news?",
      "published": "2027-01-01T00:51:42+00:00",
      "summary": "1. The chance that Einstein’s general theory implies determinism has fallen. And a bit more, still not verified but we are talking “p” here. Here is one assessment. And an explanation? And a further interpretation. And is James Miller correct? Here is some Japanese guy. Jessicat says no hypercomputation. Neo gives a more detailed explanation. […] The post 2026 math and physics news? appeared first"
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Thursday assorted links",
      "published": "2026-12-31T16:51:21+00:00",
      "summary": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new tests of string theory. 7. Gavin Leech breakthroughs of the year. 8. Henry Oliver and Rebecca Lowe […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Christmas fact of the day",
      "published": "2026-12-31T13:11:40+00:00",
      "summary": "Searches for “Christmas gift husband” peak on December 17 every year, while searches for “Christmas gift wife” peak on December 23. Here are many other things Kent Hendricks learned this year. The post Christmas fact of the day appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Myths, Morals, and Movies",
      "published": "2026-12-31T08:33:09+00:00",
      "summary": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring […] The post Myths, Morals, a"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Arthur Jafa and Tyler Cowen in conversation",
      "published": "2026-12-31T06:13:46+00:00",
      "summary": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that I would not use, either publicly or privately. Apologies if that offends you! This […] The post Arthur Jafa and Tyler Cowen in conversation appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "EV Arts Patronage Tranche update",
      "published": "2026-12-30T22:04:42+00:00",
      "summary": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned Johnson, San Francisco, for Tilden, a literary magazine bringing back serialized fiction for the 21st century. Celine Nguyen, […] The post EV Arts Patronage Tranche update appeared firs"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "Wednesday assorted links",
      "published": "2026-12-30T17:34:10+00:00",
      "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "What should I ask Ashlee Vance?",
      "published": "2026-12-30T16:35:22+00:00",
      "summary": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of LIFE’s debut edition for their relaunch. Neuralink and mind-computer interaction is the focus of that work. […] The post What should I ask Ashlee Vance? appeared first on Marginal REV"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
      "published": "2026-12-30T12:20:23+00:00",
      "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had […] The post AI is Coming for Economics in 2027 (feat Alex Tabarrok) appeared first on Marginal REVOL"
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "What to Expect in 2027",
      "published": "2026-12-30T07:18:56+00:00",
      "summary": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link. GPT reports: “Your segment starts at approximately 1:12:30 in the Free Press subscriber version, immediately after Aaron MacLean. thefp.com In the […] The post What to Expect in 202"
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Come to Armenia",
      "published": "2026-12-30T05:32:30+00:00",
-     "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION .",
-     "full_text_file": "essays/marginal_revolution_10.txt"
+     "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "Private equity markets in everything",
      "published": "2026-12-29T19:28:20+00:00",
      "summary": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake in its athletic department assets to a New York-based sports and entertainment firm called Otro Capital. […] The post Private equity markets in everything appeared first on Marginal "
     },
     {
-     "ref": "marginal_revolution#12",
+     "ref": "marginal_revolution#14",
      "title": "Tuesday assorted links",
      "published": "2026-12-29T17:17:10+00:00",
      "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post Tuesday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "AI and the Pipeline of Experts",
-     "published": "2026-12-29T07:49:29+00:00",
-     "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, […] The post AI and the Pipeline of Experts appeared first on Marginal REVO"
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "How economists will be reemployed",
-     "published": "2026-12-29T05:32:39+00:00",
-     "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the […] The post How economists will be reemployed appeared"
     }
    ]
   },
