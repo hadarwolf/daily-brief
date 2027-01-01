@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Artificial intelligence - AP News",
-     "published": "2027-01-01T09:50:10+00:00",
-     "summary": "Artificial intelligence AP News"
-    },
-    {
-     "ref": "ap_world#1",
-     "title": "Gadi Eisenkot - AP News",
-     "published": "2027-01-01T09:48:16+00:00",
-     "summary": "Gadi Eisenkot AP News"
-    },
-    {
-     "ref": "ap_world#2",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2027-01-01T09:44:12+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#3",
      "title": "College sports - AP News",
-     "published": "2027-01-01T09:40:13+00:00",
+     "published": "2027-01-01T10:10:14+00:00",
      "summary": "College sports AP News"
     },
     {
+     "ref": "ap_world#1",
+     "title": "College football | Latest News & Updates - AP News",
+     "published": "2027-01-01T10:08:17+00:00",
+     "summary": "College football | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Russia - AP News",
+     "published": "2027-01-01T10:08:16+00:00",
+     "summary": "Russia AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2027-01-01T10:08:15+00:00",
+     "summary": "Gadi Eisenkot AP News"
+    },
+    {
      "ref": "ap_world#4",
+     "title": "New York City - AP News",
+     "published": "2027-01-01T10:08:14+00:00",
+     "summary": "New York City AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "Accidents - AP News",
+     "published": "2027-01-01T10:06:15+00:00",
+     "summary": "Accidents AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "Soccer - AP News",
+     "published": "2027-01-01T10:06:15+00:00",
+     "summary": "Soccer AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "Artificial intelligence - AP News",
+     "published": "2027-01-01T10:06:15+00:00",
+     "summary": "Artificial intelligence AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2027-01-01T10:04:11+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "Africa News Reports | Latest News in Africa - AP News",
+     "published": "2027-01-01T10:00:14+00:00",
+     "summary": "Africa News Reports | Latest News in Africa AP News"
+    },
+    {
+     "ref": "ap_world#10",
      "title": "Crime - AP News",
      "published": "2027-01-01T09:38:14+00:00",
      "summary": "Crime AP News"
     },
     {
-     "ref": "ap_world#5",
+     "ref": "ap_world#11",
      "title": "War and unrest - AP News",
      "published": "2027-01-01T09:28:24+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#6",
+     "ref": "ap_world#12",
      "title": "International News - AP News",
      "published": "2027-01-01T09:28:22+00:00",
      "summary": "International News AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#13",
      "title": "Latin American News | Latest Latin American News - AP News",
      "published": "2027-01-01T09:28:20+00:00",
      "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
-     "ref": "ap_world#8",
-     "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
-     "published": "2027-01-01T09:08:03+00:00",
-     "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
+     "ref": "ap_world#14",
+     "title": "Latest news - AP News",
+     "published": "2027-01-01T09:25:13+00:00",
+     "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#9",
-     "title": "Russia - AP News",
-     "published": "2027-01-01T09:08:01+00:00",
-     "summary": "Russia AP News"
-    },
-    {
-     "ref": "ap_world#10",
-     "title": "New York City - AP News",
-     "published": "2027-01-01T09:08:01+00:00",
-     "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#11",
-     "title": "Soccer - AP News",
-     "published": "2027-01-01T09:06:14+00:00",
-     "summary": "Soccer AP News"
-    },
-    {
-     "ref": "ap_world#12",
-     "title": "Accidents - AP News",
-     "published": "2027-01-01T09:06:13+00:00",
-     "summary": "Accidents AP News"
-    },
-    {
-     "ref": "ap_world#13",
+     "ref": "ap_world#15",
      "title": "Global markets are closed, set to reopen next week for the new year - AP News",
      "published": "2027-01-01T08:11:00+00:00",
      "summary": "Global markets are closed, set to reopen next week for the new year AP News"
     },
     {
-     "ref": "ap_world#14",
+     "ref": "ap_world#16",
      "title": "New Year starts in California with more drenching rains and blizzard conditions in the mountains - AP News",
      "published": "2027-01-01T08:01:00+00:00",
      "summary": "New Year starts in California with more drenching rains and blizzard conditions in the mountains AP News"
     },
     {
-     "ref": "ap_world#15",
+     "ref": "ap_world#17",
      "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 - AP News",
      "published": "2027-01-01T07:49:00+00:00",
      "summary": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65 AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#18",
      "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification - AP News",
      "published": "2027-01-01T07:42:00+00:00",
      "summary": "Taiwan’s Lai calls for peace with China as Xi urges reunification AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#19",
      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
      "published": "2027-01-01T07:13:00+00:00",
      "summary": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#20",
      "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace - AP News",
      "published": "2027-01-01T07:08:00+00:00",
      "summary": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#21",
      "title": "Sports - AP News",
      "published": "2027-01-01T07:06:08+00:00",
      "summary": "Sports AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#22",
      "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
      "published": "2027-01-01T07:03:00+00:00",
      "summary": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#23",
      "title": "Bengals win AFC North title with 37-30 victory over Ravens - AP News",
      "published": "2027-01-01T07:00:00+00:00",
      "summary": "Bengals win AFC North title with 37-30 victory over Ravens AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#24",
      "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition - AP News",
      "published": "2027-01-01T06:17:00+00:00",
      "summary": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "The world rings in 2027, in photos - AP News",
-     "published": "2027-01-01T05:54:00+00:00",
-     "summary": "The world rings in 2027, in photos AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "As New Mexico’s governor, Deb Haaland promises to put the state’s oil wealth to work - AP News",
-     "published": "2027-01-01T05:01:00+00:00",
-     "summary": "As New Mexico’s governor, Deb Haaland promises to put the state’s oil wealth to work AP News"
     }
    ]
   },
@@ -174,15 +174,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-     "published": "2027-01-01T07:50:49+00:00",
-     "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+     "title": "US working to get stranded Americans out of Cuba, Trump says",
+     "published": "2027-01-01T10:08:20+00:00",
+     "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes."
     },
     {
      "ref": "bbc_world#1",
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "published": "2027-01-01T07:43:07+00:00",
-     "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "published": "2027-01-01T10:06:43+00:00",
+     "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
     },
     {
      "ref": "bbc_world#2",
@@ -396,153 +396,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-     "published": "2027-01-01T09:44:11+00:00",
-     "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters"
+     "title": "Pope warns against 'worship of power' in New Year homily - Reuters",
+     "published": "2027-01-01T09:51:43+00:00",
+     "summary": "Pope warns against 'worship of power' in New Year homily Reuters"
     },
     {
      "ref": "reuters_world#1",
+     "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+     "published": "2027-01-01T09:47:47+00:00",
+     "summary": "US raises tariff on Canadian autos, intensifying trade war Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
+     "title": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
+     "published": "2027-01-01T09:38:02+00:00",
+     "summary": "Russia kills six in violation of ceasefire, Ukraine says Reuters"
+    },
+    {
+     "ref": "reuters_world#3",
      "title": "India's Maruti Suzuki says dealer inventory at just one day after fire incident at supplier - Reuters",
      "published": "2027-01-01T09:11:43+00:00",
      "summary": "India's Maruti Suzuki says dealer inventory at just one day after fire incident at supplier Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say - Reuters",
      "published": "2027-01-01T09:09:43+00:00",
      "summary": "Israeli strikes kill 12 people in Gaza, Palestinian officials say Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "China vows countermeasures over US law banning Chinese cars - Reuters",
      "published": "2027-01-01T08:40:18+00:00",
      "summary": "China vows countermeasures over US law banning Chinese cars Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
      "published": "2027-01-01T08:06:14+00:00",
      "summary": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
      "published": "2027-01-01T07:58:53+00:00",
      "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters"
     },
     {
-     "ref": "reuters_world#6",
-     "title": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
-     "published": "2027-01-01T07:47:45+00:00",
-     "summary": "Russia kills six in violation of ceasefire, Ukraine says Reuters"
-    },
-    {
-     "ref": "reuters_world#7",
-     "title": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
-     "published": "2027-01-01T07:47:45+00:00",
-     "summary": "Russia kills six in violation of ceasefire, Ukraine says Reuters"
-    },
-    {
      "ref": "reuters_world#8",
+     "title": "Russia kills six in violation of ceasefire, Ukraine says - Reuters",
+     "published": "2027-01-01T07:47:45+00:00",
+     "summary": "Russia kills six in violation of ceasefire, Ukraine says Reuters"
+    },
+    {
+     "ref": "reuters_world#9",
      "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
      "published": "2027-01-01T07:41:43+00:00",
      "summary": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#10",
+     "title": "Survivors of Swiss New Year bar fire struggle to heal one year on - Reuters",
+     "published": "2027-01-01T07:01:39+00:00",
+     "summary": "Survivors of Swiss New Year bar fire struggle to heal one year on Reuters"
+    },
+    {
+     "ref": "reuters_world#11",
      "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus - Reuters",
      "published": "2027-01-01T06:14:01+00:00",
      "summary": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington - Reuters",
      "published": "2027-01-01T04:59:29+00:00",
      "summary": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington Reuters"
     },
     {
-     "ref": "reuters_world#11",
+     "ref": "reuters_world#13",
      "title": "Indian shares slip as Middle East worries push oil above $90 - Reuters",
      "published": "2027-01-01T04:24:05+00:00",
      "summary": "Indian shares slip as Middle East worries push oil above $90 Reuters"
     },
     {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#14",
      "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
      "published": "2027-01-01T03:05:02+00:00",
      "summary": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#15",
      "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India - Reuters",
      "published": "2027-01-01T03:03:44+00:00",
      "summary": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India Reuters"
     },
     {
-     "ref": "reuters_world#14",
-     "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-     "published": "2027-01-01T03:02:28+00:00",
-     "summary": "US raises tariff on Canadian autos, intensifying trade war Reuters"
+     "ref": "reuters_world#16",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+     "published": "2027-01-01T02:59:49+00:00",
+     "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#17",
      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says - Reuters",
      "published": "2027-01-01T02:53:15+00:00",
      "summary": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#18",
      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce - Reuters",
      "published": "2027-01-01T02:45:08+00:00",
      "summary": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#19",
      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
      "published": "2027-01-01T02:16:00+00:00",
      "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#20",
      "title": "South Korea exports post best year in more than half a century on AI boom - Reuters",
      "published": "2027-01-01T01:05:51+00:00",
      "summary": "South Korea exports post best year in more than half a century on AI boom Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#21",
      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
      "published": "2027-01-01T00:15:14+00:00",
      "summary": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#22",
      "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
      "published": "2027-01-01T00:05:03+00:00",
      "summary": "Sovereign funds cut US investments as Asia and AI attract more capital Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#23",
      "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment - Reuters",
      "published": "2026-12-31T23:52:57+00:00",
      "summary": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#24",
      "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN - Reuters",
      "published": "2026-12-31T23:29:14+00:00",
      "summary": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN Reuters"
-    },
-    {
-     "ref": "reuters_world#23",
-     "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
-     "published": "2026-12-31T23:15:25+00:00",
-     "summary": "Trump bans money transfers from US to Somalia, threatening vital lifeline Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Victims of devastating Swiss bar fire gather to remember dead, one year on - Reuters",
-     "published": "2026-12-31T23:04:30+00:00",
-     "summary": "Victims of devastating Swiss bar fire gather to remember dead, one year on Reuters"
     }
    ]
   }

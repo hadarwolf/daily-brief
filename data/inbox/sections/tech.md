@@ -124,58 +124,64 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
      "published": "2027-01-01T07:21:10+00:00",
-     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 223 # Comments: 61"
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 250 # Comments: 63"
     },
     {
      "ref": "hn_frontpage#1",
+     "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+     "published": "2027-01-01T05:54:22+00:00",
+     "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 156 # Comments: 37"
+    },
+    {
+     "ref": "hn_frontpage#2",
      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
      "published": "2026-12-31T22:33:02+00:00",
      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these update"
     },
     {
-     "ref": "hn_frontpage#2",
+     "ref": "hn_frontpage#3",
      "title": "Open Problems in History",
      "published": "2026-12-31T22:28:34+00:00",
-     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 167 # Comments: 48"
+     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 169 # Comments: 48"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#4",
      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
      "published": "2026-12-31T22:05:10+00:00",
      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 195 # Comments: 137"
     },
     {
-     "ref": "hn_frontpage#4",
+     "ref": "hn_frontpage#5",
      "title": "Ask HN: Good alternatives to Claude?",
      "published": "2026-12-31T22:05:00+00:00",
      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv"
     },
     {
-     "ref": "hn_frontpage#5",
+     "ref": "hn_frontpage#6",
      "title": "Grok 5",
      "published": "2026-12-31T20:43:39+00:00",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 977 # Comments: 676"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-     "published": "2026-12-31T19:19:02+00:00",
-     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 484 # Comments: 92"
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 988 # Comments: 689"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 849 # Comments: 211"
+     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+     "published": "2026-12-31T19:19:02+00:00",
+     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 500 # Comments: 94"
     },
     {
      "ref": "hn_frontpage#8",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "published": "2026-12-31T18:35:42+00:00",
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 859 # Comments: 216"
+    },
+    {
+     "ref": "hn_frontpage#9",
      "title": "Claude Sift Beacon Evidence",
      "published": "2026-12-31T16:22:24+00:00",
      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina"
     },
     {
-     "ref": "hn_frontpage#9",
+     "ref": "hn_frontpage#10",
      "title": "Home Assistant, beyond the light switch",
      "published": "2026-12-31T14:51:14+00:00",
      "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 172 # Comments: 89"
@@ -254,39 +260,33 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "mit_tech_review#0",
+     "title": "Until breathing feels good",
+     "published": "2027-01-01T10:00:00+00:00",
+     "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…"
+    },
+    {
+     "ref": "mit_tech_review#1",
      "title": "How Copenhagen charts a path forward for clean shipping",
      "published": "2026-12-31T10:00:00+00:00",
      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…"
     },
     {
-     "ref": "mit_tech_review#1",
+     "ref": "mit_tech_review#2",
      "title": "Job titles of the future: Neural implant trainer",
      "published": "2026-12-30T10:00:00+00:00",
      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…"
     },
     {
-     "ref": "mit_tech_review#2",
+     "ref": "mit_tech_review#3",
      "title": "Here are the climate highs and lows of 2026",
      "published": "2026-12-30T10:00:00+00:00",
      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…"
     },
     {
-     "ref": "mit_tech_review#3",
+     "ref": "mit_tech_review#4",
      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
      "published": "2026-12-30T10:00:00+00:00",
      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…"
-    },
-    {
-     "ref": "mit_tech_review#4",
-     "title": "How will we know when we’ve found life beyond Earth?",
-     "published": "2026-12-29T10:00:00+00:00",
-     "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…"
-    },
-    {
-     "ref": "mit_tech_review#5",
-     "title": "Four predictions for cybersecurity in 2027",
-     "published": "2026-12-29T10:00:00+00:00",
-     "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…"
     }
    ]
   },

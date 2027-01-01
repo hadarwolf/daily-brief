@@ -30,8 +30,40 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Middlesbrough",
-     "away": "Preston NE",
+     "home": "Southampton",
+     "away": "Cardiff",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Bristol City",
+     "away": "West Ham",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Norwich",
+     "away": "Lincoln City",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Wrexham",
+     "away": "Bolton",
+     "status": "SCHEDULED",
+     "score": null
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Birmingham",
+     "away": "Portsmouth",
      "status": "SCHEDULED",
      "score": null
     },
@@ -70,40 +102,8 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Birmingham",
-     "away": "Portsmouth",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Southampton",
-     "away": "Cardiff",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Bristol City",
-     "away": "West Ham",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Norwich",
-     "away": "Lincoln City",
-     "status": "SCHEDULED",
-     "score": null
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Wrexham",
-     "away": "Bolton",
+     "home": "Middlesbrough",
+     "away": "Preston NE",
      "status": "SCHEDULED",
      "score": null
     },
@@ -877,15 +877,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "River Plate vs Inter Miami LIVE | Minute by minute - riverplate.com",
-     "published": "2026-12-31T14:25:31+00:00",
-     "summary": "River Plate vs Inter Miami LIVE | Minute by minute riverplate.com"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
      "title": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee - Pasión Fútbol",
      "published": "2026-12-31T14:15:00+00:00",
      "summary": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#24",
+     "title": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... - Pasión Fútbol",
+     "published": "2026-12-31T13:55:00+00:00",
+     "summary": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... Pasión Fútbol"
     }
    ]
   },
