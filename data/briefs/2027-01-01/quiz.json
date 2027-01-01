@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-01",
+  "questions": [
+    {
+      "id": "q1-geopolitics-iran",
+      "section": "geopolitics",
+      "story_id": "iran-strikes-weighed",
+      "answer_index": 0,
+      "en": {
+        "question": "Why did oil prices jump sharply as 2027 began?",
+        "options": [
+          "Reports that Trump is weighing a return to major strikes on Iran",
+          "Cuba attacked oil infrastructure in the Gulf of Mexico",
+          "Russia halted all gas exports to Europe",
+          "OPEC announced a surprise production cut"
+        ],
+        "explanation": "Oil jumped more than 6% on reports that Trump was weighing resuming major combat operations against Iran, not because of an OPEC decision, a Cuban attack, or a Russian gas cutoff."
+      },
+      "he": {
+        "question": "למה מחירי הנפט קפצו בחדות עם תחילת 2027?",
+        "options": [
+          "דיווחים שטראמפ שוקל לחדש תקיפות נרחבות באיראן",
+          "קובה תקפה תשתיות נפט במפרץ מקסיקו",
+          "רוסיה הפסיקה לחלוטין את יצוא הגז לאירופה",
+          "קרטל אופ\"ק הודיע על קיצוץ ייצור מפתיע"
+        ],
+        "explanation": "מחירי הנפט קפצו ביותר מ-6% בעקבות דיווחים שטראמפ שוקל לחדש מערכה צבאית נרחבת נגד איראן, ולא בשל החלטת אופ\"ק, תקיפה קובנית או הפסקת גז רוסית."
+      }
+    },
+    {
+      "id": "q2-business-tariff",
+      "section": "business",
+      "story_id": "us-canada-auto-tariff-escalation",
+      "answer_index": 1,
+      "en": {
+        "question": "Why does the new 35% US tariff on Canadian-built cars hit the auto industry especially hard?",
+        "options": [
+          "It also taxes car insurance policies",
+          "Car parts often cross the US-Canada border multiple times before a vehicle is finished",
+          "Canada stopped producing the steel used in cars",
+          "It applies only to electric vehicles"
+        ],
+        "explanation": "Because the North American auto supply chain is deeply integrated, components can cross the US-Canada border several times during production, so a tariff applied at the border can effectively compound rather than being a one-time cost."
+      },
+      "he": {
+        "question": "למה המכס החדש של 35% שארה\"ב מטילה על מכוניות המיוצרות בקנדה פוגע בתעשיית הרכב במיוחד?",
+        "options": [
+          "הוא מוטל גם על פוליסות ביטוח רכב",
+          "חלקי מכוניות חוצים לעיתים קרובות את הגבול בין ארה\"ב לקנדה מספר פעמים לפני שהמכונית מוכנה",
+          "קנדה הפסיקה לייצר את הפלדה שמשמשת לייצור מכוניות",
+          "הוא חל רק על כלי רכב חשמליים"
+        ],
+        "explanation": "מכיוון ששרשרת האספקה של תעשיית הרכב הצפון-אמריקאית משולבת לעומק, חלקים יכולים לחצות את הגבול בין ארה\"ב לקנדה מספר פעמים במהלך הייצור, כך שמכס שמוטל בגבול יכול בפועל להצטבר ולא להיות עלות חד-פעמית."
+      }
+    },
+    {
+      "id": "q3-israeli-politics-raam",
+      "section": "israeli_politics",
+      "story_id": "raam-coalition-talks",
+      "answer_index": 0,
+      "en": {
+        "question": "What is Ra'am pushing for as part of its talks with PM Eizenkot's government?",
+        "options": [
+          "A freeze on home demolitions in the Negev",
+          "Control over the Finance Ministry",
+          "Cancellation of the Norwegian Law",
+          "An early election date"
+        ],
+        "explanation": "Ra'am MK Ibrahim al-Turi said the party is cooperating with the government specifically to freeze demolitions of unauthorized homes in the Negev, modeled on what it says happened under the Bennett-Lapid government."
+      },
+      "he": {
+        "question": "מה רע\"מ דוחקת להשיג כחלק מהמגעים שלה עם ממשלת איזנקוט?",
+        "options": [
+          "הקפאת הריסות בתים בנגב",
+          "שליטה במשרד האוצר",
+          "ביטול החוק הנורווגי",
+          "קביעת מועד לבחירות מוקדמות"
+        ],
+        "explanation": "ח\"כ איברהים אל-טורי מרע\"מ אמר שהמפלגה משתפת פעולה עם הממשלה במיוחד כדי להקפיא הריסות של בתים בלתי מורשים בנגב, לפי המודל שלטענתו פעל בתקופת ממשלת בנט-לפיד."
+      }
+    }
+  ]
+}

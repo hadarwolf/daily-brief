@@ -1,0 +1,126 @@
+{
+  "section": "learn",
+  "date": "2027-01-01",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2027-01-01T03:56:37+00:00",
+  "stories": [
+    {
+      "id": "word-deadweight-loss",
+      "kind": "word",
+      "en": {
+        "headline": "Deadweight loss (אובדן משקל מת)",
+        "scroll": "The total value lost to society when a tax, tariff, or price control stops mutually beneficial trades from happening at all.",
+        "coffee": "When a tariff or tax makes a trade too expensive to be worth doing, that trade simply doesn't happen — and the value both sides would have gained from it vanishes completely, rather than just moving from one pocket to another. That vanished value is deadweight loss: it's not collected by the government as revenue and not kept by anyone as profit; it's just gone.\n\nExample: \"Economists estimate the new tariff will raise some revenue for the government, but the deadweight loss — the trades that simply won't happen anymore — could be larger than what's collected.\"",
+        "deep": "Use \"deadweight loss\" when you want to talk about the pure inefficiency a market distortion creates, separate from who wins or loses money. It's a specifically economic term — you won't hear it in casual conversation, but it shows up constantly in analysis of taxes, tariffs, price caps, and minimum wages.\n\nThe key confusion to avoid: deadweight loss is not the same as a transfer. If a tariff makes a consumer pay $500 more and the government collects that $500 as revenue, that's a transfer — painful for the consumer, but the money still exists somewhere in the economy. Deadweight loss is specifically the trades that now don't happen at all because the tax made them not worth it for either side — pure waste, with no one on the other end collecting it.\n\nMore examples: \"A steep luxury tax can produce more deadweight loss than revenue if it makes people simply stop buying the taxed good.\" \"Rent control creates deadweight loss by discouraging the construction of new housing that would have benefited both tenants and landlords.\"\n\nIn Hebrew: אובדן משקל מת, לפעמים גם \"הפסד נטו לחברה\"."
+      },
+      "he": {
+        "headline": "Deadweight loss (אובדן משקל מת)",
+        "scroll": "הערך הכולל שהחברה מפסידה כשמס, מכס או פיקוח מחירים מונעים עסקאות מועילות הדדית מלהתרחש כלל.",
+        "coffee": "כשמכס או מס הופכים עסקה ליקרה מדי כדי שתהיה כדאית, העסקה פשוט לא קורית — והערך ששני הצדדים היו מרוויחים ממנה נעלם לחלוטין, במקום רק לעבור מכיס לכיס. הערך שנעלם הזה הוא אובדן משקל מת: הוא לא נאסף על ידי הממשלה כהכנסה ולא נשמר אצל אף אחד כרווח; הוא פשוט נעלם.\n\nדוגמה: \"כלכלנים מעריכים שהמכס החדש יגדיל מעט את הכנסות הממשלה, אבל אובדן המשקל המת — העסקאות שפשוט לא יתבצעו יותר — עשוי להיות גדול יותר ממה שייאסף.\"",
+        "deep": "השתמשו ב\"אובדן משקל מת\" כשאתם רוצים לדבר על חוסר היעילות הטהור שעיוות שוק יוצר, בנפרד מהשאלה מי מרוויח ומי מפסיד כסף. זה מונח כלכלי ספציפית — לא תשמעו אותו בשיחה יומיומית, אבל הוא מופיע כל הזמן בניתוחי מסים, מכסים, תקרות מחיר ושכר מינימום.\n\nהבלבול המרכזי שכדאי להימנע ממנו: אובדן משקל מת אינו זהה להעברה (transfer). אם מכס גורם לצרכן לשלם 500 דולר יותר והממשלה אוספת את 500 הדולר האלה כהכנסה, זו העברה — כואבת לצרכן, אבל הכסף עדיין קיים איפשהו בכלכלה. אובדן משקל מת הוא ספציפית העסקאות שכעת לא מתבצעות כלל כי המס הפך אותן ללא כדאיות לאף אחד מהצדדים — בזבוז טהור, בלי שמישהו בצד השני אוסף אותו.\n\nדוגמאות נוספות: \"מס יוקרה תלול יכול ליצור יותר אובדן משקל מת מאשר הכנסה, אם הוא גורם לאנשים פשוט להפסיק לקנות את המוצר הממוסה.\" \"פיקוח שכירות יוצר אובדן משקל מת כשהוא מרתיע בנייה של דיור חדש שהיה מועיל גם לשוכרים וגם לבעלי הדירות.\"\n\nבעברית: אובדן משקל מת, לעיתים גם \"הפסד נטו לחברה\"."
+      },
+      "tags": [
+        "economics",
+        "vocabulary",
+        "tariffs"
+      ],
+      "sources": []
+    },
+    {
+      "id": "phrase-sticker-shock",
+      "kind": "word",
+      "en": {
+        "headline": "Sticker shock (הלם מחיר)",
+        "scroll": "The jolt of surprise when the actual price of something turns out to be much higher than you expected.",
+        "coffee": "\"Sticker shock\" comes from car shopping — the literal price sticker on a new car's window — and describes that moment of surprise when a price is far higher than you mentally budgeted for. It's used constantly outside cars too, anywhere a price jumps more than people expected.\n\nExample: \"Buyers are experiencing sticker shock as new tariffs push the price of imported cars up by thousands of dollars.\"",
+        "deep": "Use \"sticker shock\" specifically for the emotional reaction to an unexpectedly high price, not for the price increase itself. You'd say a tariff \"causes sticker shock for buyers,\" not that the tariff \"is sticker shock.\"\n\nA common confusion: sticker shock is about the gap between expectation and reality, not about a price being objectively high. A $2 million home doesn't necessarily cause sticker shock for someone shopping in that market who expected that range — but a 20% surprise jump on a $30,000 car does, because it violates the buyer's expectation.\n\nMore examples: \"Grocery shoppers have felt sticker shock for two years straight as food prices kept climbing faster than wages.\" \"The hospital bill gave her serious sticker shock — she had no idea an ambulance ride cost that much.\"\n\nIn Hebrew: הלם מחיר."
+      },
+      "he": {
+        "headline": "Sticker shock (הלם מחיר)",
+        "scroll": "תחושת ההפתעה הכואבת כשמחיר בפועל של משהו מתברר כגבוה הרבה יותר ממה שציפיתם.",
+        "coffee": "הביטוי \"sticker shock\" מגיע מקניית רכב — מהמדבקה עם המחיר שמודבקת בפועל על שמשת מכונית חדשה — ומתאר את רגע ההפתעה כשהמחיר גבוה בהרבה ממה שתכננתם מנטלית. הוא נמצא בשימוש נרחב גם מחוץ לעולם הרכב, בכל מקום שבו מחיר קופץ יותר ממה שאנשים ציפו.\n\nדוגמה: \"קונים חווים הלם מחיר כשהמכסים החדשים מעלים את מחיר המכוניות המיובאות באלפי דולרים.\"",
+        "deep": "השתמשו ב\"sticker shock\" ספציפית לתגובה הרגשית למחיר גבוה באופן בלתי צפוי, לא לעלייה במחיר עצמה. אומרים שמכס \"גורם ל-sticker shock אצל קונים\", לא שהמכס \"הוא sticker shock\".\n\nבלבול נפוץ: sticker shock נוגע לפער בין הציפייה למציאות, לא לכך שמחיר גבוה באופן אובייקטיבי. דירה ב-2 מיליון דולר לא בהכרח תגרום ל-sticker shock אצל מישהו שקונה באותו שוק וציפה לטווח הזה — אבל קפיצה מפתיעה של 20% על מכונית ב-30 אלף דולר כן תגרום לכך, כי היא מפרה את ציפיית הקונה.\n\nדוגמאות נוספות: \"קוני מכולת חווים הלם מחיר כבר שנתיים ברציפות כשמחירי המזון ממשיכים לעלות מהר יותר מהשכר.\" \"חשבון בית החולים נתן לה הלם מחיר רציני — היא לא שיערה שנסיעת אמבולנס עולה כל כך הרבה.\"\n\nבעברית: הלם מחיר."
+      },
+      "tags": [
+        "economics",
+        "vocabulary",
+        "consumer-prices"
+      ],
+      "sources": []
+    },
+    {
+      "id": "idiom-pass-the-buck",
+      "kind": "word",
+      "en": {
+        "headline": "Pass the buck (להעביר את האחריות הלאה)",
+        "scroll": "To shift blame or responsibility onto someone else instead of dealing with it yourself.",
+        "coffee": "\"Pass the buck\" means deflecting responsibility for a decision or problem onto someone else — the opposite of owning it. It comes from poker, where a marker (the \"buck\") was passed to the next dealer, and US President Harry Truman famously flipped its meaning into \"the buck stops here\" to say he took ultimate responsibility.\n\nExample: \"When the project failed, the manager tried to pass the buck to his team instead of admitting he'd set an unrealistic deadline.\"",
+        "deep": "Use \"pass the buck\" when someone avoids accountability by shifting blame downward, sideways, or to circumstance — it always carries a slightly negative, critical tone, implying the person should have taken responsibility but didn't.\n\nA common confusion: passing the buck is about avoiding responsibility for a decision or mistake, not simply delegating a task. A manager assigning work to a team member isn't passing the buck; a manager blaming that team member for a decision the manager actually made is.\n\nThe related phrase \"the buck stops here\" (made famous by Truman, who kept a sign with that phrase on his desk) means the opposite: taking final responsibility rather than passing it on.\n\nMore examples: \"Regulators accused the bank of passing the buck to its compliance department instead of fixing the problem at the leadership level.\" \"Don't pass the buck on this bug — if your code caused it, own the fix.\"\n\nIn Hebrew: להעביר את האחריות הלאה, או במשלב יותר חופשי: \"לגלגל את האשמה\"."
+      },
+      "he": {
+        "headline": "Pass the buck (להעביר את האחריות הלאה)",
+        "scroll": "לגלגל אשמה או אחריות על מישהו אחר במקום להתמודד איתה בעצמך.",
+        "coffee": "\"Pass the buck\" פירושו להסיט אחריות על החלטה או בעיה למישהו אחר — ההפך מלקיחת בעלות עליה. הביטוי מגיע מפוקר, שבו סימן (ה\"buck\") הועבר לדילר הבא, והנשיא האמריקאי הארי טרומן הפך את המשמעות שלו באופן מפורסם ל\"the buck stops here\" כדי לומר שהוא לוקח את האחריות הסופית.\n\nדוגמה: \"כשהפרויקט נכשל, המנהל ניסה להעביר את האחריות לצוות שלו במקום להודות שהוא קבע דדליין לא ריאלי.\"",
+        "deep": "השתמשו ב\"pass the buck\" כשמישהו נמנע מלקיחת אחריות על ידי הסטת אשמה כלפי מטה, הצידה, או לנסיבות — זה תמיד נושא גוון שלילי וביקורתי במקצת, ומרמז שהאדם היה צריך לקחת אחריות אבל לא עשה זאת.\n\nבלבול נפוץ: להעביר את האחריות עוסק בהימנעות מאחריות להחלטה או טעות, לא סתם בהאצלת משימה. מנהל שמקצה עבודה לחבר צוות לא מעביר את האחריות; מנהל שמאשים את אותו חבר צוות בהחלטה שהמנהל עצמו קיבל בפועל — כן.\n\nהביטוי הקשור \"the buck stops here\" (שטרומן הפך למפורסם, והחזיק שלט עם הביטוי הזה על שולחנו) אומר את ההפך: לקיחת אחריות סופית במקום להעביר אותה הלאה.\n\nדוגמאות נוספות: \"הרגולטורים האשימו את הבנק בהעברת האחריות למחלקת הציות שלו במקום לתקן את הבעיה ברמת ההנהלה.\" \"אל תעביר את האחריות על הבאג הזה — אם הקוד שלך גרם לו, קח בעלות על התיקון.\"\n\nבעברית: להעביר את האחריות הלאה, או במשלב חופשי יותר: \"לגלגל את האשמה\"."
+      },
+      "tags": [
+        "business",
+        "vocabulary",
+        "accountability"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-tariff-incidence",
+      "kind": "concept",
+      "en": {
+        "headline": "Tariff incidence: who actually pays a tariff",
+        "scroll": "A tariff is collected from the importer, but who really bears its cost — the foreign seller, the importer, or the consumer — depends on how easily each side can walk away from the deal.",
+        "coffee": "Legally, a tariff is a tax collected from whoever imports the good across the border. Economically, that's almost never the whole story — the real burden, called \"tariff incidence,\" gets split between the foreign exporter, the domestic importer, and the final consumer, in proportions set by elasticity: how sensitive each side's behavior is to price.\n\nExample: a Canadian-built car costs $30,000 to import, and a 35% tariff adds $10,500 in potential cost. Whether that $10,500 gets absorbed by the manufacturer's margin, the dealer's margin, or the buyer's wallet depends on how many substitutes buyers have.",
+        "deep": "Work through the example in full. Say a Canadian-built car costs $30,000 to import, and the US imposes a 35% tariff, adding $10,500 in potential cost. Three things can happen to that $10,500: the Canadian manufacturer could cut its price to stay competitive, eating some of the cost in its own margin; the US dealer could absorb part of it rather than scare off buyers; or it could simply get added to the sticker price, landing on the consumer.\n\nWhich of these dominates depends on elasticity. If American buyers have lots of substitutes — US-built cars, other imports not subject to the tariff — demand for the Canadian car is elastic, meaning a price increase causes a big drop in how much people buy. In that case, the manufacturer and dealer absorb more of the tariff, because raising the price too much just kills sales. If buyers have few good substitutes (say, a specific trim or model only Canada produces), demand is inelastic, and the cost passes through almost entirely to the consumer, because people will pay it anyway.\n\nThis is exactly why economists watching the new US-Canada auto tariff are split on who really \"loses\": it's not simply \"Canada pays\" or \"America pays\" — it's some mix of Canadian manufacturers' margins, US dealers' margins, and American buyers' wallets, with the exact split depending on how replaceable Canadian-built models are in the US market. The more integrated and specialized a supply chain is — as North American autos genuinely are — the more ambiguous and distributed the real incidence tends to be, which is also why tariffs on tightly integrated industries tend to produce messier economic effects than tariffs on simple, substitutable commodities."
+      },
+      "he": {
+        "headline": "הטלת מכס בפועל: מי באמת משלם אותו",
+        "scroll": "מכס נגבה רשמית מהיבואן, אבל מי שבאמת נושא בעלותו — היצואן הזר, היבואן, או הצרכן — תלוי בכמה קל לכל צד לוותר על העסקה.",
+        "coffee": "מבחינה חוקית, מכס הוא מס שנגבה ממי שמייבא את הסחורה דרך הגבול. מבחינה כלכלית, זה כמעט אף פעם לא כל הסיפור — הנטל האמיתי, שנקרא \"הטלת המכס בפועל\" (tariff incidence), מתחלק בין היצואן הזר, היבואן המקומי והצרכן הסופי, ביחסים שנקבעים על ידי אלסטיות: עד כמה ההתנהגות של כל צד רגישה למחיר.\n\nדוגמה: מכונית מיוצרת בקנדה עולה 30,000 דולר לייבוא, ומכס של 35% מוסיף 10,500 דולר לעלות הפוטנציאלית. האם הסכום הזה ייספג במרווח של היצרן, במרווח של הסוחר, או בכיס הקונה, תלוי בכמה תחליפים יש לקונים.",
+        "deep": "בואו נעבור על הדוגמה במלואה. נניח שמכונית מיוצרת בקנדה עולה 30,000 דולר לייבוא, וארה\"ב מטילה מכס של 35%, שמוסיף 10,500 דולר לעלות הפוטנציאלית. שלושה דברים יכולים לקרות ל-10,500 הדולר הללו: היצרן הקנדי יכול להוריד את המחיר שלו כדי להישאר תחרותי, ולספוג חלק מהעלות במרווח שלו עצמו; הסוחר האמריקאי יכול לספוג חלק ממנה במקום להבריח קונים; או שהיא פשוט תתווסף למחיר המדבקה, ותנחת על הצרכן.\n\nמי מבין שלושת אלה גובר תלוי באלסטיות. אם לקונים אמריקאים יש הרבה תחליפים — מכוניות מיוצרות בארה\"ב, יבוא אחר שלא כפוף למכס — הביקוש למכונית הקנדית אלסטי, כלומר עלייה במחיר גורמת לירידה גדולה בכמות שאנשים קונים. במקרה כזה, היצרן והסוחר סופגים חלק גדול יותר מהמכס, כי העלאת המחיר יותר מדי פשוט הורגת את המכירות. אם לקונים אין תחליפים טובים (למשל, גימור או דגם ספציפי שרק קנדה מייצרת), הביקוש בלתי אלסטי, והעלות מתגלגלת כמעט במלואה לצרכן, כי אנשים ישלמו אותה בכל מקרה.\n\nזו בדיוק הסיבה שכלכלנים שעוקבים אחרי המכס החדש בין ארה\"ב לקנדה על רכב חלוקים בשאלה מי באמת \"מפסיד\": זה לא פשוט \"קנדה משלמת\" או \"אמריקה משלמת\" — זה תמהיל כלשהו של מרווחי היצרנים הקנדיים, מרווחי הסוחרים האמריקאים וכיסיהם של הקונים האמריקאים, כשהחלוקה המדויקת תלויה בכמה ניתנים דגמים שיוצרו בקנדה להחלפה בשוק האמריקאי. ככל ששרשרת אספקה משולבת ומתמחה יותר — כפי שתעשיית הרכב הצפון-אמריקאית באמת כזו — כך ההטלה האמיתית נוטה להיות מעורפלת ומפוזרת יותר, וזו גם הסיבה שמכסים על תעשיות משולבות היטב נוטים לייצר השפעות כלכליות מבולגנות יותר ממכסים על סחורות פשוטות וניתנות להחלפה."
+      },
+      "tags": [
+        "economics",
+        "tariffs",
+        "incidence"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-wto",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "1995: The World Trade Organization Comes Into Being",
+        "scroll": "On this day in 1995, the WTO replaced the GATT, institutionalizing the open-trade order that today's tariff escalations are now chipping away at.",
+        "coffee": "On January 1, 1995, the World Trade Organization formally came into existence, succeeding the General Agreement on Tariffs and Trade (GATT), which had governed international trade rules since 1948. The WTO gave the global trading system something GATT never fully had: a standing institution with binding dispute-resolution powers, able to rule on trade disputes between member states rather than relying on ad hoc negotiation rounds.\n\nIt mattered because it formalized decades of postwar momentum toward lowering tariffs and opening markets, on the theory that freer trade raises overall global output even when it creates losers in specific industries or countries. Today the WTO has 166 members covering over 98% of global trade and GDP.\n\nThe irony, three decades later, is sharp: on the same kind of day the WTO was built to make tariff escalation rarer and more rule-bound, 2027 opens with the US and Canada — both founding WTO members — locked in exactly the kind of unilateral tariff escalation the organization was designed to discourage.",
+        "deep": "## Background\n\nFor nearly fifty years after World War II, global trade rules ran through the General Agreement on Tariffs and Trade (GATT), established in 1948 as a provisional framework — it was meant to be part of a larger International Trade Organization that never actually got ratified by the US Congress. GATT worked through periodic negotiation \"rounds,\" each one a multi-year haggling process among member states to lower tariffs and agree on rules, with no permanent institutional body and no binding way to enforce outcomes beyond diplomatic pressure.\n\n## What happened\n\nThe Uruguay Round of GATT negotiations, which ran from 1986 to 1994, produced the 1994 Marrakesh Agreement, which created the World Trade Organization as GATT's permanent successor. The WTO came into being on January 1, 1995, headquartered in Geneva. The crucial upgrade wasn't really about lowering tariffs further — GATT had already done a lot of that — but about institutionalizing enforcement: the WTO set up a standing Dispute Settlement Body that could hear complaints from member states, issue binding rulings, and authorize retaliatory measures against a country found to be violating its trade commitments. That's a structurally different thing from GATT's old model of diplomatic negotiation rounds with no court to appeal to.\n\n## Why it mattered then and matters now\n\nThe WTO's founding reflected a strong consensus, at the time, that freer trade was close to an unambiguous economic good: removing tariffs and trade barriers generally increases total economic output by letting countries specialize in what they produce most efficiently (the classical economic argument for comparative advantage), even though it can concentrate losses in specific industries or regions that lose out to foreign competition. The WTO's dispute-resolution machinery was meant to keep disagreements about that tradeoff inside a rules-based system, rather than spilling into unilateral tariff fights between individual countries.\n\nThat context is what makes today's headlines pointed. The US-Canada auto tariff escalation — a unilateral move by one WTO founding member against another, each raising the cost of the other's exports outside any binding WTO ruling — is precisely the kind of dispute the organization was built to channel into arbitration rather than tit-for-tat escalation. Whether the WTO's dispute mechanism still has real teeth to address a case like this, three decades after its founding and amid broader strain on the institution in recent years, is itself an open and contested question among trade economists.\n\n## What to watch next\n\nWatch whether Canada takes its objection to the new US auto tariff to the WTO's dispute-resolution process, or simply responds with its own retaliatory tariffs outside that system — the choice itself is a small but telling signal of how much faith either government still places in the institution founded on this exact date thirty-two years ago."
+      },
+      "he": {
+        "headline": "1995: ארגון הסחר העולמי נכנס לתוקף",
+        "scroll": "ב-1 בינואר 1995 ה-WTO החליף את הגאט\"ט, ומיסד את סדר הסחר הפתוח שהסלמות המכסים של היום מכרסמות בו כעת.",
+        "coffee": "ב-1 בינואר 1995 נכנס ארגון הסחר העולמי (WTO) רשמית לתוקף, והחליף את ההסכם הכללי בדבר מכסים וסחר (GATT), שניהל את כללי הסחר הבינלאומי מאז 1948. ה-WTO העניק למערכת הסחר הגלובלית משהו שלגאט\"ט מעולם לא היה במלואו: מוסד קבוע עם סמכויות ישוב סכסוכים מחייבות, שיכול לפסוק בסכסוכי סחר בין מדינות חברות במקום להסתמך על סבבי משא ומתן אד-הוק.\n\nזה היה חשוב כי זה מיסד עשרות שנים של תנופה שלאחר מלחמת העולם השנייה לקראת הורדת מכסים ופתיחת שווקים, מתוך התפיסה שסחר חופשי יותר מעלה את התפוקה העולמית הכוללת גם כשהוא יוצר מפסידים בתעשיות או מדינות ספציפיות. כיום ל-WTO יש 166 חברות המהוות יותר מ-98% מהסחר והתמ\"ג העולמיים.\n\nהאירוניה, שלושה עשורים לאחר מכן, חדה: באותו סוג של יום שבו ה-WTO נבנה כדי להפוך הסלמת מכסים לנדירה יותר ומוכפפת לכללים, 2027 נפתחת עם ארה\"ב וקנדה — שתיהן חברות מייסדות ב-WTO — נעולות בדיוק בסוג ההסלמה החד-צדדית של מכסים שהארגון תוכנן כדי להרתיע.",
+        "deep": "## רקע\n\nבמשך כמעט חמישים שנה אחרי מלחמת העולם השנייה, כללי הסחר העולמי פעלו דרך ההסכם הכללי בדבר מכסים וסחר (GATT), שהוקם ב-1948 כמסגרת זמנית — הוא נועד להיות חלק מארגון סחר בינלאומי גדול יותר שמעולם לא אושרר בפועל על ידי הקונגרס האמריקאי. ה-GATT פעל באמצעות \"סבבי\" משא ומתן תקופתיים, שכל אחד מהם היה תהליך מיקוח רב-שנתי בין מדינות חברות להורדת מכסים והסכמה על כללים, ללא גוף מוסדי קבוע וללא דרך מחייבת לאכוף תוצאות מעבר ללחץ דיפלומטי.\n\n## מה קרה\n\nסבב אורוגוואי של משא ומתן ה-GATT, שנמשך מ-1986 עד 1994, הניב את הסכם מרקש משנת 1994, שיצר את ארגון הסחר העולמי כיורש הקבוע של ה-GATT. ה-WTO נכנס לתוקף ב-1 בינואר 1995, ומשכנו בז'נבה. השדרוג הקריטי לא היה בעצם הורדת מכסים נוספת — ה-GATT כבר עשה הרבה מזה — אלא מיסוד האכיפה: ה-WTO הקים גוף ישוב סכסוכים קבוע שיכול לשמוע תלונות ממדינות חברות, להוציא פסיקות מחייבות, ולאשר אמצעי תגמול נגד מדינה שנמצאה מפרה את התחייבויות הסחר שלה. זה דבר שונה מבחינה מבנית מהמודל הישן של ה-GATT, של סבבי משא ומתן דיפלומטיים בלי בית משפט לערער אליו.\n\n## למה זה היה חשוב אז וחשוב גם עכשיו\n\nייסוד ה-WTO שיקף הסכמה רחבה, באותה תקופה, שסחר חופשי יותר הוא כמעט ללא עוררין דבר חיובי כלכלית: הסרת מכסים וחסמי סחר בדרך כלל מגדילה את התפוקה הכלכלית הכוללת על ידי כך שהיא מאפשרת למדינות להתמחות במה שהן מייצרות ביעילות הגבוהה ביותר (הטיעון הכלכלי הקלאסי ליתרון יחסי), גם אם זה עלול לרכז הפסדים בתעשיות או אזורים ספציפיים שמפסידים בתחרות מול יבוא זר. מנגנון ישוב הסכסוכים של ה-WTO נועד לשמור על מחלוקות בנוגע לפשרה הזו בתוך מערכת מבוססת כללים, ולא לאפשר להן לגלוש לתגרות מכסים חד-צדדיות בין מדינות בודדות.\n\nהקשר הזה הוא מה שהופך את הכותרות של היום לחדות. הסלמת המכסים בין ארה\"ב לקנדה על רכב — מהלך חד-צדדי של חברה מייסדת אחת ב-WTO נגד חברה מייסדת אחרת, כשכל אחת מעלה את עלות היצוא של השנייה מחוץ לכל פסיקה מחייבת של ה-WTO — היא בדיוק סוג הסכסוך שהארגון נבנה כדי לתעל לבוררות במקום להסלמה הדדית. האם למנגנון יישוב הסכסוכים של ה-WTO עדיין יש שיניים אמיתיות להתמודד עם מקרה כזה, שלושה עשורים אחרי ייסודו ובצל מתח רחב יותר על המוסד בשנים האחרונות, היא עצמה שאלה פתויה ושנויה במחלוקת בקרב כלכלני סחר.\n\n## מה לעקוב הלאה\n\nכדאי לעקוב אחרי השאלה אם קנדה תעביר את התנגדותה למכס הרכב האמריקאי החדש להליך יישוב הסכסוכים של ה-WTO, או פשוט תגיב במכסי תגמול משלה מחוץ למערכת הזו — הבחירה עצמה היא סימן קטן אך מגלה עד כמה כל אחת מהממשלות עדיין נותנת אמון במוסד שנוסד בדיוק בתאריך הזה לפני שלושים ושתיים שנה."
+      },
+      "tags": [
+        "on-this-day",
+        "wto",
+        "trade"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "1995: The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+          "url": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+        }
+      ]
+    }
+  ]
+}

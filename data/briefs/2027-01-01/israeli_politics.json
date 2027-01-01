@@ -1,0 +1,147 @@
+{
+  "section": "israeli_politics",
+  "date": "2027-01-01",
+  "title_en": "Israeli Politics",
+  "title_he": "פוליטיקה ישראלית",
+  "default_lang": "he",
+  "generated_at": "2027-01-01T03:56:37+00:00",
+  "stories": [
+    {
+      "id": "security-cabinet-iran",
+      "kind": "news",
+      "en": {
+        "headline": "Israel's Security Cabinet Weighs a Possible Iran Escalation, as Netanyahu Warns of Chemical Weapons",
+        "scroll": "Israel's security cabinet met for three hours over a possible US return to strikes on Iran, while opposition leader Netanyahu separately warned of Iran's chemical-weapons threat.",
+        "coffee": "Israel's security cabinet, chaired by PM Gadi Eizenkot, met for roughly three hours on Thursday evening, right after US Vice President JD Vance met with National Security Council head Nitzan Alon. The session focused on the possibility that President Trump will decide to resume military operations against Iran, after diplomatic efforts to bring Tehran back to the table went nowhere. A political source said it's still too early to know whether a strike will actually happen.\n\nSeparately, opposition leader Benjamin Netanyahu warned in a television interview that Iran's chemical-weapons program is \"a very large threat to Israel,\" arguing that the chemical arsenal is what actually enables Iran's nuclear program to keep advancing. His comments came days after reports that Israel's defense establishment had reopened internal discussion of Iran's chemical weapons.\n\nPM Eizenkot, for his part, sent Trump an unusual New Year's greeting letter, obtained by Walla, framed around hope and resilience rather than policy — a notably different tone from Netanyahu's public alarm. As of now, Trump has made no decision.",
+        "deep": "## Background\n\nWhether the US will resume major operations against Iran returned to the table in recent days, after this year's earlier round of strikes paused rather than ended the confrontation. In Israel, the question lands on the desk of a still-new government: PM Gadi Eizenkot was sworn in only in December, and a central part of the security posture he is trying to build is tight coordination with Washington on any move against Iran, rather than independent action.\n\n## The story\n\nVP Vance's meeting with National Security Council head Nitzan Alon came directly before the security cabinet convened for its three-hour session under Eizenkot. According to political sources, no operational decision came out of the meeting; the emphasis was on reading where Washington's decision-making is heading. That the Israeli discussion happened immediately after Trump's own security consultation at his Florida estate underscores how much Israel is trying to stay synchronized with the American decision rather than risk acting on its own.\n\nAlongside the government discussion, Netanyahu chose to push Iran's chemical-weapons program into the public conversation, days after Walla reported the defense establishment had reopened the issue internally. He described the chemical arsenal as \"a very large threat\" and argued it's what actually lets Iran's nuclear program keep moving forward — a framing that positions him, from the opposition, as someone still trying to shape the security agenda from outside government. Eizenkot, by contrast, chose an entirely different register for his outward messaging: an official New Year's letter to Trump built around hope and resilience, not a policy statement.\n\n## Why it matters\n\nThe gap between Netanyahu's public tone and Eizenkot's official one isn't just stylistic. It reflects two different communications strategies toward a crisis where Israel itself doesn't control the central decision — that sits in Washington. Netanyahu, from the opposition, can afford to sound the alarm loudly and push for action; Eizenkot, as the prime minister who would own the actual consequences, is being deliberately cautious and diplomatic, signaling simultaneously to the Israeli public and to the White House.\n\n## What to watch next\n\nThe central question remains whether and how a US decision comes in the next few days, and whether Israel will be required to take its own operational stance. Also worth watching: whether the public debate over Iran's chemical weapons turns into a concrete policy or defense step, and how Netanyahu continues trying to shape the security agenda from the opposition benches."
+      },
+      "he": {
+        "headline": "הקבינט המדיני-ביטחוני דן באפשרות לחידוש המערכה באיראן, ונתניהו מזהיר מנשק כימי",
+        "scroll": "הקבינט המדיני-ביטחוני בראשות איזנקוט התכנס לשלוש שעות בצל השיקול האמריקאי לחדש את התקיפות באיראן, ונתניהו הזהיר בנפרד מאיום הנשק הכימי האיראני.",
+        "coffee": "הקבינט המדיני-ביטחוני בראשות ראש הממשלה גדי איזנקוט התכנס הערב (חמישי) לישיבה שנמשכה כשלוש שעות, לאחר שסגן הנשיא האמריקאי ג'יי.די ואנס נפגש עם ראש המועצה לביטחון לאומי ניצן אלון. במוקד הדיון עמדה האפשרות שנשיא ארה\"ב דונלד טראמפ יחליט לחדש את המערכה הצבאית נגד איראן, לאחר שהמאמצים הדיפלומטיים להשיב את טהראן לשולחן המשא ומתן לא נשאו פרי. גורם מדיני אמר כי עדיין מוקדם להעריך אם תקיפה אכן תצא לפועל.\n\nבמקביל, ראש האופוזיציה בנימין נתניהו התריע בריאיון לערוץ 14 מפני הנשק הכימי של איראן, ואמר כי מדובר ב\"איום גדול מאוד על ישראל\", וכי הנשק הכימי הוא זה שמאפשר בפועל את המשך תוכנית הגרעין. דבריו הגיעו לאחר שוואלה חשף כי מערכת הביטחון הישראלית פתחה בדיון מחודש בסוגיית הנשק הכימי האיראני.\n\nראש הממשלה איזנקוט, מצדו, בחר לשגר לטראמפ איגרת ברכה לשנה האזרחית החדשה שהגיעה לידי וואלה מלשכתו, ובה ניסה להעביר מסר של תקווה וחוסן על רקע התקופה המורכבת. בשלב זה טראמפ טרם קיבל החלטה.",
+        "deep": "## הרקע\n\nהשאלה אם ארה\"ב תחדש את המערכה הצבאית נגד איראן חזרה לשולחן בימים האחרונים, אחרי שסבב התקיפות הקודם השנה לא סיים את העימות אלא רק השהה אותו. בישראל, הנושא מגיע לשולחן ממשלה חדשה יחסית: ראש הממשלה גדי איזנקוט הושבע רק בדצמבר, ומרכיב מרכזי בתפיסת הביטחון שהוא מנסה לבנות הוא תיאום הדוק עם וושינגטון על כל מהלך אפשרי באיראן.\n\n## הסיפור\n\nהפגישה בין סגן הנשיא ואנס לראש המועצה לביטחון לאומי ניצן אלון קדמה ישירות לכינוס הקבינט המדיני-ביטחוני, שנמשך כשלוש שעות בהובלת איזנקוט. בדיון, כך על פי גורמים מדיניים, לא התקבלה כל החלטה אופרטיבית, והדגש היה על הערכת מצב לגבי הכיוון שאליו נוטה וושינגטון. העובדה שהדיון בישראל מתקיים מייד לאחר התייעצות ביטחונית שכינס טראמפ בעצמו באחוזתו בפלורידה ממחישה עד כמה ישראל מנסה להישאר מסונכרנת עם קבלת ההחלטות האמריקאית, ולא להיגרר למהלך עצמאי.\n\nבמקביל לדיון הממשלתי, נתניהו בחר להעלות את סוגיית הנשק הכימי האיראני לסדר היום הציבורי, ימים ספורים אחרי שוואלה פרסם כי מערכת הביטחון דנה מחדש בנושא. נתניהו תיאר את הנשק הכימי כ\"איום גדול מאוד\" וטען שהוא מה שמאפשר בפועל את תוכנית הגרעין של איראן להתקדם — טענה שמציבה אותו, כראש האופוזיציה, כמי שמנסה להמשיך ולעצב את סדר היום הביטחוני גם מחוץ לממשלה. איזנקוט, לעומתו, בחר לשדר מסר שונה לגמרי כלפי חוץ: איגרת ברכה רשמית לטראמפ לרגל השנה החדשה, שמנוסחת כמסר תקווה וחוסן, ולא כהצהרת מדיניות.\n\n## למה זה משנה\n\nהפער בין הטון הציבורי של נתניהו לטון הממשלתי הרשמי של איזנקוט הוא לא רק עניין סגנוני. הוא משקף שתי אסטרטגיות תקשורתיות שונות כלפי משבר שבו ישראל בעצמה אין לה שליטה על ההחלטה המרכזית — זו מתקבלת בוושינגטון. נתניהו, מנקודת מוצב האופוזיציה, יכול להרשות לעצמו להזהיר בקול רם ולדחוף לפעולה; איזנקוט, כראש ממשלה שנושא באחריות לתוצאות בפועל, נוקט זהירות וניסוח דיפלומטי, ומשדר בו-זמנית גם כלפי הציבור הישראלי וגם כלפי הבית הלבן.\n\n## מה לעקוב הלאה\n\nהשאלה המרכזית נותרת אם וכיצד תתקבל החלטה אמריקאית בימים הקרובים, ואם ישראל תידרש לנקוט עמדה אופרטיבית משלה. יש לעקוב גם אחרי האם הדיון הציבורי סביב הנשק הכימי האיראני יתורגם לצעד מדיני או ביטחוני קונקרטי מצד מערכת הביטחון, ואחרי האופן שבו נתניהו ימשיך לנסות לעצב את סדר היום הביטחוני מהאופוזיציה."
+      },
+      "tags": [
+        "iran",
+        "security-cabinet",
+        "eizenkot",
+        "netanyahu"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "נתניהו מזהיר מהנשק הכימי של איראן: \"איום גדול מאוד על ישראל\"",
+          "url": "https://www.walla.co.il/news/politics/383968951"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "ישראל ממתינה להכרעת טראמפ על חידוש המערכה באיראן: \"יחליט בתוך ימים\"",
+          "url": "https://www.walla.co.il/news/politics/383968938"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "בצל המתיחות מול איראן: המסר הלא שגרתי של איזנקוט לטראמפ",
+          "url": "https://www.walla.co.il/news/politics/383968921"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "אחרי הדיון הדרמטי אצל טראמפ: הקבינט יתכנס, הר המכוש במוקד",
+          "url": "https://www.walla.co.il/news/politics/383968887"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "טראמפ על תקיפה באיראן: אין שום דבר מיידי, אבל הם \"לא מתנהגים יפה\"",
+          "url": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000"
+        },
+        {
+          "outlet": "הארץ",
+          "title": "מקורות מדיניים: נמשכת הדריכות הגבוהה, הכדור נמצא בידיים של טראמפ או איראן",
+          "url": "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cd5d-d304-a5e7-fdff01270000"
+        }
+      ]
+    },
+    {
+      "id": "raam-coalition-talks",
+      "kind": "news",
+      "en": {
+        "headline": "Ra'am Is in Talks to Join Eizenkot's Government, and Pushing to Freeze Negev Demolitions",
+        "scroll": "Ra'am MK Ibrahim al-Turi says his party is negotiating to join the governing coalition while separately pressing to freeze the demolition of unauthorized homes in the Negev.",
+        "coffee": "Ra'am MK Ibrahim al-Turi revealed that his party is in talks to join PM Gadi Eizenkot's government. He said Ra'am is simultaneously cooperating with the government, even without formal membership, to freeze home demolitions in the Negev, aiming to recreate a mechanism he says worked during the 2021-2022 Bennett-Lapid government, when Ra'am was part of that coalition.\n\nThe move comes alongside a wide-ranging interview party leader Mansour Abbas gave to the Italian paper La Stampa, in which he again called Hamas a terrorist organization, called for a new Palestinian leadership that would adopt David Ben-Gurion's approach, and made clear he accepts Israel's Jewish identity — messaging that looks like preparation for a possible role inside government.\n\nIf the talks succeed, it would further expand Eizenkot's new coalition and mark the first time an Arab party formally rejoins a governing coalition since the Bennett-Lapid government.",
+        "deep": "## Background\n\nRa'am was part of the Bennett-Lapid coalition in 2021-2022, a period during which, according to MK al-Turi, an effective freeze on unauthorized home demolitions in the Negev was achieved — a central issue for the Bedouin public the party represents. Since Ra'am left that coalition and power passed to Netanyahu-led governments and then to the current Eizenkot government, the demolitions issue has resurfaced as an ongoing point of friction between Bedouin residents and state authorities.\n\n## The story\n\nAl-Turi's disclosure that Ra'am is now negotiating formal entry into Eizenkot's government combines two parallel tracks: coalition negotiations on one hand, and operational cooperation with the current government even without formal membership on the other — with the stated goal of pushing for a Negev demolition freeze before the membership question is even resolved. Pursuing both tracks at once reflects an attempt by Ra'am to maximize its leverage regardless of how long the political negotiation takes.\n\nThe timing isn't incidental: the wide-ranging interview party leader Mansour Abbas gave to Italy's La Stampa appears designed to position Ra'am as a legitimate governing partner in the eyes of both international and domestic audiences. Abbas again called Hamas a terrorist organization, called for a new Palestinian leadership in the mold of Ben-Gurion, and made clear he accepts Israel's Jewish identity — three statements that deliberately distance him from Palestinian national political discourse and move him toward language that an Eizenkot government, which partly relies on Arab support, can comfortably embrace.\n\n## Why it matters\n\nA possible Ra'am accession would further expand an Eizenkot coalition that already rests unusually on partners from different political camps. An Arab party formally returning to a governing coalition — for the first time since Bennett-Lapid — would be both a political and a social marker, particularly against the backdrop of current tension between the Arab public and broader Israeli society, reflected among other things in the wave of right-wing protests against the government.\n\n## What to watch next\n\nWatch how the formal talks between Ra'am and Eizenkot progress, whether the joint pressure actually produces a Negev demolition freeze even without formal government membership, and how the coalition's other partners react to the possibility that Ra'am formally joins."
+      },
+      "he": {
+        "headline": "רע\"מ מנהלת מגעים להצטרפות לממשלת איזנקוט, ולוחצת להקפאת ההריסות בנגב",
+        "scroll": "ח\"כ איברהים אל-טורי מרע\"מ חושף כי מפלגתו מנהלת משא ומתן על הצטרפות לממשלה, ובמקביל פועלת להקפאת הריסות הבתים הבלתי מורשים בנגב.",
+        "coffee": "ח\"כ איברהים אל-טורי מרע\"מ חשף כי מפלגתו מנהלת מגעים על הצטרפות לממשלתו של ראש הממשלה גדי איזנקוט. לדבריו, רע\"מ פועלת במקביל בשיתוף פעולה עם הממשלה להקפאת הריסות בתים בנגב, במטרה לשחזר מנגנון דומה לזה שלטענתו הביא להקפאת ההריסות בתקופת ממשלת בנט-לפיד בשנים 2021–2022, כשרע\"מ הייתה אז חלק מהקואליציה.\n\nהמהלך מגיע על רקע ראיון נרחב שנתן יו\"ר המפלגה, ח\"כ מנסור עבאס, לעיתון האיטלקי \"לה סטמפה\", ובו חזר והגדיר את חמאס כארגון טרור, קרא להקמת הנהגה פלסטינית חדשה שתאמץ את דרכו של דוד בן-גוריון, והבהיר כי הוא מקבל את זהותה היהודית של מדינת ישראל — מסרים שנראים כהכנה לתפקיד אפשרי בתוך הממשלה.\n\nאם המגעים יבשילו, מדובר בהרחבה נוספת של קואליציית איזנקוט החדשה, וחזרה של מפלגה ערבית לשותפות ממשלתית פורמלית בפעם הראשונה מאז ממשלת בנט-לפיד.",
+        "deep": "## הרקע\n\nרע\"מ הייתה חלק מקואליציית בנט-לפיד בשנים 2021–2022, תקופה שבה לדברי ח\"כ אל-טורי הושגה הקפאה בפועל של הריסות בתים בלתי מורשים בנגב — נושא מרכזי עבור הציבור הבדואי שהמפלגה מייצגת. מאז פרישת רע\"מ מהקואליציה ומעבר השלטון לממשלות בראשות נתניהו, ולאחר מכן לממשלת איזנקוט הנוכחית, נושא ההריסות חזר לעלות כחיכוך מתמשך בין התושבים הבדואים לרשויות המדינה.\n\n## הסיפור\n\nהחשיפה של אל-טורי, לפיה רע\"מ מנהלת כעת מגעים להצטרפות רשמית לממשלת איזנקוט, משלבת שני מסלולים במקביל: משא ומתן קואליציוני מצד אחד, ושיתוף פעולה מבצעי מול הממשלה הנוכחית, גם בלי חברות רשמית, מצד שני — כשהמטרה המוצהרת היא ללחוץ להקפאת הריסות בנגב עוד לפני שההצטרפות עצמה תושלם. הבחירה לפעול בשני המסלולים בו-זמנית משקפת ניסיון של רע\"מ למקסם את מינוף ההשפעה שלה, גם אם המשא ומתן הפוליטי יתארך.\n\nהתזמון אינו מקרי: הראיון הנרחב שנתן יו\"ר המפלגה מנסור עבאס לעיתון האיטלקי \"לה סטמפה\" משקף לכאורה ניסיון למצב את רע\"מ כשותפה ממשלתית לגיטימית בעיני קהלים בינלאומיים ומקומיים כאחד. עבאס חזר בראיון והגדיר את חמאס ארגון טרור, קרא להנהגה פלסטינית חדשה שתלך בדרכו של בן-גוריון, והבהיר שהוא מקבל את זהותה היהודית של ישראל — שלוש אמירות שמרחיקות אותו במכוון מהשיח הפוליטי הפלסטיני-לאומי ומקרבות אותו לשפה שממשלת איזנקוט, שמבוססת חלקית על תמיכה ערבית, יכולה לאמץ בנוחות.\n\n## למה זה משנה\n\nהצטרפות אפשרית של רע\"מ תהיה הרחבה נוספת של קואליציית איזנקוט, שכבר נשענת באופן יוצא דופן על שילוב של שותפים שמקורם במחנות פוליטיים שונים. חזרת מפלגה ערבית לשותפות ממשלתית פורמלית — לראשונה מאז ממשלת בנט-לפיד — תהיה גם סמן פוליטי וגם סמן חברתי, בפרט על רקע המתיחות הנוכחית בין הציבור הערבי לחברה הישראלית הרחבה, המתבטאת בין היתר בגל ההפגנות של הימין נגד הממשלה.\n\n## מה לעקוב הלאה\n\nיש לעקוב אחרי התקדמות המגעים הפורמליים בין רע\"מ לאיזנקוט, אחרי השאלה אם הלחץ המשותף אכן יוביל להקפאת הריסות בנגב גם בלי חברות רשמית בממשלה, ואחרי האופן שבו שותפי הקואליציה האחרים יגיבו לאפשרות שרע\"מ תצטרף רשמית."
+      },
+      "tags": [
+        "raam",
+        "coalition",
+        "negev",
+        "mansour-abbas"
+      ],
+      "sources": [
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "רע\"מ: אנחנו מנהלים מגעים להצטרפות לממשלה ולוחצים להקפאת ההריסות בנגב",
+          "url": "https://www.walla.co.il/news/politics/383968777"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "מנסור עבאס: \"חמאס ארגון טרור, הפלסטינים צריכים ללמוד מבן-גוריון\"",
+          "url": "https://www.walla.co.il/news/politics/383968889"
+        }
+      ]
+    },
+    {
+      "id": "anti-government-protests",
+      "kind": "news",
+      "en": {
+        "headline": "Anti-Government Protests Continue, as the State Weighs Civil Suits Against Rioters",
+        "scroll": "Hundreds protested nationwide against the government, roughly 290 suspects have been arrested in three weeks, and prosecutors are weighing civil suits against rioters who damaged property.",
+        "coffee": "The wave of right-wing protests against PM Gadi Eizenkot's government continued across the country: hundreds gathered Thursday evening at key intersections, including Azrieli Junction in Tel Aviv and outside Yair Golan's home in Rosh HaAyin, and blocked the entrance to Jerusalem. According to Haaretz tracking, roughly 290 suspects have been arrested over the past three weeks in rioting linked to the protests. Prosecutors are preparing to file civil suits against the rioters to recover the cost of property damage, estimated in the millions of shekels, as well as harm to police officers and Arab citizens who were attacked.\n\nOpposition leader Benjamin Netanyahu, concerned about international damage to his image as \"a leader who lost and is sending violence into the streets,\" recruited a former international spokesperson for the national public-diplomacy apparatus to help present the protests to the world differently. Separately, Zehut party chairman Moshe Feiglin called on police officers to refuse orders if told to throw stun grenades into crowds of protesters, ahead of the main Saturday-night protest planned in Tel Aviv.",
+        "deep": "## Background\n\nThe wave of protests began shortly after PM Gadi Eizenkot's government was sworn in on December 10, and has since expanded — from the main gathering point on Kaplan Street in Tel Aviv to additional locations nationwide, from Haifa to Mitzpe Ramon. Many of the protesters are right-wing supporters opposed to the new government and its composition, and the protests have been accompanied by episodes of violence, arson of trash bins, and property damage in residential streets, leading to a broad wave of arrests.\n\n## The story\n\nThursday evening's protest followed the pattern that has repeated for three weeks: gathering at key junctions like Azrieli in Tel Aviv, blocking the entrance to Jerusalem, and a targeted protest outside Yair Golan's home in Rosh HaAyin. According to Haaretz's tracking, roughly 290 suspects have been arrested in the past three weeks in rioting tied to the protests — a figure that signals the scale of enforcement being deployed against the unrest.\n\nIn response to extensive financial damage to public and private property, estimated in the millions of shekels, and to harm suffered by police officers and Arab citizens attacked by protesters, prosecutors intend to place the cost of the damage on the rioters themselves through civil suits. They have already approached police for evidence, including in cases where no criminal charges were filed — a move that extends the state's enforcement toolkit beyond the ordinary criminal process.\n\nAlongside that, a separate battle is underway over the protest movement's international image. Opposition leader Benjamin Netanyahu, per Walla's reporting, is concerned about how foreign media portray him as \"a leader who lost and is sending violence into the streets,\" and recruited a former international spokesperson for the national public-diplomacy apparatus to try to present the protests to international audiences differently. Zehut chairman Moshe Feiglin, by contrast, appealed directly to police officers, calling on them to refuse orders if told to throw stun grenades into crowds of protesters, ahead of the main Saturday-night protest planned in Tel Aviv, where he himself is expected to speak.\n\n## Why it matters\n\nThe tension between the protest movement and police, and between the protests and Israel's international image, is becoming a separate arena of struggle from the original policy dispute itself. The use of civil suits, Feiglin's call for police non-compliance, and Netanyahu's attempt to rebrand the protests abroad all signal that the confrontation is shifting from a dispute over policy to a struggle over legitimacy and over the state's own enforcement tools.\n\n## What to watch next\n\nWatch the main Saturday-night protest planned in Tel Aviv, how police respond to Feiglin's call for non-compliance, and how the prosecutors' planned civil suits against rioters progress."
+      },
+      "he": {
+        "headline": "גל ההפגנות נגד ממשלת איזנקוט נמשך, והמדינה שוקלת תביעות אזרחיות נגד המפרעים",
+        "scroll": "מאות הפגינו ברחבי הארץ נגד הממשלה, כ-290 חשודים נעצרו בשלושה שבועות, והפרקליטות שוקלת להגיש תביעות אזרחיות נגד מפרעים שגרמו נזק לרכוש.",
+        "coffee": "גל ההפגנות של הימין נגד ממשלת גדי איזנקוט נמשך ברחבי הארץ: מאות מפגינים התאספו הערב (חמישי) בצמתים מרכזיים ובהם צומת עזריאלי בתל אביב וליד ביתו של יאיר גולן בראש העין, וחסמו את הכניסה לירושלים. לפי מעקב \"הארץ\", כ-290 חשודים נעצרו בשלושת השבועות האחרונים בפרעות שליוו את ההפגנות. בפרקליטות נערכים להגיש תביעות אזרחיות נגד המתפרעים כדי להשית עליהם את עלות הנזק לרכוש, שנאמד במיליונים, ולפגיעה בשוטרים ובאזרחים ערבים שהותקפו.\n\nראש האופוזיציה בנימין נתניהו, המוטרד מהנזק הבינלאומי לתדמיתו כ\"מנהיג שהפסיד ומוציא אלימות לרחובות\", גייס את מי שעד לאחרונה שימש דובר בינלאומי של מערך ההסברה הלאומי כדי לתווך את המחאות לעולם. במקביל, יו\"ר מפלגת זהות משה פייגלין קרא לשוטרים לסרב פקודה אם יידרשו לזרוק רימוני הלם לעבר קהל מפגינים, לקראת ההפגנה המרכזית שצפויה במוצאי שבת בתל אביב.",
+        "deep": "## הרקע\n\nגל ההפגנות החל זמן קצר לאחר השבעת ממשלת גדי איזנקוט ב-10 בדצמבר, ומאז הוא הולך ומתרחב: מהפגנה מרכזית ברחוב קפלן בתל אביב לשורת מוקדים נוספים ברחבי הארץ, מחיפה ועד מצפה רמון. חלק מהמפגינים הם תומכי הימין שמתנגדים לממשלה החדשה ולהרכבה, ובמקביל נרשמו פרקי אלימות, הצתת פחים והשחתת רכוש ברחובות מגורים, מה שהוביל לגל מעצרים נרחב.\n\n## הסיפור\n\nההפגנה של הערב (חמישי) שיקפה את התבנית שחוזרת על עצמה מזה שלושה שבועות: התאספות בצמתים מרכזיים כמו צומת עזריאלי בתל אביב, חסימת הכניסה לירושלים, והפגנה ממוקדת ליד ביתו של יאיר גולן בראש העין. לפי מעקב של \"הארץ\", כ-290 חשודים נעצרו בשלושת השבועות האחרונים בפרעות שליוו את ההפגנות — מספר שמצביע על היקף האכיפה הננקט מול המחאה.\n\nבתגובה לנזק הכספי הנרחב לרכוש ציבורי ופרטי, שנאמד במיליוני שקלים, ולפגיעה בשוטרים ובאזרחים ערבים שהותקפו בידי מפגינים, בפרקליטות מתכוונים להשית את עלות הנזק על המתפרעים עצמם באמצעות תביעות אזרחיות. לשם כך כבר פנו למשטרה בבקשה לקבל ראיות, כולל במקרים שבהם לא הוגש נגד החשודים אישום פלילי — מהלך שמרחיב את כלי האכיפה של המדינה מעבר להליך הפלילי הרגיל.\n\nבמקביל מתנהל מאבק על הדימוי הבינלאומי של המחאה. ראש האופוזיציה בנימין נתניהו, לפי דיווחי וואלה, מוטרד מהאופן שבו הוא מוצג בתקשורת הזרה כ\"מנהיג שהפסיד ומוציא אלימות לרחובות\", וגייס לצורך כך מי ששימש עד לאחרונה דובר בינלאומי של מערך ההסברה הלאומי, בניסיון לתווך את המחאות לקהל הבינלאומי באופן שונה. יו\"ר מפלגת זהות משה פייגלין, לעומת זאת, פנה ישירות לשוטרים וקרא להם לסרב פקודה אם יידרשו להשליך רימוני הלם לתוך קהל מפגינים, לקראת ההפגנה המרכזית הצפויה במוצאי שבת בתל אביב, שבה הוא עצמו אמור לנאום.\n\n## למה זה משנה\n\nהמתיחות בין המחאה למשטרה, ובין המחאה לדימוי הבינלאומי של ישראל, הופכת לזירת מאבק נפרדת מעצם תוכן המחלוקת הפוליטית המקורית. השימוש בתביעות אזרחיות, קריאתו של פייגלין לאי-ציות משטרתי, והניסיון של נתניהו למתג את המחאה כלפי חוץ — כל אלה מסמנים שהעימות עובר משלב של מחלוקת על מדיניות לשלב של מאבק על לגיטימיות ועל כלי האכיפה של המדינה עצמה.\n\n## מה לעקוב הלאה\n\nיש לעקוב אחרי ההפגנה המרכזית הצפויה במוצאי שבת בתל אביב, אחרי האופן שבו המשטרה תתמודד עם הקריאה של פייגלין לאי-ציות, ואחרי התקדמות התביעות האזרחיות שמתכננת הפרקליטות נגד המתפרעים."
+      },
+      "tags": [
+        "protests",
+        "netanyahu",
+        "police",
+        "rule-of-law"
+      ],
+      "sources": [
+        {
+          "outlet": "הארץ",
+          "title": "מאות הפגינו הערב נגד הממשלה וחסמו את הכניסה לירושלים",
+          "url": "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "בפרקליטות נערכים: תביעות אזרחיות יוגשו נגד המתפרעים בהפגנות",
+          "url": "https://www.ynet.co.il/news/article/yokra15008182"
+        },
+        {
+          "outlet": "ynet — חדשות",
+          "title": "מחיפה ועד מצפה רמון: הפגנות נגד הממשלה בשורת מוקדים",
+          "url": "https://www.ynet.co.il/news/article/hy0atznz7e"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "המהלך המסקרן של נתניהו: מגייס את דובר מערך ההסברה לשעבר כדי להסביר לעולם את המחאה",
+          "url": "https://www.walla.co.il/news/politics/383968929"
+        },
+        {
+          "outlet": "וואלה! — פוליטי מדיני",
+          "title": "פייגלין קורא לשוטרים לסרב פקודה לקראת הפגנות הימין",
+          "url": "https://www.walla.co.il/news/politics/383968942"
+        }
+      ]
+    }
+  ]
+}

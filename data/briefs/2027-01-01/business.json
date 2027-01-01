@@ -1,0 +1,76 @@
+{
+  "section": "business",
+  "date": "2027-01-01",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2027-01-01T03:56:37+00:00",
+  "stories": [
+    {
+      "id": "us-canada-auto-tariff-escalation",
+      "kind": "analysis",
+      "en": {
+        "headline": "Trump Raises Canadian Auto Tariffs to 35%, Testing How Integrated Supply Chains Absorb a Trade War",
+        "scroll": "Trump raised the US tariff on Canadian-made cars from 25% to 35%, a move that lands hardest on an auto industry where parts often cross the US-Canada border several times before a car is finished.",
+        "coffee": "President Trump raised the US tariff on autos imported from Canada to 35%, up from 25%, in the latest escalation of his trade war — drawing an immediate rebuke from Canadian Prime Minister Mark Carney, who warned it threatens to worsen an already-strained affordability crisis for consumers on both sides of the border.\n\nThe reason this tariff hits harder than a typical import tax is structural: the North American auto industry isn't really \"Canadian cars\" versus \"American cars.\" Under decades of integration formalized through NAFTA and then the USMCA, a single vehicle's components routinely cross the US-Canada border multiple times as engines, transmissions, and subassemblies move between plants on both sides before final assembly. A tariff applied once at the border, in other words, can effectively compound every time a partially finished part re-crosses it.\n\nWhat to watch: whether automakers absorb the cost in their margins, pass it on to sticker prices, or shift production — and whether Canada retaliates in kind, which is the standard next move in a tariff escalation and the thing that turns a one-sided tax into a genuine trade war.",
+        "deep": "## Background\n\nFor three decades, the North American auto industry has been built around the assumption that the US, Canadian and Mexican markets function as one production zone. Under NAFTA (1994) and its successor the USMCA (2020), tariffs on qualifying vehicles and parts were eliminated specifically to let automakers build supply chains that cross borders freely: an engine block cast in Ontario might be shipped to Michigan for machining, then back to Ontario for final assembly, then exported again as a finished car. That structure is why the US and Canadian auto sectors are often described as the second-largest integrated automotive market in the world, behind only China's domestic industry.\n\n## The story\n\nTrump's move raises the tariff on Canadian-built vehicles from 25% to 35%, continuing a pattern of tariff escalation that has run through his second term. Carney's government called the move an escalation of the trade war and warned of its effect on affordability — a loaded word in Canadian politics right now, given that housing and living costs were already a central economic grievance heading into 2027. The tariff lands on an industry that employs hundreds of thousands of workers directly and indirectly on both sides of the border, concentrated in Ontario and the US Midwest.\n\n## How tariffs actually work through a supply chain\n\nThis is the economics lesson worth sitting with: a tariff is usually described as a tax on imports, but its real incidence — who actually ends up paying it — depends on *where* in a supply chain it's applied and how elastic demand is. On a simple finished import, the importer pays the tariff at the border and then decides how much of that cost to pass on to the consumer through higher prices versus absorbing it by cutting margins; how much gets passed through depends on how price-sensitive buyers are (their demand elasticity) and how much pricing power the seller has.\n\nBut in a supply chain as integrated as North American autos, a single vehicle's components can cross the border more than once before the car is finished, and each crossing can, in principle, trigger tariff exposure again — unless the parts qualify for an exemption under the USMCA's rules-of-origin provisions, which require a minimum share of North American content and labor paid above a wage floor to qualify for tariff-free treatment. A 35% tariff that nominally targets \"Canadian cars\" therefore doesn't just tax Canadian exporters; it raises costs throughout a binational production process, which is why economists generally expect a meaningful share of the cost to surface in US sticker prices rather than being fully absorbed by Canadian manufacturers.\n\n## Second-order effects\n\nAutomakers face three basic options, and will likely mix all three: eat the margin hit, raise prices, or reroute production toward US-based plants to avoid the tariff altogether — the last of which is presumably the policy's actual goal, even if it takes years to materialize given how capital-intensive auto plants are to relocate. In the near term, expect higher prices on Canadian-built models sold in the US, pressure on automakers' 2027 earnings guidance, and continued friction in US-Canada relations just as both economies are already navigating a softer growth outlook.\n\n## What to watch next\n\nWatch for Canada's retaliatory response — likely tariffs targeting politically sensitive US exports — and watch whether automakers announce any production shifts. Also watch whether this tariff round gets folded into a broader USMCA renegotiation, since the agreement's terms were always designed to be revisited, and trade tensions like this one tend to accelerate that timeline."
+      },
+      "he": {
+        "headline": "טראמפ מעלה את המכס על מכוניות קנדיות ל-35%, ובוחן עד כמה שרשראות אספקה משולבות סופגות מלחמת סחר",
+        "scroll": "טראמפ העלה את המכס האמריקאי על מכוניות מתוצרת קנדה מ-25% ל-35% — צעד שפוגע במיוחד בתעשיית רכב שבה חלקים חוצים את הגבול בין ארה\"ב לקנדה מספר פעמים לפני שהמכונית מוכנה.",
+        "coffee": "הנשיא טראמפ העלה את המכס האמריקאי על מכוניות המיובאות מקנדה ל-35%, לעומת 25% קודם לכן, בהסלמה נוספת במלחמת הסחר שהוא מנהל — מהלך שזכה לגינוי מיידי מצד ראש ממשלת קנדה מארק קרני, שהזהיר כי הוא עלול להחמיר משבר יוקר מחיה שכבר כעת לוחץ על הצרכנים משני צדי הגבול.\n\nהסיבה שהמכס הזה פוגע חזק יותר ממס יבוא רגיל היא מבנית: תעשיית הרכב הצפון-אמריקאית אינה באמת \"מכוניות קנדיות\" מול \"מכוניות אמריקאיות\". בעקבות עשרות שנות אינטגרציה שעוגנו בהסכם הנפט\"א ולאחר מכן בהסכם ה-USMCA, מכונית בודדת עוברת לעיתים קרובות עם חלקיה — מנועים, תיבות הילוכים ומכלולים — מעבר לגבול בין ארה\"ב לקנדה מספר פעמים לפני ההרכבה הסופית. מכס שמוטל פעם אחת בגבול, במילים אחרות, יכול למעשה להצטבר בכל פעם שחלק מוגמר חלקית חוצה אותו מחדש.\n\nמה לעקוב: האם יצרני הרכב יספגו את העלות במרווחי הרווח שלהם, יגלגלו אותה למחירי המדבקה, או יעבירו ייצור — והאם קנדה תגיב בתגמול מקביל, הצעד הסטנדרטי הבא בהסלמת מכסים, וזה שהופך מס חד-צדדי למלחמת סחר של ממש.",
+        "deep": "## רקע\n\nבמשך שלושה עשורים נבנתה תעשיית הרכב הצפון-אמריקאית סביב ההנחה ששווקי ארה\"ב, קנדה ומקסיקו פועלים כאזור ייצור אחד. תחת הנפט\"א (1994) וההסכם שירש אותו, ה-USMCA (2020), בוטלו מכסים על כלי רכב וחלקים העומדים בתנאים מסוימים, במיוחד כדי לאפשר ליצרני הרכב לבנות שרשראות אספקה שחוצות גבולות בחופשיות: גוש מנוע שיוצק באונטריו עשוי להישלח למישיגן לעיבוד, לחזור לאונטריו להרכבה סופית, ולהיוצא שוב כמכונית מוגמרת. מבנה זה הוא הסיבה שסקטור הרכב של ארה\"ב וקנדה מתואר לעיתים קרובות כשוק הרכב המשולב השני בגודלו בעולם, אחרי התעשייה המקומית של סין בלבד.\n\n## הסיפור\n\nהמהלך של טראמפ מעלה את המכס על כלי רכב המיוצרים בקנדה מ-25% ל-35%, בהמשך לדפוס של הסלמת מכסים שאפיין את כהונתו השנייה. ממשלת קרני כינתה את המהלך הסלמה במלחמת הסחר והזהירה מהשפעתו על יוקר המחיה — מילה טעונה במיוחד בפוליטיקה הקנדית כרגע, בהינתן שעלויות דיור ומחיה היו כבר לפני כן תלונה כלכלית מרכזית לקראת 2027. המכס פוגע בתעשייה שמעסיקה מאות אלפי עובדים באופן ישיר ועקיף משני צדי הגבול, בריכוז באונטריו ובמערב התיכון האמריקאי.\n\n## איך מכסים פועלים בפועל לאורך שרשרת אספקה\n\nזה השיעור הכלכלי שכדאי להתעכב עליו: מכס מתואר בדרך כלל כמס על יבוא, אך ההטלה בפועל — מי שבאמת משלם אותו בסופו של דבר — תלויה ב*היכן* בשרשרת האספקה הוא מוטל ובמידת הגמישות של הביקוש. על יבוא מוגמר פשוט, היבואן משלם את המכס בגבול ואז מחליט כמה מהעלות הזו לגלגל לצרכן באמצעות מחירים גבוהים יותר, לעומת ספיגתה על ידי צמצום המרווח; כמה מהעלות אכן מתגלגלת תלוי ברגישות הקונים למחיר (האלסטיות של הביקוש שלהם) ובכוח התמחור של המוכר.\n\nאבל בשרשרת אספקה משולבת כמו זו של תעשיית הרכב הצפון-אמריקאית, חלקי מכונית בודדת יכולים לחצות את הגבול יותר מפעם אחת לפני שהמכונית מוגמרת, וכל חציה יכולה, באופן עקרוני, להפעיל חשיפה למכס מחדש — אלא אם החלקים עומדים בתנאי פטור במסגרת כללי המקור של ה-USMCA, המחייבים נתח מינימלי של תוכן ועבודה צפון-אמריקאיים בשכר מעל רף מסוים כדי לזכות ביחס פטור ממכס. מכס בשיעור 35% שמכוון נומינלית ל\"מכוניות קנדיות\" אינו מטיל אפוא מס רק על יצואנים קנדיים; הוא מעלה עלויות לאורך כל תהליך ייצור דו-לאומי, ולכן כלכלנים בדרך כלל צופים שנתח משמעותי מהעלות יתגלגל למחירי המדבקה בארה\"ב, ולא ייספג במלואו על ידי היצרנים הקנדיים.\n\n## השפעות מדרג שני\n\nיצרני הרכב ניצבים בפני שלוש אפשרויות בסיסיות, וסביר שישלבו בין כולן: לספוג את הפגיעה ברווחיות, להעלות מחירים, או להעתיק ייצור למפעלים מבוססי ארה\"ב כדי להימנע מהמכס כליל — האפשרות האחרונה היא ככל הנראה המטרה האמיתית של המדיניות, גם אם היא תתממש רק בעוד שנים בהינתן כמה הון-אינטנסיבית היא העתקת מפעלי רכב. בטווח הקרוב, צפויות עליות מחירים בדגמים קנדיים הנמכרים בארה\"ב, לחץ על תחזיות הרווחים של יצרני הרכב לשנת 2027, וחיכוך מתמשך ביחסי ארה\"ב-קנדה, בדיוק כששני הכלכלות כבר מתמודדות עם תחזית צמיחה חלשה יותר.\n\n## מה לעקוב הלאה\n\nיש לעקוב אחרי התגובה התגמולית הצפויה מצד קנדה — ככל הנראה מכסים שיכוונו ליצוא אמריקאי רגיש פוליטית — ואחרי השאלה אם יצרני רכב יכריזו על העתקות ייצור. כדאי לעקוב גם אחרי השאלה אם סבב המכסים הזה ישתלב במשא ומתן רחב יותר על חידוש הסכם ה-USMCA, שכן תנאי ההסכם תוכננו מלכתחילה להיבחן מחדש, ומתיחויות סחר כמו זו נוטות להאיץ את לוח הזמנים הזה."
+      },
+      "tags": [
+        "tariffs",
+        "trade-war",
+        "auto-industry",
+        "usmca"
+      ],
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4197.21,
+      "prev_close": 4231.0698,
+      "change_pct": -0.8,
+      "as_of": "2026-12-31"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7265.6099,
+      "prev_close": 7331.4399,
+      "change_pct": -0.9,
+      "as_of": "2026-12-31"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3722,
+      "prev_close": 3.3261,
+      "change_pct": 1.39,
+      "as_of": "2027-01-01"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.26,
+      "prev_close": 87.03,
+      "change_pct": 3.71,
+      "as_of": "2026-12-31"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 49212.4805,
+      "prev_close": 49938.2031,
+      "change_pct": -1.45,
+      "as_of": "2027-01-01"
+    }
+  }
+}

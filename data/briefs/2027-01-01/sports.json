@@ -1,0 +1,170 @@
+{
+  "section": "sports",
+  "date": "2027-01-01",
+  "title_en": "Sports",
+  "title_he": "ספורט",
+  "default_lang": "en",
+  "generated_at": "2027-01-01T03:56:37+00:00",
+  "stories": [
+    {
+      "id": "arsenal-barca-top-of-table",
+      "kind": "news",
+      "en": {
+        "headline": "Arsenal and Barça Both Sit Top of Their Leagues Heading Into 2027",
+        "scroll": "Neither favorite plays today, but both go into the new year top of the table: Arsenal lead the Premier League by 6 points, Barça lead La Liga by 8.",
+        "coffee": "Arsenal close out 2026 top of the Premier League on 41 points from 18 games, six clear of Manchester City, with a league-best +15 goal difference. Their recent run has been bumpy but effective: a 3-2 win over Manchester United (in a game where the Premier League's own panel later ruled United shouldn't even have had the penalty they scored from), a 1-1 draw at Crystal Palace, and a 1-2 win away at Fulham. They're next in action January 2 against Ipswich Town at home, before hosting Brentford on January 5. Off the pitch, 15-year-old academy forward Max Dowman signed his first professional contract, running through 2029 — a reminder of the pipeline behind the first team.\n\nBarcelona have been even more dominant: they top La Liga on 51 points from 18 games, eight points clear of Real Madrid, with a remarkable +53 goal difference. Their most recent result was a comfortable 3-0 win over Real Sociedad. They're on the road for both of their next two fixtures: at Espanyol on January 2 and at Osasuna on January 10.",
+        "deep": "## The standings\n\nNeither Arsenal nor Barcelona play today, but both enter 2027 exactly where their fans would want them: first place. Arsenal sit on 41 points after 18 Premier League games, six points ahead of second-placed Manchester City (35) and comfortably clear of Brighton (34) and Liverpool (33) in third and fourth. Their +15 goal difference is the best in the league. Barcelona's lead in La Liga is even larger on paper: 51 points after 18 games, eight points clear of Real Madrid (43) and thirteen clear of Atlético (38), with a goal difference of +53 that dwarfs the rest of the division.\n\n## Recent form\n\nArsenal's last three league games tell a story of resilience more than dominance. They beat Manchester United 3-2 on December 20 — though the Premier League's Key Match Incidents Panel later ruled that United's penalty in that game, scored as part of their comeback attempt, should never have been awarded, which retroactively makes the win look even better for Arsenal. They followed that with a 1-1 draw away at Crystal Palace on December 27, and then ground out a 1-2 win at Fulham on December 30 — three games, seven points, no defeats, but also no routine blowouts, which is typically read as a sign of a title-chasing team that's learned to win ugly rather than only when things click.\n\nBarcelona's form has been simpler to read: dominant. Their last league outing was a 3-0 win at home over Real Sociedad, continuing a season in which their goal difference (+53 across 18 games, an average of nearly 3 goals scored minus conceded per match) suggests a side not just winning but overwhelming opponents.\n\n## What's next\n\nArsenal host Ipswich Town on January 2 and Brentford on January 5 — two winnable home fixtures that, on paper, should extend their lead if results elsewhere hold. Barcelona face a tougher run on paper: back-to-back away games, first at Espanyol on January 2 and then at Osasuna on January 10, the kind of fixtures where a big favorite can occasionally stumble against a motivated underdog. Off the pitch, Arsenal's academy continues to produce: 15-year-old forward Max Dowman signing his first professional deal through 2029 is the latest sign of a well-stocked pipeline behind Mikel Arteta's first team, and reporting also links Arsenal with a move to rival Chelsea for winger Alex Scott in the January transfer window.\n\n## What to watch next\n\nWhether Arsenal can turn scrappy wins into the same kind of goal-difference dominance Barcelona are showing, and whether Barcelona's two away fixtures in a row expose any vulnerability now that they're the hunted rather than the hunter in La Liga."
+      },
+      "he": {
+        "headline": "גם ארסנל וגם ברצלונה נכנסות ל-2027 בפסגת הליגה שלהן",
+        "scroll": "אף אחת מהקבוצות האהובות לא משחקת היום, אבל שתיהן נכנסות לשנה החדשה בראש הטבלה: ארסנל מובילה בפרמייר ליג ביתרון 6 נקודות, וברצלונה מובילה בלה ליגה ביתרון 8.",
+        "coffee": "ארסנל מסיימת את 2026 בראש הפרמייר ליג עם 41 נקודות מ-18 משחקים, שש נקודות לפני מנצ'סטר סיטי, עם הפרש השערים הטוב בליגה (+15). הרצף האחרון שלה היה מעורער אך יעיל: ניצחון 3:2 על מנצ'סטר יונייטד (במשחק שבו הפאנל של הפרמייר ליג קבע בדיעבד שיונייטד בכלל לא היה אמור לקבל את הפנדל שממנו הבקיעו), תיקו 1:1 בחוץ מול קריסטל פאלאס, וניצחון 2:1 בחוץ על פולהאם. המשחק הבא שלה הוא ב-2 בינואר מול איפסוויץ' טאון בבית, ולאחריו אירוח ברנטפורד ב-5 בינואר. מחוץ למגרש, התוקף בן ה-15 מאקדמיית הנוער מקס דאומן חתם על חוזה מקצועני ראשון עד 2029 — תזכורת לצבר הכישרונות שמאחורי הקבוצה הבוגרת.\n\nברצלונה הייתה דומיננטית עוד יותר: היא מובילה בלה ליגה עם 51 נקודות מ-18 משחקים, שמונה נקודות לפני ריאל מדריד, עם הפרש שערים יוצא דופן של +53. התוצאה האחרונה שלה הייתה ניצחון נוח 3:0 על ריאל סוסיידד. שני המשחקים הבאים שלה הם בחוץ: מול אספניול ב-2 בינואר ומול אוססונה ב-10 בינואר.",
+        "deep": "## הטבלאות\n\nלא ארסנל ולא ברצלונה משחקות היום, אבל שתיהן נכנסות ל-2027 בדיוק במקום שבו אוהדיהן היו רוצים: במקום הראשון. ארסנל נמצאת עם 41 נקודות אחרי 18 משחקי פרמייר ליג, שש נקודות לפני מנצ'סטר סיטי במקום השני (35) ובהפרש נוח מבריידטון (34) וליברפול (33) במקומות השלישי והרביעי. הפרש השערים שלה, +15, הוא הטוב בליגה. היתרון של ברצלונה בלה ליגה אף גדול יותר על הנייר: 51 נקודות אחרי 18 משחקים, שמונה נקודות לפני ריאל מדריד (43) ו-13 לפני אתלטיקו (38), עם הפרש שערים של +53 שמותיר הרחק מאחור את שאר הליגה.\n\n## הפורמה האחרונה\n\nשלושת משחקי הליגה האחרונים של ארסנל מספרים סיפור של עמידות יותר מאשר דומיננטיות. היא ניצחה 3:2 את מנצ'סטר יונייטד ב-20 בדצמבר — אם כי הפאנל לאירועי מפתח של הפרמייר ליג קבע מאוחר יותר שהפנדל של יונייטד באותו משחק, שהובקע כחלק מניסיון החזרה שלהם, כלל לא היה אמור להינתן, מה שהופך את הניצחון למרשים עוד יותר בדיעבד. אחריו הגיע תיקו 1:1 בחוץ מול קריסטל פאלאס ב-27 בדצמבר, ולאחר מכן ניצחון מאולתר 2:1 על פולהאם ב-30 בדצמבר — שלושה משחקים, שבע נקודות, בלי הפסדים, אבל גם בלי ניצחונות קלים, מה שבדרך כלל נקרא כסימן לקבוצה שרודפת אליפות ולמדה לנצח גם כשלא הכול מסתדר.\n\nהפורמה של ברצלונה הייתה קלה הרבה יותר לפענוח: דומיננטית. המשחק האחרון שלה בליגה היה ניצחון 3:0 בבית על ריאל סוסיידד, המשך לעונה שבה הפרש השערים שלה (+53 לאורך 18 משחקים, ממוצע של כמעט 3 שערים הפרש למשחק) מרמז על קבוצה שלא רק מנצחת אלא גם מציפה את היריבות.\n\n## מה הלאה\n\nארסנל תארח את איפסוויץ' טאון ב-2 בינואר ואת ברנטפורד ב-5 בינואר — שני משחקי בית שניתנים לניצחון ושעל הנייר אמורים להרחיב את היתרון שלה אם התוצאות במקומות אחרים יישארו יציבות. ברצלונה ניצבת מול רצף קשה יותר על הנייר: שני משחקי חוץ ברצף, תחילה מול אספניול ב-2 בינואר ולאחר מכן מול אוססונה ב-10 בינואר — בדיוק סוג המשחקים שבהם מועדפת גדולה עלולה לפעמים למעוד מול מנוצחת מוטיבציונית. מחוץ למגרש, האקדמיה של ארסנל ממשיכה לייצר: התוקף בן ה-15 מקס דאומן שחתם על חוזה מקצועני ראשון עד 2029 הוא הסימן האחרון לצבר מלא מאחורי הקבוצה הבוגרת של מיקל ארטטה, ודיווחים קושרים את ארסנל גם למהלך מול צ'לסי היריבה על הכנף אלכס סקוט בחלון ההעברות של ינואר.\n\n## מה לעקוב הלאה\n\nהאם ארסנל תצליח להפוך ניצחונות מאולתרים לאותו סוג של דומיננטיות בהפרש שערים שברצלונה מציגה, והאם שני משחקי החוץ ברצף של ברצלונה יחשפו פגיעות כלשהי עכשיו כשהיא הנרדפת ולא הרודפת בלה ליגה."
+      },
+      "tags": [
+        "arsenal",
+        "barcelona",
+        "premier-league",
+        "la-liga"
+      ],
+      "sources": [
+        {
+          "outlet": "football-data.org",
+          "title": "Match data & standings",
+          "url": null
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Maguire penalty award at Arsenal was incorrect - panel",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "BBC Sport — Football",
+          "title": "Arsenal's Dowman signs first professional contract",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "avdija-form-and-controversy",
+      "kind": "news",
+      "en": {
+        "headline": "Deni Avdija's Season-High 34 Points Overshadowed by Antisemitic Online Attack",
+        "scroll": "Deni Avdija scored a season-high 34 points as Portland beat Brooklyn, but the bigger story is the antisemitic post targeting him online that has drawn NBA-wide outrage.",
+        "coffee": "Deni Avdija matched his season high with 34 points as the Trail Blazers beat the Brooklyn Nets 132-118, with commentators crediting Damian Lillard's return from injury for reigniting Avdija's form — several outlets described him as \"back to his All-Star level.\" He currently sits around 10th in West All-Star fan voting.\n\nBut the story dominating coverage this week isn't the box score. A social-media post targeting Avdija with a line reading, roughly, \"killing kids is hard\" — widely condemned as antisemitic and referencing his Israeli nationality — was shared and then deleted, but not before it spread and drew condemnation from Jewish organizations, who are now calling on the NBA to publicly defend him.\n\nWhat to watch: whether the NBA issues a formal statement or response, and whether Avdija addresses it directly himself in the coming days.",
+        "deep": "## The basketball\n\nOn the court, Avdija is in some of the best form of his career. His 34-point game against Brooklyn matched his season high, and it came in a win that improved Portland's standing — Damian Lillard's return from injury appears to have unlocked a version of Avdija that multiple outlets are calling All-Star caliber. He's currently inside the top 10 in Western Conference fan voting for the All-Star Game, a notable marker for a player who has spent his career as a solid role player more than a headline name.\n\n## The controversy\n\nThe story that's actually dominating coverage, though, is off the court. A social-media post targeting Avdija — reported as coming from a relative of a rival player, though that detail remains unconfirmed in available reporting — used language widely read as an antisemitic dig tied to his Israeli nationality, referencing \"killing kids.\" The post was deleted after backlash, but deletion didn't stop it from circulating or from drawing public condemnation. A Jewish organization's CEO has publicly called on the NBA to defend Avdija, and multiple outlets, including Israeli ones, describe \"growing outrage\" over the incident.\n\n## Why it matters\n\nThis isn't the first time Avdija, as one of a small number of Israeli players in the NBA, has found himself at the center of attention that has nothing to do with basketball. It reflects a broader pattern in which athletes with visible national or religious identities become targets during periods of geopolitical tension — and it puts the league in a position where silence itself becomes a statement, which is part of why advocacy groups are pushing for a public response rather than letting the incident pass quietly.\n\n## What to watch next\n\nWatch for any formal NBA statement, any response from Avdija himself, and whether the league or players' association takes this as a prompt to revisit its protocols for responding to targeted online harassment of players."
+      },
+      "he": {
+        "headline": "34 הנקודות של דני אבדיה, שיא עונתי, מוצלות בצל תקיפה אנטישמית ברשת",
+        "scroll": "דני אבדיה קלע שיא עונתי של 34 נקודות בניצחון פורטלנד על ברוקלין, אבל הסיפור הגדול יותר הוא הפוסט האנטישמי נגדו ברשת שעורר זעם ברחבי ה-NBA.",
+        "coffee": "דני אבדיה השווה את השיא העונתי שלו עם 34 נקודות בניצחון 132:118 של טרייל בלייזרס על ברוקלין נטס, כשפרשנים זיכו את חזרתו של דיימיאן לילארד מפציעה בהצתת מחדש של הפורמה של אבדיה — כלי תקשורת אחדים תיארו אותו כ\"חוזר לרמת אולסטאר\". הוא נמצא כיום בסביבות המקום העשירי בהצבעת האוהדים לאולסטאר במערב.\n\nאבל הסיפור ששולט בסיקור השבוע הוא לא טבלת הקליעות. פוסט ברשתות חברתיות שכוון נגד אבדיה, ובו משפט בנוסח \"להרוג ילדים זה קשה\" — שזכה לגינוי נרחב כאנטישמי ומתייחס לאזרחותו הישראלית — שותף ולאחר מכן נמחק, אך לא לפני שהתפשט וזכה לגינוי מצד ארגונים יהודיים, שקוראים כעת לנבחרת ה-NBA להגן עליו בפומבי.\n\nמה לעקוב: האם ה-NBA יפרסם הודעה רשמית או תגובה, והאם אבדיה עצמו יתייחס לכך ישירות בימים הקרובים.",
+        "deep": "## הכדורסל\n\nעל המגרש, אבדיה נמצא באחת הפורמות הטובות בקריירה שלו. משחק 34 הנקודות שלו מול ברוקלין השווה את השיא העונתי שלו, והגיע בניצחון ששיפר את מעמדה של פורטלנד — נראה שחזרתו של דיימיאן לילארד מפציעה שחררה גרסה של אבדיה שכלי תקשורת רבים מכנים ברמת אולסטאר. הוא נמצא כיום בתוך העשירייה הראשונה בהצבעת האוהדים לכנס האולסטאר במערב, סמן משמעותי עבור שחקן שביילה את רוב הקריירה שלו כשחקן תפקיד יציב יותר מאשר שם כותרות.\n\n## המחלוקת\n\nהסיפור ששולט בפועל בסיקור נמצא, עם זאת, מחוץ למגרש. פוסט ברשתות חברתיות שכוון נגד אבדיה — ודווח כמקורו בקרובת משפחה של שחקן יריב, אם כי פרט זה נותר לא מאומת בדיווחים הזמינים — השתמש בשפה שנקראה באופן נרחב כעקיצה אנטישמית הקשורה לאזרחותו הישראלית, והתייחסה ל\"הריגת ילדים\". הפוסט נמחק בעקבות תגובת הנגד, אך המחיקה לא עצרה את התפשטותו או את הגינוי הציבורי שעורר. מנכ\"ל ארגון יהודי קרא בפומבי ל-NBA להגן על אבדיה, וכלי תקשורת רבים, כולל ישראליים, מתארים \"זעם גובר\" סביב האירוע.\n\n## למה זה משנה\n\nזו לא הפעם הראשונה שאבדיה, כאחד ממספר קטן של שחקנים ישראלים ב-NBA, מוצא את עצמו במוקד תשומת לב שאין לה שום קשר לכדורסל. זה משקף דפוס רחב יותר שבו ספורטאים עם זהות לאומית או דתית גלויה הופכים למטרה בתקופות של מתיחות גיאופוליטית — ומעמיד את הליגה במצב שבו השתיקה עצמה הופכת להצהרה, וזה חלק מהסיבה שארגוני הסברה דוחקים בתגובה פומבית במקום לתת לאירוע לחלוף בשקט.\n\n## מה לעקוב הלאה\n\nכדאי לעקוב אחרי הודעה רשמית אפשרית מה-NBA, אחרי תגובה מצד אבדיה עצמו, ואחרי השאלה אם הליגה או איגוד השחקנים ייקחו את זה כהזדמנות לבחון מחדש את הפרוטוקולים שלהם להתמודדות עם הטרדה ממוקדת ברשת נגד שחקנים."
+      },
+      "tags": [
+        "deni-avdija",
+        "nba",
+        "antisemitism",
+        "trail-blazers"
+      ],
+      "sources": [
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Blazers defeat Nets as Deni Avdija makes 34-point outburst - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBibmJwZWlxTy04Z3V5RmVwWHc2eGhUV19DSFpiR0NqMEhWMllCd2lMX042VlBUUVBDeWVfYnJLbW5wSThGdFdyaFJRTDctZmdkajhqSklCOHpsSWF1cVZESklNekd2QQ?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Deni Avdija Denies Ja Morant 'Conspiracy' After 34-Point Night vs Nets - 懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80OHZSLUpNbkFzMzFVMGNNNHlRNlhoeEh2QUwxMDI1NE9xQlhHS0NmakVJcDduUF9aMl9WQmlGUm5OQ2RiajN0eTYtWm10R1E?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Jewish group CEO calls on NBA to defend Deni Avdija following online abuse - JNS",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVhNX1ZQWm5uMXZfX2RWQnJ3UHJIVkpJRllsNVZjU3ZZRnh1U0J0V0FFRGdYMXhvdERwTWZsSDFPX1Zob1AwaHI4a202MWtuUWJldEdES2EzODdOWnUwc3ZaUXM0ZXFpdThhTHlhQmNjME9iRGlVSF9pU3JGUTdNWWVYRFQzQUhiREptNjVLQ29melJTbnZTSVV0N0g0aVdyTDRJTTFqNUhiNXBr?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Israeli NBA Star Deni Avdija Branded With 'Killing Kids' Dig by Al Horford's Sister Before Deleting Post - International Business Times UK",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa05SVmNiamV0ZDlxaXdyOTZXNUUxMjFMV29ETndWQ0ZRRzZWUTQxN2VueGQ4Q1ZwTGVCMEpSdDU2Y3ZIem9UbGNReUNxVUpVSEstQWFkeFhuX1JjeEQySjlOTGMtdnlaOWxUQlpOM3k2NGlrT3phQmt2REpxR0kxSU9vV2xMMm5NU2Vj?oc=5"
+        },
+        {
+          "outlet": "Google News — Deni Avdija / Ben Saraf",
+          "title": "Damian Lillard's return is already making Deni Avdija look like an All-Star again - Rip City Project",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXI4azVERlU0SnBxc0ExcXhTZERLZWhFajV6Z2hvanpDM2xsRmRmdC1scUZBQUVYOVFnV05SZENPc2N6ckV5U3FOY3lVZlM4ZlRHSENBVGhSWDhKdHNLMndIWFJVMkFsUXNQS3NXbXdKaEVjU250c1VySzdWU1c5MWdVWERsWXph?oc=5"
+        },
+        {
+          "outlet": "balldontlie.io",
+          "title": "NBA games",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "inter-miami-2027-roster",
+      "kind": "news",
+      "en": {
+        "headline": "Inter Miami Reshapes Its Roster for 2027 as Suárez Agrees to Stay Alongside Messi",
+        "scroll": "Luis Suárez has agreed to stay at Inter Miami for another year alongside Messi, as the club reshapes its squad ahead of 2027 with incoming and outgoing transfers.",
+        "coffee": "Inter Miami's offseason is taking shape: Luis Suárez has agreed to extend his stay for another year, continuing his partnership with Lionel Messi into the 2027 season. At the same time, the club has been active in the transfer market, signing Argentine defender Elías Báez from Atlanta United for a reported $1.5 million, while moving midfielder Yannick Bright the other way to Atlanta for around $3 million.\n\nMessi himself has been spending his break training at Leones de Rosario, a club founded by his family, ahead of Inter Miami's next fixture — a club friendly against River Plate on January 20.\n\nWhat to watch: whether Inter Miami makes further moves before the new MLS season, and how the Messi-Suárez partnership looks after an offseason of squad changes around them.",
+        "deep": "## Background\n\nInter Miami's entire competitive identity over the past few seasons has revolved around Messi, with Luis Suárez as his most important supporting piece — a partnership built on more than a decade of shared history at Barcelona before they reunited in Florida. Keeping that partnership intact heading into 2027 was always going to be the club's top offseason priority, ahead of any individual roster tweak.\n\n## The story\n\nSuárez's decision to stay for another season removes the single biggest uncertainty hanging over Inter Miami's 2027 planning. Around that central piece, the club has been making smaller moves to refresh the rest of the squad: bringing in Argentine defender Elías Báez from Atlanta United for a reported $1.5 million, while sending midfielder Yannick Bright to Atlanta United in the other direction for roughly $3 million — the kind of modest, depth-focused trading that MLS clubs do constantly in the offseason rather than a marquee statement signing.\n\nSeparately, reports indicate Inter Miami walked away from pursuing forward Germán Berterame after América balked at the fee being asked, suggesting the club is willing to let some targets go rather than overpay in a market where it already has its two biggest names secured.\n\nMessi's own offseason has included training time at Leones de Rosario, a club his family founded in his hometown — a personal, lower-key storyline, but one that speaks to how he spends downtime between Inter Miami's competitive obligations.\n\n## Why it matters\n\nFor a club whose entire business model and competitive relevance is built around Messi's presence, retaining Suárez matters less for the points it might add in MLS and more for protecting the on-field chemistry and off-field stability that keeps Messi happy and engaged. The smaller depth moves around the edges are ordinary squad-building, but they happen against the backdrop of that one much bigger decision.\n\n## What to watch next\n\nWatch for further Inter Miami transfer activity before preseason begins, and for Inter Miami's next game, a club friendly against River Plate on January 20 — a useful early look at how the retooled squad fits together around Messi and Suárez."
+      },
+      "he": {
+        "headline": "אינטר מיאמי מעצבת מחדש את ההרכב לקראת 2027, וסוארס מסכים להישאר לצד מסי",
+        "scroll": "לואיס סוארס הסכים להישאר באינטר מיאמי לעוד שנה לצד מסי, בעוד המועדון מעצב מחדש את ההרכב לקראת 2027 עם מעברים נכנסים ויוצאים.",
+        "coffee": "עונת הביניים של אינטר מיאמי מקבלת צורה: לואיס סוארס הסכים להאריך את שהותו לעוד שנה, בהמשך לשותפות שלו עם ליאונל מסי אל תוך עונת 2027. במקביל, המועדון היה פעיל בשוק ההעברות, וחתם על הבלם הארגנטינאי אליאס באאס מאטלנטה יונייטד בעסקה המוערכת ב-1.5 מיליון דולר, תוך שהוא מעביר את הקשר יאניק ברייט בכיוון ההפוך לאטלנטה תמורת כ-3 מיליון דולר.\n\nמסי עצמו בילה את ההפסקה באימונים בליאונס דה רוסאריו, מועדון שמשפחתו הקימה, לקראת המשחק הבא של אינטר מיאמי — משחק ידידות מועדונים מול ריבר פלייט ב-20 בינואר.\n\nמה לעקוב: האם אינטר מיאמי תבצע מהלכים נוספים לפני עונת ה-MLS החדשה, ואיך תיראה השותפות מסי-סוארס אחרי עונת ביניים של שינויים בהרכב סביבם.",
+        "deep": "## רקע\n\nכל הזהות התחרותית של אינטר מיאמי בעונות האחרונות סבבה סביב מסי, עם לואיס סוארס כחלק התמיכה החשוב ביותר שלו — שותפות שנבנתה על יותר מעשור של היסטוריה משותפת בברצלונה לפני שהתאחדו מחדש בפלורידה. שמירה על השותפות הזו שלמה לקראת 2027 הייתה תמיד אמורה להיות העדיפות העליונה של המועדון בעונת הביניים, לפני כל שינוי פרטני בהרכב.\n\n## הסיפור\n\nההחלטה של סוארס להישאר לעוד עונה מסירה את חוסר הוודאות הגדול ביותר שריחף מעל תכנון 2027 של אינטר מיאמי. סביב אותו חלק מרכזי, המועדון ביצע מהלכים קטנים יותר לרענון שאר ההרכב: הבאת הבלם הארגנטינאי אליאס באאס מאטלנטה יונייטד בעסקה המוערכת ב-1.5 מיליון דולר, תוך שהוא שולח את הקשר יאניק ברייט לאטלנטה יונייטד בכיוון ההפוך תמורת כ-3 מיליון דולר — סוג המסחר הצנוע, ממוקד העומק, שקבוצות MLS עושות כל הזמן בעונת הביניים, ולא חתימה ראוותנית.\n\nבנפרד, דיווחים מציינים שאינטר מיאמי נסוגה מרדיפה אחר התוקף חרמן ברטרמה לאחר שאמריקה נרתעה מהסכום המבוקש, מה שמרמז שהמועדון מוכן לוותר על יעדים מסוימים במקום לשלם ביוקר בשוק שבו כבר יש לו את שני השמות הגדולים ביותר שלו מובטחים.\n\nעונת הביניים של מסי עצמו כללה זמן אימונים בליאונס דה רוסאריו, מועדון שמשפחתו הקימה בעיר הולדתו — סיפור אישי ורגוע יותר, אך כזה שמלמד איך הוא מבלה את זמן ההפסקה בין ההתחייבויות התחרותיות של אינטר מיאמי.\n\n## למה זה משנה\n\nעבור מועדון שכל מודל העסקי והרלוונטיות התחרותית שלו בנויים סביב נוכחותו של מסי, שימור סוארס חשוב פחות בזכות הנקודות שהוא עשוי להוסיף ב-MLS ויותר בזכות הגנה על הכימיה על המגרש והיציבות מחוץ למגרש ששומרות על מסי מרוצה ומעורב. המהלכים הקטנים יותר בשוליים הם בניית הרכב רגילה, אך הם מתרחשים על רקע אותה החלטה אחת גדולה בהרבה.\n\n## מה לעקוב הלאה\n\nכדאי לעקוב אחרי פעילות העברות נוספת של אינטר מיאמי לפני תחילת עונת ההכנות, ואחרי המשחק הבא של אינטר מיאמי, משחק ידידות מועדונים מול ריבר פלייט ב-20 בינואר — הזדמנות מוקדמת ושימושית לראות איך ההרכב המחודש מתפקד סביב מסי וסוארס."
+      },
+      "tags": [
+        "inter-miami",
+        "messi",
+        "suarez",
+        "mls"
+      ],
+      "sources": [
+        {
+          "outlet": "Google News — Inter Miami",
+          "title": "Inter Miami pays $1.5 million for Báez - Full Access Magazine",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHhBLTRMSlF2emFoaThPRG45dE5meU4yWU1vd0NYbE1zeWFMRl81OVFVVHN3U2NJTGtsVDllY2MySHE3dTNUVHFzMTZkTmxlYi1CWi1CXzRETEFJNWZwdWFxRUJ0OUc5U1hPcmFCWFZQT1VaTXdlNnJ2LXVxNmJESnA5eGllZDJyUU5pSw?oc=5"
+        },
+        {
+          "outlet": "Google News — Inter Miami",
+          "title": "Inter Miami Report: Luis Suárez agrees to stay as the club reshapes its squad for 2027 - Hooligan Soccer",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OQVRORVNmUXhvRThmaFE0THo5UUd6RXc0TkJLN2lTWTdQM0NBQ3NDMXZsS3BHNW9Fc2xQQzl5N1Yxd0M3QXFSUS1TcmlsWTBSdjBDbHV1cngyUnR1OERsU25pYWRPOHRN?oc=5"
+        },
+        {
+          "outlet": "Google News — Inter Miami",
+          "title": "Atlanta United Sign Inter Miami Midfielder Yannick Bright in $3m Deal - Soy Futbol",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmZIS2pqTmRMZWpjSWdvVWZkZm9COXM0TzVDNlpTdGR4QzNPYWJKYnhLdFhjWUFmV2xsNzFWdHA1WFdVSzRQamhRc2U0WXBqRk9yS0kyaHkzYmpNWDNBdkMzRlQzaE12UHdSSzhfQUtjUko4QjkwREZuckMzWG1xa2tBQzRxeDhXaXBlUFppc05LS2w5TkQ5ODYyTkc0SThfOWZqNjFzcjZBOTNPeFJ3Z2w4QTduSVVQLTZfcjZ3?oc=5"
+        },
+        {
+          "outlet": "Google News — Inter Miami",
+          "title": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... - Pasión Fútbol",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQblE0UFdpbUFxNnJwR2lROXhjY1dUSkFkb09ZU0MxOWgxUnZtYUdJZzFOUjFfUGprbzNZRXpoaW1VWFVCR21Wby1OQUhxUmVwd2xJOEMyU0kySk1YRklLUVp4dGhybXl0ZWYyRGE5dTN6Mno1ejJSZks3WVVCYmtwRTVlUXY1UXBxbnBoaDJ3ZVhMeUFKcE5VbWZsdmdOU2VnOXJyWDhsdms3UHRBbVdZM2oycFdGd3pkajBUaV9EUzA4VkhFZGc5Mklfb1QyTmFJSmN1aGxJVWZJNThiZ1RvMnB0S1lHUHFnLW9NaWtxLUlxQThCN2NkYXpzQdIB-wFBVV95cUxQblE0UFdpbUFxNnJwR2lROXhjY1dUSkFkb09ZU0MxOWgxUnZtYUdJZzFOUjFfUGprbzNZRXpoaW1VWFVCR21Wby1OQUhxUmVwd2xJOEMyU0kySk1YRklLUVp4dGhybXl0ZWYyRGE5dTN6Mno1ejJSZks3WVVCYmtwRTVlUXY1UXBxbnBoaDJ3ZVhMeUFKcE5VbWZsdmdOU2VnOXJyWDhsdms3UHRBbVdZM2oycFdGd3pkajBUaV9EUzA4VkhFZGc5Mklfb1QyTmFJSmN1aGxJVWZJNThiZ1RvMnB0S1lHUHFnLW9NaWtxLUlxQThCN2NkYXpzQQ?oc=5"
+        },
+        {
+          "outlet": "Google News — Inter Miami",
+          "title": "Inter Miami Sign Argentine Defender Elias Baez From Atlanta United - Soy Futbol",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPajgteWZUelVDVTdMZkFHT0VOUEVWSUx2VTlHai1BVzRYR1lUZjdyaHdGeTBFWUxoZjdqSUhFQkJRUUJCdUNMS2VvemI5eWpqcks1TWdWNExxOENwc0o2U09sdU9WekJTeG4yaDBZZ0s2aGVhbDZHU2I4WEtYcFpTSHhtRlBWTGVrejJ3QVpidjJVRHpEeVpZcEU1QUExN09KRF84ckxnMVNGTlYtc3hTcWNkSEFNNU1UNW1z?oc=5"
+        }
+      ]
+    }
+  ],
+  "israeli_players": [
+    {
+      "name": "Deni Avdija",
+      "team": "Portland Trail Blazers",
+      "en": "Matched his season high with 34 points in a 132-118 win over Brooklyn, with his form credited to Damian Lillard's return from injury; he's currently the subject of a separate controversy over an antisemitic social-media post targeting him.",
+      "he": "השווה את השיא העונתי שלו עם 34 נקודות בניצחון 132:118 על ברוקלין, כשהפורמה שלו מיוחסת לחזרתו של דיימיאן לילארד מפציעה; הוא נמצא כעת גם במוקד מחלוקת נפרדת סביב פוסט אנטישמי ברשת שכוון נגדו."
+    },
+    {
+      "name": "Ben Saraf",
+      "team": "Brooklyn Nets",
+      "en": "Recorded a triple-double in a G League game, per RotoWire; no box score or further detail is available in today's input, so no specific stat line can be given.",
+      "he": "רשם טריפל-דאבל במשחק ליגת ה-G, לפי RotoWire; לא קיים בטבלת הקלט של היום נתון סטטיסטי מלא או פרטים נוספים, ולכן לא ניתן למסור קו סטטיסטי מדויק."
+    }
+  ],
+  "match_day": {
+    "is_match_day": false,
+    "events": []
+  }
+}
