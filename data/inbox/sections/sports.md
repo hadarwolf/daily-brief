@@ -583,153 +583,417 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
    "items": [
     {
      "ref": "bbc_football#0",
-     "title": "Europe's overperformers - who will last the pace?",
+     "title": "All done deals from January 2027",
+     "published": "2027-01-01T10:33:06+00:00",
+     "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League."
+    },
+    {
+     "ref": "bbc_football#1",
+     "title": "The surprise contenders in Europe's top leagues",
      "published": "2027-01-01T09:50:10+00:00",
      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?"
     },
     {
-     "ref": "bbc_football#1",
+     "ref": "bbc_football#2",
      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
      "published": "2027-01-01T08:50:27+00:00",
      "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19."
     },
     {
-     "ref": "bbc_football#2",
+     "ref": "bbc_football#3",
      "title": "The key player who never gets Wrexham headlines",
      "published": "2027-01-01T08:25:39+00:00",
      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season."
     },
     {
-     "ref": "bbc_football#3",
+     "ref": "bbc_football#4",
      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
      "published": "2026-12-31T20:39:11+00:00",
      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
     },
     {
-     "ref": "bbc_football#4",
+     "ref": "bbc_football#5",
      "title": "Everton to open talks with Espanyol striker Fernandez",
      "published": "2026-12-31T20:03:49+00:00",
      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January."
     },
     {
-     "ref": "bbc_football#5",
+     "ref": "bbc_football#6",
      "title": "Black football pioneer Stacey dies aged 82",
      "published": "2026-12-31T19:48:17+00:00",
      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "The men's footballers who could be on the move in January",
      "published": "2026-12-31T19:07:30+00:00",
      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Football Daily",
      "published": "2026-12-31T17:26:00+00:00",
      "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "Everton aiming to have new owners by summer 2027",
      "published": "2026-12-31T17:01:59+00:00",
      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
      "published": "2026-12-31T16:28:02+00:00",
      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
      "published": "2026-12-31T16:07:04+00:00",
      "summary": "Jersey Bulls sign veteran striker Brett Pitman on a short-term basis."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "New boss Ramsey excited by quality in Bristol City ranks",
      "published": "2026-12-31T15:53:48+00:00",
      "summary": "New Bristol City head coach Aaron Ramsey on City's quality, reconnecting with fans and getting stuck into his challenge."
     },
     {
-     "ref": "bbc_football#12",
+     "ref": "bbc_football#13",
      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
      "published": "2026-12-31T15:32:45+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
     },
     {
-     "ref": "bbc_football#13",
+     "ref": "bbc_football#14",
      "title": "EFL preview: New year, new beginnings?",
      "published": "2026-12-31T15:05:56+00:00",
      "summary": "BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027."
     },
     {
-     "ref": "bbc_football#14",
+     "ref": "bbc_football#15",
      "title": "Farke signs new Leeds deal until 2029",
      "published": "2026-12-31T13:59:50+00:00",
      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Mackay brought belief back to Blackburn",
      "published": "2026-12-31T13:25:23+00:00",
      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "How late Scottish manager Mackay brought belief back to Blackburn",
      "published": "2026-12-31T13:25:23+00:00",
      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "'Make or break' - Championship transfer window preview",
      "published": "2026-12-31T12:49:00+00:00",
      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
      "published": "2026-12-31T12:12:49+00:00",
      "summary": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton."
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Arsenal's Dowman signs first professional contract",
      "published": "2026-12-31T12:01:21+00:00",
      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "Man Utd have clicked under Pochettino - Mainoo",
      "published": "2026-12-31T12:00:37+00:00",
      "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "What were the most-read Scottish sport stories of 2026?",
      "published": "2026-12-31T11:04:13+00:00",
      "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026."
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Maguire penalty award at Arsenal was incorrect - panel",
      "published": "2026-12-31T10:02:13+00:00",
      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Oxford appoint Appleton as interim head coach",
      "published": "2026-12-31T09:37:39+00:00",
      "summary": "Oxford United appoint former boss Michael Appleton as their interim head coach."
+    }
+   ]
+  },
+  {
+   "outlet": "ESPN NBA",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_nba#0",
+     "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability."
     },
     {
-     "ref": "bbc_football#24",
-     "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-     "published": "2026-12-31T08:05:56+00:00",
-     "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027."
+     "ref": "espn_nba#1",
+     "title": "'Forever grateful' Warriors plan to retire Green's No. 23",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "The Warriors will retire Draymond Green's No. 23 jersey, with majority owner Joe Lacob saying he's \"forever grateful for his contributions.\""
+    },
+    {
+     "ref": "espn_nba#2",
+     "title": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Businessmen Josh Kushner and Bob Iger signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN."
+    },
+    {
+     "ref": "espn_nba#3",
+     "title": "Sixers' Maxey defends response to flagrant foul against teammate",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on VJ Edgecombe."
+    },
+    {
+     "ref": "espn_nba#4",
+     "title": "'Disrespected': Knicks coach Brown restrained by team after ejection",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call."
+    },
+    {
+     "ref": "espn_nba#5",
+     "title": "Jaylen Brown rues Sixers' tame response to Booker's hard foul on Edgecombe",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully."
+    },
+    {
+     "ref": "espn_nba#6",
+     "title": "AD takes over Green's locker; Warriors expect Saturday debut, sources say",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "The Warriors expect Anthony Davis to debut Saturday against the Nets, team sources told ESPN, and Stephen Curry could also return from a knee injury."
+    },
+    {
+     "ref": "espn_nba#7",
+     "title": "Beasley, awaiting sentencing in sports betting case, sued over unpaid debt",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt."
+    },
+    {
+     "ref": "espn_nba#8",
+     "title": "👀 AD-Draymond blockbuster trade sends sports world into frenzy",
+     "published": "2026-12-31T23:41:33+00:00",
+     "summary": "The NBA wasn't done delivering surprises in 2026, and its latest blockbuster trade had athletes buzzing."
+    },
+    {
+     "ref": "espn_nba#9",
+     "title": "Kram: 7 intriguing storylines I'm monitoring, including Kevin Durant's usage",
+     "published": "2026-12-31T20:38:50+00:00",
+     "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race."
+    },
+    {
+     "ref": "espn_nba#10",
+     "title": "Power Rankings: Where all 30 teams stand entering 2027",
+     "published": "2026-12-31T20:38:50+00:00",
+     "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 teams stack up."
+    },
+    {
+     "ref": "espn_nba#11",
+     "title": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
+     "published": "2026-12-31T16:11:21+00:00",
+     "summary": "Our experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings."
+    },
+    {
+     "ref": "espn_nba#12",
+     "title": "Points rankings: Where Anthony Davis lands after the trade",
+     "published": "2026-12-30T23:34:50+00:00",
+     "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State."
+    },
+    {
+     "ref": "espn_nba#13",
+     "title": "Fantasy basketball Category and Roto rankings: Where Davis, Sarr, Dybantsa land",
+     "published": "2026-12-30T23:34:50+00:00",
+     "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves."
+    },
+    {
+     "ref": "espn_nba#14",
+     "title": "'SpongeBo?': Kings mistakenly give away misspelled merch to fans, issues apology",
+     "published": "2026-12-30T18:16:25+00:00",
+     "summary": "The Kings will issue correctly spelled merch of the giveaway to fans."
+    },
+    {
+     "ref": "espn_nba#15",
+     "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
+     "published": "2026-12-30T15:54:08+00:00",
+     "summary": "Breaking down the stunning blockbuster that sent Davis to the Warriors for Green, Kristaps Porzingis, Moses Moody and a 2032 first rounder."
+    },
+    {
+     "ref": "espn_nba#16",
+     "title": "The Warriors just went all-in for another title: Why they traded for AD",
+     "published": "2026-12-30T15:54:08+00:00",
+     "summary": "Davis is headed to Golden State and Green is going to Washington. Are the Warriors much improved?"
+    }
+   ]
+  },
+  {
+   "outlet": "ESPN FC",
+   "lang": "en",
+   "items": [
+    {
+     "ref": "espn_soccer#0",
+     "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+     "published": "2027-01-01T10:33:03+00:00",
+     "summary": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026."
+    },
+    {
+     "ref": "espn_soccer#1",
+     "title": "Was this 2026's biggest GK howler or worst ref mistake?",
+     "published": "2027-01-01T10:32:33+00:00",
+     "summary": "One of the year's most bizarre incidents in the soccer world happened right at the end of December. But was the goalkeeper or the referee to blame?"
+    },
+    {
+     "ref": "espn_soccer#2",
+     "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+     "published": "2027-01-01T10:19:32+00:00",
+     "summary": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest."
+    },
+    {
+     "ref": "espn_soccer#3",
+     "title": "January transfer window preview: What do Europe's big clubs need?",
+     "published": "2027-01-01T10:19:32+00:00",
+     "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?"
+    },
+    {
+     "ref": "espn_soccer#4",
+     "title": "Real Madrid and Man United agree deal for JJ Gabriel",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, both clubs have confirmed."
+    },
+    {
+     "ref": "espn_soccer#5",
+     "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend."
+    },
+    {
+     "ref": "espn_soccer#6",
+     "title": "Madrid say Endrick set for surgery after breaking foot in training",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery."
+    },
+    {
+     "ref": "espn_soccer#7",
+     "title": "Pochettino: Man United still need signings despite easing relegation fears",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins."
+    },
+    {
+     "ref": "espn_soccer#8",
+     "title": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled."
+    },
+    {
+     "ref": "espn_soccer#9",
+     "title": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed."
+    },
+    {
+     "ref": "espn_soccer#10",
+     "title": "Wrexham's Parkinson to join Fergie, Guardiola, Mourinho, Klopp in LMA 1,000 Club",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Wrexham manager Phil Parkinson will join Sir Alex Ferguson, Pep Guardiola and Carlo Ancelotti in the League Managers' Association (LMA) Hall of Fame 1,000 Club."
+    },
+    {
+     "ref": "espn_soccer#11",
+     "title": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "Real Madrid's Thibaut Courtois sprained his ankle in training on Thursday and sources said he will miss at least three weeks."
+    },
+    {
+     "ref": "espn_soccer#12",
+     "title": "⚽ Are these the season's best goals so far? Early Puskás, Marta award contenders",
+     "published": "2027-01-01T10:12:26+00:00",
+     "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards."
+    },
+    {
+     "ref": "espn_soccer#13",
+     "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+     "published": "2027-01-01T10:09:06+00:00",
+     "summary": "JJ Gabriel's push to leave Man United earned him a move to Real Madrid. What makes him so highly rated?"
+    },
+    {
+     "ref": "espn_soccer#14",
+     "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+     "published": "2027-01-01T09:22:37+00:00",
+     "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most."
+    },
+    {
+     "ref": "espn_soccer#15",
+     "title": "What Lewis-Skelly's case says about Arteta's trust in Arsenal's young players",
+     "published": "2027-01-01T09:22:37+00:00",
+     "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?"
+    },
+    {
+     "ref": "espn_soccer#16",
+     "title": "As JJ Gabriel joins Real Madrid, how have other rising teen stars fared at Bernabéu?",
+     "published": "2027-01-01T09:13:31+00:00",
+     "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?"
+    },
+    {
+     "ref": "espn_soccer#17",
+     "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+     "published": "2026-12-31T23:00:50+00:00",
+     "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards."
+    },
+    {
+     "ref": "espn_soccer#18",
+     "title": "VAR review: Why was Newcastle's Burn sent off with two balls on the pitch?",
+     "published": "2026-12-31T23:00:50+00:00",
+     "summary": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?"
+    },
+    {
+     "ref": "espn_soccer#19",
+     "title": "Key transfer questions Man United must answer this January",
+     "published": "2026-12-31T15:25:14+00:00",
+     "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a risk, what do Man United need?"
+    },
+    {
+     "ref": "espn_soccer#20",
+     "title": "After a frustrating year, Man United finally have reason for hope in 2027",
+     "published": "2026-12-31T15:25:14+00:00",
+     "summary": "Manchester United's second straight Premier League win suggests the bumps in the road might be flattening out."
+    },
+    {
+     "ref": "espn_soccer#21",
+     "title": "4 innovations to alter soccer's future: Set piece focus, a movement equation, turning stats",
+     "published": "2026-12-31T12:50:49+00:00",
+     "summary": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference."
+    },
+    {
+     "ref": "espn_soccer#22",
+     "title": "Five South American U21 stars who could transfer in January",
+     "published": "2026-12-31T09:13:07+00:00",
+     "summary": "South America continues to be a destination to find some of the world's best young talent and here are five U21 players who could be leaving the continent soon."
+    },
+    {
+     "ref": "espn_soccer#23",
+     "title": "ESPN ScoutCenter: Which midfielder should Chelsea sign to replace Fernández?",
+     "published": "2026-12-31T09:13:07+00:00",
+     "summary": "After Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?"
+    },
+    {
+     "ref": "espn_soccer#24",
+     "title": "Liverpool's forgotten man Chiesa shows what they've been missing",
+     "published": "2026-12-31T00:36:31+00:00",
+     "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa."
     }
    ]
   },
@@ -799,57 +1063,57 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#10",
+     "title": "When you have a dream, nothing can stop you - the greatest video about Lionel Messi ever! - AllFootball",
+     "published": "2027-01-01T00:28:02+00:00",
+     "summary": "When you have a dream, nothing can stop you - the greatest video about Lionel Messi ever! AllFootball"
+    },
+    {
+     "ref": "gnews_inter_miami#11",
+     "title": "Juventus ZC vs Inter Miami ZC live score, H2H and lineups - Sofascore",
+     "published": "2027-01-01T00:14:04+00:00",
+     "summary": "Juventus ZC vs Inter Miami ZC live score, H2H and lineups Sofascore"
+    },
+    {
+     "ref": "gnews_inter_miami#12",
      "title": "Whitecaps FC (THREAT) v Inter Miami CF (GREED) Odds - FanDuel Sportsbook",
      "published": "2026-12-31T23:12:41+00:00",
      "summary": "Whitecaps FC (THREAT) v Inter Miami CF (GREED) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#13",
      "title": "Lionel Messi trains at family-founded Leones de Rosario during break from Inter Miami - AfricaSoccer.com",
      "published": "2026-12-31T22:14:21+00:00",
      "summary": "Lionel Messi trains at family-founded Leones de Rosario during break from Inter Miami AfricaSoccer.com"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#14",
+     "title": "Robert Taylor recalls his unforgettable spell at Inter Miami: Playing with Lionel Messi was a dream come tr... - Pasión Fútbol",
+     "published": "2026-12-31T21:17:00+00:00",
+     "summary": "Robert Taylor recalls his unforgettable spell at Inter Miami: Playing with Lionel Messi was a dream come tr... Pasión Fútbol"
+    },
+    {
+     "ref": "gnews_inter_miami#15",
      "title": "Historic records broken by Cristiano Ronaldo and Lionel Messi in 2026 - Bolavip US",
      "published": "2026-12-31T21:04:51+00:00",
      "summary": "Historic records broken by Cristiano Ronaldo and Lionel Messi in 2026 Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#13",
-     "title": "Messi named MLS Most Valuable Player for third time - AFP.com",
-     "published": "2026-12-31T19:57:37+00:00",
-     "summary": "Messi named MLS Most Valuable Player for third time AFP.com"
-    },
-    {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#16",
      "title": "Inter Miami pays $1.5 million for Báez - Full Access Magazine",
      "published": "2026-12-31T17:17:17+00:00",
      "summary": "Inter Miami pays $1.5 million for Báez Full Access Magazine"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#17",
      "title": "Atlas Set to Snag Matías Pellegrini for Free—Inter Miami Once Paid $12 Million! Is Crespo Bringing Him Along? - Soy Futbol",
      "published": "2026-12-31T16:25:45+00:00",
      "summary": "Atlas Set to Snag Matías Pellegrini for Free—Inter Miami Once Paid $12 Million! Is Crespo Bringing Him Along? Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#18",
      "title": "River Plate host Messi's Inter Miami in busy January schedule - jadwallive.com",
      "published": "2026-12-31T16:22:40+00:00",
      "summary": "River Plate host Messi's Inter Miami in busy January schedule jadwallive.com"
-    },
-    {
-     "ref": "gnews_inter_miami#17",
-     "title": "Inter Miami could field an entire Argentine starting XI alongside Lionel Messi after signing Elías Báez - Pasión Fútbol",
-     "published": "2026-12-31T15:40:00+00:00",
-     "summary": "Inter Miami could field an entire Argentine starting XI alongside Lionel Messi after signing Elías Báez Pasión Fútbol"
-    },
-    {
-     "ref": "gnews_inter_miami#18",
-     "title": "Tata Martino demands reinforcements for Atlanta United and lands a key player from Lionel Messi’s Inter Mia... - Pasión Fútbol",
-     "published": "2026-12-31T15:25:00+00:00",
-     "summary": "Tata Martino demands reinforcements for Atlanta United and lands a key player from Lionel Messi’s Inter Mia... Pasión Fútbol"
     },
     {
      "ref": "gnews_inter_miami#19",
@@ -877,15 +1141,15 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#23",
-     "title": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee - Pasión Fútbol",
-     "published": "2026-12-31T14:15:00+00:00",
-     "summary": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee Pasión Fútbol"
+     "title": "River Plate vs Inter Miami LIVE | Minute by minute - riverplate.com",
+     "published": "2026-12-31T14:25:31+00:00",
+     "summary": "River Plate vs Inter Miami LIVE | Minute by minute riverplate.com"
     },
     {
      "ref": "gnews_inter_miami#24",
-     "title": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... - Pasión Fútbol",
-     "published": "2026-12-31T13:55:00+00:00",
-     "summary": "Luis Suárez closes in on Inter Miami contract renewal as Lionel Messi prepares for another season alongside... Pasión Fútbol"
+     "title": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee - Pasión Fútbol",
+     "published": "2026-12-31T14:15:00+00:00",
+     "summary": "Club América backs away from Germán Berterame signing as Inter Miami demands a massive transfer fee Pasión Fútbol"
     }
    ]
   },

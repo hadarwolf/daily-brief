@@ -57,66 +57,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה",
-     "published": "2027-01-01T08:45:13+00:00",
-     "summary": "זהו. עוד שנה הסתיימה לה, וסליחה על הקלישאה, אבל איזו שנה זו הייתה. שנה שבה מקצוע התכנות השתנה מקצה לקצה; שנה שבה לכל אחד מאיתנו באמת יכול להיות אייג'נט משלו; שנה שבה כל הגאדג'טים שלנו התייקרו; ושנה שבה כל אחד יכול היה להפוך ל\"בילדר\" (והאינבוקס שלנו יעיד על זה). אז רגע לפני שאתם נכנסים למכון […] The post מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#1",
-     "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
-     "published": "2026-12-31T17:12:35+00:00",
-     "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט"
-    },
-    {
-     "ref": "geektime#2",
-     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
-     "published": "2026-12-31T15:39:31+00:00",
-     "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#3",
-     "title": "הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד",
-     "published": "2026-12-31T11:00:20+00:00",
-     "summary": "כמה כלי AI יושבים לכם היום על כרטיס האשראי? אם התשובה היא \"יותר מאחד\", אתם כנראה חלק מהמגמה שהקפיצה השנה את ההוצאות של הישראלים פי שלושה. נתונים חדשים על הוצאות האשראי של הישראלים ב-2026 חושף מהפך מפתיע בקרב בין ChatGPT לקלוד, וגם מגלה למה כשאנחנו כבר שולפים את הפלסטיק בקופה – זה עולה לנו יותר. […] The post הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#4",
-     "title": "אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC",
-     "published": "2026-12-31T09:39:10+00:00",
-     "summary": "כבר השקעתם בכלי AI לצוותי הפיתוח, אבל האם אתם יודעים לומר מה השתנה בעקבותיהם? האם המשימות באמת מתקדמות מהר יותר, האם צווארי הבקבוק נעלמו או פשוט עברו למקום אחר, והאם התפוקה הנוספת שווה משהו בשורה התחתונה? לצד ההתלהבות מהיכולות החדשות, ארגוני פיתוח נדרשים לבחון מחדש לא רק את הכלים שהם מאמצים, אלא גם את הדרך […] The post אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "החברה שבה השקיע סם אלטמן רוצה להחזיר את רובוטי המשלוחים לתל אביב. יש רק בעיה אחת",
-     "published": "2026-12-31T09:11:01+00:00",
-     "summary": "כמעט קשה לזכור, אבל בתחילת העשור הנוכחי קרה בישראל משהו מפתיע יחסית בתחום המשלוחים, כאשר רובוטים אוטונומיים החלו לבצע משלוחים ברחובות תל אביב. ביולי 2022, בעקבות ציוץ שהפך לוויראלי בטוויטר (היי, אז זה עוד לא היה X), הודיעה העירייה שעצרה את פעילות הרובוטים. מאז אנחנו תלויים בשליחים בשר-ודם-וקטנועים-על-המדרכה בשביל כל משלוח. עכשיו, כארבע שנים וחצי […] The post החברה שבה השקיע סם אלטמן רוצה להחזיר את"
-    },
-    {
-     "ref": "geektime#6",
-     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
-     "published": "2026-12-31T08:02:51+00:00",
-     "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#7",
-     "title": "מי צריך מנכ\"לית כשיש AI? חברה אחת החליטה לבדוק",
-     "published": "2026-12-30T16:58:43+00:00",
-     "summary": "\"ה-AI בדרך לקחת את העבודה שלכם. הוא אפילו בדרך לעבודה שלי\", כתב לפני שנה וחצי מיכה קאופמן, מנכ\"ל פייבר הישראלית, במייל ששלח לעובדי החברה. מאז שמענו לא מעט מנכ\"לים שמספרים איך בזכות ה-AI הם יכולים לוותר על גיוס של עובדים חדשים, וחלקם אף התגאו במספר העובדים שכבר החליפו בעזרת כלי AI. עכשיו מגיעה חברה אוסטרלית […] The post מי צריך מנכ\"לית כשיש AI? חברה אחת החליטה לבדוק appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#8",
-     "title": "רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר",
-     "published": "2026-12-30T14:58:09+00:00",
-     "summary": "אני לא יודע מה איתכם, אבל כשאני מזמין לעצמי מוצר מאמזון או מכל אתר אחר, אני לא יכול לחכות שהוא יגיע אליי. גם אם זו חבילה של \"סקראב דדי\", אני בודק את הסטטוס של המשלוח כאילו מדובר בכליה להשתלה שבדרך אליי. אבל יש מישהו שהזמין לעצמו מתנה בעשרות אלפי דולרים, ונראה שממש, אבל ממש לא […] The post רשמי: MKBHD קיבל את המונית האוטונומית של טסלה, ואתם יודעים מה זה אומר appeared first on גיקטיים ."
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
@@ -124,13 +64,13 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
      "published": "2027-01-01T07:21:10+00:00",
-     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 250 # Comments: 63"
+     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 342 # Comments: 78"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
      "published": "2027-01-01T05:54:22+00:00",
-     "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 156 # Comments: 37"
+     "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 180 # Comments: 43"
     },
     {
      "ref": "hn_frontpage#2",
@@ -142,49 +82,43 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#3",
      "title": "Open Problems in History",
      "published": "2026-12-31T22:28:34+00:00",
-     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 169 # Comments: 48"
+     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 173 # Comments: 48"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-     "published": "2026-12-31T22:05:10+00:00",
-     "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 195 # Comments: 137"
-    },
-    {
-     "ref": "hn_frontpage#5",
      "title": "Ask HN: Good alternatives to Claude?",
      "published": "2026-12-31T22:05:00+00:00",
      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv"
     },
     {
-     "ref": "hn_frontpage#6",
+     "ref": "hn_frontpage#5",
      "title": "Grok 5",
      "published": "2026-12-31T20:43:39+00:00",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 988 # Comments: 689"
+     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1013 # Comments: 697"
+    },
+    {
+     "ref": "hn_frontpage#6",
+     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+     "published": "2026-12-31T19:19:02+00:00",
+     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 556 # Comments: 105"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-     "published": "2026-12-31T19:19:02+00:00",
-     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 500 # Comments: 94"
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "published": "2026-12-31T18:35:42+00:00",
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 870 # Comments: 220"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 859 # Comments: 216"
-    },
-    {
-     "ref": "hn_frontpage#9",
      "title": "Claude Sift Beacon Evidence",
      "published": "2026-12-31T16:22:24+00:00",
      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina"
     },
     {
-     "ref": "hn_frontpage#10",
+     "ref": "hn_frontpage#9",
      "title": "Home Assistant, beyond the light switch",
      "published": "2026-12-31T14:51:14+00:00",
-     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 172 # Comments: 89"
+     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 178 # Comments: 93"
     }
    ]
   },

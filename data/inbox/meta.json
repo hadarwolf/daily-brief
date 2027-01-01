@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "prepared_at": "2027-01-01T10:11:13+00:00",
+ "prepared_at": "2027-01-01T10:50:26+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -27,9 +27,9 @@
  "markets": {
   "TA35": {
    "symbol": "TA35.TA",
-   "last": 4202.0098,
+   "last": 4207.9902,
    "prev_close": 4197.21,
-   "change_pct": 0.11,
+   "change_pct": 0.26,
    "as_of": "2027-01-01"
   },
   "SP500": {
@@ -55,9 +55,9 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 49473.2891,
+   "last": 49459.9883,
    "prev_close": 49323.1875,
-   "change_pct": 0.3,
+   "change_pct": 0.28,
    "as_of": "2027-01-01"
   }
  },
