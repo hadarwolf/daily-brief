@@ -124,37 +124,37 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#0",
      "title": "StarCraft Ghost Full Game Restored (Mostly)",
      "published": "2027-01-02T04:13:42+00:00",
-     "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 152 # Comments: 47"
+     "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 160 # Comments: 51"
     },
     {
      "ref": "hn_frontpage#1",
      "title": "Stewart Brand has died",
      "published": "2027-01-02T02:42:33+00:00",
-     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 476 # Comments: 80"
+     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 484 # Comments: 82"
     },
     {
      "ref": "hn_frontpage#2",
      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
      "published": "2027-01-02T01:59:26+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 277 # Comments: 157"
+     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 283 # Comments: 158"
     },
     {
      "ref": "hn_frontpage#3",
      "title": "2026 in LLMs: The year of tools in a loop",
      "published": "2027-01-02T01:14:47+00:00",
-     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 234 # Comments: 111"
+     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 244 # Comments: 114"
     },
     {
      "ref": "hn_frontpage#4",
      "title": "Detecting speech without AI in just 18 KiB of C",
      "published": "2027-01-01T20:54:03+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 226 # Comments: 34"
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 228 # Comments: 34"
     },
     {
      "ref": "hn_frontpage#5",
      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
      "published": "2027-01-01T20:14:16+00:00",
-     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 221 # Comments: 73"
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 223 # Comments: 73"
     },
     {
      "ref": "hn_frontpage#6",
@@ -166,25 +166,25 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#7",
      "title": "TRELLIS.3",
      "published": "2027-01-01T17:06:58+00:00",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 792 # Comments: 251"
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 795 # Comments: 251"
     },
     {
      "ref": "hn_frontpage#8",
      "title": "Newer Claude seems more willing to implement user tracking",
      "published": "2027-01-01T16:38:30+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 302 # Comments: 109"
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 302 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#9",
      "title": "What if the bottleneck is software demand, not supply?",
      "published": "2027-01-01T15:43:02+00:00",
-     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 589 # Comments: 510"
+     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 594 # Comments: 511"
     },
     {
      "ref": "hn_frontpage#10",
      "title": "The frustrations of Show HN in the AI age",
      "published": "2027-01-01T15:42:20+00:00",
-     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 377 # Comments: 225"
+     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 379 # Comments: 227"
     },
     {
      "ref": "hn_frontpage#11",
@@ -196,7 +196,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#12",
      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
      "published": "2027-01-01T13:29:19+00:00",
-     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 236"
+     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 237"
     },
     {
      "ref": "hn_frontpage#13",
@@ -208,7 +208,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#14",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1112 # Comments: 267"
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1113 # Comments: 267"
     }
    ]
   },

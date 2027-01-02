@@ -18,153 +18,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "ap_world#0",
-     "title": "Cuba - AP News",
-     "published": "2027-01-02T09:14:38+00:00",
-     "summary": "Cuba AP News"
+     "title": "Gadi Eisenkot - AP News",
+     "published": "2027-01-02T09:29:53+00:00",
+     "summary": "Gadi Eisenkot AP News"
     },
     {
      "ref": "ap_world#1",
-     "title": "College sports - AP News",
-     "published": "2027-01-02T09:12:33+00:00",
-     "summary": "College sports AP News"
+     "title": "Texas - AP News",
+     "published": "2027-01-02T09:29:50+00:00",
+     "summary": "Texas AP News"
     },
     {
      "ref": "ap_world#2",
-     "title": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader - AP News",
-     "published": "2027-01-02T09:12:00+00:00",
-     "summary": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader AP News"
+     "title": "College sports - AP News",
+     "published": "2027-01-02T09:29:48+00:00",
+     "summary": "College sports AP News"
     },
     {
      "ref": "ap_world#3",
+     "title": "Cuba - AP News",
+     "published": "2027-01-02T09:29:47+00:00",
+     "summary": "Cuba AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "U.S. Congress | Latest News & Updates - AP News",
+     "published": "2027-01-02T09:29:47+00:00",
+     "summary": "U.S. Congress | Latest News & Updates AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "College Football Full FBS Schedule - AP News",
+     "published": "2027-01-02T09:29:46+00:00",
+     "summary": "College Football Full FBS Schedule AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2027-01-02T09:25:31+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#7",
+     "title": "United States - AP News",
+     "published": "2027-01-02T09:18:34+00:00",
+     "summary": "United States AP News"
+    },
+    {
+     "ref": "ap_world#8",
+     "title": "War and unrest - AP News",
+     "published": "2027-01-02T09:18:32+00:00",
+     "summary": "War and unrest AP News"
+    },
+    {
+     "ref": "ap_world#9",
+     "title": "International News - AP News",
+     "published": "2027-01-02T09:18:31+00:00",
+     "summary": "International News AP News"
+    },
+    {
+     "ref": "ap_world#10",
+     "title": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader - AP News",
+     "published": "2027-01-02T09:15:00+00:00",
+     "summary": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader AP News"
+    },
+    {
+     "ref": "ap_world#11",
+     "title": "Latin American News | Latest Latin American News - AP News",
+     "published": "2027-01-02T09:14:37+00:00",
+     "summary": "Latin American News | Latest Latin American News AP News"
+    },
+    {
+     "ref": "ap_world#12",
+     "title": "Smoke seen over the sky of Baghdad near the Green Zone where the U.S. Embassy is located - AP News",
+     "published": "2027-01-02T09:05:00+00:00",
+     "summary": "Smoke seen over the sky of Baghdad near the Green Zone where the U.S. Embassy is located AP News"
+    },
+    {
+     "ref": "ap_world#13",
      "title": "Domestic News - AP News",
      "published": "2027-01-02T09:04:31+00:00",
      "summary": "Domestic News AP News"
     },
     {
-     "ref": "ap_world#4",
+     "ref": "ap_world#14",
      "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
      "published": "2027-01-02T09:04:30+00:00",
      "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
     },
     {
-     "ref": "ap_world#5",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2027-01-02T09:04:29+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
-    },
-    {
-     "ref": "ap_world#6",
+     "ref": "ap_world#15",
      "title": "Latest news - AP News",
      "published": "2027-01-02T09:03:48+00:00",
      "summary": "Latest news AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#16",
      "title": "General news - AP News",
      "published": "2027-01-02T09:03:48+00:00",
      "summary": "General news AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#17",
      "title": "Central America - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "Central America AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#18",
      "title": "College football | Latest News & Updates - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "College football | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#10",
+     "ref": "ap_world#19",
      "title": "Asia Pacific - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "Asia Pacific AP News"
     },
     {
-     "ref": "ap_world#11",
+     "ref": "ap_world#20",
      "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
      "published": "2027-01-02T09:03:46+00:00",
      "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#21",
      "title": "Women’s college basketball - AP News",
      "published": "2027-01-02T09:03:44+00:00",
      "summary": "Women’s college basketball AP News"
     },
     {
-     "ref": "ap_world#13",
-     "title": "U.S. Congress | Latest News & Updates - AP News",
-     "published": "2027-01-02T09:03:43+00:00",
-     "summary": "U.S. Congress | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#14",
-     "title": "Israel - AP News",
-     "published": "2027-01-02T09:03:42+00:00",
-     "summary": "Israel AP News"
-    },
-    {
-     "ref": "ap_world#15",
+     "ref": "ap_world#22",
      "title": "Soccer - AP News",
      "published": "2027-01-02T09:03:41+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#16",
+     "ref": "ap_world#23",
      "title": "New York City - AP News",
      "published": "2027-01-02T09:03:40+00:00",
      "summary": "New York City AP News"
     },
     {
-     "ref": "ap_world#17",
-     "title": "A year ago, Venezuelans work up to explosions. Then their president was seized - AP News",
-     "published": "2027-01-02T09:03:00+00:00",
-     "summary": "A year ago, Venezuelans work up to explosions. Then their president was seized AP News"
-    },
-    {
-     "ref": "ap_world#18",
+     "ref": "ap_world#24",
      "title": "Women’s sports - AP News",
      "published": "2027-01-02T08:48:27+00:00",
      "summary": "Women’s sports AP News"
-    },
-    {
-     "ref": "ap_world#19",
-     "title": "United States - AP News",
-     "published": "2027-01-02T08:47:23+00:00",
-     "summary": "United States AP News"
-    },
-    {
-     "ref": "ap_world#20",
-     "title": "New York - AP News",
-     "published": "2027-01-02T08:30:47+00:00",
-     "summary": "New York AP News"
-    },
-    {
-     "ref": "ap_world#21",
-     "title": "Texas - AP News",
-     "published": "2027-01-02T08:30:46+00:00",
-     "summary": "Texas AP News"
-    },
-    {
-     "ref": "ap_world#22",
-     "title": "Japan’s emperor prays for peace and happiness in New Year greetings - AP News",
-     "published": "2027-01-02T08:28:00+00:00",
-     "summary": "Japan’s emperor prays for peace and happiness in New Year greetings AP News"
-    },
-    {
-     "ref": "ap_world#23",
-     "title": "Los Angeles faces Washington, looks to stop 5-game skid - AP News",
-     "published": "2027-01-02T07:03:00+00:00",
-     "summary": "Los Angeles faces Washington, looks to stop 5-game skid AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Dallas puts road win streak on the line against Atlanta - AP News",
-     "published": "2027-01-02T07:03:00+00:00",
-     "summary": "Dallas puts road win streak on the line against Atlanta AP News"
     }
    ]
   },
@@ -396,153 +396,153 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "reuters_world#0",
+     "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+     "published": "2027-01-02T09:13:22+00:00",
+     "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters"
+    },
+    {
+     "ref": "reuters_world#1",
+     "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+     "published": "2027-01-02T09:12:07+00:00",
+     "summary": "US Embassy in Riyadh is hit, no casualties, WSJ reports Reuters"
+    },
+    {
+     "ref": "reuters_world#2",
      "title": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports - Reuters",
      "published": "2027-01-02T08:41:32+00:00",
      "summary": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports Reuters"
     },
     {
-     "ref": "reuters_world#1",
+     "ref": "reuters_world#3",
      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip - Reuters",
      "published": "2027-01-02T08:40:32+00:00",
      "summary": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip Reuters"
     },
     {
-     "ref": "reuters_world#2",
+     "ref": "reuters_world#4",
      "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
      "published": "2027-01-02T08:24:32+00:00",
      "summary": "One killed, 12 injured by debris from air defence interception in Dubai, media office says Reuters"
     },
     {
-     "ref": "reuters_world#3",
+     "ref": "reuters_world#5",
      "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
      "published": "2027-01-02T08:23:20+00:00",
      "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters"
     },
     {
-     "ref": "reuters_world#4",
+     "ref": "reuters_world#6",
      "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
      "published": "2027-01-02T08:22:45+00:00",
      "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters"
     },
     {
-     "ref": "reuters_world#5",
+     "ref": "reuters_world#7",
      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
      "published": "2027-01-02T08:22:12+00:00",
      "summary": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports Reuters"
     },
     {
-     "ref": "reuters_world#6",
-     "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-     "published": "2027-01-02T07:58:41+00:00",
-     "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters"
+     "ref": "reuters_world#8",
+     "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+     "published": "2027-01-02T07:58:45+00:00",
+     "summary": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility Reuters"
     },
     {
-     "ref": "reuters_world#7",
+     "ref": "reuters_world#9",
      "title": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
      "published": "2027-01-02T07:55:38+00:00",
      "summary": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters"
     },
     {
-     "ref": "reuters_world#8",
+     "ref": "reuters_world#10",
      "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
      "published": "2027-01-02T07:47:03+00:00",
      "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters"
     },
     {
-     "ref": "reuters_world#9",
+     "ref": "reuters_world#11",
      "title": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade - Reuters",
      "published": "2027-01-02T07:07:49+00:00",
      "summary": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade Reuters"
     },
     {
-     "ref": "reuters_world#10",
+     "ref": "reuters_world#12",
      "title": "Abu Dhabi reports one person hurt by falling debris on building - Reuters",
      "published": "2027-01-02T06:34:24+00:00",
      "summary": "Abu Dhabi reports one person hurt by falling debris on building Reuters"
     },
     {
-     "ref": "reuters_world#11",
-     "title": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
-     "published": "2027-01-02T06:17:46+00:00",
-     "summary": "UN watchdog IAEA seeks nuclear safety information from Iran Reuters"
-    },
-    {
-     "ref": "reuters_world#12",
+     "ref": "reuters_world#13",
      "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond - Reuters",
      "published": "2027-01-02T06:16:43+00:00",
      "summary": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond Reuters"
     },
     {
-     "ref": "reuters_world#13",
+     "ref": "reuters_world#14",
      "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces - Reuters",
      "published": "2027-01-02T05:14:49+00:00",
      "summary": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces Reuters"
     },
     {
-     "ref": "reuters_world#14",
+     "ref": "reuters_world#15",
      "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
      "published": "2027-01-02T04:59:34+00:00",
      "summary": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters"
     },
     {
-     "ref": "reuters_world#15",
+     "ref": "reuters_world#16",
      "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
      "published": "2027-01-02T04:55:10+00:00",
      "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters"
     },
     {
-     "ref": "reuters_world#16",
+     "ref": "reuters_world#17",
      "title": "At least six killed, dozens injured in Bangladesh violence, local media says - Reuters",
      "published": "2027-01-02T00:16:53+00:00",
      "summary": "At least six killed, dozens injured in Bangladesh violence, local media says Reuters"
     },
     {
-     "ref": "reuters_world#17",
+     "ref": "reuters_world#18",
      "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
      "published": "2027-01-01T23:31:43+00:00",
      "summary": "Trump says US struck Iran in missile, aerial and drone attack Reuters"
     },
     {
-     "ref": "reuters_world#18",
+     "ref": "reuters_world#19",
      "title": "At least 31 members of Colombian armed group killed in bombing, president says - Reuters",
      "published": "2027-01-01T23:12:08+00:00",
      "summary": "At least 31 members of Colombian armed group killed in bombing, president says Reuters"
     },
     {
-     "ref": "reuters_world#19",
+     "ref": "reuters_world#20",
      "title": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
      "published": "2027-01-01T23:10:12+00:00",
      "summary": "Hungarians hold candlelit vigil for slain Roma girl Reuters"
     },
     {
-     "ref": "reuters_world#20",
+     "ref": "reuters_world#21",
      "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
      "published": "2027-01-01T22:56:14+00:00",
      "summary": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa Reuters"
     },
     {
-     "ref": "reuters_world#21",
+     "ref": "reuters_world#22",
      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
      "published": "2027-01-01T22:48:41+00:00",
      "summary": "US, Israel launch fresh strikes on Iran, Axios reporter says Reuters"
     },
     {
-     "ref": "reuters_world#22",
+     "ref": "reuters_world#23",
      "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
      "published": "2027-01-01T22:42:59+00:00",
      "summary": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires Reuters"
     },
     {
-     "ref": "reuters_world#23",
+     "ref": "reuters_world#24",
      "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
      "published": "2027-01-01T22:15:02+00:00",
      "summary": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters"
-    },
-    {
-     "ref": "reuters_world#24",
-     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
-     "published": "2027-01-01T22:12:26+00:00",
-     "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters"
     }
    ]
   }
