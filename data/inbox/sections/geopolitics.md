@@ -19,152 +19,152 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "ap_world#0",
      "title": "Gadi Eisenkot - AP News",
-     "published": "2027-01-02T09:29:53+00:00",
+     "published": "2027-01-02T10:01:24+00:00",
      "summary": "Gadi Eisenkot AP News"
     },
     {
      "ref": "ap_world#1",
+     "title": "College sports - AP News",
+     "published": "2027-01-02T09:46:36+00:00",
+     "summary": "College sports AP News"
+    },
+    {
+     "ref": "ap_world#2",
+     "title": "Latest news - AP News",
+     "published": "2027-01-02T09:44:09+00:00",
+     "summary": "Latest news AP News"
+    },
+    {
+     "ref": "ap_world#3",
+     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+     "published": "2027-01-02T09:44:08+00:00",
+     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+    },
+    {
+     "ref": "ap_world#4",
+     "title": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war - AP News",
+     "published": "2027-01-02T09:44:00+00:00",
+     "summary": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war AP News"
+    },
+    {
+     "ref": "ap_world#5",
+     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+     "published": "2027-01-02T09:29:52+00:00",
+     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
+    },
+    {
+     "ref": "ap_world#6",
+     "title": "New York - AP News",
+     "published": "2027-01-02T09:29:50+00:00",
+     "summary": "New York AP News"
+    },
+    {
+     "ref": "ap_world#7",
      "title": "Texas - AP News",
      "published": "2027-01-02T09:29:50+00:00",
      "summary": "Texas AP News"
     },
     {
-     "ref": "ap_world#2",
-     "title": "College sports - AP News",
-     "published": "2027-01-02T09:29:48+00:00",
-     "summary": "College sports AP News"
-    },
-    {
-     "ref": "ap_world#3",
-     "title": "Cuba - AP News",
-     "published": "2027-01-02T09:29:47+00:00",
-     "summary": "Cuba AP News"
-    },
-    {
-     "ref": "ap_world#4",
-     "title": "U.S. Congress | Latest News & Updates - AP News",
-     "published": "2027-01-02T09:29:47+00:00",
-     "summary": "U.S. Congress | Latest News & Updates AP News"
-    },
-    {
-     "ref": "ap_world#5",
+     "ref": "ap_world#8",
      "title": "College Football Full FBS Schedule - AP News",
      "published": "2027-01-02T09:29:46+00:00",
      "summary": "College Football Full FBS Schedule AP News"
     },
     {
-     "ref": "ap_world#6",
-     "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-     "published": "2027-01-02T09:25:31+00:00",
-     "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today AP News"
+     "ref": "ap_world#9",
+     "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds - AP News",
+     "published": "2027-01-02T09:24:00+00:00",
+     "summary": "Here’s where things stand as US and Israel attack Iran and Tehran responds AP News"
     },
     {
-     "ref": "ap_world#7",
+     "ref": "ap_world#10",
      "title": "United States - AP News",
      "published": "2027-01-02T09:18:34+00:00",
      "summary": "United States AP News"
     },
     {
-     "ref": "ap_world#8",
+     "ref": "ap_world#11",
+     "title": "Military and defense - AP News",
+     "published": "2027-01-02T09:18:34+00:00",
+     "summary": "Military and defense AP News"
+    },
+    {
+     "ref": "ap_world#12",
      "title": "War and unrest - AP News",
      "published": "2027-01-02T09:18:32+00:00",
      "summary": "War and unrest AP News"
     },
     {
-     "ref": "ap_world#9",
+     "ref": "ap_world#13",
      "title": "International News - AP News",
      "published": "2027-01-02T09:18:31+00:00",
      "summary": "International News AP News"
     },
     {
-     "ref": "ap_world#10",
-     "title": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader - AP News",
-     "published": "2027-01-02T09:15:00+00:00",
-     "summary": "US and Israel relaunch campaign against Iran as Israel says it targeted Iran's supreme leader AP News"
-    },
-    {
-     "ref": "ap_world#11",
+     "ref": "ap_world#14",
      "title": "Latin American News | Latest Latin American News - AP News",
      "published": "2027-01-02T09:14:37+00:00",
      "summary": "Latin American News | Latest Latin American News AP News"
     },
     {
-     "ref": "ap_world#12",
+     "ref": "ap_world#15",
      "title": "Smoke seen over the sky of Baghdad near the Green Zone where the U.S. Embassy is located - AP News",
      "published": "2027-01-02T09:05:00+00:00",
      "summary": "Smoke seen over the sky of Baghdad near the Green Zone where the U.S. Embassy is located AP News"
     },
     {
-     "ref": "ap_world#13",
+     "ref": "ap_world#16",
      "title": "Domestic News - AP News",
      "published": "2027-01-02T09:04:31+00:00",
      "summary": "Domestic News AP News"
     },
     {
-     "ref": "ap_world#14",
-     "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
-     "published": "2027-01-02T09:04:30+00:00",
-     "summary": "NFL Scores, News & Stats | Latest Super Bowl News AP News"
-    },
-    {
-     "ref": "ap_world#15",
-     "title": "Latest news - AP News",
-     "published": "2027-01-02T09:03:48+00:00",
-     "summary": "Latest news AP News"
-    },
-    {
-     "ref": "ap_world#16",
+     "ref": "ap_world#17",
      "title": "General news - AP News",
      "published": "2027-01-02T09:03:48+00:00",
      "summary": "General news AP News"
     },
     {
-     "ref": "ap_world#17",
+     "ref": "ap_world#18",
      "title": "Central America - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "Central America AP News"
     },
     {
-     "ref": "ap_world#18",
+     "ref": "ap_world#19",
      "title": "College football | Latest News & Updates - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "College football | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#19",
+     "ref": "ap_world#20",
      "title": "Asia Pacific - AP News",
      "published": "2027-01-02T09:03:47+00:00",
      "summary": "Asia Pacific AP News"
     },
     {
-     "ref": "ap_world#20",
+     "ref": "ap_world#21",
      "title": "Weather, Hurricanes and Storms | Latest News & Updates - AP News",
      "published": "2027-01-02T09:03:46+00:00",
      "summary": "Weather, Hurricanes and Storms | Latest News & Updates AP News"
     },
     {
-     "ref": "ap_world#21",
+     "ref": "ap_world#22",
      "title": "Women’s college basketball - AP News",
      "published": "2027-01-02T09:03:44+00:00",
      "summary": "Women’s college basketball AP News"
     },
     {
-     "ref": "ap_world#22",
+     "ref": "ap_world#23",
      "title": "Soccer - AP News",
      "published": "2027-01-02T09:03:41+00:00",
      "summary": "Soccer AP News"
     },
     {
-     "ref": "ap_world#23",
+     "ref": "ap_world#24",
      "title": "New York City - AP News",
      "published": "2027-01-02T09:03:40+00:00",
      "summary": "New York City AP News"
-    },
-    {
-     "ref": "ap_world#24",
-     "title": "Women’s sports - AP News",
-     "published": "2027-01-02T08:48:27+00:00",
-     "summary": "Women’s sports AP News"
     }
    ]
   },
@@ -174,15 +174,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
    "items": [
     {
      "ref": "bbc_world#0",
-     "title": "Smokejumping and other unusual career paths to new US Congress",
-     "published": "2027-01-02T08:45:58+00:00",
-     "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "published": "2027-01-02T09:33:32+00:00",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
     },
     {
      "ref": "bbc_world#1",
-     "title": "What we know about US and Israel's latest strikes on Iran",
-     "published": "2027-01-02T08:23:17+00:00",
-     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+     "title": "Smokejumping and other unusual career paths to new US Congress",
+     "published": "2027-01-02T08:45:58+00:00",
+     "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
     },
     {
      "ref": "bbc_world#2",
@@ -397,7 +397,7 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     {
      "ref": "reuters_world#0",
      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-     "published": "2027-01-02T09:13:22+00:00",
+     "published": "2027-01-02T09:54:46+00:00",
      "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters"
     },
     {
@@ -426,15 +426,15 @@ Output: write `drafts/geopolitics.json` matching `schemas/geopolitics.schema.jso
     },
     {
      "ref": "reuters_world#5",
-     "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
-     "published": "2027-01-02T08:23:20+00:00",
-     "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters"
+     "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
+     "published": "2027-01-02T08:23:25+00:00",
+     "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters"
     },
     {
      "ref": "reuters_world#6",
-     "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities - Reuters",
-     "published": "2027-01-02T08:22:45+00:00",
-     "summary": "Air travel disrupted across Middle East after renewed US-Iran hostilities Reuters"
+     "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+     "published": "2027-01-02T08:23:20+00:00",
+     "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters"
     },
     {
      "ref": "reuters_world#7",

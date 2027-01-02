@@ -107,12 +107,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד",
      "published": "2026-12-31T11:00:20+00:00",
      "summary": "כמה כלי AI יושבים לכם היום על כרטיס האשראי? אם התשובה היא \"יותר מאחד\", אתם כנראה חלק מהמגמה שהקפיצה השנה את ההוצאות של הישראלים פי שלושה. נתונים חדשים על הוצאות האשראי של הישראלים ב-2026 חושף מהפך מפתיע בקרב בין ChatGPT לקלוד, וגם מגלה למה כשאנחנו כבר שולפים את הפלסטיק בקופה – זה עולה לנו יותר. […] The post הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#6",
-     "title": "אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC",
-     "published": "2026-12-31T09:39:10+00:00",
-     "summary": "כבר השקעתם בכלי AI לצוותי הפיתוח, אבל האם אתם יודעים לומר מה השתנה בעקבותיהם? האם המשימות באמת מתקדמות מהר יותר, האם צווארי הבקבוק נעלמו או פשוט עברו למקום אחר, והאם התפוקה הנוספת שווה משהו בשורה התחתונה? לצד ההתלהבות מהיכולות החדשות, ארגוני פיתוח נדרשים לבחון מחדש לא רק את הכלים שהם מאמצים, אלא גם את הדרך […] The post אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC appeared first on גיקטיים ."
     }
    ]
   },
@@ -122,93 +116,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "StarCraft Ghost Full Game Restored (Mostly)",
-     "published": "2027-01-02T04:13:42+00:00",
-     "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 160 # Comments: 51"
+     "title": "Blood language: More sweat and tears than proper benchmarking",
+     "published": "2027-01-02T05:49:21+00:00",
+     "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 172 # Comments: 76"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Stewart Brand has died",
-     "published": "2027-01-02T02:42:33+00:00",
-     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 484 # Comments: 82"
+     "title": "StarCraft Ghost Full Game Restored (Mostly)",
+     "published": "2027-01-02T04:13:42+00:00",
+     "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 173 # Comments: 56"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-     "published": "2027-01-02T01:59:26+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 283 # Comments: 158"
+     "title": "Stewart Brand has died",
+     "published": "2027-01-02T02:42:33+00:00",
+     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 508 # Comments: 90"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "2026 in LLMs: The year of tools in a loop",
-     "published": "2027-01-02T01:14:47+00:00",
-     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 244 # Comments: 114"
+     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+     "published": "2027-01-02T01:59:26+00:00",
+     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 294 # Comments: 160"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Detecting speech without AI in just 18 KiB of C",
-     "published": "2027-01-01T20:54:03+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 228 # Comments: 34"
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "published": "2027-01-02T01:14:47+00:00",
+     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 257 # Comments: 121"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-     "published": "2027-01-01T20:14:16+00:00",
-     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 223 # Comments: 73"
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "published": "2027-01-01T20:54:03+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 235 # Comments: 34"
     },
     {
      "ref": "hn_frontpage#6",
+     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "published": "2027-01-01T20:14:16+00:00",
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 227 # Comments: 73"
+    },
+    {
+     "ref": "hn_frontpage#7",
      "title": "Tell HN: Travis CI shutting down by July 2027",
      "published": "2027-01-01T18:48:35+00:00",
      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI"
     },
     {
-     "ref": "hn_frontpage#7",
+     "ref": "hn_frontpage#8",
      "title": "TRELLIS.3",
      "published": "2027-01-01T17:06:58+00:00",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 795 # Comments: 251"
-    },
-    {
-     "ref": "hn_frontpage#8",
-     "title": "Newer Claude seems more willing to implement user tracking",
-     "published": "2027-01-01T16:38:30+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 302 # Comments: 111"
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 800 # Comments: 252"
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "What if the bottleneck is software demand, not supply?",
-     "published": "2027-01-01T15:43:02+00:00",
-     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 594 # Comments: 511"
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "published": "2027-01-01T16:38:30+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 306 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#10",
-     "title": "The frustrations of Show HN in the AI age",
-     "published": "2027-01-01T15:42:20+00:00",
-     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 379 # Comments: 227"
+     "title": "What if the bottleneck is software demand, not supply?",
+     "published": "2027-01-01T15:43:02+00:00",
+     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 598 # Comments: 515"
     },
     {
      "ref": "hn_frontpage#11",
+     "title": "The frustrations of Show HN in the AI age",
+     "published": "2027-01-01T15:42:20+00:00",
+     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 387 # Comments: 228"
+    },
+    {
+     "ref": "hn_frontpage#12",
      "title": "Ask HN: What tools are you using to avoid AI lock in?",
      "published": "2027-01-01T14:12:19+00:00",
      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of "
     },
     {
-     "ref": "hn_frontpage#12",
+     "ref": "hn_frontpage#13",
      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
      "published": "2027-01-01T13:29:19+00:00",
      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 237"
     },
     {
-     "ref": "hn_frontpage#13",
+     "ref": "hn_frontpage#14",
      "title": "Ask HN: What hidden gems did you ship in 2026?",
      "published": "2027-01-01T10:08:26+00:00",
      "summary": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months. So this thread is for people to shout about any lesser-known projects that sunk off /newes"
     },
     {
-     "ref": "hn_frontpage#14",
+     "ref": "hn_frontpage#15",
+     "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+     "published": "2027-01-01T08:13:18+00:00",
+     "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 351 # Comments: 119"
+    },
+    {
+     "ref": "hn_frontpage#16",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1113 # Comments: 267"
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1114 # Comments: 268"
     }
    ]
   },
@@ -299,24 +305,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "How Copenhagen charts a path forward for clean shipping",
      "published": "2026-12-31T10:00:00+00:00",
      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…"
-    },
-    {
-     "ref": "mit_tech_review#2",
-     "title": "Job titles of the future: Neural implant trainer",
-     "published": "2026-12-30T10:00:00+00:00",
-     "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…"
-    },
-    {
-     "ref": "mit_tech_review#3",
-     "title": "Here are the climate highs and lows of 2026",
-     "published": "2026-12-30T10:00:00+00:00",
-     "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…"
-    },
-    {
-     "ref": "mit_tech_review#4",
-     "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-     "published": "2026-12-30T10:00:00+00:00",
-     "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…"
     }
    ]
   },

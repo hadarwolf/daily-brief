@@ -58,6 +58,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
+     "home": "Derby County",
+     "away": "Blackburn",
+     "status": "FINISHED",
+     "score": "1-1"
+    },
+    {
+     "competition": "Championship",
+     "kickoff_utc": "2027-01-01T15:00:00Z",
      "home": "Middlesbrough",
      "away": "Preston NE",
      "status": "FINISHED",
@@ -90,10 +98,10 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Championship",
      "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Derby County",
-     "away": "Blackburn",
+     "home": "Wrexham",
+     "away": "Bolton",
      "status": "FINISHED",
-     "score": "1-1"
+     "score": "1-2"
     },
     {
      "competition": "Championship",
@@ -126,14 +134,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "away": "Lincoln City",
      "status": "FINISHED",
      "score": "3-0"
-    },
-    {
-     "competition": "Championship",
-     "kickoff_utc": "2027-01-01T15:00:00Z",
-     "home": "Wrexham",
-     "away": "Bolton",
-     "status": "FINISHED",
-     "score": "1-2"
     },
     {
      "competition": "Championship",
@@ -212,6 +212,14 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     {
      "competition": "Premier League",
      "kickoff_utc": "2027-01-02T15:00:00Z",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "status": "TIMED",
+     "score": null
+    },
+    {
+     "competition": "Premier League",
+     "kickoff_utc": "2027-01-02T15:00:00Z",
      "home": "Arsenal",
      "away": "Ipswich Town",
      "status": "TIMED",
@@ -222,14 +230,6 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
      "kickoff_utc": "2027-01-02T15:00:00Z",
      "home": "Liverpool",
      "away": "Coventry City",
-     "status": "TIMED",
-     "score": null
-    },
-    {
-     "competition": "Premier League",
-     "kickoff_utc": "2027-01-02T15:00:00Z",
-     "home": "Brentford",
-     "away": "Crystal Palace",
      "status": "TIMED",
      "score": null
     },
@@ -813,9 +813,9 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#3",
-     "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-     "published": "2027-01-01T23:51:39+00:00",
-     "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
+     "title": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+     "published": "2027-01-02T00:00:00+00:00",
+     "summary": "How was it leaving La Masia for London at 16, and where did he play his best football?"
     },
     {
      "ref": "bbc_football#4",
@@ -825,51 +825,51 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#5",
+     "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+     "published": "2027-01-01T23:51:39+00:00",
+     "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
+    },
+    {
+     "ref": "bbc_football#6",
      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
      "published": "2027-01-01T23:17:56+00:00",
      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team."
     },
     {
-     "ref": "bbc_football#6",
+     "ref": "bbc_football#7",
      "title": "My family received death threats - Calvert-Lewin",
      "published": "2027-01-01T23:00:55+00:00",
      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
     },
     {
-     "ref": "bbc_football#7",
+     "ref": "bbc_football#8",
      "title": "Everton have been in more difficult positions before - Moyes",
      "published": "2027-01-01T22:55:23+00:00",
      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past."
     },
     {
-     "ref": "bbc_football#8",
+     "ref": "bbc_football#9",
      "title": "I'm happy to have Calvert-Lewin - Farke",
      "published": "2027-01-01T22:46:49+00:00",
      "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
     },
     {
-     "ref": "bbc_football#9",
+     "ref": "bbc_football#10",
      "title": "Leeds beat struggling Everton to jump into top four",
      "published": "2027-01-01T22:39:12+00:00",
      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes."
     },
     {
-     "ref": "bbc_football#10",
+     "ref": "bbc_football#11",
      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
      "published": "2027-01-01T20:17:58+00:00",
      "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull."
     },
     {
-     "ref": "bbc_football#11",
+     "ref": "bbc_football#12",
      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
      "published": "2027-01-01T19:08:26+00:00",
      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month."
-    },
-    {
-     "ref": "bbc_football#12",
-     "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-     "published": "2027-01-01T16:52:59+00:00",
-     "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership."
     },
     {
      "ref": "bbc_football#13",
@@ -879,69 +879,69 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "bbc_football#14",
+     "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+     "published": "2027-01-01T16:52:59+00:00",
+     "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership."
+    },
+    {
+     "ref": "bbc_football#15",
      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
      "published": "2027-01-01T15:44:39+00:00",
      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
     },
     {
-     "ref": "bbc_football#15",
+     "ref": "bbc_football#16",
      "title": "Charlton sign former Brighton winger March",
      "published": "2027-01-01T13:16:30+00:00",
      "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal."
     },
     {
-     "ref": "bbc_football#16",
+     "ref": "bbc_football#17",
      "title": "We discussed following legends - Maresca on Moyes chat",
      "published": "2027-01-01T12:50:54+00:00",
      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola."
     },
     {
-     "ref": "bbc_football#17",
+     "ref": "bbc_football#18",
      "title": "All done deals from January 2027",
      "published": "2027-01-01T11:35:03+00:00",
      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League."
     },
     {
-     "ref": "bbc_football#18",
+     "ref": "bbc_football#19",
      "title": "The surprise contenders in Europe's top leagues",
      "published": "2027-01-01T09:50:10+00:00",
      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?"
     },
     {
-     "ref": "bbc_football#19",
+     "ref": "bbc_football#20",
      "title": "Everton to open talks with Espanyol striker Fernandez",
      "published": "2026-12-31T20:03:49+00:00",
      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January."
     },
     {
-     "ref": "bbc_football#20",
+     "ref": "bbc_football#21",
      "title": "The men's footballers who could be on the move in January",
      "published": "2026-12-31T19:07:30+00:00",
      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window."
     },
     {
-     "ref": "bbc_football#21",
+     "ref": "bbc_football#22",
      "title": "When Scotland Met Boston",
      "published": "2026-12-31T19:00:00+00:00",
      "summary": "Tartan Army tales from the World Cup. Cheers, beers and a match made in Massachusetts"
     },
     {
-     "ref": "bbc_football#22",
+     "ref": "bbc_football#23",
      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
      "published": "2026-12-31T16:28:02+00:00",
      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract."
     },
     {
-     "ref": "bbc_football#23",
+     "ref": "bbc_football#24",
      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
      "published": "2026-12-31T15:32:45+00:00",
      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures."
-    },
-    {
-     "ref": "bbc_football#24",
-     "title": "'Make or break' - Championship transfer window preview",
-     "published": "2026-12-31T12:49:00+00:00",
-     "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window."
     }
    ]
   },
@@ -963,141 +963,141 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_inter_miami#2",
+     "title": "Westberg Q.: stats, matches, career and transfers | footboom1.com - Footboom",
+     "published": "2027-01-02T06:12:01+00:00",
+     "summary": "Westberg Q.: stats, matches, career and transfers | footboom1.com Footboom"
+    },
+    {
+     "ref": "gnews_inter_miami#3",
      "title": "Inter Miami CF (STORM) v Whitecaps FC (ASHE) Odds - FanDuel Sportsbook",
      "published": "2027-01-02T02:58:31+00:00",
      "summary": "Inter Miami CF (STORM) v Whitecaps FC (ASHE) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#3",
+     "ref": "gnews_inter_miami#4",
      "title": "Inter Miami CF (STORM) v LA Galaxy (RIVAL) Odds - FanDuel Sportsbook",
      "published": "2027-01-02T02:58:28+00:00",
      "summary": "Inter Miami CF (STORM) v LA Galaxy (RIVAL) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#4",
+     "ref": "gnews_inter_miami#5",
      "title": "Columbus Crew fans march toward Inter Miami playoff showdown - USA Today",
      "published": "2027-01-02T01:16:23+00:00",
      "summary": "Columbus Crew fans march toward Inter Miami playoff showdown USA Today"
     },
     {
-     "ref": "gnews_inter_miami#5",
+     "ref": "gnews_inter_miami#6",
      "title": "Whitecaps FC (ASHE) v Inter Miami CF (STORM) Odds - FanDuel Sportsbook",
      "published": "2027-01-02T00:48:06+00:00",
      "summary": "Whitecaps FC (ASHE) v Inter Miami CF (STORM) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#6",
+     "ref": "gnews_inter_miami#7",
      "title": "MLS Imposes Fine on Messi Following Head Contact With Philadelphia Midfielder During Contentious Draw - Industry Odisha",
      "published": "2027-01-02T00:00:05+00:00",
      "summary": "MLS Imposes Fine on Messi Following Head Contact With Philadelphia Midfielder During Contentious Draw Industry Odisha"
     },
     {
-     "ref": "gnews_inter_miami#7",
+     "ref": "gnews_inter_miami#8",
      "title": "New York City FC (GRIMACE) v Inter Miami CF (EDEN) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T23:05:48+00:00",
      "summary": "New York City FC (GRIMACE) v Inter Miami CF (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#8",
+     "ref": "gnews_inter_miami#9",
      "title": "Inter Miami CF (EDEN) v LA Galaxy (MARS) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T23:05:46+00:00",
      "summary": "Inter Miami CF (EDEN) v LA Galaxy (MARS) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#9",
+     "ref": "gnews_inter_miami#10",
      "title": "What titles can Cristiano Ronaldo and Lionel Messi win for the first time in 2027? - Bolavip US",
      "published": "2027-01-01T22:00:00+00:00",
      "summary": "What titles can Cristiano Ronaldo and Lionel Messi win for the first time in 2027? Bolavip US"
     },
     {
-     "ref": "gnews_inter_miami#10",
+     "ref": "gnews_inter_miami#11",
      "title": "LA Galaxy (MARS) v Inter Miami CF (EDEN) Odds - FanDuel Sportsbook",
      "published": "2027-01-01T21:33:25+00:00",
      "summary": "LA Galaxy (MARS) v Inter Miami CF (EDEN) Odds FanDuel Sportsbook"
     },
     {
-     "ref": "gnews_inter_miami#11",
+     "ref": "gnews_inter_miami#12",
      "title": "Inter Miami Signs Elias Baez From Atlanta For $1.5M - Yahoo Sports",
      "published": "2027-01-01T20:02:20+00:00",
      "summary": "Inter Miami Signs Elias Baez From Atlanta For $1.5M Yahoo Sports"
     },
     {
-     "ref": "gnews_inter_miami#12",
+     "ref": "gnews_inter_miami#13",
      "title": "Is Lionel Messi Leaving Inter Miami? New Photo Explained - Heavy.com",
      "published": "2027-01-01T19:55:18+00:00",
      "summary": "Is Lionel Messi Leaving Inter Miami? New Photo Explained Heavy.com"
     },
     {
-     "ref": "gnews_inter_miami#13",
+     "ref": "gnews_inter_miami#14",
      "title": "Kily González Closes His First Inter Miami Season With a 41.7% Win Rate as 2027 Challenges Await - Pasión Fútbol",
      "published": "2027-01-01T19:25:56+00:00",
      "summary": "Kily González Closes His First Inter Miami Season With a 41.7% Win Rate as 2027 Challenges Await Pasión Fútbol"
     },
     {
-     "ref": "gnews_inter_miami#14",
+     "ref": "gnews_inter_miami#15",
      "title": "Cristiano Ronaldo begins 2027 scoreless, but 1,000-goal chase remains far ahead of Lionel Messi’s - World Soccer Talk",
      "published": "2027-01-01T18:47:30+00:00",
      "summary": "Cristiano Ronaldo begins 2027 scoreless, but 1,000-goal chase remains far ahead of Lionel Messi’s World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#15",
+     "ref": "gnews_inter_miami#16",
      "title": "Casemiro's Inter Miami deal expires in spring as Messi's teammate faces 2029 option decision - 懂球帝",
      "published": "2027-01-01T18:47:00+00:00",
      "summary": "Casemiro's Inter Miami deal expires in spring as Messi's teammate faces 2029 option decision 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#16",
+     "ref": "gnews_inter_miami#17",
      "title": "Lionel Messi and Inter Miami Face Four Competitions in Historic 2027 Calendar - Soy Futbol",
      "published": "2027-01-01T18:45:30+00:00",
      "summary": "Lionel Messi and Inter Miami Face Four Competitions in Historic 2027 Calendar Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#17",
+     "ref": "gnews_inter_miami#18",
      "title": "Inter Miami Evaluates Casemiro's Future Ahead of Contract Expiration in 2027 - Soy Futbol",
      "published": "2027-01-01T18:42:20+00:00",
      "summary": "Inter Miami Evaluates Casemiro's Future Ahead of Contract Expiration in 2027 Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#18",
+     "ref": "gnews_inter_miami#19",
      "title": "Lionel Messi Trains with Family Club Leones de Rosario Ahead of MLS Return - Soy Futbol",
      "published": "2027-01-01T18:35:17+00:00",
      "summary": "Lionel Messi Trains with Family Club Leones de Rosario Ahead of MLS Return Soy Futbol"
     },
     {
-     "ref": "gnews_inter_miami#19",
+     "ref": "gnews_inter_miami#20",
      "title": "Lionel Messi could lose star teammate in June as Casemiro starts 2027 with expiring Inter Miami contract - World Soccer Talk",
      "published": "2027-01-01T18:30:00+00:00",
      "summary": "Lionel Messi could lose star teammate in June as Casemiro starts 2027 with expiring Inter Miami contract World Soccer Talk"
     },
     {
-     "ref": "gnews_inter_miami#20",
+     "ref": "gnews_inter_miami#21",
      "title": "Lionel Messi makes history with third straight MLS MVP award and Golden Boot - 懂球帝",
      "published": "2027-01-01T18:18:00+00:00",
      "summary": "Lionel Messi makes history with third straight MLS MVP award and Golden Boot 懂球帝"
     },
     {
-     "ref": "gnews_inter_miami#21",
+     "ref": "gnews_inter_miami#22",
      "title": "Lionel Messi trains at Leones FC, his family’s fourth-tier club near Rosario, before Inter Miami return on January 5 - Sports Tiger",
      "published": "2027-01-01T17:46:16+00:00",
      "summary": "Lionel Messi trains at Leones FC, his family’s fourth-tier club near Rosario, before Inter Miami return on January 5 Sports Tiger"
     },
     {
-     "ref": "gnews_inter_miami#22",
+     "ref": "gnews_inter_miami#23",
      "title": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups - Sofascore",
      "published": "2027-01-01T17:32:54+00:00",
      "summary": "Inter Miami CF vs CS Cartaginés live score, H2H and lineups Sofascore"
     },
     {
-     "ref": "gnews_inter_miami#23",
+     "ref": "gnews_inter_miami#24",
      "title": "Significant records Lionel Messi can break in 2027 - World Soccer Talk",
      "published": "2027-01-01T17:10:00+00:00",
      "summary": "Significant records Lionel Messi can break in 2027 World Soccer Talk"
-    },
-    {
-     "ref": "gnews_inter_miami#24",
-     "title": "River Plate sells out Monumental for Messi and Inter Miami - jadwallive.com",
-     "published": "2027-01-01T15:40:27+00:00",
-     "summary": "River Plate sells out Monumental for Messi and Inter Miami jadwallive.com"
     }
    ]
   },
@@ -1239,21 +1239,21 @@ Output: write `drafts/sports.json` matching `schemas/sports.schema.json`.
     },
     {
      "ref": "gnews_israeli_nba#22",
-     "title": "3 Nets takeaways from 132-118 loss to Damian Lillard, Trail Blazers - Nets Wire",
-     "published": "2026-12-30T17:55:00+00:00",
-     "summary": "3 Nets takeaways from 132-118 loss to Damian Lillard, Trail Blazers Nets Wire"
-    },
-    {
-     "ref": "gnews_israeli_nba#23",
      "title": "Blazers defeat Nets as Deni Avdija makes 34-point outburst - The Jerusalem Post",
      "published": "2026-12-30T17:32:58+00:00",
      "summary": "Blazers defeat Nets as Deni Avdija makes 34-point outburst The Jerusalem Post"
     },
     {
-     "ref": "gnews_israeli_nba#24",
+     "ref": "gnews_israeli_nba#23",
      "title": "Deni Avdija Denies Ja Morant 'Conspiracy' After 34-Point Night vs Nets - 懂球帝",
      "published": "2026-12-30T16:49:00+00:00",
      "summary": "Deni Avdija Denies Ja Morant 'Conspiracy' After 34-Point Night vs Nets 懂球帝"
+    },
+    {
+     "ref": "gnews_israeli_nba#24",
+     "title": "Ja Morant 'Conspiracy' Addressed by Deni Avdija in New Blazers Video - Bleacher Report",
+     "published": "2026-12-30T16:45:21+00:00",
+     "summary": "Ja Morant 'Conspiracy' Addressed by Deni Avdija in New Blazers Video Bleacher Report"
     }
    ]
   }
