@@ -69,140 +69,98 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
-   "outlet": "Geektime (Israeli tech)",
-   "lang": "he",
-   "items": [
-    {
-     "ref": "geektime#0",
-     "title": "אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין",
-     "published": "2027-01-01T12:31:17+00:00",
-     "summary": "סטארטאפ בן 5 חודשים שנמכר בעשרות מיליוני דולרים, מנכ\"ל שפרש כי הוא לא מבין מספיק ב-AI, ודירוג אחד שטלטל את פסגת ההייטק המקומי. רגע לפני שאנחנו סוגרים שנה, חזרנו לסיפורים, לגיוסים, לאקזיטים ולצערנו גם למהלכי הפיטורים שהכי עניינו אתכם השנה. חד קרן, גיוס ענק ודקירה קטנה הקטגוריה הראשונה שמשכה את תשומת הלב שלכם היא גיוסי […] The post אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין appeared fir"
-    },
-    {
-     "ref": "geektime#1",
-     "title": "מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה",
-     "published": "2027-01-01T08:45:13+00:00",
-     "summary": "זהו. עוד שנה הסתיימה לה, וסליחה על הקלישאה, אבל איזו שנה זו הייתה. שנה שבה מקצוע התכנות השתנה מקצה לקצה; שנה שבה לכל אחד מאיתנו באמת יכול להיות אייג'נט משלו; שנה שבה כל הגאדג'טים שלנו התייקרו; ושנה שבה כל אחד יכול היה להפוך ל\"בילדר\" (והאינבוקס שלנו יעיד על זה). אז רגע לפני שאתם נכנסים למכון […] The post מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#2",
-     "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
-     "published": "2026-12-31T17:12:35+00:00",
-     "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט"
-    },
-    {
-     "ref": "geektime#3",
-     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
-     "published": "2026-12-31T15:39:31+00:00",
-     "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#4",
-     "title": "הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד",
-     "published": "2026-12-31T11:00:20+00:00",
-     "summary": "כמה כלי AI יושבים לכם היום על כרטיס האשראי? אם התשובה היא \"יותר מאחד\", אתם כנראה חלק מהמגמה שהקפיצה השנה את ההוצאות של הישראלים פי שלושה. נתונים חדשים על הוצאות האשראי של הישראלים ב-2026 חושף מהפך מפתיע בקרב בין ChatGPT לקלוד, וגם מגלה למה כשאנחנו כבר שולפים את הפלסטיק בקופה – זה עולה לנו יותר. […] The post הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#5",
-     "title": "אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC",
-     "published": "2026-12-31T09:39:10+00:00",
-     "summary": "כבר השקעתם בכלי AI לצוותי הפיתוח, אבל האם אתם יודעים לומר מה השתנה בעקבותיהם? האם המשימות באמת מתקדמות מהר יותר, האם צווארי הבקבוק נעלמו או פשוט עברו למקום אחר, והאם התפוקה הנוספת שווה משהו בשורה התחתונה? לצד ההתלהבות מהיכולות החדשות, ארגוני פיתוח נדרשים לבחון מחדש לא רק את הכלים שהם מאמצים, אלא גם את הדרך […] The post אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC appeared first on גיקטיים ."
-    },
-    {
-     "ref": "geektime#6",
-     "title": "החברה שבה השקיע סם אלטמן רוצה להחזיר את רובוטי המשלוחים לתל אביב. יש רק בעיה אחת",
-     "published": "2026-12-31T09:11:01+00:00",
-     "summary": "כמעט קשה לזכור, אבל בתחילת העשור הנוכחי קרה בישראל משהו מפתיע יחסית בתחום המשלוחים, כאשר רובוטים אוטונומיים החלו לבצע משלוחים ברחובות תל אביב. ביולי 2022, בעקבות ציוץ שהפך לוויראלי בטוויטר (היי, אז זה עוד לא היה X), הודיעה העירייה שעצרה את פעילות הרובוטים. מאז אנחנו תלויים בשליחים בשר-ודם-וקטנועים-על-המדרכה בשביל כל משלוח. עכשיו, כארבע שנים וחצי […] The post החברה שבה השקיע סם אלטמן רוצה להחזיר את"
-    },
-    {
-     "ref": "geektime#7",
-     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
-     "published": "2026-12-31T08:02:51+00:00",
-     "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים ."
-    }
-   ]
-  },
-  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Detecting speech without AI in just 18 KiB of C",
-     "published": "2027-01-01T20:54:03+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 160 # Comments: 31"
+     "title": "Stewart Brand has died",
+     "published": "2027-01-02T02:42:33+00:00",
+     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 465 # Comments: 76"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-     "published": "2027-01-01T20:14:16+00:00",
-     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 170 # Comments: 57"
+     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+     "published": "2027-01-02T01:59:26+00:00",
+     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 268 # Comments: 149"
     },
     {
      "ref": "hn_frontpage#2",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "published": "2027-01-02T01:14:47+00:00",
+     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 225 # Comments: 107"
+    },
+    {
+     "ref": "hn_frontpage#3",
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "published": "2027-01-01T20:54:03+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 221 # Comments: 34"
+    },
+    {
+     "ref": "hn_frontpage#4",
+     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "published": "2027-01-01T20:14:16+00:00",
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 219 # Comments: 73"
+    },
+    {
+     "ref": "hn_frontpage#5",
      "title": "Tell HN: Travis CI shutting down by July 2027",
      "published": "2027-01-01T18:48:35+00:00",
      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI"
     },
     {
-     "ref": "hn_frontpage#3",
+     "ref": "hn_frontpage#6",
      "title": "TRELLIS.3",
      "published": "2027-01-01T17:06:58+00:00",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 712 # Comments: 237"
-    },
-    {
-     "ref": "hn_frontpage#4",
-     "title": "Newer Claude seems more willing to implement user tracking",
-     "published": "2027-01-01T16:38:30+00:00",
-     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 272 # Comments: 97"
-    },
-    {
-     "ref": "hn_frontpage#5",
-     "title": "Chongqing on Cyberpunk 35mm",
-     "published": "2027-01-01T16:32:13+00:00",
-     "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 214 # Comments: 57"
-    },
-    {
-     "ref": "hn_frontpage#6",
-     "title": "What if the bottleneck is software demand, not supply?",
-     "published": "2027-01-01T15:43:02+00:00",
-     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 502 # Comments: 468"
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 789 # Comments: 251"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "The frustrations of Show HN in the AI age",
-     "published": "2027-01-01T15:42:20+00:00",
-     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 309 # Comments: 194"
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "published": "2027-01-01T16:38:30+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 302 # Comments: 109"
     },
     {
      "ref": "hn_frontpage#8",
+     "title": "What if the bottleneck is software demand, not supply?",
+     "published": "2027-01-01T15:43:02+00:00",
+     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 583 # Comments: 507"
+    },
+    {
+     "ref": "hn_frontpage#9",
+     "title": "The frustrations of Show HN in the AI age",
+     "published": "2027-01-01T15:42:20+00:00",
+     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 373 # Comments: 223"
+    },
+    {
+     "ref": "hn_frontpage#10",
      "title": "Ask HN: What tools are you using to avoid AI lock in?",
      "published": "2027-01-01T14:12:19+00:00",
      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of "
     },
     {
-     "ref": "hn_frontpage#9",
+     "ref": "hn_frontpage#11",
      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
      "published": "2027-01-01T13:29:19+00:00",
-     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 180"
-    },
-    {
-     "ref": "hn_frontpage#10",
-     "title": "Ask HN: What career will you switch to when AI replaces developers?",
-     "published": "2027-01-01T13:04:49+00:00",
-     "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 435 # Comments: 920"
-    },
-    {
-     "ref": "hn_frontpage#11",
-     "title": "localhost has automatic subdomains",
-     "published": "2027-01-01T12:46:10+00:00",
-     "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 907 # Comments: 201"
+     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 232"
     },
     {
      "ref": "hn_frontpage#12",
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "published": "2027-01-01T13:04:49+00:00",
+     "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 540 # Comments: 1073"
+    },
+    {
+     "ref": "hn_frontpage#13",
+     "title": "Ask HN: What hidden gems did you ship in 2026?",
+     "published": "2027-01-01T10:08:26+00:00",
+     "summary": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months. So this thread is for people to shout about any lesser-known projects that sunk off /newes"
+    },
+    {
+     "ref": "hn_frontpage#14",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1088 # Comments: 264"
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1110 # Comments: 267"
     }
    ]
   },
@@ -212,60 +170,66 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ieee_spectrum#0",
+     "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+     "published": "2027-01-01T14:00:02+00:00",
+     "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you correct for purchasing power parity (PPP). China spent US $859 billion while the U.S. anted up $848 billi"
+    },
+    {
+     "ref": "ieee_spectrum#1",
      "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
      "published": "2026-12-31T19:00:02+00:00",
      "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Coll"
     },
     {
-     "ref": "ieee_spectrum#1",
+     "ref": "ieee_spectrum#2",
      "title": "Here’s to a Year of Innovating Interestingly",
      "published": "2026-12-31T14:00:03+00:00",
      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a lat"
     },
     {
-     "ref": "ieee_spectrum#2",
+     "ref": "ieee_spectrum#3",
      "title": "11 Engineering Milestones to Expect in 2027",
      "published": "2026-12-30T15:00:03+00:00",
      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Scienc"
     },
     {
-     "ref": "ieee_spectrum#3",
+     "ref": "ieee_spectrum#4",
      "title": "Top Tech 2027",
      "published": "2026-12-30T13:51:35+00:00",
      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse, such as California’s rules to thwart deepfakes. Expe"
     },
     {
-     "ref": "ieee_spectrum#4",
+     "ref": "ieee_spectrum#5",
      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
      "published": "2026-12-29T23:09:36+00:00",
      "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typi"
     },
     {
-     "ref": "ieee_spectrum#5",
+     "ref": "ieee_spectrum#6",
      "title": "Teen Mentors Open the Door to STEM Research",
      "published": "2026-12-29T19:00:03+00:00",
      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches m"
     },
     {
-     "ref": "ieee_spectrum#6",
+     "ref": "ieee_spectrum#7",
      "title": "Who Gets the Moon’s Radio Spectrum?",
      "published": "2026-12-29T15:00:03+00:00",
      "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These "
     },
     {
-     "ref": "ieee_spectrum#7",
+     "ref": "ieee_spectrum#8",
      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
      "published": "2026-12-28T15:00:03+00:00",
      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are small, always-on devices that process data and run "
     },
     {
-     "ref": "ieee_spectrum#8",
+     "ref": "ieee_spectrum#9",
      "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
      "published": "2026-12-27T15:00:02+00:00",
      "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a proof of concept for a future passenger plane. A successful flight would help JetZ"
     },
     {
-     "ref": "ieee_spectrum#9",
+     "ref": "ieee_spectrum#10",
      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
      "published": "2026-12-26T15:00:02+00:00",
      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consumi"
@@ -383,12 +347,6 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "title": "What to expect at CES 2027",
      "published": "2027-01-01T13:00:00+00:00",
      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]"
-    },
-    {
-     "ref": "the_verge#6",
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "published": "2026-12-31T19:24:54+00:00",
-     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]"
     }
    ]
   }

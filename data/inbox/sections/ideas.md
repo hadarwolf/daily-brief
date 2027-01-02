@@ -101,93 +101,94 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "John Burn-Murdoch on mental health",
+     "published": "2027-01-02T08:12:47+00:00",
+     "summary": "Last month I wrote about promising signs that youth mental health may be improving after a decade of deterioration. Having pored over hundreds of measures of youth wellbeing in dozens of countries, and spoken to experts on both sides of the Atlantic, it appears increasingly likely that part of the 2010s rise and the recent […] The post John Burn-Murdoch on mental health appeared first on Marginal ",
+     "full_text_file": "essays/marginal_revolution_0.txt"
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Will mathematical economics (“theory”) just die?",
+     "published": "2027-01-02T05:32:16+00:00",
+     "summary": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in “economic theory” as well. But is there any outstanding problem in “theory” that people really care about? What is our theorem comparable to that of looking for a good approach to quantum […] The post Will mathematical economics (“theory”) just die? appeared first on Marginal REVOL"
+    },
+    {
+     "ref": "marginal_revolution#2",
      "title": "Stewart Brand, RIP",
      "published": "2027-01-02T02:53:50+00:00",
      "summary": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#3",
      "title": "Dan Wang’s yearly letter",
      "published": "2027-01-01T20:11:20+00:00",
      "summary": "This accidental closeness gave me a parasocial fancy that I could peer into Yuja’s [Wang] personality. I suspect her to be impulsive. No doubt it is absurd to form such an impression from someone at play. But I believe that Yuja Wang is the most alive instrumentalist in classical music. I would not have observed […] The post Dan Wang’s yearly letter appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#4",
      "title": "Self-Selection and the Diminishing Returns from Research",
      "published": "2027-01-01T18:41:13+00:00",
      "summary": "From the latest American Economic Review: We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960–2021 US microdata, we find that this composition […] The post Self-Selecti"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#5",
      "title": "Friday assorted links",
      "published": "2027-01-01T16:32:19+00:00",
      "summary": "1. “Combining state-level tax data with household and firm data, we document that higher and more progressive taxation has a strong negative impact on entrepreneurial activity across time and space.” Link here. 2. The interlocked crises of American academia. 3. Good David Wallace-Wells column surveying AI views (NYT). 4. Some reasonable AI predictions from Rachel […] The post Friday assorted links"
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#6",
      "title": "Bringing in the New Year with a Boom!",
      "published": "2027-01-01T12:16:34+00:00",
      "summary": "A decade ago I wrote, Drop the Ban on Supersonic Aircraft. Indeed, it was always ridiculous that we banned supersonic aircraft not loud aircraft! Finally, however, we are rectifying that 54 year old mistake. The Supersonic Aviation Modernization Act signed into law by President Trump on December 30, 2026: …directs the Federal Aviation Administration (FAA) […] The post Bringing in the New Year with"
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#7",
      "title": "Using AI to dissect UAP videos",
      "published": "2027-01-01T07:58:09+00:00",
      "summary": "I am happy to see this project underway, another use of AI of course. The post Using AI to dissect UAP videos appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#8",
      "title": "What will 2027 be like?",
      "published": "2027-01-01T05:01:01+00:00",
      "summary": "I am more skeptical about progress in robotics than many people I know, but I pass along this new Tesla video in any case: Happy New Year! I do wish such videos came with price tags attached, but that is just the economist in me… The post What will 2027 be like? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#9",
      "title": "2026 math and physics news?",
      "published": "2027-01-01T00:51:42+00:00",
      "summary": "1. The chance that Einstein’s general theory implies determinism has fallen. And a bit more, still not verified but we are talking “p” here. Here is one assessment. And an explanation? And a further interpretation. And is James Miller correct? Here is some Japanese guy. Jessicat says no hypercomputation. Neo gives a more detailed explanation. […] The post 2026 math and physics news? appeared first"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#10",
      "title": "Thursday assorted links",
      "published": "2026-12-31T16:51:21+00:00",
      "summary": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new tests of string theory. 7. Gavin Leech breakthroughs of the year. 8. Henry Oliver and Rebecca Lowe […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#11",
      "title": "Christmas fact of the day",
      "published": "2026-12-31T13:11:40+00:00",
      "summary": "Searches for “Christmas gift husband” peak on December 17 every year, while searches for “Christmas gift wife” peak on December 23. Here are many other things Kent Hendricks learned this year. The post Christmas fact of the day appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#10",
+     "ref": "marginal_revolution#12",
      "title": "Myths, Morals, and Movies",
      "published": "2026-12-31T08:33:09+00:00",
      "summary": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring […] The post Myths, Morals, a"
     },
     {
-     "ref": "marginal_revolution#11",
+     "ref": "marginal_revolution#13",
      "title": "Arthur Jafa and Tyler Cowen in conversation",
      "published": "2026-12-31T06:13:46+00:00",
      "summary": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that I would not use, either publicly or privately. Apologies if that offends you! This […] The post Arthur Jafa and Tyler Cowen in conversation appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#12",
+     "ref": "marginal_revolution#14",
      "title": "EV Arts Patronage Tranche update",
      "published": "2026-12-30T22:04:42+00:00",
      "summary": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned Johnson, San Francisco, for Tilden, a literary magazine bringing back serialized fiction for the 21st century. Celine Nguyen, […] The post EV Arts Patronage Tranche update appeared firs"
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Wednesday assorted links",
-     "published": "2026-12-30T17:34:10+00:00",
-     "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "What should I ask Ashlee Vance?",
-     "published": "2026-12-30T16:35:22+00:00",
-     "summary": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of LIFE’s debut edition for their relaunch. Neuralink and mind-computer interaction is the focus of that work. […] The post What should I ask Ashlee Vance? appeared first on Marginal REV"
     }
    ]
   },
