@@ -24,262 +24,145 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
  "on_this_day_candidates": [
   {
    "ref": "wikipedia#0",
-   "year": 2019,
-   "text": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+   "year": 2022,
+   "text": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
    "context": [
-    "The National Aeronautics and Space Administration is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space. Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science. Established in 1958 amid the Space Race, NASA succeeded the National Advisory Committee for Aeronautics (NACA) to give the US space program a distinct civilian orientation focused on peaceful applications. Since then, it has led most American spaceflight programs, including Project Mercury, Project Gemini, the Apollo program, Skylab, the Space Shuttle program, the International Space Station (ISS), and the ongoing multinational Artemis program."
+    "The 2022 Kazakh unrest, also known as January Events, Bloody January, or the January Tragedy, was a series of mass protests and civil unrest that began in Kazakhstan on 2 January 2022 after a sudden sharp increase in liquefied petroleum gas prices following the lifting of a government-enforced price cap on 1 January. The protests began peacefully in the oil-producing city of Zhanaozen and quickly spread to other cities in the country, especially the nation's largest city, Almaty, which saw its demonstrations turn into violent riots, fueled by rising dissatisfaction with the government and widespread poverty. During the week-long violent unrest and crackdowns, 227 people were killed and over 9,900 were arrested, according to Kazakh officials."
    ]
   },
   {
    "ref": "wikipedia#1",
-   "year": 2017,
-   "text": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+   "year": 2016,
+   "text": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.",
    "context": [
-    "On 1 January 2017, around 01:18 local time, a terrorist mass shooting, known as the Reina massacre in Turkey, took place in which Uzbekistan-born Abdulkadir Masharipov killed 39 people and wounded 79 others at the Reina nightclub in the Ortaköy neighborhood of Istanbul, Turkey, where hundreds had been celebrating the arrival of the New Year. Masharipov was arrested in Istanbul on 17 January 2017. Islamic State claimed credit for his actions. The first hearing in the trial of Masharipov and 51 accused accomplices was held on 11 December 2017, and the next hearing was held on 26 March 2018."
+    "Ayatollah Sheikh Nimr Baqir al-Nimr, commonly referred to as Sheikh Nimr, was a Saudi Shia sheikh from Al-Awamiyah in Saudi Arabia's Eastern Province. His arrest and execution were widely condemned by various governments and human rights organizations."
    ]
   },
   {
    "ref": "wikipedia#2",
-   "year": 2011,
-   "text": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
+   "year": 2009,
+   "text": "Sri Lankan civil war: The Sri Lankan army captured the town of Kilinochchi from the Liberation Tigers of Tamil Eelam, concluding the Battle of Kilinochchi.",
    "context": [
-    "Twenty-three people were killed and another ninety-seven were injured in a bombing attack targeting Coptic Christians in Alexandria, Egypt, on New Year's Day, 1 January 2011. The attack occurred as the Christian worshipers were leaving a church. The attack was the deadliest act of violence against Egypt's Coptic Christians in a decade, since the Kosheh massacre in 2000 left 20 Copts dead. The target of the bombing was the Saints Church, a Coptic church located across the street from the Masjid Sharq El-Madina mosque."
+    "The Sri Lankan civil war was fought from 1983 to 2009. Beginning on 23 July 1983, it was an intermittent insurgency against the government by the Liberation Tigers of Tamil Eelam led by Velupillai Prabhakaran. The LTTE fought to create an independent Tamil state called Tamil Eelam in the north-east of the island in response to continuous discrimination and violent persecution against Sri Lankan Tamils by the predominantly Sinhalese government of Sri Lanka."
    ]
   },
   {
    "ref": "wikipedia#3",
-   "year": 2010,
-   "text": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
+   "year": 2004,
+   "text": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
    "context": [
-    "The 2010 Lakki Marwat suicide bombing occurred on 1 January 2010, in the village of Shah Hassan Khel, Lakki Marwat District, in the Khyber-Pakhtunkhwa province of Pakistan. At least 105 people died and over 100 were injured, many of them critically, when the suicide bomber blew up his sport utility vehicle filled with explosives in the middle of a crowd that had gathered to watch a volleyball game."
+    "Stardust was a 385-kilogram robotic space probe launched by NASA on 7 February 1999. Its primary mission was to collect dust samples from the coma of comet Wild 2, as well as samples of cosmic dust, and return them to Earth for analysis. It was the first sample return mission of its kind. En route to Comet Wild 2, it also flew by and studied the asteroid 5535 Annefrank. The primary mission was successfully completed on 15 January 2006 when the sample return capsule returned to Earth."
    ]
   },
   {
    "ref": "wikipedia#4",
-   "year": 2005,
-   "text": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+   "year": 1991,
+   "text": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
    "context": [
-    "Jeanna Giese-Frassetto is an American rabies survivor. In 2004, when she was aged 15, she was bitten by a bat. A month later in October, she developed flu-symptoms and her physical state quickly deteriorated. After she was diagnosed with rabies, doctors at Children's Wisconsin used an experimental treatment called the Milwaukee protocol to put her in an induced coma to allow for her body to produce the antibodies needed to fend off the virus. She awoke from her coma a week later and became the first known survivor of rabies who did not take the rabies vaccine."
+    "Sharon Pratt, formerly Sharon Pratt Dixon and Sharon Pratt Kelly, is an American attorney and politician who was the mayor of the District of Columbia from 1991 to 1995, the first mayor born in the District of Columbia since Richard Wallach who took office in 1861 and the first woman in that position."
    ]
   },
   {
    "ref": "wikipedia#5",
-   "year": 1998,
-   "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+   "year": 1976,
+   "text": "An extratropical cyclone began affecting parts of western Europe, resulting in coastal flooding around the southern portions of the North Sea and leading to at least 82 deaths.",
    "context": [
-    "Juan Martín Maldacena is an Argentine theoretical physicist and the Carl P. Feinberg Professor in the School of Natural Sciences at the Institute for Advanced Study, Princeton. He has made significant contributions to the foundations of string theory and quantum gravity. His most famous discovery is the AdS/CFT correspondence, a realization of the holographic principle in string theory. He has been described by Leonard Susskind as \"certainly the greatest theoretical physicist of his generation\"."
+    "The Gale of January 1976, widely known as the \"Capella\" storm in Germany and the Ruisbroek flood in Belgium, was one in a series of extratropical cyclones and storm surges, which occurred over January 1976. The gale of 2–5 January 1976 resulted in severe wind damage across Western Europe and Central Europe, and coastal flooding around the southern North Sea coasts. At the time, this was the most severe storm of the century over the British Isles. The total fatalities reached 82 across Europe, although a figure of 100 is given by the World Meteorological Organization. Of these 24 were reported in Great Britain and 4 in Ireland. Overall losses of US$1.3 billion were incurred, with insured losses standing at US$500 million (1976)."
    ]
   },
   {
    "ref": "wikipedia#6",
-   "year": 1995,
-   "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+   "year": 1967,
+   "text": "Ronald Reagan  began his career in government when he was sworn in as the 33rd governor of California.",
    "context": [
-    "The World Trade Organization (WTO) is an intergovernmental organization that regulates and facilitates international trade. Established on 1 January 1995, pursuant to the 1994 Marrakesh Agreement, it succeeded the General Agreement on Tariffs and Trade (GATT), which was created in 1948. As the world's largest international economic organization, the WTO has 166 members, representing over 98% of global trade and global GDP. It is headquartered in Geneva, Switzerland."
+    "Ronald Wilson Reagan was an American politician and actor who was the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era."
    ]
   },
   {
    "ref": "wikipedia#7",
-   "year": 1994,
-   "text": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
+   "year": 1963,
+   "text": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ấp Bắc.",
    "context": [
-    "Far-left politics are politics further to the left on the political spectrum than the standard political left. The far-left encompasses a wide range of heterogeneous ideologies: broadly anarchism and socialism, including revolutionary socialism, Marxism, communism, and related ideologies. The far-left frequently advocates for anti-capitalism, anti-globalisation, anti-imperialism, environmentalism, and anti-fascism, with most of the far-left aspiring to a classless and/or stateless society."
+    "The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies. North Vietnam was supported by China and the Soviet Union, while South Vietnam was supported by the United States and other anti-communist nations. The second of the Indochina wars, the Vietnam War was a postcolonial war of national liberation, a theater in the Cold War, and a civil war, with civil warfare a defining feature from the outset. Direct US military involvement escalated from 1965, peaked in 1969, and subsequently declined until the complete withdrawal of US forces in 1973. The fighting spilled into the Laotian and Cambodian civil wars, which ended with all three countries becoming communist in 1975."
    ]
   },
   {
    "ref": "wikipedia#8",
-   "year": 1978,
-   "text": "Air India Flight 855 (aircraft pictured) crashed into the Arabian Sea seconds after take-off, killing all 213 people.",
+   "year": 1959,
+   "text": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
    "context": [
-    "Air India Flight 855 was a scheduled passenger flight from Bombay, India, to Dubai, United Arab Emirates. On New Year's Day 1978, the Boeing 747 operating the flight crashed into the Arabian Sea about 1.9 mi off the coast of Bandra, less than two minutes after take-off, killing all 213 passengers and crew on board. An investigation into the crash determined the most likely probable cause was the captain becoming spatially disoriented and losing control of the aircraft after the failure of one of the flight instruments. It was Air India's deadliest air disaster until it was surpassed nearly 7 and a half years later by the bombing of Flight 182 and was the deadliest airliner accident in Indian history until it was surpassed nearly 19 years later by the 1996 Charkhi Dadri mid-air collision. It is the deadliest air disaster to occur during the New Year's Day of any year."
+    "Luna 1, also known as Mechta, E-1 No.4 and First Lunar Rover, was the first spacecraft to reach the vicinity of Earth's Moon, the first spacecraft to leave Earth's orbit, and the first to be placed in heliocentric orbit. Luna 1 was launched as part of the Soviet Luna programme in 1959."
    ]
   },
   {
    "ref": "wikipedia#9",
-   "year": 1965,
-   "text": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
+   "year": 1944,
+   "text": "World War II: American and Australian forces successfully landed at Saidor in the Territory of New Guinea in an attempt to cut off a Japanese retreat.",
    "context": [
-    "The People's Democratic Party of Afghanistan (PDPA), known as the Homeland Party after June 1990, was a Marxist–Leninist political party in Afghanistan established on 1 January 1965. Four members of the party won seats in the 1965 Afghan parliamentary election, reduced to two seats in 1969, albeit both before the party was fully legal. For most of its existence, the party was split between the hardline Khalq and moderate Parcham factions, each of which claimed to represent the \"true\" PDPA."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#10",
-   "year": 1960,
-   "text": "Three men were killed and two wounded in a mass shooting at a public house in Sheffield, England.",
+   "year": 1941,
+   "text": "Second World War: Llandaff Cathedral (pictured) in Cardiff, Wales, was severely damaged by German bombing during the Cardiff Blitz.",
    "context": [
-    "On New Year's Day 1960, three men were shot and killed and two wounded in a mass shooting at the East House public house in Sheffield, England. The killer was Mohamed Ismail, a Somali from the colony of British Somaliland. Ismail had earlier expressed a desire to end his life but thought that suicide was not an option due to his religious beliefs. He committed the shooting in the hope that he would be arrested and sentenced to death by a British court."
+    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
    ]
   },
   {
    "ref": "wikipedia#11",
-   "year": 1957,
-   "text": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
+   "year": 1920,
+   "text": "Under the leadership of Attorney General A. Mitchell Palmer (pictured), U.S. Department of Justice agents launched a series of raids against radical leftists and anarchists in more than 30 cities and towns across 23 states.",
    "context": [
-    "In Thailand, lèse-majesté is a criminal offence under Section 112 of the Thai Criminal Code, which prohibits any act that defames, insults, or threatens the King, the Queen, the heir-apparent, or the Regent. The provision reflects the long-standing doctrine of the monarch's inviolability within Thai political culture. Modern lèse-majesté legislation has existed since 1908, first appearing in the Rattanakosin era's Criminal Code influenced by continental European legal systems. Thailand remains the only constitutional monarchy in the world that has strengthened, rather than liberalized, its lèse-majesté laws following World War II."
+    "Alexander Mitchell Palmer was an American attorney and politician who served as the 50th United States attorney general from 1919 to 1921. He is best known for overseeing the Palmer Raids during the Red Scare of 1919–20."
    ]
   },
   {
    "ref": "wikipedia#12",
-   "year": 1948,
-   "text": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
+   "year": 1865,
+   "text": "Uruguayan War: Brazilian and Colorado Party forces captured the city of Paysandú from its Uruguayan defenders.",
    "context": [
-    "British Railways, which traded as British Rail after 1965, was the state-owned company responsible for rail transport in Great Britain from its inception in 1948 to its privatisation in the 1990s; the organisation was dissolved in 1997. From its creation until 1952, it was the trade name of the Railway Executive, the subsidiary of the British Transport Commission (BTC) responsible for railway operations; it was then abolished in order for British Railways to fall directly under the BTC. After the Transport Act 1962, it became an independent statutory corporation when the BTC was replaced by a new organisation whose official name was the British Railways Board."
+    "The Uruguayan War was fought between Uruguay's governing Blanco Party and an alliance consisting of the Empire of Brazil and the Uruguayan Colorado Party, covertly supported by Argentina. Since its independence, Uruguay had been ravaged by intermittent struggles between the Colorado and Blanco factions, each attempting to seize and maintain power in turn. The Colorado leader Venancio Flores launched the Liberating Crusade in 1863, an insurrection aimed at toppling Bernardo Berro, who presided over a Colorado–Blanco coalition (fusionist) government. Flores was aided by Argentina, whose president Bartolomé Mitre provided him with supplies, Argentine volunteers and river transport for troops."
    ]
   },
   {
    "ref": "wikipedia#13",
-   "year": 1945,
-   "text": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
+   "year": 1860,
+   "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
    "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
+    "Vulcan was a proposed planet that some pre-20th-century astronomers thought existed in an orbit between Mercury and the Sun. Speculation about, and even purported observations of, intermercurial bodies or planets date back to the beginning of the 17th century."
    ]
   },
   {
    "ref": "wikipedia#14",
-   "year": 1945,
-   "text": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
-   "context": [
-    "World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were involved, with many engaging in total war on an unprecedented scale. World War II was the deadliest conflict in history, causing the deaths of 60 to 75 million people, a majority of whom were civilians. Millions died as a result of massacres, starvation, disease and genocides. After the Allied victory, German and Japanese leaders were tried for war crimes."
-   ]
-  },
-  {
-   "ref": "wikipedia#15",
-   "year": 1928,
-   "text": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
-   "context": [
-    "Joseph Vissarionovich Stalin was a Soviet politician and revolutionary who led the Soviet Union from the late 1920s until his death in 1953, holding the title of General Secretary of the Communist Party of the Soviet Union from 1922 to 1934, de facto to his death, and serving as the country's premier from 1941 to 1953. Initially part of a collective leadership within a one-party system, he ultimately consolidated personal power to become the country's de facto dictator by the 1930s. Ideologically committed to the Leninist interpretation of Marxism, Stalin helped to formalise these ideas as Marxism–Leninism, while his own policies became known as Stalinism."
-   ]
-  },
-  {
-   "ref": "wikipedia#16",
-   "year": 1926,
-   "text": "Ireland's first broadcaster, 2RN, began broadcasting.",
-   "context": [
-    "\n\n2RN was the first radio broadcasting station in the Irish Free State. It began broadcasting on 1 January 1926 and continued until 1933, when it was succeeded by Radio Athlone. The station was run by the Irish Post Office, under the Department of Posts and Telegraphs and first transmitted from 1 January 1926 from Little Denmark Street until 1928 when they moved to the GPO. Early broadcasters included Seamus Hughes and Sidney Gifford Czira."
-   ]
-  },
-  {
-   "ref": "wikipedia#17",
-   "year": 1915,
-   "text": "Russia withdraws from its occupation of northwestern Iran, enabling a subsequent Ottoman invasion and massacres of Assyrians and Armenians.",
-   "context": [
-    "The Sayfo, also known as the Seyfo or the Assyrian genocide, was the mass killing and deportation of Assyrians/Syriac Christians in southeastern Anatolia and Persia's Azerbaijan province by Ottoman forces and some Kurdish tribes during World War I."
-   ]
-  },
-  {
-   "ref": "wikipedia#18",
-   "year": 1914,
-   "text": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
-   "context": [
-    "The St. Petersburg–Tampa Airboat Line was the first scheduled airline in the United States using a fixed wing aircraft. The airline provided service between St. Petersburg, Florida and neighboring Tampa across Tampa Bay, a distance of about 23 miles (37 km). It was in service from January to May 1914."
-   ]
-  },
-  {
-   "ref": "wikipedia#19",
-   "year": 1892,
-   "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
-   "context": [
-    "Ellis Island is an island in New York Harbor, within the U.S. states of New Jersey and New York. Owned by the U.S. government, Ellis Island was the busiest immigrant inspection and processing station in the United States. From 1892 to 1954, about 12 million immigrants arriving at the Port of New York and New Jersey were processed there; according to one estimate, two-fifths of Americans may be descended from these immigrants. It has been part of the Statue of Liberty National Monument since 1965 and is accessible to the public only by ferry. The north side of the island is the Ellis Island National Museum of Immigration, while the south side of the island, including the Ellis Island Immigrant Hospital, is open to the public through guided tours."
-   ]
-  },
-  {
-   "ref": "wikipedia#20",
-   "year": 1818,
-   "text": "Frankenstein; or, The Modern Prometheus, a novel by the British author Mary Shelley (pictured), was first published anonymously in London.",
-   "context": [
-    "Frankenstein; or, The Modern Prometheus is an 1818 Gothic novel written by English author Mary Shelley. It tells the story of Victor Frankenstein, a young scientist who creates a sapient creature from different body parts in an unorthodox scientific experiment. Shelley started writing the story when she was 18 and staying in Bath, and the first edition was published anonymously in London on 1 January 1818, when she was 20. Her name first appeared in a French translation published in Paris in 1821."
-   ]
-  },
-  {
-   "ref": "wikipedia#21",
-   "year": 1810,
-   "text": "Lachlan Macquarie (pictured) became Governor of New South Wales, eventually playing a major role in the social, economic and architectural development of the colony in Australia.",
-   "context": [
-    "Major-General Lachlan Macquarie was a British Army officer and colonial administrator from Scotland. Macquarie served as the fifth Governor of New South Wales from 1810 to 1821, and had a leading role in the social, economic, and architectural development of the colony. He is considered by historians to have had a crucial influence on the transition of New South Wales from a penal colony to a free settlement and therefore to have played a major role in the shaping of Australian society in the early nineteenth century."
-   ]
-  },
-  {
-   "ref": "wikipedia#22",
-   "year": 1808,
-   "text": "As a result of the lobbying efforts by the abolitionist movement (emblem pictured), the importation of slaves into the United States was officially banned, although slavery itself remained permitted.",
-   "context": [
-    "Abolitionism, or the abolitionist movement, is the political movement to end slavery and liberate enslaved individuals around the world. It gained momentum in the western world in the late 18th and 19th centuries."
-   ]
-  },
-  {
-   "ref": "wikipedia#23",
-   "year": 1801,
-   "text": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
-   "context": [
-    "Giuseppe Piazzi was an Italian Catholic priest of the Theatine order, mathematician, and astronomer. He established an observatory at Palermo, now the Osservatorio Astronomico di Palermo – Giuseppe S. Vaiana. He is perhaps most famous for his discovery of the first asteroid, (1) Ceres."
-   ]
-  },
-  {
-   "ref": "wikipedia#24",
-   "year": 1800,
-   "text": "Quasi-War: An American convoy of four merchant vessels escorted by a schooner was attacked by a squadron of armed barges manned by Haitians.",
-   "context": [
-    "The Quasi-War, 1798 to 1800, was an undeclared war between the United States and the French First Republic. It was fought almost entirely at sea, primarily in the Caribbean and off the East Coast of the United States, with minor actions in the Indian Ocean and Mediterranean Sea."
-   ]
-  },
-  {
-   "ref": "wikipedia#25",
-   "year": 1785,
-   "text": "The Times began publication in London as The Daily Universal Register.",
-   "context": [
-    "The Times is a British daily national newspaper based in London. It began in 1785 under the title The Daily Universal Register, adopting its modern name on 1 January 1788. The Times and its sister paper, The Sunday Times, are published by Times Media, since 1981 a subsidiary of News UK, in turn wholly owned by News Corp. The Times and The Sunday Times were founded independently and have had common ownership since 1966. It is considered a newspaper of record in the UK."
-   ]
-  },
-  {
-   "ref": "wikipedia#26",
-   "year": 1776,
-   "text": "American Revolutionary War: The town of Norfolk, Virginia, was burned and destroyed by the combined actions of British and Whig forces.",
+   "year": 1777,
+   "text": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
    "context": [
     "The American Revolutionary War, also known as the Revolutionary War or American War of Independence or simply the American Revolution, was the armed conflict that comprised the final eight years of the broader American Revolution, in which American Patriot forces organized as the Continental Army and, commanded by George Washington, defeated the British Army. The conflict was fought in North America, the Caribbean, and the Atlantic Ocean. The war's outcome seemed uncertain for most of the war, but Washington and the Continental Army's decisive victory in the Siege of Yorktown in 1781 led King George III and the Kingdom of Great Britain to negotiate an end to the war. In 1783, in the Treaty of Paris, the British Crown acknowledged the independence of the Thirteen Colonies, leading to the establishment of the United States as an independent and sovereign nation."
    ]
   },
   {
-   "ref": "wikipedia#27",
-   "year": 1773,
-   "text": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
+   "ref": "wikipedia#15",
+   "year": 1680,
+   "text": "Trunajaya rebellion: Amangkurat II of Mataram of Java and his courtiers stabbed Trunajaya to death a week after the rebel leader surrendered to VOC forces.",
    "context": [
-    "A hymn is a type of song, and partially synonymous with devotional song, specifically written for the purpose of adoration or prayer, and typically addressed to a deity or deities, or to a prominent figure or personification. The word hymn derives from Greek ὕμνος (hymnos), which means \"a song of praise\". A writer of hymns is known as a hymnist or hymnodist. The singing or composition of hymns is called hymnody. Collections of hymns are known as hymnals or hymn books. Hymns may or may not include instrumental accompaniment. Polyhymnia is the Greek goddess of hymns."
+    "The Trunajaya Rebellion or Trunajaya War was a conflict in the 1670s led by the Madurese prince Trunajaya and Makassarese fighters against the Mataram Sultanate and the Dutch East India Company (VOC) in Java."
    ]
   },
   {
-   "ref": "wikipedia#28",
-   "year": 1739,
-   "text": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
+   "ref": "wikipedia#16",
+   "year": 533,
+   "text": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
    "context": [
-    "Bouvet Island is an uninhabited subantarctic volcanic island and dependency of Norway. A protected nature reserve situated in the South Atlantic Ocean at the southern end of the Mid-Atlantic Ridge, it is the world's most remote island. Located north of 60°S latitude, Bouvet Island is not part of the southern region covered by the Antarctic Treaty System."
-   ]
-  },
-  {
-   "ref": "wikipedia#29",
-   "year": 1726,
-   "text": "J. S. Bach led the first performance of Herr Gott, dich loben wir, BWV 16, his church cantata for New Year's Day to a libretto by Georg Christian Lehms (pictured).",
-   "context": [
-    "Johann Sebastian Bach was a German composer and performer of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, for example in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
-   ]
-  },
-  {
-   "ref": "wikipedia#30",
-   "year": 1725,
-   "text": "J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, BWV 41, which features trumpet fanfares at the start and end.",
-   "context": [
-    "Johann Sebastian Bach was a German composer and performer of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the Cello Suites and Sonatas and Partitas for Solo Violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, for example in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach revival with a performance of the St Matthew Passion in 1829. Ever since, Bach has been acclaimed as one of the greatest composers in the history of Western music."
-   ]
-  },
-  {
-   "ref": "wikipedia#31",
-   "year": 1068,
-   "text": "Having been pardoned by Eudokia Makrembolitissa, the regent of the Byzantine Empire, for attempting to usurp the throne, Romanos IV Diogenes married her to become Byzantine emperor.",
-   "context": [
-    "Eudokia Makrembolitissa was a Byzantine empress by her successive marriages to Constantine X Doukas and Romanos IV Diogenes. She acted as ruler with her two sons in 1067, and resigned her rule by marriage to Romanos IV Diogenes. When he was deposed in 1071 she resumed the rule with her son Michael VII, but was soon forced to resign again."
+    "Pope John II, born Mercurius, was the Bishop of Rome from 2 January 533 to his death on 8 May 535. As a priest at St. Clement's Basilica, he endowed that church with gifts and commissioned stone carvings for it. Mercurius became the first pope to adopt a new papal name upon his elevation to the office. During his pontificate, John II notably removed Bishop Contumeliosus of Riez from his office, convened a council on the readmission of Arian clergy, and approved an edict of emperor Justinian, promulgating doctrine opposed by his predecessor, Pope Hormisdas."
    ]
   }
  ],
  "recent_words_and_concepts": [
+  "Deadweight loss (אובדן משקל מת)",
+  "Sticker shock (הלם מחיר)",
+  "Pass the buck (להעביר את האחריות הלאה)",
   "Opex (OpEx) (הוצאות תפעול)",
   "Right-sizing (התאמת כוח אדם לצרכים)",
   "In the weeds (שקוע בפרטים הקטנים)",
@@ -366,10 +249,7 @@ Output: write `drafts/learn.json` matching `schemas/learn.schema.json`.
   "Too big to fail (גדול מכדי להיכשל)",
   "Dry powder (אבקה יבשה)",
   "Flight to quality (בריחה לאיכות)",
-  "Kick the tires (לבדוק את הצמיגים)",
-  "Down round (סבב גיוס במחיר נמוך)",
-  "Pari passu (שווי מעמד)",
-  "Picking up pennies in front of a steamroller (לאסוף אגורות לפני מכבש)"
+  "Kick the tires (לבדוק את הצמיגים)"
  ]
 }
 </input>

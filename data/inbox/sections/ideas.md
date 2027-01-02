@@ -4,7 +4,7 @@ Step 1: pick the essay.
 - Choose the ONE candidate that best rewards this reader's time: substantive, idea-dense, and not news.
 - It must be a written piece. Skip link roundups, videos, podcasts and short blog notes.
 - Only candidates with a full_text_file can be summarized properly. Prefer those.
-- Today's rotation theme is science. Prefer it if there is a strong candidate, but quality wins.
+- Today's rotation theme is a thought-provoking op-ed or essay. Prefer it if there is a strong candidate, but quality wins.
 - Avoid anything in recently_featured.
 
 Step 2: read the essay's full_text_file (under essays/) and summarize the author's argument faithfully. It is their argument, not yours.
@@ -61,12 +61,6 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "The hominin in the mirror",
      "published": "2026-12-21T11:00:00+00:00",
      "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon"
-    },
-    {
-     "ref": "aeon#6",
-     "title": "Doulas at the threshold",
-     "published": "2026-12-18T11:00:00+00:00",
-     "summary": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon"
     }
    ]
   },
@@ -76,18 +70,25 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "lesswrong_curated#0",
+     "title": "Protecting Beliefs vs Pursuing Goals",
+     "published": "2027-01-01T19:38:22+00:00",
+     "summary": "People’s minds contain many beliefs—some of which have significant implications for our ability to get what we want. It seems to be difficult for most people to hold onto a goal without also flinching away from evidence that this goal won’t be achieved. Specifically, people often shift their attention and actions to “block off” counterevidence to beliefs which they believe are load-bearing for goo",
+     "full_text_file": "essays/lesswrong_curated_0.txt"
+    },
+    {
+     "ref": "lesswrong_curated#1",
      "title": "Dec 20-23, 2026: Business as usual",
      "published": "2026-12-29T00:54:13+00:00",
      "summary": "The views and opinions expressed in this post are solely our own and do not necessarily reflect the official policy or position of our employer. Over the last month or two, we've been getting a steady drip of statistics about the extent of automation inside frontier AI labs. X% of code is written by AI, Y% of research is conducted at Automation Level 4, etc. Over the past 72 hours, between the wed"
     },
     {
-     "ref": "lesswrong_curated#1",
+     "ref": "lesswrong_curated#2",
      "title": "Elasticity of substitution: an extremely underrated concept",
      "published": "2026-12-24T04:31:51+00:00",
      "summary": "I learned about the definition of elasticity of substitution early this year, and it is my favorite concept that almost no-one I talk to knows (except for the many people who have endured me talking about it). The basic idea is: suppose you have an input that could be spent on two different resources, and there’s some function converting those resources into output. For example, maybe you have mon"
     },
     {
-     "ref": "lesswrong_curated#2",
+     "ref": "lesswrong_curated#3",
      "title": "Are Alibaba's B300s in China?",
      "published": "2026-12-19T19:43:14+00:00",
      "summary": "I was messing around with a bunch of data I had downloaded, when I accidentally noticed something funny: certain Chinese repositories kept referring to a GPU called the “L20D”. Now, an L20 is, nominally, a mild-mannered GPU: similar to the L40 you can get in the US, [1] but with one-third less throughput. Now, you might wonder, in that case, what is an L20D? A more powerful variant of the L20, aki"
@@ -100,93 +101,93 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
    "items": [
     {
      "ref": "marginal_revolution#0",
+     "title": "Stewart Brand, RIP",
+     "published": "2027-01-02T02:53:50+00:00",
+     "summary": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#1",
+     "title": "Dan Wang’s yearly letter",
+     "published": "2027-01-01T20:11:20+00:00",
+     "summary": "This accidental closeness gave me a parasocial fancy that I could peer into Yuja’s [Wang] personality. I suspect her to be impulsive. No doubt it is absurd to form such an impression from someone at play. But I believe that Yuja Wang is the most alive instrumentalist in classical music. I would not have observed […] The post Dan Wang’s yearly letter appeared first on Marginal REVOLUTION ."
+    },
+    {
+     "ref": "marginal_revolution#2",
+     "title": "Self-Selection and the Diminishing Returns from Research",
+     "published": "2027-01-01T18:41:13+00:00",
+     "summary": "From the latest American Economic Review: We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960–2021 US microdata, we find that this composition […] The post Self-Selecti"
+    },
+    {
+     "ref": "marginal_revolution#3",
+     "title": "Friday assorted links",
+     "published": "2027-01-01T16:32:19+00:00",
+     "summary": "1. “Combining state-level tax data with household and firm data, we document that higher and more progressive taxation has a strong negative impact on entrepreneurial activity across time and space.” Link here. 2. The interlocked crises of American academia. 3. Good David Wallace-Wells column surveying AI views (NYT). 4. Some reasonable AI predictions from Rachel […] The post Friday assorted links"
+    },
+    {
+     "ref": "marginal_revolution#4",
+     "title": "Bringing in the New Year with a Boom!",
+     "published": "2027-01-01T12:16:34+00:00",
+     "summary": "A decade ago I wrote, Drop the Ban on Supersonic Aircraft. Indeed, it was always ridiculous that we banned supersonic aircraft not loud aircraft! Finally, however, we are rectifying that 54 year old mistake. The Supersonic Aviation Modernization Act signed into law by President Trump on December 30, 2026: …directs the Federal Aviation Administration (FAA) […] The post Bringing in the New Year with"
+    },
+    {
+     "ref": "marginal_revolution#5",
      "title": "Using AI to dissect UAP videos",
      "published": "2027-01-01T07:58:09+00:00",
      "summary": "I am happy to see this project underway, another use of AI of course. The post Using AI to dissect UAP videos appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#1",
+     "ref": "marginal_revolution#6",
      "title": "What will 2027 be like?",
      "published": "2027-01-01T05:01:01+00:00",
      "summary": "I am more skeptical about progress in robotics than many people I know, but I pass along this new Tesla video in any case: Happy New Year! I do wish such videos came with price tags attached, but that is just the economist in me… The post What will 2027 be like? appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#2",
+     "ref": "marginal_revolution#7",
      "title": "2026 math and physics news?",
      "published": "2027-01-01T00:51:42+00:00",
      "summary": "1. The chance that Einstein’s general theory implies determinism has fallen. And a bit more, still not verified but we are talking “p” here. Here is one assessment. And an explanation? And a further interpretation. And is James Miller correct? Here is some Japanese guy. Jessicat says no hypercomputation. Neo gives a more detailed explanation. […] The post 2026 math and physics news? appeared first"
     },
     {
-     "ref": "marginal_revolution#3",
+     "ref": "marginal_revolution#8",
      "title": "Thursday assorted links",
      "published": "2026-12-31T16:51:21+00:00",
      "summary": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new tests of string theory. 7. Gavin Leech breakthroughs of the year. 8. Henry Oliver and Rebecca Lowe […] The post Thursday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#4",
+     "ref": "marginal_revolution#9",
      "title": "Christmas fact of the day",
      "published": "2026-12-31T13:11:40+00:00",
      "summary": "Searches for “Christmas gift husband” peak on December 17 every year, while searches for “Christmas gift wife” peak on December 23. Here are many other things Kent Hendricks learned this year. The post Christmas fact of the day appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#5",
+     "ref": "marginal_revolution#10",
      "title": "Myths, Morals, and Movies",
      "published": "2026-12-31T08:33:09+00:00",
      "summary": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring […] The post Myths, Morals, a"
     },
     {
-     "ref": "marginal_revolution#6",
+     "ref": "marginal_revolution#11",
      "title": "Arthur Jafa and Tyler Cowen in conversation",
      "published": "2026-12-31T06:13:46+00:00",
      "summary": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that I would not use, either publicly or privately. Apologies if that offends you! This […] The post Arthur Jafa and Tyler Cowen in conversation appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#7",
+     "ref": "marginal_revolution#12",
      "title": "EV Arts Patronage Tranche update",
      "published": "2026-12-30T22:04:42+00:00",
      "summary": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned Johnson, San Francisco, for Tilden, a literary magazine bringing back serialized fiction for the 21st century. Celine Nguyen, […] The post EV Arts Patronage Tranche update appeared firs"
     },
     {
-     "ref": "marginal_revolution#8",
+     "ref": "marginal_revolution#13",
      "title": "Wednesday assorted links",
      "published": "2026-12-30T17:34:10+00:00",
      "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold […] The post Wednesday assorted links appeared first on Marginal REVOLUTION ."
     },
     {
-     "ref": "marginal_revolution#9",
+     "ref": "marginal_revolution#14",
      "title": "What should I ask Ashlee Vance?",
      "published": "2026-12-30T16:35:22+00:00",
      "summary": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of LIFE’s debut edition for their relaunch. Neuralink and mind-computer interaction is the focus of that work. […] The post What should I ask Ashlee Vance? appeared first on Marginal REV"
-    },
-    {
-     "ref": "marginal_revolution#10",
-     "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
-     "published": "2026-12-30T12:20:23+00:00",
-     "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had […] The post AI is Coming for Economics in 2027 (feat Alex Tabarrok) appeared first on Marginal REVOL"
-    },
-    {
-     "ref": "marginal_revolution#11",
-     "title": "What to Expect in 2027",
-     "published": "2026-12-30T07:18:56+00:00",
-     "summary": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link. GPT reports: “Your segment starts at approximately 1:12:30 in the Free Press subscriber version, immediately after Aaron MacLean. thefp.com In the […] The post What to Expect in 202"
-    },
-    {
-     "ref": "marginal_revolution#12",
-     "title": "Come to Armenia",
-     "published": "2026-12-30T05:32:30+00:00",
-     "summary": "That is the title of a food piece I have in Works in Progress. The title says it all, here is one good excerpt: Some of the special properties of Armenian food are evident in the countryside. You can see plenty of vendors, usually older women, offering sweet sujukh, namely walnuts packed in jellied fruit, […] The post Come to Armenia appeared first on Marginal REVOLUTION ."
-    },
-    {
-     "ref": "marginal_revolution#13",
-     "title": "Private equity markets in everything",
-     "published": "2026-12-29T19:28:20+00:00",
-     "summary": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake in its athletic department assets to a New York-based sports and entertainment firm called Otro Capital. […] The post Private equity markets in everything appeared first on Marginal "
-    },
-    {
-     "ref": "marginal_revolution#14",
-     "title": "Tuesday assorted links",
-     "published": "2026-12-29T17:17:10+00:00",
-     "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post Tuesday assorted links appeared first on Marginal REVOLUTION ."
     }
    ]
   },
@@ -226,27 +227,15 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
     },
     {
      "ref": "psyche#5",
-     "title": "Afterimages",
-     "published": "2026-12-21T11:00:00+00:00",
-     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
-    },
-    {
-     "ref": "psyche#6",
      "title": "Still attached",
      "published": "2026-12-21T11:00:00+00:00",
      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche"
     },
     {
-     "ref": "psyche#7",
-     "title": "The happiest people in the world?",
-     "published": "2026-12-18T11:01:00+00:00",
-     "summary": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche"
-    },
-    {
-     "ref": "psyche#8",
-     "title": "Notes on lucidity",
-     "published": "2026-12-18T11:00:00+00:00",
-     "summary": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche"
+     "ref": "psyche#6",
+     "title": "Afterimages",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche"
     }
    ]
   },
@@ -265,17 +254,12 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
      "published": "2026-12-21T16:25:56+00:00",
      "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine"
-    },
-    {
-     "ref": "quanta#2",
-     "title": "Why Does Nature Rhyme?",
-     "published": "2026-12-18T14:37:27+00:00",
-     "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine"
     }
    ]
   }
  ],
  "recently_featured": [
+  "Come to Armenia: Tyler Cowen Argues Its Food Culture Stayed Real Precisely Because Nobody Noticed It",
   "AI Labs Call Mass Automation \"Business as Usual.\" This Essay Says That's the Problem.",
   "Inside AI labs, 'business as usual' is hiding how extreme things have gotten",
   "Inside AI Labs, 'Business as Usual' May Already Mean Losing Control",
@@ -304,8 +288,7 @@ Output: write `drafts/ideas.json` matching `schemas/ideas.schema.json`.
   "How 'Surreal' Lost Its Radical Meaning",
   "A Seizure Taught Him the Self Is a Model, Not a Fact",
   "Two Paths to Power: Why Prestige, Not Dominance, Suits Today's Crises",
-  "Mathematicians Prove That Perfect Fairness Can Be Impossible",
-  "A Biologist's Case That Bodies and Minds Borrow Their Patterns From a Platonic Realm"
+  "Mathematicians Prove That Perfect Fairness Can Be Impossible"
  ]
 }
 </input>

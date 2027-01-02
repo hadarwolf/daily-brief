@@ -20,39 +20,105 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "ars_technica#0",
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "published": "2027-01-01T19:01:50+00:00",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+    },
+    {
+     "ref": "ars_technica#1",
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "published": "2027-01-01T17:01:02+00:00",
+     "summary": "Different cells respond differently, and we don't know what mediates the effect."
+    },
+    {
+     "ref": "ars_technica#2",
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "published": "2027-01-01T16:21:15+00:00",
+     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+    },
+    {
+     "ref": "ars_technica#3",
+     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+     "published": "2027-01-01T14:11:07+00:00",
+     "summary": "\"I had a vision. I saw gods, wars, and the dark side.\""
+    },
+    {
+     "ref": "ars_technica#4",
+     "title": "Strange prehistoric squid was the chunkiest of its kind",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+    },
+    {
+     "ref": "ars_technica#5",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "published": "2027-01-01T12:00:59+00:00",
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+    },
+    {
+     "ref": "ars_technica#6",
      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
      "published": "2026-12-31T13:00:55+00:00",
      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
     },
     {
-     "ref": "ars_technica#1",
+     "ref": "ars_technica#7",
      "title": "The best cars Ars Technica drove in 2026",
      "published": "2026-12-31T12:00:03+00:00",
      "summary": "Here are the vehicles that pushed our buttons this year—in a good way."
+    }
+   ]
+  },
+  {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין",
+     "published": "2027-01-01T12:31:17+00:00",
+     "summary": "סטארטאפ בן 5 חודשים שנמכר בעשרות מיליוני דולרים, מנכ\"ל שפרש כי הוא לא מבין מספיק ב-AI, ודירוג אחד שטלטל את פסגת ההייטק המקומי. רגע לפני שאנחנו סוגרים שנה, חזרנו לסיפורים, לגיוסים, לאקזיטים ולצערנו גם למהלכי הפיטורים שהכי עניינו אתכם השנה. חד קרן, גיוס ענק ודקירה קטנה הקטגוריה הראשונה שמשכה את תשומת הלב שלכם היא גיוסי […] The post אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין appeared fir"
     },
     {
-     "ref": "ars_technica#2",
-     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-     "published": "2026-12-30T21:07:58+00:00",
-     "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
+     "ref": "geektime#1",
+     "title": "מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה",
+     "published": "2027-01-01T08:45:13+00:00",
+     "summary": "זהו. עוד שנה הסתיימה לה, וסליחה על הקלישאה, אבל איזו שנה זו הייתה. שנה שבה מקצוע התכנות השתנה מקצה לקצה; שנה שבה לכל אחד מאיתנו באמת יכול להיות אייג'נט משלו; שנה שבה כל הגאדג'טים שלנו התייקרו; ושנה שבה כל אחד יכול היה להפוך ל\"בילדר\" (והאינבוקס שלנו יעיד על זה). אז רגע לפני שאתם נכנסים למכון […] The post מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה appeared first on גיקטיים ."
     },
     {
-     "ref": "ars_technica#3",
-     "title": "The Trump Administration doesn't have a science policy; it has four",
-     "published": "2026-12-30T20:12:33+00:00",
-     "summary": "The administration's approach to science is even more confused than it needs to be."
+     "ref": "geektime#2",
+     "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
+     "published": "2026-12-31T17:12:35+00:00",
+     "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט"
     },
     {
-     "ref": "ars_technica#4",
-     "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-     "published": "2026-12-30T13:00:27+00:00",
-     "summary": "Op-ed: A fridge should keep food cold, even without the latest software."
+     "ref": "geektime#3",
+     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
+     "published": "2026-12-31T15:39:31+00:00",
+     "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים ."
     },
     {
-     "ref": "ars_technica#5",
-     "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-     "published": "2026-12-30T12:00:04+00:00",
-     "summary": "One court after another rejects claim that sports event contracts aren't gambling."
+     "ref": "geektime#4",
+     "title": "הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד",
+     "published": "2026-12-31T11:00:20+00:00",
+     "summary": "כמה כלי AI יושבים לכם היום על כרטיס האשראי? אם התשובה היא \"יותר מאחד\", אתם כנראה חלק מהמגמה שהקפיצה השנה את ההוצאות של הישראלים פי שלושה. נתונים חדשים על הוצאות האשראי של הישראלים ב-2026 חושף מהפך מפתיע בקרב בין ChatGPT לקלוד, וגם מגלה למה כשאנחנו כבר שולפים את הפלסטיק בקופה – זה עולה לנו יותר. […] The post הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC",
+     "published": "2026-12-31T09:39:10+00:00",
+     "summary": "כבר השקעתם בכלי AI לצוותי הפיתוח, אבל האם אתם יודעים לומר מה השתנה בעקבותיהם? האם המשימות באמת מתקדמות מהר יותר, האם צווארי הבקבוק נעלמו או פשוט עברו למקום אחר, והאם התפוקה הנוספת שווה משהו בשורה התחתונה? לצד ההתלהבות מהיכולות החדשות, ארגוני פיתוח נדרשים לבחון מחדש לא רק את הכלים שהם מאמצים, אלא גם את הדרך […] The post אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#6",
+     "title": "החברה שבה השקיע סם אלטמן רוצה להחזיר את רובוטי המשלוחים לתל אביב. יש רק בעיה אחת",
+     "published": "2026-12-31T09:11:01+00:00",
+     "summary": "כמעט קשה לזכור, אבל בתחילת העשור הנוכחי קרה בישראל משהו מפתיע יחסית בתחום המשלוחים, כאשר רובוטים אוטונומיים החלו לבצע משלוחים ברחובות תל אביב. ביולי 2022, בעקבות ציוץ שהפך לוויראלי בטוויטר (היי, אז זה עוד לא היה X), הודיעה העירייה שעצרה את פעילות הרובוטים. מאז אנחנו תלויים בשליחים בשר-ודם-וקטנועים-על-המדרכה בשביל כל משלוח. עכשיו, כארבע שנים וחצי […] The post החברה שבה השקיע סם אלטמן רוצה להחזיר את"
+    },
+    {
+     "ref": "geektime#7",
+     "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
+     "published": "2026-12-31T08:02:51+00:00",
+     "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים ."
     }
    ]
   },
@@ -62,63 +128,81 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-     "published": "2027-01-01T07:21:10+00:00",
-     "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 342 # Comments: 78"
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "published": "2027-01-01T20:54:03+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 160 # Comments: 31"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-     "published": "2027-01-01T05:54:22+00:00",
-     "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 180 # Comments: 43"
+     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "published": "2027-01-01T20:14:16+00:00",
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 170 # Comments: 57"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-     "published": "2026-12-31T22:33:02+00:00",
-     "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these update"
+     "title": "Tell HN: Travis CI shutting down by July 2027",
+     "published": "2027-01-01T18:48:35+00:00",
+     "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Open Problems in History",
-     "published": "2026-12-31T22:28:34+00:00",
-     "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 173 # Comments: 48"
+     "title": "TRELLIS.3",
+     "published": "2027-01-01T17:06:58+00:00",
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 712 # Comments: 237"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "Ask HN: Good alternatives to Claude?",
-     "published": "2026-12-31T22:05:00+00:00",
-     "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv"
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "published": "2027-01-01T16:38:30+00:00",
+     "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 272 # Comments: 97"
     },
     {
      "ref": "hn_frontpage#5",
-     "title": "Grok 5",
-     "published": "2026-12-31T20:43:39+00:00",
-     "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1013 # Comments: 697"
+     "title": "Chongqing on Cyberpunk 35mm",
+     "published": "2027-01-01T16:32:13+00:00",
+     "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 214 # Comments: 57"
     },
     {
      "ref": "hn_frontpage#6",
-     "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-     "published": "2026-12-31T19:19:02+00:00",
-     "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 556 # Comments: 105"
+     "title": "What if the bottleneck is software demand, not supply?",
+     "published": "2027-01-01T15:43:02+00:00",
+     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 502 # Comments: 468"
     },
     {
      "ref": "hn_frontpage#7",
-     "title": "River-1-Base: 2.66T-parameter open-weight model",
-     "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 870 # Comments: 220"
+     "title": "The frustrations of Show HN in the AI age",
+     "published": "2027-01-01T15:42:20+00:00",
+     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 309 # Comments: 194"
     },
     {
      "ref": "hn_frontpage#8",
-     "title": "Claude Sift Beacon Evidence",
-     "published": "2026-12-31T16:22:24+00:00",
-     "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL: https://news.ycombina"
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "published": "2027-01-01T14:12:19+00:00",
+     "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of "
     },
     {
      "ref": "hn_frontpage#9",
-     "title": "Home Assistant, beyond the light switch",
-     "published": "2026-12-31T14:51:14+00:00",
-     "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 178 # Comments: 93"
+     "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+     "published": "2027-01-01T13:29:19+00:00",
+     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 180"
+    },
+    {
+     "ref": "hn_frontpage#10",
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "published": "2027-01-01T13:04:49+00:00",
+     "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 435 # Comments: 920"
+    },
+    {
+     "ref": "hn_frontpage#11",
+     "title": "localhost has automatic subdomains",
+     "published": "2027-01-01T12:46:10+00:00",
+     "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 907 # Comments: 201"
+    },
+    {
+     "ref": "hn_frontpage#12",
+     "title": "River-1-Base: 2.66T-parameter open-weight model",
+     "published": "2026-12-31T18:35:42+00:00",
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1088 # Comments: 264"
     }
    ]
   },
@@ -230,45 +314,33 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "published": "2027-01-01T23:58:18+00:00",
+     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're "
+    },
+    {
+     "ref": "simon_willison#1",
      "title": "Quoting Ben Collins",
      "published": "2027-01-01T01:39:12+00:00",
      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu"
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#2",
      "title": "unkernel",
      "published": "2026-12-31T23:47:39+00:00",
      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "Grok 5 and River-1-Base",
      "published": "2026-12-31T23:33:36+00:00",
      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "Quoting Helen Toner",
      "published": "2026-12-30T12:44:22+00:00",
      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics ,"
-    },
-    {
-     "ref": "simon_willison#4",
-     "title": "Jarvis",
-     "published": "2026-12-30T01:28:11+00:00",
-     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
-    },
-    {
-     "ref": "simon_willison#5",
-     "title": "Quoting Amos Wenger",
-     "published": "2026-12-30T01:19:23+00:00",
-     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an invento"
-    },
-    {
-     "ref": "simon_willison#6",
-     "title": "Datasette video advent calendar retrospective",
-     "published": "2026-12-29T20:24:35+00:00",
-     "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Usi"
     }
    ]
   },
@@ -278,33 +350,45 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "the_verge#0",
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "published": "2026-12-31T19:24:54+00:00",
-     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]"
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "published": "2027-01-01T21:08:31+00:00",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
     },
     {
      "ref": "the_verge#1",
-     "title": "2026: a year in art on The Verge",
-     "published": "2026-12-31T13:00:00+00:00",
-     "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]"
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "published": "2027-01-01T18:03:32+00:00",
+     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]"
     },
     {
      "ref": "the_verge#2",
-     "title": "2026’s biggest power play",
-     "published": "2026-12-31T12:00:00+00:00",
-     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "published": "2027-01-01T16:56:47+00:00",
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]"
     },
     {
      "ref": "the_verge#3",
-     "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-     "published": "2026-12-31T12:00:00+00:00",
-     "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]"
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "published": "2027-01-01T14:00:00+00:00",
+     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]"
     },
     {
      "ref": "the_verge#4",
-     "title": "The EPA won’t pull the plug on its online archive just yet",
-     "published": "2026-12-30T22:59:07+00:00",
-     "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]"
+     "title": "Meet the new tech laws of 2027",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
+    },
+    {
+     "ref": "the_verge#5",
+     "title": "What to expect at CES 2027",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]"
+    },
+    {
+     "ref": "the_verge#6",
+     "title": "What made California storms bad enough to postpone the Rose Parade",
+     "published": "2026-12-31T19:24:54+00:00",
+     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]"
     }
    ]
   }
