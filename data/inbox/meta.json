@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "prepared_at": "2027-01-02T08:55:35+00:00",
+ "prepared_at": "2027-01-02T09:15:26+00:00",
  "sections": [
   "sports",
   "geopolitics",
@@ -84,9 +84,9 @@
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46826.1289,
+   "last": 46945.75,
    "prev_close": 47345.8477,
-   "change_pct": -1.1,
+   "change_pct": -0.85,
    "as_of": "2027-01-02"
   }
  },

@@ -36,81 +36,69 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
     },
     {
      "ref": "bloomberg_markets#3",
-     "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
-     "published": "2027-01-02T05:41:13+00:00",
-     "summary": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet."
-    },
-    {
-     "ref": "bloomberg_markets#4",
      "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
      "published": "2027-01-02T05:25:12+00:00",
      "summary": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that plunged the region back into crisis."
     },
     {
-     "ref": "bloomberg_markets#5",
+     "ref": "bloomberg_markets#4",
      "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
      "published": "2027-01-02T04:07:10+00:00",
      "summary": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts."
     },
     {
-     "ref": "bloomberg_markets#6",
+     "ref": "bloomberg_markets#5",
      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
      "published": "2027-01-02T03:45:19+00:00",
      "summary": "India’s two largest carriers, IndiGo and Air India Ltd., reported disruptions to international flights Saturday as renewed hostilities in the Middle East raised concerns over the safety of millions of Indians living in the region and the country’s energy security."
     },
     {
-     "ref": "bloomberg_markets#7",
+     "ref": "bloomberg_markets#6",
      "title": "US and Israel Reignite Iran Conflict",
      "published": "2027-01-02T02:18:57+00:00",
      "summary": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#8",
+     "ref": "bloomberg_markets#7",
      "title": "Odd Lots: The Story of the Year That Was Overblown",
      "published": "2027-01-01T20:30:26+00:00",
      "summary": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#9",
+     "ref": "bloomberg_markets#8",
      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
      "published": "2027-01-01T15:16:47+00:00",
      "summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks."
     },
     {
-     "ref": "bloomberg_markets#10",
+     "ref": "bloomberg_markets#9",
      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
      "published": "2027-01-01T14:00:17+00:00",
      "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your podcasts (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#11",
+     "ref": "bloomberg_markets#10",
      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
      "published": "2027-01-01T13:44:10+00:00",
      "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth."
     },
     {
-     "ref": "bloomberg_markets#12",
+     "ref": "bloomberg_markets#11",
      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
      "published": "2027-01-01T12:04:56+00:00",
      "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales."
     },
     {
-     "ref": "bloomberg_markets#13",
+     "ref": "bloomberg_markets#12",
      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
      "published": "2027-01-01T11:32:47+00:00",
      "summary": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)"
     },
     {
-     "ref": "bloomberg_markets#14",
+     "ref": "bloomberg_markets#13",
      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
      "published": "2027-01-01T10:06:54+00:00",
      "summary": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue."
-    },
-    {
-     "ref": "bloomberg_markets#15",
-     "title": "The Odd Lots 2026 AMA Episode",
-     "published": "2027-01-01T09:00:17+00:00",
-     "summary": "Joe and Tracy answer listener questions."
     }
    ]
   },
@@ -186,150 +174,149 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
    "items": [
     {
      "ref": "themarker#0",
+     "title": "הבורסות באסיה ירדו, הדולר יתחזק: כך צפויים להגיב השווקים לחידוש המלחמה",
+     "published": "2027-01-02T09:00:35+00:00"
+    },
+    {
+     "ref": "themarker#1",
      "title": "נתב\"ג צפוי להישאר סגור עד אמצע השבוע; התחבורה הציבורית תפעל במתכונת מצומצמת",
      "published": "2027-01-02T08:23:01+00:00",
      "summary": "כ-30 אלף ישראלים היו אמורים לשוב לארץ עד מחר, לפי הערכות, ובשלב זה טרם נקבעו מועדים לטיסות השבה ■ שירות האוטובוסים יהיה מוגבל גם מחר, מתכונת פעילות רכבת ישראל תיקבע בהמשך היום והרכבות הקלות בירושלים ובגוש דן צפויות להישאר מושבתות"
     },
     {
-     "ref": "themarker#1",
+     "ref": "themarker#2",
      "title": "הוא חוזר: הממשלה אישרה הלילה את מינוי דניאל הגרי לראש מערך ההסברה",
      "published": "2027-01-02T01:34:46+00:00"
     },
     {
-     "ref": "themarker#2",
+     "ref": "themarker#3",
      "title": "מצב חירום בכל הארץ: מי יכול לעבוד – והאם נצטרך להגיע למשרד ביום ראשון?",
      "published": "2027-01-01T23:46:22+00:00"
     },
     {
-     "ref": "themarker#3",
+     "ref": "themarker#4",
      "title": "חברות תעופה הודיעו על עצירת הטיסות; משרד החינוך לא הודיע על למידה מרחוק",
      "published": "2027-01-01T23:30:25+00:00"
     },
     {
-     "ref": "themarker#4",
+     "ref": "themarker#5",
      "title": "העמלות יוגבלו, הצ'ופרים ייפסקו: האוצר פותח חזית מול סוכני הביטוח",
      "published": "2027-01-01T19:57:06+00:00",
      "summary": "משרד האוצר מציע בחוק ההסדרים שורת מהלכים שמטרתם להסדיר את פעילות סוכני הביטוח ולמנוע ניגודי עניינים שפוגעים בחוסכים ■ בין ההצעות: איסור טיסות לחו\"ל ותמריצים נוספים, וקביעת תקרת גודל על גופים מוסדיים ■ לשכת סוכני הביטוח: הרפורמה תפגע בתחרות ותעניק לבנקים \"מתנה בשווי מיליארדים\""
     },
     {
-     "ref": "themarker#5",
+     "ref": "themarker#6",
      "title": "הצלת פינוי־בינוי תקועים ונטילת סמכויות מרמ\"י: המהפכות שמתכנן האוצר בשוק הדיור",
      "published": "2027-01-01T18:18:09+00:00",
      "summary": "טיוטת חוק ההסדרים כוללת שורה של שינויים בשוק הדיור, ובהם תוספות זכויות בנייה של עד 25% לפרויקטי פינוי־בינוי שמעוכבים בשל היעדר כדאיות ■ גיל הקשיש לצורך הטבות בפינוי־בינוי יופחת ל–65, ומוצעות גם הקלות בעקיפת סרבנים"
     },
     {
-     "ref": "themarker#6",
+     "ref": "themarker#7",
      "title": "בדרך להוזלת המזון, באוצר פותחים חזית עם הקיבוצים",
      "published": "2027-01-01T15:07:47+00:00",
      "summary": "טיוטת חוק ההסדרים מציעה רפורמות בשלושה ענפי מזון טרי — חלב, ביצים, וירקות ופירות ■ בין הנפגעים העיקריים משלושתן: הקיבוצים ■ עוד על הכוונת: ההנחות שמעניקה תנובה לרשתות שיווק על מוצרים בפיקוח ■ מכוני התערובת של הקיבוצים עשויים להיכנס לפיקוח מחירים ■ ארגוני החקלאים: \"זו תוכנית לחיסול החקלאות הישראלית\""
     },
     {
-     "ref": "themarker#7",
+     "ref": "themarker#8",
      "title": "טיוטת חוק ההסדרים פורסמה - מה השלבים הבאים בדרך לחקיקה?",
      "published": "2027-01-01T13:48:41+00:00",
      "summary": "חוק ההסדרים הוא, בין היתר, כלי פוליטי מאפשר להשליט משמעת קואליציוניות על מגוון רב של חוקים בעלי אופי כלכלי בהליך מזורז ובסד זמנים לחוץ ביחס להליך חקיקה רגיל"
     },
     {
-     "ref": "themarker#8",
+     "ref": "themarker#9",
      "title": "האוצר דורש לפרק את משרד החינוך ולבטל את העסקת המורים על ידי המדינה",
      "published": "2027-01-01T11:17:15+00:00",
      "summary": "לפי התוכנית, מספר התלמידים בכיתה יופחת מ-27 תלמידים בכיתה בממוצע היום ל-25 - המהלך ידרוש תוספת תקציב של מאות מיליונים שתכלול בינוי כיתות וגיוס מורים ■ שרת החינוך, עדי אלטשולר, מתנגדת באופן נחרץ לתוכנית ותפעל להסירה מחוק ההסדרים"
     },
     {
-     "ref": "themarker#9",
+     "ref": "themarker#10",
      "title": "פחות ימי מילואים, הקטנת הכיתות ושיפור משמעותי בתחבורה הציבורית: טיוטת חוק ההסדרים נחשפת",
      "published": "2027-01-01T10:15:10+00:00",
      "summary": "שרת האוצר, לירן אבישר בן חורין, הגישה את טיוטת חוברת ההחלטות של חוק ההסדרים ליועמ\"שית, לקראת אישור התקציב בממשלה בעוד כחודש ■ מה התוכנית לטיפול ביוקר המחיה, איך ישפרו את תשתיות התחבורה וכיצד יתמרצו את הרשויות כדי לשנות את תחום הנדל\"ן"
     },
     {
-     "ref": "themarker#10",
+     "ref": "themarker#11",
      "title": "הימור של 170 מיליון דולר: מור נכנסת לחברת משחקי הקזינו סאנפלאוור - לפי שווי של 3 מיליארד",
      "published": "2027-01-01T09:45:06+00:00",
      "summary": "לאחר שהמייסדים ובעלי מניות גדולים העדיפו לא למכור, נכנסת מור גמל ופנסיה כשותפה בפלטפורמת חיזוי ומשחקי מזל של רם מזרחי ובן גופר ■ החברה מייצרת רווח תפעולי של כ-100 מיליון דולר בחודש וחילקה באחרונה דיווידנד של עד 300 מיליון דולר — אך מתמודדת עם רגולציה מחריפה בארה\"ב"
     },
     {
-     "ref": "themarker#11",
+     "ref": "themarker#12",
      "title": "ממאסק ועד מייסד טיקטוק: עשירי העולם התעשרו ב-2026, שנה רביעית ברציפות",
      "published": "2027-01-01T08:59:21+00:00",
      "summary": "השנה החולפת יצרה את הטריליונר הראשון בהיסטוריה והגדילה את הונם של בכירי חברות בינה מלאכותית - אך ב-2026 גם התגבר המומנטום למס על העשירים"
     },
     {
-     "ref": "themarker#12",
+     "ref": "themarker#13",
      "title": "\"הסיכון השתלם\": כמה השיגו קרנות ההשתלמות ב-2026, ומהו המסלול המוביל",
      "published": "2027-01-01T07:18:26+00:00",
      "summary": "מתחזית בית ההשקעות מיטב עולה כי קופות הגמל וקרנות ההשתלמות מסכמות שנה חיובית המתקרבת לממוצע העשור, וכי פיחות השקל מול הדולר סיפק רוח גבית משמעותית לחוסכים ■ כך דורגו מסלולי הפנסיה והגמל ב-2026"
     },
     {
-     "ref": "themarker#13",
+     "ref": "themarker#14",
      "title": "בריטניה משנה את אגרת הטלוויזיה כדי לפתור את בעיית המימון של ה–BBC",
      "published": "2027-01-01T06:50:21+00:00",
      "summary": "כבר לפני ארבעה עשורים הבינו בבריטניה, המדינה שהמציאה את האגרה לטלוויזיה, כי התשלום יצטרך להתבטל בסופו של דבר ■ בינתיים היא מפחיתה את הסכום, ומרחיבה את בסיס המשלמים"
     },
     {
-     "ref": "themarker#14",
+     "ref": "themarker#15",
      "title": "פרשת תרומה",
      "published": "2027-01-01T06:49:11+00:00",
      "summary": "אשת העסקים דרורית ורטהיים, מבעלי השליטה בבנק מזרחי טפחות, עומדת בקשר עם מארגני ההפגנות המקורבים ליו\"ר האופוזיציה בנימין נתניהו ומעורבת במימון הפגנות הימין"
     },
     {
-     "ref": "themarker#15",
+     "ref": "themarker#16",
      "title": "יום המסחר הראשון של 2027 נסגר עם קפיצה במדד הבנקים והבנייה",
      "published": "2027-01-01T06:11:36+00:00",
      "summary": "אפריקה מגורים מקדמת את פיצול הנכסים המניבים: הגישה טיוטת תשקיף ■ ג'י סיטי מוכרת קרקע בוורשה — התמורה דומה לשווי בספרים"
     },
     {
-     "ref": "themarker#16",
+     "ref": "themarker#17",
      "title": "עסקת נדל\"ן גדולה: רז עודד, לאומי והפועלים משתלטים על ICR ב-400 מיליון שקל",
      "published": "2027-01-01T06:01:34+00:00",
      "summary": "קבוצת ORC LAND של רז עודד ופועלים אקוויטי, יחד עם לאומי פרטנרס, רוכשת כ-28% ממניות חברת המגורים וההתחדשות העירונית מידי ישראל קנדה, לפי שווי של 1.4 מיליארד שקל ■ ישראל קנדה תישאר עם כ-14%"
     },
     {
-     "ref": "themarker#17",
+     "ref": "themarker#18",
      "title": "\"אנחנו רוצים לחיות ולהזדקן בקריית משה, ללא בנייה שתימשך עשור\"",
      "published": "2027-01-01T04:47:40+00:00",
      "summary": "טלילה ועקנין אוהבת את האופי הכפרי והקהילה המגוונת בשכונה הירושלמית קריית משה, וחוששת שתוכנית ההתחדשות תשנה את פניה לגמרי. \"ערך הדירות פה רק עולה, והתחושה היא שנמכרה בנזיד עדשים, וללא התייחסות לשימור\""
     },
     {
-     "ref": "themarker#18",
+     "ref": "themarker#19",
      "title": "בחדרה וברחובות: שני קוטג'ים נמכרו ב-4.5 מיליון שקל",
      "published": "2027-01-01T04:47:01+00:00",
      "summary": "וגם: בפתח תקווה נמכרה דירת 3 חדרים, בקומה 5 מתוך 6, עם חניה, תמורת 1.7 מיליון שקל ■ ובכמה נמכרה וילה בבאר שבע, 253 מ''ר בנויים על מגרש של 513 מ''ר?"
     },
     {
-     "ref": "themarker#19",
+     "ref": "themarker#20",
      "title": "יש סיכונים, אבל ייתכן שזו ההשקעה הכי רווחית בישראל",
      "published": "2027-01-01T04:36:00+00:00",
      "summary": "אם איזנקוט ייפול – דרורית ואריק שיחקו אותה. אם יעביר תקציב – לא נורא. ימנים הם אחלה לקוחות עבור הביזנס"
     },
     {
-     "ref": "themarker#20",
+     "ref": "themarker#21",
      "title": "נשען על אמיר ירון ואיל וולדמן: כך שני מתנגדי נתניהו הצילו את כהונתו",
      "published": "2027-01-01T04:32:24+00:00",
      "summary": "נתניהו שרד את מחדל 7 באוקטובר בזכות חוסנה של הכלכלה הישראלית ■ זה לא היה קורה לולא העוצמה והמקצועיות שהקרין נגיד בנק ישראל, אמיר ירון, ולולא התעקשותו של איל וולדמן לרשום את הקניין הרוחני של מלאנוקס בישראל ■ לממשלת איזנקוט יש לקח חשוב ללמוד מכך"
     },
     {
-     "ref": "themarker#21",
+     "ref": "themarker#22",
      "title": "מדוע שרת החינוך החדשה עדי אלטשולר כל כך מתפעלת ממשה פייגלין?",
      "published": "2027-01-01T04:31:38+00:00",
      "summary": "נראה שעדי אלטשולר לא שמעה את דבריו הגזעניים של פייגלין, אחרת קשה להבין מדוע היא מבקשת שיסייע לה במאבק באלימות בקרב תלמידים ■ מי שסומך על מייסדת \"כנפיים של קרמבו\" ו\"זיכרון בסלון\", ראה את אחת הנשים הבולטות במפלגת המרכז של גדי איזנקוט בוחרת בפייגלין כאיש הראוי לחנך את ילדיו"
     },
     {
-     "ref": "themarker#22",
+     "ref": "themarker#23",
      "title": "2.3 מיליון שקל לדירת שני חדרים, ואין ילדים ברחוב: מתי יחזרו משפחות לשכונת נווה שאנן בתל אביב?",
      "published": "2027-01-01T04:28:35+00:00",
      "summary": "ביום שישי הבא יחל פירוק גשר האוטובוסים בתחנה המרכזית בתל אביב, במה שאמור להיות סנונית ראשונה לתוכנית שיקום נווה שאנן כולה. פתרון למפגע העיקרי — המבנה העצום של התחנה — עדיין לא נמצא. ובכל זאת, יזמי התחדשות עירונית ומגדלים עדיין מאמינים בשכונה שסובלת מהזנחה כבר עשרות שנים. האם יבוא יום וגם משפחות עם ילדים יצטרפו אליהם?"
     },
     {
-     "ref": "themarker#23",
+     "ref": "themarker#24",
      "title": "מה הבעיה בוואטסאפ? \"עסקים מדממים מידע. האפליקציות הפרטיות הן חור האבטחה הכי גדול בתולדות האנושות\"",
      "published": "2027-01-01T04:26:26+00:00",
      "summary": "גיא וייס, מייסד ומנכ\"ל זנזאפ (Zenzap) המפתחת צ'אט ארגוני לבני אדם וסוכנים, מספר על השימוש הנרחב של חברות וגופים מוסדיים בוואטסאפ, למה זו בעיה רצינית שדורשת פתרון מהיר, ומה הדבר הראשון שעשה אחרי שהתעשר ב-20 מיליון דולר"
-    },
-    {
-     "ref": "themarker#24",
-     "title": "ד' קנתה דירה משלה, אז איך זה שהיא עדיין גרה בשכירות?",
-     "published": "2027-01-01T04:25:23+00:00",
-     "summary": "כ-80% ממשקי הבית בישראל לא יכולים לרכוש דירה המתאימה לצורכיהם, מבחינת מיקום, גודל ואיכות ■ רבים קונים דירה במקום אחר מזה שבו הם רוצים לגור, והופכים בעל כורחם למשכירי דירות"
     }
    ]
   },
@@ -479,9 +466,9 @@ Output: write `drafts/business.json` matching `schemas/business.schema.json`.
   },
   "BTC": {
    "symbol": "BTC-USD",
-   "last": 46826.1289,
+   "last": 46945.75,
    "prev_close": 47345.8477,
-   "change_pct": -1.1,
+   "change_pct": -0.85,
    "as_of": "2027-01-02"
   }
  },

@@ -69,86 +69,134 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    ]
   },
   {
+   "outlet": "Geektime (Israeli tech)",
+   "lang": "he",
+   "items": [
+    {
+     "ref": "geektime#0",
+     "title": "מבצע \"ברית אמת\": מערך הסייבר מזהיר משיא במתקפות AI",
+     "published": "2027-01-02T09:11:41+00:00",
+     "summary": "על רקע מבצע \"ברית אמת\" וההכרזה הלילה (ש') על מצב מיוחד בעורף, מערך הסייבר הלאומי מבהיר שהמערכה הנוכחית בזירת הסייבר לא תיראה כמו המבצעים הקודמים שהכרנו (\"עם כלביא\", \"שאגת הארי\"), והסיבה המרכזית, איך לא, היא ה-AI. מתקפות על סטרואידים בניגוד לסבבים קודמים שבהם הטכנולוגיה הזו הייתה פחות רלוונטית ולא נמצאה אצל יותר מדי גופים, בחודשים […] The post מבצע \"ברית אמת\": מערך הסייבר מזהיר משיא במתקפות AI appe"
+    },
+    {
+     "ref": "geektime#1",
+     "title": "אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין",
+     "published": "2027-01-01T12:31:17+00:00",
+     "summary": "סטארטאפ בן 5 חודשים שנמכר בעשרות מיליוני דולרים, מנכ\"ל שפרש כי הוא לא מבין מספיק ב-AI, ודירוג אחד שטלטל את פסגת ההייטק המקומי. רגע לפני שאנחנו סוגרים שנה, חזרנו לסיפורים, לגיוסים, לאקזיטים ולצערנו גם למהלכי הפיטורים שהכי עניינו אתכם השנה. חד קרן, גיוס ענק ודקירה קטנה הקטגוריה הראשונה שמשכה את תשומת הלב שלכם היא גיוסי […] The post אקזיט לסטארטאפ עם 5 עובדים וכלב והדלפה מיותרת בלינקדאין appeared fir"
+    },
+    {
+     "ref": "geektime#2",
+     "title": "מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה",
+     "published": "2027-01-01T08:45:13+00:00",
+     "summary": "זהו. עוד שנה הסתיימה לה, וסליחה על הקלישאה, אבל איזו שנה זו הייתה. שנה שבה מקצוע התכנות השתנה מקצה לקצה; שנה שבה לכל אחד מאיתנו באמת יכול להיות אייג'נט משלו; שנה שבה כל הגאדג'טים שלנו התייקרו; ושנה שבה כל אחד יכול היה להפוך ל\"בילדר\" (והאינבוקס שלנו יעיד על זה). אז רגע לפני שאתם נכנסים למכון […] The post מסיבה לא ברורה מכונות קפה ומעברי חצייה עושים לכם את זה appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#3",
+     "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
+     "published": "2026-12-31T17:12:35+00:00",
+     "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט"
+    },
+    {
+     "ref": "geektime#4",
+     "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
+     "published": "2026-12-31T15:39:31+00:00",
+     "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#5",
+     "title": "הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד",
+     "published": "2026-12-31T11:00:20+00:00",
+     "summary": "כמה כלי AI יושבים לכם היום על כרטיס האשראי? אם התשובה היא \"יותר מאחד\", אתם כנראה חלק מהמגמה שהקפיצה השנה את ההוצאות של הישראלים פי שלושה. נתונים חדשים על הוצאות האשראי של הישראלים ב-2026 חושף מהפך מפתיע בקרב בין ChatGPT לקלוד, וגם מגלה למה כשאנחנו כבר שולפים את הפלסטיק בקופה – זה עולה לנו יותר. […] The post הישראלים אמרו השנה ביי לפלסטיק ושלום לקלוד appeared first on גיקטיים ."
+    },
+    {
+     "ref": "geektime#6",
+     "title": "אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC",
+     "published": "2026-12-31T09:39:10+00:00",
+     "summary": "כבר השקעתם בכלי AI לצוותי הפיתוח, אבל האם אתם יודעים לומר מה השתנה בעקבותיהם? האם המשימות באמת מתקדמות מהר יותר, האם צווארי הבקבוק נעלמו או פשוט עברו למקום אחר, והאם התפוקה הנוספת שווה משהו בשורה התחתונה? לצד ההתלהבות מהיכולות החדשות, ארגוני פיתוח נדרשים לבחון מחדש לא רק את הכלים שהם מאמצים, אלא גם את הדרך […] The post אחרי הבוקר הזה אתם תתחילו לחשוב מחדש על SDLC appeared first on גיקטיים ."
+    }
+   ]
+  },
+  {
    "outlet": "Hacker News (150+ points)",
    "lang": "en",
    "items": [
     {
      "ref": "hn_frontpage#0",
-     "title": "Stewart Brand has died",
-     "published": "2027-01-02T02:42:33+00:00",
-     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 465 # Comments: 76"
+     "title": "StarCraft Ghost Full Game Restored (Mostly)",
+     "published": "2027-01-02T04:13:42+00:00",
+     "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 152 # Comments: 47"
     },
     {
      "ref": "hn_frontpage#1",
-     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-     "published": "2027-01-02T01:59:26+00:00",
-     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 268 # Comments: 149"
+     "title": "Stewart Brand has died",
+     "published": "2027-01-02T02:42:33+00:00",
+     "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 476 # Comments: 80"
     },
     {
      "ref": "hn_frontpage#2",
-     "title": "2026 in LLMs: The year of tools in a loop",
-     "published": "2027-01-02T01:14:47+00:00",
-     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 225 # Comments: 107"
+     "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+     "published": "2027-01-02T01:59:26+00:00",
+     "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 277 # Comments: 157"
     },
     {
      "ref": "hn_frontpage#3",
-     "title": "Detecting speech without AI in just 18 KiB of C",
-     "published": "2027-01-01T20:54:03+00:00",
-     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 221 # Comments: 34"
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "published": "2027-01-02T01:14:47+00:00",
+     "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 234 # Comments: 111"
     },
     {
      "ref": "hn_frontpage#4",
-     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-     "published": "2027-01-01T20:14:16+00:00",
-     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 219 # Comments: 73"
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "published": "2027-01-01T20:54:03+00:00",
+     "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 226 # Comments: 34"
     },
     {
      "ref": "hn_frontpage#5",
+     "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+     "published": "2027-01-01T20:14:16+00:00",
+     "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 221 # Comments: 73"
+    },
+    {
+     "ref": "hn_frontpage#6",
      "title": "Tell HN: Travis CI shutting down by July 2027",
      "published": "2027-01-01T18:48:35+00:00",
      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI"
     },
     {
-     "ref": "hn_frontpage#6",
+     "ref": "hn_frontpage#7",
      "title": "TRELLIS.3",
      "published": "2027-01-01T17:06:58+00:00",
-     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 789 # Comments: 251"
+     "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 792 # Comments: 251"
     },
     {
-     "ref": "hn_frontpage#7",
+     "ref": "hn_frontpage#8",
      "title": "Newer Claude seems more willing to implement user tracking",
      "published": "2027-01-01T16:38:30+00:00",
      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 302 # Comments: 109"
     },
     {
-     "ref": "hn_frontpage#8",
+     "ref": "hn_frontpage#9",
      "title": "What if the bottleneck is software demand, not supply?",
      "published": "2027-01-01T15:43:02+00:00",
-     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 583 # Comments: 507"
-    },
-    {
-     "ref": "hn_frontpage#9",
-     "title": "The frustrations of Show HN in the AI age",
-     "published": "2027-01-01T15:42:20+00:00",
-     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 373 # Comments: 223"
+     "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 589 # Comments: 510"
     },
     {
      "ref": "hn_frontpage#10",
+     "title": "The frustrations of Show HN in the AI age",
+     "published": "2027-01-01T15:42:20+00:00",
+     "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 377 # Comments: 225"
+    },
+    {
+     "ref": "hn_frontpage#11",
      "title": "Ask HN: What tools are you using to avoid AI lock in?",
      "published": "2027-01-01T14:12:19+00:00",
      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of "
     },
     {
-     "ref": "hn_frontpage#11",
+     "ref": "hn_frontpage#12",
      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
      "published": "2027-01-01T13:29:19+00:00",
-     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 232"
-    },
-    {
-     "ref": "hn_frontpage#12",
-     "title": "Ask HN: What career will you switch to when AI replaces developers?",
-     "published": "2027-01-01T13:04:49+00:00",
-     "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 540 # Comments: 1073"
+     "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points: 236"
     },
     {
      "ref": "hn_frontpage#13",
@@ -160,7 +208,7 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
      "ref": "hn_frontpage#14",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "published": "2026-12-31T18:35:42+00:00",
-     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1110 # Comments: 267"
+     "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1112 # Comments: 267"
     }
    ]
   },
@@ -278,30 +326,36 @@ Output: write `drafts/tech.json` matching `schemas/tech.schema.json`.
    "items": [
     {
      "ref": "simon_willison#0",
+     "title": "No more trivial problems",
+     "published": "2027-01-02T09:01:52+00:00",
+     "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents"
+    },
+    {
+     "ref": "simon_willison#1",
      "title": "2026 in LLMs: The year of tools in a loop",
      "published": "2027-01-01T23:58:18+00:00",
      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're "
     },
     {
-     "ref": "simon_willison#1",
+     "ref": "simon_willison#2",
      "title": "Quoting Ben Collins",
      "published": "2027-01-01T01:39:12+00:00",
      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu"
     },
     {
-     "ref": "simon_willison#2",
+     "ref": "simon_willison#3",
      "title": "unkernel",
      "published": "2026-12-31T23:47:39+00:00",
      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar"
     },
     {
-     "ref": "simon_willison#3",
+     "ref": "simon_willison#4",
      "title": "Grok 5 and River-1-Base",
      "published": "2026-12-31T23:33:36+00:00",
      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly"
     },
     {
-     "ref": "simon_willison#4",
+     "ref": "simon_willison#5",
      "title": "Quoting Helen Toner",
      "published": "2026-12-30T12:44:22+00:00",
      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics ,"
