@@ -1,0 +1,83 @@
+{
+  "date": "2027-01-02",
+  "questions": [
+    {
+      "id": "q1",
+      "section": "geopolitics",
+      "story_id": "us-israel-iran-war-escalation",
+      "answer_index": 1,
+      "en": {
+        "question": "According to reports cited by Reuters, what did Israel reportedly attempt during the renewed strikes on Iran?",
+        "options": [
+          "Negotiate a ceasefire directly with Iran's government",
+          "Assassinate Iran's secretive supreme leader, Ayatollah Mojtaba Khamenei",
+          "Strike only Iran's oil infrastructure",
+          "Evacuate foreign embassies in Tehran"
+        ],
+        "explanation": "Reuters, citing Axios, reported that Israel had tried to assassinate Iran's supreme leader, Ayatollah Mojtaba Khamenei, who has not been seen publicly since the war began."
+      },
+      "he": {
+        "question": "לפי דיווחים שצוטטו על ידי רויטרס, מה ישראל כביכול ניסתה לעשות במהלך ההתקפות המחודשות על איראן?",
+        "options": [
+          "לנהל משא ומתן ישיר על הפסקת אש עם ממשלת איראן",
+          "להתנקש במנהיג העליון הסודי של איראן, איתוללה מוג'תבא חאמנהאי",
+          "לפגוע אך ורק בתשתיות הנפט של איראן",
+          "לפנות שגרירויות זרות בטהראן"
+        ],
+        "explanation": "רויטרס, בהסתמך על אקסיוס, דיווחה כי ישראל ניסתה להתנקש במנהיג העליון של איראן, חאמנהאי, שלא נראה בפומבי מאז תחילת המלחמה."
+      }
+    },
+    {
+      "id": "q2",
+      "section": "business",
+      "story_id": "oil-shock-economic-resilience",
+      "answer_index": 3,
+      "en": {
+        "question": "Despite a massive oil price shock in 2026, why did the world economy largely avoid a 1970s-style recession, according to the brief?",
+        "options": [
+          "Governments imposed strict price controls on oil and gas",
+          "Central banks cut interest rates aggressively to offset the shock",
+          "Major oil-producing nations voluntarily agreed to cap prices",
+          "The economy had grown less dependent on oil and demand adjusted more easily to higher prices"
+        ],
+        "explanation": "Decades of efficiency gains cut how much oil it takes to produce a dollar of GDP, and oil demand became more price-elastic, letting consumers and factories substitute away from oil faster than in the 1970s."
+      },
+      "he": {
+        "question": "למרות זעזוע ענק במחירי הנפט ב-2026, מדוע הכלכלה העולמית נמנעה ברובה ממיתון בסגנון שנות ה-70, לפי הסקירה?",
+        "options": [
+          "ממשלות הטילו פיקוח מחירים מחמיר על נפט וגז",
+          "הבנקים המרכזיים הורידו ריבית בחדות כדי לקזז את הזעזוע",
+          "מדינות יצרניות נפט מרכזיות הסכימו מרצונן על תקרת מחיר",
+          "הכלכלה הפכה פחות תלויה בנפט והביקוש הסתגל ביתר קלות למחירים הגבוהים"
+        ],
+        "explanation": "עשורים של שיפור ביעילות הפחיתו את כמות הנפט הנדרשת לייצור דולר תמ\"ג, והביקוש לנפט הפך גמיש יותר למחיר, כך שצרכנים ומפעלים הצליחו להתאים את עצמם מהר יותר מאשר בשנות ה-70."
+      }
+    },
+    {
+      "id": "q3",
+      "section": "tech",
+      "story_id": "anthropic-privacy-stumble",
+      "answer_index": 2,
+      "en": {
+        "question": "What did Anthropic admit to doing for more than two years regarding Claude users' data?",
+        "options": [
+          "Using Claude conversations to train a rival company's model",
+          "Storing user passwords in plain text on its servers",
+          "Sending chat titles and location data to a third-party fraud-prevention company that didn't need it",
+          "Selling user conversations to advertisers"
+        ],
+        "explanation": "Anthropic said it had \"unintentionally\" sent Claude users' chat titles and location data to Sift, a fraud-prevention vendor, for more than two years, admitting \"Sift doesn't need all this data.\""
+      },
+      "he": {
+        "question": "למה Anthropic הודתה שעשתה במשך יותר משנתיים ביחס לנתוני משתמשי Claude?",
+        "options": [
+          "שימוש בשיחות Claude לאימון מודל של חברה מתחרה",
+          "אחסון סיסמאות משתמשים בטקסט גלוי בשרתיה",
+          "שליחת כותרות שיחות ונתוני מיקום לחברת מניעת הונאות חיצונית שלא הייתה זקוקה להם",
+          "מכירת שיחות משתמשים למפרסמים"
+        ],
+        "explanation": "Anthropic אמרה שבאופן \"לא מכוון\" שלחה כותרות שיחות ונתוני מיקום של משתמשי Claude לחברת Sift, ספקית מניעת הונאות, במשך יותר משנתיים, והודתה ש\"Sift לא צריכה את כל המידע הזה\"."
+      }
+    }
+  ]
+}

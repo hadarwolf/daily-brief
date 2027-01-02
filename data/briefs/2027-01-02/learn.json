@@ -1,0 +1,130 @@
+{
+  "section": "learn",
+  "date": "2027-01-02",
+  "title_en": "Learn Something Small",
+  "title_he": "ללמוד משהו קטן",
+  "default_lang": "en",
+  "generated_at": "2027-01-02T03:47:53+00:00",
+  "stories": [
+    {
+      "id": "word-economic-moat",
+      "kind": "word",
+      "en": {
+        "headline": "Economic moat (חפיר כלכלי)",
+        "scroll": "A durable competitive advantage that shields a company's profits from rivals over many years.",
+        "coffee": "An economic moat is whatever makes it hard for competitors to steal a company's customers or margins, even when those customers and margins are juicy enough to attract a crowd. Moats come in a few standard shapes: strong brands, network effects, switching costs, patents, or a cost structure rivals can't match. Investors use the term as shorthand for \"how long will this company keep winning.\"\n\nExample: \"Apple's ecosystem lock-in is a wide economic moat — good luck getting someone to switch away from iMessage and AirPods.\"",
+        "deep": "Use \"economic moat\" when you want to talk about durability, not just current success. A company can have huge revenue and no moat (it's just riding a trend), or be small with a deep one (a niche supplier nobody can displace). The common confusion is treating market share itself as a moat — Blockbuster had massive share right before Netflix erased it, because share without a structural advantage is fragile.\n\nThe term comes from Warren Buffett, who looks for businesses surrounded by a \"moat\" wide enough that competitors drown trying to cross it. Classic examples: Coca-Cola's brand (people pay up for familiarity), Visa's network effects (merchants need it because cardholders have it, and vice versa), and ASML's patents on EUV lithography machines (nobody else can build them).\n\nMore examples: \"Regulatory approval gives pharma patents a temporary moat that expires the day generics arrive.\" \"Low switching costs are why that SaaS startup has no real moat, no matter how good its churn numbers look this quarter.\"\n\nIn Hebrew: חפיר כלכלי."
+      },
+      "he": {
+        "headline": "חפיר כלכלי (Economic moat)",
+        "scroll": "יתרון תחרותי בר-קיימא שמגן על הרווחים של חברה מפני מתחרים לאורך שנים.",
+        "coffee": "חפיר כלכלי (economic moat) הוא כל מה שמקשה על מתחרים לגנוב מחברה את הלקוחות או את שולי הרווח שלה, גם כשאלה מפתים מספיק כדי למשוך קהל. החפירים מגיעים בכמה צורות סטנדרטיות: מותג חזק, אפקטי רשת (network effects), עלויות מעבר, פטנטים, או מבנה עלויות שמתחרים לא מסוגלים להתחרות בו. משקיעים משתמשים במונח כקיצור ל\"כמה זמן החברה הזו תמשיך לנצח\".\n\nדוגמה באנגלית: \"Apple's ecosystem lock-in is a wide economic moat — good luck getting someone to switch away from iMessage and AirPods.\"",
+        "deep": "כדאי להשתמש במונח \"חפיר כלכלי\" כשרוצים לדבר על קיימות (durability), לא רק על הצלחה נוכחית. לחברה יכולה להיות הכנסה ענקית בלי שום חפיר (היא פשוט רוכבת על טרנד), ולחברה קטנה יכול להיות חפיר עמוק (ספקית נישה שאף אחד לא יכול להחליף). הבלבול הנפוץ הוא להתייחס לנתח שוק עצמו כאל חפיר — ל-Blockbuster היה נתח שוק ענקי רגע לפני ש-Netflix מחקה אותה, כי נתח שוק בלי יתרון מבני הוא שביר.\n\nהמונח טבוע בזכות וורן באפט, שמחפש עסקים מוקפים ב\"חפיר\" רחב מספיק שמתחרים טובעים כשהם מנסים לחצות אותו. דוגמאות קלאסיות: המותג של קוקה קולה (אנשים משלמים פרמיה על היכרות), אפקטי הרשת של Visa (סוחרים צריכים אותה כי יש להם בעלי כרטיסים, ולהפך), והפטנטים של ASML על מכונות ליתוגרפיית EUV (אף אחד אחר לא יכול לבנות כאלה).\n\nדוגמאות נוספות: \"אישור רגולטורי נותן לפטנטים בתרופות חפיר זמני שפג ביום שבו מגיעות הגנריות.\" \"עלויות מעבר נמוכות הן הסיבה שלסטארט-אפ ה-SaaS הזה אין חפיר אמיתי, לא משנה כמה טובים נתוני ה-churn שלו הרבעון הזה.\"\n\nבאנגלית: Economic moat."
+      },
+      "tags": [
+        "vocabulary",
+        "business",
+        "strategy",
+        "investing"
+      ],
+      "sources": []
+    },
+    {
+      "id": "phrase-golden-goose",
+      "kind": "word",
+      "en": {
+        "headline": "Golden goose (האווזה שמטילה ביצי זהב)",
+        "scroll": "A reliable, valuable source of ongoing income that you shouldn't kill off by overexploiting it.",
+        "coffee": "\"Golden goose\" comes from Aesop's fable about a goose that lays golden eggs — the owner, impatient for more, kills it to get all the eggs at once, and ends up with nothing. In business and policy it describes a steady profit source (a product, a customer, an industry, a tax base) that keeps paying off only if you don't squeeze it too hard.\n\nExample: \"Don't raise fees on your most loyal customers just to hit this quarter's number — you'll kill the golden goose.\"",
+        "deep": "People reach for \"golden goose\" whenever someone is tempted to extract short-term value at the cost of a long-term revenue stream. It's close in spirit to \"cash cow,\" but carries an extra warning: a cash cow is milked sustainably, a golden goose gets killed by greed. The confusion to avoid is using it for any profitable thing — it specifically implies fragility, that overexploitation destroys the very asset producing the value.\n\nGovernments use it about tax bases: \"Raising corporate tax too aggressively risks killing the golden goose and pushing companies offshore.\" Executives use it about star employees or flagship products: \"The cloud division is the company's golden goose — don't starve it of engineers to fund riskier bets.\" Platforms use it about loyal users: \"Cramming more ads into the free tier might kill the golden goose of engaged daily users.\"\n\nIn Hebrew: האווזה שמטילה ביצי זהב."
+      },
+      "he": {
+        "headline": "האווזה שמטילה ביצי זהב (Golden goose)",
+        "scroll": "מקור הכנסה יציב ובעל ערך, שאסור לנצל יותר מדי כי כך הורסים אותו.",
+        "coffee": "הביטוי \"golden goose\" (האווזה שמטילה ביצי זהב) מגיע מאגדת איזופוס על אווזה שמטילה ביצי זהב — הבעלים, חסר סבלנות לקבל עוד, הורג אותה כדי לקבל את כל הביצים בבת אחת, ונשאר בלי כלום. בעסקים ובמדיניות ציבורית משתמשים בביטוי לתיאור מקור רווח יציב (מוצר, לקוח, ענף, בסיס מס) שממשיך לשלם רק אם לא סוחטים אותו יותר מדי.\n\nדוגמה באנגלית: \"Don't raise fees on your most loyal customers just to hit this quarter's number — you'll kill the golden goose.\"",
+        "deep": "אנשים משתמשים ב\"golden goose\" כשמישהו מתפתה לחלץ ערך לטווח קצר במחיר פגיעה במקור הכנסה לטווח ארוך. הביטוי קרוב ברוחו ל\"cash cow\" (פרת מזומנים), אבל נושא אזהרה נוספת: פרת מזומנים חולבים בצורה בת-קיימא, ואילו אווזת הזהב נהרגת מתוך חמדנות. הבלבול שכדאי להימנע ממנו הוא להשתמש בביטוי על כל דבר רווחי — הוא מרמז ספציפית על שבריריות, על כך שניצול יתר הורס את הנכס עצמו שמייצר את הערך.\n\nממשלות משתמשות בביטוי לגבי בסיסי מס: \"העלאה אגרסיבית מדי של מס חברות עלולה להרוג את אווזת הזהב ולדחוף חברות לחו\"ל.\" מנהלים משתמשים בו לגבי עובדי מפתח או מוצרי דגל: \"חטיבת הענן היא אווזת הזהב של החברה — אל תרעיבו אותה ממהנדסים כדי לממן הימורים מסוכנים יותר.\" פלטפורמות משתמשות בו לגבי משתמשים נאמנים: \"דחיסת עוד פרסומות לשכבה החינמית עלולה להרוג את אווזת הזהב של משתמשים מעורבים יומיומיים.\"\n\nבאנגלית: Golden goose."
+      },
+      "tags": [
+        "vocabulary",
+        "business",
+        "idiom"
+      ],
+      "sources": []
+    },
+    {
+      "id": "idiom-kick-the-can-down-the-road",
+      "kind": "word",
+      "en": {
+        "headline": "Kick the can down the road (לדחות את הבעיה הלאה)",
+        "scroll": "To postpone a hard decision or problem instead of solving it, leaving it for someone — often yourself — to deal with later.",
+        "coffee": "The image is a kid literally kicking a can further down the street instead of picking it up — the can doesn't disappear, it's just someone else's problem a bit further along. In finance and politics it describes temporary fixes that avoid the real issue: a debt ceiling extension, a budget patch, a restructuring delayed another quarter.\n\nExample: \"The committee didn't fix the pension shortfall, it just kicked the can down the road for the next administration.\"",
+        "deep": "Reach for this idiom when a decision is deferred rather than resolved, and the deferral itself carries a cost (interest keeps piling up, the problem keeps growing). It's different from \"buying time,\" which is neutral or even strategic — kicking the can implies the delay is avoidant, not purposeful, and that someone will eventually have to pay. A common confusion is using it for any delay; reserve it for cases where avoiding the decision is itself the problem, not a smart pause.\n\nMore examples: \"Central banks that keep extending forbearance on bad loans are just kicking the can down the road for the banking system.\" \"Refinancing at a worse rate instead of restructuring the debt is kicking the can down the road, not fixing the balance sheet.\" Politicians get accused of it constantly around entitlement reform, climate targets, and infrastructure maintenance — anything where the cheap move today makes tomorrow's bill bigger.\n\nIn Hebrew: לדחות את הבעיה הלאה (literally, to push the can further)."
+      },
+      "he": {
+        "headline": "לדחות את הבעיה הלאה (Kick the can down the road)",
+        "scroll": "לדחות החלטה קשה או בעיה במקום לפתור אותה, ולהשאיר אותה למישהו — לרוב לעצמך — בעתיד.",
+        "coffee": "הדימוי הוא של ילד שבועט בפחית פשוטו כמשמעו הלאה ברחוב במקום להרים אותה — הפחית לא נעלמת, היא פשוט הופכת לבעיה של מישהו אחר קצת יותר רחוק. בפיננסים ובפוליטיקה הביטוי מתאר פתרונות זמניים שמתחמקים מהבעיה האמיתית: הארכת תקרת חוב, טלאי בתקציב, ארגון מחדש שנדחה לרבעון הבא.\n\nדוגמה באנגלית: \"The committee didn't fix the pension shortfall, it just kicked the can down the road for the next administration.\"",
+        "deep": "משתמשים בביטוי הזה כשהחלטה נדחית במקום להיפתר, והדחייה עצמה גוררת עלות (הריבית ממשיכה להצטבר, הבעיה ממשיכה לגדול). זה שונה מ\"לקנות זמן\", שהוא ניטרלי ואפילו אסטרטגי — \"לבעוט בפחית\" מרמז שהדחייה היא הימנעות, לא מהלך מכוון, ושמישהו בסופו של דבר ישלם את המחיר. בלבול נפוץ הוא להשתמש בביטוי על כל דחייה; כדאי לשמור אותו למקרים שבהם ההימנעות מההחלטה היא עצמה הבעיה, לא הפסקה חכמה.\n\nדוגמאות נוספות: \"בנקים מרכזיים שממשיכים להאריך סלחנות על הלוואות רעות פשוט בועטים בפחית הלאה עבור המערכת הבנקאית.\" \"מימון מחדש בריבית גרועה יותר במקום ארגון מחדש של החוב הוא בעיטה בפחית הלאה, לא תיקון של מאזן.\" פוליטיקאים מואשמים בכך כל הזמן סביב רפורמות בקצבאות, יעדי אקלים ותחזוקת תשתיות — כל מקרה שבו המהלך הזול היום מגדיל את החשבון של מחר.\n\nבאנגלית: Kick the can down the road."
+      },
+      "tags": [
+        "vocabulary",
+        "idiom",
+        "politics",
+        "finance"
+      ],
+      "sources": []
+    },
+    {
+      "id": "concept-network-effects",
+      "kind": "concept",
+      "en": {
+        "headline": "Network effects: why some products get more valuable the more people use them",
+        "scroll": "A network effect is when a product becomes more valuable to each user as more people join it, letting early leaders snowball into near-monopolies.",
+        "coffee": "A network effect exists when a product's value to any one user increases as more people use it. A phone is useless if you're the only one who owns one; it becomes essential once everyone else has one too. That's what let Facebook, WhatsApp, Visa and eBay turn an early lead into a moat few rivals could cross, even with better technology.\n\nThe catch is that network effects only kick in once a product crosses a critical mass — before that, it's just a chicken-and-egg problem (why join a marketplace with no sellers, why sell on one with no buyers). That's why new platforms often subsidize one side heavily (Uber paying drivers, OpenTable giving restaurants free software) just to get enough users on board for the effect to take over.\n\nNot every network effect is permanent, though: if switching is easy and there's no lock-in, users can all leave at once, which is roughly what happened to MySpace and, more recently, to parts of Twitter/X as rivals emerged.",
+        "deep": "## What a network effect actually is\n\nA network effect means a product or service becomes more valuable to *each* user as *more* users join it. This is different from ordinary economies of scale, where a company gets cheaper to run as it grows (lower unit costs, better supplier terms). A network effect is about value to the customer going up, not cost going down — though the two often reinforce each other.\n\nEconomists split network effects into two flavors. **Direct network effects** happen when users benefit from other users directly: a messaging app, a phone network, a language. **Indirect (cross-side) network effects** happen in two-sided markets, where one group benefits from the size of a different group: sellers benefit from more buyers on Amazon, drivers benefit from more riders on Uber, and vice versa.\n\n## The worked example: a payment network\n\nTake Visa. A merchant has no reason to accept Visa cards if almost no one carries one — the machine, the fees, the training aren't worth it. A consumer has no reason to carry a Visa card if almost no merchant accepts it. Early on, this is a brutal chicken-and-egg problem, and it's why card networks spent decades subsidizing both sides: giving banks incentives to issue cards, giving merchants cheap terminals.\n\nOnce enough merchants accept Visa, carrying the card becomes obviously useful, which pulls in more cardholders, which makes *not* accepting Visa a competitive disadvantage for merchants, which pulls in more merchants. The value didn't change — the card does exactly what it always did — but its usefulness to any single person scales with the size of everyone else's participation. That's the flywheel, and it's why Visa and Mastercard, decades old, still process the overwhelming majority of card transactions despite essentially unlimited venture capital being thrown at would-be disruptors.\n\n## Why it matters for strategy\n\nNetwork effects explain why some markets \"tip\" toward one or two winners instead of settling into many competitors with similar market share, the way, say, dry cleaners or restaurants do. They also explain why early-stage platform companies lose money on purpose (Uber's driver subsidies, OpenTable's free restaurant software) — the loss buys critical mass, and critical mass is the product.\n\nThe limit: network effects protect against being out-featured, but not against being out-networked by a bigger or freer alternative, and they can unwind fast once switching costs are low and a critical mass of users leaves together — roughly what happened when a large share of X's advertisers and creators migrated to Bluesky and Threads after 2023."
+      },
+      "he": {
+        "headline": "אפקטי רשת: למה מוצרים מסוימים נהיים יקרי ערך יותר ככל שיותר אנשים משתמשים בהם",
+        "scroll": "אפקט רשת (network effect) הוא מצב שבו מוצר נהיה בעל ערך רב יותר לכל משתמש ככל שיותר אנשים מצטרפים אליו, מה שמאפשר למובילים מוקדמים להפוך למעין מונופול.",
+        "coffee": "אפקט רשת (network effect) מתקיים כשהערך של מוצר עבור משתמש בודד עולה ככל שיותר אנשים משתמשים בו. טלפון חסר תועלת אם אתה היחיד שמחזיק כזה; הוא הופך הכרחי ברגע שלכולם יש אחד. זה מה שאפשר לפייסבוק, ל-WhatsApp, ל-Visa ול-eBay להפוך יתרון מוקדם לחפיר (moat) שמעט מתחרים הצליחו לחצות, גם עם טכנולוגיה טובה יותר.\n\nהקאץ' הוא שאפקטי רשת מתחילים לפעול רק אחרי שהמוצר חוצה מסה קריטית — לפני כן, זו סתם בעיית ביצה ותרנגולת (למה להצטרף לשוק בלי מוכרים, למה למכור בשוק בלי קונים). זו הסיבה שפלטפורמות חדשות לרוב מסבסדות בכבדות צד אחד (Uber משלמת לנהגים, OpenTable נותנת למסעדות תוכנה בחינם) רק כדי לגייס מספיק משתמשים שיאפשרו לאפקט להשתלט.\n\nלא כל אפקט רשת הוא קבוע, עם זאת: אם המעבר קל ואין נעילה (lock-in), כל המשתמשים יכולים לעזוב בבת אחת — וזה בערך מה שקרה ל-MySpace, ולאחרונה גם לחלקים מ-Twitter/X כשצצו מתחרים.",
+        "deep": "## מהו אפקט רשת בפועל\n\nאפקט רשת (network effect) פירושו שמוצר או שירות נהיה בעל ערך רב יותר לכל משתמש ככל שיותר משתמשים מצטרפים אליו. זה שונה מחיסכון לגודל (economies of scale) רגיל, שבו חברה נהיית זולה יותר להפעלה ככל שהיא גדלה (עלות ליחידה נמוכה יותר, תנאים טובים יותר מספקים). אפקט רשת נוגע לערך עבור הלקוח שעולה, לא לעלות שיורדת — אם כי השניים לרוב מחזקים זה את זה.\n\nכלכלנים מחלקים אפקטי רשת לשני סוגים. **אפקטי רשת ישירים** (direct network effects) קורים כשמשתמשים נהנים ישירות ממשתמשים אחרים: אפליקציית הודעות, רשת טלפונים, שפה. **אפקטי רשת עקיפים** (indirect / cross-side network effects) קורים בשווקים דו-צדדיים, שבהם קבוצה אחת נהנית מהגודל של קבוצה אחרת: מוכרים נהנים מיותר קונים באמזון, נהגים נהנים מיותר נוסעים באובר, ולהפך.\n\n## דוגמה מעשית: רשת תשלומים\n\nקחו את Visa. לסוחר אין שום סיבה לקבל כרטיסי Visa אם כמעט אף אחד לא מחזיק כזה — המכשיר, העמלות, ההדרכה, שום דבר מזה לא שווה את זה. לצרכן אין שום סיבה להחזיק כרטיס Visa אם כמעט שום סוחר לא מקבל אותו. בהתחלה זו בעיית ביצה ותרנגולת אכזרית, וזו הסיבה שרשתות הכרטיסים בילו עשורים בסבסוד שני הצדדים: לתת לבנקים תמריצים להנפיק כרטיסים, לתת לסוחרים מסופים זולים.\n\nברגע שמספיק סוחרים מקבלים Visa, החזקת הכרטיס הופכת לשימושית בבירור, מה שמושך עוד בעלי כרטיסים, מה שהופך את אי-קבלת Visa לחיסרון תחרותי לסוחרים, מה שמושך עוד סוחרים. הערך של הכרטיס עצמו לא השתנה — הוא עושה בדיוק מה שהוא תמיד עשה — אבל התועלת שלו לכל אדם בודד גדלה עם היקף ההשתתפות של כל השאר. זהו אפקט הגלגל התנופה (flywheel), וזו הסיבה ש-Visa ו-Mastercard, בנות עשרות שנים, עדיין מעבדות את הרוב המכריע של עסקאות הכרטיסים, חרף הון סיכון כמעט בלתי מוגבל שהושקע בניסיונות לשבש אותן.\n\n## למה זה חשוב לאסטרטגיה\n\nאפקטי רשת מסבירים למה שווקים מסוימים \"נוטים\" (tip) לכיוון מנצח אחד או שניים במקום להתייצב עם הרבה מתחרים בעלי נתח שוק דומה, כפי שקורה, למשל, בשוק המכבסות היבשות או המסעדות. הם גם מסבירים למה חברות פלטפורמה בשלב מוקדם מפסידות כסף בכוונה (הסבסוד של אובר לנהגים, התוכנה החינמית של OpenTable למסעדות) — ההפסד קונה מסה קריטית, והמסה הקריטית היא המוצר.\n\nהמגבלה: אפקטי רשת מגנים מפני הפסד בתכונות המוצר, אבל לא מפני הפסד לרשת גדולה או חופשית יותר, והם יכולים להתפרק מהר ברגע שעלויות המעבר נמוכות ומסה קריטית של משתמשים עוזבת ביחד — וזה בערך מה שקרה כשחלק גדול מהמפרסמים והיוצרים של X היגרו ל-Bluesky ול-Threads אחרי 2023."
+      },
+      "tags": [
+        "network-effects",
+        "economics",
+        "strategy",
+        "tech"
+      ],
+      "sources": []
+    },
+    {
+      "id": "on-this-day-kazakhstan-2022-unrest",
+      "kind": "on_this_day",
+      "en": {
+        "headline": "2022: Fuel price shock ignites deadly unrest across Kazakhstan",
+        "scroll": "In 2022 a government decision to end price caps on vehicle fuel in Kazakhstan triggered nationwide protests that killed 238 people within days.",
+        "coffee": "On 1 January 2022, Kazakhstan's government lifted a price cap on liquefied petroleum gas (LPG), the fuel most Kazakhs use to run their cars. Prices roughly doubled overnight. The next day, protests erupted in the oil town of Zhanaozen and spread within days to Almaty, the country's largest city, where demonstrations turned into riots against decades of authoritarian rule, corruption and inequality that the fuel price had simply ignited.\n\nThe government's response was severe: a state of emergency, an internet blackout, and a request for Russian-led troops to help restore order. By the time the unrest was over, roughly 238 people were dead and nearly 10,000 had been arrested, according to Kazakh officials.\n\nThe episode is a textbook case of how removing a subsidy, economically sound on its own terms, can detonate politically when it lands on top of years of accumulated public grievance. Governments from Nigeria to Ecuador have faced similar fuel-subsidy protests for the same reason: the subsidy becomes a stand-in for whether the state is seen as serving its people at all.",
+        "deep": "## A price cap, lifted\n\nFor years, Kazakhstan capped the price of liquefied petroleum gas (LPG), the fuel that powers a large share of the country's cars, especially in the oil-producing west. On 1 January 2022, the government let that cap expire as part of a shift toward market pricing. Prices in Zhanaozen, a western oil town with a history of labor unrest, roughly doubled within a day.\n\n## From a fuel protest to a national crisis\n\nWhat began on 2 January as a local protest over a commodity price turned, within 48 hours, into the largest unrest independent Kazakhstan had seen. Demonstrations spread east to Almaty, the commercial capital, where government buildings were stormed and set alight and the airport was briefly seized. The speed of the escalation reflected grievances well beyond fuel: stagnant wages, a political system still dominated by long-time leader Nursultan Nazarbayev even after he formally stepped down as president in 2019, and deep regional inequality in a country that is one of the world's largest oil and uranium exporters.\n\nPresident Kassym-Jomart Tokayev declared a state of emergency, fired the government, dismissed Nazarbayev from his remaining security post, and cut internet access nationwide for several days. He then took the unusual step of requesting troops from the Russia-led Collective Security Treaty Organization (CSTO) — the bloc's first major deployment since its founding — describing the unrest as a foreign-backed terrorist conspiracy, a framing outside observers broadly disputed.\n\n## The toll and the aftermath\n\nBy the time order was restored, Kazakh authorities reported 238 deaths and nearly 10,000 arrests. The events reshaped the country's politics: Tokayev used the crisis to consolidate power away from the Nazarbayev faction, while the reliance on Russian troops, barely weeks before Russia's full-scale invasion of Ukraine, became an early marker of how intertwined Moscow's security role in Central Asia remained.\n\nThe broader lesson economists and policymakers still cite: removing fuel subsidies may be fiscally rational, but doing it abruptly, without cushioning the shock or addressing why citizens feel the state isn't on their side, risks turning a pricing fix into a political crisis."
+      },
+      "he": {
+        "headline": "2022: זעזוע מחירי דלק מצית מהומות קטלניות בקזחסטן",
+        "scroll": "ב-2022 החלטת ממשלת קזחסטן לבטל תקרת מחיר על דלק לרכבים הציתה מחאות ברחבי המדינה שהביאו למותם של 238 בני אדם תוך ימים ספורים.",
+        "coffee": "ב-1 בינואר 2022 ממשלת קזחסטן ביטלה תקרת מחיר על גז פחמימני מעובה (LPG), הדלק שרוב הקזחים משתמשים בו להפעלת הרכבים שלהם. המחירים כמעט הכפילו את עצמם בן לילה. למחרת פרצו מחאות בעיר הנפט ז'אנאוזן, והן התפשטו תוך ימים לאלמטי, העיר הגדולה במדינה, שם ההפגנות הפכו למהומות נגד עשרות שנות שלטון אוטוריטרי, שחיתות ואי-שוויון — שמחיר הדלק רק הצית.\n\nתגובת הממשלה הייתה חריפה: מצב חירום, ניתוק אינטרנט, ובקשה לכוחות בהובלת רוסיה שיסייעו להשיב את הסדר. עד שהמהומות הסתיימו, כ-238 בני אדם נהרגו וכמעט 10,000 נעצרו, לפי נתוני הרשויות הקזחיות.\n\nהפרשה היא מקרה קלאסי של איך ביטול סבסוד, תקין כלכלית כשלעצמו, יכול לפוצץ פוליטית כשהוא נוחת על שנים של תסכול ציבורי מצטבר. ממשלות מניגריה ועד אקוודור התמודדו עם מחאות דומות על סבסודי דלק מאותה סיבה בדיוק: הסבסוד הופך לסמל לשאלה אם המדינה בכלל נתפסת כמשרתת את האזרחים שלה.",
+        "deep": "## תקרת מחיר, שמבוטלת\n\nבמשך שנים קזחסטן שמרה על תקרת מחיר לגז פחמימני מעובה (LPG) — הדלק שמניע חלק גדול מהרכבים במדינה, בעיקר במערב העשיר בנפט. ב-1 בינואר 2022 הממשלה נתנה לתקרה הזו לפוג, כחלק ממעבר לתמחור שוק. המחירים בז'אנאוזן, עיר נפט מערבית עם היסטוריה של מאבקי עובדים, כמעט הכפילו את עצמם תוך יום.\n\n## ממחאת דלק למשבר לאומי\n\nמה שהחל ב-2 בינואר כמחאה מקומית על מחיר של מוצר, הפך תוך 48 שעות למהומות הגדולות ביותר שקזחסטן העצמאית ראתה. ההפגנות התפשטו מזרחה לאלמטי, הבירה הכלכלית, שם מבני ממשל נפרצו והוצתו ונמל התעופה נתפס לזמן קצר. מהירות ההסלמה שיקפה תסכולים שחרגו הרבה מעבר לדלק: שכר קופא, מערכת פוליטית שעדיין נשלטה על ידי המנהיג הוותיק נורסולטן נזרבייב גם אחרי שפרש רשמית מנשיאות ב-2019, ואי-שוויון אזורי עמוק במדינה שהיא בין יצואניות הנפט והאורניום הגדולות בעולם.\n\nהנשיא קאסים-ז'ומארט טוקייב הכריז על מצב חירום, פיטר את הממשלה, הדיח את נזרבייב מתפקיד הביטחון האחרון שנותר לו, וניתק את האינטרנט ברחבי המדינה למשך כמה ימים. לאחר מכן נקט בצעד חריג וביקש כוחות מארגון האמנה לביטחון קולקטיבי (CSTO) בהובלת רוסיה — הפריסה הגדולה הראשונה של הארגון מאז הקמתו — תוך שהוא מתאר את המהומות כקונספירציית טרור בגיבוי זר, תיאור שגורמים בלתי תלויים דחו ברובו.\n\n## המחיר וההשלכות\n\nעד שהסדר הושב על כנו, הרשויות הקזחיות דיווחו על 238 הרוגים וכמעט 10,000 עצורים. האירועים עיצבו מחדש את הפוליטיקה במדינה: טוקייב ניצל את המשבר כדי לרכז כוח הרחק מהפלג של נזרבייב, ואילו ההסתמכות על כוחות רוסיים, שבועות ספורים לפני הפלישה הרוסית המלאה לאוקראינה, הפכה לסימן מוקדם לעד כמה תפקידה הביטחוני של מוסקבה במרכז אסיה נותר שזור עמוק באזור.\n\nהלקח הרחב יותר שכלכלנים וקובעי מדיניות עדיין מצטטים: ביטול סבסודי דלק עשוי להיות רציונלי מבחינה פיסקלית, אבל עשייתו בפתאומיות, בלי לרכך את הזעזוע או להתמודד עם הסיבה לכך שאזרחים מרגישים שהמדינה לא לצידם, מסתכנת בהפיכת תיקון תמחורי למשבר פוליטי."
+      },
+      "tags": [
+        "kazakhstan",
+        "geopolitics",
+        "economics",
+        "on-this-day"
+      ],
+      "sources": [
+        {
+          "outlet": "Wikipedia",
+          "title": "2022: Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
+          "url": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest"
+        }
+      ]
+    }
+  ]
+}

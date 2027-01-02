@@ -1,0 +1,136 @@
+{
+  "section": "business",
+  "date": "2027-01-02",
+  "title_en": "Business & Economics",
+  "title_he": "עסקים וכלכלה",
+  "default_lang": "en",
+  "generated_at": "2027-01-02T03:47:53+00:00",
+  "stories": [
+    {
+      "id": "oil-shock-economic-resilience",
+      "kind": "analysis",
+      "en": {
+        "headline": "Global Economy Shrugs Off a Historic Oil Shock as Iran Conflict Reignites",
+        "scroll": "Brent crude jumped 48% in 2026 and the war with Iran resumed today, yet decades of efficiency gains mean oil shocks no longer flatten economies the way they once did.",
+        "coffee": "US and Israeli jets struck Iran again overnight, reigniting a war that has dragged on for nearly a year without forcing Tehran to capitulate. Oil futures, already up on reports Trump was weighing new strikes, extended their run: Brent crude finished 2026 up 48%, one of the sharpest annual oil shocks on record. US stocks fell, the Nasdaq ended the year more than 11% below its October high, and the 10-year Treasury yield closed 2026 above 5% for the first time since 2001.\n\nA shock this size used to mean recession. In the 1970s, oil spikes fed straight into cost-push inflation — higher fuel costs raised prices everywhere, squeezing consumers and forcing central banks to choose between inflation and growth. This time, as the Wall Street Journal put it, the world economy largely powered through: decades of efficiency gains have cut how much oil it takes to produce a dollar of GDP (energy intensity), and oil demand itself has grown more price elastic (price elasticity of demand) — drivers and factories can substitute away from it faster than before.\n\nWhat to watch: whether the Iran conflict widens and pushes oil higher still, and how bond markets read a 10-year yield already above 5% — a level last seen before the dot-com crash. Wall Street's own list of 2027 risks spans AI-driven chaos to a possible debt crisis; a fresh Middle East escalation could make those risks collide.",
+        "deep": "## Background\n\nOil shocks used to be economic wrecking balls. In 1973, an Arab oil embargo roughly quadrupled crude prices and tipped much of the industrialized world into a recession that ran alongside sky-high inflation — a combination economists call stagflation. A second shock followed in 1979. The mechanism was simple: oil is an input to almost everything — transport, manufacturing, heating, plastics — so when its price spikes, those higher costs get passed through to consumers across the economy. Economists call this cost-push inflation: prices rise not because demand surged, but because a key input got more expensive. Central banks then face an ugly choice — raise rates to fight the inflation and risk causing a recession, or hold off and risk letting inflation become entrenched.\n\nTwo concepts explain why oil shocks hit economies differently over time. The first is price elasticity of demand — how much the quantity people buy changes when the price changes. Oil demand is famously inelastic in the short run (you still drive to work even if gas is expensive) but more elastic over years, as people buy efficient cars, insulate homes, or switch to other energy sources. The second is energy intensity of GDP — how much energy an economy burns to produce one dollar of output. Decades of efficiency gains, a shift toward services, and the growth of renewables have steadily lowered energy intensity in most developed economies.\n\n## The story\n\nThose two concepts are being tested in real time. The US and Israel struck Iran again in the early hours of January 2, reigniting a war that has run for nearly a year without forcing Tehran to capitulate. The renewed fighting capped a year in which Brent crude — the global oil benchmark — already finished 2026 up 48%, one of the sharpest annual oil shocks on record, with futures jumping repeatedly on reports that Donald Trump was weighing fresh strikes on Iran even before this latest round began.\n\nThe market reaction has been turbulent but contained. US stocks fell as tensions rose, and the Nasdaq ended the year more than 11% below its October high. The 10-year Treasury yield closed 2026 above 5% for the first time since 2001 — a benchmark rate that ripples into mortgages, corporate borrowing and government debt costs. Yet, as the Wall Street Journal put it, the global economy \"powered right through\" what was history's biggest oil shock in percentage terms — no 1970s-style recession, no runaway inflation spiral. Other commodities told a more mixed story: natural gas actually ended the year down 27% as a mild winter crimped demand, while gold and silver — traditional safe havens in times of turmoil — posted some of their worst years on record, a reminder that even \"safe haven\" assets don't always behave the way textbooks predict.\n\n## Second-order effects\n\nThe muted pass-through matters because it changes the policy calculus. If an oil shock this size doesn't force runaway cost-push inflation, central banks have more room to set rates based on underlying growth and employment rather than reacting to energy prices alone. But that doesn't mean the turmoil has no victims or winners. D.E. Shaw's multistrategy hedge funds gained as much as 35.5% in 2026 — one of the firm's best years — precisely while many rival funds were whipsawed by volatile bond markets and growing doubts over AI stocks. That is a classic second-order effect of an economy that isn't crashing but is far from calm: aggregate growth holds up while the dispersion between winners and losers widens underneath it, rewarding managers who can trade volatility rather than simply ride a rising market.\n\n## What to watch next\n\nThe key question is whether this remains a shock economies can absorb or tips into one they can't. Watch whether the renewed Iran conflict escalates into actual supply disruption — strikes on tankers or export infrastructure would test price elasticity far more than price spikes driven by fear alone. Watch the 10-year yield: a level above 5% raises borrowing costs across the economy regardless of why it got there, and persistently high yields could eventually slow growth even without an inflation spiral. And watch Wall Street's own list of risks for 2027, which spans \"AI chaos\" to a possible debt crisis — a geopolitical shock layered on top of already-stretched bond markets and AI-valuation doubts is exactly the kind of combination that turns a shock an economy can shrug off into one it can't."
+      },
+      "he": {
+        "headline": "הכלכלה העולמית סופגת זעזוע נפט היסטורי, גם כשהמלחמה באיראן מתחדשת",
+        "scroll": "מחיר נפט הברנט קפץ ב-48% ב-2026, והיום התחדשה המלחמה באיראן — אך עשורים של שיפור ביעילות אנרגטית עושים שזעזועי נפט כבר לא מפילים כלכלות כמו פעם.",
+        "coffee": "מטוסי ארה\"ב וישראל תקפו שוב באיראן הלילה, והציתו מחדש מלחמה שנמשכת כמעט שנה מבלי שהצליחה לשבור את טהראן. חוזי הנפט העתידיים, שכבר קפצו על רקע דיווחים שדונלד טראמפ שוקל תקיפות נוספות, המשיכו לעלות: נפט הברנט סיים את 2026 בעלייה של 48%, אחד מזעזועי הנפט השנתיים החדים בהיסטוריה. מניות בארה\"ב ירדו בעקבות הידיעות, מדד הנאסד\"ק סיים את השנה ביותר מ-11% מתחת לשיא של אוקטובר, ותשואת האג\"ח האמריקאית ל-10 שנים נסגרה ב-2026 מעל 5% בפעם הראשונה מאז 2001.\n\nזעזוע בגודל כזה פעם היה שווה ערך למיתון. בשנות ה-70 זינוקי מחירי נפט תרגמו ישירות לאינפלציית עלויות (cost-push inflation) — עלויות דלק גבוהות יותר העלו מחירים בכל מקום, לחצו על הצרכנים והכריחו בנקים מרכזיים לבחור בין אינפלציה לצמיחה. הפעם, כפי שציינה הוול סטריט ג'ורנל, הכלכלה העולמית למעשה \"עברה ישר דרך\" הזעזוע: עשורים של שיפור ביעילות האנרגטית הקטינו את כמות הנפט הדרושה כדי לייצר דולר אחד של תוצר (עצימות אנרגיה, energy intensity), והביקוש לנפט עצמו הפך אלסטי יותר (אלסטיות מחיר של ביקוש, price elasticity of demand) מבעבר — נהגים ומפעלים יכולים להתאים את עצמם מהר יותר מבעבר.\n\nמה לעקוב אחריו: האם הלחימה באיראן תתרחב ותדחוף את מחיר הנפט גבוה עוד יותר, ואיך שוקי האג\"ח יפרשו תשואת 10 שנים שכבר מעל 5% — רמה שלא נראתה מאז לפני התרסקות הדוט-קום. רשימת הסיכונים של וול סטריט ל-2027 משתרעת מכאוס שנגרם מבינה מלאכותית ועד משבר חוב אפשרי; הסלמה נוספת במזרח התיכון היא בדיוק סוג הזעזוע שעלול לגרום לסיכונים האלה להתנגש זה בזה.",
+        "deep": "## רקע\n\nפעם זעזועי נפט היו הרסניים לכלכלה העולמית. ב-1973 הטיל אמברגו הנפט הערבי זינוק של פי ארבעה במחיר הנפט הגולמי, והפיל חלק גדול מהעולם המתועש למיתון שליווה גם באינפלציה גבוהה במיוחד — שילוב שכלכלנים מכנים סטגפלציה (stagflation). זעזוע נוסף הגיע ב-1979. המנגנון פשוט: נפט הוא תשומה כמעט בכל דבר — תחבורה, תעשייה, חימום, פלסטיק — ולכן כשמחירו מזנק, העלויות הגבוהות יותר מתגלגלות לצרכנים בכל המשק. כלכלנים קוראים לזה אינפלציית עלויות (cost-push inflation): המחירים עולים לא כי הביקוש זינק, אלא כי תשומה מרכזית התייקרה. בנקים מרכזיים ניצבים אז בפני דילמה לא נעימה — להעלות ריבית כדי להילחם באינפלציה ולסכן מיתון, או להמתין ולסכן שהאינפלציה תשתרש.\n\nשני מושגים מסבירים למה זעזועי נפט פוגעים אחרת בכלכלות עם הזמן. הראשון הוא אלסטיות מחיר של ביקוש (price elasticity of demand) — כמה הכמות שאנשים קונים משתנה כשהמחיר משתנה. הביקוש לנפט ידוע כלא אלסטי בטווח הקצר (עדיין צריך לנסוע לעבודה גם כשהדלק יקר), אבל אלסטי יותר לאורך שנים, כשאנשים קונים רכבים חסכוניים, מבודדים בתים או עוברים למקורות אנרגיה אחרים. השני הוא עצימות האנרגיה של התמ\"ג (energy intensity of GDP) — כמה אנרגיה כלכלה שורפת כדי לייצר דולר אחד של תוצר. עשורים של שיפור ביעילות, מעבר לכלכלת שירותים וצמיחת האנרגיה המתחדשת הורידו בהדרגה את עצימות האנרגיה ברוב הכלכלות המפותחות.\n\n## הסיפור\n\nשני המושגים האלה נבחנים עכשיו בזמן אמת. ארה\"ב וישראל תקפו שוב באיראן בשעות הלילה של ה-2 בינואר, והציתו מחדש מלחמה שנמשכת כבר כמעט שנה מבלי שהצליחה לשבור את טהראן. הלחימה המחודשת חתמה שנה שבה נפט הברנט — אמת המידה הגלובלית לנפט — כבר סיים את 2026 בעלייה של 48%, אחד מזעזועי הנפט השנתיים החדים בהיסטוריה, כאשר החוזים העתידיים קפצו שוב ושוב על רקע דיווחים שדונלד טראמפ שוקל תקיפות נוספות באיראן עוד לפני שהסבב הנוכחי החל.\n\nהתגובה בשווקים הייתה סוערת אך מוכלת. מניות בארה\"ב ירדו ככל שהמתיחות גברה, ומדד הנאסד\"ק סיים את השנה ביותר מ-11% מתחת לשיא של אוקטובר. תשואת האג\"ח האמריקאית ל-10 שנים נסגרה ב-2026 מעל 5% בפעם הראשונה מאז 2001 — ריבית ייחוס שמשפיעה על משכנתאות, הלוואות לחברות ועלויות החוב הממשלתי. ובכל זאת, כפי שניסחה זאת הוול סטריט ג'ורנל, הכלכלה העולמית \"עברה ישר דרך\" מה שהיה זעזוע הנפט הגדול בהיסטוריה במונחי אחוזים — בלי מיתון בסגנון שנות ה-70, בלי ספירלת אינפלציה שיוצאת משליטה. סחורות אחרות סיפרו סיפור מעורב יותר: הגז הטבעי דווקא סיים את השנה בירידה של 27% בזכות חורף מתון שצמצם את הביקוש, ואילו זהב וכסף — נכסי מקלט בטוח מסורתיים בתקופות של טלטלה — רשמו חלק מהשנים הגרועות בהיסטוריה שלהם, תזכורת לכך שגם נכסי \"מקלט בטוח\" לא תמיד מתנהגים כפי שספרי הלימוד צופים.\n\n## אפקטים מסדר שני\n\nההעברה המתונה של עליית מחיר הנפט לאינפלציה חשובה כי היא משנה את שיקולי המדיניות. אם זעזוע נפט בסדר גודל כזה לא מוביל לספירלת אינפלציית עלויות, לבנקים המרכזיים יש יותר מרווח תמרון לקבוע ריבית לפי הצמיחה והתעסוקה בפועל ולא להגיב רק למחירי האנרגיה. אבל זה לא אומר שאין מנצחים ומפסידים מהטלטלה. קרנות הגידור הרב-אסטרטגיות (multistrategy hedge funds) של די.אי. שואו (D.E. Shaw) רשמו תשואה של עד 35.5% ב-2026 — אחת השנים הטובות בתולדות החברה — בדיוק בזמן שקרנות מתחרות רבות נטלטלו בשוקי האג\"ח התנודתיים ובספקות הגוברים סביב מניות הבינה המלאכותית. זהו אפקט קלאסי מסדר שני של כלכלה שלא קורסת אך רחוקה משלווה: הצמיחה המצרפית נשמרת, בעוד הפיזור (dispersion) בין מנצחים למפסידים מתחתיה מתרחב, ומתגמל מנהלים שיודעים לסחור בתנודתיות ולא רק לרכוב על שוק עולה.\n\n## מה לעקוב אחריו הלאה\n\nהשאלה המרכזית היא האם זה יישאר זעזוע שכלכלות יכולות לספוג, או יהפוך לכזה שהן לא יכולות. יש לעקוב אחרי השאלה האם הלחימה המחודשת באיראן תסלים לכדי שיבוש אמיתי באספקה — תקיפות על מכליות נפט או על תשתיות ייצוא ייבחנו את האלסטיות של הביקוש הרבה יותר מאשר זינוקי מחיר שמונעים מפחד בלבד. יש לעקוב גם אחרי תשואת ה-10 שנים: רמה מעל 5% מייקרת את עלויות האשראי בכל המשק בלי קשר לסיבה שהביאה אליה, ותשואות גבוהות מתמשכות עלולות בסופו של דבר להאט את הצמיחה גם בלי ספירלת אינפלציה. ולבסוף, כדאי לעקוב אחרי רשימת הסיכונים של וול סטריט ל-2027, שמשתרעת בין \"כאוס של בינה מלאכותית\" למשבר חוב אפשרי — זעזוע גיאופוליטי שמתווסף לשוקי אג\"ח כבר מתוחים ולספקות סביב שווי חברות הבינה המלאכותית הוא בדיוק סוג השילוב שהופך זעזוע שכלכלה יכולה למשוך בכתפיים לכזה שהיא לא יכולה."
+      },
+      "tags": [
+        "oil-shock",
+        "iran",
+        "inflation",
+        "treasury-yields"
+      ],
+      "sources": [
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "US and Israel Reignite Iran Conflict",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+        },
+        {
+          "outlet": "Bloomberg — Markets",
+          "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+          "url": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
+          "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+          "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Oil Futures Bounce as Trump Said Mulling New Strikes on Iran",
+          "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. Natural Gas Ends Year Lower as Mild Winter Crimps Demand",
+          "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "U.S. 10-Year Treasury Yield Ends Year Above 5%",
+          "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+          "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
+        },
+        {
+          "outlet": "WSJ — Markets",
+          "title": "Gold and Silver Suffer Worst Years on Record",
+          "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main"
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "TA35": {
+      "symbol": "TA35.TA",
+      "last": 4183.46,
+      "prev_close": 4197.21,
+      "change_pct": -0.33,
+      "as_of": "2027-01-01"
+    },
+    "SP500": {
+      "symbol": "^GSPC",
+      "last": 7265.6099,
+      "prev_close": 7331.4399,
+      "change_pct": -0.9,
+      "as_of": "2026-12-31"
+    },
+    "USDILS": {
+      "symbol": "ILS=X",
+      "last": 3.3261,
+      "prev_close": 3.3056,
+      "change_pct": 0.62,
+      "as_of": "2026-12-31"
+    },
+    "BRENT": {
+      "symbol": "BZ=F",
+      "last": 90.33,
+      "prev_close": 87.03,
+      "change_pct": 3.79,
+      "as_of": "2026-12-31"
+    },
+    "BTC": {
+      "symbol": "BTC-USD",
+      "last": 47237.9609,
+      "prev_close": 49323.1875,
+      "change_pct": -4.23,
+      "as_of": "2027-01-02"
+    }
+  }
+}
